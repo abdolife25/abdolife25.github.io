@@ -1,0 +1,88 @@
+---
+title: "Things to Do in Yogyakarta & Central Java: What Is Worth Your Money and What Is Not"
+seoTitle: "Things to Do in Yogyakarta: What Is Worth Your Money"
+description: "The best things to do in Yogyakarta and Central Java with 2027 prices in USD: Borobudur and Prambanan tickets, the Kraton, cheap warung food, trains and a one-day temple route."
+pubDate: "2026-11-30T12:00:00Z"
+updatedDate: "2026-11-30T12:00:00Z"
+labels: ["Budget Travel", "Indonesia", "Asia"]
+path: "/things-to-do-in-yogyakarta-java.html"
+heroImage: "/images/indonesia-borobudur-sunrise.jpg"
+---
+
+**The best things to do in Yogyakarta are cheap by any standard: a warung meal is about $1–3, a dorm bed under $10 and the Kraton palace about $1–2, so the big costs are two temple tickets of about $21–27 each.** Borobudur and Prambanan are worth paying for. The money traps are sunrise packages, bundled tours and any ticket bought from a street seller. This guide ranks what is worth paying for, with prices in US dollars.
+
+*Prices checked 28 November 2026 against 2026 ticket guides, the official InJourney ticket promotions and travel-cost averages. All prices are in US dollars, converted at about 18,400 rupiah to $1 (the ECB-based rate on 27 November). Temple prices differ between sources, so ranges are shown and you should confirm the final price on the official ticket site before you pay.*
+
+<div class="inline-cta"><div><strong>Book temple tickets and tours online.</strong><span>Compare Borobudur, Prambanan and day trips from Yogyakarta, with free cancellation on many.</span></div><a class="btn sun" href="/go/klook.html?s=yogyakarta-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Yogyakarta activities</a></div>
+
+## The best things to do in Yogyakarta, ranked by value
+
+| Rank | What | Cost | Time |
+|---|---|---|---|
+| 1 | Street food and warung meals in the old city | $1–3 a meal | All day |
+| 2 | Prambanan temples | About IDR 400,000 ($22) | 2 hours |
+| 3 | Borobudur, grounds only | About IDR 385,000 ($21) | 2 hours |
+| 4 | Borobudur, climb to the terraces | About IDR 455,000–500,000 ($25–27) | 3 hours |
+| 5 | The Kraton (Sultan's Palace) | About $1–2 | 1–2 hours |
+| 6 | Taman Sari water castle | Small entry fee | 1 hour |
+
+<!-- PHOTO 1: Borobudur temple at sunrise or in daylight, Central Java, Indonesia -->
+
+**1. Street food and warungs.** Local meals are the cheapest good thing here. A warung meal is about $1.20, gudeg (the jackfruit stew the city is known for) about $1.80–3, and a draft beer about $2.70. Walking the old streets, the markets and the area around Malioboro costs nothing.
+
+**2. Prambanan.** The Hindu temple complex is about 17 km northeast of the city. Foreign adults pay about IDR 400,000 ($22), and one guide lists it as $25. It is a short, easy half-day and the best value of the two big temples for most visitors. Going late in the afternoon is cooler and the light is better.
+
+**3. Borobudur.** The Buddhist monument is about 1 to 1.5 hours' drive from Yogyakarta. Prices differ by source: grounds-only is about IDR 385,000 ($21) for foreign adults, and the structure ticket (the one that lets you climb) is about IDR 455,000–500,000 ($25–27). One guide adds an upper-terrace supplement of about $7 on top of $27, so check the exact line items on the official ticket site. The structure ticket needs a timed slot and, according to one guide, your passport. The ticket includes a guide and special footwear, so you do not wear your own shoes on the stone.
+
+<!-- PHOTO 2: Prambanan temple towers, Central Java, Indonesia -->
+
+**4. The Kraton.** The Sultan's palace in the middle of the city is one of the cheapest real sights in Indonesia, about $1.20 with a small extra of about $0.18 for a camera permit, according to one guide.
+
+**5. Taman Sari.** The old royal water garden and the surrounding lanes are worth a short walk. I could not confirm a current ticket price, so check at the gate.
+
+## What to skip or pay for carefully
+
+- **Sunrise packages.** A Borobudur sunrise ticket is priced separately and one guide lists about $59. Unless you want a 4:30 am start, the regular structure ticket gives you the same terraces for much less.
+- **Bundled tours.** If you only want the temples, a ride-hailing car or a hired driver for the day, plus the two tickets, usually costs less than a package. Get a price before you get in the car.
+- **Street ticket sellers.** Buy on the official ticket site or from a trusted platform, not from someone near the entrance.
+- **Peak months.** July, August and December run 30–50% above normal, and the Lebaran holiday raises hotel prices sharply.
+
+## A one-day route from Yogyakarta for about $60
+
+Morning: drive to Borobudur for an early timed climb (about $25–27). Lunch: a warung near the temple, about $2–4. Afternoon: continue to Prambanan (about $22) for the lighter late-day views. Evening: back in the city for gudeg or a street-food dinner at about $2–3. The tickets and meals come to about $55–60, plus a driver or ride-hailing rides, so agree a price in advance. The airport express train from the airport to the city is about $2.95, a short city ride on a GrabBike about $0.88, and a motorbike rental about $4.73 a day (you need an international driving permit).
+
+<div class="inline-cta"><div><strong>Cheap beds in Yogyakarta.</strong><span>Compare hostels and guesthouses around Prawirotaman and Malioboro.</span></div><a class="btn sun" href="/go/hostelworld.html?s=yogyakarta-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Yogyakarta hostels</a></div>
+
+## What it costs per day
+
+Guides put a tight daily budget in Yogyakarta between about $14 and about $50, which is a wide range because it depends on whether you count temple tickets and tours. A dorm bed in the Prawirotaman area is about $9, a simple hotel about $12 and a mid-range boutique hotel about $38. January and February are the cheapest months, about 30% below peak, with May, June and September rated the best value.
+
+## Common mistakes
+
+- **Booking only the grounds ticket** and then wanting to climb. The grounds ticket does not let you step onto the terraces.
+- **Going at midday.** The stone is hot and the heat is hard going, so choose early morning or late afternoon.
+- **Wearing shoulders and knees uncovered at the temples.** Dress modestly.
+- **Not agreeing a price with a driver.** Settle the total before you set off.
+- **Travelling over Lebaran** without booking a bed early.
+
+## Planning your trip
+
+For more Indonesia guides see our [Indonesia pages](/tags/indonesia.html) and all [Asia guides](/tags/asia.html).
+
+## Frequently asked questions
+
+**How much does Borobudur cost for foreigners?** Grounds-only is about IDR 385,000 ($21) and the structure ticket that allows climbing is about IDR 455,000–500,000 ($25–27) for foreign adults. Prices change, so confirm on the official ticket site.
+
+**How much does Prambanan cost?** About IDR 400,000 ($22) for foreign adults.
+
+**How much is the Kraton?** About $1.20, plus a small camera permit of about $0.18, according to one 2026 guide.
+
+**Is Yogyakarta cheap?** Yes. A warung meal is about $1–3, a dorm bed about $9 and a city ride about $1.
+
+**When is the cheapest time to go?** January and February, about 30% below peak. May, June and September are the best value, and July, August, December and Lebaran are the most expensive.
+
+## Book it
+
+Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+
+*Header photo: Borobudur, Central Java, Indonesia · Photo credit to be added*

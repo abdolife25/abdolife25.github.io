@@ -1,0 +1,88 @@
+---
+title: "Things to Do in the Yucatán & Its Colonial Cities: What Is Worth Your Money and What Is Not"
+seoTitle: "Things to Do in the Yucatán: What Is Worth Your Money"
+description: "The best things to do in the Yucatán with real 2027 prices in USD: Chichén Itzá's new single ticket, Uxmal, Ek Balam, cenote fees, Mérida and Valladolid buses and a one-day route."
+pubDate: "2026-11-30T12:00:00Z"
+updatedDate: "2026-11-30T12:00:00Z"
+labels: ["Budget Travel", "Mexico", "Americas"]
+path: "/things-to-do-in-yucatan-colonial-cities.html"
+heroImage: "/images/yucatan-valladolid-street.jpg"
+---
+
+**The best things to do in the Yucatán cost far less than the tour brochures suggest: the ruins are about $30–36 each, most cenotes are $3–13, and the colonial towns of Mérida and Valladolid are free to wander.** The big paid day is Chichén Itzá at 697 pesos (about $36) for foreign visitors on its new single ticket. The money traps are bundled tours that start at about $69 for the same site, and anything priced in dollars at the gate. This guide ranks what is worth paying for, with prices in US dollars.
+
+*Prices checked 28 November 2026 against Chichén Itzá's single-ticket announcement, a Yucatán press list of 2026 ruins fees, cenote price lists updated on 26 November and bus guides. All prices are in US dollars, converted at about 19.5 pesos to $1 (the ECB-based rate on 27 November), so they move with the peso. Pesos are shown for the fees you pay at the gate.*
+
+<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Yucatán ruins, cenotes and tours in advance and keep tickets on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=yucatan-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Yucatán tickets</a></div>
+
+## The best things to do in the Yucatán, ranked by value
+
+| Rank | What | Cost | Time |
+|---|---|---|---|
+| 1 | Valladolid and Mérida historic centres | Free | A day each |
+| 2 | Cenote Zací and Cenote Xkeken (Dzitnup) | 60–125 pesos ($3–6.40) | Half a day |
+| 3 | Chichén Itzá | 697 pesos ($36) | Half a day |
+| 4 | Ek Balam | 691 pesos ($35) | 2–3 hours |
+| 5 | Uxmal | 586 pesos ($30) | 2–3 hours |
+| 6 | Cenote Suytun and Ik Kil | 250 and 200 pesos ($13 and $10) | 1–2 hours each |
+
+<!-- PHOTO 1 (after table): Valladolid colonial street or San Servacio church, Yucatán, Mexico -->
+
+**1. Valladolid and Mérida on foot.** Both towns are colonial grids you can cover for nothing: plazas, cathedrals, markets and street food. In Valladolid the Casa de los Venados, a large private collection of Mexican folk art, asks for no fixed ticket and suggests a donation of about 100 pesos ($5) per person. Taxis inside the old centre are usually 50–80 pesos ($2.60–4), but you rarely need one.
+
+**2. The cheap cenotes.** Cenote Zací, in the middle of Valladolid, is 60 pesos ($3). Xkeken (Dzitnup) and Samulá are 80 pesos ($4) each or 125 pesos ($6.40) for both, and one cenote guide says cash only. These are the best-value swims in the region and they are easy to combine in one afternoon. Life vests are a small extra at some of them.
+
+**3. Chichén Itzá.** Foreign adults pay 697 pesos (about $36) at the gate on the single ticket, which merges the federal INAH fee (105 pesos, $5.40) and the Yucatán state fee (592 pesos, $30). The site is open 08:00 to 16:00 and you enter through the visitor centre, so arrive early because it closes at 4 pm. Parking is 124 pesos ($6.40) for a car. The evening light show, Noches de Kukulkán, is a separate 433 pesos ($22). Children under 13 enter free only if they are Mexican nationals or foreign residents of Mexico, so check the child rule for your family before you go.
+
+**4. Ek Balam.** At 691 pesos ($35) for foreigners it is almost as expensive as Chichén Itzá, but it is smaller and quieter than Chichén Itzá. It sits near Valladolid, so it pairs well with a cenote.
+
+**5. Uxmal.** 586 pesos ($30) for foreigners, south of Mérida, and the better choice if Mérida is your base. I could not confirm a current bus fare to the site, so check at the Mérida terminal.
+
+<!-- PHOTO 2: El Castillo at Chichén Itzá (already on site: /images/mexico-chichen-itza-el-castillo.jpg) -->
+
+**6. Suytun and Ik Kil.** Suytun is the cenote with the stone platform that many people photograph. It is 250 pesos ($13). Ik Kil, the open round cenote near Chichén Itzá, is 200 pesos ($10) entry only, and a guide that includes the buffet lists about $24. San Lorenzo Oxman is cheaper at 80 pesos ($4) for the cenote or 150 pesos ($7.70) with the private pool area.
+
+## What to skip or pay for carefully
+
+- **All-in tours from Cancún.** A Chichén Itzá day tour with cenotes starts at about $69, while the ticket alone is $36. If you are based in Valladolid or Mérida, going by bus or colectivo and paying the gate price is cheaper.
+- **Paying in dollars.** Prices at the gate are in pesos. Pay in pesos and avoid any "dollar rate" at tour desks.
+- **Midday visits.** The heat peaks between 11:00 and 15:00. Go at 08:00 or late afternoon and swim in a cenote in between.
+- **Premium buses for short trips.** ADO between Valladolid and Mérida is about 150–220 pesos ($7.70–11), takes 2 to 2.5 hours and runs several times a day. ADO GL, the wider-seat class, is 200–280 pesos ($10–14). A colectivo (shared van) is cheaper at 90–120 pesos ($4.60–6), but it leaves when full, so you may wait 20–45 minutes.
+
+## A one-day route from Valladolid for about $65
+
+Morning: a taxi or colectivo to Ek Balam for opening (691 pesos, $35) or, for a cheaper day, Cenote Suytun (250 pesos, $13) first thing before the crowds. Midday: the market or a cheap lunch in town, about $6–10, then Cenote Zací (60 pesos, $3) to cool off. Afternoon: walk the plaza and the Casa de los Venados (about $5 donation). Evening: tacos and a walk through the lit-up square. With Ek Balam that is about $55–65 plus transport, and with Suytun and Zací about $30–35. One guide puts the daily budget in Valladolid at about 900–1,200 pesos ($46–62) for a tight budget and 2,000–3,000 pesos ($103–154) at mid-range.
+
+<div class="inline-cta"><div><strong>Cheap beds in Mérida and Valladolid.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=yucatan-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Yucatán hostels</a></div>
+
+<!-- PHOTO 3: Cenote swim, Yucatán, Mexico -->
+
+## Common mistakes
+
+- **Arriving at Chichén Itzá after 3 pm.** The site closes at 16:00 and you queue at the visitor centre first.
+- **Assuming you pay two fees.** Chichén Itzá now sells one combined ticket, so you do not pay the federal and state parts separately.
+- **Carrying only a card.** Several cenotes are cash only, and small change helps for life vests and parking.
+- **Booking a Cancún tour from a hotel desk** when you are already in the Yucatán interior.
+- **Ignoring the rainy season.** June to October is hot and wet, with afternoon storms, and the Caribbean coast has hurricane risk from June to November, so check your insurance.
+
+## Planning your Yucatán trip
+
+For a full budget, see our [Mexico trip cost guide](/mexico-trip-cost.html) and, for the beach side, our [Cancún and Riviera Maya trip cost guide](/cancun-riviera-maya-trip-cost.html). You can browse more [Mexico guides](/tags/mexico.html) or all [Americas guides](/tags/americas.html).
+
+## Frequently asked questions
+
+**How much does Chichén Itzá cost in 2027?** 697 pesos (about $36) for foreign adults on the single ticket. That is 105 pesos for the federal INAH fee and 592 pesos for the Yucatán state fee. Confirm the price before you go, because Mexican site fees change.
+
+**What time does Chichén Itzá open and close?** 08:00 to 16:00, with entry through the visitor centre. Go early, because it gets busy and hot.
+
+**How much are the cenotes near Valladolid?** Zací is 60 pesos ($3), Xkeken and Samulá are 80 pesos ($4) each or 125 pesos ($6.40) for both, Suytun is 250 pesos ($13) and Ik Kil is 200 pesos ($10).
+
+**How much is the bus from Valladolid to Mérida?** About 150–220 pesos ($7.70–11) on ADO and 90–120 pesos ($4.60–6) by colectivo, taking about 2 to 2.5 hours.
+
+**Is Ek Balam or Uxmal better?** Ek Balam is smaller and quieter and sits near Valladolid. Uxmal is larger and is the better choice if you are based in Mérida.
+
+## Book it
+
+Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+
+*Header photo: Valladolid, Yucatán, Mexico · Photo credit to be added*

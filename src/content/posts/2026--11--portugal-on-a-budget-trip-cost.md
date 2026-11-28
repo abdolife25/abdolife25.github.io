@@ -51,7 +51,7 @@ The low end assumes dorm beds, booked-ahead trains and travel between November a
 
 #### Days 1–2: Porto
 
-Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is about €10 (deducted if you buy a book), the Clérigos Tower about €10 and a classic Sandeman port cellar tour about €23. A full-day Douro Valley trip is about €85 in total if you go with a tour.
+Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is €15.95 ($17.50), which is credited towards a book from the shop's own Lello Editions imprint, the Clérigos Tower about €10 and a classic Sandeman port cellar tour about €23. A full-day Douro Valley trip is about €85 in total if you go with a tour.
 
 ![The Dom Luís I iron bridge arching over the Douro River in Porto](/images/portugal-porto-dom-luis-bridge.jpg)
 *Dom Luís I Bridge, Porto, Portugal · Photo: [beachbumology](https://www.pexels.com/photo/20433856/) on [Pexels](https://www.pexels.com)*

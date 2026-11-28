@@ -82,7 +82,7 @@ Fly home from Oaxaca (usually through Mexico City) or take the bus back. A colec
 
 ## Going to Cancún and the Riviera Maya instead
 
-Cancún, Tulum and Playa del Carmen cost more than Mexico City and Oaxaca, and they add fees. Quintana Roo's Visitax is about 300 pesos ($16) for visitors to Cancún, Tulum and Playa del Carmen, and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. Entry to the ruins costs more too: Tulum is 210 pesos ($11.40) since the January 2026 increase, Uxmal 586 pesos ($31.70) and Chichén Itzá 676 pesos ($36.60) for foreign visitors. Mexico's federal visitor fee is about 983 pesos ($53) and is usually included in your airfare, so check your ticket. Plan on the mid-range column for the Riviera Maya, even with dorm beds.
+Cancún, Tulum and Playa del Carmen cost more than Mexico City and Oaxaca, and they add fees. Quintana Roo's Visitax is about 300 pesos ($16) for visitors to Cancún, Tulum and Playa del Carmen, and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. Entry to the ruins costs more too: Tulum is 210 pesos ($11.40) since the January 2026 increase, Uxmal 586 pesos ($31.70) and Chichén Itzá 697 pesos ($37.70) for foreign visitors, paid as one single ticket. Mexico's federal visitor fee is about 983 pesos ($53) and is usually included in your airfare, so check your ticket. Plan on the mid-range column for the Riviera Maya, even with dorm beds.
 
 ![Aerial view of the Cancún hotel zone and turquoise Caribbean water](/images/mexico-cancun-hotel-zone.jpg)
 *Hotel zone, Cancún, Mexico · Photo: [Liliana Dawson](https://www.pexels.com/photo/12333806/) on [Pexels](https://www.pexels.com)*
@@ -106,7 +106,7 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **How much is the bus from Mexico City to Oaxaca?** As low as about $35 on a first-class ADO bus, taking about 6 hours. Confirm the current fare on the ADO site.
 
-**How much does Chichén Itzá cost?** 676 pesos ($36.60) for foreign visitors in 2026, which is the highest of the Yucatán sites. Tulum and Teotihuacán are 210 pesos ($11.40) each.
+**How much does Chichén Itzá cost?** 697 pesos ($37.70) for foreign visitors on the single ticket (federal and state fees together), which is the highest of the Yucatán sites. Tulum and Teotihuacán are 210 pesos ($11.40) each.
 
 **What are the extra fees in Cancún?** Quintana Roo's Visitax is about 300 pesos ($16), and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. The federal visitor fee of about 983 pesos ($53) is usually included in airfares.
 
