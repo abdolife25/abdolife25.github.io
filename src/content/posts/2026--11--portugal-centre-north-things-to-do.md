@@ -2,11 +2,11 @@
 title: "Things to Do in Portugal's Centre & North: What Is Worth Your Money and What Is Not"
 seoTitle: "Things to Do in Northern Portugal: Worth Your Money"
 description: "The best things to do in Porto, Aveiro, Braga, Guimarães, Coimbra and the Douro with real 2027 prices in USD: train fares, ticket costs, the Joanina Library and a cheap one-day route."
-pubDate: "2026-11-30T12:00:00Z"
-updatedDate: "2026-11-30T12:00:00Z"
+pubDate: "2026-11-28T12:00:00Z"
+updatedDate: "2026-11-28T12:00:00Z"
 labels: ["Budget Travel", "Portugal", "Europe"]
 path: "/things-to-do-in-portugal-centre-north.html"
-heroImage: "/images/portugal-porto-ribeira-evening.jpg"
+heroImage: "/images/portugal-porto-dom-luis-bridge.jpg"
 ---
 
 **The best things to do in northern and central Portugal cost very little: Porto's riverfront is free, Aveiro and Braga are under $4 each by train from Porto, and the one big paid day is the Douro Valley or the University of Coimbra.** The traps are the short queue-and-pay stops in Porto and tours that charge $80–120 for what a $16 train ride does on its own. This guide ranks what is worth paying for, with prices in US dollars.
@@ -31,15 +31,11 @@ heroImage: "/images/portugal-porto-ribeira-evening.jpg"
 
 **1. Porto's Ribeira and the Dom Luís I bridge.** Walking the riverfront, crossing the upper deck of the bridge and wandering the old streets cost nothing, and they are the best of Porto. If you want to pay for something, Livraria Lello is €15.95 ($17.50), but the full price is credited towards a book from the shop's own Lello Editions imprint, so it only makes sense if you were going to buy one. The Clérigos Tower is about €10 ($11) and a classic Sandeman port cellar tour is about €23 ($25). A metro single is about €1.40 ($1.55) and a 24-hour transport pass about €7.50 ($8.25).
 
-<!-- PHOTO 2: Aveiro canal with colourful moliceiro boat, Portugal -->
-
 **2. Aveiro.** The canal town is the cheapest and simplest day out from Porto: a CP urban train costs about €3.55 ($3.90) and takes about an hour, with trains roughly every 30 minutes. A shared moliceiro canal ride is about €13–15 ($14–16) for 45 minutes. Costa Nova's striped houses are about 8 km away by bus or taxi.
 
 **3. Braga and Bom Jesus.** The train from Porto is about €3.50 ($3.85) and takes 55 minutes. The cathedral is about €3 ($3.30), the Bom Jesus funicular about €2 ($2.20) return, and the sanctuary grounds are free.
 
 **4. Guimarães.** A regional train from Porto is about €3.65 ($4) and takes 65–75 minutes. The castle is about €2 ($2.20) and the Paço dos Duques about €5 ($5.50). You can combine it with Braga: take the train to Braga, bus line 61 to Guimarães (about €2.50, $2.75, 30 minutes) and the train home, for under about $10 in transport.
-
-<!-- PHOTO 3: Guimarães castle or old town, Portugal -->
 
 **5. Coimbra.** The oldest university in Portugal is worth a day. The full circuit (the Paço das Escolas, the Joanina Library and the São Miguel chapel) costs about €13.50 ($15) in one guide and €19 ($21) in another, so check the university's own ticket page. The Joanina Library is entered with a timed ticket and the visitor page says non-guided tickets are valid for two days from the date you choose. It is open daily from 9:00 to 13:00 and 14:00 to 17:00, with last library entries at 12:40 and 16:40. The train from Porto is €15.25 ($16.80) on the Intercidades and €19.70 ($21.70) on the Alfa Pendular. The regional train is €10.80 ($11.90) but takes over two hours, and FlixBus starts at about €5.99 ($6.60) for a trip of about 1 hour 20 minutes. Under-25s get a 25% discount on CP trains.
 
@@ -86,4 +82,4 @@ For a full budget, see our [Portugal trip cost guide](/portugal-trip-cost.html),
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
-*Header photo: Porto, Portugal · Photo credit to be added*
+*Dom Luís I Bridge, Porto, Portugal · Header photo: [beachbumology](https://www.pexels.com/photo/20433856/) on [Pexels](https://www.pexels.com)*

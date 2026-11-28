@@ -2,11 +2,11 @@
 title: "Things to Do in the Yucatán & Its Colonial Cities: What Is Worth Your Money and What Is Not"
 seoTitle: "Things to Do in the Yucatán: What Is Worth Your Money"
 description: "The best things to do in the Yucatán with real 2027 prices in USD: Chichén Itzá's new single ticket, Uxmal, Ek Balam, cenote fees, Mérida and Valladolid buses and a one-day route."
-pubDate: "2026-11-30T12:00:00Z"
-updatedDate: "2026-11-30T12:00:00Z"
+pubDate: "2026-11-28T12:00:00Z"
+updatedDate: "2026-11-28T12:00:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/things-to-do-in-yucatan-colonial-cities.html"
-heroImage: "/images/yucatan-valladolid-street.jpg"
+heroImage: "/images/mexico-chichen-itza-el-castillo.jpg"
 ---
 
 **The best things to do in the Yucatán cost far less than the tour brochures suggest: the ruins are about $30–36 each, most cenotes are $3–13, and the colonial towns of Mérida and Valladolid are free to wander.** The big paid day is Chichén Itzá at 697 pesos (about $36) for foreign visitors on its new single ticket. The money traps are bundled tours that start at about $69 for the same site, and anything priced in dollars at the gate. This guide ranks what is worth paying for, with prices in US dollars.
@@ -26,8 +26,6 @@ heroImage: "/images/yucatan-valladolid-street.jpg"
 | 5 | Uxmal | 586 pesos ($30) | 2–3 hours |
 | 6 | Cenote Suytun and Ik Kil | 250 and 200 pesos ($13 and $10) | 1–2 hours each |
 
-<!-- PHOTO 1 (after table): Valladolid colonial street or San Servacio church, Yucatán, Mexico -->
-
 **1. Valladolid and Mérida on foot.** Both towns are colonial grids you can cover for nothing: plazas, cathedrals, markets and street food. In Valladolid the Casa de los Venados, a large private collection of Mexican folk art, asks for no fixed ticket and suggests a donation of about 100 pesos ($5) per person. Taxis inside the old centre are usually 50–80 pesos ($2.60–4), but you rarely need one.
 
 **2. The cheap cenotes.** Cenote Zací, in the middle of Valladolid, is 60 pesos ($3). Xkeken (Dzitnup) and Samulá are 80 pesos ($4) each or 125 pesos ($6.40) for both, and one cenote guide says cash only. These are the best-value swims in the region and they are easy to combine in one afternoon. Life vests are a small extra at some of them.
@@ -37,8 +35,6 @@ heroImage: "/images/yucatan-valladolid-street.jpg"
 **4. Ek Balam.** At 691 pesos ($35) for foreigners it is almost as expensive as Chichén Itzá, but it is smaller and quieter than Chichén Itzá. It sits near Valladolid, so it pairs well with a cenote.
 
 **5. Uxmal.** 586 pesos ($30) for foreigners, south of Mérida, and the better choice if Mérida is your base. I could not confirm a current bus fare to the site, so check at the Mérida terminal.
-
-<!-- PHOTO 2: El Castillo at Chichén Itzá (already on site: /images/mexico-chichen-itza-el-castillo.jpg) -->
 
 **6. Suytun and Ik Kil.** Suytun is the cenote with the stone platform that many people photograph. It is 250 pesos ($13). Ik Kil, the open round cenote near Chichén Itzá, is 200 pesos ($10) entry only, and a guide that includes the buffet lists about $24. San Lorenzo Oxman is cheaper at 80 pesos ($4) for the cenote or 150 pesos ($7.70) with the private pool area.
 
@@ -54,8 +50,6 @@ heroImage: "/images/yucatan-valladolid-street.jpg"
 Morning: a taxi or colectivo to Ek Balam for opening (691 pesos, $35) or, for a cheaper day, Cenote Suytun (250 pesos, $13) first thing before the crowds. Midday: the market or a cheap lunch in town, about $6–10, then Cenote Zací (60 pesos, $3) to cool off. Afternoon: walk the plaza and the Casa de los Venados (about $5 donation). Evening: tacos and a walk through the lit-up square. With Ek Balam that is about $55–65 plus transport, and with Suytun and Zací about $30–35. One guide puts the daily budget in Valladolid at about 900–1,200 pesos ($46–62) for a tight budget and 2,000–3,000 pesos ($103–154) at mid-range.
 
 <div class="inline-cta"><div><strong>Cheap beds in Mérida and Valladolid.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=yucatan-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Yucatán hostels</a></div>
-
-<!-- PHOTO 3: Cenote swim, Yucatán, Mexico -->
 
 ## Common mistakes
 
@@ -85,4 +79,4 @@ For a full budget, see our [Mexico trip cost guide](/mexico-trip-cost.html) and,
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
-*Header photo: Valladolid, Yucatán, Mexico · Photo credit to be added*
+*El Castillo, Chichén Itzá, Yucatán, Mexico · Header photo: [Ollie Craig](https://www.pexels.com/photo/28121859/) on [Pexels](https://www.pexels.com)*

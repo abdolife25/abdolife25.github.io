@@ -2,8 +2,8 @@
 title: "Cancún & Riviera Maya Trip Cost 2027: 7 Days From About $300 (Flights Excluded)"
 seoTitle: "Cancún Trip Cost 2027: 7 Days From $300"
 description: "What a Cancún and Riviera Maya trip really costs: 7 days from about $300 (flights excluded), with hostel prices, ADO and colectivo fares, cenote fees, Visitax and the Hotel Zone traps to avoid."
-pubDate: "2026-11-30T12:00:00Z"
-updatedDate: "2026-11-30T12:00:00Z"
+pubDate: "2026-11-28T12:00:00Z"
+updatedDate: "2026-11-28T12:00:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/cancun-riviera-maya-trip-cost.html"
 heroImage: "/images/mexico-cancun-hotel-zone.jpg"
@@ -61,8 +61,6 @@ The ADO bus from Cancún airport to Playa del Carmen is about 208–250 pesos ($
 
 Playa del Carmen is the budget base: dorm beds from about $18 and walkable streets. Tulum's ruins are 210 pesos ($11), and cenotes are the day's main cost: Ik Kil is about $10 for entry only, Dos Ojos about $23 and Gran Cenote about $26, and a rented life jacket is about $6 if it is not included. A Chichén Itzá day is 697 pesos ($36) for the ticket, and a tour from about $69.
 
-<!-- PHOTO 1: Playa del Carmen or Tulum beach, Quintana Roo, Mexico -->
-
 ![El Castillo pyramid at Chichén Itzá against a blue sky](/images/mexico-chichen-itza-el-castillo.jpg)
 *El Castillo, Chichén Itzá, Yucatán, Mexico · Photo: [Ollie Craig](https://www.pexels.com/photo/28121859/) on [Pexels](https://www.pexels.com)*
 
@@ -77,8 +75,6 @@ Take the ADO back to the airport (about $11–13) or the colectivo plus a short 
 - **Tulum's beach strip.** Beds there cost about twice as much as in Tulum town or Playa del Carmen.
 - **Theme parks.** Xcaret Plus is about 2,200–2,850 pesos ($115–145) for a full day, so it is a splurge, not a budget day.
 - **Hotel-desk tours.** Compare the ticket price with the tour price before you book.
-
-<!-- PHOTO 2: Cenote near Tulum, Quintana Roo, Mexico -->
 
 ## Cheapest time to go
 

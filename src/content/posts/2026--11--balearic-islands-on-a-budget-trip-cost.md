@@ -2,11 +2,10 @@
 title: "Balearic Islands Trip Cost 2027: 7 Days From About $330 (Flights Excluded)"
 seoTitle: "Balearic Islands Trip Cost 2027: 7 Days From $330"
 description: "What a Mallorca, Menorca and Ibiza trip really costs: 7 days from about $330 (flights excluded), with dorm prices, bus fares, menú del día, sunbeds and the cheapest months."
-pubDate: "2026-11-30T12:00:00Z"
-updatedDate: "2026-11-30T12:00:00Z"
+pubDate: "2026-11-28T12:00:00Z"
+updatedDate: "2026-11-28T12:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/balearic-islands-trip-cost.html"
-heroImage: "/images/spain-balearics-mallorca-cove.jpg"
 ---
 
 **The Balearic Islands cost roughly $50–94 a day on a tight budget and $120–223 a day at mid-range, flights not included.** Palma de Mallorca is the cheapest base, Ibiza costs more and swings hardest between seasons, and Menorca sits in between with the most free beaches. It is cheapest from May to June and in September to October, and most expensive in July and August. The budget tricks are dorm beds, the fixed-price lunch (*menú del día*), buses instead of taxis and a short list of paid sights.
@@ -62,13 +61,9 @@ The low end assumes dorm beds, a *menú del día* each day with a supermarket di
 
 Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is about €10 ($11) for general entry and about €25 ($27.50) with the terrace, Castell de Bellver about €4 ($4.40) and free on Sundays, and the Almudaina Palace about €8 ($8.80). The city beaches and the old town are free.
 
-<!-- PHOTO 1: Palma Cathedral from the waterfront, Mallorca, Spain -->
-
 #### Days 4–5: Sóller and the west coast
 
 A TIB intercity bus across four zones is about €9–10 ($10–11) in cash or about €5–6 ($6) with a contactless bank card. The combined Sóller train and tram ticket is about €35 ($38.50), which is a splurge, so do it once. Beach sunbeds and a parasol are about €15–20 ($17–22) a day on public beaches, so bring a towel and sit on the free sand.
-
-<!-- PHOTO 2: Sóller tram or a small Mallorca cove, Spain -->
 
 #### Days 6–7: a free beach and home
 
@@ -106,4 +101,3 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
-*Header photo: Mallorca, Spain · Photo credit to be added*
