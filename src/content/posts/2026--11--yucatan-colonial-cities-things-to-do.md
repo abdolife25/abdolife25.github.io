@@ -6,7 +6,7 @@ pubDate: "2026-11-28T12:00:00Z"
 updatedDate: "2026-11-28T12:00:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/things-to-do-in-yucatan-colonial-cities.html"
-heroImage: "/images/mexico-chichen-itza-el-castillo.jpg"
+heroImage: "/images/yucatan-chichen-itza-el-castillo.jpg"
 ---
 
 **The best things to do in the Yucatán cost far less than the tour brochures suggest: the ruins are about $30–36 each, most cenotes are $3–13, and the colonial towns of Mérida and Valladolid are free to wander.** The big paid day is Chichén Itzá at 697 pesos (about $36) for foreign visitors on its new single ticket. The money traps are bundled tours that start at about $69 for the same site, and anything priced in dollars at the gate. This guide ranks what is worth paying for, with prices in US dollars.
@@ -34,9 +34,18 @@ heroImage: "/images/mexico-chichen-itza-el-castillo.jpg"
 
 **4. Ek Balam.** At 691 pesos ($35) for foreigners it is almost as expensive as Chichén Itzá, but it is smaller and quieter than Chichén Itzá. It sits near Valladolid, so it pairs well with a cenote.
 
+![The Ek Balam pyramid rising above dense jungle in Yucatán](/images/yucatan-ek-balam-pyramid.jpg)
+*Ek Balam, Yucatán, Mexico · Photo: [Israel Humberto](https://www.pexels.com/photo/17148886/) on [Pexels](https://www.pexels.com)*
+
 **5. Uxmal.** 586 pesos ($30) for foreigners, south of Mérida, and the better choice if Mérida is your base. I could not confirm a current bus fare to the site, so check at the Mérida terminal.
 
+![The Pyramid of the Magician at Uxmal under a blue sky](/images/yucatan-uxmal-pyramid-of-the-magician.jpg)
+*Pyramid of the Magician, Uxmal, Yucatán, Mexico · Photo: [Mike van Schoonderwalt](https://www.pexels.com/photo/5484586/) on [Pexels](https://www.pexels.com)*
+
 **6. Suytun and Ik Kil.** Suytun is the cenote with the stone platform that many people photograph. It is 250 pesos ($13). Ik Kil, the open round cenote near Chichén Itzá, is 200 pesos ($10) entry only, and a guide that includes the buffet lists about $24. San Lorenzo Oxman is cheaper at 80 pesos ($4) for the cenote or 150 pesos ($7.70) with the private pool area.
+
+![A sunbeam falling on the stone platform in Cenote Suytun](/images/yucatan-cenote-suytun.jpg)
+*Cenote Suytun, Valladolid, Yucatán, Mexico · Photo: [Darren Lawrence](https://www.pexels.com/photo/3822133/) on [Pexels](https://www.pexels.com)*
 
 ## What to skip or pay for carefully
 
@@ -79,4 +88,4 @@ For a full budget, see our [Mexico trip cost guide](/mexico-trip-cost.html) and,
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
-*El Castillo, Chichén Itzá, Yucatán, Mexico · Header photo: [Ollie Craig](https://www.pexels.com/photo/28121859/) on [Pexels](https://www.pexels.com)*
+*El Castillo, Chichén Itzá, Yucatán, Mexico · Header photo: [TonyNojmanSK](https://www.pexels.com/photo/11885202/) on [Pexels](https://www.pexels.com)*
