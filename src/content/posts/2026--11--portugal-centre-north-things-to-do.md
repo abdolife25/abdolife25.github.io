@@ -6,7 +6,7 @@ pubDate: "2026-11-28T12:00:00Z"
 updatedDate: "2026-11-28T12:00:00Z"
 labels: ["Budget Travel", "Portugal", "Europe"]
 path: "/things-to-do-in-portugal-centre-north.html"
-heroImage: "/images/portugal-porto-dom-luis-bridge.jpg"
+heroImage: "/images/portugal-porto-ribeira-dusk.jpg"
 ---
 
 **The best things to do in northern and central Portugal cost very little: Porto's riverfront is free, Aveiro and Braga are under $4 each by train from Porto, and the one big paid day is the Douro Valley or the University of Coimbra.** The traps are the short queue-and-pay stops in Porto and tours that charge $80–120 for what a $16 train ride does on its own. This guide ranks what is worth paying for, with prices in US dollars.
@@ -33,13 +33,28 @@ heroImage: "/images/portugal-porto-dom-luis-bridge.jpg"
 
 **2. Aveiro.** The canal town is the cheapest and simplest day out from Porto: a CP urban train costs about €3.55 ($3.90) and takes about an hour, with trains roughly every 30 minutes. A shared moliceiro canal ride is about €13–15 ($14–16) for 45 minutes. Costa Nova's striped houses are about 8 km away by bus or taxi.
 
+![A canal in Aveiro at twilight with a moliceiro boat](/images/portugal-aveiro-moliceiro-canal.jpg)
+*Canal at twilight, Aveiro, Portugal · Photo: [Simão Moreira](https://www.pexels.com/photo/20144011/) on [Pexels](https://www.pexels.com)*
+
 **3. Braga and Bom Jesus.** The train from Porto is about €3.50 ($3.85) and takes 55 minutes. The cathedral is about €3 ($3.30), the Bom Jesus funicular about €2 ($2.20) return, and the sanctuary grounds are free.
+
+![The baroque staircase of Bom Jesus do Monte above Braga](/images/portugal-braga-bom-jesus.jpg)
+*Bom Jesus do Monte, Braga, Portugal · Photo: [Víctor Suárez](https://www.pexels.com/photo/32236950/) on [Pexels](https://www.pexels.com)*
 
 **4. Guimarães.** A regional train from Porto is about €3.65 ($4) and takes 65–75 minutes. The castle is about €2 ($2.20) and the Paço dos Duques about €5 ($5.50). You can combine it with Braga: take the train to Braga, bus line 61 to Guimarães (about €2.50, $2.75, 30 minutes) and the train home, for under about $10 in transport.
 
+![The stone walls and towers of Guimarães Castle](/images/portugal-guimaraes-castle.jpg)
+*Guimarães Castle, Guimarães, Portugal · Photo: [Víctor Suárez](https://www.pexels.com/photo/32236951/) on [Pexels](https://www.pexels.com)*
+
 **5. Coimbra.** The oldest university in Portugal is worth a day. The full circuit (the Paço das Escolas, the Joanina Library and the São Miguel chapel) costs about €13.50 ($15) in one guide and €19 ($21) in another, so check the university's own ticket page. The Joanina Library is entered with a timed ticket and the visitor page says non-guided tickets are valid for two days from the date you choose. It is open daily from 9:00 to 13:00 and 14:00 to 17:00, with last library entries at 12:40 and 16:40. The train from Porto is €15.25 ($16.80) on the Intercidades and €19.70 ($21.70) on the Alfa Pendular. The regional train is €10.80 ($11.90) but takes over two hours, and FlixBus starts at about €5.99 ($6.60) for a trip of about 1 hour 20 minutes. Under-25s get a 25% discount on CP trains.
 
+![The courtyard of the University of Coimbra](/images/portugal-coimbra-university-courtyard.jpg)
+*University of Coimbra courtyard, Coimbra, Portugal · Photo: [Pedro Rodrigues Barros](https://www.pexels.com/photo/38825929/) on [Pexels](https://www.pexels.com)*
+
 **6. The Douro Valley.** The most scenic option. The CP Douro line from Porto São Bento to Pinhão is about €15 ($16.50) each way and takes about 2.5 hours. If you add a boat, a shared Pinhão–Régua trip is €35–55 ($38–60), a full-day cruise from the Ribeira with lunch is €75–110 ($82–120) and a quinta tasting is €10–20 ($11–22). A self-guided train day comes to about €55–80 ($60–88).
+
+![The Douro River winding through terraced vineyards](/images/portugal-douro-valley.jpg)
+*Douro Valley, Portugal · Photo: [Joost van Os](https://www.pexels.com/photo/32050673/) on [Pexels](https://www.pexels.com)*
 
 ## What to skip or pay for carefully
 
@@ -82,4 +97,4 @@ For a full budget, see our [Portugal trip cost guide](/portugal-trip-cost.html),
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
-*Dom Luís I Bridge, Porto, Portugal · Header photo: [beachbumology](https://www.pexels.com/photo/20433856/) on [Pexels](https://www.pexels.com)*
+*Ribeira and the Douro River at dusk, Porto, Portugal · Header photo: [beachbumology](https://www.pexels.com/photo/20434161/) on [Pexels](https://www.pexels.com)*

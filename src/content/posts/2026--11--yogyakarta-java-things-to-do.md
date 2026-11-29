@@ -6,6 +6,7 @@ pubDate: "2026-11-28T12:00:00Z"
 updatedDate: "2026-11-28T12:00:00Z"
 labels: ["Budget Travel", "Indonesia", "Asia"]
 path: "/things-to-do-in-yogyakarta-java.html"
+heroImage: "/images/indonesia-borobudur-misty-sunrise.jpg"
 ---
 
 **The best things to do in Yogyakarta are cheap by any standard: a warung meal is about $1–3, a dorm bed under $10 and the Kraton palace about $1–2, so the big costs are two temple tickets of about $21–27 each.** Borobudur and Prambanan are worth paying for. The money traps are sunrise packages, bundled tours and any ticket bought from a street seller. This guide ranks what is worth paying for, with prices in US dollars.
@@ -27,13 +28,25 @@ path: "/things-to-do-in-yogyakarta-java.html"
 
 **1. Street food and warungs.** Local meals are the cheapest good thing here. A warung meal is about $1.20, gudeg (the jackfruit stew the city is known for) about $1.80–3, and a draft beer about $2.70. Walking the old streets, the markets and the area around Malioboro costs nothing.
 
+![A street vendor arranging bananas on a tree in a Yogyakarta market](/images/indonesia-yogyakarta-street-market.jpg)
+*Street market, Yogyakarta, Indonesia · Photo: [rakhmat suwandi](https://www.pexels.com/photo/40931440/) on [Pexels](https://www.pexels.com)*
+
 **2. Prambanan.** The Hindu temple complex is about 17 km northeast of the city. Foreign adults pay about IDR 400,000 ($22), and one guide lists it as $25. It is a short, easy half-day and the best value of the two big temples for most visitors. Going late in the afternoon is cooler and the light is better.
 
+![The Prambanan temple towers under a dramatic sky](/images/indonesia-prambanan.jpg)
+*Prambanan, Yogyakarta, Indonesia · Photo: [Sergey Guk](https://www.pexels.com/photo/28518047/) on [Pexels](https://www.pexels.com)*
+
 **3. Borobudur.** The Buddhist monument is about 1 to 1.5 hours' drive from Yogyakarta. Prices differ by source: grounds-only is about IDR 385,000 ($21) for foreign adults, and the structure ticket (the one that lets you climb) is about IDR 455,000–500,000 ($25–27). One guide adds an upper-terrace supplement of about $7 on top of $27, so check the exact line items on the official ticket site. The structure ticket needs a timed slot and, according to one guide, your passport. The ticket includes a guide and special footwear, so you do not wear your own shoes on the stone.
+
+![Stone stupas at Borobudur surrounded by mist](/images/indonesia-borobudur-stupas.jpg)
+*Borobudur, Central Java, Indonesia · Photo: [Vasilis Karkalas](https://www.pexels.com/photo/34495906/) on [Pexels](https://www.pexels.com)*
 
 **4. The Kraton.** The Sultan's palace in the middle of the city is one of the cheapest real sights in Indonesia, about $1.20 with a small extra of about $0.18 for a camera permit, according to one guide.
 
 **5. Taman Sari.** The old royal water garden and the surrounding lanes are worth a short walk. I could not confirm a current ticket price, so check at the gate.
+
+![The pools and walls of the Taman Sari water castle](/images/indonesia-taman-sari.jpg)
+*Taman Sari Water Castle, Yogyakarta, Indonesia · Photo: [Rafli](https://www.pexels.com/photo/4889869/) on [Pexels](https://www.pexels.com)*
 
 ## What to skip or pay for carefully
 
@@ -80,3 +93,4 @@ For more Indonesia guides see our [Indonesia pages](/tags/indonesia.html) and al
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
+*Borobudur at misty sunrise, Yogyakarta, Indonesia · Header photo: [Xiaoying Zhao](https://www.pexels.com/photo/30108014/) on [Pexels](https://www.pexels.com)*
