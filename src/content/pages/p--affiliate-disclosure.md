@@ -16,4 +16,4 @@ Voyagelo is free to read. Some links in our guides and tools are affiliate links
 
 **Questions**
 
-If anything on the site looks unclear or out of date, tell us through the [Write for Voyagelo](/p/start-blogging-now.html) page.
+If anything on the site looks unclear or out of date, write to us at [contact@voyagelo.com](mailto:contact@voyagelo.com).

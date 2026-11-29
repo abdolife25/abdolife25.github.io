@@ -11,6 +11,7 @@ const shape = z.object({
   path: z.string(),
   oldPath: z.string().optional(),
   heroImage: z.string().optional(),
+  noindex: z.boolean().optional(),
 });
 const gen = ({ entry }: { entry: string }) => entry.replace(/\.md$/, '');
 export const collections = {

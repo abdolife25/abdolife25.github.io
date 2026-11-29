@@ -3,6 +3,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      submit_all:
+        description: 'Send every page to IndexNow'
+        type: boolean
+        default: false
 permissions:
   contents: read
   pages: write
@@ -35,3 +40,22 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Wait for the new pages to be reachable, then tell IndexNow engines what changed.
+      - run: sleep 45
+      - run: node scripts/indexnow.mjs
+        env:
+          KEY: ddbc88ba481264a21470423d7d8778ef
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          ALL: ${{ inputs.submit_all && '1' || '' }}

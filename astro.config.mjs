@@ -10,7 +10,7 @@ export default defineConfig({
   // Pages are fetched in the background when a visitor points at a link, so clicks feel instant.
   prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
   integrations: [sitemap({
-    filter: (page) => !page.includes('/go/'),
+    filter: (page) => !page.includes('/go/') && !page.includes('/p/start-blogging-now'),
     // Pages are written as /x.html, so list that exact URL (matches the canonical tag).
     serialize: (item) => {
       const u = new URL(item.url);
