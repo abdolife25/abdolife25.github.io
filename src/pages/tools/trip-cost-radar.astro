@@ -174,7 +174,7 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
           return '<div class="rd-total"><span>' + S.t + ' traveler' + (S.t > 1 ? 's' : '') + ', ' + S.n + ' nights, ' + (S.style === 'tight' ? 'tight budget' : 'mid-range') + ', flights excluded</span><strong>' + money(c.lo * S.t) + '–' + money(c.hi * S.t) + '</strong><small>' + money(c.lo) + '–' + money(c.hi) + ' per person</small></div>' + fl +
             '<ul class="rd-parts">' + rows + '</ul>' +
             (d.tips.length ? '<div class="rd-tip"><strong>Cheapest time to go</strong><p>' + esc(d.tips.join(' ')) + '</p></div>' : '') +
-            '<p class="rd-more"><a href="/tools/trip-budget-calculator.html?dest=' + encodeURIComponent(d.place) + '">Add flights and extras in the budget calculator</a> · <button type="button" class="lnk" data-share>Copy a link to this trip</button></p>';
+            '<p class="rd-more"><a class="rd-go" href="/tools/trip-budget-calculator.html?dest=' + encodeURIComponent(d.place) + '">Add flights and extras in the budget calculator</a></p>';
         case 'flights':
           var fr = c.fr; var cached = fr ? '<div class="rd-tip"><strong>Cheapest recent fare from ' + esc(FARES.origins[S.o]) + ': ' + money(fr.price) + ' round trip</strong><p>Seen in searches ' + (FARES.updated ? 'as of ' + FARES.updated : 'recently') + (fr.depart ? ', for travel around ' + fr.depart : '') + '. It is a cached fare, a guide to what is cheap and not a live quote, so check the price for your dates below.</p></div>' : (S.o && FARES ? '<p class="rd-small">No recent fare found from ' + esc(FARES.origins[S.o]) + ' for this route.</p>' : '<p class="rd-small">Choose where you fly from at the top to see the cheapest recent fare.</p>');
           return cached + '<p>Search real fares for your dates, then type what you find to see the full trip total.</p>' +
@@ -220,7 +220,6 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
       if (b.dataset.style) { S.style = b.dataset.style; root.querySelectorAll('[data-style]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); }); render(); }
       else if (b.dataset.k) { S.sel = b.dataset.k; S.picked = true; var hh = document.getElementById('rd-hint'); if (hh) hh.hidden = true; S.tab = 'overview'; render(); if (window.matchMedia('(max-width: 900px)').matches) kit.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
       else if (b.dataset.tab) { S.tab = b.dataset.tab; renderKit(); }
-      else if (b.hasAttribute('data-share')) { try { navigator.clipboard.writeText(location.href).then(function () { b.textContent = 'Link copied'; }, function () { b.textContent = location.href; }); } catch (x) { b.textContent = location.href; } }
     });
     root.addEventListener('input', function (e) {
       var id = e.target.id;
