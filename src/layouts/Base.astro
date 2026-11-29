@@ -23,11 +23,11 @@ posts.filter((p) => /-trip-cost\.html$/.test(p.data.path)).forEach((p) => {
   if (d && pl) fromDay.set(pl, Math.min(fromDay.get(pl) ?? Infinity, Math.round(d.day.tight[0])));
 });
 const newest = [...posts].sort((a, b) => +b.data.pubDate - +a.data.pubDate).slice(0, 4).map((p) => { const c = cardData(p); return { href: c.href, place: c.place, title: c.title.split(':')[0] }; });
-const links = [{ href: '/?type=Itinerary', label: 'Itineraries' }];
+const links = [{ href: '/?type=Budget%20picks', label: 'Budget picks' }];
 const tools = [
-  { href: '/tools/trip-cost-radar.html', title: 'Trip cost radar', desc: 'Compare what a week costs in each destination', k: 'cost radar compare cheapest trip price', icon: 'M12 3v2m0 14v2M3 12h2m14 0h2M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z' },
-  { href: '/tools/trip-budget-calculator.html', title: 'Trip budget calculator', desc: 'Add flights and stays, get a total with a buffer', k: 'budget calculator total buffer flights', icon: 'M6 3h12v18H6zM9 7h6M9 12h1m4 0h1M9 16h1m4 0h1' },
-  { href: '/tools/packing-checklist.html', title: 'Packing checklist', desc: 'Tick items off, saved on your device', k: 'packing checklist list bag', icon: 'm5 12 4 4 10-10M5 20h14' },
+  { href: '/tools/trip-cost-radar.html', title: 'Trip Cost Radar', desc: 'Compare what a week costs in each destination', k: 'cost radar compare cheapest trip price', icon: 'M12 3v2m0 14v2M3 12h2m14 0h2M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z' },
+  { href: '/tools/trip-budget-calculator.html', title: 'Trip Budget Calculator', desc: 'Add flights and stays, get a total with a buffer', k: 'budget calculator total buffer flights', icon: 'M6 3h12v18H6zM9 7h6M9 12h1m4 0h1M9 16h1m4 0h1' },
+  { href: '/tools/packing-checklist.html', title: 'Packing Checklist', desc: 'Tick items off, saved on your device', k: 'packing checklist list bag', icon: 'm5 12 4 4 10-10M5 20h14' },
 ];
 const prices = Object.fromEntries(fromDay);
 ---
