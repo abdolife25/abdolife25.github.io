@@ -1,6 +1,6 @@
 ---
 title: "About Voyagelo"
-description: "Voyagelo publishes budget travel guides with real trip costs in US dollars, checked against current prices, so you can see what a trip costs before you book."
+description: "Voyagelo publishes budget travel guides with real trip costs in US dollars, checked against current prices, so you know what a trip costs before you book."
 pubDate: "2024-05-17T14:11:00Z"
 updatedDate: "2026-11-20T12:00:00Z"
 labels: []
