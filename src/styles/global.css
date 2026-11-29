@@ -48,13 +48,39 @@ h1,h2,h3{font-family:var(--display);line-height:1.12;letter-spacing:-.02em;margi
 .icon-btn svg{width:19px;height:19px;flex:none}
 .icon-btn kbd{font:600 .72rem var(--sans);border:1px solid var(--line);border-radius:5px;padding:1px 6px;color:var(--mute)}
 .menu-btn{display:none}
-@media (max-width:860px){
+.site-head{transition:transform .25s ease}
+.site-head.hide{transform:translateY(-100%)}
+@media (prefers-reduced-motion:reduce){.site-head{transition:none}}
+.plan{padding:9px 16px;font-size:.95rem;margin-left:6px;white-space:nowrap}
+.nav .plan-m{display:none}
+.nav summary{white-space:nowrap;display:flex;align-items:center}
+.mega-panel li a{align-items:baseline;gap:10px}
+.mega-panel li .from{font-size:.8rem;white-space:nowrap}.mega-panel li .from b{color:var(--accent);font-weight:700}
+.mega-trend{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px}
+.mega-trend ul{display:grid;grid-template-columns:repeat(4,1fr);gap:10px 18px}
+.mega-trend li a{display:block;padding:6px 8px;margin-left:-8px;font-weight:600;font-size:.93rem;line-height:1.3;border-radius:8px}
+.mega-trend li a:hover,.mega-panel li a:hover{background:var(--mist)}
+.mega-trend small{display:block;color:var(--accent);font-weight:700;font-size:.74rem;text-transform:uppercase;letter-spacing:.06em}
+.mega-all{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.mega-all small{color:var(--mute);font-size:.8rem}
+.mega.toolsmenu{position:relative}
+.tools-panel{position:absolute;top:calc(100% + 10px);right:-40px;width:340px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:8px;display:grid;gap:2px}
+.tool-item{display:flex!important;gap:12px;align-items:flex-start;padding:10px 12px!important;border-radius:10px;font-weight:450!important}
+.tool-item:hover{background:var(--mist)}
+.tool-item svg{width:22px;height:22px;flex:none;color:var(--accent);margin-top:2px}
+.tool-item b{display:block;font-weight:650}
+.tool-item small{display:block;color:var(--mute);font-size:.84rem;line-height:1.35}
+@media (max-width:1100px){.head-tools .plan-d{display:none}.nav .plan-m{display:inline-flex}}
+@media (max-width:1100px){
   .menu-btn{display:inline-flex}
   .head-tools{margin-left:auto}
   .icon-btn kbd,.icon-btn .lbl{display:none}
   .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:8px 16px 16px;max-height:calc(100dvh - 62px);overflow:auto;margin:0}
   .site-head.open .nav{display:flex}
   .nav a,.nav summary{padding:12px 8px;font-size:1.05rem}
+  .nav .plan-m{position:sticky;bottom:0;margin:12px 0 0;padding:14px 18px;font-size:1.05rem;box-shadow:0 -10px 16px -8px var(--card)}
+  .tools-panel{position:static;width:auto;border:0;box-shadow:none;padding:0 0 6px 4px}
+  .mega-trend ul{grid-template-columns:1fr 1fr}
   .mega-panel{position:static;border:0;box-shadow:none;background:none}
   .mega-panel .wrap{grid-template-columns:1fr 1fr;padding:4px 8px 12px;gap:14px}
 }
@@ -184,6 +210,10 @@ dialog.search .searchfield{border:0;border-bottom:1px solid var(--line);border-r
 .results a:hover,.results a:focus{background:var(--mist)}
 .results small{display:block;color:var(--mute)}
 .results .none{padding:18px 12px;color:var(--mute)}
+.results .grp{padding:10px 12px 4px;font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--mute)}
+.results .chips{display:flex;flex-wrap:wrap;gap:8px;padding:4px 12px 8px}
+.results .chips a{display:inline-flex;flex-direction:column;padding:8px 14px;border:1px solid var(--line);border-radius:12px;font-weight:600}
+.results .chips a:hover{border-color:var(--accent)}
 
 /* tools: calculator + checklist */
 .calc-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:start}

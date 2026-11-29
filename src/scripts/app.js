@@ -24,17 +24,29 @@ function initTheme() {
   });
 }
 
-/* header: mobile menu + destinations panel */
+/* header: mobile menu, dropdowns, hide on scroll down (phones) */
 function initHeader() {
-  const head = $('[data-head]'), btn = $('[data-menu]'), mega = $('[data-mega]');
+  const head = $('[data-head]'), btn = $('[data-menu]'), megas = $$('[data-mega]');
   if (!head) return;
   btn?.addEventListener('click', () => {
     const open = head.classList.toggle('open');
+    head.classList.remove('hide');
     btn.setAttribute('aria-expanded', String(open));
   });
-  document.addEventListener('click', (e) => {
-    if (mega?.open && !mega.contains(e.target)) mega.open = false;
-  }, { signal: pageSignal() });
+  megas.forEach((m) => m.addEventListener('toggle', () => { if (m.open) megas.forEach((o) => { if (o !== m) o.open = false; }); }));
+  document.addEventListener('click', (e) => { megas.forEach((m) => { if (m.open && !m.contains(e.target)) m.open = false; }); }, { signal: pageSignal() });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') megas.forEach((m) => { if (m.open) { m.open = false; $('summary', m)?.focus(); } }); }, { signal: pageSignal() });
+  const phone = matchMedia('(max-width:1100px)');
+  let last = scrollY;
+  addEventListener('scroll', () => {
+    const y = scrollY;
+    if (phone.matches && !head.classList.contains('open')) {
+      if (y > last + 6 && y > 140) head.classList.add('hide');
+      else if (y < last - 6 || y < 80) head.classList.remove('hide');
+    }
+    last = y;
+  }, { passive: true, signal: pageSignal() });
+  head.addEventListener('focusin', () => head.classList.remove('hide'));
 }
 
 /* search dialog */
@@ -69,23 +81,28 @@ function initSearch() {
   const input = $('[data-search-input]', d), list = $('[data-search-results]', d);
   $$('[data-open-search]').forEach((b) => b.addEventListener('click', openSearch));
   d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
+  const TOOLS = JSON.parse(d.dataset.tools || '[]'), PRICES = JSON.parse(d.dataset.prices || '{}');
+  const initial = list.innerHTML;
+  const slug = (x) => x.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const add = (label) => { const li = document.createElement('li'); li.className = 'grp'; li.textContent = label; list.append(li); };
+  const item = (href, title, sub) => {
+    const li = document.createElement('li'), a = document.createElement('a'), s = document.createElement('small');
+    a.href = href; a.textContent = title; s.textContent = sub; a.append(s); li.append(a); list.append(li);
+  };
   const render = async () => {
     const q = input.value.trim();
-    const hits = findGuides(await loadIndex(), q);
+    if (!q) { list.innerHTML = initial; return; }
+    const idx = await loadIndex(), terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+    const tools = TOOLS.filter((t) => terms.every((x) => `${t.t} ${t.k}`.toLowerCase().includes(x)));
+    const places = [...new Set(idx.map((i) => i.p).filter(Boolean))].filter((p) => terms.every((x) => p.toLowerCase().includes(x)));
+    const hits = findGuides(idx, q);
     list.textContent = '';
-    if (!q || !hits.length) {
-      const li = document.createElement('li');
-      li.className = 'none';
-      li.textContent = q ? `No guides match "${q}". Try a country name.` : 'Type to search all guides.';
-      list.append(li);
-      return;
+    if (!tools.length && !places.length && !hits.length) {
+      const li = document.createElement('li'); li.className = 'none'; li.textContent = `No match for "${q}". Try a country name.`; list.append(li); return;
     }
-    hits.forEach((h) => {
-      const li = document.createElement('li'), a = document.createElement('a'), s = document.createElement('small');
-      a.href = h.u; a.textContent = h.t;
-      s.textContent = [h.p || 'Worldwide', h.k].join(', ');
-      a.append(s); li.append(a); list.append(li);
-    });
+    if (places.length) { add('Destinations'); places.slice(0, 4).forEach((p) => item(`/tags/${slug(p)}.html`, p, PRICES[p] ? `All ${p} guides · from $${PRICES[p]}/day` : `All ${p} guides`)); }
+    if (tools.length) { add('Trip tools'); tools.forEach((t) => item(t.u, t.t, t.d)); }
+    if (hits.length) { add('Guides'); hits.forEach((h) => item(h.u, h.t, [h.p || 'Worldwide', h.k].join(', '))); }
   };
   input.addEventListener('input', render);
   input.addEventListener('keydown', (e) => {

@@ -3,7 +3,8 @@ import '@fontsource-variable/bricolage-grotesque';
 import '../styles/global.css';
 import { ClientRouter } from 'astro:transitions';
 import { getCollection } from 'astro:content';
-import { SITE, REGIONS, slugify, placeOf } from '../lib/site';
+import { SITE, REGIONS, slugify, placeOf, cardData } from '../lib/site';
+import { parseDest } from '../lib/radar';
 interface Props { title: string; seoTitle?: string; description?: string; path?: string; image?: string; type?: 'website' | 'article'; noindex?: boolean }
 const { title, seoTitle, description = SITE.tagline, path = Astro.url.pathname, image, type = 'website', noindex = false } = Astro.props;
 const branded = (t: string) => `${t} | ${SITE.name}`;
@@ -15,11 +16,20 @@ const posts = await getCollection('posts');
 const counts = new Map<string, number>();
 posts.forEach((p) => { const pl = placeOf(p.data.labels); if (pl) counts.set(pl, (counts.get(pl) ?? 0) + 1); });
 const regions = Object.entries(REGIONS).map(([name, places]) => ({ name, places: places.filter((p) => counts.has(p)) }));
-const links = [
-  { href: '/?type=Itinerary', label: 'Itineraries' },
-  { href: '/tools.html', label: 'Trip tools' },
-  { href: '/p/about.html', label: 'About' },
+// "from $X a day" per country, taken from our own trip-cost guides (tight budget, flights excluded)
+const fromDay = new Map<string, number>();
+posts.filter((p) => /-trip-cost\.html$/.test(p.data.path)).forEach((p) => {
+  const d = parseDest(p, posts); const pl = placeOf(p.data.labels);
+  if (d && pl) fromDay.set(pl, Math.min(fromDay.get(pl) ?? Infinity, Math.round(d.day.tight[0])));
+});
+const newest = [...posts].sort((a, b) => +b.data.pubDate - +a.data.pubDate).slice(0, 4).map((p) => { const c = cardData(p); return { href: c.href, place: c.place, title: c.title.split(':')[0] }; });
+const links = [{ href: '/?type=Itinerary', label: 'Itineraries' }];
+const tools = [
+  { href: '/tools/trip-cost-radar.html', title: 'Trip cost radar', desc: 'Compare what a week costs in each destination', k: 'cost radar compare cheapest trip price', icon: 'M12 3v2m0 14v2M3 12h2m14 0h2M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z' },
+  { href: '/tools/trip-budget-calculator.html', title: 'Trip budget calculator', desc: 'Add flights and stays, get a total with a buffer', k: 'budget calculator total buffer flights', icon: 'M6 3h12v18H6zM9 7h6M9 12h1m4 0h1M9 16h1m4 0h1' },
+  { href: '/tools/packing-checklist.html', title: 'Packing checklist', desc: 'Tick items off, saved on your device', k: 'packing checklist list bag', icon: 'm5 12 4 4 10-10M5 20h14' },
 ];
+const prices = Object.fromEntries(fromDay);
 ---
 <!doctype html>
 <html lang="en">
@@ -68,14 +78,30 @@ const links = [
               {regions.map((r) => (
                 <div>
                   <h3>{r.name}</h3>
-                  <ul>{r.places.map((p) => <li><a href={`/tags/${slugify(p)}.html`}>{p}<span>{counts.get(p)}</span></a></li>)}</ul>
+                  <ul>{r.places.map((p) => <li><a href={`/tags/${slugify(p)}.html`}>{p}{fromDay.has(p) ? <span class="from">from <b>${fromDay.get(p)}</b>/day</span> : <span>{counts.get(p)} {counts.get(p) === 1 ? 'guide' : 'guides'}</span>}</a></li>)}</ul>
                 </div>
               ))}
-              <div class="mega-all"><a href="/destinations.html">See all destinations</a></div>
+              <div class="mega-trend">
+                <h3>New this week</h3>
+                <ul>{newest.map((n) => <li><a href={n.href}><small>{n.place}</small>{n.title}</a></li>)}</ul>
+              </div>
+              <div class="mega-all"><a href="/destinations.html">See all destinations</a><small>“from” = tight-budget cost per day, flights excluded</small></div>
             </div>
           </div>
         </details>
         {links.map((n) => <a href={n.href} aria-current={here === n.href ? 'page' : undefined}>{n.label}</a>)}
+        <details class="mega toolsmenu" data-mega>
+          <summary>Trip tools</summary>
+          <div class="tools-panel">
+            {tools.map((t) => (
+              <a class="tool-item" href={t.href}>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={t.icon}/></svg>
+                <span><b>{t.title}</b><small>{t.desc}</small></span>
+              </a>
+            ))}
+          </div>
+        </details>
+        <a class="btn sun plan plan-m" href="/tools/trip-cost-radar.html">Plan my trip</a>
       </nav>
       <div class="head-tools">
         <button class="icon-btn" type="button" data-open-search aria-label="Search guides">
@@ -85,6 +111,7 @@ const links = [
         <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch between light and dark">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
         </button>
+        <a class="btn sun plan plan-d" href="/tools/trip-cost-radar.html">Plan my trip</a>
         <button class="icon-btn menu-btn" type="button" data-menu aria-label="Menu" aria-expanded="false">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -135,12 +162,15 @@ const links = [
     </div>
   </footer>
 
-  <dialog class="search" data-search aria-label="Search guides">
+  <dialog class="search" data-search aria-label="Search guides" data-tools={JSON.stringify(tools.map((t) => ({ t: t.title, u: t.href, k: t.k, d: t.desc })))} data-prices={JSON.stringify(prices)}>
     <label class="searchfield">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input type="search" placeholder="Search a country, city or trip type" autocomplete="off" data-search-input aria-label="Search guides">
+      <input type="search" placeholder="Search a country, city, tool or trip type" autocomplete="off" data-search-input aria-label="Search guides">
     </label>
-    <ul class="results" data-search-results><li class="none">Type to search all guides.</li></ul>
+    <ul class="results" data-search-results><li class="grp">Popular trips</li>
+      <li class="chips">{Object.keys(prices).slice(0, 8).map((pl) => <a href={`/tags/${slugify(pl)}.html`}>{pl}<small>from ${prices[pl]}/day</small></a>)}</li>
+      <li class="grp">Trip tools</li>
+      {tools.map((t) => <li><a href={t.href}>{t.title}<small>{t.desc}</small></a></li>)}</ul>
   </dialog>
   <script>import '../scripts/app.js';</script>
 </body>
