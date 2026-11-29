@@ -6,6 +6,7 @@ pubDate: "2026-11-28T12:00:00Z"
 updatedDate: "2026-11-28T12:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/balearic-islands-trip-cost.html"
+heroImage: "/images/balearics-mallorca-cove.jpg"
 ---
 
 **The Balearic Islands cost roughly $50–94 a day on a tight budget and $120–223 a day at mid-range, flights not included.** Palma de Mallorca is the cheapest base, Ibiza costs more and swings hardest between seasons, and Menorca sits in between with the most free beaches. It is cheapest from May to June and in September to October, and most expensive in July and August. The budget tricks are dorm beds, the fixed-price lunch (*menú del día*), buses instead of taxis and a short list of paid sights.
@@ -39,6 +40,9 @@ Dorm beds vary by island. A Palma dorm is about €15 ($17) in the shoulder seas
 
 Ibiza is the most extreme: a guide that tracked it puts the cheapest months at November to March but notes that clubbing largely shuts down from November to April, so off-season prices come with closed venues. Peak July and August run 100–200% above that low.
 
+![The white houses and cathedral of Dalt Vila on the hill above Ibiza Town](/images/balearics-ibiza-dalt-vila.jpg)
+*Dalt Vila, Ibiza Town, Spain · Photo: [Peter Young](https://www.pexels.com/photo/41283090/) on [Pexels](https://www.pexels.com)*
+
 ## What 7 days costs in the Balearic Islands
 
 Seven days and six nights on Mallorca: three nights in Palma, two on the west coast around Sóller and one near the airport, using buses and entering a few paid sights.
@@ -61,9 +65,18 @@ The low end assumes dorm beds, a *menú del día* each day with a supermarket di
 
 Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is about €10 ($11) for general entry and about €25 ($27.50) with the terrace, Castell de Bellver about €4 ($4.40) and free on Sundays, and the Almudaina Palace about €8 ($8.80). The city beaches and the old town are free.
 
+![La Seu Cathedral and palm trees beside the water in Palma](/images/balearics-palma-cathedral.jpg)
+*La Seu Cathedral, Palma, Mallorca, Spain · Photo: [Lucas Klein](https://www.pexels.com/photo/37707039/) on [Pexels](https://www.pexels.com)*
+
 #### Days 4–5: Sóller and the west coast
 
 A TIB intercity bus across four zones is about €9–10 ($10–11) in cash or about €5–6 ($6) with a contactless bank card. The combined Sóller train and tram ticket is about €35 ($38.50), which is a splurge, so do it once. Beach sunbeds and a parasol are about €15–20 ($17–22) a day on public beaches, so bring a towel and sit on the free sand.
+
+![Terraced hillsides and a village below the Serra de Tramuntana mountains](/images/balearics-tramuntana-mallorca.jpg)
+*Serra de Tramuntana, Mallorca, Spain · Photo: [Laura Meinhardt](https://www.pexels.com/photo/33189506/) on [Pexels](https://www.pexels.com)*
+
+![Two sunbeds under a thatched parasol on a sandy beach](/images/balearics-mallorca-beach-sunbeds.jpg)
+*Beach sunbeds, Mallorca, Spain · Photo: [Ed Alvarado](https://www.pexels.com/photo/13009923/) on [Pexels](https://www.pexels.com)*
 
 #### Days 6–7: a free beach and home
 
@@ -101,3 +114,4 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
+*Cove on the Mallorca coast, Spain · Header photo: [Mike Art](https://www.pexels.com/photo/36532618/) on [Pexels](https://www.pexels.com)*
