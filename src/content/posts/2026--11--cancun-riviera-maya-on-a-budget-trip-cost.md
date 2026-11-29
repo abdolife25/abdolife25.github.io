@@ -1,7 +1,7 @@
 ---
 title: "Cancún & Riviera Maya Trip Cost 2027: 7 Days From About $300 (Flights Excluded)"
 seoTitle: "Cancún Trip Cost 2027: 7 Days From $300"
-description: "What a Cancún and Riviera Maya trip really costs: 7 days from about $300 (flights excluded), with hostel prices, ADO and colectivo fares, cenote fees, Visitax and the Hotel Zone traps to avoid."
+description: "Cancún and Riviera Maya trip cost 2027: 7 days from about $300 (flights excluded). USD prices for hostels, ADO buses, cenotes and the Visitax fee."
 pubDate: "2026-11-28T12:00:00Z"
 updatedDate: "2026-11-28T12:00:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]

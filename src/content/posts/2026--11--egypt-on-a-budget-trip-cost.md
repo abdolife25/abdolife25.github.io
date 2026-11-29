@@ -1,7 +1,7 @@
 ---
 title: "Egypt Trip Cost 2027: 7 Days for Only $490 (Flights Excluded)"
 seoTitle: "Egypt Trip Cost 2027: 7 Days for Only $490"
-description: "What an Egypt trip really costs: 7 days from about $490 (flights excluded), with Cairo and Luxor prices, pyramid and museum tickets, sleeper train and food."
+description: "Egypt trip cost 2027: 7 days from about $490 (flights excluded). USD prices for Cairo and Luxor, pyramid and museum tickets, the sleeper train and food."
 pubDate: "2026-11-18T12:00:00Z"
 updatedDate: "2026-11-18T12:00:00Z"
 labels: ["Budget Travel", "Egypt", "Middle East"]

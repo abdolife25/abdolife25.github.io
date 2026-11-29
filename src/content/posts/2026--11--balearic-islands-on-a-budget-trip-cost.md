@@ -1,7 +1,7 @@
 ---
 title: "Balearic Islands Trip Cost 2027: 7 Days From About $330 (Flights Excluded)"
 seoTitle: "Balearic Islands Trip Cost 2027: 7 Days From $330"
-description: "What a Mallorca, Menorca and Ibiza trip really costs: 7 days from about $330 (flights excluded), with dorm prices, bus fares, menú del día, sunbeds and the cheapest months."
+description: "Balearic Islands trip cost 2027: 7 days from about $330 (flights excluded). USD prices for dorms, buses, menú del día, sunbeds and the cheapest months."
 pubDate: "2026-11-28T12:00:00Z"
 updatedDate: "2026-11-28T12:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]

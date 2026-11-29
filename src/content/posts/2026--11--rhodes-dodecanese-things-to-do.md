@@ -1,7 +1,7 @@
 ---
 title: "Things to Do in Rhodes & the Dodecanese: What Is Worth Your Money and What Is Not"
 seoTitle: "Things to Do in Rhodes: What Is Worth Your Money"
-description: "The best things to do in Rhodes with real 2027 prices in USD: free Old Town sights, Lindos and Grand Master tickets, bus fares, beach days and two budget day plans."
+description: "Things to do in Rhodes in 2027 with real USD prices: free Old Town sights, Lindos and Grand Master tickets, buses, beaches and two budget day plans."
 pubDate: "2026-11-23T12:00:00Z"
 updatedDate: "2026-11-23T12:00:00Z"
 labels: ["Budget Travel", "Greece", "Europe"]

@@ -1,7 +1,7 @@
 ---
 title: "Greece Trip Cost 2027: 7 Days From About $500 (Flights Excluded)"
 seoTitle: "Greece Trip Cost 2027: 7 Days From $500"
-description: "What a Greece trip really costs: 7 days in Athens and one Cyclades island from about $500 (flights excluded), with dorm and hotel prices, ferry fares, Acropolis tickets and the new climate fee."
+description: "Greece trip cost 2027: 7 days in Athens and one Cyclades island from about $500 (flights excluded). USD prices for beds, ferries, Acropolis, climate fee."
 pubDate: "2026-11-23T12:00:00Z"
 updatedDate: "2026-11-23T12:00:00Z"
 labels: ["Budget Travel", "Greece", "Europe"]

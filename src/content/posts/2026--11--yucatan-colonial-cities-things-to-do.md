@@ -1,7 +1,7 @@
 ---
 title: "Things to Do in the Yucatán & Its Colonial Cities: What Is Worth Your Money and What Is Not"
 seoTitle: "Things to Do in the Yucatán: What Is Worth Your Money"
-description: "The best things to do in the Yucatán with real 2027 prices in USD: Chichén Itzá's new single ticket, Uxmal, Ek Balam, cenote fees, Mérida and Valladolid buses and a one-day route."
+description: "Things to do in the Yucatán in 2027 with real USD prices: Chichén Itzá's single ticket, Uxmal, Ek Balam, cenotes, Mérida and Valladolid buses."
 pubDate: "2026-11-28T12:00:00Z"
 updatedDate: "2026-11-28T12:00:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]

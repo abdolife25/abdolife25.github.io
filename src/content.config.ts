@@ -4,7 +4,7 @@ import { glob } from 'astro/loaders';
 const shape = z.object({
   title: z.string(),
   seoTitle: z.string().optional(),
-  description: z.string(),
+  description: z.string().max(155, 'Meta description must be 155 characters or fewer (Ahrefs flags over 160)'),
   pubDate: z.coerce.date(),
   updatedDate: z.coerce.date().optional(),
   labels: z.array(z.string()).default([]),
