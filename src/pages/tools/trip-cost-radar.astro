@@ -164,7 +164,7 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
     }
     function body(d, c) {
       var per = function (k) { var r = c.parts[k]; return r ? '<strong>' + rng(r) + '</strong> per person' : ''; };
-      var guide = '<p class="rd-more"><a href="' + d.guide + '">Read the full ' + esc(d.place) + ' cost guide</a></p>';
+      var guide = '<p class="rd-more"><a class="rd-go" href="' + d.guide + '">Read the full ' + esc(d.place) + ' cost guide</a></p>';
       switch (S.tab) {
         case 'overview':
           var max = c.hi; var rows = CATS.filter(function (x) { return c.parts[x[0]]; }).map(function (x) {
@@ -197,7 +197,7 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
         case 'insure':
           return '<p>Cover for medical costs, delays and lost bags costs little next to a trip that goes wrong. Check what your card or health plan already covers, then fill the gaps.</p>' + cta(d.kit.insurance);
         case 'read':
-          return guide + (d.related.length ? '<ul class="rd-rel">' + d.related.map(function (r) { return '<li><a href="' + r.href + '">' + esc(r.title) + '</a></li>'; }).join('') + '</ul>' : '');
+          return guide + (d.related.length ? '<p class="rd-rel-h">More on ' + esc(d.place) + '</p><ul class="rd-rel">' + d.related.map(function (r) { return '<li><a href="' + r.href + '">' + esc(r.title) + '</a></li>'; }).join('') + '</ul>' : '');
       }
     }
     function renderKit() {
@@ -323,9 +323,17 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
     .rd-in{display:flex;flex-direction:column;gap:6px;font-weight:600;margin-bottom:12px}
     .rd-sum2{background:var(--mist);border-radius:10px;padding:10px 14px}
     .rd-small,.rd-foot{color:var(--mute);font-size:.85rem}
-    .rd-more{font-size:.92rem}
+    .rd-more{font-size:1rem;margin:0 0 12px}
+    .rd-more a,.rd-more .lnk,.rd-rel a{font:inherit;font-size:1rem;font-weight:650;color:var(--accent);text-decoration:none}
+    .rd-more a:hover,.rd-more .lnk:hover{text-decoration:underline}
+    .rd-more a.rd-go{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;padding:12px 16px;border:2px solid var(--accent);border-radius:12px;background:var(--bg)}
+    .rd-more a.rd-go::after,.rd-rel a::after{content:"\2192";font-weight:700;flex:none}
+    .rd-more a.rd-go:hover,.rd-rel a:hover{background:var(--accent);color:var(--accent-ink);text-decoration:none}
+    .rd-rel{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+    .rd-rel li{margin:0}
+    .rd-rel a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--bg);line-height:1.35}
+    .rd-rel-h{font-size:.82rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin:14px 0 8px}
     .lnk{font:inherit;background:none;border:0;color:var(--accent);text-decoration:underline;cursor:pointer;padding:0}
-    .rd-rel{margin:0;padding-left:18px} .rd-rel li{margin-bottom:6px}
     .rd-trip{min-height:160px}
     .rd-empty{color:var(--mute)} .rd-empty h2{color:var(--ink)}
     @media (max-width:900px){.rd-grid{grid-template-columns:1fr}.rd-kit{position:static}.rd-controls{grid-template-columns:1fr 1fr}.seg{grid-column:1/-1}.rd-controls label:last-child{grid-column:1/-1}.rd-parts li{grid-template-columns:100px 1fr auto}}
