@@ -53,6 +53,9 @@ The low end assumes dorm beds, tacos and market lunches, public buses and travel
 
 Fly into Cancún. Skip the taxi: the R1 and R2 city buses between the Hotel Zone and downtown are 12 pesos ($0.62), while a taxi is about $26. Stay downtown, eat at the market stalls and Parque de las Palapas, and spend a day on Isla Mujeres: the Xailing ferry is about $33 round trip. The public beaches in the Hotel Zone cost nothing.
 
+![Sunset over the sea and a stone house on the shore of Isla Mujeres](/images/cancun-isla-mujeres-sunset.jpg)
+*Isla Mujeres, Quintana Roo, Mexico · Photo: [Sascha Weber](https://www.pexels.com/photo/13814002/) on [Pexels](https://www.pexels.com)*
+
 #### Day 4: bus to Playa del Carmen
 
 The ADO bus from Cancún airport to Playa del Carmen is about 208–250 pesos ($11–13) and takes 1 to 1.5 hours, and a colectivo from downtown Cancún is about 50–60 pesos ($2.60–3). One guide lists the Tren Maya from the airport at 60–130 pesos ($3–7) depending on the class, taking about 35–40 minutes, so check the schedule and fare on the official site. A private transfer from Cancún to Tulum is about $130, so avoid it unless you are in a group.
@@ -60,6 +63,12 @@ The ADO bus from Cancún airport to Playa del Carmen is about 208–250 pesos ($
 #### Days 4–6: Playa del Carmen and Tulum
 
 Playa del Carmen is the budget base: dorm beds from about $18 and walkable streets. Tulum's ruins are 210 pesos ($11), and cenotes are the day's main cost: Ik Kil is about $10 for entry only, Dos Ojos about $23 and Gran Cenote about $26, and a rented life jacket is about $6 if it is not included. A Chichén Itzá day is 697 pesos ($36) for the ticket, and a tour from about $69.
+
+![A white-sand beach below the cliffs at the Tulum ruins with turquoise water](/images/cancun-tulum-beach.jpg)
+*Tulum, Quintana Roo, Mexico · Photo: [Maddy Jaya](https://www.pexels.com/photo/90947/) on [Pexels](https://www.pexels.com)*
+
+![A turquoise cenote surrounded by trees at dusk](/images/cancun-cenote-yucatan.jpg)
+*Cenote, Yucatán Peninsula, Mexico · Photo: [Nik Cvetkovic](https://www.pexels.com/photo/35029021/) on [Pexels](https://www.pexels.com)*
 
 ![El Castillo pyramid at Chichén Itzá against a blue sky](/images/mexico-chichen-itza-el-castillo.jpg)
 *El Castillo, Chichén Itzá, Yucatán, Mexico · Photo: [Ollie Craig](https://www.pexels.com/photo/28121859/) on [Pexels](https://www.pexels.com)*
