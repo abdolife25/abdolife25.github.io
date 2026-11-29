@@ -87,7 +87,7 @@ function initSearch() {
   const add = (label) => { const li = document.createElement('li'); li.className = 'grp'; li.textContent = label; list.append(li); };
   const item = (href, title, sub) => {
     const li = document.createElement('li'), a = document.createElement('a'), s = document.createElement('small');
-    a.href = href; a.textContent = title; s.textContent = sub; a.append(s); li.append(a); list.append(li);
+    a.href = href; if (/trip-cost-radar/.test(href)) a.dataset.astroReload = ''; a.textContent = title; s.textContent = sub; a.append(s); li.append(a); list.append(li);
   };
   const render = async () => {
     const q = input.value.trim();

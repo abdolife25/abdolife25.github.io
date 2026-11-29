@@ -94,14 +94,14 @@ const prices = Object.fromEntries(fromDay);
           <summary>Trip tools</summary>
           <div class="tools-panel">
             {tools.map((t) => (
-              <a class="tool-item" href={t.href}>
+              <a class="tool-item" href={t.href} data-astro-reload={t.href.includes('radar') ? true : undefined}>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={t.icon}/></svg>
                 <span><b>{t.title}</b><small>{t.desc}</small></span>
               </a>
             ))}
           </div>
         </details>
-        <a class="btn sun plan plan-m" href="/tools/trip-cost-radar.html">Plan my trip</a>
+        <a class="btn sun plan plan-m" href="/tools/trip-cost-radar.html" data-astro-reload data-astro-prefetch="false">Plan my trip</a>
       </nav>
       <div class="head-tools">
         <button class="icon-btn" type="button" data-open-search aria-label="Search guides">
@@ -111,7 +111,7 @@ const prices = Object.fromEntries(fromDay);
         <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch between light and dark">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
         </button>
-        <a class="btn sun plan plan-d" href="/tools/trip-cost-radar.html">Plan my trip</a>
+        <a class="btn sun plan plan-d" href="/tools/trip-cost-radar.html" data-astro-reload data-astro-prefetch="false">Plan my trip</a>
         <button class="icon-btn menu-btn" type="button" data-menu aria-label="Menu" aria-expanded="false">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -170,7 +170,7 @@ const prices = Object.fromEntries(fromDay);
     <ul class="results" data-search-results><li class="grp">Popular trips</li>
       <li class="chips">{Object.keys(prices).slice(0, 8).map((pl) => <a href={`/tags/${slugify(pl)}.html`}>{pl}<small>from ${prices[pl]}/day</small></a>)}</li>
       <li class="grp">Trip tools</li>
-      {tools.map((t) => <li><a href={t.href}>{t.title}<small>{t.desc}</small></a></li>)}</ul>
+      {tools.map((t) => <li><a href={t.href} data-astro-reload={t.href.includes('radar') ? true : undefined}>{t.title}<small>{t.desc}</small></a></li>)}</ul>
   </dialog>
   <script>import '../scripts/app.js';</script>
 </body>
