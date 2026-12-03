@@ -1,0 +1,16 @@
+{
+  "_note": "When to go, per trip-cost guide, taken from each guide's 'Cheapest time to go' section. best = best balance of price and weather, cheap = cheapest, peak = most expensive. Months not named in the guide stay blank. Update with the guide.",
+  "balearic-islands": { "best": [5, 6, 9, 10], "cheap": [1, 2, 11], "peak": [7, 8] },
+  "canary-islands": { "best": [5, 10], "cheap": [6, 9], "peak": [2] },
+  "cancun-riviera-maya": { "best": [5, 6, 11], "cheap": [9, 10], "peak": [12, 1, 2, 3, 4] },
+  "croatia": { "best": [4, 5, 10], "cheap": [11, 12, 1, 2, 3], "peak": [7, 8] },
+  "dubai": { "best": [4, 10], "cheap": [5, 6, 7, 8, 9], "peak": [11, 12, 1, 2, 3] },
+  "egypt": { "best": [3, 10, 11], "cheap": [6, 7, 8], "peak": [12, 1, 2] },
+  "greece": { "best": [4, 5, 9, 10], "cheap": [], "peak": [6, 7, 8] },
+  "india": { "best": [11, 12, 1, 2], "cheap": [], "peak": [] },
+  "italy": { "best": [4, 5, 9, 10], "cheap": [11, 1, 2], "peak": [6, 7, 8] },
+  "japan": { "best": [6, 9, 10], "cheap": [1, 2], "peak": [4, 11] },
+  "mexico": { "best": [], "cheap": [8, 9, 10], "peak": [2, 3, 7] },
+  "portugal": { "best": [4, 5, 9, 10], "cheap": [11, 1, 2, 3], "peak": [7, 8] },
+  "spain": { "best": [3, 4, 5, 9, 10, 11], "cheap": [12, 1, 2], "peak": [7, 8] }
+}
