@@ -1,31 +1,46 @@
 ---
 // Email sign-up that posts straight to our Brevo form (no Brevo script on the page).
 // Shows nothing until SITE.brevoForm holds the form's address.
+// radar: compact card under the Radar chart, with a cover thumbnail of the PDF for the trip on screen.
 import { SITE } from '../lib/site';
-interface Props { source: string; heading: string; text: string; cta?: string; radar?: boolean }
-const { source, heading, text, cta = 'Send it to me', radar = false } = Astro.props;
+interface Props { source: string; heading: string; text?: string; cta?: string; radar?: boolean }
+const { source, heading, text = '', cta = 'Subscribe', radar = false } = Astro.props;
 const id = 'es-' + source.replace(/[^a-z0-9]/gi, '').slice(0, 24);
 ---
 {SITE.brevoForm && (
   <form class={`es${radar ? ' es-radar' : ''}`} action={SITE.brevoForm} method="POST" data-es data-source={source}>
-    <div class="es-copy">
+    {radar ? (
+      <div class="es-cover" aria-hidden="true">
+        <img data-es-img src="" alt="" loading="lazy" />
+        <span><b data-es-place></b><small>Free PDF plan</small></span>
+      </div>
+    ) : (
+      <svg class="es-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m3.6 6.2 8.4 6.6 8.4-6.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+    )}
+    <div class="es-body">
       <h2 data-es-h>{heading}</h2>
-      <p data-es-p>{text}</p>
-    </div>
-    <div class="es-row">
-      <label class="es-sr" for={id}>Your email</label>
-      <input id={id} type="email" name="EMAIL" required autocomplete="email" placeholder="you@email.com" maxlength="120" />
-      <button class="btn primary" type="submit">{cta}</button>
+      {radar ? (
+        <ul class="es-points">
+          <li>Both budget levels, every cost line</li>
+          <li>Cheapest months to go</li>
+          <li>Booking links and a before-you-go checklist</li>
+        </ul>
+      ) : text && <p class="es-text">{text}</p>}
+      <div class="es-row">
+        <label class="es-sr" for={id}>Your email</label>
+        <input id={id} type="email" name="EMAIL" required autocomplete="email" placeholder="Your email" maxlength="120" />
+        <button class="btn primary" type="submit">{cta}</button>
+      </div>
+      <p class="es-fine">We send a confirmation link first. Unsubscribe any time. <a href="/p/privacy-policy.html">Privacy</a></p>
     </div>
     <input type="hidden" name="locale" value="en" />
     <input type="hidden" name="html_type" value="simple" />
     {SITE.brevoSourceField && <input type="hidden" name="SIGNUP_SOURCE" value={source} data-es-src />}
     <div class="es-hp" aria-hidden="true"><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" /></div>
-    <p class="es-fine">We email you a confirmation link first. Unsubscribe in one click, any time. <a href="/p/privacy-policy.html">Privacy</a>.</p>
   </form>
 )}
 <script is:inline>
-  // Remember which trip plan the reader asked for, so the confirmed page can offer that PDF first.
+  // Remember the sign-up source and the trip plan asked for, so the thank-you pages and GA4 can use them.
   if (!window.__esBound) {
     window.__esBound = true;
     document.addEventListener('submit', function (e) {
@@ -42,14 +57,29 @@ const id = 'es-' + source.replace(/[^a-z0-9]/gi, '').slice(0, 24);
   }
 </script>
 <style>
-  .es{background:var(--sun);color:var(--sun-ink);border-radius:18px;padding:24px;display:grid;gap:14px}
-  .es h2{font-size:1.45rem;margin:0}
-  .es p{margin:6px 0 0}
-  .es-row{display:flex;gap:10px;flex-wrap:wrap}
-  .es-row input{flex:1 1 220px;min-width:0;font:inherit;padding:11px 14px;border-radius:10px;border:2px solid var(--sun-ink);background:#fff;color:#10233f}
-  .es-row .btn{flex:none;border-color:var(--sun-ink);background:var(--sun-ink);color:#fff}
-  .es-fine{font-size:.85rem;margin:0}
+  .es{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow,none)}
+  .es h2{font-size:1.2rem;line-height:1.25;margin:0}
+  .es-icon{width:40px;height:40px;padding:9px;border-radius:12px;background:var(--mist);color:var(--accent);box-sizing:border-box}
+  .es-text{margin:6px 0 0;color:var(--mute);font-size:.95rem}
+  .es-row{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+  .es-row input{flex:1 1 200px;min-width:0;font:inherit;font-size:.98rem;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+  .es-row input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .es-row .btn{flex:none;padding:10px 18px}
+  .es-fine{font-size:.8rem;color:var(--mute);margin:10px 0 0}
   .es-fine a{color:inherit}
   .es-sr,.es-hp{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-  .es-radar{margin-top:22px}
+  /* Radar card: PDF cover on the left */
+  .es-radar{margin-top:14px;padding:16px;gap:16px;grid-template-columns:96px minmax(0,1fr)}
+  .es-radar h2{font-size:1.08rem}
+  .es-cover{position:relative;width:96px;aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:var(--mist);box-shadow:0 1px 0 var(--line),0 8px 18px rgba(16,35,63,.18)}
+  .es-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .es-cover span{position:absolute;inset:auto 0 0 0;padding:16px 7px 6px;background:linear-gradient(180deg,transparent,rgba(16,35,63,.85));color:#fff;line-height:1.1}
+  .es-cover b{display:block;font:800 .82rem/1.05 var(--display)}
+  .es-cover small{font-size:.62rem;opacity:.9;white-space:nowrap}
+  .es-points{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:3px;font-size:.88rem;color:var(--mute)}
+  .es-points li{padding-left:20px;position:relative}
+  .es-points li::before{content:"";position:absolute;left:2px;top:.42em;width:9px;height:5px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
+  .es-radar .es-row{margin-top:12px}
+  .es-radar .es-row input{flex-basis:160px}
+  @media (max-width:520px){.es{grid-template-columns:1fr;padding:18px}.es-icon{display:none}.es-radar{grid-template-columns:76px minmax(0,1fr)}.es-radar .es-cover{width:76px}.es-row .btn{flex:1 1 100%}}
 </style>
