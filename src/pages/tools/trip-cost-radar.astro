@@ -55,7 +55,7 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
     <div class="rd-grid">
       <div class="rd-radar"><h2>The radar</h2><p>Closer to the center means cheaper. The yellow dashed ring is your budget per person.</p>
           <div class="rd-screen"><svg id="rd-svg" viewBox="-80 0 560 400" role="group" aria-label="Radar chart of destinations by trip cost. Each dot is a destination; activate one to open its trip kit."></svg><span class="rd-hint" id="rd-hint">Tap a dot to open its trip kit</span></div>
-        <EmailSignup source="radar" radar heading="Your free Budget Boarding Pass" cta="Send me the PDF" />
+        <EmailSignup source="radar" radar heading="Get your trip plan emailed as a PDF" cta="Email me my plan" />
       </div>
       <section class="rd-kit" id="rd-kit" aria-live="polite" tabindex="-1"></section>
     </div>
@@ -216,7 +216,7 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
     // Keep the 'Email me this plan' box in step with the trip on screen.
     function mailSync() {
       var f = root.querySelector('[data-es]'), d = D.filter(function (x) { return x.key === S.sel; })[0]; if (!f || !d) return;
-      f.querySelector('[data-es-h]').textContent = 'Your free ' + d.place + ' Budget Boarding Pass';
+      f.querySelector('[data-es-h]').textContent = 'Get your ' + d.place + ' trip plan emailed as a PDF';
       f.querySelector('[data-es-place]').textContent = d.place;
       var img = f.querySelector('[data-es-img]'), th = d.image ? '/images/t/' + d.image.split('/').pop() : '';
       if (img && img.getAttribute('src') !== th) img.setAttribute('src', th);

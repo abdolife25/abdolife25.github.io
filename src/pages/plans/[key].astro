@@ -1,5 +1,5 @@
 ---
-// "Budget Boarding Pass": the free trip-plan PDF, one per destination (A4, 4 pages).
+// The free trip-plan PDF, one per destination (A4, 4 pages).
 // scripts/make-plan-pdfs.mjs turns each page into public/plans/<key>.pdf.
 import '@fontsource-variable/bricolage-grotesque';
 import QRCode from 'qrcode';
@@ -28,7 +28,7 @@ const glanceMonths = m && m.best.length ? { label: 'Best months to go', v: names
 const [ph1, ph2, ph3] = p.photos;
 const credits = [p.heroCredit && `${p.heroCredit} (cover)`, ...[ph1, ph2, ph3].filter(Boolean).map((x) => x.credit)].filter(Boolean).join('; ');
 const checklist = ['Book beds early for the months you want; the cheapest go first', 'Buy travel insurance before you pay for anything non-refundable', 'Install an eSIM at home so you land with data', 'Book the one or two sights you really want in advance, and skip the rest', 'Download offline maps and the local transport app', 'Carry a no-fee card plus a little local cash for small places', 'Check passport validity and the entry rules for your nationality', 'Save copies of your passport, bookings and insurance on your phone'];
-const guideUrl = `${site}${p.guide}?utm_source=pdf&utm_medium=boarding-pass&utm_campaign=${p.key}`;
+const guideUrl = `${site}${p.guide}?utm_source=pdf&utm_medium=trip-plan-pdf&utm_campaign=${p.key}`;
 const qr = await QRCode.toString(guideUrl, { type: 'svg', margin: 0, color: { dark: '#10233f', light: '#ffffff' } });
 const ICON: Record<string, string> = {
   'Flights': '<path d="M10.5 14 4 16.5v-2l6.5-4V5.5a1.5 1.5 0 0 1 3 0V10.5l6.5 4v2L13.5 14v4l2 1.5V21L12 20l-3.5 1v-1.5l2-1.5z"/>',
@@ -44,7 +44,7 @@ const ICON: Record<string, string> = {
 <head>
 <meta charset="utf-8" />
 <meta name="robots" content="noindex,nofollow" />
-<title>{p.place} Budget Boarding Pass, Voyagelo</title>
+<title>{p.place} trip plan, Voyagelo</title>
 <style>
   @page { size: A4; margin: 0 }
   :root { --ink:#10233f; --mute:#51627a; --teal:#0a6f6a; --teal2:#5ccdc0; --deep:#0b2a36; --sun:#ffc83d; --coral:#c8401f; --mist:#eef4f3; --line:#d6dfe3; --display:"Bricolage Grotesque Variable","Inter",sans-serif }
@@ -168,7 +168,7 @@ const ICON: Record<string, string> = {
     {p.image && <img class="cover-img" src={p.image} alt="" />}
     <div class="cover-shade"></div>
     <div class="mast"><b>Voyagelo</b><span>Free for subscribers, 2027 edition</span></div>
-    <div class="title"><p>Budget Boarding Pass</p><h1>{p.place}</h1></div>
+    <div class="title"><p>Your budget trip plan</p><h1>{p.place}</h1></div>
     <div class="pass">
       <div class="fare"><small>6 nights on the ground, per person, tight budget</small><strong>{r(p.total.tight)}</strong><p>Hostel beds or budget rooms, local food, public transport and the main sights.</p></div>
       <div class="stub">
@@ -214,7 +214,7 @@ const ICON: Record<string, string> = {
       </div>
       <p class="note">Each bar runs from the low to the high estimate. Staying longer or shorter? Each extra night adds about {r(night('tight'))} on a tight budget or {r(night('mid'))} mid-range. Two people sharing a room often pay less per person for beds.</p>
     </div>
-    <span class="pno">{p.place} Budget Boarding Pass, page 2</span>
+    <span class="pno">{p.place} trip plan, page 2</span>
   </section>
 
   <!-- Page 3: when to go -->
@@ -236,7 +236,7 @@ const ICON: Record<string, string> = {
         <div class="quote"><b>{r(p.day.tight)}</b><p>a day on the ground in {p.place} on a tight budget, flights excluded</p></div>
       </div>
     </div>
-    <span class="pno">{p.place} Budget Boarding Pass, page 3</span>
+    <span class="pno">{p.place} trip plan, page 3</span>
   </section>
 
   <!-- Page 4: book it, checklist, keep planning -->
