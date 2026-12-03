@@ -5,8 +5,9 @@ export const SITE = {
   tagline: 'Budget travel guides, trip costs and booking tips',
   description: 'Voyagelo publishes budget travel guides with real trip costs in US dollars, checked against current prices, plus booking tips for travellers who want to spend less.',
   gtm: 'GTM-N8P3FRD9', // Google tag for the Voyagelo Website GA4 property
-  // Paste your signup page URL here to show the email signup blocks.
-  emailSignupUrl: '',
+  // Brevo sign-up form address (Brevo > Contacts > Forms > Share > Embed: the form's action URL).
+  // While empty, no sign-up form shows anywhere.
+  brevoForm: '',
   // Official accounts (taken from the old Blogger theme). Remove a line to hide it.
   social: [
     { name: 'Instagram', url: 'https://www.instagram.com/voyagelo/' },

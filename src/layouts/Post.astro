@@ -2,6 +2,7 @@
 import Base from './Base.astro';
 import GuideCard from '../components/GuideCard.astro';
 import AffiliateBox from '../components/AffiliateBox.astro';
+import EmailSignup from '../components/EmailSignup.astro';
 import HotelSearch from '../components/HotelSearch.astro';
 import { getCollection } from 'astro:content';
 import { offersFor, usedInText, goHref, freeOf } from '../lib/affiliates';
@@ -133,10 +134,9 @@ const shares = [
       <div class="grid">{related.map((c) => <GuideCard card={c} />)}</div>
     </div></section>
   )}
-  {isPost && SITE.emailSignupUrl && (
-    <section class="block"><div class="wrap"><div class="signup">
-      <h2>Get one budget-travel deal email a week</h2>
-      <a class="btn primary" href={SITE.emailSignupUrl}>Join the list</a>
-    </div></div></section>
+  {isPost && (
+    <section class="block"><div class="wrap">
+      <EmailSignup source={tag} destination={place ?? ''} heading="The cheapest trips, once a month" text="Where a week costs least right now, new cost guides and one deal worth booking. Prices in USD, nothing else in between." />
+    </div></section>
   )}
 </Base>

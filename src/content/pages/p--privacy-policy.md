@@ -2,7 +2,7 @@
 title: "Privacy Policy"
 description: "Welcome to Voyagelo! At Voyagelo, we are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your…"
 pubDate: "2024-05-17T18:39:00Z"
-updatedDate: "2024-06-12T06:20:33.317Z"
+updatedDate: "2026-12-03T12:00:00.000Z"
 labels: []
 path: "/p/privacy-policy.html"
 heroImage: ""
@@ -37,6 +37,15 @@ We do not sell, trade, or transfer your personal information to outside parties 
 
 - **Service Providers:** We may share your information with trusted third parties who assist us in operating our website and conducting our business, provided they agree to keep your information confidential.
 - **Legal Compliance:** We may disclose your information when required by law or in response to legal requests.
+
+**Our Email List**
+
+When you sign up for our emails, or ask the Trip cost radar to email you a plan, we collect your email address, the page you signed up on and, from the radar, the destination and the link to the plan you were looking at. We use them only to send what you asked for: a confirmation email, your plan and our monthly cheapest-trips email.
+
+- **Who stores it:** our email service, Brevo, an EU-based company that processes the data for us under the GDPR.
+- **Double opt-in:** nothing is sent until you confirm your address with the link in our first email.
+- **Leaving:** every email has a one-click unsubscribe link. Write to [contact@voyagelo.com](mailto:contact@voyagelo.com) and we delete your details.
+- **What the emails contain:** some links are affiliate links, and Brevo records opens and clicks so we can see which emails are useful.
 
 **Protecting Your Information**
 
