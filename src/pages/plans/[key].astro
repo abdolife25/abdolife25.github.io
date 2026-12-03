@@ -67,7 +67,7 @@ const ICON: Record<string, string> = {
   .mast b { font:800 17pt/1 var(--display); letter-spacing:-.03em }
   .mast span { font-size:9pt; opacity:.92 }
   .title { position:absolute; left:14mm; right:14mm; bottom:calc(297mm - 182mm + 11mm); color:#fff }
-  .title p { margin:0 0 1.5mm; font:650 12.5pt/1 var(--display); color:var(--sun) }
+  .title p { margin:0 0 2.5mm; font:750 19pt/1.05 var(--display); letter-spacing:-.015em; color:var(--sun) }
   .title h1 { margin:0; font:800 56pt/.95 var(--display); letter-spacing:-.035em }
   .pass { position:absolute; top:190mm; left:14mm; right:14mm; height:54mm; display:grid; grid-template-columns:1fr 66mm; border-radius:5mm; overflow:hidden; box-shadow:0 0 0 .3mm var(--line), 0 3mm 8mm rgba(16,35,63,.12) }
   .fare { padding:6mm 7mm }
@@ -171,7 +171,7 @@ const ICON: Record<string, string> = {
     {p.image && <img class="cover-img" src={p.image} alt="" />}
     <div class="cover-shade"></div>
     <div class="mast"><b>Voyagelo</b><span>Free for subscribers, 2027 edition</span></div>
-    <div class="title"><p>Your budget trip plan</p><h1>{p.place}</h1></div>
+    <div class="title"><p>Your Budget Trip Plan</p><h1>{p.place}</h1></div>
     <div class="pass">
       <div class="fare"><small>6 nights on the ground, per person, tight budget</small><strong>{r(p.total.tight)}</strong><p>Hostel beds or budget rooms, local food, public transport and the main sights.</p></div>
       <div class="stub">
