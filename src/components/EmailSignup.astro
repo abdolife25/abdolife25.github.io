@@ -21,21 +21,31 @@ const id = 'es-' + source.replace(/[^a-z0-9]/gi, '').slice(0, 24);
       <h2 data-es-h>{heading}</h2>
       {radar ? (
         <ul class="es-points">
-          <li>Every cost, for both budgets</li>
-          <li>Best and cheapest months to go</li>
+          <li>Costs for your nights, group and budget</li>
+          <li>Flights from your city and the best months</li>
           <li>Booking links, tips and a checklist</li>
         </ul>
       ) : text && <p class="es-text">{text}</p>}
+      {radar && (
+        <div class="es-row es-extra">
+          <label class="es-sr" for={`${id}-n`}>First name (optional)</label>
+          <input id={`${id}-n`} type="text" {...(SITE.brevoPlanFields ? { name: 'FIRSTNAME' } : {})} data-es-name autocomplete="given-name" placeholder="First name (optional)" maxlength="30" />
+          <label class="es-sr" for={`${id}-m`}>Travel month (optional)</label>
+          <select id={`${id}-m`} data-es-month><option value="">Travel month</option><option value="1">January</option><option value="2">February</option><option value="3">March</option><option value="4">April</option><option value="5">May</option><option value="6">June</option><option value="7">July</option><option value="8">August</option><option value="9">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select>
+        </div>
+      )}
       <div class="es-row">
         <label class="es-sr" for={id}>Your email</label>
         <input id={id} type="email" name="EMAIL" required autocomplete="email" placeholder="Your email" maxlength="120" />
         <button class="btn primary" type="submit">{cta}</button>
       </div>
-      <p class="es-fine">{radar ? 'Free, 4 pages. ' : ''}We send a confirmation link first. Unsubscribe any time. <a href="/p/privacy-policy.html">Privacy</a></p>
+      <p class="es-fine">{radar ? 'Free, 4 pages. Name and month are optional. ' : ''}We send a confirmation link first. Unsubscribe any time. <a href="/p/privacy-policy.html">Privacy</a></p>
     </div>
     <input type="hidden" name="locale" value="en" />
     <input type="hidden" name="html_type" value="simple" />
     {SITE.brevoSourceField && <input type="hidden" name="SIGNUP_SOURCE" value={source} data-es-src />}
+    {radar && SITE.brevoPlanFields && <input type="hidden" name="PLAN_URL" value="" data-es-plan />}
+    {radar && SITE.brevoPlanFields && <input type="hidden" name="DESTINATION" value="" data-es-dest />}
     <div class="es-hp" aria-hidden="true"><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" /></div>
   </form>
 )}
@@ -48,9 +58,21 @@ const id = 'es-' + source.replace(/[^a-z0-9]/gi, '').slice(0, 24);
       // Where this sign-up came from: 'radar-greece', a post's slug, or 'home'.
       var src = (f.dataset.source || 'site') + (f.dataset.planKey ? '-' + f.dataset.planKey : '');
       var sf = f.querySelector('[data-es-src]'); if (sf) sf.value = src;
+      // The reader's own plan: the Radar settings on screen plus the travel month.
+      var plan = '';
+      if (f.dataset.planKey) {
+        var q = new URLSearchParams(location.search), pq = new URLSearchParams();
+        ['n', 't', 's', 'o', 'b'].forEach(function (k) { if (q.get(k)) pq.set(k, q.get(k)); });
+        var mo = f.querySelector('[data-es-month]'); if (mo && mo.value) pq.set('m', mo.value);
+        if (!pq.get('n')) pq.set('n', '6'); if (!pq.get('t')) pq.set('t', '2');
+        plan = location.origin + '/plans/' + f.dataset.planKey + '.html?' + pq;
+        var pf = f.querySelector('[data-es-plan]'); if (pf) pf.value = plan;
+        var df = f.querySelector('[data-es-dest]'); if (df) df.value = f.dataset.planPlace || '';
+      }
+      var nm = f.querySelector('[data-es-name]');
       try {
         localStorage.setItem('vy-src', src);
-        if (f.dataset.planKey) localStorage.setItem('vy-plan', JSON.stringify({ key: f.dataset.planKey, place: f.dataset.planPlace }));
+        if (f.dataset.planKey) localStorage.setItem('vy-plan', JSON.stringify({ key: f.dataset.planKey, place: f.dataset.planPlace, name: nm ? nm.value.trim().slice(0, 30) : '', url: plan }));
       } catch (x) {}
       var b = f.querySelector('button[type=submit]'); if (b) { b.disabled = true; b.textContent = 'Sending…'; }
     }, true);
@@ -81,5 +103,8 @@ const id = 'es-' + source.replace(/[^a-z0-9]/gi, '').slice(0, 24);
   .es-points li::before{content:"";position:absolute;left:2px;top:.42em;width:9px;height:5px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
   .es-radar .es-row{margin-top:12px}
   .es-radar .es-row input{flex-basis:160px}
+  .es-extra{margin-top:12px}
+  .es-extra + .es-row{margin-top:8px}
+  .es-row select{flex:1 1 150px;min-width:0;font:inherit;font-size:.95rem;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
   @media (max-width:520px){.es{grid-template-columns:1fr;padding:18px}.es-icon{display:none}.es-radar{grid-template-columns:76px minmax(0,1fr)}.es-radar .es-cover{width:76px}.es-row .btn{flex:1 1 100%}}
 </style>

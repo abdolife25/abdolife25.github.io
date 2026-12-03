@@ -9,6 +9,8 @@ export const SITE = {
   // While empty, no sign-up form shows anywhere.
   // true once the Brevo form has a SIGNUP_SOURCE field (Forms > Design > Attribute), so each contact keeps its source.
   brevoSourceField: false,
+  // true once the Brevo form also has PLAN_URL, DESTINATION and FIRSTNAME fields, so the email links to the reader's own plan.
+  brevoPlanFields: false,
   brevoForm: 'https://8c27f8f4.sibforms.com/serve/MUIFACb3jX3xn5zE2Ofeww8TloPLkQxb4tRwJ1EIO-luhfvAimfpbhL81GgyW2IzcuNUjI4bxpT00gou6h0IzzmXo_hkw6czO-hkLSA6X1sFOiuUMuFaicj7w7Fl4TKyL-RVcgpGaDcw1VaeKKQTi-q0yhpLwnzXib1vk1IH_9lXvBgPG4eRVNACQ5CtH8mU7LIguilYkpNpg5uMbw==',
   // Official accounts (taken from the old Blogger theme). Remove a line to hide it.
   social: [
