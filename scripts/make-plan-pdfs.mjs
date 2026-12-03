@@ -16,7 +16,7 @@ const server = createServer(async (req, res) => {
   const p = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname)).replace(/^(\.\.[/\\])+/, '');
   try {
     let b = await readFile(join(DIST, p)); let type = types[extname(p)] || 'application/octet-stream';
-    if (p.startsWith('/images/') && /\.(jpe?g|png|webp)$/i.test(p)) { b = await shrink(b); type = 'image/jpeg'; }
+    if (p.startsWith('/images/') && !p.startsWith('/images/brand/') && /\.(jpe?g|png|webp)$/i.test(p)) { b = await shrink(b); type = 'image/jpeg'; }
     res.writeHead(200, { 'content-type': type }); res.end(b);
   }
   catch { res.writeHead(404); res.end(); }

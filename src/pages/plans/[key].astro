@@ -1,25 +1,44 @@
 ---
-// Print layout for one trip-plan PDF (A4, 3 pages). scripts/make-plan-pdfs.mjs turns each page into public/plans/<key>.pdf.
+// The free trip-plan PDF, one per destination (A4, 4 pages).
+// scripts/make-plan-pdfs.mjs turns each page into public/plans/<key>.pdf.
 import '@fontsource-variable/bricolage-grotesque';
+import QRCode from 'qrcode';
 import { getPlans } from '../../lib/plans';
 export async function getStaticPaths() {
   return (await getPlans()).map((p) => ({ params: { key: p.key }, props: { p } }));
 }
 const { p } = Astro.props;
+const site = 'https://www.voyagelo.com';
 const $ = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
 const r = (x: [number, number]) => (x[0] === x[1] ? $(x[0]) : `${$(x[0])}–${$(x[1])}`);
-const rows = ([['Beds', 'stay'], ['Food', 'food'], ['Local transport', 'move'], ['Trains or buses between cities', 'intercity'], ['Sights and tours', 'sights']] as const).filter(([, k]) => p.cats[k]);
-const max = Math.max(...rows.map(([, k]) => p.cats[k]!.mid[1]));
+const CATS = ([['Beds', 'stay', '#10233f'], ['Food', 'food', '#0a6f6a'], ['Local transport', 'move', '#5ccdc0'], ['Trains or buses between cities', 'intercity', '#9db0bf'], ['Sights and tours', 'sights', '#ffc83d']] as const).filter(([, k]) => p.cats[k]);
+const max = Math.max(...CATS.map(([, k]) => p.cats[k]!.mid[1]));
 const pct = (v: number) => (v / max) * 100;
+const mid = (x: [number, number]) => (x[0] + x[1]) / 2;
+// Where every $100 goes (tight budget, middle of each range)
+const totMid = CATS.reduce((a, [, k]) => a + mid(p.cats[k]!.tight), 0);
+let shares = CATS.map(([label, k, color]) => ({ label, color, v: Math.round((mid(p.cats[k]!.tight) / totMid) * 100) }));
+const drift = 100 - shares.reduce((a, s) => a + s.v, 0); shares[0].v += drift;
 const night = (s: 'tight' | 'mid') => [0, 1].map((i) => (p.total[s][i] - (p.cats.intercity ? p.cats.intercity[s][i] : 0)) / 6) as [number, number];
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const m = p.months;
 const kind = (i: number) => (!m ? '' : m.best.includes(i) ? 'best' : m.cheap.includes(i) ? 'cheap' : m.peak.includes(i) ? 'peak' : '');
-const glanceMonths = m && m.best.length ? { label: 'Best months to go', v: m.best.sort((a, b) => a - b).map((i) => MON[i - 1]).join(', ') } : m && m.cheap.length ? { label: 'Cheapest months', v: m.cheap.sort((a, b) => a - b).map((i) => MON[i - 1]).join(', ') } : null;
+const names = (a: number[]) => [...a].sort((x, y) => x - y).map((i) => MON[i - 1]).join(', ');
+const glanceMonths = m && m.best.length ? { label: 'Best months to go', v: names(m.best) } : m && m.cheap.length ? { label: 'Cheapest months', v: names(m.cheap) } : null;
 const [ph1, ph2, ph3] = p.photos;
 const credits = [p.heroCredit && `${p.heroCredit} (cover)`, ...[ph1, ph2, ph3].filter(Boolean).map((x) => x.credit)].filter(Boolean).join('; ');
 const checklist = ['Book beds early for the months you want; the cheapest go first', 'Buy travel insurance before you pay for anything non-refundable', 'Install an eSIM at home so you land with data', 'Book the one or two sights you really want in advance, and skip the rest', 'Download offline maps and the local transport app', 'Carry a no-fee card plus a little local cash for small places', 'Check passport validity and the entry rules for your nationality', 'Save copies of your passport, bookings and insurance on your phone'];
-const site = 'https://www.voyagelo.com';
+const guideUrl = `${site}${p.guide}?utm_source=pdf&utm_medium=trip-plan-pdf&utm_campaign=${p.key}`;
+const qr = await QRCode.toString(guideUrl, { type: 'svg', margin: 0, color: { dark: '#10233f', light: '#ffffff' } });
+const pdata = { key: p.key, place: p.place, cats: p.cats, total: p.total, months: p.months, updated: p.updated, max };
+const ICON: Record<string, string> = {
+  'Flights': '<path d="M10.5 14 4 16.5v-2l6.5-4V5.5a1.5 1.5 0 0 1 3 0V10.5l6.5 4v2L13.5 14v4l2 1.5V21L12 20l-3.5 1v-1.5l2-1.5z"/>',
+  'Beds': '<path d="M3 18V7M3 13h18v5M21 13v-1.5A2.5 2.5 0 0 0 18.5 9H11v4"/><circle cx="7" cy="10.5" r="1.8"/>',
+  'Tickets and tours': '<path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M14 7v10" stroke-dasharray="1.6 1.6"/>',
+  'Car hire': '<path d="M5 16v2M19 16v2M3.5 16h17v-4l-2-5h-13l-2 5z"/><path d="M3.5 12h17"/><circle cx="7.5" cy="14" r=".6"/><circle cx="16.5" cy="14" r=".6"/>',
+  'Mobile data': '<path d="M7 3h7l4 4v14H7z"/><rect x="9.5" y="11" width="6" height="6" rx="1"/>',
+  'Travel insurance': '<path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/>',
+};
 ---
 <!doctype html>
 <html lang="en">
@@ -27,185 +46,275 @@ const site = 'https://www.voyagelo.com';
 <meta charset="utf-8" />
 <meta name="robots" content="noindex,nofollow" />
 <title>{p.place} trip plan, Voyagelo</title>
-<style>
+<style is:global>
   @page { size: A4; margin: 0 }
-  :root { --ink:#10233f; --mute:#51627a; --teal:#0a6f6a; --sun:#ffc83d; --coral:#c8401f; --mist:#eef4f3; --line:#d6dfe3; --display:"Bricolage Grotesque Variable","Inter",sans-serif }
+  :root { --ink:#10233f; --mute:#51627a; --teal:#0a6f6a; --teal2:#5ccdc0; --deep:#0b2a36; --sun:#ffc83d; --coral:#c8401f; --mist:#eef4f3; --line:#d6dfe3; --display:"Bricolage Grotesque Variable","Inter",sans-serif }
   * { box-sizing:border-box }
   html,body { margin:0; padding:0 }
   body { font:9.6pt/1.5 Inter,"Segoe UI",system-ui,sans-serif; color:var(--ink); -webkit-print-color-adjust:exact; print-color-adjust:exact }
   a { color:var(--teal) }
   .page { width:210mm; height:297mm; position:relative; overflow:hidden; break-after:page }
   .page:last-child { break-after:auto }
-  h2 { font:700 19pt/1.1 var(--display); letter-spacing:-.02em; margin:0 0 2mm }
-  .sub { color:var(--mute); margin:0 0 5mm }
+  .pad { padding:0 14mm }
+  h2 { font:750 21pt/1.05 var(--display); letter-spacing:-.025em; margin:0 }
+  h3 { font:700 13pt/1.2 var(--display); margin:0 0 2.5mm }
+  .sub { color:var(--mute); margin:1.5mm 0 0 }
+  .pno { position:absolute; right:14mm; bottom:8mm; font-size:7.8pt; color:var(--mute) }
 
-  /* Page 1: the cover */
+  /* Page 1: cover with the boarding pass */
   .cover-img { position:absolute; inset:0 0 auto 0; height:182mm; width:100%; object-fit:cover }
-  .cover-shade { position:absolute; inset:0 0 auto 0; height:182mm; background:linear-gradient(180deg,rgba(16,35,63,.45) 0%,rgba(16,35,63,0) 22%,rgba(16,35,63,0) 50%,rgba(16,35,63,.82) 100%) }
+  .cover-shade { position:absolute; inset:0 0 auto 0; height:182mm; background:linear-gradient(180deg,rgba(11,42,54,.5) 0%,rgba(11,42,54,0) 24%,rgba(11,42,54,0) 48%,rgba(11,42,54,.86) 100%) }
   .mast { position:absolute; top:11mm; left:14mm; right:14mm; display:flex; justify-content:space-between; align-items:baseline; color:#fff }
-  .mast b { font:800 17pt/1 var(--display); letter-spacing:-.03em }
+  .mast .logo { height:17mm; width:auto; display:block; filter:drop-shadow(0 .2mm .6mm rgba(0,0,0,.28)) }
+  .mast { align-items:center }
+  /* Faded brand mark on the inner pages, and a watermark on the dark back page */
+  .runmark { position:absolute; top:10mm; right:14mm; height:7.5mm; width:auto; opacity:.32; z-index:2 }
+  .band img.runmark { height:7.5mm; width:auto; position:absolute; right:auto; left:14mm; top:6mm; opacity:.55 }
+  .back { overflow:hidden }
+  .back > * { position:relative; z-index:1 }
+  .back .wmark { position:absolute; z-index:0; right:-18mm; bottom:-14mm; width:120mm; height:auto; opacity:.06 }
   .mast span { font-size:9pt; opacity:.92 }
   .title { position:absolute; left:14mm; right:14mm; bottom:calc(297mm - 182mm + 11mm); color:#fff }
-  .title p { margin:0 0 1mm; font-size:12pt; opacity:.95 }
-  .title h1 { margin:0; font:800 54pt/.95 var(--display); letter-spacing:-.035em }
-  .pass { position:absolute; top:191mm; left:14mm; right:14mm; height:52mm; display:grid; grid-template-columns:1fr 64mm; border-radius:5mm; overflow:hidden; box-shadow:0 0 0 .3mm var(--line) }
-  .pass > div { padding:6mm 7mm; position:relative }
+  .title p { margin:0 0 2.5mm; font:750 19pt/1.05 var(--display); letter-spacing:-.015em; color:var(--sun) }
+  .title h1 { margin:0; font:800 56pt/.95 var(--display); letter-spacing:-.035em }
+  .pass { position:absolute; top:190mm; left:14mm; right:14mm; height:54mm; display:grid; grid-template-columns:1fr 66mm; border-radius:5mm; overflow:hidden; box-shadow:0 0 0 .3mm var(--line), 0 3mm 8mm rgba(16,35,63,.12) }
+  .fare { padding:6mm 7mm }
   .fare small { color:var(--mute); font-size:9pt }
-  .fare strong { display:block; font:800 34pt/1.05 var(--display); letter-spacing:-.03em; margin:1.5mm 0 1.5mm }
-  .fare p, .stub p { margin:0; font-size:9pt; color:var(--mute) }
-  .stub { background:var(--sun); border-left:.6mm dashed rgba(16,35,63,.45) }
-  .stub small { font-size:9pt }
-  .stub strong { display:block; font:750 19pt/1.1 var(--display); letter-spacing:-.02em; margin:2.5mm 0 2mm }
-  .stub p { color:var(--ink) }
-  .notch { position:absolute; left:calc(100% - 64mm - 3mm); width:6mm; height:6mm; border-radius:50%; background:#fff; box-shadow:inset 0 0 0 .3mm var(--line) }
+  .fare strong { display:block; font:800 35pt/1.05 var(--display); letter-spacing:-.03em; margin:1.5mm 0 1.5mm }
+  .fare p { margin:0; font-size:9pt; color:var(--mute); max-width:92mm }
+  .stub { background:var(--sun); border-left:.6mm dashed rgba(16,35,63,.45); padding:5mm 6mm; display:grid; grid-template-columns:1fr 17mm; gap:3mm; align-content:start }
+  .stub small { font-size:8.6pt; grid-column:1/-1 }
+  .stub strong { font:750 17pt/1.1 var(--display); letter-spacing:-.02em; grid-column:1/-1; margin:-1mm 0 1mm }
+  .stub p { margin:0; font-size:8.4pt; line-height:1.4 }
+  .stub .qr { width:17mm; height:17mm; background:#fff; padding:1.2mm; border-radius:1.5mm; align-self:end }
+  .stub .qr svg { width:100%; height:100% }
+  .notch { position:absolute; left:calc(100% - 66mm - 3mm); width:6mm; height:6mm; border-radius:50%; background:#fff; box-shadow:inset 0 0 0 .3mm var(--line) }
   .notch.t { top:-3mm } .notch.b { bottom:-3mm }
-  .fine { position:absolute; top:245mm; left:14mm; right:14mm; color:var(--mute); font-size:8.5pt; margin:0 }
-  .glance { position:absolute; top:256mm; left:14mm; right:14mm; display:grid; grid-template-columns:repeat(3,1fr); gap:6mm }
+  .fine { position:absolute; top:247mm; left:14mm; right:14mm; color:var(--mute); font-size:8.5pt; margin:0 }
+  .glance { position:absolute; top:257mm; left:14mm; right:14mm; display:grid; grid-template-columns:repeat(3,1fr); gap:6mm }
   .glance div { border-top:.8mm solid var(--teal); padding-top:2.5mm }
   .glance small { color:var(--mute); font-size:8.5pt; display:block }
   .glance b { font:700 12.5pt/1.25 var(--display); letter-spacing:-.01em }
 
-  /* Pages 2 and 3 */
-  .inner { padding:15mm 14mm 0 }
-  .legend { display:flex; gap:6mm; font-size:8.5pt; color:var(--mute); margin:0 0 3mm }
-  .legend i { display:inline-block; width:3.2mm; height:3.2mm; border-radius:1mm; margin-right:1.5mm; vertical-align:-.4mm }
-  .costs { display:grid; grid-template-columns:44mm 1fr 1fr; column-gap:6mm; row-gap:0 }
-  .costs > div { padding:2.4mm 0; border-bottom:.25mm solid var(--line); display:flex; flex-direction:column; justify-content:center }
+  /* Page 2: money */
+  .band { position:relative; height:100mm; overflow:hidden }
+  .band img { width:100%; height:100%; object-fit:cover; display:block }
+  .band::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(11,42,54,.05) 30%,rgba(11,42,54,.82)) }
+  .band div { position:absolute; left:14mm; right:14mm; bottom:7mm; color:#fff; z-index:1 }
+  .band h2 { color:#fff; font-size:25pt }
+  .band p { margin:1.5mm 0 0; opacity:.92 }
+  .band small { position:absolute; right:14mm; top:6mm; z-index:1; color:#fff; font-size:7.6pt; opacity:.85 }
+  .hundred { margin:10mm 0 0 }
+  .hundred h3 { margin-bottom:3mm }
+  .stack { display:flex; height:11mm; border-radius:2.5mm; overflow:hidden }
+  .stack span { display:block; height:100% }
+  .stack span + span { box-shadow:inset .5mm 0 0 #fff }
+  .keys { display:flex; flex-wrap:wrap; gap:2mm 6mm; margin-top:3mm; font-size:8.8pt }
+  .keys span { display:flex; align-items:center; gap:1.8mm }
+  .keys i { width:3.4mm; height:3.4mm; border-radius:1mm; display:inline-block }
+  .keys b { font:750 10.5pt var(--display) }
+  .costs { display:grid; grid-template-columns:46mm 1fr 1fr; column-gap:6mm; margin-top:10mm }
+  .costs > div { padding:2.2mm 0; border-bottom:.25mm solid var(--line); display:flex; flex-direction:column; justify-content:center }
   .costs .h { color:var(--mute); font-size:8.5pt; border-bottom-color:var(--ink) }
-  .track { position:relative; height:3.4mm; background:var(--mist); border-radius:2mm; margin-bottom:1.2mm }
-  .bar { position:absolute; top:0; bottom:0; border-radius:2mm }
-  .t .bar { background:var(--teal) } .m .bar { background:var(--ink) }
-  .val { font-variant-numeric:tabular-nums; font-size:9.4pt }
+  .axis { display:flex; justify-content:space-between; font-size:7.6pt; color:var(--mute); margin-bottom:.6mm }
+  .track { position:relative; height:4.2mm; background:var(--mist); border-radius:2.2mm; overflow:hidden; margin-bottom:1mm }
+  .track .hi, .track .lo { position:absolute; left:0; top:0; bottom:0; border-radius:2.2mm }
+  .t .hi { background:#9fd3cd } .t .lo { background:var(--teal) }
+  .m .hi { background:#aab6c6 } .m .lo { background:var(--ink) }
+  .val { font-variant-numeric:tabular-nums; font-size:8.8pt; display:flex; justify-content:space-between }
+  .val b { font-weight:650 }
   .costs .tot { font-weight:700; border-bottom:none; padding-top:3mm }
-  .tot .val { font:750 13pt/1.1 var(--display) }
+  .tot .sum { font:750 13.5pt/1.1 var(--display) }
   .note { color:var(--mute); font-size:8.6pt; margin:3mm 0 0 }
-  .pair { display:grid; grid-template-columns:1fr 1fr; gap:5mm; margin:7mm 0 0 }
-  figure { margin:0 }
-  figure img { width:100%; height:60mm; object-fit:cover; border-radius:3mm; display:block }
-  figcaption { font-size:8.2pt; color:var(--mute); margin-top:1.5mm; line-height:1.35 }
-  .when { margin-top:6.5mm }
-  .before { margin-top:5mm }
-  .before h3, .two h3 { font:700 13pt/1.2 var(--display); margin:0 0 2.5mm }
-  .deal.span { grid-column:span 2 }
-  .before ul.check { columns:2; column-gap:8mm }
-  .before ul.check li { break-inside:avoid }
-  .cal { display:grid; grid-template-columns:repeat(12,1fr); gap:1.4mm; margin:3mm 0 2.5mm }
-  .cal div { height:13mm; border-radius:2mm; background:var(--mist); display:flex; align-items:center; justify-content:center; font:650 9pt var(--display) }
+
+  /* Page 3: when to go and photos */
+  .top { padding-top:15mm }
+  .legend { display:flex; gap:6mm; font-size:8.5pt; color:var(--mute); margin:3mm 0 0 }
+  .legend i { display:inline-block; width:3.2mm; height:3.2mm; border-radius:1mm; margin-right:1.5mm; vertical-align:-.4mm }
+  .cal { display:grid; grid-template-columns:repeat(12,1fr); gap:1.5mm; margin:4mm 0 4mm }
+  .cal div { height:17mm; border-radius:2.5mm; background:var(--mist); display:flex; flex-direction:column; align-items:center; justify-content:center; font:700 10pt var(--display) }
+  .cal div small { font:500 6.8pt Inter,sans-serif; margin-top:.8mm; opacity:.9 }
   .cal .best { background:var(--teal); color:#fff } .cal .cheap { background:var(--sun) } .cal .peak { background:var(--coral); color:#fff }
-  .when p { margin:0 }
-  .deals { display:grid; grid-template-columns:repeat(3,1fr); gap:3.5mm }
-  .deal { background:var(--mist); border-radius:3mm; padding:3mm 4.5mm; border-left:1.6mm solid var(--teal) }
-  .deal small { color:var(--teal); font-weight:650; font-size:8.5pt }
-  .deal b { display:block; font:700 13pt/1.2 var(--display); margin:.5mm 0 1mm }
-  .deal p { margin:0 0 1.5mm; font-size:8.8pt; color:var(--mute) }
-  .wide img { height:46mm }
-  .wide { margin:5mm 0 0 }
-  .two { margin-top:4mm }
-  .links { display:grid; grid-template-columns:1fr 1fr; column-gap:8mm }
-  .two h3 { font:700 13pt/1.2 var(--display); margin:0 0 2.5mm }
+  .tips { font-size:10pt; line-height:1.55; margin:0; max-width:170mm }
+  .collage { display:grid; grid-template-columns:1.55fr 1fr; grid-template-rows:84mm 70mm; gap:4mm; margin-top:9mm }
+  .collage figure { margin:0; position:relative; border-radius:3.5mm; overflow:hidden }
+  .collage figure:first-child { grid-row:1 / 3 }
+  .collage img { width:100%; height:100%; object-fit:cover; display:block }
+  .collage figcaption { position:absolute; left:0; right:0; bottom:0; padding:7mm 4mm 3mm; color:#fff; font-size:8.2pt; background:linear-gradient(180deg,transparent,rgba(11,42,54,.75)) }
+  .quote { background:var(--mist); border-radius:3.5mm; padding:6mm; display:flex; flex-direction:column; justify-content:center }
+  .quote b { font:800 26pt/1 var(--display); letter-spacing:-.02em; color:var(--teal) }
+  .quote p { margin:2mm 0 0; font-size:9pt; color:var(--mute) }
+
+  /* Page 4: book it, then the dark back panel */
+  .tags { display:grid; grid-template-columns:repeat(3,1fr); gap:3.5mm; margin-top:6mm }
+  .tag { position:relative; background:#fff; border:.3mm solid var(--line); border-radius:3mm; padding:4mm 4mm 3.5mm; box-shadow:0 1.5mm 4mm rgba(16,35,63,.06) }
+  .tag::after { content:""; position:absolute; top:3mm; right:3mm; width:2.6mm; height:2.6mm; border-radius:50%; box-shadow:inset 0 0 0 .35mm var(--line) }
+  .tag .ic { width:9mm; height:9mm; border-radius:2.2mm; background:var(--mist); display:flex; align-items:center; justify-content:center; margin-bottom:2.5mm }
+  .tag .ic svg { width:5.6mm; height:5.6mm; fill:none; stroke:var(--teal); stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round }
+  .tag small { color:var(--teal); font-weight:650; font-size:8.3pt }
+  .tag b { display:block; font:700 12.5pt/1.2 var(--display); margin:.3mm 0 1mm }
+  .tag p { margin:0 0 1.6mm; font-size:8.5pt; color:var(--mute); line-height:1.4 }
+  .tag.span { grid-column:span 2 }
+  .aff { color:var(--mute); font-size:8.3pt; margin:3mm 0 0 }
+  .back { position:absolute; left:0; right:0; bottom:0; height:133mm; background:var(--deep); color:#e6f2f0; padding:11mm 14mm 0 }
+  .back h3 { color:#fff }
+  .back .cols { display:grid; grid-template-columns:1.25fr 1fr; gap:10mm }
   ul.check { list-style:none; padding:0; margin:0 }
-  ul.check li { padding-left:6mm; position:relative; margin-bottom:1.6mm; font-size:9pt; line-height:1.4 }
-  ul.check li:before { content:""; position:absolute; left:0; top:.6mm; width:3.2mm; height:3.2mm; border:.35mm solid var(--ink); border-radius:.8mm }
-  .two p { margin:0 0 2.5mm; font-size:9pt }
-  .foot { position:absolute; left:14mm; right:14mm; bottom:10mm; border-top:.25mm solid var(--line); padding-top:2.5mm; font-size:7.6pt; color:var(--mute); line-height:1.45 }
-  .foot p { margin:0 }
-  .pno { position:absolute; right:14mm; top:8mm; font-size:8pt; color:var(--mute) }
+  ul.check li { padding-left:6.5mm; position:relative; margin-bottom:1.8mm; font-size:9pt; line-height:1.4 }
+  ul.check li:before { content:""; position:absolute; left:0; top:.5mm; width:3.4mm; height:3.4mm; border:.35mm solid var(--teal2); border-radius:.8mm }
+  .back a { color:var(--teal2) }
+  .back p { margin:0 0 2.4mm; font-size:9pt }
+  .scan { display:flex; gap:4mm; align-items:center; margin-top:4mm; background:rgba(255,255,255,.06); border-radius:3mm; padding:3.5mm }
+  .scan .qr { width:20mm; height:20mm; background:#fff; padding:1.4mm; border-radius:1.8mm; flex:none }
+  .scan .qr svg { width:100%; height:100% }
+  .scan span { font-size:8.6pt; line-height:1.4 }
+  .scan b { display:block; color:#fff; font:700 10.5pt var(--display) }
+  .credits { position:absolute; left:14mm; right:14mm; bottom:8mm; font-size:7.3pt; color:#9db0bf; line-height:1.45; border-top:.25mm solid rgba(157,176,191,.3); padding-top:2.5mm }
+  .credits p { margin:0 }
+  .cal .mine { box-shadow:0 0 0 .7mm var(--ink); position:relative }
+  .cal .mine::after { content:"your month"; position:absolute; bottom:-4.2mm; left:50%; transform:translateX(-50%); font:600 6.6pt Inter,sans-serif; color:var(--ink); white-space:nowrap }
+  .advice { margin:5mm 0 3mm; padding:3mm 4mm; border-left:1.2mm solid var(--teal); background:var(--mist); border-radius:0 2.5mm 2.5mm 0; font-size:10pt; line-height:1.5 }
+  .costs .h.pick { color:var(--ink); font-weight:700 }
+  .costs .h .pk { font-style:normal; font-weight:600; color:var(--teal); margin-left:1.5mm }
+  .groupsum { margin:3mm 0 0; font-size:10pt }
+  .groupsum b { font:750 12pt var(--display) }
+  .bar-ui { display:none }
+  @media screen {
+    html { background:#cfd8dc }
+    body { padding:72px 0 40px }
+    .sheet { width:210mm; margin:0 auto; display:grid; gap:18px }
+    .page { box-shadow:0 8px 28px rgba(16,35,63,.18); background:#fff }
+    .bar-ui { display:flex; position:fixed; inset:0 0 auto 0; z-index:10; gap:10px; align-items:center; justify-content:center; flex-wrap:wrap; padding:12px 16px; background:#0b2a36; color:#fff; font:600 14px/1.3 Inter,system-ui,sans-serif }
+    .bar-ui span { margin-right:6px }
+    .bar-ui button, .bar-ui a { font:700 14px Inter,system-ui,sans-serif; border-radius:10px; padding:9px 16px; border:0; cursor:pointer; text-decoration:none }
+    .bar-ui button { background:#ffc83d; color:#10233f }
+    .bar-ui a { background:rgba(255,255,255,.12); color:#fff }
+  }
+  @media print { .bar-ui { display:none !important } }
 </style>
 </head>
 <body>
-  <!-- Page 1 -->
+  <div class="bar-ui" role="toolbar" aria-label="Trip plan"><span id="pl-ui-t">Your {p.place} trip plan</span><button type="button" onclick="window.print()">Download PDF</button><a id="pl-ui-back" href={`/tools/trip-cost-radar.html?d=${p.key}`}>Change my settings</a></div>
+  <div class="sheet">
+  <!-- Page 1: cover -->
   <section class="page">
     {p.image && <img class="cover-img" src={p.image} alt="" />}
     <div class="cover-shade"></div>
-    <div class="mast"><b>Voyagelo</b><span>Free trip plan, 2027</span></div>
-    <div class="title"><p>Your budget trip plan for</p><h1>{p.place}</h1></div>
+    <div class="mast"><img class="logo" src="/images/brand/logo-lockup-white.png" alt="Voyagelo" /><span>Free for subscribers, 2027 edition</span></div>
+    <div class="title"><p id="pl-title">Your Budget Trip Plan</p><h1>{p.place}</h1></div>
     <div class="pass">
-      <div class="fare"><small>6 nights on the ground, per person, tight budget</small><strong>{r(p.total.tight)}</strong><p>Hostel beds or budget rooms, local food, public transport and the main sights.</p></div>
-      <div class="stub"><small>Mid-range</small><strong>{r(p.total.mid)}</strong><p>Private rooms, some sit-down meals and a tour or two.</p></div>
+      <div class="fare"><small id="pl-fl">6 nights on the ground, per person, tight budget</small><strong id="pl-fv">{r(p.total.tight)}</strong><p id="pl-fp">Hostel beds or budget rooms, local food, public transport and the main sights.</p></div>
+      <div class="stub">
+        <small id="pl-sl">Mid-range</small>
+        <strong id="pl-sv">{r(p.total.mid)}</strong>
+        <p id="pl-sp">Private rooms, some sit-down meals and a tour or two. Scan for the full guide.</p>
+        <div class="qr" set:html={qr} />
+      </div>
       <i class="notch t"></i><i class="notch b"></i>
     </div>
-    <p class="fine">Flights not included. Prices in US dollars, from our {p.place} cost guide, checked {p.updated}.</p>
+    <p class="fine" id="pl-fine">Flights not included. Prices in US dollars, from our {p.place} cost guide, checked {p.updated}.</p>
     <div class="glance">
-      <div><small>Per day on the ground</small><b>{r(p.day.tight)} tight, {r(p.day.mid)} mid-range</b></div>
-      <div><small>Biggest cost</small><b>{p.biggest}</b></div>
-      {glanceMonths ? <div><small>{glanceMonths.label}</small><b>{glanceMonths.v}</b></div> : <div><small>Plan ahead</small><b>See when to go, page 2</b></div>}
+      <div id="pl-g1"><small>Per day on the ground</small><b>{r(p.day.tight)} tight, {r(p.day.mid)} mid-range</b></div>
+      <div id="pl-g2"><small>Biggest cost</small><b>{p.biggest}</b></div>
+      {glanceMonths ? <div id="pl-g3"><small>{glanceMonths.label}</small><b>{glanceMonths.v}</b></div> : <div id="pl-g3"><small>Plan ahead</small><b>See when to go, page 3</b></div>}
     </div>
   </section>
 
-  <!-- Page 2 -->
+  <!-- Page 2: where the money goes -->
   <section class="page">
-    <span class="pno">{p.place} trip plan, page 2</span>
-    <div class="inner">
-      <h2>Where your money goes</h2>
-      <p class="sub">6 nights, per person. Each bar runs from the low to the high estimate in our guide.</p>
-      <div class="legend"><span><i style="background:var(--teal)"></i>Tight budget</span><span><i style="background:var(--ink)"></i>Mid-range</span></div>
-      <div class="costs">
-        <div class="h">Cost</div><div class="h">Tight budget</div><div class="h">Mid-range</div>
-        {rows.map(([label, k]) => {
+    <div class="band">
+      <img class="runmark on-photo" src="/images/brand/logo-mark-white.png" alt="" />
+      {ph1 && <img src={ph1.src} alt={ph1.alt} />}
+      {ph1 && <small>{ph1.caption}</small>}
+      <div><h2>Where your money goes</h2><p id="pl-bp">6 nights, per person, from our {p.place} cost guide.</p></div>
+    </div>
+    <div class="pad">
+      <div class="hundred">
+        <h3 id="pl-hh">Out of every $100 on a tight budget</h3>
+        <div class="stack" id="pl-stack">{shares.map((s) => <span style={`width:${s.v}%;background:${s.color}`}></span>)}</div>
+        <div class="keys" id="pl-keys">{shares.map((s) => <span><i style={`background:${s.color}`}></i><b>${s.v}</b> {s.label.toLowerCase()}</span>)}</div>
+      </div>
+      <div class="costs" id="pl-costs">
+        <div class="h">Cost</div>
+        <div class="h t">Tight budget<div class="axis"><span>$0</span><span>{$(max)}</span></div></div>
+        <div class="h m">Mid-range<div class="axis"><span>$0</span><span>{$(max)}</span></div></div>
+        {CATS.map(([label, k]) => {
           const c = p.cats[k]!;
           return (<>
             <div>{label}</div>
-            <div class="t"><div class="track"><span class="bar" style={`left:${pct(c.tight[0])}%;width:${Math.max(2, pct(c.tight[1]) - pct(c.tight[0]))}%`}></span></div><span class="val">{r(c.tight)}</span></div>
-            <div class="m"><div class="track"><span class="bar" style={`left:${pct(c.mid[0])}%;width:${Math.max(2, pct(c.mid[1]) - pct(c.mid[0]))}%`}></span></div><span class="val">{r(c.mid)}</span></div>
+            <div class="t"><div class="track"><span class="hi" style={`width:${pct(c.tight[1])}%`}></span><span class="lo" style={`width:${pct(c.tight[0])}%`}></span></div><span class="val"><span>min <b>{$(c.tight[0])}</b></span><span>max <b>{$(c.tight[1])}</b></span></span></div>
+            <div class="m"><div class="track"><span class="hi" style={`width:${pct(c.mid[1])}%`}></span><span class="lo" style={`width:${pct(c.mid[0])}%`}></span></div><span class="val"><span>min <b>{$(c.mid[0])}</b></span><span>max <b>{$(c.mid[1])}</b></span></span></div>
           </>);
         })}
-        <div class="tot">Total</div><div class="tot"><span class="val">{r(p.total.tight)}</span></div><div class="tot"><span class="val">{r(p.total.mid)}</span></div>
+        <div class="tot">Total</div><div class="tot"><span class="sum">{r(p.total.tight)}</span></div><div class="tot"><span class="sum">{r(p.total.mid)}</span></div>
       </div>
-      <p class="note">Staying longer or shorter? Each extra night adds about {r(night('tight'))} on a tight budget or {r(night('mid'))} mid-range. Two people sharing a room often pay less per person for beds.</p>
-
-      {(ph1 || ph2) && (
-        <div class="pair">
-          {[ph1, ph2].filter(Boolean).map((x) => <figure><img src={x.src} alt={x.alt} /><figcaption>{x.caption}</figcaption></figure>)}
-        </div>
-      )}
-
-      {m && (
-        <div class="when">
-          <h2>When to go</h2>
-          <div class="legend">
-            {m.best.length > 0 && <span><i style="background:var(--teal)"></i>Best balance of price and weather</span>}
-            {m.cheap.length > 0 && <span><i style="background:var(--sun)"></i>Cheapest</span>}
-            {m.peak.length > 0 && <span><i style="background:var(--coral)"></i>Most expensive</span>}
-          </div>
-          <div class="cal">{MON.map((x, i) => <div class={kind(i + 1)}>{x}</div>)}</div>
-          <p>{p.tips.join(' ')}</p>
-        </div>
-      )}
-
+      <p class="note" id="pl-note">Dark fill is the low estimate, light fill the high one, on the same $0 to {$(max)} scale. Staying longer or shorter? Each extra night adds about {r(night('tight'))} on a tight budget or {r(night('mid'))} mid-range. Two people sharing a room often pay less per person for beds.</p>
     </div>
+    <span class="pno">{p.place} trip plan, page 2</span>
   </section>
 
-  <!-- Page 3 -->
+  <!-- Page 3: when to go -->
   <section class="page">
+    <img class="runmark" src="/images/brand/logo-mark-solid.png" alt="" />
+    <div class="pad top">
+      <h2>When to go</h2>
+      {m && (<>
+        <div class="legend">
+          {m.best.length > 0 && <span><i style="background:var(--teal)"></i>Best balance of price and weather</span>}
+          {m.cheap.length > 0 && <span><i style="background:var(--sun)"></i>Cheapest</span>}
+          {m.peak.length > 0 && <span><i style="background:var(--coral)"></i>Most expensive</span>}
+        </div>
+        <div class="cal">{MON.map((x, i) => { const k = kind(i + 1); return <div class={k} data-mon={i + 1}>{x}<small>{k === 'best' ? 'best' : k === 'cheap' ? 'cheap' : k === 'peak' ? 'peak' : ''}</small></div>; })}</div>
+      </>)}
+      <p class="advice" id="pl-advice" hidden></p>
+      <p class="tips">{p.when || p.tips.join(' ')}</p>
+      <div class="collage">
+        {ph2 && <figure><img src={ph2.src} alt={ph2.alt} /><figcaption>{ph2.caption}</figcaption></figure>}
+        {ph3 && <figure><img src={ph3.src} alt={ph3.alt} /><figcaption>{ph3.caption}</figcaption></figure>}
+        <div class="quote"><b id="pl-qb">{r(p.day.tight)}</b><p id="pl-qp">a day on the ground in {p.place} on a tight budget, flights excluded</p></div>
+      </div>
+    </div>
     <span class="pno">{p.place} trip plan, page 3</span>
-    <div class="inner">
+  </section>
+
+  <!-- Page 4: book it, checklist, keep planning -->
+  <section class="page">
+    <img class="runmark" src="/images/brand/logo-mark-solid.png" alt="" />
+    <div class="pad top">
       <h2>Book it, one partner per job</h2>
       <p class="sub">One partner for each part of the trip, never two for the same thing.</p>
-      <div class="deals">
-        {p.deals.map((d, i) => <div class={`deal${p.deals.length % 3 === 2 && i === p.deals.length - 1 ? ' span' : ''}`}><small>{d.job}</small><b>{d.name}</b><p>{d.blurb}</p><a href={d.href}>Open {d.name}</a></div>)}
+      <div class="tags">
+        {p.deals.map((d, i) => (
+          <div class={`tag${p.deals.length % 3 === 2 && i === p.deals.length - 1 ? ' span' : ''}`}>
+            <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" set:html={ICON[d.job] ?? ''} /></div>
+            <small>{d.job}</small><b>{d.name}</b><p>{d.blurb}</p><a href={d.href} data-deal>Open {d.name}</a>
+          </div>
+        ))}
       </div>
-
-      {ph3 && <figure class="wide"><img src={ph3.src} alt={ph3.alt} /><figcaption>{ph3.caption}</figcaption></figure>}
-
-      <div class="before">
-        <h3>Before you go</h3>
-        <ul class="check">{checklist.map((c) => <li>{c}</li>)}</ul>
-      </div>
-
-      <div class="two">
-        <h3>Keep planning</h3>
-        <div class="links">
-          <p><a href={`${site}${p.guide}`}>The full {p.place} cost guide</a>: every price with its source, where to stay and how to save.</p>
-          <p><a href={`${site}/tools/trip-cost-radar.html?d=${p.key}`}>Trip cost radar</a>: set your own nights and travellers, and add the cheapest recent flight from your city.</p>
-          {p.related.slice(0, 2).map((x) => <p><a href={`${site}${x.href}`}>{x.title}</a></p>)}
+      <p class="aff">These are affiliate links: we may earn a commission at no extra cost to you.</p>
+    </div>
+    <div class="back">
+      <img class="wmark" src="/images/brand/logo-mark-white.png" alt="" />
+      <div class="cols">
+        <div>
+          <h3>Before you go</h3>
+          <ul class="check">{checklist.map((c) => <li>{c}</li>)}</ul>
+        </div>
+        <div>
+          <h3>Keep planning</h3>
+          <p><a href={guideUrl}>The full {p.place} cost guide</a>: every price with its source, where to stay and how to save.</p>
+          <p><a href={`${site}/tools/trip-cost-radar.html?d=${p.key}`}>Trip cost radar</a>: your own nights and travellers, plus the cheapest recent flight from your city.</p>
+          <div class="scan"><div class="qr" set:html={qr} /><span><b>Scan for the full guide</b>Prices drift, so check it before you book.</span></div>
         </div>
       </div>
-    </div>
-    <div class="foot">
-      <p>The partner links are affiliate links: we may earn a commission at no extra cost to you. Prices drift, so check the guide before you book.</p>
-      {credits && <p>Photos: {credits}.</p>}
-      <p>Voyagelo, voyagelo.com, contact@voyagelo.com</p>
+      <div class="credits">
+        {credits && <p>Photos: {credits}.</p>}
+        <p>Voyagelo, voyagelo.com, contact@voyagelo.com</p>
+      </div>
     </div>
   </section>
+</div>
+  <script id="pl-data" type="application/json" set:html={JSON.stringify(pdata)} />
+  <script is:inline src="/js/plan.js"></script>
 </body>
 </html>
