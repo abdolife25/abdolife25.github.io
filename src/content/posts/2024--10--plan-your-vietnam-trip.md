@@ -1,7 +1,7 @@
 ---
-title: "Plan Your Vietnam Trip: A 7-Day Itinerary to Explore Top Tourist Spots"
-seoTitle: "Plan Your Vietnam Trip: 7-Day Itinerary"
-description: "Are you ready to embark on a journey through a land of ancient wonders, breathtaking landscapes, and vibrant culture? Vietnam, a Southeast Asian gem…"
+title: "Vietnam Itinerary 7 Days: Hanoi, Halong Bay, Hoi An, Hue and Ho Chi Minh City"
+seoTitle: "Vietnam Itinerary 7 Days: Hanoi to Ho Chi Minh City"
+description: "A 7-day Vietnam itinerary, day by day: Hanoi, Halong Bay, Ninh Binh, Hoi An, Hue and Ho Chi Minh City, with what each day costs in USD."
 pubDate: "2024-10-27T20:13:00Z"
 updatedDate: "2024-10-27T20:13:26.800Z"
 labels: ["Budget Travel", "Vietnam"]
