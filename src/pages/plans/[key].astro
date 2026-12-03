@@ -65,11 +65,10 @@ const ICON: Record<string, string> = {
   .cover-img { position:absolute; inset:0 0 auto 0; height:182mm; width:100%; object-fit:cover }
   .cover-shade { position:absolute; inset:0 0 auto 0; height:182mm; background:linear-gradient(180deg,rgba(11,42,54,.5) 0%,rgba(11,42,54,0) 24%,rgba(11,42,54,0) 48%,rgba(11,42,54,.86) 100%) }
   .mast { position:absolute; top:11mm; left:14mm; right:14mm; display:flex; justify-content:space-between; align-items:baseline; color:#fff }
-  .mast .logo { height:17mm; width:auto; display:block; filter:drop-shadow(0 .2mm .6mm rgba(0,0,0,.28)) }
+  .mast .logo { height:16mm; width:auto; display:block; box-sizing:border-box; background:#fff; padding:2.4mm 3.6mm; border-radius:2.6mm; box-shadow:0 .6mm 2.4mm rgba(11,42,54,.28) }
   .mast { align-items:center }
   /* Faded brand mark on the inner pages, and a watermark on the dark back page */
   .runmark { position:absolute; top:10mm; right:14mm; height:7.5mm; width:auto; opacity:.32; z-index:2 }
-  .band img.runmark { height:7.5mm; width:auto; position:absolute; right:auto; left:14mm; top:6mm; opacity:.55 }
   .back { overflow:hidden }
   .back > * { position:relative; z-index:1 }
   .back .wmark { position:absolute; z-index:0; right:-18mm; bottom:-14mm; width:120mm; height:auto; opacity:.06 }
@@ -200,7 +199,7 @@ const ICON: Record<string, string> = {
   <section class="page">
     {p.image && <img class="cover-img" src={p.image} alt="" />}
     <div class="cover-shade"></div>
-    <div class="mast"><img class="logo" src="/images/brand/logo-lockup-white.png" alt="Voyagelo" /><span>Free for subscribers, 2027 edition</span></div>
+    <div class="mast"><img class="logo" src="/images/brand/logo-lockup.svg" alt="Voyagelo" /><span>Free for subscribers, 2027 edition</span></div>
     <div class="title"><p id="pl-title">Your Budget Trip Plan</p><h1>{p.place}</h1></div>
     <div class="pass">
       <div class="fare"><small id="pl-fl">6 nights on the ground, per person, tight budget</small><strong id="pl-fv">{r(p.total.tight)}</strong><p id="pl-fp">Hostel beds or budget rooms, local food, public transport and the main sights.</p></div>
@@ -223,7 +222,6 @@ const ICON: Record<string, string> = {
   <!-- Page 2: where the money goes -->
   <section class="page">
     <div class="band">
-      <img class="runmark on-photo" src="/images/brand/logo-mark-white.png" alt="" />
       {ph1 && <img src={ph1.src} alt={ph1.alt} />}
       {ph1 && <small>{ph1.caption}</small>}
       <div><h2>Where your money goes</h2><p id="pl-bp">6 nights, per person, from our {p.place} cost guide.</p></div>
@@ -255,7 +253,7 @@ const ICON: Record<string, string> = {
 
   <!-- Page 3: when to go -->
   <section class="page">
-    <img class="runmark" src="/images/brand/logo-mark-solid.png" alt="" />
+    <img class="runmark" src="/images/brand/logo-mark.svg" alt="" />
     <div class="pad top">
       <h2>When to go</h2>
       {m && (<>
@@ -279,7 +277,7 @@ const ICON: Record<string, string> = {
 
   <!-- Page 4: book it, checklist, keep planning -->
   <section class="page">
-    <img class="runmark" src="/images/brand/logo-mark-solid.png" alt="" />
+    <img class="runmark" src="/images/brand/logo-mark.svg" alt="" />
     <div class="pad top">
       <h2>Book it, one partner per job</h2>
       <p class="sub">One partner for each part of the trip, never two for the same thing.</p>
@@ -294,7 +292,7 @@ const ICON: Record<string, string> = {
       <p class="aff">These are affiliate links: we may earn a commission at no extra cost to you.</p>
     </div>
     <div class="back">
-      <img class="wmark" src="/images/brand/logo-mark-white.png" alt="" />
+      <img class="wmark" src="/images/brand/logo-mark-white.svg" alt="" />
       <div class="cols">
         <div>
           <h3>Before you go</h3>
