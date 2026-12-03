@@ -4,13 +4,21 @@ import { createServer } from 'node:http';
 import { readFile, readdir, mkdir, copyFile } from 'node:fs/promises';
 import { extname, join, normalize } from 'node:path';
 import { createRequire } from 'node:module';
-const { chromium } = createRequire(import.meta.url)('playwright'); // local or global install (NODE_PATH)
+const req = createRequire(import.meta.url);
+const { chromium } = req('playwright'); // local or global install (NODE_PATH)
+const sharp = req('sharp'); // comes with Astro
+// Photos are shrunk for the PDF (about 1200 px wide, JPEG 66) so each plan stays small to download.
+const shrink = (buf) => sharp(buf).rotate().resize({ width: 1200, withoutEnlargement: true }).jpeg({ quality: 66, mozjpeg: true }).toBuffer();
 
 const DIST = 'dist', OUT = 'public/plans';
 const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml' };
 const server = createServer(async (req, res) => {
   const p = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname)).replace(/^(\.\.[/\\])+/, '');
-  try { const b = await readFile(join(DIST, p)); res.writeHead(200, { 'content-type': types[extname(p)] || 'application/octet-stream' }); res.end(b); }
+  try {
+    let b = await readFile(join(DIST, p)); let type = types[extname(p)] || 'application/octet-stream';
+    if (p.startsWith('/images/') && /\.(jpe?g|png|webp)$/i.test(p)) { b = await shrink(b); type = 'image/jpeg'; }
+    res.writeHead(200, { 'content-type': type }); res.end(b);
+  }
   catch { res.writeHead(404); res.end(); }
 }).listen(0);
 const port = server.address().port;
