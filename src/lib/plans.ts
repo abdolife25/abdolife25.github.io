@@ -8,7 +8,7 @@ export interface PlanDeal { job: string; name: string; blurb: string; href: stri
 export interface Photo { src: string; alt: string; caption: string; credit: string }
 export interface Plan extends Dest {
   deals: PlanDeal[]; updated: string; photos: Photo[]; heroCredit: string;
-  months: { best: number[]; cheap: number[]; peak: number[] } | null; biggest: string;
+  months: { best: number[]; cheap: number[]; peak: number[] } | null; biggest: string; when: string;
 }
 
 const CAT_NAME: Record<string, string> = { stay: 'Beds', food: 'Food', move: 'Local transport', intercity: 'Trains or buses between cities', sights: 'Sights and tours' };
@@ -23,6 +23,13 @@ function photosOf(body: string): Photo[] {
     out.push({ src: m[2], alt: m[1], caption: cap.trim(), credit: name ? `${name}${site ? ' / ' + site : ''}` : '' });
   }
   return out;
+}
+
+// The guide's full 'Cheapest time to go' paragraph, as plain text (links and emphasis removed).
+function whenText(body: string): string {
+  const sec = body.split(/^## Cheapest time to go\s*$/m)[1]?.split(/^## /m)[0] ?? '';
+  const para = sec.split(/\n\s*\n/).map((x) => x.trim()).find((x) => x && !x.startsWith('|') && !x.startsWith('<') && !x.startsWith('!')) ?? '';
+  return para.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_]{1,2}([^*_]+)[*_]{1,2}/g, '$1').replace(/\s+/g, ' ');
 }
 
 export async function getPlans(): Promise<Plan[]> {
@@ -41,7 +48,7 @@ export async function getPlans(): Promise<Plan[]> {
     out.push({
       ...d, deals, updated: new Date(u).toLocaleDateString('en-US', { month: 'long', year: 'numeric' }),
       photos: photosOf(body).filter((x) => x.src !== d.image), heroCredit: heroName ? `${heroName[1]} / ${heroName[2]}` : '',
-      months: (months as any)[d.key] ?? null, biggest: CAT_NAME[big],
+      months: (months as any)[d.key] ?? null, biggest: CAT_NAME[big], when: whenText(body),
     });
   }
   return out.sort((a, b) => a.total.tight[0] - b.total.tight[0]);

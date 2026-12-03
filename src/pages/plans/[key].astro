@@ -108,12 +108,15 @@ const ICON: Record<string, string> = {
   .costs { display:grid; grid-template-columns:46mm 1fr 1fr; column-gap:6mm; margin-top:10mm }
   .costs > div { padding:2.2mm 0; border-bottom:.25mm solid var(--line); display:flex; flex-direction:column; justify-content:center }
   .costs .h { color:var(--mute); font-size:8.5pt; border-bottom-color:var(--ink) }
-  .track { position:relative; height:3.2mm; background:var(--mist); border-radius:2mm; margin-bottom:1mm }
-  .bar { position:absolute; top:0; bottom:0; border-radius:2mm }
-  .t .bar { background:var(--teal) } .m .bar { background:var(--ink) }
-  .val { font-variant-numeric:tabular-nums; font-size:9.3pt }
+  .axis { display:flex; justify-content:space-between; font-size:7.6pt; color:var(--mute); margin-bottom:.6mm }
+  .track { position:relative; height:4.2mm; background:var(--mist); border-radius:2.2mm; overflow:hidden; margin-bottom:1mm }
+  .track .hi, .track .lo { position:absolute; left:0; top:0; bottom:0; border-radius:2.2mm }
+  .t .hi { background:#9fd3cd } .t .lo { background:var(--teal) }
+  .m .hi { background:#aab6c6 } .m .lo { background:var(--ink) }
+  .val { font-variant-numeric:tabular-nums; font-size:8.8pt; display:flex; justify-content:space-between }
+  .val b { font-weight:650 }
   .costs .tot { font-weight:700; border-bottom:none; padding-top:3mm }
-  .tot .val { font:750 13.5pt/1.1 var(--display) }
+  .tot .sum { font:750 13.5pt/1.1 var(--display) }
   .note { color:var(--mute); font-size:8.6pt; margin:3mm 0 0 }
 
   /* Page 3: when to go and photos */
@@ -201,18 +204,20 @@ const ICON: Record<string, string> = {
         <div class="keys">{shares.map((s) => <span><i style={`background:${s.color}`}></i><b>${s.v}</b> {s.label.toLowerCase()}</span>)}</div>
       </div>
       <div class="costs">
-        <div class="h">Cost</div><div class="h">Tight budget</div><div class="h">Mid-range</div>
+        <div class="h">Cost</div>
+        <div class="h t">Tight budget<div class="axis"><span>$0</span><span>{$(max)}</span></div></div>
+        <div class="h m">Mid-range<div class="axis"><span>$0</span><span>{$(max)}</span></div></div>
         {CATS.map(([label, k]) => {
           const c = p.cats[k]!;
           return (<>
             <div>{label}</div>
-            <div class="t"><div class="track"><span class="bar" style={`left:${pct(c.tight[0])}%;width:${Math.max(2, pct(c.tight[1]) - pct(c.tight[0]))}%`}></span></div><span class="val">{r(c.tight)}</span></div>
-            <div class="m"><div class="track"><span class="bar" style={`left:${pct(c.mid[0])}%;width:${Math.max(2, pct(c.mid[1]) - pct(c.mid[0]))}%`}></span></div><span class="val">{r(c.mid)}</span></div>
+            <div class="t"><div class="track"><span class="hi" style={`width:${pct(c.tight[1])}%`}></span><span class="lo" style={`width:${pct(c.tight[0])}%`}></span></div><span class="val"><span>min <b>{$(c.tight[0])}</b></span><span>max <b>{$(c.tight[1])}</b></span></span></div>
+            <div class="m"><div class="track"><span class="hi" style={`width:${pct(c.mid[1])}%`}></span><span class="lo" style={`width:${pct(c.mid[0])}%`}></span></div><span class="val"><span>min <b>{$(c.mid[0])}</b></span><span>max <b>{$(c.mid[1])}</b></span></span></div>
           </>);
         })}
-        <div class="tot">Total</div><div class="tot"><span class="val">{r(p.total.tight)}</span></div><div class="tot"><span class="val">{r(p.total.mid)}</span></div>
+        <div class="tot">Total</div><div class="tot"><span class="sum">{r(p.total.tight)}</span></div><div class="tot"><span class="sum">{r(p.total.mid)}</span></div>
       </div>
-      <p class="note">Each bar runs from the low to the high estimate. Staying longer or shorter? Each extra night adds about {r(night('tight'))} on a tight budget or {r(night('mid'))} mid-range. Two people sharing a room often pay less per person for beds.</p>
+      <p class="note">Dark fill is the low estimate, light fill the high one, on the same $0 to {$(max)} scale. Staying longer or shorter? Each extra night adds about {r(night('tight'))} on a tight budget or {r(night('mid'))} mid-range. Two people sharing a room often pay less per person for beds.</p>
     </div>
     <span class="pno">{p.place} trip plan, page 2</span>
   </section>
@@ -229,7 +234,7 @@ const ICON: Record<string, string> = {
         </div>
         <div class="cal">{MON.map((x, i) => { const k = kind(i + 1); return <div class={k}>{x}<small>{k === 'best' ? 'best' : k === 'cheap' ? 'cheap' : k === 'peak' ? 'peak' : ''}</small></div>; })}</div>
       </>)}
-      <p class="tips">{p.tips.join(' ')}</p>
+      <p class="tips">{p.when || p.tips.join(' ')}</p>
       <div class="collage">
         {ph2 && <figure><img src={ph2.src} alt={ph2.alt} /><figcaption>{ph2.caption}</figcaption></figure>}
         {ph3 && <figure><img src={ph3.src} alt={ph3.alt} /><figcaption>{ph3.caption}</figcaption></figure>}
