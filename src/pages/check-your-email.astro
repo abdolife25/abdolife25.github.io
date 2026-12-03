@@ -2,6 +2,10 @@
 import Base from '../layouts/Base.astro';
 ---
 <Base title="Check your inbox" description="One more step: confirm your email address." noindex>
+  <script is:inline slot="head">
+    // Sign-up source (saved when the form was sent) goes into the page address before the Google tag reads it.
+    try { var s = localStorage.getItem('vy-src'); if (s && /^[a-z0-9-]{1,80}$/.test(s) && location.search.indexOf('src=') < 0) history.replaceState(null, '', location.pathname + '?src=' + s); } catch (e) {}
+  </script>
   <div class="wrap page-head">
     <h1>Check your inbox</h1>
     <p>We just sent you a confirmation link. Click it and your free trip plan is ready to download.</p>
