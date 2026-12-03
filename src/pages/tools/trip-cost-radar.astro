@@ -57,7 +57,7 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
           <div class="rd-screen"><svg id="rd-svg" viewBox="-80 0 560 400" role="group" aria-label="Radar chart of destinations by trip cost. Each dot is a destination; activate one to open its trip kit."></svg><span class="rd-hint" id="rd-hint">Tap a dot to open its trip kit</span></div></div>
       <section class="rd-kit" id="rd-kit" aria-live="polite" tabindex="-1"></section>
     </div>
-    <EmailSignup source="radar" radar heading="Email me this plan" text="Your costs for these nights and travellers, the best deal for each part of the trip, and a link back to this exact plan." cta="Email me the plan" />
+    <EmailSignup source="radar" radar heading="Get the full trip plan as a free PDF" text="Both budget levels, every cost line, the cheapest months, one deal per job and a before-you-go checklist. We email it to you." cta="Email me the PDF" />
     <section class="rd-ranked" aria-labelledby="rd-rank">
       <h2 id="rd-rank">All places, cheapest first</h2>
       <ol class="rd-list" id="rd-list"></ol>
@@ -215,9 +215,8 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
     // Keep the 'Email me this plan' box in step with the trip on screen.
     function mailSync() {
       var f = root.querySelector('[data-es]'), d = D.filter(function (x) { return x.key === S.sel; })[0]; if (!f || !d) return;
-      f.querySelector('[data-es-h]').textContent = 'Email me this ' + d.place + ' plan';
-      f.querySelector('[data-es-p]').textContent = 'Costs for ' + S.n + ' nights and ' + S.t + (S.t > 1 ? ' travellers' : ' traveller') + ', the best deal for each part of the trip, and a link back to this exact plan.';
-      f.querySelector('[data-es-dest]').value = d.place;
+      f.querySelector('[data-es-h]').textContent = 'Get the full ' + d.place + ' plan as a free PDF';
+      f.dataset.planKey = d.key; f.dataset.planPlace = d.place;
     }
     function render() { renderList(); renderKit(); sync(); mailSync(); }
     try { var q = new URLSearchParams(location.search); if (q.get('s') === 'mid') S.style = 'mid'; S.n = Math.min(21, Math.max(3, +q.get('n') || 6)); S.t = Math.min(8, Math.max(1, +q.get('t') || 2)); S.b = +q.get('b') || 0; S.o = q.get('o') || ''; if (D.some(function (x) { return x.key === q.get('d'); })) S.sel = q.get('d'); } catch (e) {}

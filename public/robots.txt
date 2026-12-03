@@ -14,12 +14,14 @@ User-agent: Applebot-Extended
 Disallow: /search
 Allow: /search/label/
 Disallow: /go/
+Disallow: /plans/
 Allow: /
 
 User-agent: *
 Disallow: /search
 Allow: /search/label/
 Disallow: /go/
+Disallow: /plans/
 Allow: /
 
 Sitemap: https://www.voyagelo.com/sitemap-index.xml

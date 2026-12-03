@@ -1,0 +1,89 @@
+---
+// Print layout for one trip-plan PDF. scripts/make-plan-pdfs.mjs turns each page into public/plans/<key>.pdf.
+import { getPlans } from '../../lib/plans';
+export async function getStaticPaths() {
+  return (await getPlans()).map((p) => ({ params: { key: p.key }, props: { p } }));
+}
+const { p } = Astro.props;
+const $ = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
+const r = (x: [number, number]) => (x[0] === x[1] ? $(x[0]) : `${$(x[0])}–${$(x[1])}`);
+const rows: [string, keyof typeof p.cats][] = [['Beds', 'stay'], ['Food', 'food'], ['Local transport', 'move'], ['Trains or buses between cities', 'intercity'], ['Sights and tours', 'sights']];
+const night = (s: 'tight' | 'mid') => [0, 1].map((i) => (p.total[s][i] - (p.cats.intercity ? p.cats.intercity[s][i] : 0)) / 6) as [number, number];
+const checklist = ['Book beds early for the months you want; the cheapest go first', 'Buy travel insurance before you pay for anything non-refundable', 'Install an eSIM at home so you land with data', 'Book the one or two sights you really want in advance; skip the rest', 'Download offline maps and the local transport app', 'Carry a no-fee card plus a little local cash for small places', 'Check passport validity and visa or entry rules for your nationality', 'Save copies of your passport, bookings and insurance on your phone'];
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="robots" content="noindex,nofollow" />
+<title>{p.place} trip plan · Voyagelo</title>
+<style>
+  @page { size: A4; margin: 14mm 14mm 16mm }
+  *{box-sizing:border-box} body{margin:0;font:10.5pt/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#10233f}
+  a{color:#0a6f6a}
+  .top{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #0a6f6a;padding-bottom:6px;margin-bottom:12px;font-size:9pt;color:#51627a}
+  .top b{color:#0a6f6a;font-size:13pt;letter-spacing:-.02em}
+  .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;align-items:center;margin-bottom:14px}
+  .hero img{width:100%;height:170px;object-fit:cover;border-radius:10px}
+  h1{font-size:24pt;line-height:1.1;margin:0 0 8px;letter-spacing:-.02em}
+  .big{background:#ffc83d;border-radius:10px;padding:10px 12px;font-size:11pt}
+  .big strong{font-size:16pt;display:block}
+  h2{font-size:13pt;margin:16px 0 6px;color:#0a6f6a}
+  table{width:100%;border-collapse:collapse;font-size:10pt}
+  th,td{padding:6px 8px;border-bottom:1px solid #d6dfe3;text-align:left}
+  th{background:#eef4f3} td:nth-child(n+2),th:nth-child(n+2){text-align:right;white-space:nowrap}
+  tr.tot td{font-weight:700;border-top:2px solid #10233f}
+  .note{color:#51627a;font-size:9pt;margin:4px 0 0}
+  .deals{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .deal{border:1px solid #d6dfe3;border-radius:8px;padding:8px 10px;break-inside:avoid}
+  .deal small{display:block;color:#51627a;text-transform:uppercase;letter-spacing:.06em;font-size:7.5pt;font-weight:700}
+  .deal b{display:block} .deal p{margin:2px 0 4px;font-size:9pt}
+  ul.check{list-style:none;padding:0;margin:0;columns:2;column-gap:18px}
+  ul.check li{padding-left:18px;position:relative;margin-bottom:5px;break-inside:avoid}
+  ul.check li:before{content:"";position:absolute;left:0;top:3px;width:10px;height:10px;border:1.5px solid #10233f;border-radius:2px}
+  .page2{break-before:page}
+  .foot{margin-top:16px;border-top:1px solid #d6dfe3;padding-top:8px;font-size:8.5pt;color:#51627a}
+</style>
+</head>
+<body>
+  <div class="top"><b>Voyagelo</b><span>Free trip plan · prices in USD · {p.updated}</span></div>
+  <div class="hero">
+    <div>
+      <h1>{p.place} on a budget: your trip plan</h1>
+      <div class="big">A week (6 nights) costs about<strong>{r(p.total.tight)} per person</strong>on a tight budget, or {r(p.total.mid)} mid-range. Flights not included.</div>
+    </div>
+    {p.image && <img src={p.image} alt={p.place} />}
+  </div>
+
+  <h2>What 6 nights cost, per person</h2>
+  <table>
+    <tr><th>Cost</th><th>Tight budget</th><th>Mid-range</th></tr>
+    {rows.filter(([, k]) => p.cats[k]).map(([label, k]) => <tr><td>{label}</td><td>{r(p.cats[k]!.tight)}</td><td>{r(p.cats[k]!.mid)}</td></tr>)}
+    <tr class="tot"><td>Total</td><td>{r(p.total.tight)}</td><td>{r(p.total.mid)}</td></tr>
+  </table>
+  <p class="note">Per day on the ground: {r(p.day.tight)} tight, {r(p.day.mid)} mid-range. Longer or shorter trip? Each extra night adds about {r(night('tight'))} tight or {r(night('mid'))} mid-range. Travelling as two? Beds often cost less per person when you share a room.</p>
+
+  {p.tips.length > 0 && (<>
+    <h2>Cheapest time to go</h2>
+    <p>{p.tips.join(' ')}</p>
+  </>)}
+
+  <div class="page2">
+    <h2>Book these, one per job</h2>
+    <div class="deals">
+      {p.deals.map((d) => <div class="deal"><small>{d.job}</small><b>{d.name}</b><p>{d.blurb}</p><a href={d.href}>Open {d.name}</a></div>)}
+    </div>
+    <p class="note">These are affiliate links: we may earn a commission at no extra cost to you. We list one partner per job and never two for the same thing.</p>
+
+    <h2>Before you go</h2>
+    <ul class="check">{checklist.map((c) => <li>{c}</li>)}</ul>
+
+    <h2>Keep planning</h2>
+    <p><a href={`https://www.voyagelo.com${p.guide}`}>The full {p.place} cost guide</a>: every price with its source, where to stay and money-saving tips.<br />
+    <a href={`https://www.voyagelo.com/tools/trip-cost-radar.html?d=${p.key}`}>Trip cost radar</a>: set your own nights, travellers and flights from your city.</p>
+    {p.related.length > 0 && <p>More on {p.place}: {p.related.map((x, i) => <>{i > 0 && ' · '}<a href={`https://www.voyagelo.com${x.href}`}>{x.title}</a></>)}</p>}
+
+    <div class="foot">Figures come from Voyagelo's {p.place} cost guide, checked against current price lists in {p.updated}. Prices drift, so check the guide before you book. © Voyagelo · voyagelo.com · contact@voyagelo.com</div>
+  </div>
+</body>
+</html>

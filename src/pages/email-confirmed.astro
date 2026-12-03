@@ -4,9 +4,17 @@ import Base from '../layouts/Base.astro';
 <Base title="You're on the list" description="Your email is confirmed." noindex>
   <div class="wrap page-head">
     <h1>You're on the list</h1>
-    <p>Your email is confirmed. If you asked for a plan from the Trip cost radar, it is on its way now. After that we send the cheapest trips once a month, with prices in USD.</p>
+    <p>Your email is confirmed. Your free trip plans are below, and we have emailed you the link too. After that we send the cheapest trips once a month, with prices in USD.</p>
   </div>
-  <div class="wrap prose" style="max-width:65ch;padding-bottom:48px">
-    <p>Keep planning: <a href="/tools/trip-cost-radar.html" data-astro-reload>Trip cost radar</a> · <a href="/tools/trip-budget-calculator.html">Budget calculator</a> · <a href="/destinations.html">All cost guides</a></p>
+  <div class="wrap" style="padding-bottom:48px;display:grid;gap:16px;max-width:760px">
+    <p id="vy-mine" hidden><a class="btn sun" id="vy-mine-a" href="/plans.html" download data-astro-reload>Download your plan (PDF)</a></p>
+    <p><a class="btn primary" href="/plans.html">See all free trip plans</a></p>
+    <p style="color:var(--mute)">Keep planning: <a href="/tools/trip-cost-radar.html" data-astro-reload>Trip cost radar</a> · <a href="/tools/trip-budget-calculator.html">Budget calculator</a> · <a href="/destinations.html">All cost guides</a></p>
   </div>
+  <script is:inline>
+    try {
+      var v = JSON.parse(localStorage.getItem('vy-plan') || 'null');
+      if (v && /^[a-z-]+$/.test(v.key)) { var a = document.getElementById('vy-mine-a'); a.href = '/plans/' + v.key + '.pdf'; a.textContent = 'Download your ' + String(v.place || '').replace(/[<>]/g, '') + ' plan (PDF)'; document.getElementById('vy-mine').hidden = false; }
+    } catch (e) {}
+  </script>
 </Base>

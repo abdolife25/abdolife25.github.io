@@ -2,8 +2,8 @@
 // Email sign-up that posts straight to our Brevo form (no Brevo script on the page).
 // Shows nothing until SITE.brevoForm holds the form's address.
 import { SITE } from '../lib/site';
-interface Props { source: string; heading: string; text: string; cta?: string; destination?: string; radar?: boolean }
-const { source, heading, text, cta = 'Send it to me', destination = '', radar = false } = Astro.props;
+interface Props { source: string; heading: string; text: string; cta?: string; radar?: boolean }
+const { source, heading, text, cta = 'Send it to me', radar = false } = Astro.props;
 const id = 'es-' + source.replace(/[^a-z0-9]/gi, '').slice(0, 24);
 ---
 {SITE.brevoForm && (
@@ -17,21 +17,19 @@ const id = 'es-' + source.replace(/[^a-z0-9]/gi, '').slice(0, 24);
       <input id={id} type="email" name="EMAIL" required autocomplete="email" placeholder="you@email.com" maxlength="120" />
       <button class="btn primary" type="submit">{cta}</button>
     </div>
-    <input type="hidden" name="SIGNUP_SOURCE" value={source} />
-    <input type="hidden" name="DESTINATION" value={destination} data-es-dest />
-    <input type="hidden" name="PLAN_URL" value="" data-es-plan />
     <input type="hidden" name="locale" value="en" />
+    <input type="hidden" name="html_type" value="simple" />
     <div class="es-hp" aria-hidden="true"><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" /></div>
     <p class="es-fine">We email you a confirmation link first. Unsubscribe in one click, any time. <a href="/p/privacy-policy.html">Privacy</a>.</p>
   </form>
 )}
 <script is:inline>
-  // Radar forms carry the exact plan the reader was looking at.
+  // Remember which trip plan the reader asked for, so the confirmed page can offer that PDF first.
   if (!window.__esBound) {
     window.__esBound = true;
     document.addEventListener('submit', function (e) {
       var f = e.target; if (!f || !f.matches || !f.matches('[data-es]')) return;
-      var p = f.querySelector('[data-es-plan]'); if (p) p.value = location.href.split('#')[0];
+      try { if (f.dataset.planKey) localStorage.setItem('vy-plan', JSON.stringify({ key: f.dataset.planKey, place: f.dataset.planPlace })); } catch (x) {}
       var b = f.querySelector('button[type=submit]'); if (b) { b.disabled = true; b.textContent = 'Sending…'; }
     }, true);
   }

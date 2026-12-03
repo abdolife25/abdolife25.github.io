@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import { getPlans } from '../lib/plans';
+const plans = await getPlans();
+const $ = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
+---
+<Base title="Your free trip plans" description="Free trip-plan PDFs for subscribers: costs, cheapest months, deals and a checklist for each destination." noindex>
+  <div class="wrap page-head">
+    <h1>Your free trip plans</h1>
+    <p>One PDF per destination: what 6 nights cost on a tight or mid-range budget, the cheapest months, one deal per job and a checklist. Prices in USD, flights excluded.</p>
+  </div>
+  <div class="wrap" style="padding-bottom:48px">
+    <ul class="book-list">
+      {plans.map((p) => (
+        <li><span><strong>{p.place}</strong> · from {$(p.total.tight[0])} per person</span><a class="btn primary" href={`/plans/${p.key}.pdf`} download data-astro-reload>Download PDF</a></li>
+      ))}
+    </ul>
+  </div>
+</Base>
