@@ -1,5 +1,6 @@
 ---
 import { PARTNERS } from '../../lib/affiliates';
+import { SITE } from '../../lib/site';
 export function getStaticPaths() {
   return Object.values(PARTNERS).map((p) => ({ params: { partner: p.id }, props: { p } }));
 }
@@ -20,12 +21,34 @@ const { p } = Astro.props;
       <p>Taking you to {p.name}…</p>
       <p><a id="go" href={p.url} rel="sponsored noopener">Continue to {p.name}</a></p>
     </main>
-    <script is:inline define:vars={{ base: p.url, cj: p.cj }}>
+    <script is:inline define:vars={{ base: p.url, cj: p.cj, gtm: SITE.gtm }}>
+      // Page tag from the button (?s=post-slug), passed on to CJ partners as sid.
       var s = (new URLSearchParams(location.search).get('s') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 60);
       var u = base;
       if (cj && s) u += (u.indexOf('?') > -1 ? '&' : '?') + 'sid=' + s;
       document.getElementById('go').href = u;
-      location.replace(u);
+
+      // Record this visit in GA4 (same Google tag as the rest of the site), so every
+      // partner click shows up as a page view of /go/<partner>.html?s=<post>.
+      // Leave as soon as the GA4 hit has been sent, or after 2 seconds at most.
+      var gone = false;
+      function go() { if (gone) return; gone = true; location.replace(u); }
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
+      var t = document.createElement('script');
+      t.async = true;
+      t.src = 'https://www.googletagmanager.com/gtm.js?id=' + gtm;
+      t.onerror = go;
+      document.head.appendChild(t);
+      var started = Date.now();
+      (function wait() {
+        if (gone) return;
+        var sent = false;
+        try { sent = performance.getEntriesByType('resource').some(function (e) { return e.name.indexOf('/g/collect') > -1; }); } catch (e) {}
+        if (sent || Date.now() - started > 2000) return setTimeout(go, sent ? 150 : 0);
+        setTimeout(wait, 100);
+      })();
     </script>
   </body>
 </html>
