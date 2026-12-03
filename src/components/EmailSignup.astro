@@ -12,7 +12,7 @@ const id = 'es-' + source.replace(/[^a-z0-9]/gi, '').slice(0, 24);
     {radar ? (
       <div class="es-cover" aria-hidden="true">
         <img data-es-img src="" alt="" loading="lazy" />
-        <span><b data-es-place></b><small>Free PDF plan</small></span>
+        <span><b data-es-place></b><small>Budget Boarding Pass</small></span>
       </div>
     ) : (
       <svg class="es-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m3.6 6.2 8.4 6.6 8.4-6.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
@@ -31,7 +31,7 @@ const id = 'es-' + source.replace(/[^a-z0-9]/gi, '').slice(0, 24);
         <input id={id} type="email" name="EMAIL" required autocomplete="email" placeholder="Your email" maxlength="120" />
         <button class="btn primary" type="submit">{cta}</button>
       </div>
-      <p class="es-fine">We send a confirmation link first. Unsubscribe any time. <a href="/p/privacy-policy.html">Privacy</a></p>
+      <p class="es-fine">{radar ? 'A free 4-page PDF. ' : ''}We send a confirmation link first. Unsubscribe any time. <a href="/p/privacy-policy.html">Privacy</a></p>
     </div>
     <input type="hidden" name="locale" value="en" />
     <input type="hidden" name="html_type" value="simple" />
@@ -75,7 +75,7 @@ const id = 'es-' + source.replace(/[^a-z0-9]/gi, '').slice(0, 24);
   .es-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .es-cover span{position:absolute;inset:auto 0 0 0;padding:16px 7px 6px;background:linear-gradient(180deg,transparent,rgba(16,35,63,.85));color:#fff;line-height:1.1}
   .es-cover b{display:block;font:800 .82rem/1.05 var(--display)}
-  .es-cover small{font-size:.62rem;opacity:.9;white-space:nowrap}
+  .es-cover small{display:block;margin-top:2px;font-size:.58rem;line-height:1.15;opacity:.92}
   .es-points{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:3px;font-size:.88rem;color:var(--mute)}
   .es-points li{padding-left:20px;position:relative}
   .es-points li::before{content:"";position:absolute;left:2px;top:.42em;width:9px;height:5px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
