@@ -6,10 +6,10 @@ pubDate: "2024-10-15T21:01:00Z"
 updatedDate: "2024-10-18T17:26:35.660Z"
 labels: ["Budget Travel", "Romania"]
 path: "/2024/10/budget-travel-guide-to-romania-explore.html"
-heroImage: "https://blogger.googleusercontent.com/img/a/AVvXsEgYQmo5gciEEc_ZA2IY1GfyTQqIavMEYXHEAIjDkhvMTrQYgQpiBAQe3mDvwWO_DLPd_vvppNYXNzMbxQRz4Ir6c4QfeYWNaoa0_I73SAXILVB5wen4R7o_2wyHb3fr0pp2LWYGWCoudcS6KtsD-fLSsQOhZPDWoZJabYer2eULms-c3Qdfz9E1wBda=w598-h312"
+heroImage: "/images/39e3fb9c3071.webp"
 ---
 
-![7-Day Romania Travel for Under $500: Your Ultimate Budget Guide](https://blogger.googleusercontent.com/img/a/AVvXsEgYQmo5gciEEc_ZA2IY1GfyTQqIavMEYXHEAIjDkhvMTrQYgQpiBAQe3mDvwWO_DLPd_vvppNYXNzMbxQRz4Ir6c4QfeYWNaoa0_I73SAXILVB5wen4R7o_2wyHb3fr0pp2LWYGWCoudcS6KtsD-fLSsQOhZPDWoZJabYer2eULms-c3Qdfz9E1wBda=w598-h312)
+![7-Day Romania Travel for Under $500: Your Ultimate Budget Guide](/images/39e3fb9c3071.webp)
 
 Romania is an ideal destination for budget travelers seeking a rich mix of history, culture, and nature. Whether you're exploring ancient castles, relaxing on sun-kissed beaches, or attending festivals, Romania offers a fantastic range of affordable options. This guide will help you navigate the country with a focus on **all-inclusive resorts in Romania**, **beaches in Romania**, the **best time to visit Romania**, and **cheap hotels in Romania** to make the most of your trip.
 
@@ -125,7 +125,7 @@ Costinești is known as a student beach, offering a lively, budget-friendly envi
 
 ### **Gura Portiței Beach**
 
-![Gura Portiței Beach](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhf6x8PHHP0EvTFv5-DmphcaFfPzWqbDJJLluspqxqMvb20YlYIAcVlNaU7dqrvA_bvR6FhlJ5Vwcw30dTjtkmjEjOeJqTjibADiVM2ugYKjH_WIBmzjQ-zkCQRkIYSpR9ErxKYIr8DkoiMUWoHjU2Zh1cOW997Bjf1aPzaH-KOM1FJhTLrIdZrii7B/w547-h274/AF1QipMp3GST3_4GkUVeoN27DA7EUh4aimGuCZV_pkfc=s1600-k-no.webp)
+![Gura Portiței Beach](/images/6c24fd01e912.webp)
 
 If you're looking for a more secluded, off-the-beaten-path beach, **Gura Portiței** is your perfect getaway.
 

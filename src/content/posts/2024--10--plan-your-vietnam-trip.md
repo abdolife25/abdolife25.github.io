@@ -6,7 +6,7 @@ pubDate: "2024-10-27T20:13:00Z"
 updatedDate: "2024-10-27T20:13:26.800Z"
 labels: ["Budget Travel", "Vietnam"]
 path: "/2024/10/plan-your-vietnam-trip.html"
-heroImage: "https://blogger.googleusercontent.com/img/a/AVvXsEioTz9HZzJFs8fb7FjiUphWE1LpJlVeKk84_09ofAJenjDdclIdMLUZa-BQGE302b-ti1Se4UYC1MstqA6sDp6U6s-bGiCyvEPNnfkL9KYRhthc6ffEXb3YWvad8rOVqJROVAWuRDB4VlnzpP4iK-CJJnrEPAewga6CN9ji64hkzBpNrBX-5m559sKY=w559-h274"
+heroImage: "/images/0e242ba42730.webp"
 ---
 
 Are you ready to embark on a journey through a land of ancient wonders, breathtaking landscapes, and vibrant culture? Vietnam, a Southeast Asian gem, offers a captivating blend of history, nature, and modern allure. This 7-day itinerary is your passport to an unforgettable adventure, from the bustling streets of Hanoi to the serene beauty of Halong Bay.
@@ -19,7 +19,7 @@ While Vietnam offers experiences to suit all budgets, savvy travelers can truly 
 
 ### Day 1: Hanoi - A Cultural Tapestry
 
-![Day 1: Hanoi - A Cultural Tapestry](https://blogger.googleusercontent.com/img/a/AVvXsEioTz9HZzJFs8fb7FjiUphWE1LpJlVeKk84_09ofAJenjDdclIdMLUZa-BQGE302b-ti1Se4UYC1MstqA6sDp6U6s-bGiCyvEPNnfkL9KYRhthc6ffEXb3YWvad8rOVqJROVAWuRDB4VlnzpP4iK-CJJnrEPAewga6CN9ji64hkzBpNrBX-5m559sKY=w559-h274)
+![Day 1: Hanoi - A Cultural Tapestry](/images/0e242ba42730.webp)
 
 **Morning:**
 
@@ -51,7 +51,7 @@ While Vietnam offers experiences to suit all budgets, savvy travelers can truly 
 
 ### Day 2: Halong Bay - A Natural Wonder
 
-![Day 2: Halong Bay - A Natural Wonder](https://blogger.googleusercontent.com/img/a/AVvXsEjvx9R4VEoKLAS5UohvxK-H8LA452VYDMQiL9EQ56yvFzRuP1Nc2Okas8s0ep3otAEHUyJSvu16Xyizt3r2eqIoUkxWTVVvT_ZJwX5P_TpaDIcvlEBk2U8IJayRZV43KqhsJOhnadKPp2HE29epDva2IaUHVlHzkveMEjA-dqOwt4Ef62M1hPMyPTiN=w598-h295)
+![Day 2: Halong Bay - A Natural Wonder](/images/0319b3ec7fdf.webp)
 
 **Morning:**
 
@@ -82,7 +82,7 @@ While Vietnam offers experiences to suit all budgets, savvy travelers can truly 
 
 ### Day 3: Ninh Binh - A Miniature Halong Bay
 
-![Day 3: Ninh Binh - A Miniature Halong Bay](https://blogger.googleusercontent.com/img/a/AVvXsEiChIlgOtqFye5weChwc3vqlhSJSYhQSHlMRsIJcMY7-SG1BR66ow7sms7XSACBZ0w_la_mH3fi9r_3IJjiX2fKdNmJ02mU-bu5mVQ7zZv_5vmC6JRzX_haYEhdq6yYcuru1ooaN5LOZzTdgqwu3J5fglNdA_ad6DtONy_rzY__DM6IDb5s_54Mp8X7=w579-h382)
+![Day 3: Ninh Binh - A Miniature Halong Bay](/images/a6f92058dcdf.webp)
 
 **Morning:**
 
@@ -110,7 +110,7 @@ While Vietnam offers experiences to suit all budgets, savvy travelers can truly 
 
 ### Day 4: Hoi An - A Charming Ancient Town
 
-![Day 4: Hoi An - A Charming Ancient Town](https://blogger.googleusercontent.com/img/a/AVvXsEjGo778Cc4hHX0j1mnSjbKhoU5iovAPzXD63eja5sKZeoyFWfD5PIBioNUXT7yhvCnq6Q5r4_f7DC9fuZMVhbssD4QJKjhZ2ZEXD8CUL5e6mi-VE_EpBcQnWDiQqvb5-GgCGRmWRlyZUDbhT6GQMXFCsIRqbzO7rlER2P69jCNEdPxY5WPulEKy0CtY=w473-h295)
+![Day 4: Hoi An - A Charming Ancient Town](/images/db6cb3275f33.webp)
 
 **Morning:**
 
@@ -138,7 +138,7 @@ While Vietnam offers experiences to suit all budgets, savvy travelers can truly 
 
 ### Day 5: Hoi An Beach Escape
 
-![Day 5: Hoi An Beach Escape](https://blogger.googleusercontent.com/img/a/AVvXsEiVQJe4ofHs_F8tz0lEM5pnSjoC8HNue9Iyw5UQqs02thFctMv5pcc5lNmR9GCMURSj75l_VmkUxvFZisVuYVTHJrKrKeAJsrB0Wg0EpkKpIi8fUU7Oq_hLkTO_v8-g1-09bEGUpylWptWXlnts8QSHFZlEFOiMROfeUZk6aQZ2Z9xwaHpTB_ZcCMfl=w467-h263)
+![Day 5: Hoi An Beach Escape](/images/442178cc3ada.webp)
 
 **Morning:**
 
@@ -163,7 +163,7 @@ While Vietnam offers experiences to suit all budgets, savvy travelers can truly 
 
 ### Day 6: Hue - The Imperial City
 
-![Day 6: Hue - The Imperial City](https://blogger.googleusercontent.com/img/a/AVvXsEhOWfEg_t510NZEfkY0qgsfG6JUj4M0QnzUDd4SmccXEm20ZUEkEGxQf-5LKvtqv_Lc4DYGUNazwzpesLfblSBKfFRQt4CKfWlDTol9xT3SOjk90t7SmJ3Hkuw3N9FHZW8A1J0afKRfWMcO3qEE8IujhptrQaXrx7kURnikD8MDOPxPGd6clvmg-moR=w415-h234)
+![Day 6: Hue - The Imperial City](/images/2c36859a5490.webp)
 
 **Morning:**
 
@@ -192,7 +192,7 @@ While Vietnam offers experiences to suit all budgets, savvy travelers can truly 
 
 ### Day 7: Ho Chi Minh City - A Vibrant Metropolis
 
-![Day 7: Ho Chi Minh City - A Vibrant Metropolis](https://blogger.googleusercontent.com/img/a/AVvXsEiP26yuQ_FO7K1Vml-XSB_xQS39gWPq6DSSuz41w7uiQDqPhbp5QE9z2Abn8GE0WDV9SMPreaznUgOjMmP7EsmH7agVyzz6Oa1OfzyGmUrTTXrxPMfTG81zB59o8xuwCSishWDxSr3KcQ0SqkIFRvOdxU67fgPEj0mF-bsr-05HYeUJXA-r2TbUMLHO=w467-h316)
+![Day 7: Ho Chi Minh City - A Vibrant Metropolis](/images/d6e8fb5ebf89.webp)
 
 **Morning:**
 

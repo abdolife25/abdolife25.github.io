@@ -6,10 +6,10 @@ pubDate: "2024-12-06T20:32:00Z"
 updatedDate: "2024-12-06T21:45:23.896Z"
 labels: ["Budget Travel", "Romania"]
 path: "/2024/12/explore-constanta-romania-beach-lovers.html"
-heroImage: "https://blogger.googleusercontent.com/img/a/AVvXsEhUjRNrsw5OPFD48fUHX0ye9ENrCx8BAy-M_ZCFQvKwu2zK7JYfNBdylOVZvd3Mqoco27KamASsY79mBPlg-kpZajTFDpc5lA252Vfclr-kJ3lVEpIqUSLs3J-4BQW8MPMdzHbtV7E1WetVjsVLYDI97lgHjzToh8oRdC6pBPomfAUchhDBnjAY8WNi=w565-h294"
+heroImage: "/images/356072bd00af.webp"
 ---
 
-![Explore Constanța, Romania: A Beach Lover’s Budget-Friendly Paradise](https://blogger.googleusercontent.com/img/a/AVvXsEhUjRNrsw5OPFD48fUHX0ye9ENrCx8BAy-M_ZCFQvKwu2zK7JYfNBdylOVZvd3Mqoco27KamASsY79mBPlg-kpZajTFDpc5lA252Vfclr-kJ3lVEpIqUSLs3J-4BQW8MPMdzHbtV7E1WetVjsVLYDI97lgHjzToh8oRdC6pBPomfAUchhDBnjAY8WNi=w565-h294)
+![Explore Constanța, Romania: A Beach Lover’s Budget-Friendly Paradise](/images/356072bd00af.webp)
 
 ## Why Visit Constanța?
 
@@ -36,19 +36,19 @@ Constanța, Romania’s oldest city, sits on the shores of the Black Sea and is 
 
 1. **Hotel Megalos**
 
-   ![1. Budget-Friendly Hotels in Constanța](https://blogger.googleusercontent.com/img/a/AVvXsEjJ1gOZvcjBhCvUt36ETCKitydakWNCcVxOJXNX62DVkZOel3VqR7wMHlYu4meZGGmYDP4HMIx87quurREE4V3CZUI_icpb02cr2o80uIMUy2JpfMCT47NE_ge10SX1P6Qob3Enx2vbEbdSNhhDtAXoyZr9WzUgOmSa3hvaDqWnnKI0uF72NR_1y_Qd=w464-h346)
+   ![1. Budget-Friendly Hotels in Constanța](/images/d88ed9acaa6f.webp)
    - **Features**: Centrally located, free Wi-Fi, modern amenities.
    - **Cost**: $35–$50 per night.
    - **Why Stay Here?** Proximity to Old Town and beaches makes it ideal for sightseeing.
 2. **Hotel New Derby**
 
-   ![1. Budget-Friendly Hotels in Constanța](https://blogger.googleusercontent.com/img/a/AVvXsEg9-3EhlS2wfnILEQzi1pEQZ5t5Z075rHBLmHPlfS7Ypxx_jdUDMcHuyedXd8uNV4vQB9gKTDDJz6xHk1HwNGSD30H_vYXDwp__XfMDI_Yr0sjqyiGtmJTGtl9RPavJev4t9Lglg7JmMG-5hSm0NAflbaHaoZjGGqKz-RWFJnP1E_jZuHYEehemqxsx=w460-h259)
+   ![1. Budget-Friendly Hotels in Constanța](/images/dae9ba8ee95f.webp)
    - **Features**: Spacious rooms, great for families.
    - **Cost**: $45–$55 per night.
    - **Why Stay Here?** Located near Dolphinarium and Aqua Magic water park.
 3. **Hotel Voila**
 
-   ![1. Budget-Friendly Hotels in Constanța](https://blogger.googleusercontent.com/img/a/AVvXsEgnJ-3utNhuoRR2iAg066mHNfdRmWVQMKZgbaYlzFPviEVjpLJ9qSGD2ByZanlQtsZBROKo8nORAGLAsYCDDsomjS0CfmPk6U66va12hLzd-XJ5DUaJHR3wQ7l7q9bqhE9j3jvEm8Vd9jHfU3B9A7iTpx6REb0T7IXJ2VbQak6yTdEmZjYrBnel_x6f=w464-h298)
+   ![1. Budget-Friendly Hotels in Constanța](/images/8a5de79bf36b.webp)
    - **Features**: Cozy, family-run hotel with breakfast included.
    - **Cost**: $40–$55 per night.
    - **Why Stay Here?** Close to Modern Beach and Old Town.
