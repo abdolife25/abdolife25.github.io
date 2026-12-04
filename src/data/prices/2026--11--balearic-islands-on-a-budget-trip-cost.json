@@ -1,0 +1,2239 @@
+{
+ "post": "2026--11--balearic-islands-on-a-budget-trip-cost",
+ "path": "/balearic-islands-trip-cost.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.1,
+  "text": "about €1 = $1.10 (the ECB reference rate on 27 November was 1.0957), and euro prices are shown where they matter",
+  "date": "2026-11-28"
+ },
+ "checked": "2026-11-28",
+ "items": {
+  "1": {
+   "kind": "u",
+   "text": "$330",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 330,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "title",
+   "context": "Balearic Islands Trip Cost 2027: 7 Days From About $330 (Flights Excluded)",
+   "section": "",
+   "alias": {
+    "of": "48",
+    "map": [
+     0
+    ]
+   }
+  },
+  "2": {
+   "kind": "u",
+   "text": "$330",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 330,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "seoTitle",
+   "context": "Balearic Islands Trip Cost 2027: 7 Days From $330",
+   "section": "",
+   "alias": {
+    "of": "48",
+    "map": [
+     0
+    ]
+   }
+  },
+  "3": {
+   "kind": "u",
+   "text": "$330",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 330,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "description",
+   "context": "Balearic Islands trip cost 2027: 7 days from about $330 (flights excluded). USD prices for dorms, buses, menú del día, sunbeds and the cheapest months.",
+   "section": "",
+   "alias": {
+    "of": "48",
+    "map": [
+     0
+    ]
+   }
+  },
+  "4": {
+   "kind": "u",
+   "text": "$50–94",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 94,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The Balearic Islands cost roughly $50–94 a day on a tight budget and $120–223 a day at mid-range, flights not included.** Palma de Mallorca is the cheapest base, Ibiza costs more and swings hardest between seasons, and Menorca sits in between with the most free beaches. It is cheapest from May to June and in September to October, and most expensive in July and August. The budget tricks are dorm ",
+   "section": "",
+   "alias": {
+    "of": "14",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "5": {
+   "kind": "u",
+   "text": "$120–223",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 223,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The Balearic Islands cost roughly $50–94 a day on a tight budget and $120–223 a day at mid-range, flights not included.** Palma de Mallorca is the cheapest base, Ibiza costs more and swings hardest between seasons, and Menorca sits in between with the most free beaches. It is cheapest from May to June and in September to October, and most expensive in July and August. The budget tricks are dorm ",
+   "section": "",
+   "alias": {
+    "of": "15",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "6": {
+   "kind": "u",
+   "text": "$17–33",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 33,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $17–33 | Share a 3-star double $47–83 each |",
+   "section": "What the Balearic Islands cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 2,
+    "col": 1,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "u",
+   "text": "$47–83",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 47,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 83,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $17–33 | Share a 3-star double $47–83 each |",
+   "section": "What the Balearic Islands cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 2,
+    "col": 2,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "u",
+   "text": "$22–35",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $22–35 | $43–77 |",
+   "section": "What the Balearic Islands cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "u",
+   "text": "$43–77",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 43,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 77,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $22–35 | $43–77 |",
+   "section": "What the Balearic Islands cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "u",
+   "text": "$6–13",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $6–13 | $13–27 |",
+   "section": "What the Balearic Islands cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 4,
+    "col": 1,
+    "label": "Local transport",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "u",
+   "text": "$13–27",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $6–13 | $13–27 |",
+   "section": "What the Balearic Islands cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 4,
+    "col": 2,
+    "label": "Local transport",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "u",
+   "text": "$5–13",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $5–13 | $17–36 |",
+   "section": "What the Balearic Islands cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 5,
+    "col": 1,
+    "label": "Sights",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "u",
+   "text": "$17–36",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 36,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $5–13 | $17–36 |",
+   "section": "What the Balearic Islands cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 5,
+    "col": 2,
+    "label": "Sights",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "u",
+   "text": "$50–94",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 94,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $50–94** | **about $120–223** |",
+   "section": "What the Balearic Islands cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 6,
+    "col": 1,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "15": {
+   "kind": "u",
+   "text": "$120–223",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 223,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $50–94** | **about $120–223** |",
+   "section": "What the Balearic Islands cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 6,
+    "col": 2,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€12–18 ($13–20)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *menú del día* (a fixed-price weekday lunch of a starter, a main and a drink) is the budget trick: about €12–18 ($13–20) in Menorca, about €18 ($20) in Ibiza and €15–20 ($17–22) in Mallorca. A coffee is about €2.50–3.50 ($2.75–3.85), a draft beer about €3–4 ($3.30–4.40) and a sit-down dinner in a tourist restaurant about €30–50 ($33–55) per person. Many places add a cover charge (*cubierto*) o",
+   "section": "What the Balearic Islands cost per day (2027)"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€18 ($20)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *menú del día* (a fixed-price weekday lunch of a starter, a main and a drink) is the budget trick: about €12–18 ($13–20) in Menorca, about €18 ($20) in Ibiza and €15–20 ($17–22) in Mallorca. A coffee is about €2.50–3.50 ($2.75–3.85), a draft beer about €3–4 ($3.30–4.40) and a sit-down dinner in a tourist restaurant about €30–50 ($33–55) per person. Many places add a cover charge (*cubierto*) o",
+   "section": "What the Balearic Islands cost per day (2027)"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€15–20 ($17–22)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *menú del día* (a fixed-price weekday lunch of a starter, a main and a drink) is the budget trick: about €12–18 ($13–20) in Menorca, about €18 ($20) in Ibiza and €15–20 ($17–22) in Mallorca. A coffee is about €2.50–3.50 ($2.75–3.85), a draft beer about €3–4 ($3.30–4.40) and a sit-down dinner in a tourist restaurant about €30–50 ($33–55) per person. Many places add a cover charge (*cubierto*) o",
+   "section": "What the Balearic Islands cost per day (2027)"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€2.50–3.50 ($2.75–3.85)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 3.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.75,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.85,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *menú del día* (a fixed-price weekday lunch of a starter, a main and a drink) is the budget trick: about €12–18 ($13–20) in Menorca, about €18 ($20) in Ibiza and €15–20 ($17–22) in Mallorca. A coffee is about €2.50–3.50 ($2.75–3.85), a draft beer about €3–4 ($3.30–4.40) and a sit-down dinner in a tourist restaurant about €30–50 ($33–55) per person. Many places add a cover charge (*cubierto*) o",
+   "section": "What the Balearic Islands cost per day (2027)"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€3–4 ($3.30–4.40)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.3,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *menú del día* (a fixed-price weekday lunch of a starter, a main and a drink) is the budget trick: about €12–18 ($13–20) in Menorca, about €18 ($20) in Ibiza and €15–20 ($17–22) in Mallorca. A coffee is about €2.50–3.50 ($2.75–3.85), a draft beer about €3–4 ($3.30–4.40) and a sit-down dinner in a tourist restaurant about €30–50 ($33–55) per person. Many places add a cover charge (*cubierto*) o",
+   "section": "What the Balearic Islands cost per day (2027)"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€30–50 ($33–55)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 33,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 55,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *menú del día* (a fixed-price weekday lunch of a starter, a main and a drink) is the budget trick: about €12–18 ($13–20) in Menorca, about €18 ($20) in Ibiza and €15–20 ($17–22) in Mallorca. A coffee is about €2.50–3.50 ($2.75–3.85), a draft beer about €3–4 ($3.30–4.40) and a sit-down dinner in a tourist restaurant about €30–50 ($33–55) per person. Many places add a cover charge (*cubierto*) o",
+   "section": "What the Balearic Islands cost per day (2027)"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€2.50 ($2.75)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.75,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *menú del día* (a fixed-price weekday lunch of a starter, a main and a drink) is the budget trick: about €12–18 ($13–20) in Menorca, about €18 ($20) in Ibiza and €15–20 ($17–22) in Mallorca. A coffee is about €2.50–3.50 ($2.75–3.85), a draft beer about €3–4 ($3.30–4.40) and a sit-down dinner in a tourist restaurant about €30–50 ($33–55) per person. Many places add a cover charge (*cubierto*) o",
+   "section": "What the Balearic Islands cost per day (2027)"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€15 ($17)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm beds vary by island. A Palma dorm is about €15 ($17) in the shoulder season and can double in July and August. Ibiza dorms are about €26 ($29) and can double or triple at the peak. One Menorca guide puts a hostel bed at €20–35 ($22–38), a budget hotel at €70–120 ($77–132) and a mid-range hotel at €120–200 ($132–220). A tourist tax also applies in the Balearics, which one guide puts at about €",
+   "section": "What the Balearic Islands cost per day (2027)"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "€26 ($29)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm beds vary by island. A Palma dorm is about €15 ($17) in the shoulder season and can double in July and August. Ibiza dorms are about €26 ($29) and can double or triple at the peak. One Menorca guide puts a hostel bed at €20–35 ($22–38), a budget hotel at €70–120 ($77–132) and a mid-range hotel at €120–200 ($132–220). A tourist tax also applies in the Balearics, which one guide puts at about €",
+   "section": "What the Balearic Islands cost per day (2027)"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€20–35 ($22–38)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm beds vary by island. A Palma dorm is about €15 ($17) in the shoulder season and can double in July and August. Ibiza dorms are about €26 ($29) and can double or triple at the peak. One Menorca guide puts a hostel bed at €20–35 ($22–38), a budget hotel at €70–120 ($77–132) and a mid-range hotel at €120–200 ($132–220). A tourist tax also applies in the Balearics, which one guide puts at about €",
+   "section": "What the Balearic Islands cost per day (2027)"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€70–120 ($77–132)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 77,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 132,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm beds vary by island. A Palma dorm is about €15 ($17) in the shoulder season and can double in July and August. Ibiza dorms are about €26 ($29) and can double or triple at the peak. One Menorca guide puts a hostel bed at €20–35 ($22–38), a budget hotel at €70–120 ($77–132) and a mid-range hotel at €120–200 ($132–220). A tourist tax also applies in the Balearics, which one guide puts at about €",
+   "section": "What the Balearic Islands cost per day (2027)"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "€120–200 ($132–220)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 132,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 220,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm beds vary by island. A Palma dorm is about €15 ($17) in the shoulder season and can double in July and August. Ibiza dorms are about €26 ($29) and can double or triple at the peak. One Menorca guide puts a hostel bed at €20–35 ($22–38), a budget hotel at €70–120 ($77–132) and a mid-range hotel at €120–200 ($132–220). A tourist tax also applies in the Balearics, which one guide puts at about €",
+   "section": "What the Balearic Islands cost per day (2027)"
+  },
+  "28": {
+   "kind": "l",
+   "text": "€4",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm beds vary by island. A Palma dorm is about €15 ($17) in the shoulder season and can double in July and August. Ibiza dorms are about €26 ($29) and can double or triple at the peak. One Menorca guide puts a hostel bed at €20–35 ($22–38), a budget hotel at €70–120 ($77–132) and a mid-range hotel at €120–200 ($132–220). A tourist tax also applies in the Balearics, which one guide puts at about €",
+   "section": "What the Balearic Islands cost per day (2027)"
+  },
+  "29": {
+   "kind": "ul",
+   "text": "$17 (€15)",
+   "tpl": "${0} (€{1})",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Dorm bed | About $17 (€15) | About $29 (€26) | €20–35 ($22–38) |",
+   "section": "How the islands compare",
+   "table": {
+    "t": 24,
+    "kind": "other",
+    "row": 2,
+    "col": 1,
+    "label": "Dorm bed",
+    "head": [
+     "",
+     "Mallorca (Palma)",
+     "Ibiza",
+     "Menorca"
+    ],
+    "total": false
+   }
+  },
+  "30": {
+   "kind": "ul",
+   "text": "$29 (€26)",
+   "tpl": "${0} (€{1})",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Dorm bed | About $17 (€15) | About $29 (€26) | €20–35 ($22–38) |",
+   "section": "How the islands compare",
+   "table": {
+    "t": 24,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "Dorm bed",
+    "head": [
+     "",
+     "Mallorca (Palma)",
+     "Ibiza",
+     "Menorca"
+    ],
+    "total": false
+   }
+  },
+  "31": {
+   "kind": "lu",
+   "text": "€20–35 ($22–38)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Dorm bed | About $17 (€15) | About $29 (€26) | €20–35 ($22–38) |",
+   "section": "How the islands compare",
+   "table": {
+    "t": 24,
+    "kind": "other",
+    "row": 2,
+    "col": 3,
+    "label": "Dorm bed",
+    "head": [
+     "",
+     "Mallorca (Palma)",
+     "Ibiza",
+     "Menorca"
+    ],
+    "total": false
+   }
+  },
+  "32": {
+   "kind": "u",
+   "text": "$76",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 76,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Tight daily budget (one guide) | $76 | $88 | Not listed |",
+   "section": "How the islands compare",
+   "table": {
+    "t": 24,
+    "kind": "other",
+    "row": 3,
+    "col": 1,
+    "label": "Tight daily budget (one guide)",
+    "head": [
+     "",
+     "Mallorca (Palma)",
+     "Ibiza",
+     "Menorca"
+    ],
+    "total": false
+   }
+  },
+  "33": {
+   "kind": "u",
+   "text": "$88",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 88,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Tight daily budget (one guide) | $76 | $88 | Not listed |",
+   "section": "How the islands compare",
+   "table": {
+    "t": 24,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "Tight daily budget (one guide)",
+    "head": [
+     "",
+     "Mallorca (Palma)",
+     "Ibiza",
+     "Menorca"
+    ],
+    "total": false
+   }
+  },
+  "34": {
+   "kind": "l",
+   "text": "€15–20",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Fixed-price lunch | €15–20 | About €18 | €12–18 |",
+   "section": "How the islands compare",
+   "table": {
+    "t": 24,
+    "kind": "other",
+    "row": 4,
+    "col": 1,
+    "label": "Fixed-price lunch",
+    "head": [
+     "",
+     "Mallorca (Palma)",
+     "Ibiza",
+     "Menorca"
+    ],
+    "total": false
+   }
+  },
+  "35": {
+   "kind": "l",
+   "text": "€18",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Fixed-price lunch | €15–20 | About €18 | €12–18 |",
+   "section": "How the islands compare",
+   "table": {
+    "t": 24,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "Fixed-price lunch",
+    "head": [
+     "",
+     "Mallorca (Palma)",
+     "Ibiza",
+     "Menorca"
+    ],
+    "total": false
+   }
+  },
+  "36": {
+   "kind": "l",
+   "text": "€12–18",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Fixed-price lunch | €15–20 | About €18 | €12–18 |",
+   "section": "How the islands compare",
+   "table": {
+    "t": 24,
+    "kind": "other",
+    "row": 4,
+    "col": 3,
+    "label": "Fixed-price lunch",
+    "head": [
+     "",
+     "Mallorca (Palma)",
+     "Ibiza",
+     "Menorca"
+    ],
+    "total": false
+   }
+  },
+  "37": {
+   "kind": "lu",
+   "text": "€3.60 ($4)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.6,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Getting around | EMT and TIB buses | Línea 10 airport bus about €3.60 ($4) | Island bus €5–6 end to end ($5.50–6.60) |",
+   "section": "How the islands compare",
+   "table": {
+    "t": 24,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "Getting around",
+    "head": [
+     "",
+     "Mallorca (Palma)",
+     "Ibiza",
+     "Menorca"
+    ],
+    "total": false
+   }
+  },
+  "38": {
+   "kind": "l",
+   "text": "€5–6",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Getting around | EMT and TIB buses | Línea 10 airport bus about €3.60 ($4) | Island bus €5–6 end to end ($5.50–6.60) |",
+   "section": "How the islands compare",
+   "table": {
+    "t": 24,
+    "kind": "other",
+    "row": 5,
+    "col": 3,
+    "label": "Getting around",
+    "head": [
+     "",
+     "Mallorca (Palma)",
+     "Ibiza",
+     "Menorca"
+    ],
+    "total": false
+   }
+  },
+  "39": {
+   "kind": "u",
+   "text": "$5.50–6.60",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Getting around | EMT and TIB buses | Línea 10 airport bus about €3.60 ($4) | Island bus €5–6 end to end ($5.50–6.60) |",
+   "section": "How the islands compare",
+   "table": {
+    "t": 24,
+    "kind": "other",
+    "row": 5,
+    "col": 3,
+    "label": "Getting around",
+    "head": [
+     "",
+     "Mallorca (Palma)",
+     "Ibiza",
+     "Menorca"
+    ],
+    "total": false
+   }
+  },
+  "40": {
+   "kind": "u",
+   "text": "$100–200",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds | $100–200 | $280–500 |",
+   "section": "What 7 days costs in the Balearic Islands",
+   "table": {
+    "t": 40,
+    "kind": "cost",
+    "row": 2,
+    "col": 1,
+    "label": "Beds",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "41": {
+   "kind": "u",
+   "text": "$280–500",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 280,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 500,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds | $100–200 | $280–500 |",
+   "section": "What 7 days costs in the Balearic Islands",
+   "table": {
+    "t": 40,
+    "kind": "cost",
+    "row": 2,
+    "col": 2,
+    "label": "Beds",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "42": {
+   "kind": "u",
+   "text": "$150–245",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 150,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 245,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $150–245 | $300–540 |",
+   "section": "What 7 days costs in the Balearic Islands",
+   "table": {
+    "t": 40,
+    "kind": "cost",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "43": {
+   "kind": "u",
+   "text": "$300–540",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 300,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 540,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $150–245 | $300–540 |",
+   "section": "What 7 days costs in the Balearic Islands",
+   "table": {
+    "t": 40,
+    "kind": "cost",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "44": {
+   "kind": "u",
+   "text": "$45–90",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 45,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Buses and local transport | $45–90 | $90–190 |",
+   "section": "What 7 days costs in the Balearic Islands",
+   "table": {
+    "t": 40,
+    "kind": "cost",
+    "row": 4,
+    "col": 1,
+    "label": "Buses and local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "45": {
+   "kind": "u",
+   "text": "$90–190",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 190,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Buses and local transport | $45–90 | $90–190 |",
+   "section": "What 7 days costs in the Balearic Islands",
+   "table": {
+    "t": 40,
+    "kind": "cost",
+    "row": 4,
+    "col": 2,
+    "label": "Buses and local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "46": {
+   "kind": "u",
+   "text": "$35–90",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights and beach costs | $35–90 | $120–250 |",
+   "section": "What 7 days costs in the Balearic Islands",
+   "table": {
+    "t": 40,
+    "kind": "cost",
+    "row": 5,
+    "col": 1,
+    "label": "Sights and beach costs",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "47": {
+   "kind": "u",
+   "text": "$120–250",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 250,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights and beach costs | $35–90 | $120–250 |",
+   "section": "What 7 days costs in the Balearic Islands",
+   "table": {
+    "t": 40,
+    "kind": "cost",
+    "row": 5,
+    "col": 2,
+    "label": "Sights and beach costs",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "48": {
+   "kind": "u",
+   "text": "$330–625",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 330,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 625,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $330–625** | **about $790–1,480** |",
+   "section": "What 7 days costs in the Balearic Islands",
+   "table": {
+    "t": 40,
+    "kind": "cost",
+    "row": 6,
+    "col": 1,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "49": {
+   "kind": "u",
+   "text": "$790–1,480",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 790,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1480,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $330–625** | **about $790–1,480** |",
+   "section": "What 7 days costs in the Balearic Islands",
+   "table": {
+    "t": 40,
+    "kind": "cost",
+    "row": 6,
+    "col": 2,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "50": {
+   "kind": "l",
+   "text": "€20–35",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The low end assumes dorm beds, a *menú del día* each day with a supermarket dinner and travel from May to June or September to October. In July and August, plan on the high end or more: one guide puts Palma 40–60% above its baseline in summer. The mid-range column assumes about two days of car hire at roughly €20–35 a day, the shoulder-season range one Menorca guide gives, so check Mallorca prices",
+   "section": "What 7 days costs in the Balearic Islands"
+  },
+  "51": {
+   "kind": "lu",
+   "text": "€5 ($5.50)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is",
+   "section": "Days 1–3: Palma"
+  },
+  "52": {
+   "kind": "l",
+   "text": "€2",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is",
+   "section": "Days 1–3: Palma"
+  },
+  "53": {
+   "kind": "l",
+   "text": "€3",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is",
+   "section": "Days 1–3: Palma"
+  },
+  "54": {
+   "kind": "lu",
+   "text": "€10 ($11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is",
+   "section": "Days 1–3: Palma"
+  },
+  "55": {
+   "kind": "lu",
+   "text": "€25 ($27.50)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 27.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is",
+   "section": "Days 1–3: Palma"
+  },
+  "56": {
+   "kind": "lu",
+   "text": "€4 ($4.40)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is",
+   "section": "Days 1–3: Palma"
+  },
+  "57": {
+   "kind": "lu",
+   "text": "€8 ($8.80)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.8,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is",
+   "section": "Days 1–3: Palma"
+  },
+  "58": {
+   "kind": "lu",
+   "text": "€9–10 ($10–11)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A TIB intercity bus across four zones is about €9–10 ($10–11) in cash or about €5–6 ($6) with a contactless bank card. The combined Sóller train and tram ticket is about €35 ($38.50), which is a splurge, so do it once. Beach sunbeds and a parasol are about €15–20 ($17–22) a day on public beaches, so bring a towel and sit on the free sand.",
+   "section": "Days 4–5: Sóller and the west coast"
+  },
+  "59": {
+   "kind": "lu",
+   "text": "€5–6 ($6)",
+   "tpl": "€{0}–{1} (${2})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A TIB intercity bus across four zones is about €9–10 ($10–11) in cash or about €5–6 ($6) with a contactless bank card. The combined Sóller train and tram ticket is about €35 ($38.50), which is a splurge, so do it once. Beach sunbeds and a parasol are about €15–20 ($17–22) a day on public beaches, so bring a towel and sit on the free sand.",
+   "section": "Days 4–5: Sóller and the west coast"
+  },
+  "60": {
+   "kind": "lu",
+   "text": "€35 ($38.50)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A TIB intercity bus across four zones is about €9–10 ($10–11) in cash or about €5–6 ($6) with a contactless bank card. The combined Sóller train and tram ticket is about €35 ($38.50), which is a splurge, so do it once. Beach sunbeds and a parasol are about €15–20 ($17–22) a day on public beaches, so bring a towel and sit on the free sand.",
+   "section": "Days 4–5: Sóller and the west coast"
+  },
+  "61": {
+   "kind": "lu",
+   "text": "€15–20 ($17–22)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A TIB intercity bus across four zones is about €9–10 ($10–11) in cash or about €5–6 ($6) with a contactless bank card. The combined Sóller train and tram ticket is about €35 ($38.50), which is a splurge, so do it once. Beach sunbeds and a parasol are about €15–20 ($17–22) a day on public beaches, so bring a towel and sit on the free sand.",
+   "section": "Days 4–5: Sóller and the west coast"
+  },
+  "62": {
+   "kind": "lu",
+   "text": "€42 ($46)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 42,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 46,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Spend a day on a free beach, then take the airport bus back. If you want more islands, the Formentera ferry from Ibiza is about €42 ($46) fast or about €25 ($28) slow, and in Menorca a Cala Macarelleta shuttle from Ciutadella is €4.50 ($5) return from June to September, with free walking on the Camí de Cavalls trails.",
+   "section": "Days 6–7: a free beach and home"
+  },
+  "63": {
+   "kind": "lu",
+   "text": "€25 ($28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Spend a day on a free beach, then take the airport bus back. If you want more islands, the Formentera ferry from Ibiza is about €42 ($46) fast or about €25 ($28) slow, and in Menorca a Cala Macarelleta shuttle from Ciutadella is €4.50 ($5) return from June to September, with free walking on the Camí de Cavalls trails.",
+   "section": "Days 6–7: a free beach and home"
+  },
+  "64": {
+   "kind": "lu",
+   "text": "€4.50 ($5)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Spend a day on a free beach, then take the airport bus back. If you want more islands, the Formentera ferry from Ibiza is about €42 ($46) fast or about €25 ($28) slow, and in Menorca a Cala Macarelleta shuttle from Ciutadella is €4.50 ($5) return from June to September, with free walking on the Camí de Cavalls trails.",
+   "section": "Days 6–7: a free beach and home"
+  },
+  "65": {
+   "kind": "lu",
+   "text": "€90–110 ($100–120)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 110,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Taxis.** A Palma airport run to the north of the island is quoted at €90–110 ($100–120). The bus is a fraction of that.",
+   "section": "What to skip"
+  },
+  "66": {
+   "kind": "lu",
+   "text": "€10–15 ($11–17)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Beach clubs and club nights in Ibiza.** A club beer is €10–15 ($11–17) and standard club entry about €50–70 ($55–77).",
+   "section": "What to skip"
+  },
+  "67": {
+   "kind": "lu",
+   "text": "€50–70 ($55–77)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 55,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 77,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Beach clubs and club nights in Ibiza.** A club beer is €10–15 ($11–17) and standard club entry about €50–70 ($55–77).",
+   "section": "What to skip"
+  },
+  "68": {
+   "kind": "u",
+   "text": "$330–625",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 330,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 625,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in the Balearic Islands?** About $330–625 for a tight budget with dorm beds and $790–1,480 at mid-range, excluding flights, based on the Mallorca route above.",
+   "section": "Frequently asked questions",
+   "alias": {
+    "of": "48",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "69": {
+   "kind": "u",
+   "text": "$790–1,480",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 790,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1480,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in the Balearic Islands?** About $330–625 for a tight budget with dorm beds and $790–1,480 at mid-range, excluding flights, based on the Mallorca route above.",
+   "section": "Frequently asked questions",
+   "alias": {
+    "of": "49",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "70": {
+   "kind": "u",
+   "text": "$76",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 76,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Which Balearic island is cheapest?** Mallorca, based in Palma, has the lowest budget daily costs in the guides we checked ($76 against $88 for Ibiza). Menorca has free beaches and cheap buses but fewer cheap beds.",
+   "section": "Frequently asked questions"
+  },
+  "71": {
+   "kind": "u",
+   "text": "$88",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 88,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Which Balearic island is cheapest?** Mallorca, based in Palma, has the lowest budget daily costs in the guides we checked ($76 against $88 for Ibiza). Menorca has free beaches and cheap buses but fewer cheap beds.",
+   "section": "Frequently asked questions"
+  },
+  "72": {
+   "kind": "lu",
+   "text": "€26 ($29)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Ibiza expensive?** Yes at the peak. A dorm bed is about €26 ($29) and can double or triple in July and August, and club entry runs about $55–82.",
+   "section": "Frequently asked questions"
+  },
+  "73": {
+   "kind": "u",
+   "text": "$55–82",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 55,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 82,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Ibiza expensive?** Yes at the peak. A dorm bed is about €26 ($29) and can double or triple in July and August, and club entry runs about $55–82.",
+   "section": "Frequently asked questions"
+  },
+  "74": {
+   "kind": "lu",
+   "text": "€5 ($5.50)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the bus from Palma airport?** About €5 ($5.50) on the EMT airport line, and the Ibiza Línea 10 airport bus is about €3.60 ($4).",
+   "section": "Frequently asked questions"
+  },
+  "75": {
+   "kind": "lu",
+   "text": "€3.60 ($4)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.6,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the bus from Palma airport?** About €5 ($5.50) on the EMT airport line, and the Ibiza Línea 10 airport bus is about €3.60 ($4).",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "28 November 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.10 (the ECB reference rate on 27 November was 1.0957), and euro prices are shown where they matter"
+  }
+ }
+}

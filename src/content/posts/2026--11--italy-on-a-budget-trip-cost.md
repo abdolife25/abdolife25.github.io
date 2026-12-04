@@ -1,7 +1,7 @@
 ---
-title: "Italy Trip Cost 2027: 7 Days for Only $535 (Flights Excluded)"
-seoTitle: "Italy Trip Cost 2027: 7 Days for Only $535"
-description: "Italy trip cost 2027: 7 days in Rome, Florence and Venice from about $535 (flights excluded). USD prices for trains, tickets and the cheapest months."
+title: "Italy Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
+seoTitle: "Italy Trip Cost 2027: 7 Days for Only {{p:2}}"
+description: "Italy trip cost 2027: 7 days in Rome, Florence and Venice from about {{p:3}} (flights excluded). USD prices for trains, tickets and the cheapest months."
 pubDate: "2026-11-17T18:00:00Z"
 updatedDate: "2026-11-17T18:00:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
@@ -9,9 +9,9 @@ path: "/italy-trip-cost.html"
 heroImage: "/images/italy-amalfi-coast-aerial.jpg"
 ---
 
-**Italy costs roughly $75–115 a day on a tight budget and $155–230 a day at mid-range, flights not included.** The big savings are dorm beds, one café stop at the bar instead of a table, and booking trains early. The biggest overspends are central hotels in summer and unplanned taxis.
+**Italy costs roughly {{p:4}} a day on a tight budget and {{p:5}} a day at mid-range, flights not included.** The big savings are dorm beds, one café stop at the bar instead of a table, and booking trains early. The biggest overspends are central hotels in summer and unplanned taxis.
 
-*Prices checked 17 November 2026 against current travel-cost guides and official fare and ticket pages. All prices are in US dollars, converted at €1 = US$1.10; the euro moves daily, so expect small shifts.*
+*Prices checked {{checked}} against current travel-cost guides and official fare and ticket pages. All prices are in US dollars, converted at {{fx}}; the euro moves daily, so expect small shifts.*
 
 ![Aerial view of the Amalfi Coast and its turquoise bay, Italy](/images/italy-amalfi-coast-aerial.jpg)
 *Amalfi Coast, Italy · Photo: [Matteo Parisi](https://www.pexels.com/photo/17807444/) on [Pexels](https://www.pexels.com)*
@@ -20,19 +20,19 @@ heroImage: "/images/italy-amalfi-coast-aerial.jpg"
 
 ## Is Italy expensive?
 
-It depends almost entirely on where you sleep and when you go. A hostel bed is about $28–38 and a sit-down pasta lunch about $16, while a mid-range central hotel can pass $130 a night in busy months. Food is genuinely good value: a coffee at the counter is under $2.50, and a two-person meal with a starter, two mains and house wine runs about $33–44.
+It depends almost entirely on where you sleep and when you go. A hostel bed is about {{p:6}} and a sit-down pasta lunch about {{p:7}}, while a mid-range central hotel can pass {{p:8}} a night in busy months. Food is genuinely good value: a coffee at the counter is under {{p:9}}, and a two-person meal with a starter, two mains and house wine runs about {{p:10}}.
 
 ## What Italy costs per day (2027)
 
 | | Tight budget | Mid-range |
 |---|---|---|
-| Bed | Hostel dorm $28–38 | 3-star hotel $88–132 |
-| Food | $25–40 | $44–66 |
-| Local transport | $5–8 | $7–10 |
-| Sights | $9–14 | $14–21 |
-| **Per day** | **about $75–115 including trains** | **about $155–230 including trains** |
+| Bed | Hostel dorm {{p:11}} | 3-star hotel {{p:12}} |
+| Food | {{p:13}} | {{p:14}} |
+| Local transport | {{p:15}} | {{p:16}} |
+| Sights | {{p:17}} | {{p:18}} |
+| **Per day** | **about {{p:19}} including trains** | **about {{p:20}} including trains** |
 
-Rome and Florence charge a small city tax per person per night, paid at your accommodation (Florence caps it at 7 nights, Rome at 10), and Venice adds roughly $1–5.50 per night depending on the season and the property. These ranges come from several travel-cost guides, which differ by a few dollars, so treat them as planning numbers, not quotes.
+Rome and Florence charge a small city tax per person per night, paid at your accommodation (Florence caps it at 7 nights, Rome at 10), and Venice adds roughly {{p:21}} per night depending on the season and the property. These ranges come from several travel-cost guides, which differ by a few dollars, so treat them as planning numbers, not quotes.
 
 ## What 7 days costs: Rome, Florence and Venice
 
@@ -40,12 +40,12 @@ The classic first trip: three nights in Rome, two in Florence and one in Venice,
 
 | Cost (6 nights, 7 days) | Tight budget | Mid-range |
 |---|---|---|
-| Beds (including city tax) | $220–305 | $560–820 |
-| Food | $175–280 | $310–460 |
-| Local transport | $35–55 | $50–70 |
-| Rome → Florence → Venice trains | $45–75 | $65–120 |
-| Sights and museums | $60–100 | $100–150 |
-| **Total** | **about $535–815** | **about $1,085–1,620** |
+| Beds (including city tax) | {{p:22}} | {{p:23}} |
+| Food | {{p:24}} | {{p:25}} |
+| Local transport | {{p:26}} | {{p:27}} |
+| Rome → Florence → Venice trains | {{p:28}} | {{p:29}} |
+| Sights and museums | {{p:30}} | {{p:31}} |
+| **Total** | **about {{p:32}}** | **about {{p:33}}** |
 
 Venice is the most expensive stop for beds, which is why it gets one night here.
 
@@ -53,7 +53,7 @@ Venice is the most expensive stop for beds, which is why it gets one night here.
 
 #### Days 1–3: Rome
 
-Colosseum, Roman Forum and Palatine Hill on one shared ticket (€18, about $20, valid 24 hours), the Pantheon (it now charges entry, so check the current price), the Vatican Museums (€20, about $22, plus €8 for an audio guide) and a long evening walk through Trastevere. Since 1 February 2026 non-residents are reported to pay €2 to step up to the Trevi Fountain basin, so enjoy it from the square for free.
+Colosseum, Roman Forum and Palatine Hill on one shared ticket ({{p:34}}, about {{p:35}}, valid 24 hours), the Pantheon (it now charges entry, so check the current price), the Vatican Museums ({{p:36}}, about {{p:37}}, plus {{p:38}} for an audio guide) and a long evening walk through Trastevere. Since 1 February 2026 non-residents are reported to pay {{p:39}} to step up to the Trevi Fountain basin, so enjoy it from the square for free.
 
 ![The Colosseum in Rome on a sunny morning](/images/rome-colosseum.jpg)
 *Colosseum, Rome, Italy · Photo: [c1superstar](https://www.pexels.com/photo/18001389/) on [Pexels](https://www.pexels.com)*
@@ -62,21 +62,21 @@ Colosseum, Roman Forum and Palatine Hill on one shared ticket (€18, about $20,
 
 #### Days 4–5: Florence
 
-Rome to Florence is a short high-speed train ride (about 1.5 hours). Walk the Duomo area and Ponte Vecchio (free), see Michelangelo's David at the Accademia (€16, about $18) or the Uffizi (€29 online, about $32), and climb to Piazzale Michelangelo for sunset (free).
+Rome to Florence is a short high-speed train ride (about 1.5 hours). Walk the Duomo area and Ponte Vecchio (free), see Michelangelo's David at the Accademia ({{p:40}}, about {{p:41}}) or the Uffizi ({{p:42}} online, about {{p:43}}), and climb to Piazzale Michelangelo for sunset (free).
 
 ![The red dome of Florence Cathedral against a deep blue sky](/images/florence-duomo.jpg)
 *Florence Cathedral, Florence, Italy · Photo: [earth-photart](https://www.pexels.com/photo/40670716/) on [Pexels](https://www.pexels.com)*
 
 #### Days 6–7: Venice
 
-Florence to Venice is another high-speed ride of about 2 hours. Wander the car-free lanes, take the public *vaporetto* instead of a gondola, and skip the Doge's Palace (€35, about $38) if you are on a tight budget. Day visitors may have to pay a €5 entry fee on peak days; it applied on 60 days from April to July in 2026, and the 2027 dates are not announced yet, so check the official Venice portal before you go. Overnight guests are exempt but may still need to register their booking.
+Florence to Venice is another high-speed ride of about 2 hours. Wander the car-free lanes, take the public *vaporetto* instead of a gondola, and skip the Doge's Palace ({{p:44}}, about {{p:45}}) if you are on a tight budget. Day visitors may have to pay a {{p:46}} entry fee on peak days; it applied on 60 days from April to July in 2026, and the 2027 dates are not announced yet, so check the official Venice portal before you go. Overnight guests are exempt but may still need to register their booking.
 
 ![The Grand Canal in Venice with Santa Maria della Salute](/images/venice-grand-canal-salute.jpg)
 *Grand Canal, Venice, Italy · Photo: [ogphotography](https://www.pexels.com/photo/31864998/) on [Pexels](https://www.pexels.com)*
 
 ## Trains in Italy: what they really cost
 
-Book high-speed trains early. Trenitalia's cheapest advance fares are about €19.90 for Rome–Florence and Florence–Venice (about $22 each), but they are non-refundable and limited to one train; the flexible fare is roughly €50–57 (about $55–63). Rome to Venice directly runs from about €29.90 (about $33) up to €92 or more on the day. Slower regional trains have a fixed low price and do not need advance booking, so if you are in no hurry they are the cheapest way to hop between cities. Check Trenitalia and Italo side by side before you buy; both run Rome–Florence–Venice.
+Book high-speed trains early. Trenitalia's cheapest advance fares are about {{p:47}} for Rome–Florence and Florence–Venice (about {{p:48}} each), but they are non-refundable and limited to one train; the flexible fare is roughly {{p:49}}. Rome to Venice directly runs from about {{p:50}} up to {{p:51}} or more on the day. Slower regional trains have a fixed low price and do not need advance booking, so if you are in no hurry they are the cheapest way to hop between cities. Check Trenitalia and Italo side by side before you buy; both run Rome–Florence–Venice.
 
 ## Cheapest time to go
 
@@ -95,13 +95,13 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Frequently asked questions
 
-**How much money do I need for 7 days in Italy?** About $535–815 for a tight budget and $1,085–1,620 at mid-range, excluding flights, based on the route above.
+**How much money do I need for 7 days in Italy?** About {{p:52}} for a tight budget and {{p:53}} at mid-range, excluding flights, based on the route above.
 
 **Where does the money go in Italy?** Food and museum tickets are good value; central hotels in busy months and last-minute train fares are where costs climb, so book those early.
 
 **Do I need to pay extra to enter Venice?** Overnight guests do not pay the day-visitor fee, but on its peak days you may still have to register. Check the official portal for the 2027 dates before booking.
 
-**Can I do Italy for under $75 a day?** Yes, if you stay in dorms, buy lunch at bakeries and counters, walk between sights and use regional trains. Add high-speed trains and mid-priced sights and it moves toward $100.
+**Can I do Italy for under {{p:54}} a day?** Yes, if you stay in dorms, buy lunch at bakeries and counters, walk between sights and use regional trains. Add high-speed trains and mid-priced sights and it moves toward {{p:55}}.
 
 ## Book it
 

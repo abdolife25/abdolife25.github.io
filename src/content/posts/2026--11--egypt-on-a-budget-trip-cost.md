@@ -1,7 +1,7 @@
 ---
-title: "Egypt Trip Cost 2027: 7 Days for Only $490 (Flights Excluded)"
-seoTitle: "Egypt Trip Cost 2027: 7 Days for Only $490"
-description: "Egypt trip cost 2027: 7 days from about $490 (flights excluded). USD prices for Cairo and Luxor, pyramid and museum tickets, the sleeper train and food."
+title: "Egypt Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
+seoTitle: "Egypt Trip Cost 2027: 7 Days for Only {{p:2}}"
+description: "Egypt trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for Cairo and Luxor, pyramid and museum tickets, the sleeper train and food."
 pubDate: "2026-11-18T12:00:00Z"
 updatedDate: "2026-11-18T12:00:00Z"
 labels: ["Budget Travel", "Egypt", "Middle East"]
@@ -9,9 +9,9 @@ path: "/egypt-trip-cost.html"
 heroImage: "/images/egypt-giza-pyramids-sphinx.jpg"
 ---
 
-**Egypt costs roughly $40–85 a day on a tight budget and $95–180 a day at mid-range, flights and long-distance trains not included.** Food, beds and local transport are cheap. The big costs are foreigner ticket prices at the major sights and the overnight train to Luxor. The trick is to base yourself in a budget hotel, eat where locals eat, and choose which paid sights are worth it, because the Grand Egyptian Museum alone is now about $34.
+**Egypt costs roughly {{p:4}} a day on a tight budget and {{p:5}} a day at mid-range, flights and long-distance trains not included.** Food, beds and local transport are cheap. The big costs are foreigner ticket prices at the major sights and the overnight train to Luxor. The trick is to base yourself in a budget hotel, eat where locals eat, and choose which paid sights are worth it, because the Grand Egyptian Museum alone is now about {{p:6}}.
 
-*Prices checked 18 November 2026 against current travel-cost guides, ticket price lists and rail booking guides. All prices are in US dollars, converted at about EGP 54 = $1 (the pound moved between about 53.7 and 55 to the dollar in recent weeks, so Egyptian-pound prices can shift in dollar terms). Sight tickets are set in Egyptian pounds.*
+*Prices checked {{checked}} against current travel-cost guides, ticket price lists and rail booking guides. All prices are in US dollars, converted at {{fx}}. Sight tickets are set in Egyptian pounds.*
 
 <div class="inline-cta"><div><strong>Cheapest beds in Egypt are hostels and small guesthouses.</strong><span>Compare hostels in Cairo, Luxor and beyond, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=egypt-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Egypt hostels</a></div>
 
@@ -19,17 +19,17 @@ heroImage: "/images/egypt-giza-pyramids-sphinx.jpg"
 
 | | Tight budget | Mid-range |
 |---|---|---|
-| Bed | Hostel bed or budget room $15–35 | Share a 3–4 star double $25–60 each |
-| Food | $10–20 | $35–60 |
-| Local transport | $3–8 | $8–18 |
-| Sights (weekly average) | $13–20 | $26–41 |
-| **Per day** | **about $40–85** | **about $95–180** |
+| Bed | Hostel bed or budget room {{p:7}} | Share a 3–4 star double {{p:8}} each |
+| Food | {{p:9}} | {{p:10}} |
+| Local transport | {{p:11}} | {{p:12}} |
+| Sights (weekly average) | {{p:13}} | {{p:14}} |
+| **Per day** | **about {{p:15}}** | **about {{p:16}}** |
 
-These daily figures leave out the overnight train between Cairo and Luxor, which is priced separately below. Local food is where Egypt is cheapest: a *koshary* meal (rice, lentils and pasta) is about $1.70, street food and local restaurants run about $2–8 a serving, and a sit-down tourist restaurant main is about $15–35. A beer is about $3.80 and only in licensed venues. Many sit-down restaurants add about 26% service charge and VAT to the menu price, so check the bill.
+These daily figures leave out the overnight train between Cairo and Luxor, which is priced separately below. Local food is where Egypt is cheapest: a *koshary* meal (rice, lentils and pasta) is about {{p:17}}, street food and local restaurants run about {{p:18}} a serving, and a sit-down tourist restaurant main is about {{p:19}}. A beer is about {{p:20}} and only in licensed venues. Many sit-down restaurants add about 26% service charge and VAT to the menu price, so check the bill.
 
-Getting around the cities is cheap too. A Cairo metro ticket is about $0.16–0.42, an Uber from downtown to Giza is about $5, and an airport transfer is about $12–15. In Luxor, the Nile ferry is EGP 10 (under $0.20), and a short taxi ride is about EGP 80–150 ($1.50–3), so agree the fare first.
+Getting around the cities is cheap too. A Cairo metro ticket is about {{p:21}}, an Uber from downtown to Giza is about {{p:22}}, and an airport transfer is about {{p:23}}. In Luxor, the Nile ferry is {{p:24}}, and a short taxi ride is about {{p:25}}, so agree the fare first.
 
-Small tips (*baksheesh*) are expected for small services, about EGP 40–50 (about $1) each. Many nationalities also need a visa, and an e-visa is about $25 booked in advance, so check your passport before you go.
+Small tips (*baksheesh*) are expected for small services, about {{p:26}} each. Many nationalities also need a visa, and an e-visa is about {{p:27}} booked in advance, so check your passport before you go.
 
 ## What 7 days costs in Egypt
 
@@ -37,39 +37,39 @@ Seven days and six nights: two nights in Cairo, the sleeper train to Luxor, two 
 
 | Cost (6 nights, 7 days) | Tight budget | Mid-range |
 |---|---|---|
-| Beds (4 hotel nights) | $60–140 | $100–240 |
-| Food | $70–140 | $245–420 |
-| Trains, transfers and local transport | $270–305 | $340–460 |
-| Sights | $89–137 | $185–285 |
-| **Total** | **about $490–720** | **about $870–1,400** |
+| Beds (4 hotel nights) | {{p:28}} | {{p:29}} |
+| Food | {{p:30}} | {{p:31}} |
+| Trains, transfers and local transport | {{p:32}} | {{p:33}} |
+| Sights | {{p:34}} | {{p:35}} |
+| **Total** | **about {{p:36}}** | **about {{p:37}}** |
 
-The train line is the biggest single cost: a shared two-berth Standard sleeper is about $110 each way and an Elite sleeper about $125, and foreigners pay more than Egyptians. The low end uses Standard and cheap local transport, and the mid-range uses Elite plus private taxis. The sights line covers the six core tickets in the low case (Giza Plateau, the Grand Egyptian Museum, Karnak, Luxor Temple, the Valley of the Kings and Hatshepsut's temple) and adds the Citadel, the Egyptian Museum and the Great Pyramid interior in the high case; mid-range adds private guides. Add 10–15% for extras.
+The train line is the biggest single cost: a shared two-berth Standard sleeper is about {{p:38}} each way and an Elite sleeper about {{p:39}}, and foreigners pay more than Egyptians. The low end uses Standard and cheap local transport, and the mid-range uses Elite plus private taxis. The sights line covers the six core tickets in the low case (Giza Plateau, the Grand Egyptian Museum, Karnak, Luxor Temple, the Valley of the Kings and Hatshepsut's temple) and adds the Citadel, the Egyptian Museum and the Great Pyramid interior in the high case; mid-range adds private guides. Add 10–15% for extras.
 
 <div class="inline-cta"><div><strong>Book your big tickets and tours in advance.</strong><span>Compare Giza, Grand Egyptian Museum and Luxor tickets and day tours.</span></div><a class="btn sun" href="/go/tiqets.html?s=egypt-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Egypt tickets</a></div>
 
 ### Sight ticket prices for foreigners
 
-These are the foreign adult prices on a recent price list, converted at EGP 54 = $1. Prices change, so confirm at the gate or on the official ticket site.
+These are the foreign adult prices on a recent price list, converted at {{p:40}} = {{p:41}}. Prices change, so confirm at the gate or on the official ticket site.
 
 | Sight | Price (EGP) | About (USD) |
 |---|---|---|
-| Giza Plateau | 700 | $13 |
-| Great Pyramid interior (extra) | 1,500 | $28 |
-| Grand Egyptian Museum | 1,830 | $34 |
-| Egyptian Museum, Tahrir | 550 | $10 |
-| Salah El Din Citadel | 550 | $10 |
-| Karnak Temple | 600 | $11 |
-| Luxor Temple | 500 | $9 |
-| Valley of the Kings (3 tombs) | 750 | $14 |
-| Temple of Hatshepsut | 440 | $8 |
+| Giza Plateau | 700 | {{p:42}} |
+| Great Pyramid interior (extra) | 1,500 | {{p:43}} |
+| Grand Egyptian Museum | 1,830 | {{p:44}} |
+| Egyptian Museum, Tahrir | 550 | {{p:45}} |
+| Salah El Din Citadel | 550 | {{p:46}} |
+| Karnak Temple | 600 | {{p:47}} |
+| Luxor Temple | 500 | {{p:48}} |
+| Valley of the Kings (3 tombs) | 750 | {{p:49}} |
+| Temple of Hatshepsut | 440 | {{p:50}} |
 
-The Grand Egyptian Museum raised its foreigner adult ticket to EGP 1,830 on 1 November 2026. Some sources still quote EGP 1,000 for the Great Pyramid interior, so check the counter. The Standard Luxor Pass is $130 and only pays off if you visit nearly every site on the list.
+The Grand Egyptian Museum raised its foreigner adult ticket to {{p:51}} on 1 November 2026. Some sources still quote {{p:52}} for the Great Pyramid interior, so check the counter. The Standard Luxor Pass is {{p:53}} and only pays off if you visit nearly every site on the list.
 
 ### The route, day by day
 
 #### Days 1–2: Cairo and Giza
 
-Land in Cairo and spend the first day in Islamic Cairo: Khan el-Khalili bazaar is free to walk, and the Citadel is about $10. On day 2 take an Uber to the Giza Plateau (about $5 from downtown) and buy the $13 plateau ticket, with the Great Pyramid interior as an optional $28 extra. Go early in the day to avoid the heat and the crowds.
+Land in Cairo and spend the first day in Islamic Cairo: Khan el-Khalili bazaar is free to walk, and the Citadel is about {{p:54}}. On day 2 take an Uber to the Giza Plateau (about {{p:55}} from downtown) and buy the {{p:56}} plateau ticket, with the Great Pyramid interior as an optional {{p:57}} extra. Go early in the day to avoid the heat and the crowds.
 
 ![A cobbled alley in Khan el-Khalili bazaar in Cairo lined with brass lanterns and ceramics](/images/egypt-khan-el-khalili-cairo.jpg)
 *Khan el-Khalili bazaar, Cairo, Egypt · Photo: [Dounia Hussein](https://www.pexels.com/photo/31589053/) on [Pexels](https://www.pexels.com)*
@@ -79,11 +79,11 @@ Land in Cairo and spend the first day in Islamic Cairo: Khan el-Khalili bazaar i
 
 #### Day 3: Grand Egyptian Museum, then the night train
 
-Spend the morning at the Grand Egyptian Museum, which is the priciest single ticket on this trip at about $34, and add the older Egyptian Museum in Tahrir for about $10 if you have time. In the evening, take the sleeper from Cairo to Luxor. Sleepers leave from a different station (Cairo Upper Egypt) than the day trains, so allow a taxi or Uber, and arrive 30 minutes early. Sleeper bookings open four to five months ahead, so book early for November to February.
+Spend the morning at the Grand Egyptian Museum, which is the priciest single ticket on this trip at about {{p:58}}, and add the older Egyptian Museum in Tahrir for about {{p:59}} if you have time. In the evening, take the sleeper from Cairo to Luxor. Sleepers leave from a different station (Cairo Upper Egypt) than the day trains, so allow a taxi or Uber, and arrive 30 minutes early. Sleeper bookings open four to five months ahead, so book early for November to February.
 
 #### Days 4–5: Luxor
 
-Arrive in Luxor in the morning. Spend the east bank day at Karnak (about $11) and Luxor Temple (about $9), and the west bank day at the Valley of the Kings (about $14 for three tombs) and Hatshepsut's temple (about $8). Tutankhamun's tomb is an extra EGP 700 (about $13). A guesthouse on the west bank runs about $18 a night, and a Nile-view dinner is about $18.
+Arrive in Luxor in the morning. Spend the east bank day at Karnak (about {{p:60}}) and Luxor Temple (about {{p:61}}), and the west bank day at the Valley of the Kings (about {{p:62}} for three tombs) and Hatshepsut's temple (about {{p:63}}). Tutankhamun's tomb is an extra {{p:64}}. A guesthouse on the west bank runs about {{p:65}} a night, and a Nile-view dinner is about {{p:66}}.
 
 ![Giant carved sandstone columns in the Great Hypostyle Hall at Karnak Temple in Luxor](/images/egypt-karnak-temple-columns.jpg)
 *Karnak Temple, Luxor, Egypt · Photo: [Meum Mare](https://www.pexels.com/photo/16971317/) on [Pexels](https://www.pexels.com)*
@@ -110,13 +110,13 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Frequently asked questions
 
-**How much money do I need for 7 days in Egypt?** About $490–720 for a tight budget and $870–1,400 at mid-range, excluding flights and visa, based on the Cairo and Luxor route above. The sleeper train is the biggest single cost.
+**How much money do I need for 7 days in Egypt?** About {{p:67}} for a tight budget and {{p:68}} at mid-range, excluding flights and visa, based on the Cairo and Luxor route above. The sleeper train is the biggest single cost.
 
-**Is Egypt cheap to visit?** Daily costs are low, especially food, local transport and beds. The sight tickets are high for foreigners, and the Grand Egyptian Museum is about $34 alone.
+**Is Egypt cheap to visit?** Daily costs are low, especially food, local transport and beds. The sight tickets are high for foreigners, and the Grand Egyptian Museum is about {{p:69}} alone.
 
 **Why are tickets so expensive for foreigners?** Egypt charges foreigners much higher fares and entry fees than Egyptians for trains and sights. Always buy the foreigner price, because buying a local fare can lead to fines.
 
-**How much is the train from Cairo to Luxor?** The sleeper is about $110 each way for a shared Standard berth and about $125 for Elite. Book through Abela's own site or an agency such as Trainsegypt.
+**How much is the train from Cairo to Luxor?** The sleeper is about {{p:70}} each way for a shared Standard berth and about {{p:71}} for Elite. Book through Abela's own site or an agency such as Trainsegypt.
 
 **When is the cheapest time to visit Egypt?** June to August is cheapest but very hot. November, March and October balance weather and price.
 

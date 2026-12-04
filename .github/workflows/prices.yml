@@ -1,0 +1,28 @@
+name: Monthly exchange rates for guide prices
+on:
+  schedule:
+    - cron: '7 4 1 * *'    # 1st of every month, 06:07 Cairo
+    - cron: '7 4 15 12 *'  # trial run, 15 December
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  rates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/prices/fetch-rates.mjs
+      - run: node scripts/prices/apply.mjs --fx
+      - name: Commit and redeploy (approved to go live without review)
+        run: |
+          git config user.name "voyagelo-bot"; git config user.email "bot@voyagelo.com"
+          git add -A src/data/prices src/content/posts reports
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Monthly exchange rates $(date -u +%Y-%m-%d)"
+          git push
+          gh workflow run deploy.yml
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

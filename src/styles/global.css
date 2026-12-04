@@ -299,3 +299,4 @@ dialog.search .searchfield{border:0;border-bottom:1px solid var(--line);border-r
 .hotel-search h2{margin:0 0 6px;font-size:1.25rem}
 .hotel-search p{margin:0 0 12px;color:var(--mute);font-size:.9rem}
 .hotel-search-box{min-height:240px}
+.price-check.stale{color:#b45309;font-weight:600}

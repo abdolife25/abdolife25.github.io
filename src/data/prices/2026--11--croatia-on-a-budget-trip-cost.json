@@ -1,0 +1,1483 @@
+{
+ "post": "2026--11--croatia-on-a-budget-trip-cost",
+ "path": "/croatia-trip-cost.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.1,
+  "text": "about €1 = $1.10, and euro prices are shown where they matter",
+  "date": "2026-11-18"
+ },
+ "checked": "2026-11-18",
+ "items": {
+  "1": {
+   "kind": "u",
+   "text": "$425",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 425,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "title",
+   "context": "Croatia Trip Cost 2027: 7 Days for Only $425 (Flights Excluded)",
+   "section": "",
+   "alias": {
+    "of": "34",
+    "map": [
+     0
+    ]
+   }
+  },
+  "2": {
+   "kind": "u",
+   "text": "$425",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 425,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "seoTitle",
+   "context": "Croatia Trip Cost 2027: 7 Days for Only $425",
+   "section": "",
+   "alias": {
+    "of": "34",
+    "map": [
+     0
+    ]
+   }
+  },
+  "3": {
+   "kind": "u",
+   "text": "$425",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 425,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "description",
+   "context": "Croatia trip cost 2027: 7 days from about $425 (flights excluded). USD prices for hostels, hotels, food, buses, Dubrovnik walls and Plitvice tickets.",
+   "section": "",
+   "alias": {
+    "of": "34",
+    "map": [
+     0
+    ]
+   }
+  },
+  "4": {
+   "kind": "u",
+   "text": "$65–110",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 110,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Croatia costs roughly $65–110 a day on a tight budget and $160–255 a day at mid-range, flights not included.** The country is cheapest inland and in the shoulder months, and most expensive on the islands and in Dubrovnik in July and August. The trick is to sleep in Zagreb and Split, ride the buses, eat bakery and konoba food, and book park tickets outside summer.",
+   "section": "",
+   "alias": {
+    "of": "14",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "5": {
+   "kind": "u",
+   "text": "$160–255",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 160,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 255,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Croatia costs roughly $65–110 a day on a tight budget and $160–255 a day at mid-range, flights not included.** The country is cheapest inland and in the shoulder months, and most expensive on the islands and in Dubrovnik in July and August. The trick is to sleep in Zagreb and Split, ride the buses, eat bakery and konoba food, and book park tickets outside summer.",
+   "section": "",
+   "alias": {
+    "of": "15",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "6": {
+   "kind": "u",
+   "text": "$28–50",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $28–50 | 3-star hotel room $88–132 |",
+   "section": "What Croatia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 2,
+    "col": 1,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "u",
+   "text": "$88–132",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 88,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 132,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $28–50 | 3-star hotel room $88–132 |",
+   "section": "What Croatia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 2,
+    "col": 2,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "u",
+   "text": "$22–33",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 33,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $22–33 | $44–66 |",
+   "section": "What Croatia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "u",
+   "text": "$44–66",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 44,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 66,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $22–33 | $44–66 |",
+   "section": "What Croatia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "u",
+   "text": "$6–11",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $6–11 | $11–22 |",
+   "section": "What Croatia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 4,
+    "col": 1,
+    "label": "Local transport",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "u",
+   "text": "$11–22",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $6–11 | $11–22 |",
+   "section": "What Croatia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 4,
+    "col": 2,
+    "label": "Local transport",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "u",
+   "text": "$9–17",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $9–17 | $17–33 |",
+   "section": "What Croatia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 5,
+    "col": 1,
+    "label": "Sights",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "u",
+   "text": "$17–33",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 33,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $9–17 | $17–33 |",
+   "section": "What Croatia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 5,
+    "col": 2,
+    "label": "Sights",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "u",
+   "text": "$65–110",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 110,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $65–110** | **about $160–255** |",
+   "section": "What Croatia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 6,
+    "col": 1,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "15": {
+   "kind": "u",
+   "text": "$160–255",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 160,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 255,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $65–110** | **about $160–255** |",
+   "section": "What Croatia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 6,
+    "col": 2,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€2–3.50 ($2–4)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 3.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Street food is the budget trick: a bakery *burek* costs about €2–3.50 ($2–4), a pizza slice €2.50–4 and *ćevapi* €8–12 in Split. A main course in a non-tourist konoba (a family-run tavern) runs about €15–20 ($17–22), and a half-litre beer is €3–5. A city bus ticket in Split costs about €1.30–1.50, and a Zagreb tram or bus ride is about €0.53 if you buy ahead. These ranges come from several current",
+   "section": "What Croatia costs per day (2027)"
+  },
+  "17": {
+   "kind": "l",
+   "text": "€2.50–4",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Street food is the budget trick: a bakery *burek* costs about €2–3.50 ($2–4), a pizza slice €2.50–4 and *ćevapi* €8–12 in Split. A main course in a non-tourist konoba (a family-run tavern) runs about €15–20 ($17–22), and a half-litre beer is €3–5. A city bus ticket in Split costs about €1.30–1.50, and a Zagreb tram or bus ride is about €0.53 if you buy ahead. These ranges come from several current",
+   "section": "What Croatia costs per day (2027)"
+  },
+  "18": {
+   "kind": "l",
+   "text": "€8–12",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Street food is the budget trick: a bakery *burek* costs about €2–3.50 ($2–4), a pizza slice €2.50–4 and *ćevapi* €8–12 in Split. A main course in a non-tourist konoba (a family-run tavern) runs about €15–20 ($17–22), and a half-litre beer is €3–5. A city bus ticket in Split costs about €1.30–1.50, and a Zagreb tram or bus ride is about €0.53 if you buy ahead. These ranges come from several current",
+   "section": "What Croatia costs per day (2027)"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€15–20 ($17–22)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Street food is the budget trick: a bakery *burek* costs about €2–3.50 ($2–4), a pizza slice €2.50–4 and *ćevapi* €8–12 in Split. A main course in a non-tourist konoba (a family-run tavern) runs about €15–20 ($17–22), and a half-litre beer is €3–5. A city bus ticket in Split costs about €1.30–1.50, and a Zagreb tram or bus ride is about €0.53 if you buy ahead. These ranges come from several current",
+   "section": "What Croatia costs per day (2027)"
+  },
+  "20": {
+   "kind": "l",
+   "text": "€3–5",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Street food is the budget trick: a bakery *burek* costs about €2–3.50 ($2–4), a pizza slice €2.50–4 and *ćevapi* €8–12 in Split. A main course in a non-tourist konoba (a family-run tavern) runs about €15–20 ($17–22), and a half-litre beer is €3–5. A city bus ticket in Split costs about €1.30–1.50, and a Zagreb tram or bus ride is about €0.53 if you buy ahead. These ranges come from several current",
+   "section": "What Croatia costs per day (2027)"
+  },
+  "21": {
+   "kind": "l",
+   "text": "€1.30–1.50",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.3,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 1.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Street food is the budget trick: a bakery *burek* costs about €2–3.50 ($2–4), a pizza slice €2.50–4 and *ćevapi* €8–12 in Split. A main course in a non-tourist konoba (a family-run tavern) runs about €15–20 ($17–22), and a half-litre beer is €3–5. A city bus ticket in Split costs about €1.30–1.50, and a Zagreb tram or bus ride is about €0.53 if you buy ahead. These ranges come from several current",
+   "section": "What Croatia costs per day (2027)"
+  },
+  "22": {
+   "kind": "l",
+   "text": "€0.53",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 0.53,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Street food is the budget trick: a bakery *burek* costs about €2–3.50 ($2–4), a pizza slice €2.50–4 and *ćevapi* €8–12 in Split. A main course in a non-tourist konoba (a family-run tavern) runs about €15–20 ($17–22), and a half-litre beer is €3–5. A city bus ticket in Split costs about €1.30–1.50, and a Zagreb tram or bus ride is about €0.53 if you buy ahead. These ranges come from several current",
+   "section": "What Croatia costs per day (2027)"
+  },
+  "23": {
+   "kind": "l",
+   "text": "€20–35",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm beds vary most by city. One recent guide lists Zagreb dorms at about €20–35 and Split at about €10–50 depending on the month, while peak-summer Hvar runs €40–70 and Dubrovnik is the most expensive of all.",
+   "section": "What Croatia costs per day (2027)"
+  },
+  "24": {
+   "kind": "l",
+   "text": "€10–50",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm beds vary most by city. One recent guide lists Zagreb dorms at about €20–35 and Split at about €10–50 depending on the month, while peak-summer Hvar runs €40–70 and Dubrovnik is the most expensive of all.",
+   "section": "What Croatia costs per day (2027)"
+  },
+  "25": {
+   "kind": "l",
+   "text": "€40–70",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm beds vary most by city. One recent guide lists Zagreb dorms at about €20–35 and Split at about €10–50 depending on the month, while peak-summer Hvar runs €40–70 and Dubrovnik is the most expensive of all.",
+   "section": "What Croatia costs per day (2027)"
+  },
+  "26": {
+   "kind": "u",
+   "text": "$165–265",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 165,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 265,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds | $165–265 | $530–790 |",
+   "section": "What 7 days costs in Croatia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 2,
+    "col": 1,
+    "label": "Beds",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "27": {
+   "kind": "u",
+   "text": "$530–790",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 530,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 790,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds | $165–265 | $530–790 |",
+   "section": "What 7 days costs in Croatia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 2,
+    "col": 2,
+    "label": "Beds",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "28": {
+   "kind": "u",
+   "text": "$155–230",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 155,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 230,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $155–230 | $310–460 |",
+   "section": "What 7 days costs in Croatia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "29": {
+   "kind": "u",
+   "text": "$310–460",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 310,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 460,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $155–230 | $310–460 |",
+   "section": "What 7 days costs in Croatia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "30": {
+   "kind": "u",
+   "text": "$55–85",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 55,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 85,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Buses and local transport | $55–85 | $75–130 |",
+   "section": "What 7 days costs in Croatia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 4,
+    "col": 1,
+    "label": "Buses and local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "31": {
+   "kind": "u",
+   "text": "$75–130",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 130,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Buses and local transport | $55–85 | $75–130 |",
+   "section": "What 7 days costs in Croatia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 4,
+    "col": 2,
+    "label": "Buses and local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "32": {
+   "kind": "u",
+   "text": "$50–110",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 110,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights and day trips | $50–110 | $65–165 |",
+   "section": "What 7 days costs in Croatia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 5,
+    "col": 1,
+    "label": "Sights and day trips",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "33": {
+   "kind": "u",
+   "text": "$65–165",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 165,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights and day trips | $50–110 | $65–165 |",
+   "section": "What 7 days costs in Croatia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 5,
+    "col": 2,
+    "label": "Sights and day trips",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "34": {
+   "kind": "u",
+   "text": "$425–690",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 425,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 690,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $425–690** | **about $980–1,550** |",
+   "section": "What 7 days costs in Croatia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 6,
+    "col": 1,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "35": {
+   "kind": "u",
+   "text": "$980–1,550",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 980,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1550,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $425–690** | **about $980–1,550** |",
+   "section": "What 7 days costs in Croatia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 6,
+    "col": 2,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "36": {
+   "kind": "l",
+   "text": "€20",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Start in Zagreb, the cheapest big city in the country: dorm beds from about €20 and a day ticket for trams and buses of just under €4. Spend a day walking the Upper Town (free), then take a bus to Plitvice Lakes National Park, a chain of waterfalls and turquoise lakes. Adult tickets cost €10 from November to March, €23.50 in April, May and October, and €40 from June to September, so this is the si",
+   "section": "Days 1–2: Zagreb and Plitvice Lakes"
+  },
+  "37": {
+   "kind": "l",
+   "text": "€4",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Start in Zagreb, the cheapest big city in the country: dorm beds from about €20 and a day ticket for trams and buses of just under €4. Spend a day walking the Upper Town (free), then take a bus to Plitvice Lakes National Park, a chain of waterfalls and turquoise lakes. Adult tickets cost €10 from November to March, €23.50 in April, May and October, and €40 from June to September, so this is the si",
+   "section": "Days 1–2: Zagreb and Plitvice Lakes"
+  },
+  "38": {
+   "kind": "l",
+   "text": "€10",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Start in Zagreb, the cheapest big city in the country: dorm beds from about €20 and a day ticket for trams and buses of just under €4. Spend a day walking the Upper Town (free), then take a bus to Plitvice Lakes National Park, a chain of waterfalls and turquoise lakes. Adult tickets cost €10 from November to March, €23.50 in April, May and October, and €40 from June to September, so this is the si",
+   "section": "Days 1–2: Zagreb and Plitvice Lakes"
+  },
+  "39": {
+   "kind": "l",
+   "text": "€23.50",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 23.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Start in Zagreb, the cheapest big city in the country: dorm beds from about €20 and a day ticket for trams and buses of just under €4. Spend a day walking the Upper Town (free), then take a bus to Plitvice Lakes National Park, a chain of waterfalls and turquoise lakes. Adult tickets cost €10 from November to March, €23.50 in April, May and October, and €40 from June to September, so this is the si",
+   "section": "Days 1–2: Zagreb and Plitvice Lakes"
+  },
+  "40": {
+   "kind": "l",
+   "text": "€40",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Start in Zagreb, the cheapest big city in the country: dorm beds from about €20 and a day ticket for trams and buses of just under €4. Spend a day walking the Upper Town (free), then take a bus to Plitvice Lakes National Park, a chain of waterfalls and turquoise lakes. Adult tickets cost €10 from November to March, €23.50 in April, May and October, and €40 from June to September, so this is the si",
+   "section": "Days 1–2: Zagreb and Plitvice Lakes"
+  },
+  "41": {
+   "kind": "l",
+   "text": "€7",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Split is the budget base of the coast. Walk Diocletian's Palace, the Roman-era old town, for free, then pay for the extras you want: the palace cellars are about €7 and the cathedral bell tower about €6. Use a day for Krka National Park, which costs €7 from November to March, €20 in April, May and October, and €40 from June to September. A guided Krka day tour from Split is about €50–70 plus the p",
+   "section": "Days 3–5: Split and Krka"
+  },
+  "42": {
+   "kind": "l",
+   "text": "€6",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Split is the budget base of the coast. Walk Diocletian's Palace, the Roman-era old town, for free, then pay for the extras you want: the palace cellars are about €7 and the cathedral bell tower about €6. Use a day for Krka National Park, which costs €7 from November to March, €20 in April, May and October, and €40 from June to September. A guided Krka day tour from Split is about €50–70 plus the p",
+   "section": "Days 3–5: Split and Krka"
+  },
+  "43": {
+   "kind": "l",
+   "text": "€7",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Split is the budget base of the coast. Walk Diocletian's Palace, the Roman-era old town, for free, then pay for the extras you want: the palace cellars are about €7 and the cathedral bell tower about €6. Use a day for Krka National Park, which costs €7 from November to March, €20 in April, May and October, and €40 from June to September. A guided Krka day tour from Split is about €50–70 plus the p",
+   "section": "Days 3–5: Split and Krka"
+  },
+  "44": {
+   "kind": "l",
+   "text": "€20",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Split is the budget base of the coast. Walk Diocletian's Palace, the Roman-era old town, for free, then pay for the extras you want: the palace cellars are about €7 and the cathedral bell tower about €6. Use a day for Krka National Park, which costs €7 from November to March, €20 in April, May and October, and €40 from June to September. A guided Krka day tour from Split is about €50–70 plus the p",
+   "section": "Days 3–5: Split and Krka"
+  },
+  "45": {
+   "kind": "l",
+   "text": "€40",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Split is the budget base of the coast. Walk Diocletian's Palace, the Roman-era old town, for free, then pay for the extras you want: the palace cellars are about €7 and the cathedral bell tower about €6. Use a day for Krka National Park, which costs €7 from November to March, €20 in April, May and October, and €40 from June to September. A guided Krka day tour from Split is about €50–70 plus the p",
+   "section": "Days 3–5: Split and Krka"
+  },
+  "46": {
+   "kind": "l",
+   "text": "€50–70",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Split is the budget base of the coast. Walk Diocletian's Palace, the Roman-era old town, for free, then pay for the extras you want: the palace cellars are about €7 and the cathedral bell tower about €6. Use a day for Krka National Park, which costs €7 from November to March, €20 in April, May and October, and €40 from June to September. A guided Krka day tour from Split is about €50–70 plus the p",
+   "section": "Days 3–5: Split and Krka"
+  },
+  "47": {
+   "kind": "l",
+   "text": "€8.50",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Split is the budget base of the coast. Walk Diocletian's Palace, the Roman-era old town, for free, then pay for the extras you want: the palace cellars are about €7 and the cathedral bell tower about €6. Use a day for Krka National Park, which costs €7 from November to March, €20 in April, May and October, and €40 from June to September. A guided Krka day tour from Split is about €50–70 plus the p",
+   "section": "Days 3–5: Split and Krka"
+  },
+  "48": {
+   "kind": "l",
+   "text": "€6",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The bus from Split to Dubrovnik takes about 3 hours 45 minutes, and FlixBus fares start from about €6 if you book early. The old town's city walls are the big expense: €40 from March to October and €15 from November to February, and the ticket also covers Fort Lovrijenac. Walk the walls in the morning, then eat outside the old town, where prices are lower than inside the walls (a beer can cost up ",
+   "section": "Days 6–7: Dubrovnik"
+  },
+  "49": {
+   "kind": "l",
+   "text": "€40",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The bus from Split to Dubrovnik takes about 3 hours 45 minutes, and FlixBus fares start from about €6 if you book early. The old town's city walls are the big expense: €40 from March to October and €15 from November to February, and the ticket also covers Fort Lovrijenac. Walk the walls in the morning, then eat outside the old town, where prices are lower than inside the walls (a beer can cost up ",
+   "section": "Days 6–7: Dubrovnik"
+  },
+  "50": {
+   "kind": "l",
+   "text": "€15",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The bus from Split to Dubrovnik takes about 3 hours 45 minutes, and FlixBus fares start from about €6 if you book early. The old town's city walls are the big expense: €40 from March to October and €15 from November to February, and the ticket also covers Fort Lovrijenac. Walk the walls in the morning, then eat outside the old town, where prices are lower than inside the walls (a beer can cost up ",
+   "section": "Days 6–7: Dubrovnik"
+  },
+  "51": {
+   "kind": "l",
+   "text": "€8",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The bus from Split to Dubrovnik takes about 3 hours 45 minutes, and FlixBus fares start from about €6 if you book early. The old town's city walls are the big expense: €40 from March to October and €15 from November to February, and the ticket also covers Fort Lovrijenac. Walk the walls in the morning, then eat outside the old town, where prices are lower than inside the walls (a beer can cost up ",
+   "section": "Days 6–7: Dubrovnik"
+  },
+  "52": {
+   "kind": "u",
+   "text": "$425–690",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 425,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 690,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in Croatia?** About $425–690 for a tight budget with dorm beds and $980–1,550 at mid-range, excluding flights, based on the route above. The low end needs a quieter month.",
+   "section": "Frequently asked questions",
+   "alias": {
+    "of": "34",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "53": {
+   "kind": "u",
+   "text": "$980–1,550",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 980,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1550,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in Croatia?** About $425–690 for a tight budget with dorm beds and $980–1,550 at mid-range, excluding flights, based on the route above. The low end needs a quieter month.",
+   "section": "Frequently asked questions",
+   "alias": {
+    "of": "35",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "54": {
+   "kind": "l",
+   "text": "€40",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Croatia cheaper in the off-season?** Yes. Plitvice drops from €40 to €10 and the Dubrovnik walls from €40 to €15 in winter, and beds are cheaper, but some services close, so check opening hours.",
+   "section": "Frequently asked questions"
+  },
+  "55": {
+   "kind": "l",
+   "text": "€10",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Croatia cheaper in the off-season?** Yes. Plitvice drops from €40 to €10 and the Dubrovnik walls from €40 to €15 in winter, and beds are cheaper, but some services close, so check opening hours.",
+   "section": "Frequently asked questions"
+  },
+  "56": {
+   "kind": "l",
+   "text": "€40",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Croatia cheaper in the off-season?** Yes. Plitvice drops from €40 to €10 and the Dubrovnik walls from €40 to €15 in winter, and beds are cheaper, but some services close, so check opening hours.",
+   "section": "Frequently asked questions"
+  },
+  "57": {
+   "kind": "l",
+   "text": "€15",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Croatia cheaper in the off-season?** Yes. Plitvice drops from €40 to €10 and the Dubrovnik walls from €40 to €15 in winter, and beds are cheaper, but some services close, so check opening hours.",
+   "section": "Frequently asked questions"
+  },
+  "58": {
+   "kind": "l",
+   "text": "€6",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Can I get from Split to Dubrovnik cheaply?** Yes. FlixBus runs at least seven trips a day, takes about 3 hours 45 minutes and starts from about €6 when booked early.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "18 November 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.10, and euro prices are shown where they matter"
+  }
+ }
+}

@@ -1,5 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { withPrices } from './lib/prices.mjs';
 
 const shape = z.object({
   title: z.string(),
@@ -15,6 +16,6 @@ const shape = z.object({
 });
 const gen = ({ entry }: { entry: string }) => entry.replace(/\.md$/, '');
 export const collections = {
-  posts: defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/posts', generateId: gen }), schema: shape }),
+  posts: defineCollection({ loader: withPrices(glob({ pattern: '**/*.md', base: './src/content/posts', generateId: gen })), schema: shape }),
   pages: defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/pages', generateId: gen }), schema: shape }),
 };
