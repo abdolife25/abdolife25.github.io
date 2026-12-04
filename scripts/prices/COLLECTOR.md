@@ -34,9 +34,11 @@ This is the instruction sheet for the monthly price run on voyagelo.com. Abdelra
 4. Run `node scripts/prices/apply.mjs` then `npm run build`. The build must pass. Read
    `reports/prices/<date>.md`. Changes over 25% or without a source are NOT applied: they are listed
    as flagged and stay at the old price.
-5. Commit everything (database, posts' updatedDate, report) to `main` with the message
+5. Rebuild the trip plan PDFs so they carry the new prices:
+   `NODE_PATH=$(npm root -g) node scripts/make-plan-pdfs.mjs` (after the build). Each must stay 4 pages.
+6. Commit everything (database, posts' updatedDate, report, PDFs) to `main` with the message
    `Monthly price update <date>` and push. The push deploys the site.
-6. If the Claude Docs tools are available, add one row to the "Daily Log" sheet of
+7. If the Claude Docs tools are available, add one row to the "Daily Log" sheet of
    "Voyagelo Team To-Do & KPI Log" (https://claude.ai/artifact/RvGkGJ6pFv46bwwf1MQees): date, a one-line
    summary (prices changed, flagged, posts checked), owner Claude, task 130. Then send Abdelrahman a short
    summary with the flagged prices, if any.
