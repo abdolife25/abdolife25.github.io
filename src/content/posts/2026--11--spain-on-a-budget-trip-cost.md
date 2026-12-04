@@ -1,7 +1,7 @@
 ---
-title: "Spain Trip Cost 2027: 7 Days From About $430 (Flights Excluded)"
-seoTitle: "Spain Trip Cost 2027: 7 Days From $430"
-description: "Spain trip cost 2027: 7 days in Barcelona, Madrid and Seville from about $430 (flights excluded). USD prices for dorms, set lunches, trains, tickets."
+title: "Spain Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excluded)"
+seoTitle: "Spain Trip Cost 2027: 7 Days From {{p:2}}"
+description: "Spain trip cost 2027: 7 days in Barcelona, Madrid and Seville from about {{p:3}} (flights excluded). USD prices for dorms, set lunches, trains, tickets."
 pubDate: "2026-11-21T12:00:00Z"
 updatedDate: "2026-11-21T12:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
@@ -9,9 +9,9 @@ path: "/spain-trip-cost.html"
 heroImage: "/images/spain-seville-plaza-de-espana.jpg"
 ---
 
-**Spain costs roughly $60–100 a day on a tight budget and $140–230 a day at mid-range, flights not included.** It is cheapest in Seville and Granada and outside July and August, and most expensive in Barcelona and on the islands in summer. The budget tricks are the same everywhere: sleep in a dorm, eat the *menú del día* (set lunch), book high-speed trains early and pay for only the two or three sights you really want.
+**Spain costs roughly {{p:4}} a day on a tight budget and {{p:5}} a day at mid-range, flights not included.** It is cheapest in Seville and Granada and outside July and August, and most expensive in Barcelona and on the islands in summer. The budget tricks are the same everywhere: sleep in a dorm, eat the *menú del día* (set lunch), book high-speed trains early and pay for only the two or three sights you really want.
 
-*Prices checked 20 November 2026 against current travel-cost guides, ticket pages and rail operators. All prices are in US dollars, converted at about €1 = $1.10 (the reference rate on 17 November was 1.0989), and euro prices are shown where they matter.*
+*Prices checked {{checked}} against current travel-cost guides, ticket pages and rail operators. All prices are in US dollars, converted at {{fx}}.*
 
 <div class="inline-cta"><div><strong>Cheapest beds in Spain are hostel dorms.</strong><span>Compare hostels in Barcelona, Madrid and Seville, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=spain-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Spain hostels</a></div>
 
@@ -19,15 +19,15 @@ heroImage: "/images/spain-seville-plaza-de-espana.jpg"
 
 | | Tight budget | Mid-range |
 |---|---|---|
-| Bed | Hostel dorm $20–38 | Share a 3-star double $40–140 each |
-| Food | $22–35 | $50–75 |
-| Local transport | $4–7 | $13–20 |
-| Sights | $5–15 | $15–30 |
-| **Per day** | **about $60–100** | **about $140–230** |
+| Bed | Hostel dorm {{p:6}} | Share a 3-star double {{p:7}} each |
+| Food | {{p:8}} | {{p:9}} |
+| Local transport | {{p:10}} | {{p:11}} |
+| Sights | {{p:12}} | {{p:13}} |
+| **Per day** | **about {{p:14}}** | **about {{p:15}}** |
 
-The *menú del día* is the budget trick: three courses, a drink and bread for about €12–18 ($13–20) on weekdays. Paid tapas run about €2–8 ($2.20–8.80) each in Madrid, Barcelona and Seville, while in Granada and a few other cities a tapa comes free with a drink of about €2.50 ($2.75). One thing to know: Catalonia (including Barcelona) adds a tourist tax of about €2.25–4 ($2.50–4.40) per person per night, so ask whether it is already in your price.
+The *menú del día* is the budget trick: three courses, a drink and bread for about {{p:16}} on weekdays. Paid tapas run about {{p:17}} each in Madrid, Barcelona and Seville, while in Granada and a few other cities a tapa comes free with a drink of about {{p:18}}. One thing to know: Catalonia (including Barcelona) adds a tourist tax of about {{p:19}} per person per night, so ask whether it is already in your price.
 
-Dorm prices vary by city. One guide lists Madrid dorms at €20–30, Barcelona €25–35, Seville €18–28 and Granada €15–25, while another puts a dorm bed at about $13–16, so treat these as planning ranges, not quotes. Mid-range hotels are listed at about €120–200 in Madrid, €150–250 in Barcelona and €70–120 in Seville per room per night, which is why Seville and Granada are the cheap bases.
+Dorm prices vary by city. One guide lists Madrid dorms at {{p:20}}, Barcelona {{p:21}}, Seville {{p:22}} and Granada {{p:23}}, while another puts a dorm bed at about {{p:24}}, so treat these as planning ranges, not quotes. Mid-range hotels are listed at about {{p:25}} in Madrid, {{p:26}} in Barcelona and {{p:27}} in Seville per room per night, which is why Seville and Granada are the cheap bases.
 
 ![A courtyard of the Alhambra in Granada seen through a carved arch, with a long reflecting pool](/images/spain-granada-alhambra-courtyard.jpg)
 *The Alhambra, Granada, Spain · Photo: [Javier Gallegos](https://www.pexels.com/photo/12313586/) on [Pexels](https://www.pexels.com)*
@@ -38,13 +38,13 @@ Seven days and six nights on a Barcelona, Madrid and Seville route using high-sp
 
 | Cost (6 nights, 7 days) | Tight budget | Mid-range |
 |---|---|---|
-| Beds and tourist tax | $145–215 | $380–630 |
-| Food | $155–245 | $350–525 |
-| Trains and local transport | $80–155 | $140–250 |
-| Sights | $50–70 | $120–220 |
-| **Total** | **about $430–685** | **about $990–1,625** |
+| Beds and tourist tax | {{p:28}} | {{p:29}} |
+| Food | {{p:30}} | {{p:31}} |
+| Trains and local transport | {{p:32}} | {{p:33}} |
+| Sights | {{p:34}} | {{p:35}} |
+| **Total** | **about {{p:36}}** | **about {{p:37}}** |
 
-The low end assumes dorm beds, trains booked well ahead and the set lunch as your main meal. Mid-range assumes a shared double in a 3-star hotel (the beds line is per person). In July and August expect the high end or more in Barcelona and on the islands. Add 10–15% for extras. As a check, one backpacker guide puts a social, hostel-based week at about $472 and another guide puts the average traveler at about $135 a day, both inside these ranges.
+The low end assumes dorm beds, trains booked well ahead and the set lunch as your main meal. Mid-range assumes a shared double in a 3-star hotel (the beds line is per person). In July and August expect the high end or more in Barcelona and on the islands. Add 10–15% for extras. As a check, one backpacker guide puts a social, hostel-based week at about {{p:38}} and another guide puts the average traveler at about {{p:39}} a day, both inside these ranges.
 
 <div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Sagrada Família, Park Güell and Madrid museums in advance.</span></div><a class="btn sun" href="/go/tiqets.html?s=spain-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Spain tickets</a></div>
 
@@ -52,7 +52,7 @@ The low end assumes dorm beds, trains booked well ahead and the set lunch as you
 
 #### Days 1–2: Barcelona
 
-Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for about €12.55 ($13.80), which covers two days easily. The big sight is the Sagrada Família: €26 ($29) for the basilica with the audioguide app, or €36 ($40) with the tower, which you climb by lift and leave by a narrow spiral staircase of about 300 steps. It sells out two to four weeks ahead in peak season, so book on the official site. Park Güell's paid Monumental Zone costs €18 ($20) for timed entry, but the wooded parts and the Turó de les Tres Creus viewpoint are free with no booking. Casa Batlló starts from about €29 ($32) online and La Pedrera from €25 ($28), so most budget travelers pick one or skip both and walk the Gothic Quarter and the beach for free.
+Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for about {{p:40}}, which covers two days easily. The big sight is the Sagrada Família: {{p:41}} for the basilica with the audioguide app, or {{p:42}} with the tower, which you climb by lift and leave by a narrow spiral staircase of about 300 steps. It sells out two to four weeks ahead in peak season, so book on the official site. Park Güell's paid Monumental Zone costs {{p:43}} for timed entry, but the wooded parts and the Turó de les Tres Creus viewpoint are free with no booking. Casa Batlló starts from about {{p:44}} online and La Pedrera from {{p:45}}, so most budget travelers pick one or skip both and walk the Gothic Quarter and the beach for free.
 
 ![The mosaic spire of a Gaudí gatehouse at Park Güell with the Barcelona skyline behind](/images/spain-barcelona-park-guell.jpg)
 *Park Güell, Barcelona, Spain · Photo: [Svitlana Shakalova](https://www.pexels.com/photo/34957023/) on [Pexels](https://www.pexels.com)*
@@ -68,7 +68,7 @@ Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for abou
 
 #### Days 3–4: Madrid
 
-Take the high-speed train to Madrid (about 2.5 to 3.5 hours). Booked ahead, one traveler paid just €19 ($21) on Ouigo, while AVE and same-day fares cost more, so compare Renfe, Ouigo, Iryo and Avlo. In Madrid a 10-trip metro card is about €12.20 ($13.40). The Prado costs €15 ($16.50) and is free in the last two hours daily (Monday to Saturday 6–8 pm, Sunday 5–7 pm), and the Reina Sofía is free after 7 pm on Monday and Wednesday to Saturday. Plan your evenings around those free slots, and eat a set lunch near the museums.
+Take the high-speed train to Madrid (about 2.5 to 3.5 hours). Booked ahead, one traveler paid just {{p:46}} on Ouigo, while AVE and same-day fares cost more, so compare Renfe, Ouigo, Iryo and Avlo. In Madrid a 10-trip metro card is about {{p:47}}. The Prado costs {{p:48}} and is free in the last two hours daily (Monday to Saturday 6–8 pm, Sunday 5–7 pm), and the Reina Sofía is free after 7 pm on Monday and Wednesday to Saturday. Plan your evenings around those free slots, and eat a set lunch near the museums.
 
 ![The red facade and equestrian statue in Madrid's Plaza Mayor](/images/spain-madrid-plaza-mayor.jpg)
 *Plaza Mayor, Madrid, Spain · Photo: [jibarofoto](https://www.pexels.com/photo/14366474/) on [Pexels](https://www.pexels.com)*
@@ -78,7 +78,7 @@ Take the high-speed train to Madrid (about 2.5 to 3.5 hours). Booked ahead, one 
 
 #### Days 5–6: Seville
 
-Take the Madrid–Seville high-speed train (about 2 hours 30 minutes). Booked in advance it starts from about €28 ($31), while buying on the day can cost about €75 ($83), the biggest saving on this route. Seville is the cheapest of the three cities, with dorms around €18–28 ($20–31) and mid-range hotels about €70–120 ($77–132) a night. Spend the days walking the old quarter and eating tapas, and check the Alcázar's opening and free-entry hours on its official page before you go, because they change.
+Take the Madrid–Seville high-speed train (about 2 hours 30 minutes). Booked in advance it starts from about {{p:49}}, while buying on the day can cost about {{p:50}}, the biggest saving on this route. Seville is the cheapest of the three cities, with dorms around {{p:51}} and mid-range hotels about {{p:52}} a night. Spend the days walking the old quarter and eating tapas, and check the Alcázar's opening and free-entry hours on its official page before you go, because they change.
 
 ![A Renfe high-speed train at Sevilla Santa Justa station](/images/spain-seville-renfe-train.jpg)
 *Sevilla Santa Justa station, Seville, Spain · Photo: [Explora Andalucía](https://www.pexels.com/photo/38978623/) on [Pexels](https://www.pexels.com)*
@@ -102,11 +102,11 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Frequently asked questions
 
-**How much money do I need for 7 days in Spain?** About $430–685 for a tight budget with dorm beds and $990–1,625 at mid-range, excluding flights, based on the Barcelona, Madrid and Seville route above.
+**How much money do I need for 7 days in Spain?** About {{p:53}} for a tight budget with dorm beds and {{p:54}} at mid-range, excluding flights, based on the Barcelona, Madrid and Seville route above.
 
 **Is Spain cheap?** It is one of Western Europe's cheaper countries, especially Seville, Granada, the set lunch and the trains if you book ahead. Barcelona and the islands in July and August are where costs climb.
 
-**How much is the train from Madrid to Seville?** Booked in advance it starts from about €28 ($31), and buying on the day can cost about €75 ($83). It takes about 2 hours 30 minutes.
+**How much is the train from Madrid to Seville?** Booked in advance it starts from about {{p:55}}, and buying on the day can cost about {{p:56}}. It takes about 2 hours 30 minutes.
 
 **Do I need to book the Sagrada Família in advance?** Yes. The official site opens slots about 60 days ahead and peak-season dates sell out two to four weeks before, so book as soon as you know your dates.
 

@@ -1,0 +1,1311 @@
+{
+ "post": "2026--11--mykonos-cyclades-things-to-do",
+ "path": "/things-to-do-in-mykonos-cyclades.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.1,
+  "text": "about €1 = $1.10 (the reference rate on 17 November was 1.0989), and euro prices are shown where they matter",
+  "date": "2026-11-23"
+ },
+ "checked": "2026-11-23",
+ "items": {
+  "1": {
+   "kind": "u",
+   "text": "$22",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Mykonos cost very little: wandering Mykonos Town and Little Venice, the windmills at sunset and the beaches are free, and the one big paid day is Delos, which is about $22 for the site plus about $24–28 for the boat.** The money traps are beach sunbeds, a drink with a view and everything in July and August. This guide ranks what is worth paying for, with prices in US dol",
+   "section": ""
+  },
+  "2": {
+   "kind": "u",
+   "text": "$24–28",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Mykonos cost very little: wandering Mykonos Town and Little Venice, the windmills at sunset and the beaches are free, and the one big paid day is Delos, which is about $22 for the site plus about $24–28 for the boat.** The money traps are beach sunbeds, a drink with a view and everything in July and August. This guide ranks what is worth paying for, with prices in US dol",
+   "section": ""
+  },
+  "3": {
+   "kind": "lu",
+   "text": "€20 ($22)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Delos archaeological site | €20 ($22) plus boat | Half a day |",
+   "section": "The best things to do in Mykonos, ranked by value",
+   "table": {
+    "t": 10,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "3",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "4": {
+   "kind": "lu",
+   "text": "€5 ($5.50)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Archaeological Museum of Mykonos | €5 ($5.50) | 1 hour |",
+   "section": "The best things to do in Mykonos, ranked by value",
+   "table": {
+    "t": 10,
+    "kind": "other",
+    "row": 6,
+    "col": 2,
+    "label": "5",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "5": {
+   "kind": "lu",
+   "text": "€20 ($22)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. Delos.** The ancient island is the one big paid sight. The site and its museum cost €20 ($22) full price and €10 ($11) reduced on the official Cyclades Ephorate page. Boats leave Mykonos daily for about €22–25 ($24–28) round trip, and a half-day guided tour with the boat and skip-the-line entry is about €65 ($72). The site closes in winter (December to March), and in November the hours are 08",
+   "section": "The best things to do in Mykonos, ranked by value"
+  },
+  "6": {
+   "kind": "lu",
+   "text": "€10 ($11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. Delos.** The ancient island is the one big paid sight. The site and its museum cost €20 ($22) full price and €10 ($11) reduced on the official Cyclades Ephorate page. Boats leave Mykonos daily for about €22–25 ($24–28) round trip, and a half-day guided tour with the boat and skip-the-line entry is about €65 ($72). The site closes in winter (December to March), and in November the hours are 08",
+   "section": "The best things to do in Mykonos, ranked by value"
+  },
+  "7": {
+   "kind": "lu",
+   "text": "€22–25 ($24–28)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. Delos.** The ancient island is the one big paid sight. The site and its museum cost €20 ($22) full price and €10 ($11) reduced on the official Cyclades Ephorate page. Boats leave Mykonos daily for about €22–25 ($24–28) round trip, and a half-day guided tour with the boat and skip-the-line entry is about €65 ($72). The site closes in winter (December to March), and in November the hours are 08",
+   "section": "The best things to do in Mykonos, ranked by value"
+  },
+  "8": {
+   "kind": "lu",
+   "text": "€65 ($72)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 72,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. Delos.** The ancient island is the one big paid sight. The site and its museum cost €20 ($22) full price and €10 ($11) reduced on the official Cyclades Ephorate page. Boats leave Mykonos daily for about €22–25 ($24–28) round trip, and a half-day guided tour with the boat and skip-the-line entry is about €65 ($72). The site closes in winter (December to March), and in November the hours are 08",
+   "section": "The best things to do in Mykonos, ranked by value"
+  },
+  "9": {
+   "kind": "lu",
+   "text": "€25 ($28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. The beaches.** Greek beaches are public up to the waterline, so you can swim for free, even past rows of loungers. Sunbeds are where the money goes: a beach chair and umbrella on a typical Greek beach is about €25 ($28) for two chairs and one umbrella, and some Mykonos beaches charge around €80 ($88) for sunbeds. If you bring a towel and sit on the free sand, a beach day costs nothing.",
+   "section": "The best things to do in Mykonos, ranked by value"
+  },
+  "10": {
+   "kind": "lu",
+   "text": "€80 ($88)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 88,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. The beaches.** Greek beaches are public up to the waterline, so you can swim for free, even past rows of loungers. Sunbeds are where the money goes: a beach chair and umbrella on a typical Greek beach is about €25 ($28) for two chairs and one umbrella, and some Mykonos beaches charge around €80 ($88) for sunbeds. If you bring a towel and sit on the free sand, a beach day costs nothing.",
+   "section": "The best things to do in Mykonos, ranked by value"
+  },
+  "11": {
+   "kind": "lu",
+   "text": "€5 ($5.50)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. The Archaeological Museum of Mykonos.** €5 ($5.50) full price, closed on Tuesdays and open about 09:00 to 16:00 in summer. It is free on the first and third Sunday of each month from November to March.",
+   "section": "The best things to do in Mykonos, ranked by value"
+  },
+  "12": {
+   "kind": "lu",
+   "text": "€12–20 ($13–22)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Cocktails and beach clubs.** A cocktail is €12–20 ($13–22) and a beer €6–7 ($6.60–7.70). Pay for one sunset drink, not a day of them.",
+   "section": "What to skip or pay for carefully"
+  },
+  "13": {
+   "kind": "lu",
+   "text": "€6–7 ($6.60–7.70)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6.6,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Cocktails and beach clubs.** A cocktail is €12–20 ($13–22) and a beer €6–7 ($6.60–7.70). Pay for one sunset drink, not a day of them.",
+   "section": "What to skip or pay for carefully"
+  },
+  "14": {
+   "kind": "lu",
+   "text": "€25 ($28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Taxis.** A ride from the airport to Mykonos Town is about €25 ($28), and taxis are described as expensive. The local bus is about €1.60–2.50 ($1.75–2.75) a ride, and the SeaBus between the new and old port about €2.50 ($2.75).",
+   "section": "What to skip or pay for carefully"
+  },
+  "15": {
+   "kind": "lu",
+   "text": "€1.60–2.50 ($1.75–2.75)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.6,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 2.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.75,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.75,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Taxis.** A ride from the airport to Mykonos Town is about €25 ($28), and taxis are described as expensive. The local bus is about €1.60–2.50 ($1.75–2.75) a ride, and the SeaBus between the new and old port about €2.50 ($2.75).",
+   "section": "What to skip or pay for carefully"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€2.50 ($2.75)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.75,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Taxis.** A ride from the airport to Mykonos Town is about €25 ($28), and taxis are described as expensive. The local bus is about €1.60–2.50 ($1.75–2.75) a ride, and the SeaBus between the new and old port about €2.50 ($2.75).",
+   "section": "What to skip or pay for carefully"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€30–60 ($33–66)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 60,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 33,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 66,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **ATV hire.** About €30–60 ($33–66) a day. The bus does the same job for much less.",
+   "section": "What to skip or pay for carefully"
+  },
+  "18": {
+   "kind": "u",
+   "text": "$65",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "## A one-day route for about $65",
+   "section": "A one-day route for about "
+  },
+  "19": {
+   "kind": "u",
+   "text": "$26",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: ferry from Mykonos Town to Delos (about $26) and the site ticket ($22). Lunch: street food at about €5–7 ($5.50–7.70). Afternoon: wander Chora and Little Venice. Sunset: the windmills at Kato Mili, which are free. Dinner: street food again, or a taverna meal of about €17–25 ($19–28). Add about $3 for a bus or the SeaBus. That comes to about $65 with street food and about $75–90 with a sit",
+   "section": "A one-day route for about $65"
+  },
+  "20": {
+   "kind": "u",
+   "text": "$22",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: ferry from Mykonos Town to Delos (about $26) and the site ticket ($22). Lunch: street food at about €5–7 ($5.50–7.70). Afternoon: wander Chora and Little Venice. Sunset: the windmills at Kato Mili, which are free. Dinner: street food again, or a taverna meal of about €17–25 ($19–28). Add about $3 for a bus or the SeaBus. That comes to about $65 with street food and about $75–90 with a sit",
+   "section": "A one-day route for about $65"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€5–7 ($5.50–7.70)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: ferry from Mykonos Town to Delos (about $26) and the site ticket ($22). Lunch: street food at about €5–7 ($5.50–7.70). Afternoon: wander Chora and Little Venice. Sunset: the windmills at Kato Mili, which are free. Dinner: street food again, or a taverna meal of about €17–25 ($19–28). Add about $3 for a bus or the SeaBus. That comes to about $65 with street food and about $75–90 with a sit",
+   "section": "A one-day route for about $65"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€17–25 ($19–28)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: ferry from Mykonos Town to Delos (about $26) and the site ticket ($22). Lunch: street food at about €5–7 ($5.50–7.70). Afternoon: wander Chora and Little Venice. Sunset: the windmills at Kato Mili, which are free. Dinner: street food again, or a taverna meal of about €17–25 ($19–28). Add about $3 for a bus or the SeaBus. That comes to about $65 with street food and about $75–90 with a sit",
+   "section": "A one-day route for about $65"
+  },
+  "23": {
+   "kind": "u",
+   "text": "$3",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: ferry from Mykonos Town to Delos (about $26) and the site ticket ($22). Lunch: street food at about €5–7 ($5.50–7.70). Afternoon: wander Chora and Little Venice. Sunset: the windmills at Kato Mili, which are free. Dinner: street food again, or a taverna meal of about €17–25 ($19–28). Add about $3 for a bus or the SeaBus. That comes to about $65 with street food and about $75–90 with a sit",
+   "section": "A one-day route for about $65"
+  },
+  "24": {
+   "kind": "u",
+   "text": "$65",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: ferry from Mykonos Town to Delos (about $26) and the site ticket ($22). Lunch: street food at about €5–7 ($5.50–7.70). Afternoon: wander Chora and Little Venice. Sunset: the windmills at Kato Mili, which are free. Dinner: street food again, or a taverna meal of about €17–25 ($19–28). Add about $3 for a bus or the SeaBus. That comes to about $65 with street food and about $75–90 with a sit",
+   "section": "A one-day route for about $65"
+  },
+  "25": {
+   "kind": "u",
+   "text": "$75–90",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: ferry from Mykonos Town to Delos (about $26) and the site ticket ($22). Lunch: street food at about €5–7 ($5.50–7.70). Afternoon: wander Chora and Little Venice. Sunset: the windmills at Kato Mili, which are free. Dinner: street food again, or a taverna meal of about €17–25 ($19–28). Add about $3 for a bus or the SeaBus. That comes to about $65 with street food and about $75–90 with a sit",
+   "section": "A one-day route for about $65"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€24 ($26)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Dorm bed | about €24 ($26) in winter, €50–100 ($55–110) in summer |",
+   "section": "How much Mykonos costs per day",
+   "table": {
+    "t": 55,
+    "kind": "other",
+    "row": 2,
+    "col": 1,
+    "label": "Dorm bed",
+    "head": [
+     "Item",
+     "Typical price"
+    ],
+    "total": false
+   }
+  },
+  "27": {
+   "kind": "lu",
+   "text": "€50–100 ($55–110)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 55,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 110,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Dorm bed | about €24 ($26) in winter, €50–100 ($55–110) in summer |",
+   "section": "How much Mykonos costs per day",
+   "table": {
+    "t": 55,
+    "kind": "other",
+    "row": 2,
+    "col": 1,
+    "label": "Dorm bed",
+    "head": [
+     "Item",
+     "Typical price"
+    ],
+    "total": false
+   }
+  },
+  "28": {
+   "kind": "lu",
+   "text": "€7 ($7.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Gyro wrap | about €7 ($7.70) |",
+   "section": "How much Mykonos costs per day",
+   "table": {
+    "t": 55,
+    "kind": "other",
+    "row": 3,
+    "col": 1,
+    "label": "Gyro wrap",
+    "head": [
+     "Item",
+     "Typical price"
+    ],
+    "total": false
+   }
+  },
+  "29": {
+   "kind": "lu",
+   "text": "€5–8 ($5.50–8.80)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.8,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beer or glass of wine | €5–8 ($5.50–8.80) |",
+   "section": "How much Mykonos costs per day",
+   "table": {
+    "t": 55,
+    "kind": "other",
+    "row": 4,
+    "col": 1,
+    "label": "Beer or glass of wine",
+    "head": [
+     "Item",
+     "Typical price"
+    ],
+    "total": false
+   }
+  },
+  "30": {
+   "kind": "lu",
+   "text": "€4–4.50 ($4.40–5)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 4.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Coffee | about €4–4.50 ($4.40–5) |",
+   "section": "How much Mykonos costs per day",
+   "table": {
+    "t": 55,
+    "kind": "other",
+    "row": 5,
+    "col": 1,
+    "label": "Coffee",
+    "head": [
+     "Item",
+     "Typical price"
+    ],
+    "total": false
+   }
+  },
+  "31": {
+   "kind": "lu",
+   "text": "€17–25 ($19–28)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sit-down restaurant meal | €17–25 ($19–28) |",
+   "section": "How much Mykonos costs per day",
+   "table": {
+    "t": 55,
+    "kind": "other",
+    "row": 6,
+    "col": 1,
+    "label": "Sit-down restaurant meal",
+    "head": [
+     "Item",
+     "Typical price"
+    ],
+    "total": false
+   }
+  },
+  "32": {
+   "kind": "lu",
+   "text": "€50–65 ($55–72)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 55,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 72,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Groceries for a week | €50–65 ($55–72) |",
+   "section": "How much Mykonos costs per day",
+   "table": {
+    "t": 55,
+    "kind": "other",
+    "row": 7,
+    "col": 1,
+    "label": "Groceries for a week",
+    "head": [
+     "Item",
+     "Typical price"
+    ],
+    "total": false
+   }
+  },
+  "33": {
+   "kind": "lu",
+   "text": "€90 ($99)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 99,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "One guide puts a backpacker day at about €90 ($99), or about €130 ($143) in peak season, and a mid-range day at about €170 ($187), or about €200 ($220) in summer. Another puts a budget day at €65 ($72) in February. Dorm beds swing from winter to summer, so when you go matters more than anything else. Add 10–15% for extras.",
+   "section": "How much Mykonos costs per day"
+  },
+  "34": {
+   "kind": "lu",
+   "text": "€130 ($143)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 130,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 143,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "One guide puts a backpacker day at about €90 ($99), or about €130 ($143) in peak season, and a mid-range day at about €170 ($187), or about €200 ($220) in summer. Another puts a budget day at €65 ($72) in February. Dorm beds swing from winter to summer, so when you go matters more than anything else. Add 10–15% for extras.",
+   "section": "How much Mykonos costs per day"
+  },
+  "35": {
+   "kind": "lu",
+   "text": "€170 ($187)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 170,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 187,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "One guide puts a backpacker day at about €90 ($99), or about €130 ($143) in peak season, and a mid-range day at about €170 ($187), or about €200 ($220) in summer. Another puts a budget day at €65 ($72) in February. Dorm beds swing from winter to summer, so when you go matters more than anything else. Add 10–15% for extras.",
+   "section": "How much Mykonos costs per day"
+  },
+  "36": {
+   "kind": "lu",
+   "text": "€200 ($220)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 220,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "One guide puts a backpacker day at about €90 ($99), or about €130 ($143) in peak season, and a mid-range day at about €170 ($187), or about €200 ($220) in summer. Another puts a budget day at €65 ($72) in February. Dorm beds swing from winter to summer, so when you go matters more than anything else. Add 10–15% for extras.",
+   "section": "How much Mykonos costs per day"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "€65 ($72)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 72,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "One guide puts a backpacker day at about €90 ($99), or about €130 ($143) in peak season, and a mid-range day at about €170 ($187), or about €200 ($220) in summer. Another puts a budget day at €65 ($72) in February. Dorm beds swing from winter to summer, so when you go matters more than anything else. Add 10–15% for extras.",
+   "section": "How much Mykonos costs per day"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "€43 ($47)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 43,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 47,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Most visitors arrive by ferry from Athens. The cheapest Piraeus to Mykonos sailings start at about €43 ($47), with the highest fares near €90 ($99); slow ferries take about 4.5 hours and high-speed ones about 2.5 hours. Other Cyclades islands are reached the same way: a longer Athens to Milos crossing is about €70 ($77), and general island ferry fares run about €25–70 ($28–77). Overnight boats can",
+   "section": "Getting there and beyond Mykonos"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "€90 ($99)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 99,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Most visitors arrive by ferry from Athens. The cheapest Piraeus to Mykonos sailings start at about €43 ($47), with the highest fares near €90 ($99); slow ferries take about 4.5 hours and high-speed ones about 2.5 hours. Other Cyclades islands are reached the same way: a longer Athens to Milos crossing is about €70 ($77), and general island ferry fares run about €25–70 ($28–77). Overnight boats can",
+   "section": "Getting there and beyond Mykonos"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "€70 ($77)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 77,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Most visitors arrive by ferry from Athens. The cheapest Piraeus to Mykonos sailings start at about €43 ($47), with the highest fares near €90 ($99); slow ferries take about 4.5 hours and high-speed ones about 2.5 hours. Other Cyclades islands are reached the same way: a longer Athens to Milos crossing is about €70 ($77), and general island ferry fares run about €25–70 ($28–77). Overnight boats can",
+   "section": "Getting there and beyond Mykonos"
+  },
+  "41": {
+   "kind": "lu",
+   "text": "€25–70 ($28–77)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 77,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Most visitors arrive by ferry from Athens. The cheapest Piraeus to Mykonos sailings start at about €43 ($47), with the highest fares near €90 ($99); slow ferries take about 4.5 hours and high-speed ones about 2.5 hours. Other Cyclades islands are reached the same way: a longer Athens to Milos crossing is about €70 ($77), and general island ferry fares run about €25–70 ($28–77). Overnight boats can",
+   "section": "Getting there and beyond Mykonos"
+  },
+  "42": {
+   "kind": "lu",
+   "text": "€20 ($22)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is Delos?** €20 ($22) for the site and museum at full price, plus about €22–25 ($24–28) for the round-trip boat from Mykonos.",
+   "section": "Frequently asked questions"
+  },
+  "43": {
+   "kind": "lu",
+   "text": "€22–25 ($24–28)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is Delos?** €20 ($22) for the site and museum at full price, plus about €22–25 ($24–28) for the round-trip boat from Mykonos.",
+   "section": "Frequently asked questions"
+  },
+  "44": {
+   "kind": "lu",
+   "text": "€25 ($28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Are Mykonos beaches free?** Yes, the beaches are public up to the waterline. Sunbeds and umbrellas cost extra, from about €25 ($28) to around €80 ($88) at some beaches.",
+   "section": "Frequently asked questions"
+  },
+  "45": {
+   "kind": "lu",
+   "text": "€80 ($88)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 88,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Are Mykonos beaches free?** Yes, the beaches are public up to the waterline. Sunbeds and umbrellas cost extra, from about €25 ($28) to around €80 ($88) at some beaches.",
+   "section": "Frequently asked questions"
+  },
+  "46": {
+   "kind": "lu",
+   "text": "€1.60–2.50 ($1.75–2.75)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.6,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 2.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.75,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.75,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do I need a car on Mykonos?** No. Buses cost about €1.60–2.50 ($1.75–2.75) a ride and a SeaBus links the two ports. A car or ATV is optional.",
+   "section": "Frequently asked questions"
+  },
+  "47": {
+   "kind": "lu",
+   "text": "€0.50 ($0.55)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 0.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is tap water safe to drink?** One guide says it is not, so buy bottled water at about €0.50 ($0.55) in a shop.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "23 November 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.10 (the reference rate on 17 November was 1.0989), and euro prices are shown where they matter"
+  }
+ }
+}

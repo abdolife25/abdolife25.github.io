@@ -9,9 +9,9 @@ path: "/things-to-do-in-rhodes-dodecanese.html"
 heroImage: "/images/rhodes-lindos-st-pauls-bay.jpg"
 ---
 
-**The best things to do in Rhodes are cheap: the medieval Old Town, the Street of the Knights, the moat walk and the Monte Smith sunset are all free, and the two paid headliners, the Palace of the Grand Master and the Acropolis of Lindos, cost about $9 and $13.** A day in Rhodes Town can cost as little as $14 and a Lindos day about $31–42. This guide ranks what is worth paying for, with prices in US dollars. It focuses on Rhodes, the main island of the Dodecanese.
+**The best things to do in Rhodes are cheap: the medieval Old Town, the Street of the Knights, the moat walk and the Monte Smith sunset are all free, and the two paid headliners, the Palace of the Grand Master and the Acropolis of Lindos, cost about {{p:1}} and {{p:2}}.** A day in Rhodes Town can cost as little as {{p:3}} and a Lindos day about {{p:4}}. This guide ranks what is worth paying for, with prices in US dollars. It focuses on Rhodes, the main island of the Dodecanese.
 
-*Prices checked 23 November 2026 against the official Rhodes tourism timetable, current travel-cost guides and bus listings. All prices are in US dollars, converted at about €1 = $1.10 (the reference rate on 17 November was 1.0989), and euro prices are shown where they matter. Greece repriced many state sites in April 2025, so confirm ticket prices on the official hhticket.gr page before you go.*
+*Prices checked {{checked}} against the official Rhodes tourism timetable, current travel-cost guides and bus listings. All prices are in US dollars, converted at {{fx}}. Greece repriced many state sites in April 2025, so confirm ticket prices on the official hhticket.gr page before you go.*
 
 <div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Lindos and the Grand Master's Palace in advance and keep tickets on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=rhodes-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Rhodes tickets</a></div>
 
@@ -21,21 +21,21 @@ heroImage: "/images/rhodes-lindos-st-pauls-bay.jpg"
 |---|---|---|---|
 | 1 | Rhodes Old Town, Street of the Knights and the moat walk | Free | Half a day |
 | 2 | Monte Smith sunset | Free | 1–2 hours |
-| 3 | Palace of the Grand Master | €8 ($8.80) | 1–2 hours |
-| 4 | Acropolis of Lindos and Lindos village | €12 ($13) plus bus | Half a day |
+| 3 | Palace of the Grand Master | {{p:5}} | 1–2 hours |
+| 4 | Acropolis of Lindos and Lindos village | {{p:6}} plus bus | Half a day |
 | 5 | Mandraki harbour and Elli beach | Free (sunbeds extra) | 1–2 hours |
-| 6 | Archaeological Museum of Rhodes | €6 ($6.60) | 1 hour |
+| 6 | Archaeological Museum of Rhodes | {{p:7}} | 1 hour |
 
 **1. The Old Town.** The car-free lanes of the medieval city cost nothing to walk, and neither do the Street of the Knights or the dry moat around the walls, which one guide calls one of the best walks in town.
 
 **2. Monte Smith.** The hilltop acropolis with the Temple of Apollo is open and free, with a sunset view over the town and the sea.
 
-**3. The Palace of the Grand Master.** The knights' fortress is the main paid sight in Rhodes Town. The Rhodes tourism board listed it at €8 ($8.80) in 2024, open daily 08:00 to 20:00 in summer with last entry 20 minutes before closing. E-tickets are sold on hhticket.gr.
+**3. The Palace of the Grand Master.** The knights' fortress is the main paid sight in Rhodes Town. The Rhodes tourism board listed it at {{p:8}} in 2024, open daily 08:00 to 20:00 in summer with last entry 20 minutes before closing. E-tickets are sold on hhticket.gr.
 
 ![A medieval stone courtyard with pointed arches and marble statues in Rhodes Old Town](/images/rhodes-palace-courtyard.jpg)
 *Medieval courtyard, Old Town, Rhodes, Greece · Photo: [Esra Nurdoğan](https://www.pexels.com/photo/40559942/) on [Pexels](https://www.pexels.com)*
 
-**4. The Acropolis of Lindos.** Lindos is the island's famous village, with a whitewashed old town below an ancient acropolis. The ticket is €12 ($13) in summer and about €6 ($6.60) from November to March, and the bus from Rhodes Town is about €5.50 ($6) each way, taking about 90 minutes. The village streets and the beach below are free, so the paid part is the climb to the top.
+**4. The Acropolis of Lindos.** Lindos is the island's famous village, with a whitewashed old town below an ancient acropolis. The ticket is {{p:9}} in summer and about {{p:10}} from November to March, and the bus from Rhodes Town is about {{p:11}} each way, taking about 90 minutes. The village streets and the beach below are free, so the paid part is the climb to the top.
 
 ![The Lindos acropolis fortress above the whitewashed houses of Lindos village](/images/rhodes-lindos-acropolis-village.jpg)
 *Lindos acropolis above the village, Rhodes, Greece · Photo: [Pedro Vinicius Garrett](https://www.pexels.com/photo/37167151/) on [Pexels](https://www.pexels.com)*
@@ -45,20 +45,20 @@ heroImage: "/images/rhodes-lindos-st-pauls-bay.jpg"
 ![Bronze deer statues on stone columns at the entrance to Mandraki harbour](/images/rhodes-mandraki-deer-columns.jpg)
 *Deer columns at Mandraki Harbour, Rhodes, Greece · Photo: [Irina Nesterenko](https://www.pexels.com/photo/18898494/) on [Pexels](https://www.pexels.com)*
 
-**6. The Archaeological Museum.** €6 ($6.60) in 2024. State museums and sites are free on the first Sunday of the month from November to March, which is a good reason to visit in winter.
+**6. The Archaeological Museum.** {{p:12}} in 2024. State museums and sites are free on the first Sunday of the month from November to March, which is a good reason to visit in winter.
 
 ## What to skip or pay for carefully
 
-- **Taxis to Lindos.** About €60–75 ($66–83) for the full trip, against about €5.50 ($6) on the bus.
-- **Car hire in summer.** A car is about €35–50 ($38–55) a day in spring and autumn and above €70 ($77) in July and August. Rhodes Town and Lindos are easy by bus, so hire only for the days you want beaches off the bus routes.
-- **Old Town squares.** A beer is €4–6 ($4.40–6.60) in town and more on the Old Town squares. Eat a block back from the main squares.
+- **Taxis to Lindos.** About {{p:13}} for the full trip, against about {{p:14}} on the bus.
+- **Car hire in summer.** A car is about {{p:15}} a day in spring and autumn and above {{p:16}} in July and August. Rhodes Town and Lindos are easy by bus, so hire only for the days you want beaches off the bus routes.
+- **Old Town squares.** A beer is {{p:17}} in town and more on the Old Town squares. Eat a block back from the main squares.
 - **Fish by the kilo.** It is priced by weight, so ask the price before you order.
 
 ## Two budget day plans
 
-**A Rhodes Town day, from about $14 to $45.** Walk the Old Town, the Street of the Knights and the moat (free), visit the Palace of the Grand Master (€8, $8.80), optionally the museum (€6, $6.60), eat a souvlaki at under €5 ($5.50), and finish at Monte Smith for sunset (free). That is about $14 with street food only (the Palace ticket plus a souvlaki). A taverna dinner of €15–22 ($17–24) and the museum take it to about $31–45.
+**A Rhodes Town day, from about {{p:18}} to {{p:19}}.** Walk the Old Town, the Street of the Knights and the moat (free), visit the Palace of the Grand Master ({{p:20}}, {{p:21}}), optionally the museum ({{p:22}}, {{p:23}}), eat a souvlaki at under {{p:24}}, and finish at Monte Smith for sunset (free). That is about {{p:25}} with street food only (the Palace ticket plus a souvlaki). A taverna dinner of {{p:26}} and the museum take it to about {{p:27}}.
 
-**A Lindos day, about $31–42.** Take the KTEL bus both ways (about €11, $12), climb the acropolis (€12, $13) and eat a simple lunch for €5–15 ($5.50–17). Swim at the beach below the village for free.
+**A Lindos day, about {{p:28}}.** Take the KTEL bus both ways (about {{p:29}}, {{p:30}}), climb the acropolis ({{p:31}}, {{p:32}}) and eat a simple lunch for {{p:33}}. Swim at the beach below the village for free.
 
 <div class="inline-cta"><div><strong>Cheapest beds in Rhodes are hostel dorms.</strong><span>Compare hostels and low-cost rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=rhodes-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Rhodes hostels</a></div>
 
@@ -66,14 +66,14 @@ heroImage: "/images/rhodes-lindos-st-pauls-bay.jpg"
 
 | Item | Typical price |
 |---|---|
-| Dorm bed | €18–35 ($20–38) depending on season |
-| Souvlaki | under €5 ($5.50) |
-| Taverna meal | €15–22 ($17–24) |
-| Beer in town | €4–6 ($4.40–6.60) |
-| City bus day pass | about €5 ($5.50) |
-| Airport bus | about €2.60 ($2.85) |
+| Dorm bed | {{p:34}} depending on season |
+| Souvlaki | under {{p:35}} |
+| Taverna meal | {{p:36}} |
+| Beer in town | {{p:37}} |
+| City bus day pass | about {{p:38}} |
+| Airport bus | about {{p:39}} |
 
-One guide puts a careful day at about €45–60 ($50–66), and another puts a budget day at about €65 ($72) and a mid-range day at about €215 ($237) in February. Add 10–15% for extras.
+One guide puts a careful day at about {{p:40}}, and another puts a budget day at about {{p:41}} and a mid-range day at about {{p:42}} in February. Add 10–15% for extras.
 
 ## Beyond Rhodes: the Dodecanese
 
@@ -89,15 +89,15 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Frequently asked questions
 
-**How much is the Acropolis of Lindos?** About €12 ($13) in summer and about €6 ($6.60) from November to March, plus about €5.50 ($6) each way on the bus from Rhodes Town.
+**How much is the Acropolis of Lindos?** About {{p:43}} in summer and about {{p:44}} from November to March, plus about {{p:45}} each way on the bus from Rhodes Town.
 
-**How much is the Palace of the Grand Master?** The Rhodes tourism board listed it at €8 ($8.80) in 2024, so confirm the current price on hhticket.gr.
+**How much is the Palace of the Grand Master?** The Rhodes tourism board listed it at {{p:46}} in 2024, so confirm the current price on hhticket.gr.
 
 **What is free in Rhodes?** The Old Town lanes, the Street of the Knights, the moat walk, Monte Smith, Mandraki harbour and Elli beach.
 
-**Do I need a car in Rhodes?** Not for Rhodes Town and Lindos, which the buses reach. A car at about €35–50 ($38–55) a day in spring and autumn helps for beaches off the bus routes.
+**Do I need a car in Rhodes?** Not for Rhodes Town and Lindos, which the buses reach. A car at about {{p:47}} a day in spring and autumn helps for beaches off the bus routes.
 
-**How do I get from the airport to Rhodes Town?** The airport bus is about €2.60 ($2.85), and the airport is about 25 minutes from town by taxi.
+**How do I get from the airport to Rhodes Town?** The airport bus is about {{p:48}}, and the airport is about 25 minutes from town by taxi.
 
 ## Book it
 

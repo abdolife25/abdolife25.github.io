@@ -1,0 +1,1303 @@
+{
+ "post": "2026--11--japan-on-a-budget-trip-cost",
+ "path": "/japan-trip-cost.html",
+ "currency": "JPY",
+ "fx": {
+  "usdPerLocal": 0.006289308176100629,
+  "text": "¥159 = US$1",
+  "date": "2026-11-17"
+ },
+ "checked": "2026-11-17",
+ "items": {
+  "1": {
+   "kind": "u",
+   "text": "$460",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 460,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "title",
+   "context": "Japan Trip Cost 2027: 7 Days for Only $460 (Flights Excluded)",
+   "section": "",
+   "alias": {
+    "of": "31",
+    "map": [
+     0
+    ]
+   }
+  },
+  "2": {
+   "kind": "u",
+   "text": "$460",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 460,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "seoTitle",
+   "context": "Japan Trip Cost 2027: 7 Days for Only $460",
+   "section": "",
+   "alias": {
+    "of": "31",
+    "map": [
+     0
+    ]
+   }
+  },
+  "3": {
+   "kind": "u",
+   "text": "$460",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 460,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "description",
+   "context": "Japan trip cost 2027: 7 days from as little as $460 (flights excluded). USD prices for hostels, food, bullet trains and the new JR Pass.",
+   "section": "",
+   "alias": {
+    "of": "31",
+    "map": [
+     0
+    ]
+   }
+  },
+  "4": {
+   "kind": "u",
+   "text": "$65–90",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Japan costs roughly $65–90 a day on a tight budget and $120–170 a day at mid-range, flights not included.** With the yen weak (about ¥159 to the US dollar in November 2026), Japan is cheaper for visitors than it has been in years, and hostels, convenience-store meals and cheap noodle shops keep daily costs lower than most people expect.",
+   "section": "",
+   "alias": {
+    "of": "18",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "5": {
+   "kind": "u",
+   "text": "$120–170",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 170,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Japan costs roughly $65–90 a day on a tight budget and $120–170 a day at mid-range, flights not included.** With the yen weak (about ¥159 to the US dollar in November 2026), Japan is cheaper for visitors than it has been in years, and hostels, convenience-store meals and cheap noodle shops keep daily costs lower than most people expect.",
+   "section": "",
+   "alias": {
+    "of": "19",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "6": {
+   "kind": "l",
+   "text": "¥159",
+   "tpl": "¥{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 159,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Japan costs roughly $65–90 a day on a tight budget and $120–170 a day at mid-range, flights not included.** With the yen weak (about ¥159 to the US dollar in November 2026), Japan is cheaper for visitors than it has been in years, and hostels, convenience-store meals and cheap noodle shops keep daily costs lower than most people expect.",
+   "section": ""
+  },
+  "7": {
+   "kind": "ul",
+   "text": "$3–6 (¥500–900)",
+   "tpl": "${0}–{1} (¥{2}–{3})",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 500,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 900,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Not the way its reputation suggests. For many travelers the flight is the biggest single cost. On the ground, a bowl of ramen is about $3–6 (¥500–900), a convenience-store breakfast is under $4, and a dorm bed is $19–38 (¥3,000–6,000). What does add up is intercity trains and hotels in busy seasons, which is where this guide spends most of its time.",
+   "section": "Is Japan expensive?"
+  },
+  "8": {
+   "kind": "u",
+   "text": "$4",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Not the way its reputation suggests. For many travelers the flight is the biggest single cost. On the ground, a bowl of ramen is about $3–6 (¥500–900), a convenience-store breakfast is under $4, and a dorm bed is $19–38 (¥3,000–6,000). What does add up is intercity trains and hotels in busy seasons, which is where this guide spends most of its time.",
+   "section": "Is Japan expensive?"
+  },
+  "9": {
+   "kind": "ul",
+   "text": "$19–38 (¥3,000–6,000)",
+   "tpl": "${0}–{1} (¥{2}–{3})",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 3000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 6000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "Not the way its reputation suggests. For many travelers the flight is the biggest single cost. On the ground, a bowl of ramen is about $3–6 (¥500–900), a convenience-store breakfast is under $4, and a dorm bed is $19–38 (¥3,000–6,000). What does add up is intercity trains and hotels in busy seasons, which is where this guide spends most of its time.",
+   "section": "Is Japan expensive?"
+  },
+  "10": {
+   "kind": "u",
+   "text": "$19–38",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $19–38 | Business hotel $63–88 |",
+   "section": "What Japan costs per day (2027)",
+   "table": {
+    "t": 17,
+    "kind": "day",
+    "row": 2,
+    "col": 1,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "u",
+   "text": "$63–88",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 63,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 88,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $19–38 | Business hotel $63–88 |",
+   "section": "What Japan costs per day (2027)",
+   "table": {
+    "t": 17,
+    "kind": "day",
+    "row": 2,
+    "col": 2,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "u",
+   "text": "$19–28",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $19–28 | $38–57 |",
+   "section": "What Japan costs per day (2027)",
+   "table": {
+    "t": 17,
+    "kind": "day",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "u",
+   "text": "$38–57",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 57,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $19–28 | $38–57 |",
+   "section": "What Japan costs per day (2027)",
+   "table": {
+    "t": 17,
+    "kind": "day",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "u",
+   "text": "$4–6",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $4–6 | $6–9 |",
+   "section": "What Japan costs per day (2027)",
+   "table": {
+    "t": 17,
+    "kind": "day",
+    "row": 4,
+    "col": 1,
+    "label": "Local transport",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "15": {
+   "kind": "u",
+   "text": "$6–9",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $4–6 | $6–9 |",
+   "section": "What Japan costs per day (2027)",
+   "table": {
+    "t": 17,
+    "kind": "day",
+    "row": 4,
+    "col": 2,
+    "label": "Local transport",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "16": {
+   "kind": "u",
+   "text": "$5–9",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $5–9 | $9–13 |",
+   "section": "What Japan costs per day (2027)",
+   "table": {
+    "t": 17,
+    "kind": "day",
+    "row": 5,
+    "col": 1,
+    "label": "Sights",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "17": {
+   "kind": "u",
+   "text": "$9–13",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $5–9 | $9–13 |",
+   "section": "What Japan costs per day (2027)",
+   "table": {
+    "t": 17,
+    "kind": "day",
+    "row": 5,
+    "col": 2,
+    "label": "Sights",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "18": {
+   "kind": "u",
+   "text": "$65–90",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $65–90 including trains** | **about $120–170 including trains** |",
+   "section": "What Japan costs per day (2027)",
+   "table": {
+    "t": 17,
+    "kind": "day",
+    "row": 6,
+    "col": 1,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "19": {
+   "kind": "u",
+   "text": "$120–170",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 170,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $65–90 including trains** | **about $120–170 including trains** |",
+   "section": "What Japan costs per day (2027)",
+   "table": {
+    "t": 17,
+    "kind": "day",
+    "row": 6,
+    "col": 2,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "20": {
+   "kind": "u",
+   "text": "$50–125",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 125,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Business hotels in Tokyo and Osaka can run $50–125 a night depending on the week, so book early for cherry blossom season (late March to early April) and November leaves. These are estimates compiled from several travel-cost guides, which disagree by a few dollars either way, so treat the ranges as planning numbers, not quotes.",
+   "section": "What Japan costs per day (2027)"
+  },
+  "21": {
+   "kind": "u",
+   "text": "$170–225",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 170,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 225,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds | $170–225 | $375–530 |",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "table": {
+    "t": 31,
+    "kind": "cost",
+    "row": 2,
+    "col": 1,
+    "label": "Beds",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "22": {
+   "kind": "u",
+   "text": "$375–530",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 375,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 530,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds | $170–225 | $375–530 |",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "table": {
+    "t": 31,
+    "kind": "cost",
+    "row": 2,
+    "col": 2,
+    "label": "Beds",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "23": {
+   "kind": "u",
+   "text": "$130–200",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 130,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $130–200 | $265–395 |",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "table": {
+    "t": 31,
+    "kind": "cost",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "24": {
+   "kind": "u",
+   "text": "$265–395",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 265,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 395,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $130–200 | $265–395 |",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "table": {
+    "t": 31,
+    "kind": "cost",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "25": {
+   "kind": "u",
+   "text": "$25–45",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 45,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $25–45 | $45–63 |",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "table": {
+    "t": 31,
+    "kind": "cost",
+    "row": 4,
+    "col": 1,
+    "label": "Local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "26": {
+   "kind": "u",
+   "text": "$45–63",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 45,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 63,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $25–45 | $45–63 |",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "table": {
+    "t": 31,
+    "kind": "cost",
+    "row": 4,
+    "col": 2,
+    "label": "Local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "27": {
+   "kind": "u",
+   "text": "$95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 95,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Tokyo → Kyoto → Osaka trains | about $95 | about $95 |",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "table": {
+    "t": 31,
+    "kind": "cost",
+    "row": 5,
+    "col": 1,
+    "label": "Tokyo → Kyoto → Osaka trains",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "28": {
+   "kind": "u",
+   "text": "$95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 95,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Tokyo → Kyoto → Osaka trains | about $95 | about $95 |",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "table": {
+    "t": 31,
+    "kind": "cost",
+    "row": 5,
+    "col": 2,
+    "label": "Tokyo → Kyoto → Osaka trains",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "29": {
+   "kind": "u",
+   "text": "$40–63",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 63,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights and temples | $40–63 | $63–95 |",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "table": {
+    "t": 31,
+    "kind": "cost",
+    "row": 6,
+    "col": 1,
+    "label": "Sights and temples",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "30": {
+   "kind": "u",
+   "text": "$63–95",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 63,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 95,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights and temples | $40–63 | $63–95 |",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "table": {
+    "t": 31,
+    "kind": "cost",
+    "row": 6,
+    "col": 2,
+    "label": "Sights and temples",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "31": {
+   "kind": "u",
+   "text": "$460–625",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 460,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 625,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $460–625** | **about $845–1,175** |",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "table": {
+    "t": 31,
+    "kind": "cost",
+    "row": 7,
+    "col": 1,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "32": {
+   "kind": "u",
+   "text": "$845–1,175",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 845,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1175,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $460–625** | **about $845–1,175** |",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "table": {
+    "t": 31,
+    "kind": "cost",
+    "row": 7,
+    "col": 2,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "33": {
+   "kind": "u",
+   "text": "$85",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 85,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The Tokyo–Kyoto bullet train is about $85 for an unreserved seat and $91 reserved (¥13,500 and ¥14,500), and Kyoto to Osaka is a short, cheap rapid-train ride of a few hundred yen. Your biggest savings are the bed and the food: dorms and convenience stores or ramen and conveyor-belt sushi shops hold daily spending down without feeling like sacrifice.",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka"
+  },
+  "34": {
+   "kind": "u",
+   "text": "$91",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 91,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The Tokyo–Kyoto bullet train is about $85 for an unreserved seat and $91 reserved (¥13,500 and ¥14,500), and Kyoto to Osaka is a short, cheap rapid-train ride of a few hundred yen. Your biggest savings are the bed and the food: dorms and convenience stores or ramen and conveyor-belt sushi shops hold daily spending down without feeling like sacrifice.",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka"
+  },
+  "35": {
+   "kind": "l",
+   "text": "¥13,500",
+   "tpl": "¥{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 13500,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "The Tokyo–Kyoto bullet train is about $85 for an unreserved seat and $91 reserved (¥13,500 and ¥14,500), and Kyoto to Osaka is a short, cheap rapid-train ride of a few hundred yen. Your biggest savings are the bed and the food: dorms and convenience stores or ramen and conveyor-belt sushi shops hold daily spending down without feeling like sacrifice.",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka"
+  },
+  "36": {
+   "kind": "l",
+   "text": "¥14,500",
+   "tpl": "¥{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 14500,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "The Tokyo–Kyoto bullet train is about $85 for an unreserved seat and $91 reserved (¥13,500 and ¥14,500), and Kyoto to Osaka is a short, cheap rapid-train ride of a few hundred yen. Your biggest savings are the bed and the food: dorms and convenience stores or ramen and conveyor-belt sushi shops hold daily spending down without feeling like sacrifice.",
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka"
+  },
+  "37": {
+   "kind": "u",
+   "text": "$3",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fushimi Inari (free), Kiyomizu-dera, Gion in the evening, and Arashiyama's bamboo grove. Paid temple entries are typically around $3 each.",
+   "section": "Days 4–5: Kyoto"
+  },
+  "38": {
+   "kind": "ul",
+   "text": "$31 (¥4,960)",
+   "tpl": "${0} (¥{1})",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 31,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 4960,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "The Japan Rail Pass (JR Pass) is a prepaid ticket sold to foreign visitors that gives unlimited rides on most JR trains for 7, 14 or 21 days, including most shinkansen (bullet trains) but not the fastest Nozomi and Mizuho services, which need an extra payment. You buy it before you travel (stations inside Japan stopped selling it in 2023), collect it with your passport at a major JR station, then ",
+   "section": "Do you need the JR Pass?"
+  },
+  "39": {
+   "kind": "u",
+   "text": "$333",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 333,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do you need it?** Probably not for this route. From 1 October 2026 the JR Pass costs about $333 for 7 days in Ordinary class, $528 for 14 days and $660 for 21 days (the 7-day Green Car pass is about $465). Tokyo to Kyoto plus Kyoto to Osaka costs about $95 in tickets, so the pass only pays off if you take several long shinkansen rides in one week, for example Tokyo to Hiroshima and back. Compare",
+   "section": "Do you need the JR Pass?"
+  },
+  "40": {
+   "kind": "u",
+   "text": "$528",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 528,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do you need it?** Probably not for this route. From 1 October 2026 the JR Pass costs about $333 for 7 days in Ordinary class, $528 for 14 days and $660 for 21 days (the 7-day Green Car pass is about $465). Tokyo to Kyoto plus Kyoto to Osaka costs about $95 in tickets, so the pass only pays off if you take several long shinkansen rides in one week, for example Tokyo to Hiroshima and back. Compare",
+   "section": "Do you need the JR Pass?"
+  },
+  "41": {
+   "kind": "u",
+   "text": "$660",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 660,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do you need it?** Probably not for this route. From 1 October 2026 the JR Pass costs about $333 for 7 days in Ordinary class, $528 for 14 days and $660 for 21 days (the 7-day Green Car pass is about $465). Tokyo to Kyoto plus Kyoto to Osaka costs about $95 in tickets, so the pass only pays off if you take several long shinkansen rides in one week, for example Tokyo to Hiroshima and back. Compare",
+   "section": "Do you need the JR Pass?"
+  },
+  "42": {
+   "kind": "u",
+   "text": "$465",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 465,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do you need it?** Probably not for this route. From 1 October 2026 the JR Pass costs about $333 for 7 days in Ordinary class, $528 for 14 days and $660 for 21 days (the 7-day Green Car pass is about $465). Tokyo to Kyoto plus Kyoto to Osaka costs about $95 in tickets, so the pass only pays off if you take several long shinkansen rides in one week, for example Tokyo to Hiroshima and back. Compare",
+   "section": "Do you need the JR Pass?"
+  },
+  "43": {
+   "kind": "u",
+   "text": "$95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 95,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do you need it?** Probably not for this route. From 1 October 2026 the JR Pass costs about $333 for 7 days in Ordinary class, $528 for 14 days and $660 for 21 days (the 7-day Green Car pass is about $465). Tokyo to Kyoto plus Kyoto to Osaka costs about $95 in tickets, so the pass only pays off if you take several long shinkansen rides in one week, for example Tokyo to Hiroshima and back. Compare",
+   "section": "Do you need the JR Pass?"
+  },
+  "44": {
+   "kind": "u",
+   "text": "$460–625",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 460,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 625,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in Japan?** About $460–625 for a tight budget and $845–1,175 at mid-range, excluding flights, based on the route above.",
+   "section": "Frequently asked questions",
+   "alias": {
+    "of": "31",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "45": {
+   "kind": "u",
+   "text": "$845–1,175",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 845,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1175,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in Japan?** About $460–625 for a tight budget and $845–1,175 at mid-range, excluding flights, based on the route above.",
+   "section": "Frequently asked questions",
+   "alias": {
+    "of": "32",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "46": {
+   "kind": "u",
+   "text": "$50",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Can I do Japan for under $50 a day?** Only if you stay in dorms, eat convenience-store and noodle-shop meals, and avoid long train rides. Add intercity trains and it moves toward $65.",
+   "section": "Frequently asked questions"
+  },
+  "47": {
+   "kind": "u",
+   "text": "$65",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Can I do Japan for under $50 a day?** Only if you stay in dorms, eat convenience-store and noodle-shop meals, and avoid long train rides. Add intercity trains and it moves toward $65.",
+   "section": "Frequently asked questions",
+   "alias": {
+    "of": "18",
+    "map": [
+     0
+    ]
+   }
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "17 November 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "¥159 = US$1"
+  }
+ }
+}

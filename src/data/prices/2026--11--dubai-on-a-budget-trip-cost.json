@@ -1,0 +1,1279 @@
+{
+ "post": "2026--11--dubai-on-a-budget-trip-cost",
+ "path": "/dubai-trip-cost.html",
+ "currency": "AED",
+ "fx": {
+  "usdPerLocal": 0.2724795640326976,
+  "text": "about 3.67 dirhams (AED) per dollar",
+  "date": "2026-11-17"
+ },
+ "checked": "2026-11-17",
+ "items": {
+  "1": {
+   "kind": "u",
+   "text": "$335",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 335,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "title",
+   "context": "Dubai Trip Cost 2027: 7 Days for Only $335 (Flights Excluded)",
+   "section": "",
+   "alias": {
+    "of": "30",
+    "map": [
+     0
+    ]
+   }
+  },
+  "2": {
+   "kind": "u",
+   "text": "$335",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 335,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "seoTitle",
+   "context": "Dubai Trip Cost 2027: 7 Days for Only $335",
+   "section": "",
+   "alias": {
+    "of": "30",
+    "map": [
+     0
+    ]
+   }
+  },
+  "3": {
+   "kind": "u",
+   "text": "$335",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 335,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "description",
+   "context": "Dubai trip cost 2027: 7 days from about $335 (flights excluded). USD prices for hostels, hotels, food, metro fares, Burj Khalifa and the cheapest months.",
+   "section": "",
+   "alias": {
+    "of": "30",
+    "map": [
+     0
+    ]
+   }
+  },
+  "4": {
+   "kind": "u",
+   "text": "$48–85",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 48,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 85,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Dubai costs roughly $48–85 a day on a tight budget and $140–245 a day at mid-range, flights not included.** The trick is the same everywhere in the city: sleep in a hostel or budget hotel in Deira or Bur Dubai, eat where locals eat, ride the metro, and book the two or three attractions you actually want.",
+   "section": "",
+   "alias": {
+    "of": "14",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "5": {
+   "kind": "u",
+   "text": "$140–245",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 140,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 245,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Dubai costs roughly $48–85 a day on a tight budget and $140–245 a day at mid-range, flights not included.** The trick is the same everywhere in the city: sleep in a hostel or budget hotel in Deira or Bur Dubai, eat where locals eat, ride the metro, and book the two or three attractions you actually want.",
+   "section": "",
+   "alias": {
+    "of": "15",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "6": {
+   "kind": "u",
+   "text": "$20–40",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $20–40 | 3–4 star hotel $85–150 |",
+   "section": "What Dubai costs per day (2027)",
+   "table": {
+    "t": 14,
+    "kind": "day",
+    "row": 2,
+    "col": 1,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "u",
+   "text": "$85–150",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 85,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 150,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $20–40 | 3–4 star hotel $85–150 |",
+   "section": "What Dubai costs per day (2027)",
+   "table": {
+    "t": 14,
+    "kind": "day",
+    "row": 2,
+    "col": 2,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "u",
+   "text": "$15–25",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $15–25 | $40–70 |",
+   "section": "What Dubai costs per day (2027)",
+   "table": {
+    "t": 14,
+    "kind": "day",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "u",
+   "text": "$40–70",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $15–25 | $40–70 |",
+   "section": "What Dubai costs per day (2027)",
+   "table": {
+    "t": 14,
+    "kind": "day",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "u",
+   "text": "$5–10",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $5–10 | $11–19 |",
+   "section": "What Dubai costs per day (2027)",
+   "table": {
+    "t": 14,
+    "kind": "day",
+    "row": 4,
+    "col": 1,
+    "label": "Local transport",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "u",
+   "text": "$11–19",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $5–10 | $11–19 |",
+   "section": "What Dubai costs per day (2027)",
+   "table": {
+    "t": 14,
+    "kind": "day",
+    "row": 4,
+    "col": 2,
+    "label": "Local transport",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "u",
+   "text": "$8–14",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $8–14 | $17–29 |",
+   "section": "What Dubai costs per day (2027)",
+   "table": {
+    "t": 14,
+    "kind": "day",
+    "row": 5,
+    "col": 1,
+    "label": "Sights",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "u",
+   "text": "$17–29",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $8–14 | $17–29 |",
+   "section": "What Dubai costs per day (2027)",
+   "table": {
+    "t": 14,
+    "kind": "day",
+    "row": 5,
+    "col": 2,
+    "label": "Sights",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "u",
+   "text": "$48–85",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 48,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 85,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $48–85** | **about $140–245** |",
+   "section": "What Dubai costs per day (2027)",
+   "table": {
+    "t": 14,
+    "kind": "day",
+    "row": 6,
+    "col": 1,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "15": {
+   "kind": "u",
+   "text": "$140–245",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 140,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 245,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $48–85** | **about $140–245** |",
+   "section": "What Dubai costs per day (2027)",
+   "table": {
+    "t": 14,
+    "kind": "day",
+    "row": 6,
+    "col": 2,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "16": {
+   "kind": "u",
+   "text": "$4–8",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room \"tourism dirham\" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says",
+   "section": "What Dubai costs per day (2027)"
+  },
+  "17": {
+   "kind": "u",
+   "text": "$9–13",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room \"tourism dirham\" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says",
+   "section": "What Dubai costs per day (2027)"
+  },
+  "18": {
+   "kind": "u",
+   "text": "$20–35",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room \"tourism dirham\" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says",
+   "section": "What Dubai costs per day (2027)"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "3–7.5 AED (about $0.80–2)",
+   "tpl": "{0}–{1} AED (about ${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 7.5,
+     "dec": 1,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room \"tourism dirham\" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says",
+   "section": "What Dubai costs per day (2027)"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "1 AED (about $0.27)",
+   "tpl": "{0} AED (about ${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room \"tourism dirham\" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says",
+   "section": "What Dubai costs per day (2027)"
+  },
+  "21": {
+   "kind": "l",
+   "text": "7–20 AED",
+   "tpl": "{0}–{1} AED",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room \"tourism dirham\" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says",
+   "section": "What Dubai costs per day (2027)"
+  },
+  "22": {
+   "kind": "u",
+   "text": "$140–250",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 140,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 250,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds | $140–250 | $510–900 |",
+   "section": "What 7 days costs in Dubai",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 2,
+    "col": 1,
+    "label": "Beds",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "23": {
+   "kind": "u",
+   "text": "$510–900",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 510,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 900,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds | $140–250 | $510–900 |",
+   "section": "What 7 days costs in Dubai",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 2,
+    "col": 2,
+    "label": "Beds",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "24": {
+   "kind": "u",
+   "text": "$105–175",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 105,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 175,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $105–175 | $280–490 |",
+   "section": "What 7 days costs in Dubai",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "25": {
+   "kind": "u",
+   "text": "$280–490",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 280,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 490,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $105–175 | $280–490 |",
+   "section": "What 7 days costs in Dubai",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "26": {
+   "kind": "u",
+   "text": "$35–70",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport (including airport metro) | $35–70 | $75–135 |",
+   "section": "What 7 days costs in Dubai",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 4,
+    "col": 1,
+    "label": "Local transport (including airport metro)",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "27": {
+   "kind": "u",
+   "text": "$75–135",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 135,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport (including airport metro) | $35–70 | $75–135 |",
+   "section": "What 7 days costs in Dubai",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 4,
+    "col": 2,
+    "label": "Local transport (including airport metro)",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "28": {
+   "kind": "u",
+   "text": "$55–100",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 55,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights and tours | $55–100 | $120–200 |",
+   "section": "What 7 days costs in Dubai",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 5,
+    "col": 1,
+    "label": "Sights and tours",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "29": {
+   "kind": "u",
+   "text": "$120–200",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights and tours | $55–100 | $120–200 |",
+   "section": "What 7 days costs in Dubai",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 5,
+    "col": 2,
+    "label": "Sights and tours",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "30": {
+   "kind": "u",
+   "text": "$335–595",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 335,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 595,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $335–595** | **about $985–1,725** |",
+   "section": "What 7 days costs in Dubai",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 6,
+    "col": 1,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "31": {
+   "kind": "u",
+   "text": "$985–1,725",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 985,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1725,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $335–595** | **about $985–1,725** |",
+   "section": "What 7 days costs in Dubai",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 6,
+    "col": 2,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "32": {
+   "kind": "u",
+   "text": "$480–700",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 480,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 700,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A tight budget here means dorm beds and cafeteria food. If you want a private room, expect to land nearer the $480–700 range that other guides give for budget travelers. Add 10–15% for extras.",
+   "section": "What 7 days costs in Dubai"
+  },
+  "33": {
+   "kind": "l",
+   "text": "1 AED",
+   "tpl": "{0} AED",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Start in Deira and Bur Dubai, the cheapest parts of the city. Walk through the Al Fahidi Historic District (free), cross Dubai Creek on an *abra* for 1 AED, and browse the Gold and Spice Souks. Eat dinner at a Karama or Satwa cafeteria.",
+   "section": "Days 1–2: Old Dubai"
+  },
+  "34": {
+   "kind": "l",
+   "text": "169 AED",
+   "tpl": "{0} AED",
+   "parts": [
+    {
+     "side": "local",
+     "v": 169,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The Burj Khalifa observation deck (At the Top) costs from about 169 AED off-peak (about $46) and 240+ AED (about $65+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm, and the Dubai Frame is about $14. The Museum of the Future is 169 AED (about $46).",
+   "section": "Days 3–4: Downtown and the big views"
+  },
+  "35": {
+   "kind": "u",
+   "text": "$46",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 46,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The Burj Khalifa observation deck (At the Top) costs from about 169 AED off-peak (about $46) and 240+ AED (about $65+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm, and the Dubai Frame is about $14. The Museum of the Future is 169 AED (about $46).",
+   "section": "Days 3–4: Downtown and the big views"
+  },
+  "36": {
+   "kind": "u",
+   "text": "$65",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The Burj Khalifa observation deck (At the Top) costs from about 169 AED off-peak (about $46) and 240+ AED (about $65+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm, and the Dubai Frame is about $14. The Museum of the Future is 169 AED (about $46).",
+   "section": "Days 3–4: Downtown and the big views"
+  },
+  "37": {
+   "kind": "u",
+   "text": "$14",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The Burj Khalifa observation deck (At the Top) costs from about 169 AED off-peak (about $46) and 240+ AED (about $65+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm, and the Dubai Frame is about $14. The Museum of the Future is 169 AED (about $46).",
+   "section": "Days 3–4: Downtown and the big views"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "169 AED (about $46)",
+   "tpl": "{0} AED (about ${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 169,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 46,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The Burj Khalifa observation deck (At the Top) costs from about 169 AED off-peak (about $46) and 240+ AED (about $65+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm, and the Dubai Frame is about $14. The Museum of the Future is 169 AED (about $46).",
+   "section": "Days 3–4: Downtown and the big views"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "150 AED (about $41)",
+   "tpl": "{0} AED (about ${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 150,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 41,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Public beaches such as Kite Beach and JBR are free, and the Marina and JBR promenades cost nothing to walk. A shared evening desert safari starts from about 150 AED (about $41), which is the biggest single treat on a tight budget.",
+   "section": "Days 5–6: Beach, marina and desert"
+  },
+  "40": {
+   "kind": "u",
+   "text": "$335–595",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 335,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 595,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in Dubai?** About $335–595 for a tight budget with dorm beds and $985–1,725 at mid-range, excluding flights, based on the route above.",
+   "section": "Frequently asked questions",
+   "alias": {
+    "of": "30",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "41": {
+   "kind": "u",
+   "text": "$985–1,725",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 985,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1725,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in Dubai?** About $335–595 for a tight budget with dorm beds and $985–1,725 at mid-range, excluding flights, based on the route above.",
+   "section": "Frequently asked questions",
+   "alias": {
+    "of": "31",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "42": {
+   "kind": "l",
+   "text": "45–70 AED",
+   "tpl": "{0}–{1} AED",
+   "parts": [
+    {
+     "side": "local",
+     "v": 45,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Dubai expensive?** It can be, but the expensive parts are hotels in peak season, alcohol (about 45–70 AED a drink) and big attractions. Food at local cafeterias, public transport and the free sights keep a day cheap.",
+   "section": "Frequently asked questions"
+  },
+  "43": {
+   "kind": "l",
+   "text": "25 AED",
+   "tpl": "{0} AED",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do I need a metro card?** Yes. A nol card costs 25 AED and includes 19 AED of credit, and metro fares are 3 AED for one zone and 5 AED for two.",
+   "section": "Frequently asked questions"
+  },
+  "44": {
+   "kind": "l",
+   "text": "19 AED",
+   "tpl": "{0} AED",
+   "parts": [
+    {
+     "side": "local",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do I need a metro card?** Yes. A nol card costs 25 AED and includes 19 AED of credit, and metro fares are 3 AED for one zone and 5 AED for two.",
+   "section": "Frequently asked questions"
+  },
+  "45": {
+   "kind": "l",
+   "text": "3 AED",
+   "tpl": "{0} AED",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do I need a metro card?** Yes. A nol card costs 25 AED and includes 19 AED of credit, and metro fares are 3 AED for one zone and 5 AED for two.",
+   "section": "Frequently asked questions"
+  },
+  "46": {
+   "kind": "l",
+   "text": "5 AED",
+   "tpl": "{0} AED",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do I need a metro card?** Yes. A nol card costs 25 AED and includes 19 AED of credit, and metro fares are 3 AED for one zone and 5 AED for two.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "17 November 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about 3.67 dirhams (AED) per dollar"
+  }
+ }
+}

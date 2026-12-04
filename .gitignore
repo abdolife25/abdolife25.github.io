@@ -2,3 +2,5 @@ node_modules
 dist
 .astro
 public/images/t
+src/data/prices/_work/
+src/data/prices/_incoming/

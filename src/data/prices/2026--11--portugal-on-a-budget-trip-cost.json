@@ -1,0 +1,1787 @@
+{
+ "post": "2026--11--portugal-on-a-budget-trip-cost",
+ "path": "/portugal-trip-cost.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.1,
+  "text": "about €1 = $1.10 (the ECB reference rate on 17 November was 1.0989), and euro prices are shown where they matter",
+  "date": "2026-11-18"
+ },
+ "checked": "2026-11-18",
+ "items": {
+  "1": {
+   "kind": "u",
+   "text": "$390",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 390,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "title",
+   "context": "Portugal Trip Cost 2027: 7 Days for Only $390 (Flights Excluded)",
+   "section": "",
+   "alias": {
+    "of": "40",
+    "map": [
+     0
+    ]
+   }
+  },
+  "2": {
+   "kind": "u",
+   "text": "$390",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 390,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "seoTitle",
+   "context": "Portugal Trip Cost 2027: 7 Days for Only $390",
+   "section": "",
+   "alias": {
+    "of": "40",
+    "map": [
+     0
+    ]
+   }
+  },
+  "3": {
+   "kind": "u",
+   "text": "$390",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 390,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "description",
+   "context": "What a Portugal trip really costs: 7 days from about $390 (flights excluded), with hostel and hotel prices, food, trains, Sintra and Algarve costs.",
+   "section": "",
+   "alias": {
+    "of": "40",
+    "map": [
+     0
+    ]
+   }
+  },
+  "4": {
+   "kind": "u",
+   "text": "$50–100",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Portugal costs roughly $50–100 a day on a tight budget and $115–220 a day at mid-range, flights not included.** It is cheapest in Porto and the off-season, and most expensive in Lisbon and the Algarve in July and August. The trick is to sleep in dorms, eat the daily lunch special, book trains ahead and pick two or three paid sights instead of ten.",
+   "section": "",
+   "alias": {
+    "of": "14",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "5": {
+   "kind": "u",
+   "text": "$115–220",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 115,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 220,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Portugal costs roughly $50–100 a day on a tight budget and $115–220 a day at mid-range, flights not included.** It is cheapest in Porto and the off-season, and most expensive in Lisbon and the Algarve in July and August. The trick is to sleep in dorms, eat the daily lunch special, book trains ahead and pick two or three paid sights instead of ten.",
+   "section": "",
+   "alias": {
+    "of": "15",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "6": {
+   "kind": "u",
+   "text": "$22–44",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 44,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $22–44 | Share a 3-star double $50–94 each |",
+   "section": "What Portugal costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 2,
+    "col": 1,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "u",
+   "text": "$50–94",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 94,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $22–44 | Share a 3-star double $50–94 each |",
+   "section": "What Portugal costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 2,
+    "col": 2,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "u",
+   "text": "$17–28",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $17–28 | $39–66 |",
+   "section": "What Portugal costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "u",
+   "text": "$39–66",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 39,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 66,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $17–28 | $39–66 |",
+   "section": "What Portugal costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "u",
+   "text": "$4–11",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $4–11 | $9–22 |",
+   "section": "What Portugal costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 4,
+    "col": 1,
+    "label": "Local transport",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "u",
+   "text": "$9–22",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $4–11 | $9–22 |",
+   "section": "What Portugal costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 4,
+    "col": 2,
+    "label": "Local transport",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "u",
+   "text": "$6–17",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $6–17 | $17–39 |",
+   "section": "What Portugal costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 5,
+    "col": 1,
+    "label": "Sights",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "u",
+   "text": "$17–39",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 39,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $6–17 | $17–39 |",
+   "section": "What Portugal costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 5,
+    "col": 2,
+    "label": "Sights",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "u",
+   "text": "$50–100",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $50–100** | **about $115–220** |",
+   "section": "What Portugal costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 6,
+    "col": 1,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "15": {
+   "kind": "u",
+   "text": "$115–220",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 115,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 220,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $50–100** | **about $115–220** |",
+   "section": "What Portugal costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 6,
+    "col": 2,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€9–16 ($10–18)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *prato do dia* (a set lunch of a main, drink and often coffee) is the budget trick: about €9–16 ($10–18), and Porto guides put it around €11. A *bifana* (pork sandwich) is about €3.50–4.50 ($4–5), a *pastel de nata* custard tart is about €1.30 ($1.45), an espresso is about €1 ($1.10) and a beer is €2–4 ($2.20–4.40). A mid-range dinner with wine is about €25–35 ($28–38) per person. One thing to",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "17": {
+   "kind": "l",
+   "text": "€11",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *prato do dia* (a set lunch of a main, drink and often coffee) is the budget trick: about €9–16 ($10–18), and Porto guides put it around €11. A *bifana* (pork sandwich) is about €3.50–4.50 ($4–5), a *pastel de nata* custard tart is about €1.30 ($1.45), an espresso is about €1 ($1.10) and a beer is €2–4 ($2.20–4.40). A mid-range dinner with wine is about €25–35 ($28–38) per person. One thing to",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€3.50–4.50 ($4–5)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 4.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *prato do dia* (a set lunch of a main, drink and often coffee) is the budget trick: about €9–16 ($10–18), and Porto guides put it around €11. A *bifana* (pork sandwich) is about €3.50–4.50 ($4–5), a *pastel de nata* custard tart is about €1.30 ($1.45), an espresso is about €1 ($1.10) and a beer is €2–4 ($2.20–4.40). A mid-range dinner with wine is about €25–35 ($28–38) per person. One thing to",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€1.30 ($1.45)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.3,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.45,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *prato do dia* (a set lunch of a main, drink and often coffee) is the budget trick: about €9–16 ($10–18), and Porto guides put it around €11. A *bifana* (pork sandwich) is about €3.50–4.50 ($4–5), a *pastel de nata* custard tart is about €1.30 ($1.45), an espresso is about €1 ($1.10) and a beer is €2–4 ($2.20–4.40). A mid-range dinner with wine is about €25–35 ($28–38) per person. One thing to",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€1 ($1.10)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.1,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *prato do dia* (a set lunch of a main, drink and often coffee) is the budget trick: about €9–16 ($10–18), and Porto guides put it around €11. A *bifana* (pork sandwich) is about €3.50–4.50 ($4–5), a *pastel de nata* custard tart is about €1.30 ($1.45), an espresso is about €1 ($1.10) and a beer is €2–4 ($2.20–4.40). A mid-range dinner with wine is about €25–35 ($28–38) per person. One thing to",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€2–4 ($2.20–4.40)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *prato do dia* (a set lunch of a main, drink and often coffee) is the budget trick: about €9–16 ($10–18), and Porto guides put it around €11. A *bifana* (pork sandwich) is about €3.50–4.50 ($4–5), a *pastel de nata* custard tart is about €1.30 ($1.45), an espresso is about €1 ($1.10) and a beer is €2–4 ($2.20–4.40). A mid-range dinner with wine is about €25–35 ($28–38) per person. One thing to",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€25–35 ($28–38)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *prato do dia* (a set lunch of a main, drink and often coffee) is the budget trick: about €9–16 ($10–18), and Porto guides put it around €11. A *bifana* (pork sandwich) is about €3.50–4.50 ($4–5), a *pastel de nata* custard tart is about €1.30 ($1.45), an espresso is about €1 ($1.10) and a beer is €2–4 ($2.20–4.40). A mid-range dinner with wine is about €25–35 ($28–38) per person. One thing to",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€2.50 ($2.75)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.75,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *prato do dia* (a set lunch of a main, drink and often coffee) is the budget trick: about €9–16 ($10–18), and Porto guides put it around €11. A *bifana* (pork sandwich) is about €3.50–4.50 ($4–5), a *pastel de nata* custard tart is about €1.30 ($1.45), an espresso is about €1 ($1.10) and a beer is €2–4 ($2.20–4.40). A mid-range dinner with wine is about €25–35 ($28–38) per person. One thing to",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "24": {
+   "kind": "l",
+   "text": "€30–45",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 45,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm beds vary by city. One recent guide lists Lisbon dorms at €30–45, while Porto has beds from about €14 and Lagos about €15–25, so Porto and the Algarve in the low season are the cheapest bases. Another Lisbon guide puts dorms at €20–35, so treat these as planning ranges, not quotes.",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "25": {
+   "kind": "l",
+   "text": "€14",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm beds vary by city. One recent guide lists Lisbon dorms at €30–45, while Porto has beds from about €14 and Lagos about €15–25, so Porto and the Algarve in the low season are the cheapest bases. Another Lisbon guide puts dorms at €20–35, so treat these as planning ranges, not quotes.",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "26": {
+   "kind": "l",
+   "text": "€15–25",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm beds vary by city. One recent guide lists Lisbon dorms at €30–45, while Porto has beds from about €14 and Lagos about €15–25, so Porto and the Algarve in the low season are the cheapest bases. Another Lisbon guide puts dorms at €20–35, so treat these as planning ranges, not quotes.",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "27": {
+   "kind": "l",
+   "text": "€20–35",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm beds vary by city. One recent guide lists Lisbon dorms at €30–45, while Porto has beds from about €14 and Lagos about €15–25, so Porto and the Algarve in the low season are the cheapest bases. Another Lisbon guide puts dorms at €20–35, so treat these as planning ranges, not quotes.",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "28": {
+   "kind": "l",
+   "text": "€4",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "In most towns a night in a bed also carries a city tax: Lisbon charges €4 per person per night and Porto €3, both for the first 7 nights, and the Algarve towns charge about €1 in low season and €2 in high season (it varies by municipality). Ask whether it is already in the price.",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "29": {
+   "kind": "l",
+   "text": "€3",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "In most towns a night in a bed also carries a city tax: Lisbon charges €4 per person per night and Porto €3, both for the first 7 nights, and the Algarve towns charge about €1 in low season and €2 in high season (it varies by municipality). Ask whether it is already in the price.",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "30": {
+   "kind": "l",
+   "text": "€1",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "In most towns a night in a bed also carries a city tax: Lisbon charges €4 per person per night and Porto €3, both for the first 7 nights, and the Algarve towns charge about €1 in low season and €2 in high season (it varies by municipality). Ask whether it is already in the price.",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "31": {
+   "kind": "l",
+   "text": "€2",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "In most towns a night in a bed also carries a city tax: Lisbon charges €4 per person per night and Porto €3, both for the first 7 nights, and the Algarve towns charge about €1 in low season and €2 in high season (it varies by municipality). Ask whether it is already in the price.",
+   "section": "What Portugal costs per day (2027)"
+  },
+  "32": {
+   "kind": "u",
+   "text": "$150–285",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 150,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 285,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds and city tax | $150–285 | $315–580 |",
+   "section": "What 7 days costs in Portugal",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 2,
+    "col": 1,
+    "label": "Beds and city tax",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "33": {
+   "kind": "u",
+   "text": "$315–580",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 315,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 580,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds and city tax | $150–285 | $315–580 |",
+   "section": "What 7 days costs in Portugal",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 2,
+    "col": 2,
+    "label": "Beds and city tax",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "34": {
+   "kind": "u",
+   "text": "$115–195",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 115,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 195,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $115–195 | $270–460 |",
+   "section": "What 7 days costs in Portugal",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "35": {
+   "kind": "u",
+   "text": "$270–460",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 270,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 460,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $115–195 | $270–460 |",
+   "section": "What 7 days costs in Portugal",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "36": {
+   "kind": "u",
+   "text": "$85–120",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 85,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Trains and local transport | $85–120 | $140–280 |",
+   "section": "What 7 days costs in Portugal",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 4,
+    "col": 1,
+    "label": "Trains and local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "37": {
+   "kind": "u",
+   "text": "$140–280",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 140,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 280,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Trains and local transport | $85–120 | $140–280 |",
+   "section": "What 7 days costs in Portugal",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 4,
+    "col": 2,
+    "label": "Trains and local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "38": {
+   "kind": "u",
+   "text": "$40–95",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 95,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights and day trips | $40–95 | $115–270 |",
+   "section": "What 7 days costs in Portugal",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 5,
+    "col": 1,
+    "label": "Sights and day trips",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "39": {
+   "kind": "u",
+   "text": "$115–270",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 115,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 270,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights and day trips | $40–95 | $115–270 |",
+   "section": "What 7 days costs in Portugal",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 5,
+    "col": 2,
+    "label": "Sights and day trips",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "40": {
+   "kind": "u",
+   "text": "$390–695",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 390,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 695,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $390–695** | **about $840–1,590** |",
+   "section": "What 7 days costs in Portugal",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 6,
+    "col": 1,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "41": {
+   "kind": "u",
+   "text": "$840–1,590",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 840,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1590,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $390–695** | **about $840–1,590** |",
+   "section": "What 7 days costs in Portugal",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 6,
+    "col": 2,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "42": {
+   "kind": "l",
+   "text": "€14",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is €15.95 ($17.50), which is credited towards a book from the shop'",
+   "section": "Days 1–2: Porto"
+  },
+  "43": {
+   "kind": "l",
+   "text": "€1.40",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is €15.95 ($17.50), which is credited towards a book from the shop'",
+   "section": "Days 1–2: Porto"
+  },
+  "44": {
+   "kind": "l",
+   "text": "€7.50",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is €15.95 ($17.50), which is credited towards a book from the shop'",
+   "section": "Days 1–2: Porto"
+  },
+  "45": {
+   "kind": "l",
+   "text": "€2.30",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.3,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is €15.95 ($17.50), which is credited towards a book from the shop'",
+   "section": "Days 1–2: Porto"
+  },
+  "46": {
+   "kind": "lu",
+   "text": "€15.95 ($17.50)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15.95,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 17.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is €15.95 ($17.50), which is credited towards a book from the shop'",
+   "section": "Days 1–2: Porto"
+  },
+  "47": {
+   "kind": "l",
+   "text": "€10",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is €15.95 ($17.50), which is credited towards a book from the shop'",
+   "section": "Days 1–2: Porto"
+  },
+  "48": {
+   "kind": "l",
+   "text": "€23",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 23,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is €15.95 ($17.50), which is credited towards a book from the shop'",
+   "section": "Days 1–2: Porto"
+  },
+  "49": {
+   "kind": "l",
+   "text": "€85",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 85,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is €15.95 ($17.50), which is credited towards a book from the shop'",
+   "section": "Days 1–2: Porto"
+  },
+  "50": {
+   "kind": "l",
+   "text": "€21",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
+   "section": "Days 3–4: Lisbon and Sintra"
+  },
+  "51": {
+   "kind": "l",
+   "text": "€34",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 34,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
+   "section": "Days 3–4: Lisbon and Sintra"
+  },
+  "52": {
+   "kind": "l",
+   "text": "€56–71",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 56,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 71,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
+   "section": "Days 3–4: Lisbon and Sintra"
+  },
+  "53": {
+   "kind": "l",
+   "text": "€1.90",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.9,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
+   "section": "Days 3–4: Lisbon and Sintra"
+  },
+  "54": {
+   "kind": "l",
+   "text": "€7.25",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.25,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
+   "section": "Days 3–4: Lisbon and Sintra"
+  },
+  "55": {
+   "kind": "l",
+   "text": "€18",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
+   "section": "Days 3–4: Lisbon and Sintra"
+  },
+  "56": {
+   "kind": "l",
+   "text": "€15",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
+   "section": "Days 3–4: Lisbon and Sintra"
+  },
+  "57": {
+   "kind": "l",
+   "text": "€20",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
+   "section": "Days 3–4: Lisbon and Sintra"
+  },
+  "58": {
+   "kind": "l",
+   "text": "€12",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
+   "section": "Days 3–4: Lisbon and Sintra"
+  },
+  "59": {
+   "kind": "l",
+   "text": "€25–30",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take an Intercidades train from Lisbon to Faro (about 3 hours 40 minutes), then a regional train to Lagos (about 1 hour 45 minutes). Booked ahead, the Lisbon–Faro leg was about €25–30, with a full fare of about €49, and the Faro–Lagos train is about €7.70. Lagos is a budget Algarve base: dorms around €15–25, a beer about €2 and a local bus ride €1.20–1.60. It is a long day, so plan it as your tran",
+   "section": "Days 5–6: Lagos and the Algarve"
+  },
+  "60": {
+   "kind": "l",
+   "text": "€49",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 49,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take an Intercidades train from Lisbon to Faro (about 3 hours 40 minutes), then a regional train to Lagos (about 1 hour 45 minutes). Booked ahead, the Lisbon–Faro leg was about €25–30, with a full fare of about €49, and the Faro–Lagos train is about €7.70. Lagos is a budget Algarve base: dorms around €15–25, a beer about €2 and a local bus ride €1.20–1.60. It is a long day, so plan it as your tran",
+   "section": "Days 5–6: Lagos and the Algarve"
+  },
+  "61": {
+   "kind": "l",
+   "text": "€7.70",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take an Intercidades train from Lisbon to Faro (about 3 hours 40 minutes), then a regional train to Lagos (about 1 hour 45 minutes). Booked ahead, the Lisbon–Faro leg was about €25–30, with a full fare of about €49, and the Faro–Lagos train is about €7.70. Lagos is a budget Algarve base: dorms around €15–25, a beer about €2 and a local bus ride €1.20–1.60. It is a long day, so plan it as your tran",
+   "section": "Days 5–6: Lagos and the Algarve"
+  },
+  "62": {
+   "kind": "l",
+   "text": "€15–25",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take an Intercidades train from Lisbon to Faro (about 3 hours 40 minutes), then a regional train to Lagos (about 1 hour 45 minutes). Booked ahead, the Lisbon–Faro leg was about €25–30, with a full fare of about €49, and the Faro–Lagos train is about €7.70. Lagos is a budget Algarve base: dorms around €15–25, a beer about €2 and a local bus ride €1.20–1.60. It is a long day, so plan it as your tran",
+   "section": "Days 5–6: Lagos and the Algarve"
+  },
+  "63": {
+   "kind": "l",
+   "text": "€2",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take an Intercidades train from Lisbon to Faro (about 3 hours 40 minutes), then a regional train to Lagos (about 1 hour 45 minutes). Booked ahead, the Lisbon–Faro leg was about €25–30, with a full fare of about €49, and the Faro–Lagos train is about €7.70. Lagos is a budget Algarve base: dorms around €15–25, a beer about €2 and a local bus ride €1.20–1.60. It is a long day, so plan it as your tran",
+   "section": "Days 5–6: Lagos and the Algarve"
+  },
+  "64": {
+   "kind": "l",
+   "text": "€1.20–1.60",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 1.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take an Intercidades train from Lisbon to Faro (about 3 hours 40 minutes), then a regional train to Lagos (about 1 hour 45 minutes). Booked ahead, the Lisbon–Faro leg was about €25–30, with a full fare of about €49, and the Faro–Lagos train is about €7.70. Lagos is a budget Algarve base: dorms around €15–25, a beer about €2 and a local bus ride €1.20–1.60. It is a long day, so plan it as your tran",
+   "section": "Days 5–6: Lagos and the Algarve"
+  },
+  "65": {
+   "kind": "u",
+   "text": "$390–695",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 390,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 695,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in Portugal?** About $390–695 for a tight budget with dorm beds and $840–1,590 at mid-range, excluding flights, based on the Porto, Lisbon and Lagos route above. The low end needs a quieter month.",
+   "section": "Frequently asked questions",
+   "alias": {
+    "of": "40",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "66": {
+   "kind": "u",
+   "text": "$840–1,590",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 840,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1590,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in Portugal?** About $390–695 for a tight budget with dorm beds and $840–1,590 at mid-range, excluding flights, based on the Porto, Lisbon and Lagos route above. The low end needs a quieter month.",
+   "section": "Frequently asked questions",
+   "alias": {
+    "of": "41",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "67": {
+   "kind": "lu",
+   "text": "€21–34 ($23–37)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 34,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 23,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 37,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the train from Lisbon to Porto?** Booked ahead it starts around €21–34 ($23–37), and the full fare is about €56–71 ($62–78). The Alfa Pendular takes about 3 hours.",
+   "section": "Frequently asked questions"
+  },
+  "68": {
+   "kind": "lu",
+   "text": "€56–71 ($62–78)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 56,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 71,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 62,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 78,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the train from Lisbon to Porto?** Booked ahead it starts around €21–34 ($23–37), and the full fare is about €56–71 ($62–78). The Alfa Pendular takes about 3 hours.",
+   "section": "Frequently asked questions"
+  },
+  "69": {
+   "kind": "l",
+   "text": "€14",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Which is cheaper, Lisbon or Porto?** Porto. Guides put a Porto dorm bed from about €14 and a daily budget of about €45, against about €65–75 a day in Lisbon.",
+   "section": "Frequently asked questions"
+  },
+  "70": {
+   "kind": "l",
+   "text": "€45",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 45,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Which is cheaper, Lisbon or Porto?** Porto. Guides put a Porto dorm bed from about €14 and a daily budget of about €45, against about €65–75 a day in Lisbon.",
+   "section": "Frequently asked questions"
+  },
+  "71": {
+   "kind": "l",
+   "text": "€65–75",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Which is cheaper, Lisbon or Porto?** Porto. Guides put a Porto dorm bed from about €14 and a daily budget of about €45, against about €65–75 a day in Lisbon.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "18 November 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.10 (the ECB reference rate on 17 November was 1.0989), and euro prices are shown where they matter"
+  }
+ }
+}

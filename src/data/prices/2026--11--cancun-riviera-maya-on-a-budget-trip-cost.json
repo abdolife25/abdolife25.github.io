@@ -1,0 +1,1703 @@
+{
+ "post": "2026--11--cancun-riviera-maya-on-a-budget-trip-cost",
+ "path": "/cancun-riviera-maya-trip-cost.html",
+ "currency": "MXN",
+ "fx": {
+  "usdPerLocal": 0.05128205128205128,
+  "text": "about 19.5 pesos to $1 (the ECB-based rate on 27 November)",
+  "date": "2026-11-28"
+ },
+ "checked": "2026-11-28",
+ "items": {
+  "1": {
+   "kind": "u",
+   "text": "$300",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 300,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "title",
+   "context": "Cancún & Riviera Maya Trip Cost 2027: 7 Days From About $300 (Flights Excluded)",
+   "section": ""
+  },
+  "2": {
+   "kind": "u",
+   "text": "$300",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 300,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "seoTitle",
+   "context": "Cancún Trip Cost 2027: 7 Days From $300",
+   "section": ""
+  },
+  "3": {
+   "kind": "u",
+   "text": "$300",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 300,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "description",
+   "context": "Cancún and Riviera Maya trip cost 2027: 7 days from about $300 (flights excluded). USD prices for hostels, ADO buses, cenotes and the Visitax fee.",
+   "section": ""
+  },
+  "4": {
+   "kind": "u",
+   "text": "$46–73",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 46,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 73,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Cancún and the Riviera Maya cost roughly $46–73 a day on a tight budget and $100–180 a day at mid-range, flights not included.** It is cheapest in downtown Cancún and Playa del Carmen away from the beach, and in September, October, May and June. It is most expensive in the Hotel Zone, Tulum's beach strip and between December and April. The budget tricks are a downtown hostel, public buses and co",
+   "section": "",
+   "alias": {
+    "of": "14",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "5": {
+   "kind": "u",
+   "text": "$100–180",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 180,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Cancún and the Riviera Maya cost roughly $46–73 a day on a tight budget and $100–180 a day at mid-range, flights not included.** It is cheapest in downtown Cancún and Playa del Carmen away from the beach, and in September, October, May and June. It is most expensive in the Hotel Zone, Tulum's beach strip and between December and April. The budget tricks are a downtown hostel, public buses and co",
+   "section": "",
+   "alias": {
+    "of": "15",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "6": {
+   "kind": "u",
+   "text": "$18–26",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $18–26 | Share a 3-star double $38–70 each |",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 2,
+    "col": 1,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "u",
+   "text": "$38–70",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $18–26 | Share a 3-star double $38–70 each |",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 2,
+    "col": 2,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "u",
+   "text": "$15–25",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $15–25 | $35–55 |",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "u",
+   "text": "$35–55",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 55,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $15–25 | $35–55 |",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "u",
+   "text": "$5–8",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $5–8 | $11–20 |",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 4,
+    "col": 1,
+    "label": "Local transport",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "u",
+   "text": "$11–20",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $5–8 | $11–20 |",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 4,
+    "col": 2,
+    "label": "Local transport",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "u",
+   "text": "$8–14",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $8–14 | $17–37 |",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 5,
+    "col": 1,
+    "label": "Sights",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "u",
+   "text": "$17–37",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 37,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $8–14 | $17–37 |",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 5,
+    "col": 2,
+    "label": "Sights",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "u",
+   "text": "$46–73",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 46,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 73,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $46–73** | **about $100–180** |",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 6,
+    "col": 1,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "15": {
+   "kind": "u",
+   "text": "$100–180",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 180,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $46–73** | **about $100–180** |",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 6,
+    "col": 2,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "16": {
+   "kind": "lu",
+   "text": "15–30 pesos ($0.80–1.55)",
+   "tpl": "{0}–{1} pesos (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Food is the easiest place to save. Street tacos cost about 15–30 pesos ($0.80–1.55) each, a coffee 40–70 pesos ($2–3.60), a beer 40–120 pesos ($2–6) and a dinner for two in a mid-range restaurant about 400–600 pesos ($20–31). Tourist-zone prices are higher: a sit-down three-course dinner for two runs about $46–58. The beaches are free, including Playa Delfines in Cancún.",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "40–70 pesos ($2–3.60)",
+   "tpl": "{0}–{1} pesos (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Food is the easiest place to save. Street tacos cost about 15–30 pesos ($0.80–1.55) each, a coffee 40–70 pesos ($2–3.60), a beer 40–120 pesos ($2–6) and a dinner for two in a mid-range restaurant about 400–600 pesos ($20–31). Tourist-zone prices are higher: a sit-down three-course dinner for two runs about $46–58. The beaches are free, including Playa Delfines in Cancún.",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "40–120 pesos ($2–6)",
+   "tpl": "{0}–{1} pesos (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Food is the easiest place to save. Street tacos cost about 15–30 pesos ($0.80–1.55) each, a coffee 40–70 pesos ($2–3.60), a beer 40–120 pesos ($2–6) and a dinner for two in a mid-range restaurant about 400–600 pesos ($20–31). Tourist-zone prices are higher: a sit-down three-course dinner for two runs about $46–58. The beaches are free, including Playa Delfines in Cancún.",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "400–600 pesos ($20–31)",
+   "tpl": "{0}–{1} pesos (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 400,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 600,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 31,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Food is the easiest place to save. Street tacos cost about 15–30 pesos ($0.80–1.55) each, a coffee 40–70 pesos ($2–3.60), a beer 40–120 pesos ($2–6) and a dinner for two in a mid-range restaurant about 400–600 pesos ($20–31). Tourist-zone prices are higher: a sit-down three-course dinner for two runs about $46–58. The beaches are free, including Playa Delfines in Cancún.",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)"
+  },
+  "20": {
+   "kind": "u",
+   "text": "$46–58",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 46,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 58,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Food is the easiest place to save. Street tacos cost about 15–30 pesos ($0.80–1.55) each, a coffee 40–70 pesos ($2–3.60), a beer 40–120 pesos ($2–6) and a dinner for two in a mid-range restaurant about 400–600 pesos ($20–31). Tourist-zone prices are higher: a sit-down three-course dinner for two runs about $46–58. The beaches are free, including Playa Delfines in Cancún.",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)"
+  },
+  "21": {
+   "kind": "ul",
+   "text": "$18 (about 305 pesos)",
+   "tpl": "${0} (about {1} pesos)",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 305,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Beds vary by location. A dorm bed downtown or in Playa del Carmen is about $18 (about 305 pesos), and a Tulum beach-zone hostel can cost about twice that. One guide puts a 4-star Hotel Zone room at about $238 a night, so most mid-range travelers in this guide share a 3-star double away from the beach strip. Staying 1–2 km inland is reported to cut lodging costs by 30–50%.",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)"
+  },
+  "22": {
+   "kind": "u",
+   "text": "$238",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 238,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Beds vary by location. A dorm bed downtown or in Playa del Carmen is about $18 (about 305 pesos), and a Tulum beach-zone hostel can cost about twice that. One guide puts a 4-star Hotel Zone room at about $238 a night, so most mid-range travelers in this guide share a 3-star double away from the beach strip. Staying 1–2 km inland is reported to cut lodging costs by 30–50%.",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "300 pesos ($15)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 300,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Two fees apply here that don't elsewhere in Mexico. Quintana Roo's Visitax is about 300 pesos ($15) per visitor, and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. Mexico's federal visitor fee is usually included in your airfare, so check your ticket.",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "76 pesos ($4)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 76,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Two fees apply here that don't elsewhere in Mexico. Quintana Roo's Visitax is about 300 pesos ($15) per visitor, and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. Mexico's federal visitor fee is usually included in your airfare, so check your ticket.",
+   "section": "What Cancún and the Riviera Maya cost per day (2027)"
+  },
+  "25": {
+   "kind": "u",
+   "text": "$108–156",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 108,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 156,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds | $108–156 | $225–420 |",
+   "section": "What 7 days costs in Cancún and the Riviera Maya",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 2,
+    "col": 1,
+    "label": "Beds",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "26": {
+   "kind": "u",
+   "text": "$225–420",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 225,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 420,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds | $108–156 | $225–420 |",
+   "section": "What 7 days costs in Cancún and the Riviera Maya",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 2,
+    "col": 2,
+    "label": "Beds",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "27": {
+   "kind": "u",
+   "text": "$105–175",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 105,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 175,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $105–175 | $245–385 |",
+   "section": "What 7 days costs in Cancún and the Riviera Maya",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "28": {
+   "kind": "u",
+   "text": "$245–385",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 245,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 385,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $105–175 | $245–385 |",
+   "section": "What 7 days costs in Cancún and the Riviera Maya",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "29": {
+   "kind": "u",
+   "text": "$35–55",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 55,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Buses and local transport | $35–55 | $80–140 |",
+   "section": "What 7 days costs in Cancún and the Riviera Maya",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 4,
+    "col": 1,
+    "label": "Buses and local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "30": {
+   "kind": "u",
+   "text": "$80–140",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 140,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Buses and local transport | $35–55 | $80–140 |",
+   "section": "What 7 days costs in Cancún and the Riviera Maya",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 4,
+    "col": 2,
+    "label": "Buses and local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "31": {
+   "kind": "u",
+   "text": "$55–95",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 55,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 95,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights and fees | $55–95 | $120–260 |",
+   "section": "What 7 days costs in Cancún and the Riviera Maya",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 5,
+    "col": 1,
+    "label": "Sights and fees",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "32": {
+   "kind": "u",
+   "text": "$120–260",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 260,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights and fees | $55–95 | $120–260 |",
+   "section": "What 7 days costs in Cancún and the Riviera Maya",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 5,
+    "col": 2,
+    "label": "Sights and fees",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "33": {
+   "kind": "u",
+   "text": "$303–481",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 303,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 481,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $303–481** | **about $670–1,205** |",
+   "section": "What 7 days costs in Cancún and the Riviera Maya",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 6,
+    "col": 1,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "34": {
+   "kind": "u",
+   "text": "$670–1,205",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 670,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1205,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $303–481** | **about $670–1,205** |",
+   "section": "What 7 days costs in Cancún and the Riviera Maya",
+   "table": {
+    "t": 28,
+    "kind": "cost",
+    "row": 6,
+    "col": 2,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "35": {
+   "kind": "u",
+   "text": "$260–310",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 260,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 310,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The low end assumes dorm beds, tacos and market lunches, public buses and travel in September, October, May or June. Guides that price a 4-star Hotel Zone room and Tulum's beach strip put mid-range at $260–310 a day (about $1,800–2,200 for a week), so if you want to stay on the beach, plan well above the mid-range column. Add 10–15% for extras. The sights row includes the Visitax, a ferry to Isla ",
+   "section": "What 7 days costs in Cancún and the Riviera Maya"
+  },
+  "36": {
+   "kind": "u",
+   "text": "$1,800–2,200",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1800,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 2200,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "The low end assumes dorm beds, tacos and market lunches, public buses and travel in September, October, May or June. Guides that price a 4-star Hotel Zone room and Tulum's beach strip put mid-range at $260–310 a day (about $1,800–2,200 for a week), so if you want to stay on the beach, plan well above the mid-range column. Add 10–15% for extras. The sights row includes the Visitax, a ferry to Isla ",
+   "section": "What 7 days costs in Cancún and the Riviera Maya"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "12 pesos ($0.62)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.62,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Cancún. Skip the taxi: the R1 and R2 city buses between the Hotel Zone and downtown are 12 pesos ($0.62), while a taxi is about $26. Stay downtown, eat at the market stalls and Parque de las Palapas, and spend a day on Isla Mujeres: the Xailing ferry is about $33 round trip. The public beaches in the Hotel Zone cost nothing.",
+   "section": "Days 1–3: Cancún"
+  },
+  "38": {
+   "kind": "u",
+   "text": "$26",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Cancún. Skip the taxi: the R1 and R2 city buses between the Hotel Zone and downtown are 12 pesos ($0.62), while a taxi is about $26. Stay downtown, eat at the market stalls and Parque de las Palapas, and spend a day on Isla Mujeres: the Xailing ferry is about $33 round trip. The public beaches in the Hotel Zone cost nothing.",
+   "section": "Days 1–3: Cancún"
+  },
+  "39": {
+   "kind": "u",
+   "text": "$33",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 33,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Cancún. Skip the taxi: the R1 and R2 city buses between the Hotel Zone and downtown are 12 pesos ($0.62), while a taxi is about $26. Stay downtown, eat at the market stalls and Parque de las Palapas, and spend a day on Isla Mujeres: the Xailing ferry is about $33 round trip. The public beaches in the Hotel Zone cost nothing.",
+   "section": "Days 1–3: Cancún"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "208–250 pesos ($11–13)",
+   "tpl": "{0}–{1} pesos (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 208,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 250,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The ADO bus from Cancún airport to Playa del Carmen is about 208–250 pesos ($11–13) and takes 1 to 1.5 hours, and a colectivo from downtown Cancún is about 50–60 pesos ($2.60–3). One guide lists the Tren Maya from the airport at 60–130 pesos ($3–7) depending on the class, taking about 35–40 minutes, so check the schedule and fare on the official site. A private transfer from Cancún to Tulum is abo",
+   "section": "Day 4: bus to Playa del Carmen"
+  },
+  "41": {
+   "kind": "lu",
+   "text": "50–60 pesos ($2.60–3)",
+   "tpl": "{0}–{1} pesos (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 60,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.6,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The ADO bus from Cancún airport to Playa del Carmen is about 208–250 pesos ($11–13) and takes 1 to 1.5 hours, and a colectivo from downtown Cancún is about 50–60 pesos ($2.60–3). One guide lists the Tren Maya from the airport at 60–130 pesos ($3–7) depending on the class, taking about 35–40 minutes, so check the schedule and fare on the official site. A private transfer from Cancún to Tulum is abo",
+   "section": "Day 4: bus to Playa del Carmen"
+  },
+  "42": {
+   "kind": "lu",
+   "text": "60–130 pesos ($3–7)",
+   "tpl": "{0}–{1} pesos (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 60,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 130,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The ADO bus from Cancún airport to Playa del Carmen is about 208–250 pesos ($11–13) and takes 1 to 1.5 hours, and a colectivo from downtown Cancún is about 50–60 pesos ($2.60–3). One guide lists the Tren Maya from the airport at 60–130 pesos ($3–7) depending on the class, taking about 35–40 minutes, so check the schedule and fare on the official site. A private transfer from Cancún to Tulum is abo",
+   "section": "Day 4: bus to Playa del Carmen"
+  },
+  "43": {
+   "kind": "u",
+   "text": "$130",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 130,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The ADO bus from Cancún airport to Playa del Carmen is about 208–250 pesos ($11–13) and takes 1 to 1.5 hours, and a colectivo from downtown Cancún is about 50–60 pesos ($2.60–3). One guide lists the Tren Maya from the airport at 60–130 pesos ($3–7) depending on the class, taking about 35–40 minutes, so check the schedule and fare on the official site. A private transfer from Cancún to Tulum is abo",
+   "section": "Day 4: bus to Playa del Carmen"
+  },
+  "44": {
+   "kind": "u",
+   "text": "$18",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Playa del Carmen is the budget base: dorm beds from about $18 and walkable streets. Tulum's ruins are 210 pesos ($11), and cenotes are the day's main cost: Ik Kil is about $10 for entry only, Dos Ojos about $23 and Gran Cenote about $26, and a rented life jacket is about $6 if it is not included. A Chichén Itzá day is 697 pesos ($36) for the ticket, and a tour from about $69.",
+   "section": "Days 4–6: Playa del Carmen and Tulum"
+  },
+  "45": {
+   "kind": "lu",
+   "text": "210 pesos ($11)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 210,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Playa del Carmen is the budget base: dorm beds from about $18 and walkable streets. Tulum's ruins are 210 pesos ($11), and cenotes are the day's main cost: Ik Kil is about $10 for entry only, Dos Ojos about $23 and Gran Cenote about $26, and a rented life jacket is about $6 if it is not included. A Chichén Itzá day is 697 pesos ($36) for the ticket, and a tour from about $69.",
+   "section": "Days 4–6: Playa del Carmen and Tulum"
+  },
+  "46": {
+   "kind": "u",
+   "text": "$10",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Playa del Carmen is the budget base: dorm beds from about $18 and walkable streets. Tulum's ruins are 210 pesos ($11), and cenotes are the day's main cost: Ik Kil is about $10 for entry only, Dos Ojos about $23 and Gran Cenote about $26, and a rented life jacket is about $6 if it is not included. A Chichén Itzá day is 697 pesos ($36) for the ticket, and a tour from about $69.",
+   "section": "Days 4–6: Playa del Carmen and Tulum"
+  },
+  "47": {
+   "kind": "u",
+   "text": "$23",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 23,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Playa del Carmen is the budget base: dorm beds from about $18 and walkable streets. Tulum's ruins are 210 pesos ($11), and cenotes are the day's main cost: Ik Kil is about $10 for entry only, Dos Ojos about $23 and Gran Cenote about $26, and a rented life jacket is about $6 if it is not included. A Chichén Itzá day is 697 pesos ($36) for the ticket, and a tour from about $69.",
+   "section": "Days 4–6: Playa del Carmen and Tulum"
+  },
+  "48": {
+   "kind": "u",
+   "text": "$26",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Playa del Carmen is the budget base: dorm beds from about $18 and walkable streets. Tulum's ruins are 210 pesos ($11), and cenotes are the day's main cost: Ik Kil is about $10 for entry only, Dos Ojos about $23 and Gran Cenote about $26, and a rented life jacket is about $6 if it is not included. A Chichén Itzá day is 697 pesos ($36) for the ticket, and a tour from about $69.",
+   "section": "Days 4–6: Playa del Carmen and Tulum"
+  },
+  "49": {
+   "kind": "u",
+   "text": "$6",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Playa del Carmen is the budget base: dorm beds from about $18 and walkable streets. Tulum's ruins are 210 pesos ($11), and cenotes are the day's main cost: Ik Kil is about $10 for entry only, Dos Ojos about $23 and Gran Cenote about $26, and a rented life jacket is about $6 if it is not included. A Chichén Itzá day is 697 pesos ($36) for the ticket, and a tour from about $69.",
+   "section": "Days 4–6: Playa del Carmen and Tulum"
+  },
+  "50": {
+   "kind": "lu",
+   "text": "697 pesos ($36)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 697,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 36,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Playa del Carmen is the budget base: dorm beds from about $18 and walkable streets. Tulum's ruins are 210 pesos ($11), and cenotes are the day's main cost: Ik Kil is about $10 for entry only, Dos Ojos about $23 and Gran Cenote about $26, and a rented life jacket is about $6 if it is not included. A Chichén Itzá day is 697 pesos ($36) for the ticket, and a tour from about $69.",
+   "section": "Days 4–6: Playa del Carmen and Tulum"
+  },
+  "51": {
+   "kind": "u",
+   "text": "$69",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 69,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Playa del Carmen is the budget base: dorm beds from about $18 and walkable streets. Tulum's ruins are 210 pesos ($11), and cenotes are the day's main cost: Ik Kil is about $10 for entry only, Dos Ojos about $23 and Gran Cenote about $26, and a rented life jacket is about $6 if it is not included. A Chichén Itzá day is 697 pesos ($36) for the ticket, and a tour from about $69.",
+   "section": "Days 4–6: Playa del Carmen and Tulum"
+  },
+  "52": {
+   "kind": "u",
+   "text": "$11–13",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the ADO back to the airport (about $11–13) or the colectivo plus a short bus if you are on a tight budget. Build in a margin of three hours before an international flight.",
+   "section": "Day 7: home from Cancún"
+  },
+  "53": {
+   "kind": "u",
+   "text": "$11–13",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Airport taxis and private transfers.** The ADO bus is about $11–13 to Playa del Carmen, against about $60 for a private transfer and more for a taxi.",
+   "section": "What to skip"
+  },
+  "54": {
+   "kind": "u",
+   "text": "$60",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 60,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Airport taxis and private transfers.** The ADO bus is about $11–13 to Playa del Carmen, against about $60 for a private transfer and more for a taxi.",
+   "section": "What to skip"
+  },
+  "55": {
+   "kind": "lu",
+   "text": "2,200–2,850 pesos ($115–145)",
+   "tpl": "{0}–{1} pesos (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2200,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 2850,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 115,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 145,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Theme parks.** Xcaret Plus is about 2,200–2,850 pesos ($115–145) for a full day, so it is a splurge, not a budget day.",
+   "section": "What to skip"
+  },
+  "56": {
+   "kind": "u",
+   "text": "$303–481",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 303,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 481,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in Cancún and the Riviera Maya?** About $303–481 for a tight budget with dorm beds and $670–1,205 at mid-range, excluding flights. If you stay in beachfront 4-star hotels, plan on $1,800 or more.",
+   "section": "Frequently asked questions",
+   "alias": {
+    "of": "33",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "57": {
+   "kind": "u",
+   "text": "$670–1,205",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 670,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1205,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in Cancún and the Riviera Maya?** About $303–481 for a tight budget with dorm beds and $670–1,205 at mid-range, excluding flights. If you stay in beachfront 4-star hotels, plan on $1,800 or more.",
+   "section": "Frequently asked questions",
+   "alias": {
+    "of": "34",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "58": {
+   "kind": "u",
+   "text": "$1,800",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1800,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in Cancún and the Riviera Maya?** About $303–481 for a tight budget with dorm beds and $670–1,205 at mid-range, excluding flights. If you stay in beachfront 4-star hotels, plan on $1,800 or more.",
+   "section": "Frequently asked questions"
+  },
+  "59": {
+   "kind": "lu",
+   "text": "208–250 pesos ($11–13)",
+   "tpl": "{0}–{1} pesos (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 208,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 250,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the bus from Cancún airport to Playa del Carmen?** About 208–250 pesos ($11–13) on ADO, taking 1 to 1.5 hours. A colectivo from downtown Cancún is about 50–60 pesos ($2.60–3).",
+   "section": "Frequently asked questions"
+  },
+  "60": {
+   "kind": "lu",
+   "text": "50–60 pesos ($2.60–3)",
+   "tpl": "{0}–{1} pesos (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 60,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.6,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the bus from Cancún airport to Playa del Carmen?** About 208–250 pesos ($11–13) on ADO, taking 1 to 1.5 hours. A colectivo from downtown Cancún is about 50–60 pesos ($2.60–3).",
+   "section": "Frequently asked questions"
+  },
+  "61": {
+   "kind": "lu",
+   "text": "300 pesos ($15)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 300,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**What are the extra fees in Cancún?** Quintana Roo's Visitax is about 300 pesos ($15), and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. The federal visitor fee is usually included in airfares.",
+   "section": "Frequently asked questions"
+  },
+  "62": {
+   "kind": "lu",
+   "text": "76 pesos ($4)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 76,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**What are the extra fees in Cancún?** Quintana Roo's Visitax is about 300 pesos ($15), and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. The federal visitor fee is usually included in airfares.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "28 November 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about 19.5 pesos to $1 (the ECB-based rate on 27 November)"
+  }
+ }
+}

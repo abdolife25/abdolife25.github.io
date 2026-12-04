@@ -1,0 +1,1589 @@
+{
+ "post": "2026--11--spain-on-a-budget-trip-cost",
+ "path": "/spain-trip-cost.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.1,
+  "text": "about €1 = $1.10 (the reference rate on 17 November was 1.0989), and euro prices are shown where they matter",
+  "date": "2026-11-20"
+ },
+ "checked": "2026-11-20",
+ "items": {
+  "1": {
+   "kind": "u",
+   "text": "$430",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 430,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "title",
+   "context": "Spain Trip Cost 2027: 7 Days From About $430 (Flights Excluded)",
+   "section": "",
+   "alias": {
+    "of": "36",
+    "map": [
+     0
+    ]
+   }
+  },
+  "2": {
+   "kind": "u",
+   "text": "$430",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 430,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "seoTitle",
+   "context": "Spain Trip Cost 2027: 7 Days From $430",
+   "section": "",
+   "alias": {
+    "of": "36",
+    "map": [
+     0
+    ]
+   }
+  },
+  "3": {
+   "kind": "u",
+   "text": "$430",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 430,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "description",
+   "context": "Spain trip cost 2027: 7 days in Barcelona, Madrid and Seville from about $430 (flights excluded). USD prices for dorms, set lunches, trains, tickets.",
+   "section": "",
+   "alias": {
+    "of": "36",
+    "map": [
+     0
+    ]
+   }
+  },
+  "4": {
+   "kind": "u",
+   "text": "$60–100",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 60,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Spain costs roughly $60–100 a day on a tight budget and $140–230 a day at mid-range, flights not included.** It is cheapest in Seville and Granada and outside July and August, and most expensive in Barcelona and on the islands in summer. The budget tricks are the same everywhere: sleep in a dorm, eat the *menú del día* (set lunch), book high-speed trains early and pay for only the two or three s",
+   "section": "",
+   "alias": {
+    "of": "14",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "5": {
+   "kind": "u",
+   "text": "$140–230",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 140,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 230,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Spain costs roughly $60–100 a day on a tight budget and $140–230 a day at mid-range, flights not included.** It is cheapest in Seville and Granada and outside July and August, and most expensive in Barcelona and on the islands in summer. The budget tricks are the same everywhere: sleep in a dorm, eat the *menú del día* (set lunch), book high-speed trains early and pay for only the two or three s",
+   "section": "",
+   "alias": {
+    "of": "15",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "6": {
+   "kind": "u",
+   "text": "$20–38",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $20–38 | Share a 3-star double $40–140 each |",
+   "section": "What Spain costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 2,
+    "col": 1,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "u",
+   "text": "$40–140",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 140,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $20–38 | Share a 3-star double $40–140 each |",
+   "section": "What Spain costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 2,
+    "col": 2,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "u",
+   "text": "$22–35",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $22–35 | $50–75 |",
+   "section": "What Spain costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "u",
+   "text": "$50–75",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $22–35 | $50–75 |",
+   "section": "What Spain costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "u",
+   "text": "$4–7",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $4–7 | $13–20 |",
+   "section": "What Spain costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 4,
+    "col": 1,
+    "label": "Local transport",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "u",
+   "text": "$13–20",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport | $4–7 | $13–20 |",
+   "section": "What Spain costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 4,
+    "col": 2,
+    "label": "Local transport",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "u",
+   "text": "$5–15",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $5–15 | $15–30 |",
+   "section": "What Spain costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 5,
+    "col": 1,
+    "label": "Sights",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "u",
+   "text": "$15–30",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $5–15 | $15–30 |",
+   "section": "What Spain costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 5,
+    "col": 2,
+    "label": "Sights",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "u",
+   "text": "$60–100",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 60,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $60–100** | **about $140–230** |",
+   "section": "What Spain costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 6,
+    "col": 1,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "15": {
+   "kind": "u",
+   "text": "$140–230",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 140,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 230,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $60–100** | **about $140–230** |",
+   "section": "What Spain costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 6,
+    "col": 2,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€12–18 ($13–20)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *menú del día* is the budget trick: three courses, a drink and bread for about €12–18 ($13–20) on weekdays. Paid tapas run about €2–8 ($2.20–8.80) each in Madrid, Barcelona and Seville, while in Granada and a few other cities a tapa comes free with a drink of about €2.50 ($2.75). One thing to know: Catalonia (including Barcelona) adds a tourist tax of about €2.25–4 ($2.50–4.40) per person per ",
+   "section": "What Spain costs per day (2027)"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€2–8 ($2.20–8.80)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.8,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *menú del día* is the budget trick: three courses, a drink and bread for about €12–18 ($13–20) on weekdays. Paid tapas run about €2–8 ($2.20–8.80) each in Madrid, Barcelona and Seville, while in Granada and a few other cities a tapa comes free with a drink of about €2.50 ($2.75). One thing to know: Catalonia (including Barcelona) adds a tourist tax of about €2.25–4 ($2.50–4.40) per person per ",
+   "section": "What Spain costs per day (2027)"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€2.50 ($2.75)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.75,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *menú del día* is the budget trick: three courses, a drink and bread for about €12–18 ($13–20) on weekdays. Paid tapas run about €2–8 ($2.20–8.80) each in Madrid, Barcelona and Seville, while in Granada and a few other cities a tapa comes free with a drink of about €2.50 ($2.75). One thing to know: Catalonia (including Barcelona) adds a tourist tax of about €2.25–4 ($2.50–4.40) per person per ",
+   "section": "What Spain costs per day (2027)"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€2.25–4 ($2.50–4.40)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.25,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The *menú del día* is the budget trick: three courses, a drink and bread for about €12–18 ($13–20) on weekdays. Paid tapas run about €2–8 ($2.20–8.80) each in Madrid, Barcelona and Seville, while in Granada and a few other cities a tapa comes free with a drink of about €2.50 ($2.75). One thing to know: Catalonia (including Barcelona) adds a tourist tax of about €2.25–4 ($2.50–4.40) per person per ",
+   "section": "What Spain costs per day (2027)"
+  },
+  "20": {
+   "kind": "l",
+   "text": "€20–30",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm prices vary by city. One guide lists Madrid dorms at €20–30, Barcelona €25–35, Seville €18–28 and Granada €15–25, while another puts a dorm bed at about $13–16, so treat these as planning ranges, not quotes. Mid-range hotels are listed at about €120–200 in Madrid, €150–250 in Barcelona and €70–120 in Seville per room per night, which is why Seville and Granada are the cheap bases.",
+   "section": "What Spain costs per day (2027)"
+  },
+  "21": {
+   "kind": "l",
+   "text": "€25–35",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm prices vary by city. One guide lists Madrid dorms at €20–30, Barcelona €25–35, Seville €18–28 and Granada €15–25, while another puts a dorm bed at about $13–16, so treat these as planning ranges, not quotes. Mid-range hotels are listed at about €120–200 in Madrid, €150–250 in Barcelona and €70–120 in Seville per room per night, which is why Seville and Granada are the cheap bases.",
+   "section": "What Spain costs per day (2027)"
+  },
+  "22": {
+   "kind": "l",
+   "text": "€18–28",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm prices vary by city. One guide lists Madrid dorms at €20–30, Barcelona €25–35, Seville €18–28 and Granada €15–25, while another puts a dorm bed at about $13–16, so treat these as planning ranges, not quotes. Mid-range hotels are listed at about €120–200 in Madrid, €150–250 in Barcelona and €70–120 in Seville per room per night, which is why Seville and Granada are the cheap bases.",
+   "section": "What Spain costs per day (2027)"
+  },
+  "23": {
+   "kind": "l",
+   "text": "€15–25",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm prices vary by city. One guide lists Madrid dorms at €20–30, Barcelona €25–35, Seville €18–28 and Granada €15–25, while another puts a dorm bed at about $13–16, so treat these as planning ranges, not quotes. Mid-range hotels are listed at about €120–200 in Madrid, €150–250 in Barcelona and €70–120 in Seville per room per night, which is why Seville and Granada are the cheap bases.",
+   "section": "What Spain costs per day (2027)"
+  },
+  "24": {
+   "kind": "u",
+   "text": "$13–16",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm prices vary by city. One guide lists Madrid dorms at €20–30, Barcelona €25–35, Seville €18–28 and Granada €15–25, while another puts a dorm bed at about $13–16, so treat these as planning ranges, not quotes. Mid-range hotels are listed at about €120–200 in Madrid, €150–250 in Barcelona and €70–120 in Seville per room per night, which is why Seville and Granada are the cheap bases.",
+   "section": "What Spain costs per day (2027)"
+  },
+  "25": {
+   "kind": "l",
+   "text": "€120–200",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm prices vary by city. One guide lists Madrid dorms at €20–30, Barcelona €25–35, Seville €18–28 and Granada €15–25, while another puts a dorm bed at about $13–16, so treat these as planning ranges, not quotes. Mid-range hotels are listed at about €120–200 in Madrid, €150–250 in Barcelona and €70–120 in Seville per room per night, which is why Seville and Granada are the cheap bases.",
+   "section": "What Spain costs per day (2027)"
+  },
+  "26": {
+   "kind": "l",
+   "text": "€150–250",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 150,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 250,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm prices vary by city. One guide lists Madrid dorms at €20–30, Barcelona €25–35, Seville €18–28 and Granada €15–25, while another puts a dorm bed at about $13–16, so treat these as planning ranges, not quotes. Mid-range hotels are listed at about €120–200 in Madrid, €150–250 in Barcelona and €70–120 in Seville per room per night, which is why Seville and Granada are the cheap bases.",
+   "section": "What Spain costs per day (2027)"
+  },
+  "27": {
+   "kind": "l",
+   "text": "€70–120",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dorm prices vary by city. One guide lists Madrid dorms at €20–30, Barcelona €25–35, Seville €18–28 and Granada €15–25, while another puts a dorm bed at about $13–16, so treat these as planning ranges, not quotes. Mid-range hotels are listed at about €120–200 in Madrid, €150–250 in Barcelona and €70–120 in Seville per room per night, which is why Seville and Granada are the cheap bases.",
+   "section": "What Spain costs per day (2027)"
+  },
+  "28": {
+   "kind": "u",
+   "text": "$145–215",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 145,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 215,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds and tourist tax | $145–215 | $380–630 |",
+   "section": "What 7 days costs in Spain",
+   "table": {
+    "t": 29,
+    "kind": "cost",
+    "row": 2,
+    "col": 1,
+    "label": "Beds and tourist tax",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "29": {
+   "kind": "u",
+   "text": "$380–630",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 380,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 630,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds and tourist tax | $145–215 | $380–630 |",
+   "section": "What 7 days costs in Spain",
+   "table": {
+    "t": 29,
+    "kind": "cost",
+    "row": 2,
+    "col": 2,
+    "label": "Beds and tourist tax",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "30": {
+   "kind": "u",
+   "text": "$155–245",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 155,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 245,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $155–245 | $350–525 |",
+   "section": "What 7 days costs in Spain",
+   "table": {
+    "t": 29,
+    "kind": "cost",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "31": {
+   "kind": "u",
+   "text": "$350–525",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 350,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 525,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $155–245 | $350–525 |",
+   "section": "What 7 days costs in Spain",
+   "table": {
+    "t": 29,
+    "kind": "cost",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "32": {
+   "kind": "u",
+   "text": "$80–155",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 155,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Trains and local transport | $80–155 | $140–250 |",
+   "section": "What 7 days costs in Spain",
+   "table": {
+    "t": 29,
+    "kind": "cost",
+    "row": 4,
+    "col": 1,
+    "label": "Trains and local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "33": {
+   "kind": "u",
+   "text": "$140–250",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 140,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 250,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Trains and local transport | $80–155 | $140–250 |",
+   "section": "What 7 days costs in Spain",
+   "table": {
+    "t": 29,
+    "kind": "cost",
+    "row": 4,
+    "col": 2,
+    "label": "Trains and local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "34": {
+   "kind": "u",
+   "text": "$50–70",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $50–70 | $120–220 |",
+   "section": "What 7 days costs in Spain",
+   "table": {
+    "t": 29,
+    "kind": "cost",
+    "row": 5,
+    "col": 1,
+    "label": "Sights",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "35": {
+   "kind": "u",
+   "text": "$120–220",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 220,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights | $50–70 | $120–220 |",
+   "section": "What 7 days costs in Spain",
+   "table": {
+    "t": 29,
+    "kind": "cost",
+    "row": 5,
+    "col": 2,
+    "label": "Sights",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "36": {
+   "kind": "u",
+   "text": "$430–685",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 430,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 685,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $430–685** | **about $990–1,625** |",
+   "section": "What 7 days costs in Spain",
+   "table": {
+    "t": 29,
+    "kind": "cost",
+    "row": 6,
+    "col": 1,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "37": {
+   "kind": "u",
+   "text": "$990–1,625",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 990,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1625,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $430–685** | **about $990–1,625** |",
+   "section": "What 7 days costs in Spain",
+   "table": {
+    "t": 29,
+    "kind": "cost",
+    "row": 6,
+    "col": 2,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "38": {
+   "kind": "u",
+   "text": "$472",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 472,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The low end assumes dorm beds, trains booked well ahead and the set lunch as your main meal. Mid-range assumes a shared double in a 3-star hotel (the beds line is per person). In July and August expect the high end or more in Barcelona and on the islands. Add 10–15% for extras. As a check, one backpacker guide puts a social, hostel-based week at about $472 and another guide puts the average travel",
+   "section": "What 7 days costs in Spain"
+  },
+  "39": {
+   "kind": "u",
+   "text": "$135",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 135,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The low end assumes dorm beds, trains booked well ahead and the set lunch as your main meal. Mid-range assumes a shared double in a 3-star hotel (the beds line is per person). In July and August expect the high end or more in Barcelona and on the islands. Add 10–15% for extras. As a check, one backpacker guide puts a social, hostel-based week at about $472 and another guide puts the average travel",
+   "section": "What 7 days costs in Spain"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "€12.55 ($13.80)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12.55,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13.8,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for about €12.55 ($13.80), which covers two days easily. The big sight is the Sagrada Família: €26 ($29) for the basilica with the audioguide app, or €36 ($40) with the tower, which you climb by lift and leave by a narrow spiral staircase of about 300 steps. It sells out two to four weeks ahead in peak season, so book on the o",
+   "section": "Days 1–2: Barcelona"
+  },
+  "41": {
+   "kind": "lu",
+   "text": "€26 ($29)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for about €12.55 ($13.80), which covers two days easily. The big sight is the Sagrada Família: €26 ($29) for the basilica with the audioguide app, or €36 ($40) with the tower, which you climb by lift and leave by a narrow spiral staircase of about 300 steps. It sells out two to four weeks ahead in peak season, so book on the o",
+   "section": "Days 1–2: Barcelona"
+  },
+  "42": {
+   "kind": "lu",
+   "text": "€36 ($40)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 36,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for about €12.55 ($13.80), which covers two days easily. The big sight is the Sagrada Família: €26 ($29) for the basilica with the audioguide app, or €36 ($40) with the tower, which you climb by lift and leave by a narrow spiral staircase of about 300 steps. It sells out two to four weeks ahead in peak season, so book on the o",
+   "section": "Days 1–2: Barcelona"
+  },
+  "43": {
+   "kind": "lu",
+   "text": "€18 ($20)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for about €12.55 ($13.80), which covers two days easily. The big sight is the Sagrada Família: €26 ($29) for the basilica with the audioguide app, or €36 ($40) with the tower, which you climb by lift and leave by a narrow spiral staircase of about 300 steps. It sells out two to four weeks ahead in peak season, so book on the o",
+   "section": "Days 1–2: Barcelona"
+  },
+  "44": {
+   "kind": "lu",
+   "text": "€29 ($32)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 32,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for about €12.55 ($13.80), which covers two days easily. The big sight is the Sagrada Família: €26 ($29) for the basilica with the audioguide app, or €36 ($40) with the tower, which you climb by lift and leave by a narrow spiral staircase of about 300 steps. It sells out two to four weeks ahead in peak season, so book on the o",
+   "section": "Days 1–2: Barcelona"
+  },
+  "45": {
+   "kind": "lu",
+   "text": "€25 ($28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for about €12.55 ($13.80), which covers two days easily. The big sight is the Sagrada Família: €26 ($29) for the basilica with the audioguide app, or €36 ($40) with the tower, which you climb by lift and leave by a narrow spiral staircase of about 300 steps. It sells out two to four weeks ahead in peak season, so book on the o",
+   "section": "Days 1–2: Barcelona"
+  },
+  "46": {
+   "kind": "lu",
+   "text": "€19 ($21)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the high-speed train to Madrid (about 2.5 to 3.5 hours). Booked ahead, one traveler paid just €19 ($21) on Ouigo, while AVE and same-day fares cost more, so compare Renfe, Ouigo, Iryo and Avlo. In Madrid a 10-trip metro card is about €12.20 ($13.40). The Prado costs €15 ($16.50) and is free in the last two hours daily (Monday to Saturday 6–8 pm, Sunday 5–7 pm), and the Reina Sofía is free aft",
+   "section": "Days 3–4: Madrid"
+  },
+  "47": {
+   "kind": "lu",
+   "text": "€12.20 ($13.40)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the high-speed train to Madrid (about 2.5 to 3.5 hours). Booked ahead, one traveler paid just €19 ($21) on Ouigo, while AVE and same-day fares cost more, so compare Renfe, Ouigo, Iryo and Avlo. In Madrid a 10-trip metro card is about €12.20 ($13.40). The Prado costs €15 ($16.50) and is free in the last two hours daily (Monday to Saturday 6–8 pm, Sunday 5–7 pm), and the Reina Sofía is free aft",
+   "section": "Days 3–4: Madrid"
+  },
+  "48": {
+   "kind": "lu",
+   "text": "€15 ($16.50)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the high-speed train to Madrid (about 2.5 to 3.5 hours). Booked ahead, one traveler paid just €19 ($21) on Ouigo, while AVE and same-day fares cost more, so compare Renfe, Ouigo, Iryo and Avlo. In Madrid a 10-trip metro card is about €12.20 ($13.40). The Prado costs €15 ($16.50) and is free in the last two hours daily (Monday to Saturday 6–8 pm, Sunday 5–7 pm), and the Reina Sofía is free aft",
+   "section": "Days 3–4: Madrid"
+  },
+  "49": {
+   "kind": "lu",
+   "text": "€28 ($31)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 31,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the Madrid–Seville high-speed train (about 2 hours 30 minutes). Booked in advance it starts from about €28 ($31), while buying on the day can cost about €75 ($83), the biggest saving on this route. Seville is the cheapest of the three cities, with dorms around €18–28 ($20–31) and mid-range hotels about €70–120 ($77–132) a night. Spend the days walking the old quarter and eating tapas, and che",
+   "section": "Days 5–6: Seville"
+  },
+  "50": {
+   "kind": "lu",
+   "text": "€75 ($83)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 83,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the Madrid–Seville high-speed train (about 2 hours 30 minutes). Booked in advance it starts from about €28 ($31), while buying on the day can cost about €75 ($83), the biggest saving on this route. Seville is the cheapest of the three cities, with dorms around €18–28 ($20–31) and mid-range hotels about €70–120 ($77–132) a night. Spend the days walking the old quarter and eating tapas, and che",
+   "section": "Days 5–6: Seville"
+  },
+  "51": {
+   "kind": "lu",
+   "text": "€18–28 ($20–31)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 31,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the Madrid–Seville high-speed train (about 2 hours 30 minutes). Booked in advance it starts from about €28 ($31), while buying on the day can cost about €75 ($83), the biggest saving on this route. Seville is the cheapest of the three cities, with dorms around €18–28 ($20–31) and mid-range hotels about €70–120 ($77–132) a night. Spend the days walking the old quarter and eating tapas, and che",
+   "section": "Days 5–6: Seville"
+  },
+  "52": {
+   "kind": "lu",
+   "text": "€70–120 ($77–132)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 77,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 132,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the Madrid–Seville high-speed train (about 2 hours 30 minutes). Booked in advance it starts from about €28 ($31), while buying on the day can cost about €75 ($83), the biggest saving on this route. Seville is the cheapest of the three cities, with dorms around €18–28 ($20–31) and mid-range hotels about €70–120 ($77–132) a night. Spend the days walking the old quarter and eating tapas, and che",
+   "section": "Days 5–6: Seville"
+  },
+  "53": {
+   "kind": "u",
+   "text": "$430–685",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 430,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 685,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in Spain?** About $430–685 for a tight budget with dorm beds and $990–1,625 at mid-range, excluding flights, based on the Barcelona, Madrid and Seville route above.",
+   "section": "Frequently asked questions",
+   "alias": {
+    "of": "36",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "54": {
+   "kind": "u",
+   "text": "$990–1,625",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 990,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1625,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in Spain?** About $430–685 for a tight budget with dorm beds and $990–1,625 at mid-range, excluding flights, based on the Barcelona, Madrid and Seville route above.",
+   "section": "Frequently asked questions",
+   "alias": {
+    "of": "37",
+    "map": [
+     0,
+     1
+    ]
+   }
+  },
+  "55": {
+   "kind": "lu",
+   "text": "€28 ($31)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 31,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the train from Madrid to Seville?** Booked in advance it starts from about €28 ($31), and buying on the day can cost about €75 ($83). It takes about 2 hours 30 minutes.",
+   "section": "Frequently asked questions"
+  },
+  "56": {
+   "kind": "lu",
+   "text": "€75 ($83)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 83,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the train from Madrid to Seville?** Booked in advance it starts from about €28 ($31), and buying on the day can cost about €75 ($83). It takes about 2 hours 30 minutes.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "20 November 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.10 (the reference rate on 17 November was 1.0989), and euro prices are shown where they matter"
+  }
+ }
+}

@@ -1,7 +1,7 @@
 ---
-title: "Dubai Trip Cost 2027: 7 Days for Only $335 (Flights Excluded)"
-seoTitle: "Dubai Trip Cost 2027: 7 Days for Only $335"
-description: "Dubai trip cost 2027: 7 days from about $335 (flights excluded). USD prices for hostels, hotels, food, metro fares, Burj Khalifa and the cheapest months."
+title: "Dubai Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
+seoTitle: "Dubai Trip Cost 2027: 7 Days for Only {{p:2}}"
+description: "Dubai trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for hostels, hotels, food, metro fares, Burj Khalifa and the cheapest months."
 pubDate: "2026-11-17T20:00:00Z"
 updatedDate: "2026-11-17T20:00:00Z"
 labels: ["Budget Travel", "Dubai", "Middle East"]
@@ -9,9 +9,9 @@ path: "/dubai-trip-cost.html"
 heroImage: "/images/dubai-burj-khalifa-sunset.jpg"
 ---
 
-**Dubai costs roughly $48–85 a day on a tight budget and $140–245 a day at mid-range, flights not included.** The trick is the same everywhere in the city: sleep in a hostel or budget hotel in Deira or Bur Dubai, eat where locals eat, ride the metro, and book the two or three attractions you actually want.
+**Dubai costs roughly {{p:4}} a day on a tight budget and {{p:5}} a day at mid-range, flights not included.** The trick is the same everywhere in the city: sleep in a hostel or budget hotel in Deira or Bur Dubai, eat where locals eat, ride the metro, and book the two or three attractions you actually want.
 
-*Prices checked 17 November 2026 against current travel-cost guides and attraction pages. All prices are in US dollars, converted at about 3.67 dirhams (AED) per dollar.*
+*Prices checked {{checked}} against current travel-cost guides and attraction pages. All prices are in US dollars, converted at {{fx}}.*
 
 <div class="inline-cta"><div><strong>Cheapest beds in Dubai are hostel dorms.</strong><span>Compare hostels and budget rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=dubai-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Dubai hostels</a></div>
 
@@ -23,13 +23,13 @@ Dubai's tourism was hit hard in 2026. A regional conflict involving Iran escalat
 
 | | Tight budget | Mid-range |
 |---|---|---|
-| Bed | Hostel dorm $20–40 | 3–4 star hotel $85–150 |
-| Food | $15–25 | $40–70 |
-| Local transport | $5–10 | $11–19 |
-| Sights | $8–14 | $17–29 |
-| **Per day** | **about $48–85** | **about $140–245** |
+| Bed | Hostel dorm {{p:6}} | 3–4 star hotel {{p:7}} |
+| Food | {{p:8}} | {{p:9}} |
+| Local transport | {{p:10}} | {{p:11}} |
+| Sights | {{p:12}} | {{p:13}} |
+| **Per day** | **about {{p:14}}** | **about {{p:15}}** |
 
-Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room "tourism dirham" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says. These ranges come from several current travel-cost guides, which disagree by a few dollars, so treat them as planning numbers, not quotes.
+Cafeteria plates and shawarma in Karama, Satwa and Deira cost about {{p:16}}, mall food courts about {{p:17}} and a sit-down restaurant meal about {{p:18}}. A metro ride costs {{p:19}}, and a shared creek *abra* boat costs {{p:20}}. A hotel bill normally adds a per-room "tourism dirham" of about {{p:21}} a night, but Dubai exempted it in May 2026, so check what your booking says. These ranges come from several current travel-cost guides, which disagree by a few dollars, so treat them as planning numbers, not quotes.
 
 ## What 7 days costs in Dubai
 
@@ -37,26 +37,26 @@ Seven days and six nights, flying in and out of Dubai International (DXB).
 
 | Cost (6 nights, 7 days) | Tight budget | Mid-range |
 |---|---|---|
-| Beds | $140–250 | $510–900 |
-| Food | $105–175 | $280–490 |
-| Local transport (including airport metro) | $35–70 | $75–135 |
-| Sights and tours | $55–100 | $120–200 |
-| **Total** | **about $335–595** | **about $985–1,725** |
+| Beds | {{p:22}} | {{p:23}} |
+| Food | {{p:24}} | {{p:25}} |
+| Local transport (including airport metro) | {{p:26}} | {{p:27}} |
+| Sights and tours | {{p:28}} | {{p:29}} |
+| **Total** | **about {{p:30}}** | **about {{p:31}}** |
 
-A tight budget here means dorm beds and cafeteria food. If you want a private room, expect to land nearer the $480–700 range that other guides give for budget travelers. Add 10–15% for extras.
+A tight budget here means dorm beds and cafeteria food. If you want a private room, expect to land nearer the {{p:32}} range that other guides give for budget travelers. Add 10–15% for extras.
 
 ### The route, day by day
 
 #### Days 1–2: Old Dubai
 
-Start in Deira and Bur Dubai, the cheapest parts of the city. Walk through the Al Fahidi Historic District (free), cross Dubai Creek on an *abra* for 1 AED, and browse the Gold and Spice Souks. Eat dinner at a Karama or Satwa cafeteria.
+Start in Deira and Bur Dubai, the cheapest parts of the city. Walk through the Al Fahidi Historic District (free), cross Dubai Creek on an *abra* for {{p:33}}, and browse the Gold and Spice Souks. Eat dinner at a Karama or Satwa cafeteria.
 
 ![A traditional abra boat crossing Dubai Creek in front of old wind-tower houses](/images/dubai-creek-abra-old-town.jpg)
 *Dubai Creek, Dubai, UAE · Photo: [walidphotoz](https://www.pexels.com/photo/33779636/) on [Pexels](https://www.pexels.com)*
 
 #### Days 3–4: Downtown and the big views
 
-The Burj Khalifa observation deck (At the Top) costs from about 169 AED off-peak (about $46) and 240+ AED (about $65+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm, and the Dubai Frame is about $14. The Museum of the Future is 169 AED (about $46).
+The Burj Khalifa observation deck (At the Top) costs from about {{p:34}} off-peak (about {{p:35}}) and 240+ AED (about {{p:36}}+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm, and the Dubai Frame is about {{p:37}}. The Museum of the Future is {{p:38}}.
 
 ![The Burj Khalifa rising above the Dubai skyline at sunset](/images/dubai-burj-khalifa-sunset.jpg)
 *Burj Khalifa, Dubai, UAE · Photo: [rasul70](https://www.pexels.com/photo/36260020/) on [Pexels](https://www.pexels.com)*
@@ -65,7 +65,7 @@ The Burj Khalifa observation deck (At the Top) costs from about 169 AED off-peak
 
 #### Days 5–6: Beach, marina and desert
 
-Public beaches such as Kite Beach and JBR are free, and the Marina and JBR promenades cost nothing to walk. A shared evening desert safari starts from about 150 AED (about $41), which is the biggest single treat on a tight budget.
+Public beaches such as Kite Beach and JBR are free, and the Marina and JBR promenades cost nothing to walk. A shared evening desert safari starts from about {{p:39}}, which is the biggest single treat on a tight budget.
 
 ![Dubai Marina towers reflected in the marina water](/images/dubai-marina-skyline.jpg)
 *Dubai Marina, Dubai, UAE · Photo: [jdgromov](https://www.pexels.com/photo/28350363/) on [Pexels](https://www.pexels.com)*
@@ -91,13 +91,13 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Frequently asked questions
 
-**How much money do I need for 7 days in Dubai?** About $335–595 for a tight budget with dorm beds and $985–1,725 at mid-range, excluding flights, based on the route above.
+**How much money do I need for 7 days in Dubai?** About {{p:40}} for a tight budget with dorm beds and {{p:41}} at mid-range, excluding flights, based on the route above.
 
-**Is Dubai expensive?** It can be, but the expensive parts are hotels in peak season, alcohol (about 45–70 AED a drink) and big attractions. Food at local cafeterias, public transport and the free sights keep a day cheap.
+**Is Dubai expensive?** It can be, but the expensive parts are hotels in peak season, alcohol (about {{p:42}} a drink) and big attractions. Food at local cafeterias, public transport and the free sights keep a day cheap.
 
 **Is Dubai cheaper in summer?** Yes, by 40–60% on hotels and flights in May to September, but outdoor sightseeing is hard in 40–45°C heat, so plan indoor attractions and evenings.
 
-**Do I need a metro card?** Yes. A nol card costs 25 AED and includes 19 AED of credit, and metro fares are 3 AED for one zone and 5 AED for two.
+**Do I need a metro card?** Yes. A nol card costs {{p:43}} and includes {{p:44}} of credit, and metro fares are {{p:45}} for one zone and {{p:46}} for two.
 
 ## Book it
 
