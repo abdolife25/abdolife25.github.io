@@ -75,6 +75,18 @@ const id = 'es-' + source.replace(/[^a-z0-9]/gi, '').slice(0, 24);
         if (f.dataset.planKey) localStorage.setItem('vy-plan', JSON.stringify({ key: f.dataset.planKey, place: f.dataset.planPlace, name: nm ? nm.value.trim().slice(0, 30) : '', url: plan }));
       } catch (x) {}
       var b = f.querySelector('button[type=submit]'); if (b) { b.disabled = true; b.textContent = 'Sending…'; }
+      // Brevo answers a direct form post with a bare {"success":true} page, so we send it in the
+      // background and take the reader to our own "check your email" page ourselves.
+      if (!window.fetch || !window.URLSearchParams) return;
+      e.preventDefault();
+      var body = new URLSearchParams(new FormData(f));
+      var next = '/check-your-email.html?src=' + encodeURIComponent(src);
+      var fail = function () { if (b) { b.disabled = false; b.textContent = 'Try again'; } var m = f.querySelector('.es-fine'); if (m) m.textContent = 'Something went wrong. Please check your email address and try again.'; };
+      fetch(f.action, { method: 'POST', body: body, mode: 'cors' })
+        .then(function (r) { return r.json(); })
+        .then(function (j) { if (j && j.success) location.href = next; else fail(); })
+        // the post itself still reaches Brevo when the browser may not read the answer, so move on
+        .catch(function () { location.href = next; });
     }, true);
   }
 </script>
