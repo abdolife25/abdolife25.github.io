@@ -8,11 +8,11 @@ import Base from '../layouts/Base.astro';
   </script>
   <div class="wrap page-head">
     <h1>You're on the list</h1>
-    <p>Your email is confirmed. Your trip plan is on its way to your inbox as a PDF, and you can download it right here too. After that we send the cheapest trips once a month, with prices in USD.</p>
+    <p>Your email is confirmed. Your trip plan is on its way to your inbox, and you can open it right here too. After that we send the cheapest trips once a month, with prices in USD.</p>
   </div>
   <div class="wrap" style="padding-bottom:48px;display:grid;gap:16px;max-width:760px">
-    <p id="vy-mine" hidden><a class="btn sun" id="vy-mine-a" href="/plans.html" download data-astro-reload>Download your trip plan (PDF)</a></p>
-    <p><a class="btn primary" href="/plans.html">See every trip plan</a></p>
+    <p id="vy-mine" hidden><a class="btn primary" id="vy-mine-a" href="/tools/trip-cost-radar.html" data-astro-reload>Open your trip plan</a></p>
+    <p id="vy-none"><a class="btn primary" href="/tools/trip-cost-radar.html" data-astro-reload>Build your trip plan on the Radar</a></p>
     <p style="color:var(--mute)">Keep planning: <a href="/tools/trip-cost-radar.html" data-astro-reload>Trip cost radar</a> · <a href="/tools/trip-budget-calculator.html">Budget calculator</a> · <a href="/destinations.html">All cost guides</a></p>
   </div>
   <script is:inline>
@@ -22,9 +22,10 @@ import Base from '../layouts/Base.astro';
         var a = document.getElementById('vy-mine-a'), place = String(v.place || '').replace(/[<>]/g, '');
         // Their own plan (Radar settings), or the standard PDF if no settings were saved.
         var own = v.url && v.url.indexOf(location.origin + '/plans/' + v.key + '.html?') === 0;
-        a.href = own ? v.url : '/plans/' + v.key + '.pdf';
-        if (own) { a.removeAttribute('download'); a.textContent = 'Open your ' + place + ' trip plan'; } else a.textContent = 'Download your ' + place + ' trip plan (PDF)';
-        document.getElementById('vy-mine').hidden = false;
+        // the destination's standard plan is a backup only, never the list of all plans
+        a.href = own ? v.url : '/plans/' + v.key + '.html';
+        a.textContent = 'Open your ' + place + ' trip plan';
+        document.getElementById('vy-mine').hidden = false; document.getElementById('vy-none').hidden = true;
       }
     } catch (e) {}
   </script>
