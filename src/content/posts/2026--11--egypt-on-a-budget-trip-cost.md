@@ -106,7 +106,7 @@ Guides put November, March and October as the best value, with pleasant weather 
 
 ## Planning Egypt from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry and visa rules depend on your passport, so check the official Egyptian visa pages and your own government's current travel advice before you book. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Egypt guides](/tags/egypt.html).
+For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry and visa rules depend on your passport, so check the official Egyptian visa pages and your own government's current travel advice before you book. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Egypt guides](/tags/egypt.html) or all [Middle East guides](/tags/middle-east.html).
 
 ## Frequently asked questions
 
