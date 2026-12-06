@@ -70,6 +70,8 @@ const id = 'es-' + source.replace(/[^a-z0-9]/gi, '').slice(0, 24);
         var df = f.querySelector('[data-es-dest]'); if (df) df.value = f.dataset.planPlace || '';
       }
       var nm = f.querySelector('[data-es-name]');
+      // 'sara' becomes 'Sara' in the plan and in our emails
+      if (nm && nm.value.trim()) { var nv = nm.value.trim(); nm.value = nv.charAt(0).toUpperCase() + nv.slice(1); }
       try {
         localStorage.setItem('vy-src', src);
         if (f.dataset.planKey) localStorage.setItem('vy-plan', JSON.stringify({ key: f.dataset.planKey, place: f.dataset.planPlace, name: nm ? nm.value.trim().slice(0, 30) : '', url: plan }));
