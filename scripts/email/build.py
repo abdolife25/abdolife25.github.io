@@ -71,7 +71,7 @@ doi = shell(
 ).replace('__FOOTNOTE__', '')
 
 # 2) Welcome email with the reader's own plan
-PLAN = '{% if contact.PLAN_URL %}{{ contact.PLAN_URL }}&utm_source=brevo&utm_medium=email&utm_campaign=welcome-plan{% else %}' + SITE + '/tools/trip-cost-radar.html?utm_source=brevo&utm_medium=email&utm_campaign=welcome-plan{% endif %}'
+PLAN = '{% if contact.PLAN_URL %}{{ contact.PLAN_URL }}{% else %}' + SITE + '/tools/trip-cost-radar.html?utm_source=brevo&utm_medium=email&utm_campaign=welcome-plan{% endif %}'
 BTN = '{% if contact.DESTINATION %}Open my {{ contact.DESTINATION }} trip plan{% else %}Open my trip plan{% endif %}'
 welcome = shell(
     preheader="Costs, flights and the best months.",

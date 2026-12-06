@@ -25,7 +25,10 @@
     m: Math.min(12, Math.max(0, +q.get('m') || 0))
   };
   var name = '';
-  try { var v = JSON.parse(localStorage.getItem('vy-plan') || 'null'); if (v && v.key === P.key && v.name) name = String(v.name).replace(/[<>]/g, '').slice(0, 30); name = name.charAt(0).toUpperCase() + name.slice(1); } catch (e) {}
+  // The reader's first name: from the welcome email link (#name=Sara) or from the sign-up in this browser
+  try { var hm = location.hash.match(/(?:^#|&)name=([^&]+)/); if (hm) name = decodeURIComponent(hm[1]); } catch (e) {}
+  if (!name) try { var v = JSON.parse(localStorage.getItem('vy-plan') || 'null'); if (v && v.key === P.key && v.name) name = String(v.name); } catch (e) {}
+  name = name.replace(/[<>"&]/g, '').trim().slice(0, 30); name = name.charAt(0).toUpperCase() + name.slice(1);
 
   var MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var CATS = [['Beds', 'stay', '#10233f'], ['Food', 'food', '#0a6f6a'], ['Local transport', 'move', '#5ccdc0'], ['Trains or buses between cities', 'intercity', '#9db0bf'], ['Sights and tours', 'sights', '#ffc83d']].filter(function (c) { return P.cats[c[1]]; });
