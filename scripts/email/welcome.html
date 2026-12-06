@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light">
+<title>Voyagelo</title>
+<style>
+ @media (max-width:620px){ .card{width:100%!important} .px{padding-left:22px!important;padding-right:22px!important} .h1{font-size:26px!important} .hero{height:auto!important} }
+ a{color:#0a6f6a}
+</style></head>
+<body style="margin:0;padding:0;background:#eef4f3;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#eef4f3">Costs, flights and the best months.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#eef4f3;"><tr><td align="center" style="padding:28px 12px;">
+<table role="presentation" class="card" width="600" cellpadding="0" cellspacing="0" style="width:600px;max-width:600px;background:#ffffff;border-radius:16px;overflow:hidden;border:1px solid #d6dfe3;">
+ <tr><td class="px" style="padding:22px 36px 18px;">
+  <a href="https://www.voyagelo.com/?utm_source=brevo&utm_medium=email&utm_campaign=logo" style="text-decoration:none"><img src="https://www.voyagelo.com/images/brand/email-logo.png" width="198" height="40" alt="Voyagelo" style="display:block;border:0;width:198px;height:40px;"></a>
+ </td></tr>
+ <tr><td style="padding:0;position:relative;">
+  <img class="hero" src="https://www.voyagelo.com/images/email/{% if contact.DESTINATION == "Balearic Islands" %}balearic-islands{% elif contact.DESTINATION == "Canary Islands" %}canary-islands{% elif contact.DESTINATION == "Cancun Riviera Maya" %}cancun-riviera-maya{% elif contact.DESTINATION == "Croatia" %}croatia{% elif contact.DESTINATION == "Dubai" %}dubai{% elif contact.DESTINATION == "Egypt" %}egypt{% elif contact.DESTINATION == "Greece" %}greece{% elif contact.DESTINATION == "India" %}india{% elif contact.DESTINATION == "Italy" %}italy{% elif contact.DESTINATION == "Japan" %}japan{% elif contact.DESTINATION == "Mexico" %}mexico{% elif contact.DESTINATION == "Portugal" %}portugal{% elif contact.DESTINATION == "Spain" %}spain{% else %}default{% endif %}.jpg" width="600" height="200" alt="" style="display:block;width:100%;max-width:600px;height:auto;border:0;">
+ </td></tr>
+ <tr><td class="px" style="padding:26px 36px 6px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <span style="display:inline-block;background:#ffc83d;color:#10233f;font-weight:800;font-size:12px;letter-spacing:.04em;padding:6px 10px;border-radius:6px;">YOUR BUDGET TRIP PLAN</span>
+  <h1 class="h1" style="margin:14px 0 10px;font-size:30px;line-height:1.15;color:#10233f;font-weight:800;">{% if contact.DESTINATION %}Your {{ contact.DESTINATION }} trip plan{% else %}Your trip plan{% endif %} is ready</h1>
+  <p style="margin:0 0 22px;font-size:16px;line-height:1.6;color:#10233f;">{% if contact.FIRSTNAME %}Hi {{ contact.FIRSTNAME }},{% else %}Hi there,{% endif %} here is {% if contact.DESTINATION %}your {{ contact.DESTINATION }} trip plan{% else %}your trip plan{% endif %}, built from the settings you picked on our Trip cost radar: your nights, your group, your budget style, flights from your city and your travel month.</p>
+ </td></tr>
+ <tr><td class="px" style="padding:0 36px 8px;"><table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="background:#0a6f6a;border-radius:10px;">
+<a href="{% if contact.PLAN_URL %}{{ contact.PLAN_URL }}&utm_source=brevo&utm_medium=email&utm_campaign=welcome-plan{% else %}https://www.voyagelo.com/tools/trip-cost-radar.html?utm_source=brevo&utm_medium=email&utm_campaign=welcome-plan{% endif %}" style="display:inline-block;padding:15px 26px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:17px;font-weight:800;color:#ffffff;text-decoration:none;border-radius:10px;">{% if contact.DESTINATION %}Open my {{ contact.DESTINATION }} trip plan{% else %}Open my trip plan{% endif %}</a>
+</td></tr></table><p style="margin:10px 0 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;color:#51627a;">Tip: on the plan, tap <b>Download PDF</b> to keep it on your phone.</p></td></tr>
+ <tr><td class="px" style="padding:8px 36px 28px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;"><p style="margin:14px 0 8px;font-size:13px;font-weight:800;letter-spacing:.04em;color:#51627a;">INSIDE YOUR PLAN</p><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td width="30" valign="top" style="padding:7px 0;"><span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:11px;background:#eef4f3;color:#0a6f6a;font-weight:800;font-size:13px;">&#10003;</span></td>
+<td style="padding:7px 0;font-size:15px;line-height:1.5;color:#10233f;">What your trip costs for your nights and group, and where every $100 goes</td></tr><tr><td width="30" valign="top" style="padding:7px 0;"><span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:11px;background:#eef4f3;color:#0a6f6a;font-weight:800;font-size:13px;">&#10003;</span></td>
+<td style="padding:7px 0;font-size:15px;line-height:1.5;color:#10233f;">Flights from your city and how your budget fits</td></tr><tr><td width="30" valign="top" style="padding:7px 0;"><span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:11px;background:#eef4f3;color:#0a6f6a;font-weight:800;font-size:13px;">&#10003;</span></td>
+<td style="padding:7px 0;font-size:15px;line-height:1.5;color:#10233f;">The best and cheapest months to go, with your month marked</td></tr><tr><td width="30" valign="top" style="padding:7px 0;"><span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:11px;background:#eef4f3;color:#0a6f6a;font-weight:800;font-size:13px;">&#10003;</span></td>
+<td style="padding:7px 0;font-size:15px;line-height:1.5;color:#10233f;">Booking links we trust, tips and a before-you-go checklist</td></tr></table><p style="margin:22px 0 0;font-size:15px;line-height:1.6;color:#10233f;">Next: once a month we send you the cheapest trips, priced in US dollars. Reply to this email any time, a real person reads it.</p></td></tr>
+ <tr><td style="background:#10233f;padding:22px 36px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;" class="px">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+   <td width="44" valign="middle"><img src="https://www.voyagelo.com/images/brand/email-mark-white.png" width="40" height="22" alt="" style="display:block;border:0;width:40px;height:22px;"></td>
+   <td valign="middle" style="font-size:13px;line-height:1.5;color:#c9d6df;">
+    <b style="color:#ffffff;">Voyagelo</b> &middot; budget trips priced in US dollars<br>
+    <a href="https://www.voyagelo.com/?utm_source=brevo&utm_medium=email&utm_campaign=footer" style="color:#ffffff;">voyagelo.com</a> &middot; <a href="mailto:contact@voyagelo.com" style="color:#ffffff;">contact@voyagelo.com</a>
+   </td></tr></table>
+  <p style="margin:14px 0 0;font-size:12px;line-height:1.5;color:#9fb1bf;">You get this because you asked for a trip plan on voyagelo.com. <a href="{{ unsubscribe }}" style="color:#c9d6df;">Unsubscribe</a></p>
+ </td></tr>
+</table>
+</td></tr></table>
+</body></html>
