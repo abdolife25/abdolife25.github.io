@@ -58,6 +58,9 @@ const id = 'es-' + source.replace(/[^a-z0-9]/gi, '').slice(0, 24);
       // Where this sign-up came from: 'radar-greece', a post's slug, or 'home'.
       var src = (f.dataset.source || 'site') + (f.dataset.planKey ? '-' + f.dataset.planKey : '');
       var sf = f.querySelector('[data-es-src]'); if (sf) sf.value = src;
+      var nm = f.querySelector('[data-es-name]');
+      // 'sara' becomes 'Sara' in the plan and in our emails
+      if (nm && nm.value.trim()) { var nv = nm.value.trim(); nm.value = nv.charAt(0).toUpperCase() + nv.slice(1); }
       // The reader's own plan: the Radar settings on screen plus the travel month.
       var plan = '';
       if (f.dataset.planKey) {
@@ -66,10 +69,12 @@ const id = 'es-' + source.replace(/[^a-z0-9]/gi, '').slice(0, 24);
         var mo = f.querySelector('[data-es-month]'); if (mo && mo.value) pq.set('m', mo.value);
         if (!pq.get('n')) pq.set('n', '6'); if (!pq.get('t')) pq.set('t', '2');
         plan = location.origin + '/plans/' + f.dataset.planKey + '.html?' + pq;
-        var pf = f.querySelector('[data-es-plan]'); if (pf) pf.value = plan;
+        // The welcome email's link: tagged for GA4, and the first name after '#', which never reaches
+        // our server or GA4, so the plan greets the reader by name on any device.
+        var first = nm && nm.value.trim() ? nm.value.trim().slice(0, 30) : '';
+        var pf = f.querySelector('[data-es-plan]'); if (pf) pf.value = plan + '&utm_source=brevo&utm_medium=email&utm_campaign=welcome-plan' + (first ? '#name=' + encodeURIComponent(first) : '');
         var df = f.querySelector('[data-es-dest]'); if (df) df.value = f.dataset.planPlace || '';
       }
-      var nm = f.querySelector('[data-es-name]');
       try {
         localStorage.setItem('vy-src', src);
         if (f.dataset.planKey) localStorage.setItem('vy-plan', JSON.stringify({ key: f.dataset.planKey, place: f.dataset.planPlace, name: nm ? nm.value.trim().slice(0, 30) : '', url: plan }));
