@@ -9,7 +9,7 @@ path: "/things-to-do-in-yogyakarta-java.html"
 heroImage: "/images/indonesia-borobudur-misty-sunrise.jpg"
 ---
 
-**The best things to do in Yogyakarta are cheap by any standard: a warung meal is about {{p:1}}, a dorm bed under {{p:2}} and the Kraton palace about {{p:3}}, so the big costs are two temple tickets of about {{p:4}} each.** Borobudur and Prambanan are worth paying for. The money traps are sunrise packages, bundled tours and any ticket bought from a street seller. This guide ranks what is worth paying for, with prices in US dollars.
+**The best things to do in Yogyakarta are cheap by any standard: a warung meal is about {{p:1}}, a dorm bed under {{p:2}} and the Kraton palace about {{p:3}}, so the big costs are two temple tickets of about {{p:4}} each.** [Borobudur](/go/k/borobudur.html?s=things-to-do-in-yogyakarta-java) and [Prambanan](/go/k/prambanan.html?s=things-to-do-in-yogyakarta-java) are worth paying for. The money traps are sunrise packages, bundled tours and any ticket bought from a street seller. This guide ranks what is worth paying for, with prices in US dollars.
 
 *Prices checked {{checked}} against 2026 ticket guides, the official InJourney ticket promotions and travel-cost averages. All prices are in US dollars, converted at {{fx}}. Temple prices differ between sources, so ranges are shown and you should confirm the final price on the official ticket site before you pay.*
 
@@ -24,7 +24,7 @@ heroImage: "/images/indonesia-borobudur-misty-sunrise.jpg"
 | 3 | Borobudur, grounds only | About IDR 385,000 ({{p:7}}) | 2 hours |
 | 4 | Borobudur, climb to the terraces | About IDR 455,000–500,000 ({{p:8}}) | 3 hours |
 | 5 | The Kraton (Sultan's Palace) | About {{p:9}} | 1–2 hours |
-| 6 | Taman Sari water castle | Small entry fee | 1 hour |
+| 6 | Taman Sari water castle ([guided tour with the Kraton](/go/k/kraton-taman-sari.html?s=things-to-do-in-yogyakarta-java)) | Small entry fee | 1 hour |
 
 **1. Street food and warungs.** Local meals are the cheapest good thing here. A warung meal is about {{p:10}}, gudeg (the jackfruit stew the city is known for) about {{p:11}}, and a draft beer about {{p:12}}. Walking the old streets, the markets and the area around Malioboro costs nothing.
 

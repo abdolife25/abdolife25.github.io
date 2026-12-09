@@ -100,11 +100,11 @@ Spain is home to some of the finest all-inclusive resorts that cater to every ty
 
 Spain is bursting with iconic landmarks and attractions that offer a glimpse into its rich history and culture. Here are some must-see attractions in Spain:
 
-- **Sagrada Familia, Barcelona**: This world-famous basilica designed by Antoni Gaudí is a masterpiece of modernist architecture and a UNESCO World Heritage site.
-- **Alhambra, Granada**: A stunning palace and fortress complex that showcases the grandeur of Moorish architecture.
-- **Park Güell, Barcelona**: Another of Gaudí's masterpieces, this whimsical park features colorful mosaics and unique structures.
+- **[Sagrada Familia](/go/t/sagrada-familia.html?s=202406top-10-all-inclusive-resorts-in-spain), Barcelona**: This world-famous basilica designed by Antoni Gaudí is a masterpiece of modernist architecture and a UNESCO World Heritage site.
+- **[Alhambra](/go/t/alhambra.html?s=202406top-10-all-inclusive-resorts-in-spain), Granada**: A stunning palace and fortress complex that showcases the grandeur of Moorish architecture.
+- **[Park Güell](/go/t/park-guell.html?s=202406top-10-all-inclusive-resorts-in-spain), Barcelona**: Another of Gaudí's masterpieces, this whimsical park features colorful mosaics and unique structures.
 - **Mezquita-Catedral, Córdoba**: A fascinating blend of Islamic and Christian architecture, this mosque-cathedral is a testament to Córdoba's diverse history.
-- **Prado Museum, Madrid**: Home to one of the finest collections of European art, including works by Goya, Velázquez, and El Greco.
+- **[Prado Museum](/go/t/prado.html?s=202406top-10-all-inclusive-resorts-in-spain), Madrid**: Home to one of the finest collections of European art, including works by Goya, Velázquez, and El Greco.
 
 ## Best Time to Visit Spain
 

@@ -13,7 +13,13 @@ export function rehypeLinks() {
     const walk = (node) => {
       if (node.type === 'element' && node.tagName === 'a' && node.properties?.href) {
         const href = String(node.properties.href);
-        if (/^https?:\/\//i.test(href)) {
+        if (/^\/go\//.test(href)) {
+          // Our partner redirect pages (/go/<partner>.html, /go/t/…, /go/k/…): paid links, new tab, full page load.
+          node.properties.target = '_blank';
+          node.properties.rel = ['sponsored', 'nofollow', 'noopener'];
+          node.properties.dataAstroReload = true;
+          node.properties.dataAstroPrefetch = 'false';
+        } else if (/^https?:\/\//i.test(href)) {
           let host = '';
           try { host = new URL(href).hostname.replace(/^www\./, ''); } catch {}
           node.properties.target = '_blank';

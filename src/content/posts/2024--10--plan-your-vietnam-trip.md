@@ -115,7 +115,7 @@ While Vietnam offers experiences to suit all budgets, savvy travelers can truly 
 **Morning:**
 
 - Travel to Hoi An, a UNESCO World Heritage Site known for its well-preserved ancient town.
-- Check into your hotel, such as the Hoi An Silk Sense Resort & Spa. **[Book your stay here](http://rb.gy/5elcy1)**
+- Check into your hotel, such as the Hoi An Silk Sense Resort & Spa. **[Book your stay here](/go/tripcom.html?s=vietnam-old)**
 - Explore the narrow streets of the Old Town, admiring the colorful lanterns and traditional architecture.
 
 **Afternoon:**
@@ -228,7 +228,7 @@ While Vietnam offers experiences to suit all budgets, savvy travelers can truly 
 **For the best deals on flights and hotels, consider using the following links:**
 
 - **[Flight Bookings](https://www.jdoqocy.com/click-101157578-15820962)**
-- **[Hotel Reservations](http://rb.gy/5elcy1)**
+- **[Hotel Reservations](/go/tripcom.html?s=vietnam-old)**
 
 As your 7-day Vietnamese adventure draws to a close, you'll carry with you cherished memories of a land rich in history, culture, and natural beauty. From the bustling streets of Ho Chi Minh City to the serene beauty of Halong Bay, Vietnam has it all.
 

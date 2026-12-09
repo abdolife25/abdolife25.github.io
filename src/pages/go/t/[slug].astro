@@ -1,0 +1,8 @@
+---
+// One redirect page per Tiqets attraction: /go/t/<slug>.html opens that attraction's own Tiqets page.
+import TQ from '../../../data/tiqets.json';
+import GoRedirect from '../../../components/GoRedirect.astro';
+export function getStaticPaths() { return Object.entries(TQ).map(([slug, t]) => ({ params: { slug }, props: { t } })); }
+const { t } = Astro.props;
+---
+<GoRedirect name={`Tiqets: ${t.name}`} url={t.url} />

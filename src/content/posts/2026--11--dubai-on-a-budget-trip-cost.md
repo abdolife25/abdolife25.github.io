@@ -56,7 +56,7 @@ Start in Deira and Bur Dubai, the cheapest parts of the city. Walk through the A
 
 #### Days 3–4: Downtown and the big views
 
-The Burj Khalifa observation deck (At the Top) costs from about {{p:34}} off-peak (about {{p:35}}) and 240+ AED (about {{p:36}}+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm, and the Dubai Frame is about {{p:37}}. The Museum of the Future is {{p:38}}.
+The [Burj Khalifa](/go/t/burj-khalifa.html?s=dubai-trip-cost) observation deck (At the Top) costs from about {{p:34}} off-peak (about {{p:35}}) and 240+ AED (about {{p:36}}+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm (the [lake ride](/go/t/dubai-fountain.html?s=dubai-trip-cost) on the same show is paid), and the Dubai Frame is about {{p:37}}. The [Museum of the Future](/go/t/museum-of-the-future.html?s=dubai-trip-cost) is {{p:38}}.
 
 ![The Burj Khalifa rising above the Dubai skyline at sunset](/images/dubai-burj-khalifa-sunset.jpg)
 *Burj Khalifa, Dubai, UAE · Photo: [rasul70](https://www.pexels.com/photo/36260020/) on [Pexels](https://www.pexels.com)*

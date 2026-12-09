@@ -1,0 +1,71 @@
+{
+ "borobudur": {
+  "name": "Borobudur Temple ticket",
+  "city": "Yogyakarta",
+  "country": "id",
+  "aliases": [
+   "Borobudur"
+  ],
+  "klook": "https://www.klook.com/en-US/activity/43565-borobodur-temple-ticket-yogyakarta/",
+  "reviews": 217,
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F43565-borobodur-temple-ticket-yogyakarta%2F"
+ },
+ "prambanan": {
+  "name": "Prambanan Temple ticket",
+  "city": "Yogyakarta",
+  "country": "id",
+  "aliases": [
+   "Prambanan"
+  ],
+  "klook": "https://www.klook.com/en-US/activity/43567-prambanan-temple-ticket-yogyakarta/",
+  "reviews": 342,
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F43567-prambanan-temple-ticket-yogyakarta%2F"
+ },
+ "kraton-taman-sari": {
+  "name": "Kraton and Taman Sari tour",
+  "city": "Yogyakarta",
+  "country": "id",
+  "aliases": [
+   "Taman Sari water castle"
+  ],
+  "klook": "https://www.klook.com/en-US/activity/39666-kraton-taman-sari-half-day-tour/",
+  "reviews": 36,
+  "after": " ([guided tour with the Kraton]({u}))",
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F39666-kraton-taman-sari-half-day-tour%2F"
+ },
+ "osaka-castle": {
+  "name": "Osaka Castle ticket",
+  "city": "Osaka",
+  "country": "jp",
+  "aliases": [
+   "Osaka Castle"
+  ],
+  "klook": "https://www.klook.com/en-US/activity/30110-osaka-castle-ticket/",
+  "reviews": 9600,
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F30110-osaka-castle-ticket%2F"
+ },
+ "shibuya-sky": {
+  "name": "Shibuya Sky",
+  "city": "Tokyo",
+  "country": "jp",
+  "aliases": [
+   "Shibuya Crossing"
+  ],
+  "klook": "https://www.klook.com/en-US/activity/70672-shibuya-sky-tokyo/",
+  "reviews": 38200,
+  "after": " (free; the [Shibuya Sky]({u}) rooftop above it is paid)",
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F70672-shibuya-sky-tokyo%2F"
+ },
+ "kyoto-day-tour": {
+  "name": "Kyoto day tour: Fushimi Inari, Arashiyama, Kiyomizu-dera",
+  "city": "Kyoto",
+  "country": "jp",
+  "aliases": [
+   "Arashiyama's bamboo grove."
+  ],
+  "klook": "https://www.klook.com/en-US/activity/3208-kyoto-temples-shrines-day-tour-osaka/",
+  "reviews": 2000,
+  "after": " A [guided day tour from Osaka]({u}) covers several of these in one day.",
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F3208-kyoto-temples-shrines-day-tour-osaka%2F"
+ }
+}

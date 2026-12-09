@@ -1,0 +1,8 @@
+---
+// One redirect page per Klook attraction (deep link through Travelpayouts), like /go/t/ for Tiqets.
+import KL from '../../../data/klook.json';
+import GoRedirect from '../../../components/GoRedirect.astro';
+export function getStaticPaths() { return Object.entries(KL).map(([slug, k]) => ({ params: { slug }, props: { k } })); }
+const { k } = Astro.props;
+---
+<GoRedirect name={`Klook: ${k.name}`} url={k.url} />

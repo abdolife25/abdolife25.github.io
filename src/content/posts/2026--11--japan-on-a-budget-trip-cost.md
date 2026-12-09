@@ -56,21 +56,21 @@ The Tokyo–Kyoto bullet train is about {{p:33}} for an unreserved seat and {{p:
 
 #### Days 1–3: Tokyo
 
-Asakusa and Senso-ji (free to walk around), Shibuya Crossing, the Imperial Palace East Garden (free), Akihabara, and the free observation deck of the Tokyo Metropolitan Government Building. Stay near Asakusa or Ueno for cheap beds and easy trains.
+Asakusa and Senso-ji (free to walk around), Shibuya Crossing (free; the [Shibuya Sky](/go/k/shibuya-sky.html?s=japan-trip-cost) rooftop above it is paid), the Imperial Palace East Garden (free), Akihabara, and the free observation deck of the Tokyo Metropolitan Government Building. Stay near Asakusa or Ueno for cheap beds and easy trains.
 
 ![Crowds crossing the Shibuya scramble intersection in Tokyo](/images/tokyo-shibuya-crossing.jpg)
 *Shibuya Crossing, Tokyo, Japan · Photo: [Stephan](https://www.pexels.com/photo/37590958/) on [Pexels](https://www.pexels.com)*
 
 #### Days 4–5: Kyoto
 
-Fushimi Inari (free), Kiyomizu-dera, Gion in the evening, and Arashiyama's bamboo grove. Paid temple entries are typically around {{p:37}} each.
+Fushimi Inari (free), Kiyomizu-dera, Gion in the evening, and Arashiyama's bamboo grove. A [guided day tour from Osaka](/go/k/kyoto-day-tour.html?s=japan-trip-cost) covers several of these in one day. Paid temple entries are typically around {{p:37}} each.
 
 ![The orange torii gate path at Fushimi Inari Shrine, Kyoto](/images/kyoto-fushimi-inari-torii-gates.jpg)
 *Fushimi Inari Shrine, Kyoto, Japan · Photo: [Arnaud](https://www.pexels.com/photo/40884563/) on [Pexels](https://www.pexels.com)*
 
 #### Days 6–7: Osaka and Nara
 
-Dotonbori street food, Osaka Castle, and a day trip to Nara's deer park and Todai-ji (about 45 minutes by train).
+Dotonbori street food, [Osaka Castle](/go/k/osaka-castle.html?s=japan-trip-cost), and a day trip to Nara's deer park and Todai-ji (about 45 minutes by train).
 
 ![Dotonbori canal in Osaka lit up at night](/images/osaka-dotonbori-canal-night.jpg)
 *Dotonbori, Osaka, Japan · Photo: [shtefutsa](https://www.pexels.com/photo/38944349/) on [Pexels](https://www.pexels.com)*

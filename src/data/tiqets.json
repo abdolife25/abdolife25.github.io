@@ -1,0 +1,457 @@
+{
+ "colosseum": {
+  "name": "Colosseum",
+  "city": "Rome",
+  "country": "it",
+  "aliases": [
+   "Colosseum"
+  ],
+  "url": "https://www.tiqets.com/en/colosseum-tickets-l145769/?partner=voyagelo-192223"
+ },
+ "vatican-museums": {
+  "name": "Vatican Museums",
+  "city": "Rome",
+  "country": "it",
+  "aliases": [
+   "Vatican Museums"
+  ],
+  "url": "https://www.tiqets.com/en/vatican-museums-tickets-l145158/?partner=voyagelo-192223"
+ },
+ "pantheon-rome": {
+  "name": "Rome Pantheon",
+  "city": "Rome",
+  "country": "it",
+  "aliases": [
+   "Pantheon"
+  ],
+  "url": "https://www.tiqets.com/en/rome-pantheon-tickets-l142007/?partner=voyagelo-192223"
+ },
+ "uffizi": {
+  "name": "Uffizi Gallery",
+  "city": "Florence",
+  "country": "it",
+  "aliases": [
+   "Uffizi"
+  ],
+  "url": "https://www.tiqets.com/en/uffizi-gallery-tickets-l143605/?partner=voyagelo-192223"
+ },
+ "florence-dome": {
+  "name": "Brunelleschi Dome",
+  "city": "Florence",
+  "country": "it",
+  "aliases": [
+   "Ponte Vecchio (free)"
+  ],
+  "url": "https://www.tiqets.com/en/florence-attractions-c71854/tickets-for-brunelleschi-dome-exclusive-entry-p1032002/?partner=voyagelo-192223",
+  "after": "; climbing [Brunelleschi's dome]({u}) is the paid extra"
+ },
+ "accademia-florence": {
+  "name": "Accademia Gallery",
+  "city": "Florence",
+  "country": "it",
+  "aliases": [
+   "Accademia"
+  ],
+  "url": "https://www.tiqets.com/en/florence-attractions-c71854/tickets-for-accademia-gallery-priority-entrance-ticket-p1103105/?partner=voyagelo-192223"
+ },
+ "doges-palace": {
+  "name": "Doge's Palace",
+  "city": "Venice",
+  "country": "it",
+  "aliases": [
+   "Doge's Palace",
+   "Doge’s Palace"
+  ],
+  "url": "https://www.tiqets.com/en/doges-palace-tickets-venice-l143993/?partner=voyagelo-192223"
+ },
+ "sagrada-familia": {
+  "name": "Sagrada Família",
+  "city": "Barcelona",
+  "country": "es",
+  "aliases": [
+   "Sagrada Família",
+   "Sagrada Familia"
+  ],
+  "url": "https://www.tiqets.com/en/barcelona-attractions-c66342/tickets-for-sagrada-familia-entry-ticket-p1111400/?partner=voyagelo-192223"
+ },
+ "park-guell": {
+  "name": "Park Güell",
+  "city": "Barcelona",
+  "country": "es",
+  "aliases": [
+   "Park Güell",
+   "Park Guell"
+  ],
+  "url": "https://www.tiqets.com/en/park-guell-tickets-l141902/?partner=voyagelo-192223"
+ },
+ "casa-batllo": {
+  "name": "Casa Batlló",
+  "city": "Barcelona",
+  "country": "es",
+  "aliases": [
+   "Casa Batlló",
+   "Casa Batllo"
+  ],
+  "url": "https://www.tiqets.com/en/casa-batllo-tickets-l141895/?partner=voyagelo-192223"
+ },
+ "casa-mila": {
+  "name": "La Pedrera (Casa Milà)",
+  "city": "Barcelona",
+  "country": "es",
+  "aliases": [
+   "La Pedrera",
+   "Casa Milà",
+   "Casa Mila"
+  ],
+  "url": "https://www.tiqets.com/en/casa-mila-la-pedrera-tickets-l145464/?partner=voyagelo-192223"
+ },
+ "prado": {
+  "name": "Prado Museum",
+  "city": "Madrid",
+  "country": "es",
+  "aliases": [
+   "Prado Museum",
+   "Prado"
+  ],
+  "url": "https://www.tiqets.com/en/prado-museum-tickets-l145510/?partner=voyagelo-192223"
+ },
+ "reina-sofia": {
+  "name": "Reina Sofía Museum",
+  "city": "Madrid",
+  "country": "es",
+  "aliases": [
+   "Reina Sofía",
+   "Reina Sofia"
+  ],
+  "url": "https://www.tiqets.com/en/madrid-attractions-c66254/tickets-for-museo-reina-sofia-entry-p974046/?partner=voyagelo-192223"
+ },
+ "alhambra": {
+  "name": "Alhambra",
+  "city": "Granada",
+  "country": "es",
+  "aliases": [
+   "Alhambra"
+  ],
+  "url": "https://www.tiqets.com/en/things-to-do-in-granada-c66003/tickets-for-alhambra-skip-the-line-ticket-p1128386/?partner=voyagelo-192223"
+ },
+ "alcazar-seville": {
+  "name": "Royal Alcázar of Seville",
+  "city": "Seville",
+  "country": "es",
+  "aliases": [
+   "Real Alcázar",
+   "Royal Alcázar",
+   "Alcázar of Seville"
+  ],
+  "url": "https://www.tiqets.com/en/seville-attractions-c65870/tickets-for-royal-alcazar-of-seville-fast-track-ticket-audio-guide-app-p1127241/?partner=voyagelo-192223"
+ },
+ "palma-cathedral": {
+  "name": "Palma Cathedral",
+  "city": "Palma de Mallorca",
+  "country": "es",
+  "aliases": [
+   "Palma Cathedral"
+  ],
+  "url": "https://www.tiqets.com/en/things-to-do-in-mallorca-c65915/tickets-for-palma-cathedral-skip-the-line-p998531/?partner=voyagelo-192223"
+ },
+ "almudaina-palace": {
+  "name": "Royal Palace of La Almudaina",
+  "city": "Palma de Mallorca",
+  "country": "es",
+  "aliases": [
+   "Almudaina Palace"
+  ],
+  "url": "https://www.tiqets.com/en/things-to-do-in-mallorca-c65915/tickets-for-royal-palace-of-la-almudaina-p1010494/?partner=voyagelo-192223"
+ },
+ "loro-parque": {
+  "name": "Loro Parque",
+  "city": "Tenerife",
+  "country": "ic",
+  "aliases": [
+   "Loro Parque"
+  ],
+  "url": "https://www.tiqets.com/en/puerto-de-la-cruz-attractions-c65906/tickets-for-loro-parque-p975144/?partner=voyagelo-192223"
+ },
+ "mount-teide": {
+  "name": "Mount Teide cable car tour",
+  "city": "Tenerife",
+  "country": "ic",
+  "aliases": [
+   "Teide day"
+  ],
+  "url": "https://www.tiqets.com/en/things-to-do-in-tenerife-c65876/tickets-for-mount-teide-tour-with-cable-car-p1087704/?partner=voyagelo-192223",
+  "after": " ([cable car tour]({u}))"
+ },
+ "jeronimos": {
+  "name": "Jerónimos Monastery",
+  "city": "Lisbon",
+  "country": "pt",
+  "aliases": [
+   "Jerónimos Monastery",
+   "Jerónimos",
+   "Jeronimos"
+  ],
+  "url": "https://www.tiqets.com/en/jeronimos-monastery-tickets-l145607/?partner=voyagelo-192223"
+ },
+ "belem-tower": {
+  "name": "Belém Tower",
+  "city": "Lisbon",
+  "country": "pt",
+  "aliases": [
+   "Belém Tower",
+   "Belem Tower"
+  ],
+  "url": "https://www.tiqets.com/en/belem-tower-tickets-l141937/?partner=voyagelo-192223"
+ },
+ "pena-palace": {
+  "name": "Pena Palace",
+  "city": "Sintra",
+  "country": "pt",
+  "aliases": [
+   "Pena Palace"
+  ],
+  "url": "https://www.tiqets.com/en/national-palace-of-pena-park-tickets-l145615/?partner=voyagelo-192223"
+ },
+ "clerigos-tower": {
+  "name": "Clérigos Tower",
+  "city": "Porto",
+  "country": "pt",
+  "aliases": [
+   "Clérigos Tower",
+   "Clérigos",
+   "Clerigos"
+  ],
+  "url": "https://www.tiqets.com/en/porto-attractions-c76573/tickets-for-clerigos-tower-museum-entry-p1087070/?partner=voyagelo-192223"
+ },
+ "livraria-lello": {
+  "name": "Livraria Lello",
+  "city": "Porto",
+  "country": "pt",
+  "aliases": [
+   "Livraria Lello"
+  ],
+  "url": "https://www.tiqets.com/en/porto-attractions-c76573/tickets-for-livraria-lello-livraria-lello-foundation-combo-ticket-p1122150/?partner=voyagelo-192223"
+ },
+ "douro-valley": {
+  "name": "Douro Valley day trip",
+  "city": "Porto",
+  "country": "pt",
+  "aliases": [
+   "Douro Valley"
+  ],
+  "url": "https://www.tiqets.com/en/porto-attractions-c76573/tickets-for-douro-valley-day-tour-from-porto-p992459/?partner=voyagelo-192223"
+ },
+ "acropolis-athens": {
+  "name": "Acropolis of Athens",
+  "city": "Athens",
+  "country": "gr",
+  "aliases": [
+   "Acropolis"
+  ],
+  "url": "https://www.tiqets.com/en/athens-attractions-c99239/tickets-for-acropolis-of-athens-entry-ticket-digital-guide-p1111406/?partner=voyagelo-192223"
+ },
+ "acropolis-lindos": {
+  "name": "Acropolis of Lindos + Palace of the Knights",
+  "city": "Lindos",
+  "country": "gr",
+  "aliases": [
+   "Acropolis of Lindos"
+  ],
+  "url": "https://www.tiqets.com/en/acropolis-of-lindos-entry-ticket-palace-of-the-knights-of-rhodes-b27498/?partner=voyagelo-192223"
+ },
+ "delos": {
+  "name": "Delos boat trip",
+  "city": "Mykonos",
+  "country": "gr",
+  "aliases": [
+   "Delos"
+  ],
+  "url": "https://www.tiqets.com/en/mykonos-attractions-c265560/tickets-for-mykonos-yacht-cruise-to-rhenia-and-guided-tour-delos-p1091602/?partner=voyagelo-192223",
+  "after": " ([boat trip with a guided tour]({u}))"
+ },
+ "grand-egyptian-museum": {
+  "name": "Grand Egyptian Museum",
+  "city": "Giza",
+  "country": "eg",
+  "aliases": [
+   "Grand Egyptian Museum"
+  ],
+  "url": "https://www.tiqets.com/en/giza-attractions-c274/tickets-for-grand-egyptian-museum-skip-the-line-p1123804/?partner=voyagelo-192223"
+ },
+ "pyramids-giza": {
+  "name": "Pyramids of Giza",
+  "city": "Giza",
+  "country": "eg",
+  "aliases": [
+   "Pyramids of Giza",
+   "Giza pyramids",
+   "Giza Pyramids",
+   "Great Pyramid"
+  ],
+  "url": "https://www.tiqets.com/en/giza-attractions-c274/tickets-for-pyramids-of-giza-entry-ticket-p1121146/?partner=voyagelo-192223"
+ },
+ "karnak": {
+  "name": "Luxor and Karnak temples tour",
+  "city": "Luxor",
+  "country": "eg",
+  "aliases": [
+   "Karnak"
+  ],
+  "url": "https://www.tiqets.com/en/luxor-attractions-c65786/tickets-for-luxor-karnak-temples-private-day-tour-transfer-lunch-p1107619/?partner=voyagelo-192223",
+  "after": " ([guided tour]({u}))"
+ },
+ "valley-of-the-kings": {
+  "name": "Valley of the Kings",
+  "city": "Luxor",
+  "country": "eg",
+  "aliases": [
+   "Valley of the Kings"
+  ],
+  "url": "https://www.tiqets.com/en/luxor-attractions-c65786/tickets-for-valley-of-the-kings-skip-the-line-p1141429/?partner=voyagelo-192223"
+ },
+ "hatshepsut-temple": {
+  "name": "Temple of Hatshepsut tour",
+  "city": "Luxor",
+  "country": "eg",
+  "aliases": [
+   "Hatshepsut's temple",
+   "Temple of Hatshepsut"
+  ],
+  "url": "https://www.tiqets.com/en/luxor-attractions-c65786/tickets-for-tour-of-the-east-west-banks-from-luxor-p1003653/?partner=voyagelo-192223",
+  "after": " ([guided tour]({u}))"
+ },
+ "cairo-citadel": {
+  "name": "Cairo Citadel",
+  "city": "Cairo",
+  "country": "eg",
+  "aliases": [
+   "Citadel"
+  ],
+  "url": "https://www.tiqets.com/en/cairo-citadel-tickets-l262371/?partner=voyagelo-192223"
+ },
+ "egyptian-museum": {
+  "name": "Egyptian Museum Cairo",
+  "city": "Cairo",
+  "country": "eg",
+  "aliases": [
+   "Egyptian Museum"
+  ],
+  "url": "https://www.tiqets.com/en/cairo-attractions-c65792/tickets-for-cairo-egyptian-museum-of-antiquities-entry-p1115262/?partner=voyagelo-192223"
+ },
+ "burj-khalifa": {
+  "name": "Burj Khalifa",
+  "city": "Dubai",
+  "country": "ae",
+  "aliases": [
+   "Burj Khalifa"
+  ],
+  "url": "https://www.tiqets.com/en/burj-khalifa-tickets-l145628/?partner=voyagelo-192223"
+ },
+ "dubai-fountain": {
+  "name": "Dubai Fountain lake ride",
+  "city": "Dubai",
+  "country": "ae",
+  "aliases": [
+   "Dubai Fountain show is free to watch from the promenade after 6 pm"
+  ],
+  "url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-the-dubai-fountain-show-and-lake-ride-p974584/?partner=voyagelo-192223",
+  "after": " (the [lake ride]({u}) on the same show is paid)"
+ },
+ "museum-of-the-future": {
+  "name": "Museum of the Future",
+  "city": "Dubai",
+  "country": "ae",
+  "aliases": [
+   "Museum of the Future"
+  ],
+  "url": "https://www.tiqets.com/en/museum-of-the-future-tickets-l190273/?partner=voyagelo-192223"
+ },
+ "teotihuacan": {
+  "name": "Teotihuacán",
+  "city": "Mexico City",
+  "country": "mx",
+  "aliases": [
+   "Teotihuacán",
+   "Teotihuacan"
+  ],
+  "url": "https://www.tiqets.com/en/san-juan-teotihuacan-attractions-c73908/tickets-for-teotihuacan-fast-track-p975318/?partner=voyagelo-192223"
+ },
+ "monte-alban": {
+  "name": "Monte Albán tour",
+  "city": "Oaxaca",
+  "country": "mx",
+  "aliases": [
+   "Monte Albán"
+  ],
+  "url": "https://www.tiqets.com/en/oaxaca-attractions-c73944/tickets-for-monte-alban-archaeological-zone-guided-tour-transfers-p1135543/?partner=voyagelo-192223",
+  "after": " on a [guided tour]({u})"
+ },
+ "hierve-el-agua": {
+  "name": "Hierve el Agua tour",
+  "city": "Oaxaca",
+  "country": "mx",
+  "aliases": [
+   "Hierve el Agua"
+  ],
+  "url": "https://www.tiqets.com/en/oaxaca-attractions-c73944/tickets-for-hierve-el-agua-tree-of-tule-guided-tour-transfers-breakfast-p1135458/?partner=voyagelo-192223"
+ },
+ "isla-mujeres-ferry": {
+  "name": "Isla Mujeres ferry",
+  "city": "Cancún",
+  "country": "mx",
+  "aliases": [
+   "Isla Mujeres"
+  ],
+  "url": "https://www.tiqets.com/en/cancun-attractions-c24/tickets-for-ferry-from-cancun-to-isla-mujeres-p1024916/?partner=voyagelo-192223",
+  "after": " by [ferry]({u})"
+ },
+ "chichen-itza": {
+  "name": "Chichén Itzá",
+  "city": "Yucatán",
+  "country": "mx",
+  "aliases": [
+   "Chichén Itzá",
+   "Chichen Itza"
+  ],
+  "url": "https://www.tiqets.com/en/chichen-itza-tickets-l146416/?partner=voyagelo-192223"
+ },
+ "xcaret": {
+  "name": "Xcaret Park",
+  "city": "Playa del Carmen",
+  "country": "mx",
+  "aliases": [
+   "Xcaret"
+  ],
+  "url": "https://www.tiqets.com/en/playa-del-carmen-attractions-c73927/tickets-for-xcaret-entry-p975648/?partner=voyagelo-192223"
+ },
+ "tulum-ruins": {
+  "name": "Mayan Ruins of Tulum",
+  "city": "Tulum",
+  "country": "mx",
+  "aliases": [
+   "Tulum ruins",
+   "ruins of Tulum"
+  ],
+  "url": "https://www.tiqets.com/en/tulum-attractions-c109113/tickets-for-mayan-ruins-of-tulum-fast-track-p975741/?partner=voyagelo-192223"
+ },
+ "ek-balam": {
+  "name": "Ek Balam tour",
+  "city": "Temozón",
+  "country": "mx",
+  "aliases": [
+   "Ek Balam"
+  ],
+  "url": "https://www.tiqets.com/en/temozon-attractions-c109196/tickets-for-ek-balam-archaeological-site-guided-walking-tour-p1142104/?partner=voyagelo-192223",
+  "after": " ([guided tour]({u}))"
+ },
+ "taj-mahal": {
+  "name": "Taj Mahal and Agra Fort tour",
+  "city": "Agra",
+  "country": "in",
+  "aliases": [
+   "Taj Mahal alone is about {{p:6}}."
+  ],
+  "url": "https://www.tiqets.com/en/agra-attractions-c186/tickets-for-agra-private-taj-mahal-and-agra-fort-sunrise-tour-from-delhi-p1085502/?partner=voyagelo-192223",
+  "after": " A [guided sunrise tour from Delhi]({u}) covers the Taj Mahal and Agra Fort in one day."
+ }
+}

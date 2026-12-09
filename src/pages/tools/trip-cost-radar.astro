@@ -5,6 +5,8 @@ import EmailSignup from '../../components/EmailSignup.astro';
 import { parseDest } from '../../lib/radar';
 import cfg from '../../../scripts/fares-config.json';
 import { PARTNERS, offersFor, goHref, CATEGORY } from '../../lib/affiliates';
+import TQ from '../../data/tiqets.json';
+import KL from '../../data/klook.json';
 
 const all = await getCollection('posts');
 const dests = all.filter((p) => /-trip-cost\.html$/.test(p.data.path)).map((p) => parseDest(p, all)).filter(Boolean);
@@ -17,12 +19,21 @@ const slim = (id: string | undefined, tag: string) => {
 const data = dests.map((d) => {
   const offers = offersFor(d.labelPlace, d.region);
   const by = (cat: string) => offers.find((o) => CATEGORY[o.id] === cat)?.id;
+  // The Tiqets or Klook attractions the guide itself links to, in the guide's order. Whichever the guide uses is this
+  // destination's tickets partner on the Radar too, so the reader sees the same tickets in both places.
+  const body = all.find((p) => p.data.path === d.guide)?.body ?? '';
+  const DATA: Record<string, Record<string, { name: string }>> = { t: TQ as any, k: KL as any };
+  const found = [...new Set([...body.matchAll(/\/go\/([tk])\/([a-z0-9-]+)\.html/g)].map((m) => m[1] + '/' + m[2]))];
+  const sights = found.map((x) => x.split('/')).filter(([dd, sl]) => DATA[dd][sl]).slice(0, 6)
+    .map(([dd, sl]) => ({ name: DATA[dd][sl].name, href: `/go/${dd}/${sl}.html?s=radar` }));
+  const ticketsId = found.some((x) => x.startsWith('k/')) ? 'klook' : found.length ? 'tiqets' : (by('tickets') ?? 'klook');
   return {
     ...d,
     kit: {
       flight: slim(by('flight'), 'radar-flight'),
       hostel: slim('hostelworld', 'radar-stay'),
-      tickets: slim(by('tickets') ?? 'klook', 'radar-tickets'),
+      tickets: slim(ticketsId, 'radar-tickets'),
+      sights,
       car: slim(by('car'), 'radar-car'),
       esim: slim('yesim', 'radar-esim'),
       insurance: slim('travelex', 'radar-insurance'),
@@ -144,16 +155,24 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
     function renderList() {
       var useF = !!(S.o && FARES);
       var rows = D.map(function (d) { return { d: d, c: cost(d) }; }).sort(function (a, b) { if (useF && !!a.c.fare !== !!b.c.fare) return a.c.fare ? -1 : 1; return (a.c.lo + a.c.fare) - (b.c.lo + b.c.fare); });
-      var max = Math.max.apply(null, rows.map(function (r) { return r.c.hi + r.c.fare; }));
       renderRadar(rows);
-      list.innerHTML = rows.map(function (r, i) {
-        var f = fit(r.c), badge = f === 'in' ? '<b class="ok">Fits your budget</b>' : f === 'maybe' ? '<b class="mb">Fits if you stay frugal</b>' : f === 'out' ? '<b class="no">Over budget</b>' : (i === 0 ? '<b class="ok">Cheapest right now</b>' : '');
-        var w = ((r.c.lo + r.c.fare) / max * 100).toFixed(1), tt = totals(r.c), fl = r.c.fare ? ', flights from ' + esc(FARES.origins[S.o]) + ' included' : (S.o && FARES ? ', no fare found' : ', flights excluded');
-        return '<li><button type="button" class="rd-row' + (S.sel === r.d.key ? ' on' : '') + (f === 'out' ? ' dim' : '') + '" data-k="' + r.d.key + '">' +
-          '<span class="rk' + (i < 3 ? ' top' : '') + '">' + (i + 1) + '</span><span class="nm"><strong>' + esc(r.d.place) + '</strong><small>' + esc(r.d.region) + '</small></span>' +
-          '<span class="pr"><strong>' + money(tt[0]) + '–' + money(tt[1]) + '</strong><small>' + S.t + ' traveler' + (S.t > 1 ? 's' : '') + ', ' + S.n + ' nights' + fl + '</small></span>' +
-          '<span class="bar" aria-hidden="true"><i style="width:' + w + '%"></i></span>' + badge + '</button></li>';
-      }).join('');
+      // With a departure city chosen, trips that have a flight price and trips that do not are two separate lists,
+      // each with its own bar scale, so a trip without flights never looks cheaper than one with them.
+      var withF = useF ? rows.filter(function (r) { return r.c.fare; }) : rows;
+      var noF = useF ? rows.filter(function (r) { return !r.c.fare; }) : [];
+      function rowsHtml(group, ranked) {
+        var max = Math.max.apply(null, group.map(function (r) { return r.c.hi + r.c.fare; }));
+        return group.map(function (r, i) {
+          var f = fit(r.c), badge = f === 'in' ? '<b class="ok">Fits your budget</b>' : f === 'maybe' ? '<b class="mb">Fits if you stay frugal</b>' : f === 'out' ? '<b class="no">Over budget</b>' : (ranked && i === 0 ? '<b class="ok">Cheapest right now</b>' : '');
+          var w = ((r.c.lo + r.c.fare) / max * 100).toFixed(1), tt = totals(r.c), fl = r.c.fare ? ', flights from ' + esc(FARES.origins[S.o]) + ' included' : (useF ? ', flights not included' : ', flights excluded');
+          return '<li><button type="button" class="rd-row' + (S.sel === r.d.key ? ' on' : '') + (f === 'out' ? ' dim' : '') + '" data-k="' + r.d.key + '">' +
+            '<span class="rk' + (ranked && i < 3 ? ' top' : '') + '">' + (ranked ? i + 1 : '–') + '</span><span class="nm"><strong>' + esc(r.d.place) + '</strong><small>' + esc(r.d.region) + '</small></span>' +
+            '<span class="pr"><strong>' + money(tt[0]) + '–' + money(tt[1]) + '</strong><small>' + S.t + ' traveler' + (S.t > 1 ? 's' : '') + ', ' + S.n + ' nights' + fl + '</small></span>' +
+            '<span class="bar" aria-hidden="true"><i style="width:' + w + '%"></i></span>' + badge + '</button></li>';
+        }).join('');
+      }
+      list.innerHTML = (withF.length ? rowsHtml(withF, true) : '') +
+        (noF.length ? '<li class="rd-split"><strong>No flight price from ' + esc(FARES.origins[S.o]) + ' yet</strong><span>These totals are the trip on the ground only. To compare one fairly, open its Flights tab and add your own flight price.</span></li>' + rowsHtml(noF, !withF.length) : '');
     }
     var TABS = [['overview', 'Overview'], ['flights', 'Flights'], ['stays', 'Stays'], ['do', 'Things to do'], ['food', 'Food'], ['move', 'Getting around'], ['phone', 'Calls and data'], ['insure', 'Insurance'], ['read', 'Guides']];
     function cta(p, note) {
@@ -170,12 +189,32 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
       var guide = '<p class="rd-more"><a class="rd-go" href="' + d.guide + '">Read the full ' + esc(d.place) + ' cost guide</a></p>';
       switch (S.tab) {
         case 'overview':
-          var max = c.hi; var rows = CATS.filter(function (x) { return c.parts[x[0]]; }).map(function (x) {
-            var r = c.parts[x[0]]; return '<li><span>' + x[1] + '</span><span class="bar"><i style="width:' + Math.max(2, r[1] / max * 100).toFixed(1) + '%"></i></span><strong>' + rng([Math.round(r[0]), Math.round(r[1])]) + '</strong></li>';
+          // Cost split: a donut of each part's midpoint (per person), with the list below as its legend; each row opens its tab.
+          // Each part keeps its own colour (site palette), whatever else is in the trip.
+          var TAB = { stay: 'stays', food: 'food', move: 'move', intercity: 'move', sights: 'do', flights: 'flights' };
+          var fp = S.flight > 0 ? S.flight : c.fare;
+          var parts = CATS.filter(function (x) { return c.parts[x[0]]; }).map(function (x) { return [x[0], x[1], c.parts[x[0]]]; });
+          if (fp > 0) parts.push(['flights', 'Flights', [fp, fp]]);
+          var mid = function (r) { return (r[0] + r[1]) / 2; };
+          var sum = parts.reduce(function (a, x) { return a + mid(x[2]); }, 0) || 1;
+          var max = Math.max.apply(null, parts.map(function (x) { return x[2][1]; }));
+          var a0 = -Math.PI / 2, R = 70, r0 = 44, arcs = '';
+          parts.forEach(function (x) {
+            var share = mid(x[2]) / sum, a1 = a0 + share * Math.PI * 2, big = share > 0.5 ? 1 : 0;
+            var pt = function (rad, a) { return (90 + rad * Math.cos(a)).toFixed(2) + ' ' + (90 + rad * Math.sin(a)).toFixed(2); };
+            var dd = share >= 0.999 ? 'M ' + pt(R, a0) + ' A ' + R + ' ' + R + ' 0 1 1 ' + pt(R, a0 + Math.PI) + ' A ' + R + ' ' + R + ' 0 1 1 ' + pt(R, a0) + ' Z'
+              : 'M ' + pt(R, a0) + ' A ' + R + ' ' + R + ' 0 ' + big + ' 1 ' + pt(R, a1) + ' L ' + pt(r0, a1) + ' A ' + r0 + ' ' + r0 + ' 0 ' + big + ' 0 ' + pt(r0, a0) + ' Z';
+            arcs += '<path class="c-' + x[0] + '" d="' + dd + '"><title>' + x[1] + ': ' + Math.round(share * 100) + '%</title></path>';
+            a0 = a1;
+          });
+          var rows = parts.map(function (x) {
+            var r = x[2];
+            return '<li><button type="button" class="rd-part" data-tab="' + TAB[x[0]] + '"><span><i class="sw c-' + x[0] + '"></i>' + x[1] + ' <em>' + Math.round(mid(r) / sum * 100) + '%</em></span><span class="bar"><i style="width:' + Math.max(2, r[1] / max * 100).toFixed(1) + '%"></i></span><strong>' + rng([Math.round(r[0]), Math.round(r[1])]) + '</strong></button></li>';
           }).join('');
-          var fp = S.flight > 0 ? S.flight : c.fare; var fl = fp > 0 ? '<p class="rd-sum2">With flights at ' + money(fp) + ' each: <strong>' + money((c.lo + fp) * S.t) + '–' + money((c.hi + fp) * S.t) + '</strong> for the group.</p>' : '';
+          var fl = fp > 0 ? '<p class="rd-sum2">With flights at ' + money(fp) + ' each: <strong>' + money((c.lo + fp) * S.t) + '–' + money((c.hi + fp) * S.t) + '</strong> for the group.</p>' : '';
           return '<div class="rd-total"><span>' + S.t + ' traveler' + (S.t > 1 ? 's' : '') + ', ' + S.n + ' nights, ' + (S.style === 'tight' ? 'tight budget' : 'mid-range') + ', flights excluded</span><strong>' + money(c.lo * S.t) + '–' + money(c.hi * S.t) + '</strong><small>' + money(c.lo) + '–' + money(c.hi) + ' per person</small></div>' + fl +
-            '<ul class="rd-parts">' + rows + '</ul>' +
+            '<div class="rd-split-chart"><svg viewBox="0 0 180 180" role="img" aria-label="Where the money goes, per person"><g class="rd-donut">' + arcs + '</g><text x="90" y="86" text-anchor="middle" class="t1">Per person</text><text x="90" y="104" text-anchor="middle" class="t2">' + money(sum) + '</text></svg>' +
+            '<ul class="rd-parts">' + rows + '</ul></div>' +
             (d.tips.length ? '<div class="rd-tip"><strong>Cheapest time to go</strong><p>' + esc(d.tips.join(' ')) + '</p></div>' : '') +
             '<p class="rd-more"><a class="rd-go" href="/tools/trip-budget-calculator.html?dest=' + encodeURIComponent(d.place) + '">Add flights and extras in the budget calculator</a></p>';
         case 'flights':
@@ -189,7 +228,7 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
           if (S.style === 'tight') return stayTxt + cta(d.kit.hostel) + '<p class="rd-small">Prefer a private room or hotel? Switch to mid-range above for a hotel search right here.</p>';
           return stayTxt + '<div class="rd-trip"><p>Search hotels and apartments for your dates on Trip.com. We may earn a commission at no extra cost to you.</p><div id="rd-trip"></div></div>';
         case 'do':
-          return '<p>Sights and tours for ' + S.n + ' nights: ' + per('sights') + '. Book the one or two you really want, and skip the rest.</p>' + cta(d.kit.tickets) + guide;
+          return '<p>Sights and tours for ' + S.n + ' nights: ' + per('sights') + '. Book the one or two you really want, and skip the rest.</p>' + (d.kit.sights.length ? '<p class="rd-rel-h">Tickets for the big sights</p><ul class="rd-rel">' + d.kit.sights.map(function (x) { return '<li><a rel="sponsored nofollow noopener" target="_blank" href="' + x.href + '">' + esc(x.name) + '</a></li>'; }).join('') + '</ul>' : '') + cta(d.kit.tickets) + guide;
         case 'food':
           return '<p>Food for ' + S.n + ' nights: ' + per('food') + (S.style === 'tight' ? ', eating where locals eat.' : ', with some sit-down meals.') + ' Set lunches, markets and street food are the budget trick. The guide lists real prices and what to order.</p>' + guide;
         case 'move':
@@ -348,5 +387,29 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
     .rd-trip{min-height:160px}
     .rd-empty{color:var(--mute)} .rd-empty h2{color:var(--ink)}
     @media (max-width:900px){.rd-grid{grid-template-columns:1fr}.rd-kit{position:static}.rd-controls{grid-template-columns:1fr 1fr}.seg{grid-column:1/-1}.rd-controls label:last-child{grid-column:1/-1}.rd-parts li{grid-template-columns:100px 1fr auto}}
-  </style>
+    .rd-split { list-style: none; margin: 1rem 0 .4rem; padding: .7rem .8rem; border-top: 1px solid var(--line); }
+  .rd-split strong { display: block; font-size: .95rem; }
+  .rd-split span { display: block; font-size: .85rem; color: var(--mute); }
+  .rd-split-chart { display: grid; grid-template-columns: 1fr; justify-items: center; gap: .6rem; margin: .8rem 0; }
+  .rd-split-chart .rd-parts { width: 100%; }
+  .rd-split-chart .rd-parts li { display: block; }
+  .rd-split-chart svg { width: 180px; height: 180px; }
+  .rd-donut path { stroke: var(--card); stroke-width: 2; }
+  .rd-split-chart .t1 { font-size: 10px; fill: var(--mute); }
+  .rd-split-chart .t2 { font-size: 17px; font-weight: 700; fill: var(--ink); }
+  .rd-part { all: unset; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1fr) 72px auto; gap: 10px; align-items: center; width: 100%; padding: 3px 4px; cursor: pointer; border-radius: 6px; font-size: .92rem; }
+  @media (max-width: 420px) { .rd-part { grid-template-columns: minmax(0, 1fr) 44px auto; } }
+  .rd-part:hover { background: var(--mist); }
+  .rd-part:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+  .rd-part > span:first-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .rd-part strong { white-space: nowrap; }
+  .rd-part em { font-style: normal; color: var(--mute); font-size: .85em; }
+  .sw { display: inline-block; width: .7em; height: .7em; border-radius: 2px; margin-right: .4em; }
+  .rd-split-chart { --p-stay: #10233f; --p-food: #0a6f6a; --p-move: #ffc83d; --p-intercity: #51627a; --p-sights: #c8401f; --p-flights: #5ccdc0; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .rd-split-chart { --p-stay: #9db8e0; --p-food: #5ccdc0; --p-move: #ffc83d; --p-intercity: #9db0bf; --p-sights: #ff8a6a; --p-flights: #2f8f86; } }
+  :root[data-theme="dark"] .rd-split-chart { --p-stay: #9db8e0; --p-food: #5ccdc0; --p-move: #ffc83d; --p-intercity: #9db0bf; --p-sights: #ff8a6a; --p-flights: #2f8f86; }
+  .c-stay { fill: var(--p-stay); background: var(--p-stay); } .c-food { fill: var(--p-food); background: var(--p-food); }
+  .c-move { fill: var(--p-move); background: var(--p-move); } .c-intercity { fill: var(--p-intercity); background: var(--p-intercity); }
+  .c-sights { fill: var(--p-sights); background: var(--p-sights); } .c-flights { fill: var(--p-flights); background: var(--p-flights); }
+</style>
 </Base>

@@ -46,7 +46,7 @@ Seven days and six nights, three nights in Athens and three on one Cyclades isla
 | Sights | {{p:37}} | {{p:38}} |
 | **Total** | **about {{p:39}}** | **about {{p:40}}** |
 
-The low end assumes Athens dorms at {{p:41}} and island dorms at {{p:42}} a night, slow ferries at about {{p:43}} a ride and the Acropolis plus one or two other sights. Mid-range assumes a shared double, faster ferries at {{p:44}} a ride, two days of car or ATV hire and a boat excursion. In July and August expect the high end or more on the islands. As a check, one backpacker guide puts a day at {{p:45}} and a middle-of-the-road day at {{p:46}}, both close to these figures.
+The low end assumes Athens dorms at {{p:41}} and island dorms at {{p:42}} a night, slow ferries at about {{p:43}} a ride and the [Acropolis](/go/t/acropolis-athens.html?s=greece-trip-cost) plus one or two other sights. Mid-range assumes a shared double, faster ferries at {{p:44}} a ride, two days of car or ATV hire and a boat excursion. In July and August expect the high end or more on the islands. As a check, one backpacker guide puts a day at {{p:45}} and a middle-of-the-road day at {{p:46}}, both close to these figures.
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=greece-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Greece flights</a></div>
 
@@ -80,7 +80,7 @@ Fly home from the island, or take the ferry back and fly from Athens. Ferry time
 
 ## Cheapest time to go
 
-April, May, September and October are the best balance of weather and price. On Mykonos, prices from June to August can triple against spring and autumn, and in winter many businesses close. Some state sites charge about half price from November to March: for example the Acropolis of Lindos on Rhodes is about {{p:62}} in winter against {{p:63}} in summer. Ferries run less often outside summer, so check the schedule before you plan an island week.
+April, May, September and October are the best balance of weather and price. On Mykonos, prices from June to August can triple against spring and autumn, and in winter many businesses close. Some state sites charge about half price from November to March: for example the [Acropolis of Lindos](/go/t/acropolis-lindos.html?s=greece-trip-cost) on Rhodes is about {{p:62}} in winter against {{p:63}} in summer. Ferries run less often outside summer, so check the schedule before you plan an island week.
 
 ## Planning Greece from your country
 

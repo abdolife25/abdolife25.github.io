@@ -14,7 +14,7 @@ Situated at the crossroads of Eastern Europe, Bucharest, Romania, is an accessib
 
 ### **1. Economical Access to Bucharest**
 
-Bucharest is served by Henri Coandă International Airport (OTP), located approximately 16 kilometers from the city center. Low-cost carriers, such as Wizz Air and Ryanair, frequently [offer flights from European hubs](https://rb.gy/0fkk93), with advance bookings often priced at €20–€50 for round-trip fares.
+Bucharest is served by Henri Coandă International Airport (OTP), located approximately 16 kilometers from the city center. Low-cost carriers, such as Wizz Air and Ryanair, frequently [offer flights from European hubs](/go/ovago.html?s=bucharest-old), with advance bookings often priced at €20–€50 for round-trip fares.
 
 #### **Transportation Options:**
 

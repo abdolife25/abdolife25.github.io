@@ -54,7 +54,7 @@
       var u; try { u = new URL(a.getAttribute('href'), location.href); } catch (x) { return; }
       var k = /^mailto:/.test(a.href) ? 'email' : u.origin !== location.origin ? 'outbound' : /^\/go\//.test(u.pathname) ? 'affiliate' : /\.pdf$/i.test(u.pathname) ? 'download' : u.pathname === location.pathname && u.hash ? 'jump' : 'internal';
       var p = { link_kind: k, link_text: clip(a.textContent || a.getAttribute('aria-label'), 80), link_url: clip(u.origin === location.origin ? u.pathname + (k === 'affiliate' ? u.search : '') : u.host + u.pathname, 100), link_area: area(a) };
-      var m = u.pathname.match(/^\/go\/([a-z]+)\.html/); if (m) p.partner = m[1];
+      var m = u.pathname.match(/^\/go\/([a-z]+)\.html/); if (m) p.partner = m[1]; else if (/^\/go\/t\//.test(u.pathname)) p.partner = 'tiqets'; else if (/^\/go\/k\//.test(u.pathname)) p.partner = 'klook';
       return send('click_link', p);
     }
     var b = t.closest('button, [role="button"], summary');

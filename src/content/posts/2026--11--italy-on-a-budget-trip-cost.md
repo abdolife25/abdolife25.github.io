@@ -53,7 +53,7 @@ Venice is the most expensive stop for beds, which is why it gets one night here.
 
 #### Days 1–3: Rome
 
-Colosseum, Roman Forum and Palatine Hill on one shared ticket ({{p:34}}, about {{p:35}}, valid 24 hours), the Pantheon (it now charges entry, so check the current price), the Vatican Museums ({{p:36}}, about {{p:37}}, plus {{p:38}} for an audio guide) and a long evening walk through Trastevere. Since 1 February 2026 non-residents are reported to pay {{p:39}} to step up to the Trevi Fountain basin, so enjoy it from the square for free.
+[Colosseum](/go/t/colosseum.html?s=italy-trip-cost), Roman Forum and Palatine Hill on one shared ticket ({{p:34}}, about {{p:35}}, valid 24 hours), the [Pantheon](/go/t/pantheon-rome.html?s=italy-trip-cost) (it now charges entry, so check the current price), the [Vatican Museums](/go/t/vatican-museums.html?s=italy-trip-cost) ({{p:36}}, about {{p:37}}, plus {{p:38}} for an audio guide) and a long evening walk through Trastevere. Since 1 February 2026 non-residents are reported to pay {{p:39}} to step up to the Trevi Fountain basin, so enjoy it from the square for free.
 
 ![The Colosseum in Rome on a sunny morning](/images/rome-colosseum.jpg)
 *Colosseum, Rome, Italy · Photo: [c1superstar](https://www.pexels.com/photo/18001389/) on [Pexels](https://www.pexels.com)*
@@ -62,14 +62,14 @@ Colosseum, Roman Forum and Palatine Hill on one shared ticket ({{p:34}}, about {
 
 #### Days 4–5: Florence
 
-Rome to Florence is a short high-speed train ride (about 1.5 hours). Walk the Duomo area and Ponte Vecchio (free), see Michelangelo's David at the Accademia ({{p:40}}, about {{p:41}}) or the Uffizi ({{p:42}} online, about {{p:43}}), and climb to Piazzale Michelangelo for sunset (free).
+Rome to Florence is a short high-speed train ride (about 1.5 hours). Walk the Duomo area and Ponte Vecchio (free); climbing [Brunelleschi's dome](/go/t/florence-dome.html?s=italy-trip-cost) is the paid extra, see Michelangelo's David at the [Accademia](/go/t/accademia-florence.html?s=italy-trip-cost) ({{p:40}}, about {{p:41}}) or the [Uffizi](/go/t/uffizi.html?s=italy-trip-cost) ({{p:42}} online, about {{p:43}}), and climb to Piazzale Michelangelo for sunset (free).
 
 ![The red dome of Florence Cathedral against a deep blue sky](/images/florence-duomo.jpg)
 *Florence Cathedral, Florence, Italy · Photo: [earth-photart](https://www.pexels.com/photo/40670716/) on [Pexels](https://www.pexels.com)*
 
 #### Days 6–7: Venice
 
-Florence to Venice is another high-speed ride of about 2 hours. Wander the car-free lanes, take the public *vaporetto* instead of a gondola, and skip the Doge's Palace ({{p:44}}, about {{p:45}}) if you are on a tight budget. Day visitors may have to pay a {{p:46}} entry fee on peak days; it applied on 60 days from April to July in 2026, and the 2027 dates are not announced yet, so check the official Venice portal before you go. Overnight guests are exempt but may still need to register their booking.
+Florence to Venice is another high-speed ride of about 2 hours. Wander the car-free lanes, take the public *vaporetto* instead of a gondola, and skip the [Doge's Palace](/go/t/doges-palace.html?s=italy-trip-cost) ({{p:44}}, about {{p:45}}) if you are on a tight budget. Day visitors may have to pay a {{p:46}} entry fee on peak days; it applied on 60 days from April to July in 2026, and the 2027 dates are not announced yet, so check the official Venice portal before you go. Overnight guests are exempt but may still need to register their booking.
 
 ![The Grand Canal in Venice with Santa Maria della Salute](/images/venice-grand-canal-salute.jpg)
 *Grand Canal, Venice, Italy · Photo: [ogphotography](https://www.pexels.com/photo/31864998/) on [Pexels](https://www.pexels.com)*

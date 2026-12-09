@@ -33,7 +33,7 @@ Two fees apply here that don't elsewhere in Mexico. Quintana Roo's Visitax is ab
 
 ## What 7 days costs in Cancún and the Riviera Maya
 
-Seven days and six nights: three nights in downtown Cancún (with a day trip to Isla Mujeres) and three nights in Playa del Carmen or Tulum, travelling between them by bus or colectivo.
+Seven days and six nights: three nights in downtown Cancún (with a day trip to Isla Mujeres by [ferry](/go/t/isla-mujeres-ferry.html?s=cancun-riviera-maya-trip-cost)) and three nights in Playa del Carmen or Tulum, travelling between them by bus or colectivo.
 
 | Cost (6 nights, 7 days) | Tight budget | Mid-range |
 |---|---|---|
@@ -43,7 +43,7 @@ Seven days and six nights: three nights in downtown Cancún (with a day trip to 
 | Sights and fees | {{p:31}} | {{p:32}} |
 | **Total** | **about {{p:33}}** | **about {{p:34}}** |
 
-The low end assumes dorm beds, tacos and market lunches, public buses and travel in September, October, May or June. Guides that price a 4-star Hotel Zone room and Tulum's beach strip put mid-range at {{p:35}} a day (about {{p:36}} for a week), so if you want to stay on the beach, plan well above the mid-range column. Add 10–15% for extras. The sights row includes the Visitax, a ferry to Isla Mujeres and a couple of cenotes at the low end, and adds a Chichén Itzá day and Tulum at the high end, but not a theme park.
+The low end assumes dorm beds, tacos and market lunches, public buses and travel in September, October, May or June. Guides that price a 4-star Hotel Zone room and Tulum's beach strip put mid-range at {{p:35}} a day (about {{p:36}} for a week), so if you want to stay on the beach, plan well above the mid-range column. Add 10–15% for extras. The sights row includes the Visitax, a ferry to Isla Mujeres and a couple of cenotes at the low end, and adds a [Chichén Itzá](/go/t/chichen-itza.html?s=cancun-riviera-maya-trip-cost) day and Tulum at the high end, but not a theme park.
 
 <div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Chichén Itzá, cenote and Isla Mujeres tickets in advance.</span></div><a class="btn sun" href="/go/tiqets.html?s=cancun-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Cancún tickets</a></div>
 
@@ -82,7 +82,7 @@ Take the ADO back to the airport (about {{p:52}}) or the colectivo plus a short 
 - **Airport taxis and private transfers.** The ADO bus is about {{p:53}} to Playa del Carmen, against about {{p:54}} for a private transfer and more for a taxi.
 - **Hotel Zone restaurants and beach clubs.** Eat downtown for about half the price.
 - **Tulum's beach strip.** Beds there cost about twice as much as in Tulum town or Playa del Carmen.
-- **Theme parks.** Xcaret Plus is about {{p:55}} for a full day, so it is a splurge, not a budget day.
+- **Theme parks.** [Xcaret](/go/t/xcaret.html?s=cancun-riviera-maya-trip-cost) Plus is about {{p:55}} for a full day, so it is a splurge, not a budget day.
 - **Hotel-desk tours.** Compare the ticket price with the tour price before you book.
 
 ## Cheapest time to go

@@ -9,7 +9,7 @@ path: "/things-to-do-in-rhodes-dodecanese.html"
 heroImage: "/images/rhodes-lindos-st-pauls-bay.jpg"
 ---
 
-**The best things to do in Rhodes are cheap: the medieval Old Town, the Street of the Knights, the moat walk and the Monte Smith sunset are all free, and the two paid headliners, the Palace of the Grand Master and the Acropolis of Lindos, cost about {{p:1}} and {{p:2}}.** A day in Rhodes Town can cost as little as {{p:3}} and a Lindos day about {{p:4}}. This guide ranks what is worth paying for, with prices in US dollars. It focuses on Rhodes, the main island of the Dodecanese.
+**The best things to do in Rhodes are cheap: the medieval Old Town, the Street of the Knights, the moat walk and the Monte Smith sunset are all free, and the two paid headliners, the Palace of the Grand Master and the [Acropolis of Lindos](/go/t/acropolis-lindos.html?s=things-to-do-in-rhodes-dodecanese), cost about {{p:1}} and {{p:2}}.** A day in Rhodes Town can cost as little as {{p:3}} and a Lindos day about {{p:4}}. This guide ranks what is worth paying for, with prices in US dollars. It focuses on Rhodes, the main island of the Dodecanese.
 
 *Prices checked {{checked}} against the official Rhodes tourism timetable, current travel-cost guides and bus listings. All prices are in US dollars, converted at {{fx}}. Greece repriced many state sites in April 2025, so confirm ticket prices on the official hhticket.gr page before you go.*
 
