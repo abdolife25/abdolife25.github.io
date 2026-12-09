@@ -453,5 +453,41 @@
   ],
   "url": "https://www.tiqets.com/en/agra-attractions-c186/tickets-for-agra-private-taj-mahal-and-agra-fort-sunrise-tour-from-delhi-p1085502/?partner=voyagelo-192223",
   "after": " A [guided sunrise tour from Delhi]({u}) covers the Taj Mahal and Agra Fort in one day."
+ },
+ "luxor-temple": {
+  "name": "Luxor Temple",
+  "city": "Luxor",
+  "country": "eg",
+  "aliases": [
+   "Luxor Temple"
+  ],
+  "url": "https://www.tiqets.com/en/luxor-attractions-c65786/tickets-for-luxor-temple-skip-the-line-p1132779/?partner=voyagelo-192223"
+ },
+ "dubai-frame": {
+  "name": "Dubai Frame",
+  "city": "Dubai",
+  "country": "ae",
+  "aliases": [
+   "Dubai Frame"
+  ],
+  "url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-dubai-frame-entry-skydeck-access-p1072266/?partner=voyagelo-192223"
+ },
+ "palace-grand-master": {
+  "name": "Palace of the Grand Master",
+  "city": "Rhodes",
+  "country": "gr",
+  "aliases": [
+   "Palace of the Grand Master"
+  ],
+  "url": "https://www.tiqets.com/en/rhodes-attractions-c264570/tickets-for-palace-of-the-knights-of-rhodes-entry-ticket-digital-guide-p1037332/?partner=voyagelo-192223"
+ },
+ "mezquita": {
+  "name": "Mosque-Cathedral of Córdoba",
+  "city": "Córdoba",
+  "country": "es",
+  "aliases": [
+   "Mezquita"
+  ],
+  "url": "https://www.tiqets.com/en/cordoba-attractions-c27/tickets-for-mosque-cathedral-of-cordoba-entry-audio-guide-p1089764/?partner=voyagelo-192223"
  }
 }
