@@ -198,7 +198,7 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
           var mid = function (r) { return (r[0] + r[1]) / 2; };
           var sum = parts.reduce(function (a, x) { return a + mid(x[2]); }, 0) || 1;
           var max = Math.max.apply(null, parts.map(function (x) { return x[2][1]; }));
-          var a0 = -Math.PI / 2, R = 70, r0 = 44, arcs = '';
+          var a0 = -Math.PI / 2, R = 70, r0 = 54, arcs = '';
           parts.forEach(function (x) {
             var share = mid(x[2]) / sum, a1 = a0 + share * Math.PI * 2, big = share > 0.5 ? 1 : 0;
             var pt = function (rad, a) { return (90 + rad * Math.cos(a)).toFixed(2) + ' ' + (90 + rad * Math.sin(a)).toFixed(2); };
