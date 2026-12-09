@@ -28,6 +28,9 @@ function fxText(cur, r, rdate, src) {
     case 'EGP': return `about EGP ${per.toFixed(1)} = $1 (${ref})`;
     case 'MXN': return `about ${per.toFixed(1)} pesos to $1 (${ref})`;
     case 'IDR': return `about ${fmt(Math.round(per / 100) * 100)} rupiah to $1 (${ref})`;
+    case 'RON': return `about ${per.toFixed(2)} lei to $1 (${ref})`;
+    case 'NPR': return `about NPR ${fmt(per)} = $1 (${ref})`;
+    case 'KHR': return `about ${fmt(Math.round(per / 10) * 10)} riel to $1 (${ref})`;
     case 'AED': return `about 3.67 dirhams (AED) per dollar (the dirham is pegged to the dollar)`;
   }
 }

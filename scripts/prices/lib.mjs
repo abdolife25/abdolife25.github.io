@@ -11,6 +11,9 @@ export const LOCAL = {
   MXN: String.raw`(?:${N})(?:–(?:${N}))? pesos`,
   AED: String.raw`(?:${N})(?:–(?:${N}))? (?:AED|dirhams)`,
   IDR: String.raw`(?:${N})(?:–(?:${N}))? rupiah`,
+  RON: String.raw`(?:${N})(?:–(?:${N}))? lei`,
+  NPR: String.raw`NPR ?(?:${N})(?:–(?:${N}))?`,
+  KHR: String.raw`(?:${N})(?:–(?:${N}))? riel`,
 };
 export const USD = String.raw`(?:US)?\$(?:${N})(?:–\$?(?:${N}))?`;
 const SOFT = String.raw`(?:about |around |roughly |approx\. |approximately |under |over |from )?`;

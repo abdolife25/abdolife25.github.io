@@ -5,7 +5,7 @@ import { amountRegex, templateOf } from './lib.mjs';
 
 const POSTS = 'src/content/posts', DB = 'src/data/prices';
 const files = process.argv.slice(2);
-const CUR = [['€1', 'EUR'], ['pesos', 'MXN'], ['dirhams', 'AED'], ['EGP', 'EGP'], ['₹', 'INR'], ['¥', 'JPY'], ['rupiah', 'IDR']];
+const CUR = [['€1', 'EUR'], ['pesos', 'MXN'], ['dirhams', 'AED'], ['EGP', 'EGP'], ['₹', 'INR'], ['¥', 'JPY'], ['rupiah', 'IDR'], ['lei', 'RON'], ['NPR', 'NPR'], ['riel', 'KHR']];
 
 for (const f of files) {
   const file = path.join(POSTS, f); let src = fs.readFileSync(file, 'utf8');
