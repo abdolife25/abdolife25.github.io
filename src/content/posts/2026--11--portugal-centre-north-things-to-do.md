@@ -9,7 +9,7 @@ path: "/things-to-do-in-portugal-centre-north.html"
 heroImage: "/images/portugal-porto-ribeira-dusk.jpg"
 ---
 
-**The best things to do in northern and central Portugal cost very little: Porto's riverfront is free, Aveiro and Braga are under {{p:1}} each by train from Porto, and the one big paid day is the Douro Valley or the University of Coimbra.** The traps are the short queue-and-pay stops in Porto and tours that charge {{p:2}} for what a {{p:3}} train ride does on its own. This guide ranks what is worth paying for, with prices in US dollars.
+**The best things to do in northern and central Portugal cost very little: Porto's riverfront is free, Aveiro and Braga are under {{p:1}} each by train from Porto, and the one big paid day is the [Douro Valley](/go/t/douro-valley.html?s=things-to-do-in-portugal-centre-north) or the University of Coimbra.** The traps are the short queue-and-pay stops in Porto and tours that charge {{p:2}} for what a {{p:3}} train ride does on its own. This guide ranks what is worth paying for, with prices in US dollars.
 
 *Prices checked {{checked}} against CP train fares, the University of Coimbra's visitor page, Livraria Lello's ticket page and current day-trip guides. All prices are in US dollars, converted at {{fx}}.*
 
@@ -29,7 +29,7 @@ heroImage: "/images/portugal-porto-ribeira-dusk.jpg"
 ![The Dom Luís I iron bridge arching over the Douro River in Porto](/images/portugal-porto-dom-luis-bridge.jpg)
 *Dom Luís I Bridge, Porto, Portugal · Photo: [beachbumology](https://www.pexels.com/photo/20433856/) on [Pexels](https://www.pexels.com)*
 
-**1. Porto's Ribeira and the Dom Luís I bridge.** Walking the riverfront, crossing the upper deck of the bridge and wandering the old streets cost nothing, and they are the best of Porto. If you want to pay for something, Livraria Lello is {{p:9}}, but the full price is credited towards a book from the shop's own Lello Editions imprint, so it only makes sense if you were going to buy one. The Clérigos Tower is about {{p:10}} and a classic Sandeman port cellar tour is about {{p:11}}. A metro single is about {{p:12}} and a 24-hour transport pass about {{p:13}}.
+**1. Porto's Ribeira and the Dom Luís I bridge.** Walking the riverfront, crossing the upper deck of the bridge and wandering the old streets cost nothing, and they are the best of Porto. If you want to pay for something, [Livraria Lello](/go/t/livraria-lello.html?s=things-to-do-in-portugal-centre-north) is {{p:9}}, but the full price is credited towards a book from the shop's own Lello Editions imprint, so it only makes sense if you were going to buy one. The [Clérigos Tower](/go/t/clerigos-tower.html?s=things-to-do-in-portugal-centre-north) is about {{p:10}} and a classic Sandeman port cellar tour is about {{p:11}}. A metro single is about {{p:12}} and a 24-hour transport pass about {{p:13}}.
 
 **2. Aveiro.** The canal town is the cheapest and simplest day out from Porto: a CP urban train costs about {{p:14}} and takes about an hour, with trains roughly every 30 minutes. A shared moliceiro canal ride is about {{p:15}} for 45 minutes. Costa Nova's striped houses are about 8 km away by bus or taxi.
 

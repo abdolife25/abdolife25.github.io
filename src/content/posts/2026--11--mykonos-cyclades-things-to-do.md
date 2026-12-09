@@ -9,7 +9,7 @@ path: "/things-to-do-in-mykonos-cyclades.html"
 heroImage: "/images/mykonos-little-venice-sunset.jpg"
 ---
 
-**The best things to do in Mykonos cost very little: wandering Mykonos Town and Little Venice, the windmills at sunset and the beaches are free, and the one big paid day is Delos, which is about {{p:1}} for the site plus about {{p:2}} for the boat.** The money traps are beach sunbeds, a drink with a view and everything in July and August. This guide ranks what is worth paying for, with prices in US dollars.
+**The best things to do in Mykonos cost very little: wandering Mykonos Town and Little Venice, the windmills at sunset and the beaches are free, and the one big paid day is Delos ([boat trip with a guided tour](/go/t/delos.html?s=things-to-do-in-mykonos-cyclades)), which is about {{p:1}} for the site plus about {{p:2}} for the boat.** The money traps are beach sunbeds, a drink with a view and everything in July and August. This guide ranks what is worth paying for, with prices in US dollars.
 
 *Prices checked {{checked}} against the Greek Ministry of Culture ticket pages, ferry listings and current travel-cost guides. All prices are in US dollars, converted at {{fx}}. Mykonos is the focus; other Cyclades islands have their own prices.*
 

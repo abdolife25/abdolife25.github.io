@@ -63,7 +63,7 @@ The low end assumes dorm beds, a *menú del día* each day with a supermarket di
 
 #### Days 1–3: Palma
 
-Fly into Palma. The EMT airport bus is about {{p:51}}, and Palma's cash single fare is going from {{p:52}} to {{p:53}}, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is about {{p:54}} for general entry and about {{p:55}} with the terrace, Castell de Bellver about {{p:56}} and free on Sundays, and the Almudaina Palace about {{p:57}}. The city beaches and the old town are free.
+Fly into Palma. The EMT airport bus is about {{p:51}}, and Palma's cash single fare is going from {{p:52}} to {{p:53}}, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. [Palma Cathedral](/go/t/palma-cathedral.html?s=balearic-islands-trip-cost) is about {{p:54}} for general entry and about {{p:55}} with the terrace, Castell de Bellver about {{p:56}} and free on Sundays, and the [Almudaina Palace](/go/t/almudaina-palace.html?s=balearic-islands-trip-cost) about {{p:57}}. The city beaches and the old town are free.
 
 ![La Seu Cathedral and palm trees beside the water in Palma](/images/balearics-palma-cathedral.jpg)
 *La Seu Cathedral, Palma, Mallorca, Spain · Photo: [Lucas Klein](https://www.pexels.com/photo/37707039/) on [Pexels](https://www.pexels.com)*

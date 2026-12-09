@@ -1,0 +1,53 @@
+---
+// Shared "Taking you to …" redirect page: records the click in GA4, then leaves within 1 second.
+import { SITE } from '../lib/site';
+interface Props { name: string; url: string; cj?: boolean }
+const { name, url, cj = false } = Astro.props;
+const p = { name, url, cj };
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Taking you to {p.name}</title>
+    <noscript><meta http-equiv="refresh" content={`0;url=${p.url}`} /></noscript>
+    <style>body{font:16px/1.5 system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;color:#10233f;background:#f6f8fa}a{color:#0a6f6a;font-weight:600}main{padding:24px;text-align:center}</style>
+  </head>
+  <body>
+    <main>
+      <p>Taking you to {p.name}…</p>
+      <p><a id="go" href={p.url} rel="sponsored noopener">Continue to {p.name}</a></p>
+    </main>
+    <script is:inline define:vars={{ base: p.url, cj: p.cj, gtm: SITE.gtm }}>
+      // Page tag from the button (?s=post-slug), passed on to CJ partners as sid.
+      var s = (new URLSearchParams(location.search).get('s') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 60);
+      var u = base;
+      if (cj && s) u += (u.indexOf('?') > -1 ? '&' : '?') + 'sid=' + s;
+      document.getElementById('go').href = u;
+
+      // Record this visit in GA4 (same Google tag as the rest of the site), so every
+      // partner click shows up as a page view of /go/<partner>.html?s=<post>.
+      // Leave as soon as the GA4 hit has been sent, or after 1 second at most.
+      var gone = false;
+      function go() { if (gone) return; gone = true; location.replace(u); }
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
+      var t = document.createElement('script');
+      t.async = true;
+      t.src = 'https://www.googletagmanager.com/gtm.js?id=' + gtm;
+      t.onerror = go;
+      document.head.appendChild(t);
+      var started = Date.now();
+      (function wait() {
+        if (gone) return;
+        var sent = false;
+        try { sent = performance.getEntriesByType('resource').some(function (e) { return e.name.indexOf('/g/collect') > -1; }); } catch (e) {}
+        if (sent || Date.now() - started > 1000) return setTimeout(go, sent ? 150 : 0);
+        setTimeout(wait, 100);
+      })();
+    </script>
+  </body>
+</html>

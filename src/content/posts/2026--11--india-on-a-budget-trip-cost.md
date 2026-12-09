@@ -9,7 +9,7 @@ path: "/india-trip-cost.html"
 heroImage: "/images/india-taj-mahal-agra.jpg"
 ---
 
-**India costs roughly {{p:4}} a day on a tight budget and {{p:5}} a day at mid-range, flights and visa not included.** Food, local transport and trains are very cheap. The biggest costs are your flight, your bed and the foreigner prices at the big monuments, where the Taj Mahal alone is about {{p:6}}. The trick is to eat where locals eat, take the train instead of a private car, and pick which paid sights are worth it.
+**India costs roughly {{p:4}} a day on a tight budget and {{p:5}} a day at mid-range, flights and visa not included.** Food, local transport and trains are very cheap. The biggest costs are your flight, your bed and the foreigner prices at the big monuments, where the Taj Mahal alone is about {{p:6}}. A [guided sunrise tour from Delhi](/go/t/taj-mahal.html?s=india-trip-cost) covers the Taj Mahal and Agra Fort in one day. The trick is to eat where locals eat, take the train instead of a private car, and pick which paid sights are worth it.
 
 *Prices checked {{checked}} against current travel-cost guides, ticket price lists and rail fare pages. All prices are in US dollars, converted at {{fx}}. Monument tickets are set in rupees.*
 

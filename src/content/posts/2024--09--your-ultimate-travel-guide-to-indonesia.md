@@ -25,7 +25,7 @@ Indonesia is home to numerous attractions that appeal to nature lovers, history 
 
 located in Central Java, is one of Indonesia's most significant cultural landmarks and the world’s largest Buddhist temple. It features nine stacked platforms and a stunning array of 2,672 relief panels. As a UNESCO World Heritage Site, it attracts millions of tourists annually.
 
-- **How to reach:** The closest city is Yogyakarta, a 1.5-hour drive from Borobudur. Local buses, private taxis, or guided tours are the most convenient options to get here.
+- **How to reach:** The closest city is Yogyakarta, a 1.5-hour drive from [Borobudur](/go/k/borobudur.html?s=202409your-ultimate-travel-guide-to-indonesia). Local buses, private taxis, or guided tours are the most convenient options to get here.
 - **Closest Hotel:** **Plataran Heritage Borobudur Hotel**, located just 15 minutes from the temple, offers a serene retreat with a view of the surrounding countryside.
 
 [**Mount Bromo**](https://www.indonesia.travel/gb/en/destinations/java/bromo-tengger-semeru-national-park/mount-bromo.html)

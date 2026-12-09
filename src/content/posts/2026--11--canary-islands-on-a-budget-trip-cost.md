@@ -34,7 +34,7 @@ Beds are priced by area. Dorm beds are about {{p:20}} in Santa Cruz and La Lagun
 
 ## What 7 days costs in Tenerife
 
-Seven days and six nights based in Santa Cruz or La Laguna in the north, with day trips by bus, plus a Teide day and a southern beach day. Mid-range adds three days of car hire.
+Seven days and six nights based in Santa Cruz or La Laguna in the north, with day trips by bus, plus a Teide day ([cable car tour](/go/t/mount-teide.html?s=canary-islands-trip-cost)) and a southern beach day. Mid-range adds three days of car hire.
 
 | Cost (6 nights, 7 days) | Tight budget | Mid-range |
 |---|---|---|
@@ -63,7 +63,7 @@ Teide is the island's big day out. The cable car costs {{p:42}} return for a non
 
 #### Days 4–5: the north coast and south beaches
 
-Spend a day on the north coast, where the natural ocean pools are free and guachinches serve cheap local lunches, and a day in the south around Los Cristianos, which the airport bus reaches cheaply. If you want a big paid day, Siam Park is {{p:45}} for adults and {{p:46}} for children aged 3–11, and Loro Parque is {{p:47}} for adults and {{p:48}} for children up to eleven. Both are optional, and most budget travelers pick one or neither.
+Spend a day on the north coast, where the natural ocean pools are free and guachinches serve cheap local lunches, and a day in the south around Los Cristianos, which the airport bus reaches cheaply. If you want a big paid day, Siam Park is {{p:45}} for adults and {{p:46}} for children aged 3–11, and [Loro Parque](/go/t/loro-parque.html?s=canary-islands-trip-cost) is {{p:47}} for adults and {{p:48}} for children up to eleven. Both are optional, and most budget travelers pick one or neither.
 
 ![Seawater pools and the rocky shoreline at Puerto de la Cruz on Tenerife's north coast](/images/canary-puerto-de-la-cruz-sea-pools.jpg)
 *Puerto de la Cruz, Tenerife, Spain · Photo: [Atlantic Ambience](https://www.pexels.com/photo/19785903/) on [Pexels](https://www.pexels.com)*

@@ -9,7 +9,7 @@ path: "/things-to-do-in-yucatan-colonial-cities.html"
 heroImage: "/images/yucatan-chichen-itza-el-castillo.jpg"
 ---
 
-**The best things to do in the Yucatán cost far less than the tour brochures suggest: the ruins are about {{p:1}} each, most cenotes are {{p:2}}, and the colonial towns of Mérida and Valladolid are free to wander.** The big paid day is Chichén Itzá at {{p:3}} for foreign visitors on its new single ticket. The money traps are bundled tours that start at about {{p:4}} for the same site, and anything priced in dollars at the gate. This guide ranks what is worth paying for, with prices in US dollars.
+**The best things to do in the Yucatán cost far less than the tour brochures suggest: the ruins are about {{p:1}} each, most cenotes are {{p:2}}, and the colonial towns of Mérida and Valladolid are free to wander.** The big paid day is [Chichén Itzá](/go/t/chichen-itza.html?s=things-to-do-in-yucatan-colonial-cities) at {{p:3}} for foreign visitors on its new single ticket. The money traps are bundled tours that start at about {{p:4}} for the same site, and anything priced in dollars at the gate. This guide ranks what is worth paying for, with prices in US dollars.
 
 *Prices checked {{checked}} against Chichén Itzá's single-ticket announcement, a Yucatán press list of 2026 ruins fees, cenote price lists updated on 26 November and bus guides. All prices are in US dollars, converted at {{fx}}. Pesos are shown for the fees you pay at the gate.*
 
@@ -22,7 +22,7 @@ heroImage: "/images/yucatan-chichen-itza-el-castillo.jpg"
 | 1 | Valladolid and Mérida historic centres | Free | A day each |
 | 2 | Cenote Zací and Cenote Xkeken (Dzitnup) | {{p:5}} | Half a day |
 | 3 | Chichén Itzá | {{p:6}} | Half a day |
-| 4 | Ek Balam | {{p:7}} | 2–3 hours |
+| 4 | Ek Balam ([guided tour](/go/t/ek-balam.html?s=things-to-do-in-yucatan-colonial-cities)) | {{p:7}} | 2–3 hours |
 | 5 | Uxmal | {{p:8}} | 2–3 hours |
 | 6 | Cenote Suytun and Ik Kil | 250 and {{p:9}} ({{p:10}} and {{p:11}}) | 1–2 hours each |
 

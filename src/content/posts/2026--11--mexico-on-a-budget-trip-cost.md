@@ -34,7 +34,7 @@ Dorm prices vary. One guide lists Mexico City and Oaxaca dorms at about {{p:25}}
 
 ## What 7 days costs in Mexico
 
-Seven days and six nights on a Mexico City and Oaxaca route: three nights in Mexico City (with a day trip to Teotihuacan), a first-class bus, and three nights in Oaxaca (with Monte Albán).
+Seven days and six nights on a Mexico City and Oaxaca route: three nights in Mexico City (with a day trip to [Teotihuacan](/go/t/teotihuacan.html?s=mexico-trip-cost)), a first-class bus, and three nights in Oaxaca (with Monte Albán on a [guided tour](/go/t/monte-alban.html?s=mexico-trip-cost)).
 
 | Cost (6 nights, 7 days) | Tight budget | Mid-range |
 |---|---|---|
@@ -66,7 +66,7 @@ Take the first-class ADO bus (about 6 hours). One 2026 guide puts the fare as lo
 
 #### Days 4–6: Oaxaca
 
-Oaxaca's food is the draw: tlayudas, tamales, tacos and mezcal at prices well below the capital's restaurants. Monte Albán costs {{p:46}} to enter, plus a round-trip shuttle of about {{p:47}}. A full-day tour that adds Hierve el Agua and a mezcal stop is about {{p:48}}, plus about {{p:49}} for entry fees and food, so go on your own if you want to save. Book early if you visit around Day of the Dead, when beds are scarce and expensive.
+Oaxaca's food is the draw: tlayudas, tamales, tacos and mezcal at prices well below the capital's restaurants. Monte Albán costs {{p:46}} to enter, plus a round-trip shuttle of about {{p:47}}. A full-day tour that adds [Hierve el Agua](/go/t/hierve-el-agua.html?s=mexico-trip-cost) and a mezcal stop is about {{p:48}}, plus about {{p:49}} for entry fees and food, so go on your own if you want to save. Book early if you visit around Day of the Dead, when beds are scarce and expensive.
 
 ![Stepped stone platforms and a green plaza at the Monte Albán ruins near Oaxaca](/images/mexico-oaxaca-monte-alban.jpg)
 *Monte Albán, Oaxaca, Mexico · Photo: [Jorge Acre](https://www.pexels.com/photo/17061892/) on [Pexels](https://www.pexels.com)*
@@ -82,7 +82,7 @@ Fly home from Oaxaca (usually through Mexico City) or take the bus back. A colec
 
 ## Going to Cancún and the Riviera Maya instead
 
-Cancún, Tulum and Playa del Carmen cost more than Mexico City and Oaxaca, and they add fees. Quintana Roo's Visitax is about {{p:52}} for visitors to Cancún, Tulum and Playa del Carmen, and the Cancún hotel environmental tax is about {{p:53}} per room per night. Entry to the ruins costs more too: Tulum is {{p:54}} since the January 2026 increase, Uxmal {{p:55}} and Chichén Itzá {{p:56}} for foreign visitors, paid as one single ticket. Mexico's federal visitor fee is about {{p:57}} and is usually included in your airfare, so check your ticket. Plan on the mid-range column for the Riviera Maya, even with dorm beds.
+Cancún, Tulum and Playa del Carmen cost more than Mexico City and Oaxaca, and they add fees. Quintana Roo's Visitax is about {{p:52}} for visitors to Cancún, Tulum and Playa del Carmen, and the Cancún hotel environmental tax is about {{p:53}} per room per night. Entry to the ruins costs more too: Tulum is {{p:54}} since the January 2026 increase, Uxmal {{p:55}} and [Chichén Itzá](/go/t/chichen-itza.html?s=mexico-trip-cost) {{p:56}} for foreign visitors, paid as one single ticket. Mexico's federal visitor fee is about {{p:57}} and is usually included in your airfare, so check your ticket. Plan on the mid-range column for the Riviera Maya, even with dorm beds.
 
 ![Aerial view of the Cancún hotel zone and turquoise Caribbean water](/images/mexico-cancun-hotel-zone.jpg)
 *Hotel zone, Cancún, Mexico · Photo: [Liliana Dawson](https://www.pexels.com/photo/12333806/) on [Pexels](https://www.pexels.com)*
