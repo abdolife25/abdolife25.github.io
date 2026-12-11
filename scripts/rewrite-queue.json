@@ -121,7 +121,7 @@
    "path": "/best-things-to-do-in-uk.html",
    "plan": "Content Plan #38 (week 7, High, demand 49,093 - highest in the plan): 'Rebuild the old post; keep its URL working.'",
    "title": "Best Things to Do in the UK: A Budget List with Real Prices",
-   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency GBP (add support). Big Bus Tours only where a city bus tour exists (London, Edinburgh).",
+   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency GBP (add support). Big Bus Tours only where a city bus tour exists (London, Edinburgh). Also change the existing line '/2024/05/DestinationsUK1.html /2024/05/DestinationsUK2.html 301' in public/_redirects so it points straight to the new path (no redirect chain).",
    "status": "todo"
   },
   {
