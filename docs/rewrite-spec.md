@@ -2,6 +2,9 @@
 
 Read this whole file before writing. The queue is `scripts/rewrite-queue.json`.
 
+## Evidence rule (owner's standing instruction)
+Every choice on a page must rest on the SEO strategy, keyword statistics or real data you checked today: the page type and title come from the plan row, every price and fact from a named source, every "best" or ranking from data (demand, prices, ratings, distances), never from habit or memory. If no data backs a choice, say so in the queue item's "reason" field instead of guessing.
+
 ## The SEO plan decides the page
 Each queue item names the plan row it is built for ("plan"), the target title ("title") and the required depth ("must"). These come from the owner's keyword analysis in the Voyagelo task sheet (Content Plan, Keywords and Coverage tabs). Do not change the page type, title target or URL. Use the target keyword in the title, the first sentence and one H2. Things-to-do list pages must cover: ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ.
 
@@ -20,6 +23,7 @@ Each queue item names the plan row it is built for ("plan"), the target title ("
 - `description` must be 155 characters or fewer (the build enforces it).
 ## Photos (3–6 per guide, all credited)
 - The workspace shell cannot reach image hosts, so photos are downloaded by GitHub Actions (`.github/workflows/fetch-photos.yml`). If that file does not exist on the branch, skip new photos: keep the old images and set `"photos": "needed"` on the item.
+- Free photos only (the site's strategy): Pexels photos under the Pexels licence. Never Getty, iStock, Shutterstock, Alamy, Unsplash+ or any paid or watermarked image.
 - Find photos with WebSearch (`site:pexels.com <place>`) and open each photo page with WebFetch to get the photo ID (the number in `pexels.com/photo/<id>/`) and the photographer's name. Only use photos that clearly show the named place.
 - Add each to `scripts/photo-requests.json`: `{ "pexels": <id>, "file": "<country>-<place>.jpg" }` (lowercase, hyphens, .jpg). Commit and push: the Action downloads them into `public/images/` on this branch within a few minutes and commits them.
 - In the post, use the model posts' markup: `![alt text](/images/<file>)` then `*Place, Country · Photo: [Name](https://www.pexels.com/photo/<id>/) on [Pexels](https://www.pexels.com)*`. Set `heroImage` to the best one.

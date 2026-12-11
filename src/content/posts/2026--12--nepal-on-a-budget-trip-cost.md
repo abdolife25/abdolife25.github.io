@@ -6,7 +6,7 @@ pubDate: "2024-10-18T19:20:00Z"
 updatedDate: "2026-12-09T12:00:00Z"
 labels: ["Budget Travel", "Nepal", "Asia"]
 path: "/nepal-trip-cost.html"
-heroImage: "/images/376ec5d88ede.webp"
+heroImage: "/images/nepal-pokhara-phewa-lake.jpg"
 ---
 
 **Nepal costs roughly {{p:4}} a day on a tight budget and {{p:5}} a day at mid-range, flights and visa not included.** Beds, food and buses are very cheap. The costs that add up are the heritage-site fees in the Kathmandu Valley, the visa and any adventure you book, such as a paragliding flight in Pokhara at about {{p:6}}. The trick is to sleep in Thamel or Lakeside guesthouses, eat dal bhat and momos, and take the tourist bus between the two cities.
@@ -65,9 +65,21 @@ Bhaktapur is the one to check before you go. Most lists show {{p:41}} for foreig
 
 Land at Tribhuvan airport and take a taxi to Thamel, the main backpacker district. On day 1, walk to Kathmandu Durbar Square (about {{p:43}}) and climb to Swayambhunath (about {{p:44}}) for the sunset view over the city. On day 2, see Pashupatinath (about {{p:45}}), the Hindu temple on the river where cremations take place in the open, then walk to Boudhanath (about {{p:46}}), one of the largest stupas in the world. Day 3 is for Patan (about {{p:47}}) in the morning and Bhaktapur (about {{p:48}}) in the afternoon. Both are old Newar royal towns, and Bhaktapur is the best preserved.
 
+![The gold spire and painted Buddha eyes of Swayambhunath stupa under prayer flags](/images/nepal-swayambhunath-kathmandu.jpg)
+*Swayambhunath, Kathmandu, Nepal · Photo: [Sagar Gnawali](https://www.pexels.com/photo/6534814/) on [Pexels](https://www.pexels.com)*
+
+![The white dome of Boudhanath stupa with lines of prayer flags against a blue sky](/images/nepal-boudhanath-stupa-kathmandu.jpg)
+*Boudhanath Stupa, Kathmandu, Nepal · Photo: [Nishchal Rimal](https://www.pexels.com/photo/2320243/) on [Pexels](https://www.pexels.com)*
+
+![Pigeons taking off in front of the five-tiered Nyatapola Temple in Bhaktapur](/images/nepal-nyatapola-temple-bhaktapur.jpg)
+*Nyatapola Temple, Bhaktapur, Nepal · Photo: [Dinesh lens](https://www.pexels.com/photo/35214338/) on [Pexels](https://www.pexels.com)*
+
 #### Days 4–6: Pokhara
 
 The tourist bus from Kathmandu to Pokhara takes about 7 hours and costs about {{p:49}}. Greenline, the more comfortable bus with a lunch stop, is about {{p:50}}. A flight takes about 25 minutes but costs far more. In Pokhara, stay in Lakeside. Rent a rowing boat on Phewa Lake (about {{p:51}} an hour) and stop at the Tal Barahi temple on its island, hike up to the World Peace Pagoda, which is free, and get up early for sunrise over the Annapurnas from Sarangkot. A tandem paragliding flight from Sarangkot runs about {{p:52}}, or about {{p:53}}, for 20–30 minutes, with hotel pickup on most packages.
+
+![Aerial view of Pokhara and Phewa Lake with the snowy Annapurna range behind](/images/nepal-pokhara-phewa-lake.jpg)
+*Phewa Lake, Pokhara, Nepal · Photo: [Amir Shrestha](https://www.pexels.com/photo/13009038/) on [Pexels](https://www.pexels.com)*
 
 #### Day 7: back to Kathmandu
 
