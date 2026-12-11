@@ -1,6 +1,22 @@
 [
- { "pexels": 13009038, "file": "nepal-pokhara-phewa-lake.jpg" },
- { "pexels": 6534814, "file": "nepal-swayambhunath-kathmandu.jpg" },
- { "pexels": 2320243, "file": "nepal-boudhanath-stupa-kathmandu.jpg" },
- { "pexels": 35214338, "file": "nepal-nyatapola-temple-bhaktapur.jpg" }
+ {
+  "pexels": 13009038,
+  "file": "nepal-pokhara-phewa-lake.jpg",
+  "status": "done"
+ },
+ {
+  "pexels": 6534814,
+  "file": "nepal-swayambhunath-kathmandu.jpg",
+  "status": "done"
+ },
+ {
+  "pexels": 2320243,
+  "file": "nepal-boudhanath-stupa-kathmandu.jpg",
+  "status": "done"
+ },
+ {
+  "pexels": 35214338,
+  "file": "nepal-nyatapola-temple-bhaktapur.jpg",
+  "status": "done"
+ }
 ]
