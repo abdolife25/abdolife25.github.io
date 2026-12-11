@@ -184,7 +184,7 @@ Romania is Europe’s hidden gem with fairy-tale castles, picturesque towns, and
 - **Pro Tip**: While tipping isn’t mandatory, it’s appreciated. A 5-10% tip in restaurants is standard.
 - **Weekly Budget**: $420–$700
 
-**10. [Nepal](/2024/10/ultimate-travel-guide-to-nepal.html)**
+**10. [Nepal](/nepal-trip-cost.html)**
 
 ![Top 10 Cheapest Destinations: Affordable, Unforgettable, and Worth It!](/images/2d49646bc577.webp)
 
