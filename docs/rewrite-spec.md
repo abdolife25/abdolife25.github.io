@@ -1,0 +1,36 @@
+# Old-post 2027 rewrite: rules for each scheduled run
+
+Read this whole file before writing. The queue is `scripts/rewrite-queue.json`.
+
+## Model posts (copy the structure, voice and markup exactly)
+- Cost guide: `src/content/posts/2026--12--nepal-on-a-budget-trip-cost.md` and `2026--11--india-on-a-budget-trip-cost.md`
+- Things-to-do guide: `src/content/posts/2026--11--yogyakarta-java-things-to-do.md`
+
+## Writing rules
+- Plain, short sentences. Explain any local word in brackets. No hype words ("ultimate", "breathtaking", "paradise").
+- Site voice: an explorer's guide for budget travelers. Two tiers only: **tight budget** and **mid-range**. No 10–14 day totals.
+- Every guide has a "## Places most visitors miss" section (3–5 real, specific places with how to get there).
+- Sections a cost guide needs: bold summary line; the "*Prices checked …*" line; inline CTA; "## What X costs per day (2027)" table; "## What 7 days costs in X" table; sight ticket table (local currency + USD); "### The route, day by day" with "#### Days 1–2: City"; "## Places most visitors miss"; "## Cheapest time to go"; "## Planning X from your country"; "## Frequently asked questions" (5 bold-question lines, auto turned into FAQ schema); "## Book it".
+- Where a flight-delay situation is natural (e.g. long-haul, connections), you may add one tip line pointing to Compensair: `[Compensair](/go/compensair.html?s=<post>)` only if that /go/ page exists in `src/pages/go` or `public/_redirects`; otherwise skip.
+- Use 2027 in title and seoTitle. `pubDate` keeps the old post's date; `updatedDate` is the run's date.
+- `description` must be 155 characters or fewer (the build enforces it).
+- Keep the old post's `heroImage` and reuse its images where they fit; image hosts (Pexels, Wikimedia) are blocked in this workspace, so do not try to download new photos. Note in the queue item `"photos": "needed"`.
+
+## Prices (the most important part)
+- Every price must come from a source you found today with WebSearch/WebFetch. Never estimate a fee from memory. Where sources disagree, say so on the page and give both.
+- All prices shown in US dollars; ticket tables also show the local price.
+- Line 2 of the body must be exactly in this shape: `*Prices checked D Month 2026 against <sources>. All prices are in US dollars, converted at about <local-format rate> (<short note>).*` — the extractor needs the currency key in that clause (`€1`, `lei`, `NPR`, `₹`, `¥`, `dirhams`, `rupiah`, `riel`, `pesos`, `EGP`). Get the rate by WebSearch (the FX API hosts are blocked here).
+- If the currency is not yet supported, add it the way RON/NPR/KHR were added (commit `Price scripts: support RON, NPR, KHR`): a `LOCAL` regex in `scripts/prices/lib.mjs`, a `CUR` entry in `scripts/prices/extract.mjs`, the code in `scripts/prices/fetch-rates.mjs` (ECB list if the ECB publishes it, else the er-api list), and an `fxText` case in `scripts/prices/apply.mjs`.
+- After writing: `node scripts/prices/extract.mjs <file-name-only.md>`. It moves every price into `src/data/prices/<post-name>.json` and leaves `{{p:N}}` tokens in the post. Check the output says prices > 0 and the totals line looks right.
+
+## Affiliate links
+- Attraction links: run `node scripts/tiqets-links.mjs` after writing if the post's sights are in `src/data/tiqets.json` (Tiqets) or `src/data/klook.json` (Klook, used for Japan and Indonesia). Only add new entries to those JSON files with a real product/venue URL you checked.
+- CTAs: `/go/hostelworld.html?s=<slug>-inline`, `/go/ovago.html?s=<slug>-inline`, `/go/tiqets.html?s=<slug>-inline`, same markup as the model posts.
+- Never use rb.gy or any URL shortener.
+
+## URL changes
+- Delete the old file(s) with `git rm`, add `/<old path>.html <new path> 301` to `public/_redirects` for each old path (copy the old `path:` frontmatter value exactly), and fix any internal links in `src/` that pointed to the old path.
+
+## Build and ship (draft only)
+- `rm -rf node_modules/.astro .astro && npm run build` must end with "Complete!". Fix errors before committing.
+- Commit on branch `draft/old-posts-2027` only and push that branch. NEVER merge to main or push main: the owner publishes by typing "push".
