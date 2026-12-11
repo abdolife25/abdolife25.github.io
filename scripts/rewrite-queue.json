@@ -1,26 +1,232 @@
 {
-  "note": "Old-post 2027 rewrites. One item per scheduled run. status: todo | claimed | done | failed. A claim older than 3 hours that is not done counts as todo.",
-  "items": [
-    {"id": 1, "day": "2026-12-12", "old": ["2024--10--budget-travel-guide-to-romania-explore.md"], "new": "2026--12--romania-on-a-budget-trip-cost.md", "path": "/romania-trip-cost.html", "angle": "Romania trip cost, 7 days: Bucharest, Brasov/Bran, Sighisoara, Sibiu. Currency RON (lei).", "status": "todo"},
-    {"id": 2, "day": "2026-12-12", "old": ["2024--12--the-ultimate-budget-travel-guide-to-bucharest.md"], "new": "2026--12--bucharest-things-to-do.md", "path": "/bucharest-things-to-do.html", "angle": "Bucharest things to do on a budget: sights with lei prices, free sights, food, transport, day trips, places most visitors miss. Link to /romania-trip-cost.html. Currency RON.", "status": "todo"},
-    {"id": 3, "day": "2026-12-12", "old": ["2024--12--explore-constanta-romania-beach-lovers.md"], "new": "2026--12--constanta-black-sea-things-to-do.md", "path": "/constanta-black-sea-things-to-do.html", "angle": "Constanta and Romania's Black Sea coast (Mamaia, Vama Veche, Danube Delta add-on) on a budget. Currency RON.", "status": "todo"},
-    {"id": 4, "day": "2026-12-12", "old": ["2024--09--your-ultimate-travel-guide-to-cambodia.md"], "new": "2026--12--cambodia-on-a-budget-trip-cost.md", "path": "/cambodia-trip-cost.html", "angle": "Cambodia trip cost, 7 days: Phnom Penh, Siem Reap/Angkor (Angkor pass in USD), Kampot or Koh Rong. Cambodia prices are mostly in USD; set currency USD unless riel prices dominate.", "status": "todo"},
-    {"id": 5, "day": "2026-12-12", "old": ["2024--05--Dubai3.md"], "new": "2026--12--dubai-where-to-stay.md", "path": "/dubai-where-to-stay.html", "angle": "Dubai where to stay: neighbourhoods by budget (Deira, Bur Dubai, Marina, JBR, Downtown), real nightly price ranges, when one splurge night is worth it. Must NOT repeat the cost guide /dubai-trip-cost.html; link to it. Currency AED.", "status": "todo"},
-    {"id": 6, "day": "2026-12-12", "old": ["2024--05--Croatia2.md"], "new": "2026--12--croatia-camping-on-a-budget.md", "path": "/croatia-camping.html", "angle": "Camping in Croatia on a budget: campsite pitch and mobile-home prices, best campsites by region, rules on wild camping, ferries. Link to /croatia-trip-cost.html. Currency EUR.", "status": "todo"},
-    {"id": 7, "day": "2026-12-12", "old": ["2024--09--your-ultimate-travel-guide-to-thailand.md"], "new": "2026--12--thailand-on-a-budget-trip-cost.md", "path": "/thailand-trip-cost.html", "angle": "Thailand trip cost, 7 days: Bangkok, Chiang Mai or Ayutthaya, one island. Currency THB (add THB support to scripts/prices like RON/NPR/KHR if missing).", "status": "todo"},
-    {"id": 8, "day": "2026-12-13", "old": ["2024--09--your-ultimate-travel-guide-to-vietnam.md", "2024--10--plan-your-vietnam-trip.md"], "new": "2026--12--vietnam-on-a-budget-trip-cost.md", "path": "/vietnam-trip-cost.html", "angle": "Merge both old Vietnam posts into one Vietnam trip cost guide, 7 days (Hanoi, Ha Long or Ninh Binh, Hoi An). Both old URLs redirect here. Currency VND (add support if missing).", "status": "todo"},
-    {"id": 9, "day": "2026-12-13", "old": ["2024--09--your-ultimate-travel-guide-to-indonesia.md"], "new": "2026--12--bali-on-a-budget-trip-cost.md", "path": "/bali-trip-cost.html", "angle": "Bali (Indonesia) trip cost, 7 days. Klook links for Indonesia. Link to /yogyakarta-java-things-to-do page. Currency IDR (add support if missing).", "status": "todo"},
-    {"id": 10, "day": "2026-12-13", "old": ["2024--05--Croatia3.md"], "new": "2026--12--croatia-best-beaches.md", "path": "/croatia-beaches.html", "angle": "Croatia's best beaches on a budget: how to reach each by bus or ferry with prices, quiet alternatives. Link to /croatia-trip-cost.html. Currency EUR.", "status": "todo"},
-    {"id": 11, "day": "2026-12-13", "old": ["2024--05--Croatia4.md"], "new": "2026--12--croatia-villas-apartments.md", "path": "/croatia-villas-apartments.html", "angle": "Croatia villas and apartments: when a shared villa or apartment beats hotels on cost per person, price ranges by region and season, places most visitors miss. Link to /croatia-trip-cost.html. Currency EUR.", "status": "todo"},
-    {"id": 12, "day": "2026-12-13", "old": ["2024--05--DestinationsNorway1.md"], "new": "2026--12--norway-on-a-budget-trip-cost.md", "path": "/norway-trip-cost.html", "angle": "Norway trip cost, 7 days: Oslo, Norway in a Nutshell / Bergen, fjords. Currency NOK (add support if missing).", "status": "todo"},
-    {"id": 13, "day": "2026-12-13", "old": ["2024--05--DestinationsUK2.md"], "new": "2026--12--uk-on-a-budget-trip-cost.md", "path": "/uk-trip-cost.html", "angle": "UK trip cost, 7 days: London, Edinburgh, one of York/Bath. Currency GBP.", "status": "todo"},
-    {"id": 14, "day": "2026-12-13", "old": ["2024--05--Canada1TravelGuide.md"], "new": "2026--12--canada-on-a-budget-trip-cost.md", "path": "/canada-trip-cost.html", "angle": "Canada trip cost, 7 days: Toronto/Niagara and Montreal/Quebec City, or Vancouver/Banff - pick the cheaper and say why. Currency CAD.", "status": "todo"},
-    {"id": 15, "day": "2026-12-14", "old": ["2024--06--Caribbean1UltimateGetawayGuide.md"], "new": "2026--12--cheapest-caribbean-islands.md", "path": "/cheapest-caribbean-islands.html", "angle": "Cheapest Caribbean islands for 2027 with real daily costs per island and resort-vs-guesthouse trade-off. Link to /cancun-riviera-maya-trip-cost.html. Currency USD.", "status": "todo"},
-    {"id": 16, "day": "2026-12-14", "old": ["2024--06--top-10-all-inclusive-resorts-in-italy.md"], "new": "2026--12--italy-all-inclusive-resorts.md", "path": "/italy-all-inclusive-resorts.html", "angle": "Italy all-inclusive resorts 2027: real resorts that still exist, checked nightly price ranges, who each suits, and when all-inclusive is cheaper than paying as you go. Link to /italy-trip-cost.html. Currency EUR.", "status": "todo"},
-    {"id": 17, "day": "2026-12-14", "old": ["2024--06--top-10-all-inclusive-resorts-in-spain.md"], "new": "2026--12--spain-all-inclusive-resorts.md", "path": "/spain-all-inclusive-resorts.html", "angle": "Spain all-inclusive resorts 2027, same approach as Italy. Link to /spain-trip-cost.html, /balearic-islands-trip-cost.html, /canary-islands-trip-cost.html. Currency EUR.", "status": "todo"},
-    {"id": 18, "day": "2026-12-14", "old": ["2024--06--top-beach-destinations-in-italy-your.md"], "new": "2026--12--italy-best-beaches.md", "path": "/italy-beaches.html", "angle": "Italy's best beaches on a budget: lido sunbed prices vs free beaches, how to reach by train/bus with fares, quieter alternatives. Currency EUR.", "status": "todo"},
-    {"id": 19, "day": "2026-12-14", "old": ["2024--08--top-10-cheapest-destinations.md"], "new": "2026--12--cheapest-destinations-2027.md", "path": "/cheapest-destinations.html", "angle": "Cheapest destinations 2027: rank by tight-budget daily cost taken from our own guides (read their src/data/prices JSON), link every one. Currency USD.", "status": "todo"},
-    {"id": 20, "day": "2026-12-14", "old": [], "new": "", "path": "", "angle": "SPARE SLOT: redo any item marked failed or left claimed; if none, skip to item 21.", "status": "todo"},
-    {"id": 21, "day": "2026-12-14", "old": [], "new": "", "path": "", "angle": "FINAL QA: clean build, check every redirect line resolves, grep src for links to deleted old URLs and fix them, confirm every new post has a src/data/prices JSON and that node scripts/prices/apply.mjs runs clean, then write the summary in docs/rewrite-report.md.", "status": "todo"}
-  ]
+ "note": "Old-post 2027 rewrites, mapped to the SEO plan in the Voyagelo task sheet (Content Plan, Keywords and Coverage tabs). One item per scheduled run. status: todo | claimed | done | failed. A claim older than 3 hours that is not done counts as todo. 'plan' says which plan row the post is built for; use 'title' as the H1/title (add the year where it reads naturally) and 'must' as the required depth. Two tiers only (tight budget, mid-range) even where the plan text says 3.",
+ "items": [
+  {
+   "id": 1,
+   "old": [
+    "2024--10--budget-travel-guide-to-romania-explore.md",
+    "2024--12--the-ultimate-budget-travel-guide-to-bucharest.md",
+    "2024--12--explore-constanta-romania-beach-lovers.md"
+   ],
+   "new": "2026--12--romania-on-a-budget-trip-cost.md",
+   "path": "/romania-trip-cost.html",
+   "plan": "Coverage tab, Romania: 'Next (build order 4)' - 'Build trip-cost page and merge old posts'. All 3 old Romania posts merge into this one page and 301 to it.",
+   "title": "Romania on a Budget 2027: What 7 Days Really Costs in USD",
+   "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. Use the best of the Bucharest and Constanta posts as sections (Bucharest days, a Black Sea add-on). Currency RON (lei).",
+   "status": "todo"
+  },
+  {
+   "id": 2,
+   "old": [
+    "2024--09--your-ultimate-travel-guide-to-cambodia.md"
+   ],
+   "new": "2026--12--cambodia-on-a-budget-trip-cost.md",
+   "path": "/cambodia-trip-cost.html",
+   "plan": "Coverage tab, Cambodia: trip-cost page 'Not started'. Not in the 110-post Content Plan and no keyword rows: built as the country hub so the old URL has a home.",
+   "title": "Cambodia on a Budget 2027: What 7 Days Really Costs in USD",
+   "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. Phnom Penh, Siem Reap and Angkor. Most tourist prices are quoted in USD; use USD as currency unless riel prices dominate.",
+   "status": "todo"
+  },
+  {
+   "id": 3,
+   "old": [
+    "2024--05--Dubai3.md"
+   ],
+   "new": "2026--12--dubai-splurge-hotels.md",
+   "path": "/dubai-splurge-hotels.html",
+   "plan": "Coverage tab, Dubai: 'Splurge post'. Keywords tab: 'cheap hotels in Dubai' is 'Strengthen in country page', so this page is for the splurge reader only.",
+   "title": "Dubai Splurge Hotels 2027: Where to Stay If You Have a Bonus",
+   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Currency AED.",
+   "status": "todo"
+  },
+  {
+   "id": 4,
+   "old": [
+    "2024--05--Croatia2.md",
+    "2024--05--Croatia3.md"
+   ],
+   "new": "(edit existing) 2026--11--croatia-on-a-budget-trip-cost.md",
+   "path": "/croatia-trip-cost.html",
+   "plan": "Keywords tab: 'Croatia camping' (5,000/mo) and 'best beaches in Croatia' (5,000/mo) are both 'Strengthen in country page'. So the camping and beaches posts merge into the live Croatia trip-cost page as two new H2 sections, and both old URLs 301 there.",
+   "title": "(keep the existing title)",
+   "must": "Add '## Camping in Croatia on a budget' (campsite pitch and mobile-home prices checked, best regions, wild-camping rule) and '## Best beaches in Croatia' (5-7 beaches, how to reach by bus or ferry with fares). Run extract.mjs on the edited post only if it reports new prices; check its existing price JSON still matches. Currency EUR.",
+   "status": "todo"
+  },
+  {
+   "id": 5,
+   "old": [
+    "2024--05--Croatia4.md"
+   ],
+   "new": "2026--12--croatia-splurge-villas.md",
+   "path": "/croatia-splurge-villas.html",
+   "plan": "Coverage tab, Croatia: 'Splurge post'.",
+   "title": "Croatia Splurge Villas 2027: Private Villas Worth the Money",
+   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Currency EUR.",
+   "status": "todo"
+  },
+  {
+   "id": 6,
+   "old": [
+    "2024--09--your-ultimate-travel-guide-to-thailand.md"
+   ],
+   "new": "2026--12--best-things-to-do-in-thailand.md",
+   "path": "/best-things-to-do-in-thailand.html",
+   "plan": "Content Plan #23 (week 5, High, demand 24,071): 'Rebuild the old post; keep its URL working.'",
+   "title": "Best Things to Do in Thailand: A Budget List with Real Prices",
+   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency THB (add support).",
+   "status": "todo"
+  },
+  {
+   "id": 7,
+   "old": [
+    "2024--09--your-ultimate-travel-guide-to-vietnam.md"
+   ],
+   "new": "2026--12--best-things-to-do-in-vietnam.md",
+   "path": "/best-things-to-do-in-vietnam.html",
+   "plan": "Content Plan #91 (week 12, demand 16,126): 'Rebuild the old post; keep its URL working.'",
+   "title": "Best Things to Do in Vietnam: A Budget List with Real Prices",
+   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency VND (add support). Link to /vietnam-trip-cost.html.",
+   "status": "todo"
+  },
+  {
+   "id": 8,
+   "old": [
+    "2024--10--plan-your-vietnam-trip.md"
+   ],
+   "new": "2026--12--vietnam-on-a-budget-trip-cost.md",
+   "path": "/vietnam-trip-cost.html",
+   "plan": "Coverage tab, Vietnam: 'Next (build order 5)' - 'Build trip-cost page and merge old posts'. The old 7-day itinerary post becomes the trip-cost page (Keywords: '7 day itinerary' lives on trip-cost pages).",
+   "title": "Vietnam on a Budget 2027: What 7 Days Really Costs in USD",
+   "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. Currency VND. Link to /best-things-to-do-in-vietnam.html.",
+   "status": "todo"
+  },
+  {
+   "id": 9,
+   "old": [
+    "2024--09--your-ultimate-travel-guide-to-indonesia.md"
+   ],
+   "new": "2026--12--best-things-to-do-in-indonesia.md",
+   "path": "/best-things-to-do-in-indonesia.html",
+   "plan": "Content Plan #70 (week 10, demand 18,870): 'Rebuild the old post; keep its URL working.'",
+   "title": "Best Things to Do in Indonesia: A Budget List with Real Prices",
+   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Klook for tickets (Indonesia). Link to the Yogyakarta guide. Currency IDR.",
+   "status": "todo"
+  },
+  {
+   "id": 10,
+   "old": [
+    "2024--05--DestinationsUK2.md"
+   ],
+   "new": "2026--12--best-things-to-do-in-uk.md",
+   "path": "/best-things-to-do-in-uk.html",
+   "plan": "Content Plan #38 (week 7, High, demand 49,093 - highest in the plan): 'Rebuild the old post; keep its URL working.'",
+   "title": "Best Things to Do in the UK: A Budget List with Real Prices",
+   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency GBP (add support). Big Bus Tours only where a city bus tour exists (London, Edinburgh).",
+   "status": "todo"
+  },
+  {
+   "id": 11,
+   "old": [
+    "2024--05--Canada1TravelGuide.md"
+   ],
+   "new": "2026--12--best-things-to-do-in-canada.md",
+   "path": "/best-things-to-do-in-canada.html",
+   "plan": "Content Plan #42 (week 7, Medium, demand 19,194).",
+   "title": "Best Things to Do in Canada: A Budget List with Real Prices",
+   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency CAD (add support).",
+   "status": "todo"
+  },
+  {
+   "id": 12,
+   "old": [
+    "2024--05--DestinationsNorway1.md"
+   ],
+   "new": "2026--12--things-to-do-in-oslo.md",
+   "path": "/things-to-do-in-oslo.html",
+   "plan": "Content Plan #109 (week 14, demand 9,220) is the only Norway row; the Keywords tab has no Norway rows. The old Norway post is rebuilt as this Oslo page; add a short 'Beyond Oslo: fjords on a budget' section so Norway-wide visitors still get an answer.",
+   "title": "Things to Do in Oslo: What Is Worth Your Money and What Is Not",
+   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency NOK (add support).",
+   "status": "todo"
+  },
+  {
+   "id": 13,
+   "old": [
+    "2024--06--Caribbean1UltimateGetawayGuide.md"
+   ],
+   "new": "2026--12--caribbean-splurge-resorts.md",
+   "path": "/caribbean-splurge-resorts.html",
+   "plan": "Coverage tab, Caribbean: 'Splurge post'. (Content Plan #95 'Caribbean on a Budget' is a separate, later new post.)",
+   "title": "Caribbean Splurge Resorts 2027: Worth It If You Have a Bonus",
+   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Bahia Principe (our CJ partner) only where it fits. Currency USD.",
+   "status": "todo"
+  },
+  {
+   "id": 14,
+   "old": [
+    "2024--06--top-10-all-inclusive-resorts-in-italy.md"
+   ],
+   "new": "2026--12--italy-all-inclusive-resorts.md",
+   "path": "/italy-all-inclusive-resorts.html",
+   "plan": "Coverage tab, Italy: 'Splurge post'.",
+   "title": "Italy All-Inclusive Resorts 2027: Splurge Picks Worth the Money",
+   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Link to /italy-trip-cost.html. Currency EUR.",
+   "status": "todo"
+  },
+  {
+   "id": 15,
+   "old": [
+    "2024--06--top-10-all-inclusive-resorts-in-spain.md"
+   ],
+   "new": "2026--12--spain-all-inclusive-resorts.md",
+   "path": "/spain-all-inclusive-resorts.html",
+   "plan": "Coverage tab, Spain: 'Splurge post'.",
+   "title": "Spain All-Inclusive Resorts 2027: Splurge Picks Worth the Money",
+   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Keep the existing Tiqets links that fit. Link to /spain-trip-cost.html. Currency EUR.",
+   "status": "todo"
+  },
+  {
+   "id": 16,
+   "old": [
+    "2024--06--top-beach-destinations-in-italy-your.md"
+   ],
+   "new": "2026--12--best-beaches-in-italy.md",
+   "path": "/best-beaches-in-italy.html",
+   "plan": "Content Plan #105 (week 13, demand 5,919): 'Rebuild the old post; keep its URL working.' Keywords: 'best beaches in Italy' 50,000/mo.",
+   "title": "Best Beaches in Italy: Easy to Reach, Honest Costs",
+   "must": "Beaches ranked, how to get there by public transport, costs (lido sunbeds vs free beach), best months, crowds, FAQ. Currency EUR.",
+   "status": "todo"
+  },
+  {
+   "id": 17,
+   "old": [
+    "2024--08--top-10-cheapest-destinations.md"
+   ],
+   "new": "2026--12--cheapest-destinations-2027.md",
+   "path": "/cheapest-destinations.html",
+   "plan": "Not in the Content Plan and no keyword rows. Rebuilt as a hub that ranks our own guides by tight-budget daily cost (read their src/data/prices JSON) and links each one, so the old URL keeps its value.",
+   "title": "Cheapest Places to Travel in 2027: Real Daily Costs from Our Guides",
+   "must": "Rank only destinations we have a guide for; each with daily tight-budget and mid-range cost and a link. Currency USD.",
+   "status": "todo"
+  },
+  {
+   "id": 18,
+   "old": [],
+   "new": "",
+   "path": "",
+   "plan": "",
+   "title": "",
+   "must": "SPARE SLOT: redo any item marked failed or left claimed; if none, mark done.",
+   "status": "todo"
+  },
+  {
+   "id": 19,
+   "old": [],
+   "new": "",
+   "path": "",
+   "plan": "",
+   "title": "",
+   "must": "FINAL QA: clean build; every redirect line resolves; grep src for links to deleted old URLs and fix them; every new post has a src/data/prices JSON and node scripts/prices/apply.mjs runs clean; write docs/rewrite-report.md (one line per item: URL, plan row, prices in DB, photos).",
+   "status": "todo"
+  }
+ ]
 }

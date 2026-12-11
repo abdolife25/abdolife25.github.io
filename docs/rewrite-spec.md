@@ -2,9 +2,13 @@
 
 Read this whole file before writing. The queue is `scripts/rewrite-queue.json`.
 
+## The SEO plan decides the page
+Each queue item names the plan row it is built for ("plan"), the target title ("title") and the required depth ("must"). These come from the owner's keyword analysis in the Voyagelo task sheet (Content Plan, Keywords and Coverage tabs). Do not change the page type, title target or URL. Use the target keyword in the title, the first sentence and one H2. Things-to-do list pages must cover: ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ.
+
 ## Model posts (copy the structure, voice and markup exactly)
 - Cost guide: `src/content/posts/2026--12--nepal-on-a-budget-trip-cost.md` and `2026--11--india-on-a-budget-trip-cost.md`
 - Things-to-do guide: `src/content/posts/2026--11--yogyakarta-java-things-to-do.md`
+- Splurge posts: keep `labels` including "Splurge"; open with one line saying this is a splurge pick for readers with a bonus and link the budget country page.
 
 ## Writing rules
 - Plain, short sentences. Explain any local word in brackets. No hype words ("ultimate", "breathtaking", "paradise").
@@ -14,7 +18,12 @@ Read this whole file before writing. The queue is `scripts/rewrite-queue.json`.
 - Where a flight-delay situation is natural (e.g. long-haul, connections), you may add one tip line pointing to Compensair: `[Compensair](/go/compensair.html?s=<post>)` only if that /go/ page exists in `src/pages/go` or `public/_redirects`; otherwise skip.
 - Use 2027 in title and seoTitle. `pubDate` keeps the old post's date; `updatedDate` is the run's date.
 - `description` must be 155 characters or fewer (the build enforces it).
-- Keep the old post's `heroImage` and reuse its images where they fit; image hosts (Pexels, Wikimedia) are blocked in this workspace, so do not try to download new photos. Note in the queue item `"photos": "needed"`.
+## Photos (3–6 per guide, all credited)
+- The workspace shell cannot reach image hosts, so photos are downloaded by GitHub Actions (`.github/workflows/fetch-photos.yml`). If that file does not exist on the branch, skip new photos: keep the old images and set `"photos": "needed"` on the item.
+- Find photos with WebSearch (`site:pexels.com <place>`) and open each photo page with WebFetch to get the photo ID (the number in `pexels.com/photo/<id>/`) and the photographer's name. Only use photos that clearly show the named place.
+- Add each to `scripts/photo-requests.json`: `{ "pexels": <id>, "file": "<country>-<place>.jpg" }` (lowercase, hyphens, .jpg). Commit and push: the Action downloads them into `public/images/` on this branch within a few minutes and commits them.
+- In the post, use the model posts' markup: `![alt text](/images/<file>)` then `*Place, Country · Photo: [Name](https://www.pexels.com/photo/<id>/) on [Pexels](https://www.pexels.com)*`. Set `heroImage` to the best one.
+- Before your final push, `git pull --rebase origin draft/old-posts-2027` (the Action may have committed). Check `scripts/photo-requests.json` shows `"status": "done"` for your files; if any are "failed", pick another photo. If the Action has not finished after about 10 minutes, keep the old images, set the queue item's `"photos": "pending"` and carry on; the build does not fail on missing images, so check that the image files exist before you reference them.
 
 ## Prices (the most important part)
 - Every price must come from a source you found today with WebSearch/WebFetch. Never estimate a fee from memory. Where sources disagree, say so on the page and give both.
