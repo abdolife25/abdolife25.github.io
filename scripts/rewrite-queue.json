@@ -1,46 +1,57 @@
 {
- "note": "Old-post 2027 rewrites, mapped to the SEO plan in the Voyagelo task sheet (Content Plan, Keywords and Coverage tabs). One item per scheduled run. status: todo | claimed | done | failed. A claim older than 3 hours that is not done counts as todo. 'plan' says which plan row the post is built for; use 'title' as the H1/title (add the year where it reads naturally) and 'must' as the required depth. Two tiers only (tight budget, mid-range) even where the plan text says 3.",
+ "note": "Old-post 2027 rewrites, mapped to the SEO plan in the Voyagelo task sheet (Content Plan, Keywords and Coverage tabs, plus the 11 Dec Keyword Planner check). One item per scheduled run. status: todo | claimed | done | failed. A claim older than 3 hours that is not done counts as todo. 'plan' says which plan row the post is built for; use 'title' as the H1/title (add the year where it reads naturally) and 'must' as the required depth. Two tiers only (tight budget, mid-range) even where the plan text says 3.",
  "items": [
   {
    "id": 1,
    "old": [
     "2024--10--budget-travel-guide-to-romania-explore.md",
-    "2024--12--the-ultimate-budget-travel-guide-to-bucharest.md",
     "2024--12--explore-constanta-romania-beach-lovers.md"
    ],
    "new": "2026--12--romania-on-a-budget-trip-cost.md",
    "path": "/romania-trip-cost.html",
-   "plan": "Coverage tab, Romania: 'Next (build order 4)' - 'Build trip-cost page and merge old posts'. All 3 old Romania posts merge into this one page and 301 to it.",
-   "title": "Romania on a Budget 2027: What 7 Days Really Costs in USD",
-   "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. Use the best of the Bucharest and Constanta posts as sections (Bucharest days, a Black Sea add-on). Currency RON (lei).",
+   "plan": "Coverage tab, Romania: 'Next (build order 4)' - 'Build trip-cost page and merge old posts'. All 3 old Romania posts merge into this one page and 301 to it. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'things to do in romania' 1K-10K (High), 'romania travel' 1K-10K, 'romania itinerary' 100-1K; trip-cost phrases only 10-100, so lead with things to do and travel, not cost. 'constanta romania' 100K-1M is mostly local, navigational searches, so Constanta is a section (Black Sea add-on), not its own page.",
+   "title": "Romania Travel Guide 2027: Things to Do, a 7-Day Itinerary and Real Costs",
+   "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. Put 'things to do in Romania' and 'Romania itinerary' in H2s; Bucharest gets a short section that links to /things-to-do-in-bucharest.html. Currency RON (lei).",
    "status": "todo"
   },
   {
    "id": 2,
    "old": [
-    "2024--09--your-ultimate-travel-guide-to-cambodia.md"
+    "2024--12--the-ultimate-budget-travel-guide-to-bucharest.md"
    ],
-   "new": "2026--12--cambodia-on-a-budget-trip-cost.md",
-   "path": "/cambodia-trip-cost.html",
-   "plan": "Coverage tab, Cambodia: trip-cost page 'Not started'. Not in the 110-post Content Plan and no keyword rows: built as the country hub so the old URL has a home.",
-   "title": "Cambodia on a Budget 2027: What 7 Days Really Costs in USD",
-   "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. Phnom Penh, Siem Reap and Angkor. Most tourist prices are quoted in USD; use USD as currency unless riel prices dominate.",
+   "new": "2026--12--things-to-do-in-bucharest.md",
+   "path": "/things-to-do-in-bucharest.html",
+   "plan": "Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'things to do in bucharest' 10K-100K (High competition) - the strongest Romania keyword, so the Bucharest post becomes its own page.",
+   "title": "Things to Do in Bucharest: What Is Worth Your Money and What Is Not",
+   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Link to /romania-trip-cost.html. Currency RON.",
    "status": "todo"
   },
   {
    "id": 3,
    "old": [
-    "2024--05--Dubai3.md"
+    "2024--09--your-ultimate-travel-guide-to-cambodia.md"
    ],
-   "new": "2026--12--dubai-splurge-hotels.md",
-   "path": "/dubai-splurge-hotels.html",
-   "plan": "Coverage tab, Dubai: 'Splurge post'. Keywords tab: 'cheap hotels in Dubai' is 'Strengthen in country page', so this page is for the splurge reader only.",
-   "title": "Dubai Splurge Hotels 2027: Where to Stay If You Have a Bonus",
-   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Currency AED.",
+   "new": "2026--12--cambodia-itinerary.md",
+   "path": "/cambodia-itinerary.html",
+   "plan": "Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'angkor wat tickets' 10K-100K, 'cambodia itinerary', 'things to do in cambodia', 'best time to visit cambodia', 'cambodia travel' 1K-10K each (Low); 'cambodia trip cost' 100-1K.",
+   "title": "Cambodia Itinerary 2027: Things to Do, Angkor Wat Tickets and Real Costs",
+   "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. H2s for Angkor Wat tickets (price per pass, where to buy), things to do, best time to visit. Currency USD unless riel dominates.",
    "status": "todo"
   },
   {
    "id": 4,
+   "old": [
+    "2024--05--Dubai3.md"
+   ],
+   "new": "2026--12--dubai-luxury-hotels.md",
+   "path": "/dubai-luxury-hotels.html",
+   "plan": "Coverage tab, Dubai: 'Splurge post'. Keywords tab: 'cheap hotels in Dubai' is 'Strengthen in country page', so this page is for the splurge reader only. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'luxury hotels dubai' and 'best hotels in dubai' 10K-100K each (High).",
+   "title": "Luxury Hotels in Dubai 2027: The Best Splurge Stays, With Real Prices",
+   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Currency AED.",
+   "status": "todo"
+  },
+  {
+   "id": 5,
    "old": [
     "2024--05--Croatia2.md",
     "2024--05--Croatia3.md"
@@ -53,19 +64,19 @@
    "status": "todo"
   },
   {
-   "id": 5,
+   "id": 6,
    "old": [
     "2024--05--Croatia4.md"
    ],
-   "new": "2026--12--croatia-splurge-villas.md",
-   "path": "/croatia-splurge-villas.html",
-   "plan": "Coverage tab, Croatia: 'Splurge post'.",
-   "title": "Croatia Splurge Villas 2027: Private Villas Worth the Money",
+   "new": "2026--12--croatia-villas.md",
+   "path": "/croatia-villas.html",
+   "plan": "Coverage tab, Croatia: 'Splurge post'. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'croatia villas' and 'villa rental croatia' 1K-10K (Medium), 'luxury villas croatia' 100-1K.",
+   "title": "Croatia Villas 2027: Villa Rentals Worth a Splurge, With Real Prices",
    "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Currency EUR.",
    "status": "todo"
   },
   {
-   "id": 6,
+   "id": 7,
    "old": [
     "2024--09--your-ultimate-travel-guide-to-thailand.md"
    ],
@@ -77,7 +88,7 @@
    "status": "todo"
   },
   {
-   "id": 7,
+   "id": 8,
    "old": [
     "2024--09--your-ultimate-travel-guide-to-vietnam.md"
    ],
@@ -85,23 +96,23 @@
    "path": "/best-things-to-do-in-vietnam.html",
    "plan": "Content Plan #91 (week 12, demand 16,126): 'Rebuild the old post; keep its URL working.'",
    "title": "Best Things to Do in Vietnam: A Budget List with Real Prices",
-   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency VND (add support). Link to /vietnam-trip-cost.html.",
-   "status": "todo"
-  },
-  {
-   "id": 8,
-   "old": [
-    "2024--10--plan-your-vietnam-trip.md"
-   ],
-   "new": "2026--12--vietnam-on-a-budget-trip-cost.md",
-   "path": "/vietnam-trip-cost.html",
-   "plan": "Coverage tab, Vietnam: 'Next (build order 5)' - 'Build trip-cost page and merge old posts'. The old 7-day itinerary post becomes the trip-cost page (Keywords: '7 day itinerary' lives on trip-cost pages).",
-   "title": "Vietnam on a Budget 2027: What 7 Days Really Costs in USD",
-   "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. Currency VND. Link to /best-things-to-do-in-vietnam.html.",
+   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency VND (add support). Link to /vietnam-itinerary.html.",
    "status": "todo"
   },
   {
    "id": 9,
+   "old": [
+    "2024--10--plan-your-vietnam-trip.md"
+   ],
+   "new": "2026--12--vietnam-itinerary.md",
+   "path": "/vietnam-itinerary.html",
+   "plan": "Coverage tab, Vietnam: 'Next (build order 5)' - 'Build trip-cost page and merge old posts'. The old 7-day itinerary post becomes the trip-cost page (Keywords: '7 day itinerary' lives on trip-cost pages). Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'vietnam itinerary' 10K-100K (Medium) beats 'vietnam trip cost' and 'vietnam budget travel' (1K-10K each), so the page is led by the itinerary.",
+   "title": "Vietnam Itinerary on a Budget: 7 Days with Real Costs (2027)",
+   "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. Currency VND. Link to /best-things-to-do-in-vietnam.html.",
+   "status": "todo"
+  },
+  {
+   "id": 10,
    "old": [
     "2024--09--your-ultimate-travel-guide-to-indonesia.md"
    ],
@@ -113,7 +124,7 @@
    "status": "todo"
   },
   {
-   "id": 10,
+   "id": 11,
    "old": [
     "2024--05--DestinationsUK2.md"
    ],
@@ -125,7 +136,7 @@
    "status": "todo"
   },
   {
-   "id": 11,
+   "id": 12,
    "old": [
     "2024--05--Canada1TravelGuide.md"
    ],
@@ -137,7 +148,7 @@
    "status": "todo"
   },
   {
-   "id": 12,
+   "id": 13,
    "old": [
     "2024--05--DestinationsNorway1.md"
    ],
@@ -149,43 +160,43 @@
    "status": "todo"
   },
   {
-   "id": 13,
+   "id": 14,
    "old": [
     "2024--06--Caribbean1UltimateGetawayGuide.md"
    ],
-   "new": "2026--12--caribbean-splurge-resorts.md",
-   "path": "/caribbean-splurge-resorts.html",
-   "plan": "Coverage tab, Caribbean: 'Splurge post'. (Content Plan #95 'Caribbean on a Budget' is a separate, later new post.)",
-   "title": "Caribbean Splurge Resorts 2027: Worth It If You Have a Bonus",
+   "new": "2026--12--caribbean-all-inclusive-resorts.md",
+   "path": "/caribbean-all-inclusive-resorts.html",
+   "plan": "Coverage tab, Caribbean: 'Splurge post'. (Content Plan #95 'Caribbean on a Budget' is a separate, later new post.) Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'best all inclusive resorts caribbean' 10K-100K, 'caribbean all inclusive resorts' 1K-10K (High).",
+   "title": "Best All-Inclusive Resorts in the Caribbean 2027 (Splurge Picks)",
    "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Bahia Principe (our CJ partner) only where it fits. Currency USD.",
-   "status": "todo"
-  },
-  {
-   "id": 14,
-   "old": [
-    "2024--06--top-10-all-inclusive-resorts-in-italy.md"
-   ],
-   "new": "2026--12--italy-all-inclusive-resorts.md",
-   "path": "/italy-all-inclusive-resorts.html",
-   "plan": "Coverage tab, Italy: 'Splurge post'.",
-   "title": "Italy All-Inclusive Resorts 2027: Splurge Picks Worth the Money",
-   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Link to /italy-trip-cost.html. Currency EUR.",
    "status": "todo"
   },
   {
    "id": 15,
    "old": [
-    "2024--06--top-10-all-inclusive-resorts-in-spain.md"
+    "2024--06--top-10-all-inclusive-resorts-in-italy.md"
    ],
-   "new": "2026--12--spain-all-inclusive-resorts.md",
-   "path": "/spain-all-inclusive-resorts.html",
-   "plan": "Coverage tab, Spain: 'Splurge post'.",
-   "title": "Spain All-Inclusive Resorts 2027: Splurge Picks Worth the Money",
-   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Keep the existing Tiqets links that fit. Link to /spain-trip-cost.html. Currency EUR.",
+   "new": "2026--12--italy-all-inclusive-resorts.md",
+   "path": "/italy-all-inclusive-resorts.html",
+   "plan": "Coverage tab, Italy: 'Splurge post'. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'all inclusive resorts italy' and 'italy all inclusive' 1K-10K (Medium).",
+   "title": "All-Inclusive Resorts in Italy 2027: Splurge Picks Worth the Money",
+   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Link to /italy-trip-cost.html. Currency EUR.",
    "status": "todo"
   },
   {
    "id": 16,
+   "old": [
+    "2024--06--top-10-all-inclusive-resorts-in-spain.md"
+   ],
+   "new": "2026--12--spain-all-inclusive-resorts.md",
+   "path": "/spain-all-inclusive-resorts.html",
+   "plan": "Coverage tab, Spain: 'Splurge post'. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'all inclusive resorts spain' and 'spain all inclusive' 1K-10K (High).",
+   "title": "All-Inclusive Resorts in Spain 2027: Splurge Picks Worth the Money",
+   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Keep the existing Tiqets links that fit. Link to /spain-trip-cost.html. Currency EUR.",
+   "status": "todo"
+  },
+  {
+   "id": 17,
    "old": [
     "2024--06--top-beach-destinations-in-italy-your.md"
    ],
@@ -197,19 +208,19 @@
    "status": "todo"
   },
   {
-   "id": 17,
+   "id": 18,
    "old": [
     "2024--08--top-10-cheapest-destinations.md"
    ],
-   "new": "2026--12--cheapest-destinations-2027.md",
-   "path": "/cheapest-destinations.html",
-   "plan": "Not in the Content Plan and no keyword rows. Rebuilt as a hub that ranks our own guides by tight-budget daily cost (read their src/data/prices JSON) and links each one, so the old URL keeps its value.",
+   "new": "2026--12--cheapest-places-to-travel.md",
+   "path": "/cheapest-places-to-travel.html",
+   "plan": "Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'cheapest places to travel', 'cheapest countries to visit', 'cheap travel destinations' 10K-100K each (Low competition).",
    "title": "Cheapest Places to Travel in 2027: Real Daily Costs from Our Guides",
    "must": "Rank only destinations we have a guide for; each with daily tight-budget and mid-range cost and a link. Currency USD.",
    "status": "todo"
   },
   {
-   "id": 18,
+   "id": 19,
    "old": [],
    "new": "",
    "path": "",
@@ -219,7 +230,7 @@
    "status": "todo"
   },
   {
-   "id": 19,
+   "id": 20,
    "old": [],
    "new": "",
    "path": "",

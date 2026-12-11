@@ -5,6 +5,9 @@ Read this whole file before writing. The queue is `scripts/rewrite-queue.json`.
 ## Evidence rule (owner's standing instruction)
 Every choice on a page must rest on the SEO strategy, keyword statistics or real data you checked today: the page type and title come from the plan row, every price and fact from a named source, every "best" or ranking from data (demand, prices, ratings, distances), never from habit or memory. If no data backs a choice, say so in the queue item's "reason" field instead of guessing.
 
+## Audience
+Voyagelo targets travellers worldwide, writing in English. Any keyword check uses Keyword Planner with all locations and English.
+
 ## The SEO plan decides the page
 Each queue item names the plan row it is built for ("plan"), the target title ("title") and the required depth ("must"). These come from the owner's keyword analysis in the Voyagelo task sheet (Content Plan, Keywords and Coverage tabs). Do not change the page type, title target or URL. Use the target keyword in the title, the first sentence and one H2. Things-to-do list pages must cover: ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ.
 

@@ -27,7 +27,11 @@ heroImage: "/images/nepal-pokhara-phewa-lake.jpg"
 
 Food is where Nepal is cheapest. Lonely Planet's recent price list puts a plate of momos (steamed dumplings) at about {{p:17}} and a hostel bed from about {{p:18}}, and dal bhat (rice, lentil soup and curry, usually with free refills) is the standard budget meal. Tourist restaurants in Thamel and Lakeside charge more, so eat where Nepali families eat.
 
-Beds vary a lot by season. Autumn and spring are peak trekking seasons, when the best-value guesthouses fill up, so treat the bed row as a planning range, not a quote. Most nationalities can get a visa on arrival at Kathmandu airport: **{{p:19}} for 15 days, {{p:20}} for 30 days and {{p:21}} for 90 days**, according to the Nepal Tourism Board. Check the rules for your own passport before you fly.
+Beds vary a lot by season. Autumn and spring are peak trekking seasons, when the best-value guesthouses fill up, so treat the bed row as a planning range, not a quote.
+
+## Nepal visa: cost and rules
+
+Most nationalities can get a tourist visa on arrival at Kathmandu airport or at the main land borders: **{{p:19}} for 15 days, {{p:20}} for 30 days and {{p:21}} for 90 days**, according to the Nepal Tourism Board. To save time in the airport queue, fill in the online visa form on the Department of Immigration's portal (nepaliport.immigration.gov.np) before you fly. The form stays valid for 15 days, so do it in the week before your flight. You can also get an electronic travel authorization before departure instead of the visa on arrival. Rules differ by passport, so check yours with the Nepal Tourism Board or your government's travel advice before you book.
 
 ## What 7 days costs in Nepal
 
@@ -102,7 +106,7 @@ Most first trips are only Kathmandu and Pokhara. These are cheap to add and far 
 
 **Trekking** is why many people come. The Annapurna Conservation Area permit is {{p:57}}, about {{p:58}}. Since April 2023, Nepal has required foreign trekkers in national parks and conservation areas to hire a licensed guide. Reports from the Annapurna region say enforcement varies, and the rules around the TIMS card have also changed more than once, so check the latest rules with the Nepal Tourism Board before you plan a trek, and budget for a guide.
 
-## Cheapest time to go
+## Best time to visit Nepal (and the cheapest)
 
 Autumn (October to November) and spring (March to May) bring the clearest mountain views and the best trekking, and also the highest guesthouse prices. Winter, December to February, is cold in the mountains but dry and quiet, and a good time for a cities-and-Pokhara trip like this one. The monsoon, June to September, is the cheapest season, but rain, cloud and landslides make the roads slower and hide the peaks.
 
