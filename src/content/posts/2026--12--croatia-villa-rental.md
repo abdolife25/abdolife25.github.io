@@ -44,6 +44,9 @@ Istria, the green peninsula in the north-west, has the most villas with pools in
 
 ### Two Istrian villas with full season prices
 
+![The Roman amphitheatre in Pula, Istria](/images/croatia-pula-arena.jpg)
+*Pula Arena, Pula, Istria, Croatia · Photo: [Michael Bechtold](https://commons.wikimedia.org/wiki/File:Pula_Arena,_Istria,_Croatia.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
+
 **Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from {{p:16}} a night. Its 2026 table: {{p:17}} in early June, {{p:18}} in late June and late August, {{p:19}} from 11 July to 21 August, and {{p:20}} in early September. Tourist tax, linen, power and parking are included. You pay 30% when you book, a minimum stay is 7 nights from Saturday, and a {{p:21}} security deposit is due on arrival. Good for a family that wants quiet.
 
 **Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from {{p:22}} a night in winter and October to {{p:23}} from 4 July to 21 August, with {{p:24}} in late May and September and {{p:25}} in late June and over Christmas. The minimum stay is 6 nights in high summer. Final cleaning and tourist tax are extra (amounts not published), and the security deposit is {{p:26}}. The 40% booking deposit is not refundable. Good for two families sharing.

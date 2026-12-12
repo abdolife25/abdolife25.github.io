@@ -26,8 +26,8 @@ heroImage: "/images/portugal-porto-ribeira-dusk.jpg"
 | 5 | University of Coimbra and the Joanina Library | About {{p:7}} | 2–3 hours |
 | 6 | The Douro Valley by train | About {{p:8}} each way | A day |
 
-![The Dom Luís I iron bridge arching over the Douro River in Porto](/images/portugal-porto-dom-luis-bridge.jpg)
-*Dom Luís I Bridge, Porto, Portugal · Photo: [beachbumology](https://www.pexels.com/photo/20433856/) on [Pexels](https://www.pexels.com)*
+![Traditional rabelo boats on the Douro in front of the Ribeira waterfront in Porto](/images/portugal-porto-ribeira-rabelo-boats.jpg)
+*Ribeira, Porto, Portugal · Photo: [Jakub Hałun](https://commons.wikimedia.org/wiki/File:Rabelo_boats_and_Ribeira_seen_from_Cais_de_Gaia,_20250605_1623_9879.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons*
 
 **1. Porto's Ribeira and the Dom Luís I bridge.** Walking the riverfront, crossing the upper deck of the bridge and wandering the old streets cost nothing, and they are the best of Porto. If you want to pay for something, [Livraria Lello](/go/t/livraria-lello.html?s=things-to-do-in-portugal-centre-north) is {{p:9}}, but the full price is credited towards a book from the shop's own Lello Editions imprint, so it only makes sense if you were going to buy one. The [Clérigos Tower](/go/t/clerigos-tower.html?s=things-to-do-in-portugal-centre-north) is about {{p:10}} and a classic Sandeman port cellar tour is about {{p:11}}. A metro single is about {{p:12}} and a 24-hour transport pass about {{p:13}}.
 
