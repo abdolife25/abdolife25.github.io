@@ -41,14 +41,17 @@
  },
  {
   "pexels": 15890599,
-  "file": "cambodia-angkor-wat.jpg"
+  "file": "cambodia-angkor-wat.jpg",
+  "status": "done"
  },
  {
   "pexels": 15928697,
-  "file": "cambodia-bayon-temple.jpg"
+  "file": "cambodia-bayon-temple.jpg",
+  "status": "done"
  },
  {
   "pexels": 19142402,
-  "file": "cambodia-ta-prohm.jpg"
+  "file": "cambodia-ta-prohm.jpg",
+  "status": "done"
  }
 ]
