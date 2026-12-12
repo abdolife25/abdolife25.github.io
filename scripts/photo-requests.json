@@ -68,12 +68,98 @@
   "search": "Zlatni Rat Bol Brač",
   "prefix": "croatia-zlatni-rat",
   "count": 4,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/croatia-zlatni-rat-1.jpg",
+    "source": "commons",
+    "author": "Marin0110",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zlatni_rat_beach_twist_-_Bol_Brac_Croatia.jpg",
+    "alt": "Top of the Zlatni rat beach in between the shift from west to east side.",
+    "title": "File:Zlatni rat beach twist - Bol Brac Croatia.jpg"
+   },
+   {
+    "file": "photo-candidates/croatia-zlatni-rat-2.jpg",
+    "source": "commons",
+    "author": "Marin0110",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zlatni_rat_beach_turned_west_-_Bol_Brac_Croatia.jpg",
+    "alt": "Top of the Zlatni rat beach turned west",
+    "title": "File:Zlatni rat beach turned west - Bol Brac Croatia.jpg"
+   },
+   {
+    "file": "photo-candidates/croatia-zlatni-rat-3.jpg",
+    "source": "commons",
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:J32_653_Bol,_Zlatni_Rat,_Hvar.jpg",
+    "alt": "Vom Gipfel Vidova Gora Richtung Südost, an der Küste liegt Bol zwischen Dominikanerkloster und der Landspitze Zlatni rat. Im Hintergrund liegen die Inseln Hvar und Korčula.",
+    "title": "File:J32 653 Bol, Zlatni Rat, Hvar.jpg"
+   },
+   {
+    "file": "photo-candidates/croatia-zlatni-rat-4.jpg",
+    "source": "commons",
+    "author": "Silverije",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Bol_na_Bra%C4%8Du_-_pogled_na_pla%C5%BEu_Zlatni_rat_sa_zapada.jpg",
+    "alt": "Bol, Island of Brač, Croatia - west view of the Zlatni Rat beach",
+    "title": "File:Bol na Braču - pogled na plažu Zlatni rat sa zapada.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Atlantis The Royal Dubai",
   "prefix": "dubai-atlantis-the-royal",
   "count": 4,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/dubai-atlantis-the-royal-1.jpg",
+    "source": "commons",
+    "author": "EditQ",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Atlantis_The_Royal,_Dubai_1.jpg",
+    "alt": "Atlantis The Royal, Dubai",
+    "title": "File:Atlantis The Royal, Dubai 1.jpg"
+   },
+   {
+    "file": "photo-candidates/dubai-atlantis-the-royal-2.jpg",
+    "source": "commons",
+    "author": "EditQ",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Atlantis_The_Royal,_Dubai_4.jpg",
+    "alt": "Atlantis The Royal, Dubai",
+    "title": "File:Atlantis The Royal, Dubai 4.jpg"
+   },
+   {
+    "file": "photo-candidates/dubai-atlantis-the-royal-3.jpg",
+    "source": "commons",
+    "author": "EditQ",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Atlantis_The_Royal,_Dubai_2.jpg",
+    "alt": "Atlantis The Royal, Dubai",
+    "title": "File:Atlantis The Royal, Dubai 2.jpg"
+   },
+   {
+    "file": "photo-candidates/dubai-atlantis-the-royal-4.jpg",
+    "source": "commons",
+    "author": "Jpbowen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Atlantis_Resort_hotel_under_construction,_Palm_Jumeirah,_Dubai.jpg",
+    "alt": "The Royal Atlantis Resort hotel under construction from the sea, Palm Jumeirah, Dubai, UAE.",
+    "title": "File:Royal Atlantis Resort hotel under construction, Palm Jumeirah, Dubai.jpg"
+   }
+  ],
+  "status": "done"
  }
 ]
