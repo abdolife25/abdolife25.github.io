@@ -1471,6 +1471,534 @@
    "context": "**Can I get from Split to Dubrovnik cheaply?** Yes. FlixBus runs at least seven trips a day, takes about 3 hours 45 minutes and starts from about €6 when booked early.",
    "section": "Frequently asked questions"
   },
+  "59": {
+   "kind": "lu",
+   "text": "€73 ($80)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 73,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Camping in Croatia is not the cheap option it is in most of Europe. PiNCAMP's 2026 price check put Croatia at the top of its list, with an average peak-season night of €73 ($80) against a European average of €49 ($54). That figure is for a family (two adults and a child) on a caravan or motorhome pitch, not a tent. A separate June 2026 report in Total Croatia gave about €68 ($75) a night for two a",
+   "section": "Camping in Croatia on a budget",
+   "checked": "2026-12-12",
+   "source": "PiNCAMP price analysis 2026 (business.pincamp.com), PiNCAMP cheap campsites Croatia (pincamp.de, 25 Mar 2026), Total Croatia News (11 Jun 2026), Zaton camping card 2026 (zaton.hr), Maistra Amarin and Polari 2026 price lists, camping-simuni.hr"
+  },
+  "60": {
+   "kind": "lu",
+   "text": "€49 ($54)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 49,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 54,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Camping in Croatia is not the cheap option it is in most of Europe. PiNCAMP's 2026 price check put Croatia at the top of its list, with an average peak-season night of €73 ($80) against a European average of €49 ($54). That figure is for a family (two adults and a child) on a caravan or motorhome pitch, not a tent. A separate June 2026 report in Total Croatia gave about €68 ($75) a night for two a",
+   "section": "Camping in Croatia on a budget",
+   "checked": "2026-12-12",
+   "source": "PiNCAMP price analysis 2026 (business.pincamp.com), PiNCAMP cheap campsites Croatia (pincamp.de, 25 Mar 2026), Total Croatia News (11 Jun 2026), Zaton camping card 2026 (zaton.hr), Maistra Amarin and Polari 2026 price lists, camping-simuni.hr"
+  },
+  "61": {
+   "kind": "lu",
+   "text": "€68 ($75)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 68,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Camping in Croatia is not the cheap option it is in most of Europe. PiNCAMP's 2026 price check put Croatia at the top of its list, with an average peak-season night of €73 ($80) against a European average of €49 ($54). That figure is for a family (two adults and a child) on a caravan or motorhome pitch, not a tent. A separate June 2026 report in Total Croatia gave about €68 ($75) a night for two a",
+   "section": "Camping in Croatia on a budget",
+   "checked": "2026-12-12",
+   "source": "PiNCAMP price analysis 2026 (business.pincamp.com), PiNCAMP cheap campsites Croatia (pincamp.de, 25 Mar 2026), Total Croatia News (11 Jun 2026), Zaton camping card 2026 (zaton.hr), Maistra Amarin and Polari 2026 price lists, camping-simuni.hr"
+  },
+  "62": {
+   "kind": "lu",
+   "text": "€38.55 ($42)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 38.55,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 42,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Go outside July and August.** PiNCAMP found the same Croatian pitch costs about €38.55 ($42) off-season, roughly half the summer price.",
+   "section": "Camping in Croatia on a budget",
+   "checked": "2026-12-12",
+   "source": "PiNCAMP price analysis 2026 (business.pincamp.com), PiNCAMP cheap campsites Croatia (pincamp.de, 25 Mar 2026), Total Croatia News (11 Jun 2026), Zaton camping card 2026 (zaton.hr), Maistra Amarin and Polari 2026 price lists, camping-simuni.hr"
+  },
+  "63": {
+   "kind": "lu",
+   "text": "€18 ($20)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Pick a small or inland site.** PiNCAMP's March 2026 list of cheaper sites starts at about €18 ($20) a night for two adults at Campsite Korana near Plitvice and Karlovac, with Opatija Camping at €24 ($26), Camping Borje (Lika, also near Plitvice) at €26 ($29) and Camp Milo Moje on the Split coast at €30 ($33). These are \"from\" prices and change with the date.",
+   "section": "Camping in Croatia on a budget",
+   "checked": "2026-12-12",
+   "source": "PiNCAMP price analysis 2026 (business.pincamp.com), PiNCAMP cheap campsites Croatia (pincamp.de, 25 Mar 2026), Total Croatia News (11 Jun 2026), Zaton camping card 2026 (zaton.hr), Maistra Amarin and Polari 2026 price lists, camping-simuni.hr"
+  },
+  "64": {
+   "kind": "lu",
+   "text": "€24 ($26)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Pick a small or inland site.** PiNCAMP's March 2026 list of cheaper sites starts at about €18 ($20) a night for two adults at Campsite Korana near Plitvice and Karlovac, with Opatija Camping at €24 ($26), Camping Borje (Lika, also near Plitvice) at €26 ($29) and Camp Milo Moje on the Split coast at €30 ($33). These are \"from\" prices and change with the date.",
+   "section": "Camping in Croatia on a budget",
+   "checked": "2026-12-12",
+   "source": "PiNCAMP price analysis 2026 (business.pincamp.com), PiNCAMP cheap campsites Croatia (pincamp.de, 25 Mar 2026), Total Croatia News (11 Jun 2026), Zaton camping card 2026 (zaton.hr), Maistra Amarin and Polari 2026 price lists, camping-simuni.hr"
+  },
+  "65": {
+   "kind": "lu",
+   "text": "€26 ($29)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Pick a small or inland site.** PiNCAMP's March 2026 list of cheaper sites starts at about €18 ($20) a night for two adults at Campsite Korana near Plitvice and Karlovac, with Opatija Camping at €24 ($26), Camping Borje (Lika, also near Plitvice) at €26 ($29) and Camp Milo Moje on the Split coast at €30 ($33). These are \"from\" prices and change with the date.",
+   "section": "Camping in Croatia on a budget",
+   "checked": "2026-12-12",
+   "source": "PiNCAMP price analysis 2026 (business.pincamp.com), PiNCAMP cheap campsites Croatia (pincamp.de, 25 Mar 2026), Total Croatia News (11 Jun 2026), Zaton camping card 2026 (zaton.hr), Maistra Amarin and Polari 2026 price lists, camping-simuni.hr"
+  },
+  "66": {
+   "kind": "lu",
+   "text": "€30 ($33)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 33,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Pick a small or inland site.** PiNCAMP's March 2026 list of cheaper sites starts at about €18 ($20) a night for two adults at Campsite Korana near Plitvice and Karlovac, with Opatija Camping at €24 ($26), Camping Borje (Lika, also near Plitvice) at €26 ($29) and Camp Milo Moje on the Split coast at €30 ($33). These are \"from\" prices and change with the date.",
+   "section": "Camping in Croatia on a budget",
+   "checked": "2026-12-12",
+   "source": "PiNCAMP price analysis 2026 (business.pincamp.com), PiNCAMP cheap campsites Croatia (pincamp.de, 25 Mar 2026), Total Croatia News (11 Jun 2026), Zaton camping card 2026 (zaton.hr), Maistra Amarin and Polari 2026 price lists, camping-simuni.hr"
+  },
+  "67": {
+   "kind": "lu",
+   "text": "€27 ($30)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Use a camping discount card in spring and autumn.** Zaton Holiday Resort near Zadar charges a flat €27 ($30) a night for two people, a pitch with electricity and a pet with a recognised card (ACSI and others), but only from mid-April to late June and from early September to mid-October.",
+   "section": "Camping in Croatia on a budget",
+   "checked": "2026-12-12",
+   "source": "PiNCAMP price analysis 2026 (business.pincamp.com), PiNCAMP cheap campsites Croatia (pincamp.de, 25 Mar 2026), Total Croatia News (11 Jun 2026), Zaton camping card 2026 (zaton.hr), Maistra Amarin and Polari 2026 price lists, camping-simuni.hr"
+  },
+  "68": {
+   "kind": "l",
+   "text": "€1.30",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.3,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Add the tourist tax.** Campsites charge it per adult per night on top of the pitch: €1.30 from April to September and €0.80 in the rest of the year on the 2026 Maistra price lists.",
+   "section": "Camping in Croatia on a budget",
+   "checked": "2026-12-12",
+   "source": "PiNCAMP price analysis 2026 (business.pincamp.com), PiNCAMP cheap campsites Croatia (pincamp.de, 25 Mar 2026), Total Croatia News (11 Jun 2026), Zaton camping card 2026 (zaton.hr), Maistra Amarin and Polari 2026 price lists, camping-simuni.hr"
+  },
+  "69": {
+   "kind": "l",
+   "text": "€0.80",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 0.8,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Add the tourist tax.** Campsites charge it per adult per night on top of the pitch: €1.30 from April to September and €0.80 in the rest of the year on the 2026 Maistra price lists.",
+   "section": "Camping in Croatia on a budget",
+   "checked": "2026-12-12",
+   "source": "PiNCAMP price analysis 2026 (business.pincamp.com), PiNCAMP cheap campsites Croatia (pincamp.de, 25 Mar 2026), Total Croatia News (11 Jun 2026), Zaton camping card 2026 (zaton.hr), Maistra Amarin and Polari 2026 price lists, camping-simuni.hr"
+  },
+  "70": {
+   "kind": "lu",
+   "text": "€240–260 ($265–285)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 240,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 260,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 265,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 285,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Mobile homes** (static caravans with a kitchen and bathroom) are where camping prices climb fast. On the 2026 price lists of two large Maistra campsites in Rovinj, Amarin and Polari, the cheapest mobile home starts at about €240–260 ($265–285) a night in the lowest season, and a plain pitch at the same sites starts at about €71–77 ($78–85). In August both cost several times more. For a tight bud",
+   "section": "Camping in Croatia on a budget",
+   "checked": "2026-12-12",
+   "source": "PiNCAMP price analysis 2026 (business.pincamp.com), PiNCAMP cheap campsites Croatia (pincamp.de, 25 Mar 2026), Total Croatia News (11 Jun 2026), Zaton camping card 2026 (zaton.hr), Maistra Amarin and Polari 2026 price lists, camping-simuni.hr"
+  },
+  "71": {
+   "kind": "lu",
+   "text": "€71–77 ($78–85)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 71,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 77,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 78,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 85,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Mobile homes** (static caravans with a kitchen and bathroom) are where camping prices climb fast. On the 2026 price lists of two large Maistra campsites in Rovinj, Amarin and Polari, the cheapest mobile home starts at about €240–260 ($265–285) a night in the lowest season, and a plain pitch at the same sites starts at about €71–77 ($78–85). In August both cost several times more. For a tight bud",
+   "section": "Camping in Croatia on a budget",
+   "checked": "2026-12-12",
+   "source": "PiNCAMP price analysis 2026 (business.pincamp.com), PiNCAMP cheap campsites Croatia (pincamp.de, 25 Mar 2026), Total Croatia News (11 Jun 2026), Zaton camping card 2026 (zaton.hr), Maistra Amarin and Polari 2026 price lists, camping-simuni.hr"
+  },
+  "72": {
+   "kind": "lu",
+   "text": "€200–1,300 ($220–1,430)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 1300,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 220,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1430,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Wild camping is illegal.** Croatia bans camping outside licensed campsites, on public and private land, and that includes sleeping on a beach or in a camper by the road. Camping Šimuni's guide puts the fine at about €200–1,300 ($220–1,430). Plan every night at a campsite.",
+   "section": "Camping in Croatia on a budget",
+   "checked": "2026-12-12",
+   "source": "PiNCAMP price analysis 2026 (business.pincamp.com), PiNCAMP cheap campsites Croatia (pincamp.de, 25 Mar 2026), Total Croatia News (11 Jun 2026), Zaton camping card 2026 (zaton.hr), Maistra Amarin and Polari 2026 price lists, camping-simuni.hr"
+  },
+  "73": {
+   "kind": "lu",
+   "text": "€30 ($33)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 33,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "2. **Lokrum island, Dubrovnik.** A nature reserve 15 minutes by boat from the old port, with rocky swimming spots and shaded paths. The adult ticket is €30 ($33) and covers the return boat and entry, per the Lokrum Reserve's 2026 price list. Boats run from about late March to October and run less or stop in winter.",
+   "section": "Best beaches in Croatia",
+   "checked": "2026-12-12",
+   "source": "Lokrum Reserve 2026 price list (lokrum.hr), visit-croatia.co.uk 2026 ferry prices, myislandbrac.com, Jadrolinija 2026 price list"
+  },
+  "74": {
+   "kind": "lu",
+   "text": "€6.50 ($7)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "5. **Zlatni Rat, Bol (Brač island).** The pebble spit that changes shape with the wind. Take the Jadrolinija ferry from Split to Supetar (50 minutes, €6.50 ($7) per adult), then the Arriva bus to Bol (about 1 hour 15 minutes, €6.30 ($7)), and walk 20–30 minutes west along the promenade. From mid-May to September a Kapetan Luka catamaran goes direct from Split to Bol for €20 ($22).",
+   "section": "Best beaches in Croatia",
+   "checked": "2026-12-12",
+   "source": "Lokrum Reserve 2026 price list (lokrum.hr), visit-croatia.co.uk 2026 ferry prices, myislandbrac.com, Jadrolinija 2026 price list"
+  },
+  "75": {
+   "kind": "lu",
+   "text": "€6.30 ($7)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.3,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "5. **Zlatni Rat, Bol (Brač island).** The pebble spit that changes shape with the wind. Take the Jadrolinija ferry from Split to Supetar (50 minutes, €6.50 ($7) per adult), then the Arriva bus to Bol (about 1 hour 15 minutes, €6.30 ($7)), and walk 20–30 minutes west along the promenade. From mid-May to September a Kapetan Luka catamaran goes direct from Split to Bol for €20 ($22).",
+   "section": "Best beaches in Croatia",
+   "checked": "2026-12-12",
+   "source": "Lokrum Reserve 2026 price list (lokrum.hr), visit-croatia.co.uk 2026 ferry prices, myislandbrac.com, Jadrolinija 2026 price list"
+  },
+  "76": {
+   "kind": "lu",
+   "text": "€20 ($22)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "5. **Zlatni Rat, Bol (Brač island).** The pebble spit that changes shape with the wind. Take the Jadrolinija ferry from Split to Supetar (50 minutes, €6.50 ($7) per adult), then the Arriva bus to Bol (about 1 hour 15 minutes, €6.30 ($7)), and walk 20–30 minutes west along the promenade. From mid-May to September a Kapetan Luka catamaran goes direct from Split to Bol for €20 ($22).",
+   "section": "Best beaches in Croatia",
+   "checked": "2026-12-12",
+   "source": "Lokrum Reserve 2026 price list (lokrum.hr), visit-croatia.co.uk 2026 ferry prices, myislandbrac.com, Jadrolinija 2026 price list"
+  },
+  "77": {
+   "kind": "lu",
+   "text": "€9.10 ($10)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 9.1,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "6. **Stiniva, Vis island.** A small cove inside high cliffs. The Split–Vis Jadrolinija ferry costs €9.10 ($10) from June to September and €7.50 ($8) the rest of the year. From the island the path down is steep; a taxi boat is the easier way in, so go early.",
+   "section": "Best beaches in Croatia",
+   "checked": "2026-12-12",
+   "source": "Lokrum Reserve 2026 price list (lokrum.hr), visit-croatia.co.uk 2026 ferry prices, myislandbrac.com, Jadrolinija 2026 price list"
+  },
+  "78": {
+   "kind": "lu",
+   "text": "€7.50 ($8)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "6. **Stiniva, Vis island.** A small cove inside high cliffs. The Split–Vis Jadrolinija ferry costs €9.10 ($10) from June to September and €7.50 ($8) the rest of the year. From the island the path down is steep; a taxi boat is the easier way in, so go early.",
+   "section": "Best beaches in Croatia",
+   "checked": "2026-12-12",
+   "source": "Lokrum Reserve 2026 price list (lokrum.hr), visit-croatia.co.uk 2026 ferry prices, myislandbrac.com, Jadrolinija 2026 price list"
+  },
+  "79": {
+   "kind": "lu",
+   "text": "€6.40 ($7)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "7. **Sakarun, Dugi Otok.** About 800 metres of white pebbles and shallow water, good for children. The Jadrolinija ferry from Zadar to Brbinj takes 1 hour 40 minutes, and the 2026 price list shows €6.40 ($7) one way per adult (we read this from the PDF list, so check it when you book). From Brbinj you need a car or the local bus to reach the beach.",
+   "section": "Best beaches in Croatia",
+   "checked": "2026-12-12",
+   "source": "Lokrum Reserve 2026 price list (lokrum.hr), visit-croatia.co.uk 2026 ferry prices, myislandbrac.com, Jadrolinija 2026 price list"
+  },
   "checked": {
    "kind": "checked",
    "text": "18 November 2026"

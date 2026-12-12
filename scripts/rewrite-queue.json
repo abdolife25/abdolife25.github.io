@@ -79,8 +79,12 @@
    "plan": "Keywords tab: 'Croatia camping' (5,000/mo) and 'best beaches in Croatia' (5,000/mo) are both 'Strengthen in country page'. So the camping and beaches posts merge into the live Croatia trip-cost page as two new H2 sections, and both old URLs 301 there. Ahrefs KD (US): croatia camping 0, best beaches in croatia 1.",
    "title": "(keep the existing title)",
    "must": "Add '## Camping in Croatia on a budget' (campsite pitch and mobile-home prices checked, best regions, wild-camping rule) and '## Best beaches in Croatia' (5-7 beaches, how to reach by bus or ferry with fares). Run extract.mjs on the edited post only if it reports new prices; check its existing price JSON still matches. Currency EUR.",
-   "status": "claimed",
-   "claimedAt": "2026-12-12T10:12:38.978Z"
+   "status": "done",
+   "claimedAt": "2026-12-12T10:12:38.978Z",
+   "doneAt": "2026-12-12T10:17:33.263Z",
+   "prices": 79,
+   "photos": "needed",
+   "note": "Added two H2s to the live Croatia page: camping (PiNCAMP 2026 avg EUR73 peak vs EUR68 Total Croatia, both shown; cheap sites from EUR18; Zaton card EUR27; Maistra Rovinj 2026 lists for pitch/mobile home, low season only because the PDF columns were hard to read; tourist tax; wild-camping fine EUR200-1,300, one source) and 7 beaches ordered by travel time from the bases, not by quality (no single rating source). 21 new prices (ids 59-79) merged into the existing JSON by hand-running extract on the new text, since extract.mjs skips migrated posts; existing 58 untouched; new items converted at the stored 1.10 rate (ECB 10 Dec was 1.0855, -1.3%, so the next apply --fx will move all). Not found: a budget mobile-home price, Split-Brela bus fare, Stiniva taxi-boat fare; Zadar-Brbinj EUR6.40 read from a garbled PDF. No Pexels Zlatni Rat photo found. Old links to Croatia2/3 fixed; the villa link still points to /2024/05/Croatia4.html until item 6."
   },
   {
    "id": 6,
