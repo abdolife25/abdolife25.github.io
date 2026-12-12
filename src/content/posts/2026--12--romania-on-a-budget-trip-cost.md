@@ -120,15 +120,15 @@ Hostelz's monthly averages show Romanian dorm beds cheapest in November (about {
 
 ## Planning Romania from your country
 
-Romania is in the Schengen Area, so the usual Schengen short-stay rules apply. ETIAS, the EU's new travel authorisation for visa-free visitors, is planned for 2027 with a fee of about {{p:68}} (€20), according to the European Commission and the Polish government, but no start date has been set yet. Check your own government's travel advice before you book. For most visitors the flight to Bucharest is the biggest single cost, so compare fares from your own airport. If your flight to Romania is late or cancelled, [Compensair](/go/compensair.html?s=romania) checks whether you are owed compensation. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest.
+For Romania travel rules, start with this: Romania is in the Schengen Area, so the usual Schengen short-stay rules apply. ETIAS, the EU's new travel authorisation for visa-free visitors, is planned for 2027 with a fee of about {{p:68}} (€20), according to the European Commission and the Polish government, but no start date has been set yet. Check your own government's travel advice before you book. For most visitors the flight to Bucharest is the biggest single cost, so compare fares from your own airport. If your flight to Romania is late or cancelled, [Compensair](/go/compensair.html?s=romania) checks whether you are owed compensation. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest.
 
 ## Frequently asked questions
 
-**How much money do I need for 7 days in Romania?** About {{p:69}} for a tight budget and {{p:70}} at mid-range, excluding flights, based on the Bucharest and Brașov route above.
+**How much does a trip to Romania cost?** For 7 days, the Romania trip cost is about {{p:69}} for a tight budget and {{p:70}} at mid-range, excluding flights, based on the Bucharest and Brașov route above.
 
 **What are the best things to do in Romania for a first trip?** Bucharest's Palace of Parliament, Brașov's old town, Peleș Castle in Sinaia, Bran Castle and the walled town of Sighișoara. All five fit into the 7-day route above.
 
-**Is Romania cheap to visit?** Yes, by European standards. Hostel beds start at about {{p:71}} in Bucharest and a cheap restaurant meal costs about {{p:72}}.
+**Is Romania good for budget travel?** Yes. Romania budget travel is cheap by European standards. Hostel beds start at about {{p:71}} in Bucharest and a cheap restaurant meal costs about {{p:72}}.
 
 **How much is the train from Bucharest to Brașov?** About {{p:73}} on the InterRegio, including the seat reservation. The trip takes about 2 hours 30 minutes.
 
