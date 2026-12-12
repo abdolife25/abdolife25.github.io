@@ -161,5 +161,233 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "search": "Palm Jumeirah aerial Dubai",
+  "prefix": "dubai-palm-jumeirah",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Bulgari Resort Dubai",
+  "prefix": "dubai-bulgari-resort",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "One&Only The Palm Dubai",
+  "prefix": "dubai-one-and-only-the-palm",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Four Seasons Resort Dubai Jumeirah Beach",
+  "prefix": "dubai-four-seasons-jumeirah",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Jumeirah Beach Hotel Dubai",
+  "prefix": "dubai-jumeirah-beach-hotel",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Burj Al Arab",
+  "prefix": "dubai-burj-al-arab",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Raffles The Palm Dubai",
+  "prefix": "dubai-raffles-the-palm",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Ritz-Carlton Dubai Jumeirah Beach Residence",
+  "prefix": "dubai-ritz-carlton-jbr",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Atlantis The Palm Dubai",
+  "prefix": "dubai-atlantis-the-palm",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Stavropoleos Monastery Bucharest",
+  "prefix": "romania-bucharest-stavropoleos",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Calea Victoriei Bucharest",
+  "prefix": "romania-bucharest-calea-victoriei",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Dimitrie Gusti National Village Museum Bucharest",
+  "prefix": "romania-bucharest-village-museum",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Cișmigiu Gardens Bucharest",
+  "prefix": "romania-bucharest-cismigiu",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Romanian Athenaeum Bucharest",
+  "prefix": "romania-bucharest-athenaeum",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Cărturești Carusel Bucharest",
+  "prefix": "romania-bucharest-carturesti-carusel",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Lipscani Old Town Bucharest",
+  "prefix": "romania-bucharest-old-town",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Council Square Brașov",
+  "prefix": "romania-brasov-council-square",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Constanța Casino",
+  "prefix": "romania-constanta-casino",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Ayutthaya Wat Mahathat",
+  "prefix": "thailand-ayutthaya",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Wat Rong Khun Chiang Rai",
+  "prefix": "thailand-white-temple",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Wat Phra That Doi Suthep",
+  "prefix": "thailand-doi-suthep",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Wat Pho reclining Buddha Bangkok",
+  "prefix": "thailand-wat-pho",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Maya Bay Phi Phi",
+  "prefix": "thailand-maya-bay",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Bangkok street food night market",
+  "prefix": "thailand-night-market",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Golden Mount Wat Saket Bangkok",
+  "prefix": "thailand-golden-mount",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Punta Rata Brela",
+  "prefix": "croatia-punta-rata",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Stiniva Vis",
+  "prefix": "croatia-stiniva",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "campsite Croatia coast",
+  "prefix": "croatia-campsite",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Makarska Riviera",
+  "prefix": "croatia-makarska-riviera",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Motovun Istria",
+  "prefix": "croatia-motovun-istria",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Supetar Brač",
+  "prefix": "croatia-supetar-brac",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Stari Grad Hvar",
+  "prefix": "croatia-stari-grad-hvar",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Royal Palace Phnom Penh",
+  "prefix": "cambodia-royal-palace",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Sisowath Quay Phnom Penh",
+  "prefix": "cambodia-phnom-penh-riverside",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Kampot river Cambodia",
+  "prefix": "cambodia-kampot",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Koh Rong beach",
+  "prefix": "cambodia-koh-rong",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Chitwan National Park rhinoceros",
+  "prefix": "nepal-chitwan-rhino",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Annapurna Conservation Area trek",
+  "prefix": "nepal-annapurna",
+  "count": 4,
+  "source": "auto"
  }
 ]
