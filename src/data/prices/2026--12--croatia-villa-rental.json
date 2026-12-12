@@ -1,0 +1,1375 @@
+{
+ "post": "2026--12--croatia-villa-rental",
+ "path": "/croatia-villa-rental.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.08,
+  "text": "about €1 = $1.08 (Trading Economics rate for 11 December, with euro prices shown where a villa quotes in euros)",
+  "date": "2026-12-12"
+ },
+ "checked": "2026-12-12",
+ "items": {
+  "1": {
+   "kind": "ul",
+   "text": "$176 (€163)",
+   "tpl": "${0} (€{1})",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 176,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 163,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Villa rental in Croatia costs from about $176 (€163) a night for a small pool house near Split to $1,944 (€1,800) a night for a large Istrian villa in July, and Istria gives the most villa for the money.** This is a splurge pick for readers with a bonus to spend. If you want Croatia for less, read our [Croatia trip cost guide](/croatia-trip-cost.html) instead.",
+   "section": ""
+  },
+  "2": {
+   "kind": "ul",
+   "text": "$1,944 (€1,800)",
+   "tpl": "${0} (€{1})",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1944,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 1800,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Villa rental in Croatia costs from about $176 (€163) a night for a small pool house near Split to $1,944 (€1,800) a night for a large Istrian villa in July, and Istria gives the most villa for the money.** This is a splurge pick for readers with a bonus to spend. If you want Croatia for less, read our [Croatia trip cost guide](/croatia-trip-cost.html) instead.",
+   "section": ""
+  },
+  "3": {
+   "kind": "u",
+   "text": "$78–$1,480",
+   "tpl": "${0}–${1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 78,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1480,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Istria | 4,036 with a pool (Interhome) | $78–$1,480 on Interhome; luxury villas €270–€830 ($292–$896) on Easyreserve | Most choice, good value, food and wine |",
+   "section": "Croatia villas by region, compared",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "Istria",
+    "head": [
+     "Region",
+     "Pool villas listed",
+     "Checked price per night",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "4": {
+   "kind": "lu",
+   "text": "€270–€830 ($292–$896)",
+   "tpl": "€{0}–€{1} (${2}–${3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 270,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 830,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 292,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 896,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Istria | 4,036 with a pool (Interhome) | $78–$1,480 on Interhome; luxury villas €270–€830 ($292–$896) on Easyreserve | Most choice, good value, food and wine |",
+   "section": "Croatia villas by region, compared",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "Istria",
+    "head": [
+     "Region",
+     "Pool villas listed",
+     "Checked price per night",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "5": {
+   "kind": "lu",
+   "text": "€163–€262 ($176–$283)",
+   "tpl": "€{0}–€{1} (${2}–${3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 163,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 262,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 176,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 283,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Split and Makarska coast | 8 budget villas (VIP Holiday Booker) | €163–€262 ($176–$283) | The cheapest pool villas we found |",
+   "section": "Croatia villas by region, compared",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "Split and Makarska coast",
+    "head": [
+     "Region",
+     "Pool villas listed",
+     "Checked price per night",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "6": {
+   "kind": "u",
+   "text": "$157–$531",
+   "tpl": "${0}–${1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 157,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 531,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Brač | 83 homes (Interhome) | $157–$531 | Families who want a beach town (Bol, Supetar) |",
+   "section": "Croatia villas by region, compared",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "Brač",
+    "head": [
+     "Region",
+     "Pool villas listed",
+     "Checked price per night",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "7": {
+   "kind": "u",
+   "text": "$388–$1,682",
+   "tpl": "${0}–${1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 388,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1682,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Hvar | 73 pool homes (Marriott Homes & Villas) | $388–$1,682 for the dates listed | Couples and groups who want island life |",
+   "section": "Croatia villas by region, compared",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "Hvar",
+    "head": [
+     "Region",
+     "Pool villas listed",
+     "Checked price per night",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "8": {
+   "kind": "u",
+   "text": "$416–$1,192",
+   "tpl": "${0}–${1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 416,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1192,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Dubrovnik | 44 pool homes (Marriott Homes & Villas) | $416–$1,192 for the dates listed | Short stays near the old town |",
+   "section": "Croatia villas by region, compared",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 6,
+    "col": 2,
+    "label": "Dubrovnik",
+    "head": [
+     "Region",
+     "Pool villas listed",
+     "Checked price per night",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "9": {
+   "kind": "lu",
+   "text": "€270 ($292)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 270,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 292,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Easyreserve's luxury Istria list** (41 villas) starts at €270 ($292) a night and runs to €830 ($896) at Panoramica near Labin, which sleeps 8. The 11 villas we read averaged about €489 ($528) a night as a \"from\" price. Most pools there are open only from April to September or October, so check the pool season before you book a spring or autumn stay.",
+   "section": "Villa rental in Istria: the best value"
+  },
+  "10": {
+   "kind": "lu",
+   "text": "€830 ($896)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 830,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 896,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Easyreserve's luxury Istria list** (41 villas) starts at €270 ($292) a night and runs to €830 ($896) at Panoramica near Labin, which sleeps 8. The 11 villas we read averaged about €489 ($528) a night as a \"from\" price. Most pools there are open only from April to September or October, so check the pool season before you book a spring or autumn stay.",
+   "section": "Villa rental in Istria: the best value"
+  },
+  "11": {
+   "kind": "lu",
+   "text": "€489 ($528)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 489,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 528,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Easyreserve's luxury Istria list** (41 villas) starts at €270 ($292) a night and runs to €830 ($896) at Panoramica near Labin, which sleeps 8. The 11 villas we read averaged about €489 ($528) a night as a \"from\" price. Most pools there are open only from April to September or October, so check the pool season before you book a spring or autumn stay.",
+   "section": "Villa rental in Istria: the best value"
+  },
+  "12": {
+   "kind": "u",
+   "text": "$392",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 392,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Smiling House** (134 Istria homes, updated December 2026) showed real totals for 13–18 December: from about $392 a night for a three-bedroom villa in Radetici to about $674 a night in Momjan, before fees and taxes.",
+   "section": "Villa rental in Istria: the best value",
+   "native": "USD"
+  },
+  "13": {
+   "kind": "u",
+   "text": "$674",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 674,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Smiling House** (134 Istria homes, updated December 2026) showed real totals for 13–18 December: from about $392 a night for a three-bedroom villa in Radetici to about $674 a night in Momjan, before fees and taxes.",
+   "section": "Villa rental in Istria: the best value",
+   "native": "USD"
+  },
+  "14": {
+   "kind": "u",
+   "text": "$78",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 78,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Interhome** has the widest range: from $78 a night for a small house to $1,480 for House Villa Dany in Kaštel.",
+   "section": "Villa rental in Istria: the best value",
+   "native": "USD"
+  },
+  "15": {
+   "kind": "u",
+   "text": "$1,480",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1480,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "- **Interhome** has the widest range: from $78 a night for a small house to $1,480 for House Villa Dany in Kaštel.",
+   "section": "Villa rental in Istria: the best value",
+   "native": "USD"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€267 ($288)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 267,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 288,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€349 ($377)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 349,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 377,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€426 ($460)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 426,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 460,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€484 ($523)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 484,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 523,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€326 ($352)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 326,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 352,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€400 ($432)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 400,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 432,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€670 ($724)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 670,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 724,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from €670 ($724) a night in winter and October to €1,800 ($1,944) from 4 July to 21 August, with €840 ($907) in late May and September and €1,410 ($1,523) in late June and over Christmas. The minimum stay is 6 night",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€1,800 ($1,944)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1800,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1944,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from €670 ($724) a night in winter and October to €1,800 ($1,944) from 4 July to 21 August, with €840 ($907) in late May and September and €1,410 ($1,523) in late June and over Christmas. The minimum stay is 6 night",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "€840 ($907)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 840,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 907,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from €670 ($724) a night in winter and October to €1,800 ($1,944) from 4 July to 21 August, with €840 ($907) in late May and September and €1,410 ($1,523) in late June and over Christmas. The minimum stay is 6 night",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€1,410 ($1,523)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1410,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1523,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from €670 ($724) a night in winter and October to €1,800 ($1,944) from 4 July to 21 August, with €840 ($907) in late May and September and €1,410 ($1,523) in late June and over Christmas. The minimum stay is 6 night",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€2,000 ($2,160)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 2160,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from €670 ($724) a night in winter and October to €1,800 ($1,944) from 4 July to 21 August, with €840 ($907) in late May and September and €1,410 ($1,523) in late June and over Christmas. The minimum stay is 6 night",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "€163 ($176)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 163,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 176,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- Country House Rose Alley, Jesenice (Split), sleeps 4: from €163 ($176) a night.",
+   "section": "Villas near Split and Makarska: the cheapest pool villas"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "€231 ($249)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 231,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 249,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- Villa Salut la Mer, Dugi Rat (Split), infinity pool, sleeps 6: from €231 ($249).",
+   "section": "Villas near Split and Makarska: the cheapest pool villas"
+  },
+  "29": {
+   "kind": "lu",
+   "text": "€247 ($267)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 247,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 267,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- Villa Ernesta, Pula, sleeps 8: from €247 ($267).",
+   "section": "Villas near Split and Makarska: the cheapest pool villas"
+  },
+  "30": {
+   "kind": "lu",
+   "text": "€262 ($283)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 262,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 283,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- Country House Dalmatian Stone, Makarska, sleeps 8: from €262 ($283).",
+   "section": "Villas near Split and Makarska: the cheapest pool villas"
+  },
+  "31": {
+   "kind": "lu",
+   "text": "€503 ($543)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 503,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 543,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- Villa Master, Buzet (inland Istria), sleeps 12: from €503 ($543).",
+   "section": "Villas near Split and Makarska: the cheapest pool villas"
+  },
+  "32": {
+   "kind": "u",
+   "text": "$157",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 157,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Brač is the big island one hour by car ferry from Split. Interhome lists 83 homes there, from $157 a night for a 3-bedroom apartment by the beach in Bol to $531 for a 6-bedroom house with a pool in Pučišća. House Villa Blanca in Bol (12 guests, 6 bedrooms) starts at $483 a night. Bol is home to Zlatni Rat beach; see our [Croatia beaches section](/croatia-trip-cost.html) for how to get there.",
+   "section": "Brač: a villa near a beach town",
+   "native": "USD"
+  },
+  "33": {
+   "kind": "u",
+   "text": "$531",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 531,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Brač is the big island one hour by car ferry from Split. Interhome lists 83 homes there, from $157 a night for a 3-bedroom apartment by the beach in Bol to $531 for a 6-bedroom house with a pool in Pučišća. House Villa Blanca in Bol (12 guests, 6 bedrooms) starts at $483 a night. Bol is home to Zlatni Rat beach; see our [Croatia beaches section](/croatia-trip-cost.html) for how to get there.",
+   "section": "Brač: a villa near a beach town",
+   "native": "USD"
+  },
+  "34": {
+   "kind": "u",
+   "text": "$483",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 483,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Brač is the big island one hour by car ferry from Split. Interhome lists 83 homes there, from $157 a night for a 3-bedroom apartment by the beach in Bol to $531 for a 6-bedroom house with a pool in Pučišća. House Villa Blanca in Bol (12 guests, 6 bedrooms) starts at $483 a night. Bol is home to Zlatni Rat beach; see our [Croatia beaches section](/croatia-trip-cost.html) for how to get there.",
+   "section": "Brač: a villa near a beach town",
+   "native": "USD"
+  },
+  "35": {
+   "kind": "u",
+   "text": "$388",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 388,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- Villa Lailah, Vrboska, 3 bedrooms: $388 a night in early April.",
+   "section": "Hvar: the most expensive island",
+   "native": "USD"
+  },
+  "36": {
+   "kind": "u",
+   "text": "$780",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 780,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- Villa Irma, Pitve, 3 bedrooms: $780 a night in mid-November.",
+   "section": "Hvar: the most expensive island",
+   "native": "USD"
+  },
+  "37": {
+   "kind": "u",
+   "text": "$1,055",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1055,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "- Villa Sadan, Pitve, 4 bedrooms: $1,055 a night in late April.",
+   "section": "Hvar: the most expensive island",
+   "native": "USD"
+  },
+  "38": {
+   "kind": "u",
+   "text": "$1,207",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1207,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "- Villa Amarant, Zavala, 5 bedrooms: $1,207 a night in early April.",
+   "section": "Hvar: the most expensive island",
+   "native": "USD"
+  },
+  "39": {
+   "kind": "u",
+   "text": "$1,682",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1682,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "- Villa Licita, Sveta Nedjelja, 3 bedrooms: $1,682 a night over New Year.",
+   "section": "Hvar: the most expensive island",
+   "native": "USD"
+  },
+  "40": {
+   "kind": "u",
+   "text": "$416",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 416,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dubrovnik has fewer villas than the islands: Marriott Homes & Villas lists 44 with pools. Villa Salt Water near the old town (4 bedrooms) was $416 a night in late March, Villa Knill (3 bedrooms) $609 in early March, Villa Orvnik in Vrbica (5 bedrooms) $1,056 before Christmas, and Villa Adrian (6 bedrooms, 14 guests) $1,192 in mid-March. For a short city stay, a villa only beats a hotel if you fill",
+   "section": "Dubrovnik: short stays close to the old town",
+   "native": "USD"
+  },
+  "41": {
+   "kind": "u",
+   "text": "$609",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 609,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Dubrovnik has fewer villas than the islands: Marriott Homes & Villas lists 44 with pools. Villa Salt Water near the old town (4 bedrooms) was $416 a night in late March, Villa Knill (3 bedrooms) $609 in early March, Villa Orvnik in Vrbica (5 bedrooms) $1,056 before Christmas, and Villa Adrian (6 bedrooms, 14 guests) $1,192 in mid-March. For a short city stay, a villa only beats a hotel if you fill",
+   "section": "Dubrovnik: short stays close to the old town",
+   "native": "USD"
+  },
+  "42": {
+   "kind": "u",
+   "text": "$1,056",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1056,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "Dubrovnik has fewer villas than the islands: Marriott Homes & Villas lists 44 with pools. Villa Salt Water near the old town (4 bedrooms) was $416 a night in late March, Villa Knill (3 bedrooms) $609 in early March, Villa Orvnik in Vrbica (5 bedrooms) $1,056 before Christmas, and Villa Adrian (6 bedrooms, 14 guests) $1,192 in mid-March. For a short city stay, a villa only beats a hotel if you fill",
+   "section": "Dubrovnik: short stays close to the old town",
+   "native": "USD"
+  },
+  "43": {
+   "kind": "u",
+   "text": "$1,192",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1192,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "Dubrovnik has fewer villas than the islands: Marriott Homes & Villas lists 44 with pools. Villa Salt Water near the old town (4 bedrooms) was $416 a night in late March, Villa Knill (3 bedrooms) $609 in early March, Villa Orvnik in Vrbica (5 bedrooms) $1,056 before Christmas, and Villa Adrian (6 bedrooms, 14 guests) $1,192 in mid-March. For a short city stay, a villa only beats a hotel if you fill",
+   "section": "Dubrovnik: short stays close to the old town",
+   "native": "USD"
+  },
+  "44": {
+   "kind": "lu",
+   "text": "€400 ($432)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 400,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 432,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Security deposit.** Expect €400 ($432) at a family villa and up to €2,000 ($2,160) at a luxury one, paid on arrival and returned when you leave.",
+   "section": "Croatia villas with pool: what the price leaves out"
+  },
+  "45": {
+   "kind": "lu",
+   "text": "€2,000 ($2,160)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 2160,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "- **Security deposit.** Expect €400 ($432) at a family villa and up to €2,000 ($2,160) at a luxury one, paid on arrival and returned when you leave.",
+   "section": "Croatia villas with pool: what the price leaves out"
+  },
+  "46": {
+   "kind": "lu",
+   "text": "€100 ($108)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 108,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **2027 tax change.** Croatia plans to raise the minimum yearly tax that landlords pay per bed in top tourist areas from €100 ($108) to €150 ($162) from 1 January 2027 (Total Croatia News and news.at, November 2026). It was not yet adopted when we checked. Landlords pay it, but it may push some 2027 rents up.",
+   "section": "Croatia villas with pool: what the price leaves out"
+  },
+  "47": {
+   "kind": "lu",
+   "text": "€150 ($162)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 150,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 162,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **2027 tax change.** Croatia plans to raise the minimum yearly tax that landlords pay per bed in top tourist areas from €100 ($108) to €150 ($162) from 1 January 2027 (Total Croatia News and news.at, November 2026). It was not yet adopted when we checked. Landlords pay it, but it may push some 2027 rents up.",
+   "section": "Croatia villas with pool: what the price leaves out"
+  },
+  "48": {
+   "kind": "lu",
+   "text": "€10 ($11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Trsteno Arboretum**: a 500-year-old garden by the sea, 19 km north-west of Dubrovnik. Entry is €10 ($11) for adults and €7 ($8) for children and students. It is open every day, 7 am to 7 pm from May to October and 8 am to 4 pm from November to April. Take a westbound Libertas suburban bus from Dubrovnik (about 20–35 minutes, €2–5 ($2–5)); sources disagree on the line number (35, 12 or 15), so ",
+   "section": "Places most visitors miss"
+  },
+  "49": {
+   "kind": "lu",
+   "text": "€7 ($8)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Trsteno Arboretum**: a 500-year-old garden by the sea, 19 km north-west of Dubrovnik. Entry is €10 ($11) for adults and €7 ($8) for children and students. It is open every day, 7 am to 7 pm from May to October and 8 am to 4 pm from November to April. Take a westbound Libertas suburban bus from Dubrovnik (about 20–35 minutes, €2–5 ($2–5)); sources disagree on the line number (35, 12 or 15), so ",
+   "section": "Places most visitors miss"
+  },
+  "50": {
+   "kind": "lu",
+   "text": "€2–5 ($2–5)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Trsteno Arboretum**: a 500-year-old garden by the sea, 19 km north-west of Dubrovnik. Entry is €10 ($11) for adults and €7 ($8) for children and students. It is open every day, 7 am to 7 pm from May to October and 8 am to 4 pm from November to April. Take a westbound Libertas suburban bus from Dubrovnik (about 20–35 minutes, €2–5 ($2–5)); sources disagree on the line number (35, 12 or 15), so ",
+   "section": "Places most visitors miss"
+  },
+  "51": {
+   "kind": "lu",
+   "text": "€670 ($724)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 670,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 724,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "October to mid-May is cheapest. Villa Retreat Istria charges €670 ($724) a night from 19 September to 18 December and €1,800 ($1,944) from 4 July to 21 August, so the same villa costs almost three times as much in high summer. For warm sea water and open pools at a lower price, aim for early June or the first week of September: the Harboki villa costs €349 ($377) in early June against €484 ($523) ",
+   "section": "Cheapest time to go"
+  },
+  "52": {
+   "kind": "lu",
+   "text": "€1,800 ($1,944)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1800,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1944,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "October to mid-May is cheapest. Villa Retreat Istria charges €670 ($724) a night from 19 September to 18 December and €1,800 ($1,944) from 4 July to 21 August, so the same villa costs almost three times as much in high summer. For warm sea water and open pools at a lower price, aim for early June or the first week of September: the Harboki villa costs €349 ($377) in early June against €484 ($523) ",
+   "section": "Cheapest time to go"
+  },
+  "53": {
+   "kind": "lu",
+   "text": "€349 ($377)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 349,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 377,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "October to mid-May is cheapest. Villa Retreat Istria charges €670 ($724) a night from 19 September to 18 December and €1,800 ($1,944) from 4 July to 21 August, so the same villa costs almost three times as much in high summer. For warm sea water and open pools at a lower price, aim for early June or the first week of September: the Harboki villa costs €349 ($377) in early June against €484 ($523) ",
+   "section": "Cheapest time to go"
+  },
+  "54": {
+   "kind": "lu",
+   "text": "€484 ($523)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 484,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 523,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "October to mid-May is cheapest. Villa Retreat Istria charges €670 ($724) a night from 19 September to 18 December and €1,800 ($1,944) from 4 July to 21 August, so the same villa costs almost three times as much in high summer. For warm sea water and open pools at a lower price, aim for early June or the first week of September: the Harboki villa costs €349 ($377) in early June against €484 ($523) ",
+   "section": "Cheapest time to go"
+  },
+  "55": {
+   "kind": "ul",
+   "text": "$176 (€163)",
+   "tpl": "${0} (€{1})",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 176,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 163,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does a villa rental in Croatia cost per night?** From about $176 (€163) a night for a small pool house near Split, outside summer. A typical 4-bedroom pool villa in Istria costs €349–€484 ($377–$523) a night in summer, and a large luxury villa can reach €1,800 ($1,944) in July and August.",
+   "section": "Frequently asked questions"
+  },
+  "56": {
+   "kind": "lu",
+   "text": "€349–€484 ($377–$523)",
+   "tpl": "€{0}–€{1} (${2}–${3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 349,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 484,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 377,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 523,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does a villa rental in Croatia cost per night?** From about $176 (€163) a night for a small pool house near Split, outside summer. A typical 4-bedroom pool villa in Istria costs €349–€484 ($377–$523) a night in summer, and a large luxury villa can reach €1,800 ($1,944) in July and August.",
+   "section": "Frequently asked questions"
+  },
+  "57": {
+   "kind": "lu",
+   "text": "€1,800 ($1,944)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1800,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1944,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much does a villa rental in Croatia cost per night?** From about $176 (€163) a night for a small pool house near Split, outside summer. A typical 4-bedroom pool villa in Istria costs €349–€484 ($377–$523) a night in summer, and a large luxury villa can reach €1,800 ($1,944) in July and August.",
+   "section": "Frequently asked questions"
+  },
+  "58": {
+   "kind": "lu",
+   "text": "€670 ($724)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 670,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 724,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**When is the cheapest time to rent a villa in Croatia?** Mid-September to mid-May. The same Istrian villa costs €670 ($724) a night in October and €1,800 ($1,944) in late July.",
+   "section": "Frequently asked questions"
+  },
+  "59": {
+   "kind": "lu",
+   "text": "€1,800 ($1,944)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1800,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1944,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**When is the cheapest time to rent a villa in Croatia?** Mid-September to mid-May. The same Istrian villa costs €670 ($724) a night in October and €1,800 ($1,944) in late July.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "12 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.08 (Trading Economics rate for 11 December, with euro prices shown where a villa quotes in euros)"
+  }
+ }
+}
