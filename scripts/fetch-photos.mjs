@@ -5,7 +5,8 @@
 //  2. Search:       { "search": "Wat Pho Bangkok", "prefix": "thailand-wat-pho", "count": 4, "source": "auto" }
 //     source: "pexels" (needs the PEXELS_API_KEY secret), "commons" (Wikimedia Commons, no key;
 //     only CC0, public domain, CC BY and CC BY-SA files are kept) or "auto" (default: Pexels first,
-//     then Commons to fill up to <count>). Downloads the top <count> landscape results
+//     then Commons, then Openverse (Flickr and other CC images, commercial use and changes allowed),
+//     to fill up to <count>). "openverse" alone is also accepted. Downloads the top <count> landscape results
 //        to photo-candidates/<prefix>-<n>.jpg and writes each one's id, photographer,
 //        photographer URL, page URL and Pexels' own alt text back into the request
 //        ("results"). A run then looks at the candidates and moves the right ones into
@@ -39,6 +40,20 @@ async function commons(query, count) {
     const lic = strip(m.LicenseShortName?.value);
     if (!ii || !OPEN.test(lic) || (ii.width || 0) < 1000) continue;
     out.push({ url: ii.thumburl || ii.url, page: ii.descriptionurl, author: strip(m.Artist?.value) || 'Unknown', license: lic, license_url: m.LicenseUrl?.value || '', alt: strip(m.ImageDescription?.value).slice(0, 200), title: p.title });
+    if (out.length >= count) break;
+  }
+  return out;
+}
+async function openverse(query, count) {
+  // Openverse (WordPress Foundation): Flickr and other CC images; only licences that allow commercial use and changes.
+  const q = new URLSearchParams({ q: query, license_type: 'commercial,modification', page_size: String(count * 3), size: 'large', mature: 'false' });
+  const res = await fetch(`https://api.openverse.org/v1/images/?${q}`, { headers: { 'User-Agent': UA } });
+  if (!res.ok) throw new Error(`Openverse HTTP ${res.status}`);
+  const out = [];
+  for (const r of (await res.json()).results || []) {
+    const lic = `${r.license === 'cc0' || r.license === 'pdm' ? r.license.toUpperCase() : 'CC ' + String(r.license).toUpperCase()} ${r.license_version || ''}`.trim();
+    if (!/^(CC0|PDM|CC BY(-SA)?( [\d.]+)?)$/.test(lic) || (r.width || 0) < 1000) continue;
+    out.push({ url: r.url, page: r.foreign_landing_url, author: r.creator || 'Unknown', license: lic, license_url: r.license_url || '', alt: r.title || '', title: r.title || '', provider: r.provider });
     if (out.length >= count) break;
   }
   return out;
@@ -79,6 +94,16 @@ for (const r of list) {
           r.results.push({ file: `photo-candidates/${file}`, source: 'commons', author: c.author, license: c.license, license_url: c.license_url, page: c.page, alt: c.alt, title: c.title });
           got++;
         }
+      }
+      if ((src === 'openverse' || src === 'auto') && r.results.length < count) {
+        try {
+          for (const c of await openverse(r.search, count - r.results.length)) {
+            const file = `${r.prefix}-${++n}.jpg`;
+            try { await saveUrl(c.url, path.join(root, 'photo-candidates', file)); } catch (e) { n--; continue; }
+            r.results.push({ file: `photo-candidates/${file}`, source: 'openverse', provider: c.provider, author: c.author, license: c.license, license_url: c.license_url, page: c.page, alt: c.alt, title: c.title });
+            got++;
+          }
+        } catch (e) { notes.push(String(e.message || e)); }
       }
       if (notes.length) r.notes = notes.join('; ');
       if (!r.results.length) throw new Error('no results' + (notes.length ? ` (${notes.join('; ')})` : ''));
