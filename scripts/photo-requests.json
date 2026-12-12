@@ -1790,30 +1790,205 @@
   "search": "Chichen Itza",
   "prefix": "mexico-chichen-itza-alt",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/mexico-chichen-itza-alt-1.jpg",
+    "source": "commons",
+    "author": "Daniel Schwen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+    "alt": "El Castillo (pyramid of Kukulcán) in Chichén Itzá",
+    "title": "File:Chichen Itza 3.jpg"
+   },
+   {
+    "file": "photo-candidates/mexico-chichen-itza-alt-2.jpg",
+    "source": "commons",
+    "author": "Daniel Schwen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_2.jpg",
+    "alt": "El Castillo (pyramidd of Kukulcán) in Chichén Itzá",
+    "title": "File:Chichen Itza 2.jpg"
+   },
+   {
+    "file": "photo-candidates/mexico-chichen-itza-alt-3.jpg",
+    "source": "commons",
+    "author": "Daniel Schwen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_1.jpg",
+    "alt": "Temple of Warriors in Chichén Itzá, Mexico.",
+    "title": "File:Chichen Itza 1.jpg"
+   },
+   {
+    "file": "photo-candidates/mexico-chichen-itza-alt-4.jpg",
+    "source": "commons",
+    "author": "Fcb981",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_Observatory_2_1.jpg",
+    "alt": "El Caracol at Chichen Itza",
+    "title": "File:Chichen Itza Observatory 2 1.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Cancun beach hotel zone",
   "prefix": "mexico-cancun-beach-alt",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/mexico-cancun-beach-alt-1.jpg",
+    "source": "commons",
+    "author": "Luka Peternel",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cancun-beach-Mexico-2016-Luka-Peternel.jpg",
+    "alt": "View of white sand beaches of Cancún. The view is from the southern tip of the coast and faces north-east.",
+    "title": "File:Cancun-beach-Mexico-2016-Luka-Peternel.jpg"
+   },
+   {
+    "file": "photo-candidates/mexico-cancun-beach-alt-2.jpg",
+    "source": "commons",
+    "author": "CesarNS1980",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hotel_near_Cancun_Beach.jpg",
+    "alt": "Сентябрь 2023 года. Отель рядом с пляжем в Канкуне в Мексике. Закат",
+    "title": "File:Hotel near Cancun Beach.jpg"
+   },
+   {
+    "file": "photo-candidates/mexico-cancun-beach-alt-3.jpg",
+    "source": "commons",
+    "author": "Alfonzo Buscemi",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cancun_Hotel_Zone_at_VCI_-_panoramio.jpg",
+    "alt": "Cancun Hotel Zone at VCI",
+    "title": "File:Cancun Hotel Zone at VCI - panoramio.jpg"
+   },
+   {
+    "file": "photo-candidates/mexico-cancun-beach-alt-4.jpg",
+    "source": "commons",
+    "author": "Alfonzo Buscemi",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Islander,_Hotel_Zone,_Cancun_-_panoramio.jpg",
+    "alt": "Royal Islander, Hotel Zone, Cancun",
+    "title": "File:Royal Islander, Hotel Zone, Cancun - panoramio.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Ribeira Porto",
   "prefix": "portugal-porto-ribeira-alt",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/portugal-porto-ribeira-alt-1.jpg",
+    "source": "commons",
+    "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dornas_no_porto_de_Agui%C3%B1o._Ribeira._Galiza_R31.jpg",
+    "alt": "Boats in Aguiño, Ribeira, Galicia (Spain)",
+    "title": "File:Dornas no porto de Aguiño. Ribeira. Galiza R31.jpg"
+   },
+   {
+    "file": "photo-candidates/portugal-porto-ribeira-alt-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Ribeira_from_Cais_de_Gaia,_20250605_1628_9890.jpg",
+    "alt": "View from Cais de Gaia of Ribeira, the historic riverside district of Porto, located along the Douro River",
+    "title": "File:View of Ribeira from Cais de Gaia, 20250605 1628 9890.jpg"
+   },
+   {
+    "file": "photo-candidates/portugal-porto-ribeira-alt-3.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rabelo_boats_and_Ribeira_seen_from_Cais_de_Gaia,_20250605_1623_9879.jpg",
+    "alt": "View from Cais de Gaia towards Ribeira in Porto, with traditional rabelo boats in the foreground and Porto Cathedral in the background",
+    "title": "File:Rabelo boats and Ribeira seen from Cais de Gaia, 20250605 1623 9879.jpg"
+   },
+   {
+    "file": "photo-candidates/portugal-porto-ribeira-alt-4.jpg",
+    "source": "commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ribeira_da_Janela_(Madeira,_Portugal),_Ilheus_da_Rib_--_2025_--_1582.jpg",
+    "alt": "Rock formation “Ilheus da Rib,“ Ribeira da Janela, Madeira, PortugalBetween November 11 and 13, 2025, storm Claudia swept across the region. During these days and the days that followed, the storm cau",
+    "title": "File:Ribeira da Janela (Madeira, Portugal), Ilheus da Rib -- 2025 -- 1582.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Pula Arena Istria",
   "prefix": "croatia-pula-istria",
   "count": 3,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/croatia-pula-istria-1.jpg",
+    "source": "commons",
+    "author": "Orlovic",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Arena_pula_inside.JPG",
+    "alt": "The amphiteathre in Pula, Croatia.",
+    "title": "File:Arena pula inside.JPG"
+   },
+   {
+    "file": "photo-candidates/croatia-pula-istria-2.jpg",
+    "source": "commons",
+    "author": "Rosholinux",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pula_Arena_2.jpg",
+    "alt": "Pula Arena (Roman amphitheatre in Pula, Croatia)",
+    "title": "File:Pula Arena 2.jpg"
+   },
+   {
+    "file": "photo-candidates/croatia-pula-istria-3.jpg",
+    "source": "commons",
+    "author": "Michael Bechtold",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pula_Arena,_Istria,_Croatia.JPG",
+    "alt": "Roman Arena in Pula, Istria, Croatia",
+    "title": "File:Pula Arena, Istria, Croatia.JPG"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Dubrovnik Lapad bay",
   "prefix": "croatia-dubrovnik-lapad",
   "count": 3,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/croatia-dubrovnik-lapad-1.jpg",
+    "source": "commons",
+    "author": "Flora Jakšić",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Flora_Jak%C5%A1i%C4%87_-_A_View_of_Lapad_Bay.jpg",
+    "alt": "",
+    "title": "File:Flora Jakšić - A View of Lapad Bay.jpg"
+   }
+  ],
+  "status": "done"
  }
 ]
