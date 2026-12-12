@@ -45,8 +45,11 @@
    "plan": "Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'angkor wat tickets' 10K-100K, 'cambodia itinerary', 'things to do in cambodia', 'best time to visit cambodia', 'cambodia travel' 1K-10K each (Low); 'cambodia trip cost' 100-1K. Ahrefs KD (US): cambodia itinerary 0, things to do in cambodia 2, angkor wat tickets 20.",
    "title": "Cambodia Itinerary 2027: Things to Do, Angkor Wat Tickets and Real Costs",
    "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. H2s for Angkor Wat tickets (price per pass, where to buy), things to do, best time to visit. Currency USD unless riel dominates.",
-   "status": "claimed",
-   "claimedAt": "2026-12-12T08:12:29.057Z"
+   "status": "done",
+   "claimedAt": "2026-12-12T08:12:29.057Z",
+   "doneAt": "2026-12-12T08:22:23.001Z",
+   "prices": 79,
+   "note": "3 Pexels photos (Angkor Wat, Bayon, Ta Prohm); no clearly labelled Phnom Penh photo found. Currency key KHR (riel) for the extractor, but every price is marked native USD so --fx riel moves do not change dollar prices. Angkor Pass validity conflicts (3-day within 7 vs 10 days), both shown. Thailand land border reported closed (Phnom Penh Newsroom, Nov 2026), mentioned with a check-advice line. No Tiqets/Klook links: no Cambodia entries and no country mapping for Cambodia. No flight price shown (no source checked)."
   },
   {
    "id": 4,

@@ -49,7 +49,7 @@ Thailand is the ultimate travel playground—think stunning beaches, lively citi
 - **Pro Tip**: Cover your shoulders and knees when visiting temples. Trust me, you’ll blend right in!
 - **Weekly Budget**: $420–$700
 
-**3. [Cambodia](/2024/09/your-ultimate-travel-guide-to-cambodia.html)**
+**3. [Cambodia](/cambodia-itinerary.html)**
 
 ![Top 10 Cheapest Destinations: Affordable, Unforgettable, and Worth It!](/images/9d35f12869d6.webp)
 
