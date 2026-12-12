@@ -269,7 +269,7 @@
    "path": "",
    "plan": "",
    "title": "",
-   "must": "FINAL QA: clean build; every redirect line resolves; grep src for links to deleted old URLs and fix them; every new post has a src/data/prices JSON and node scripts/prices/apply.mjs runs clean; write docs/rewrite-report.md (one line per item: URL, plan row, prices in DB, photos).",
+   "must": "FINAL QA: clean build; every redirect line resolves; grep src for links to deleted old URLs and fix them; every new post has a src/data/prices JSON and node scripts/prices/apply.mjs runs clean; write docs/rewrite-report.md (one line per item: URL, plan row, prices in DB, photos). Also check photos site-wide: no image file used by two posts, and no near-identical pair (pip install imagehash; phash distance 8 or less), then replace any found with new free photos.",
    "status": "todo"
   }
  ]

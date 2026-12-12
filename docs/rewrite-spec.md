@@ -32,6 +32,7 @@ Each queue item names the plan row it is built for ("plan"), the target title ("
 - Captions: `![alt text](/images/<file>)` then for Pexels `*Place, City, Country · Photo: [Photographer](<page link>) on [Pexels](https://www.pexels.com)*`, for Commons and Openverse `*Place, City, Country · Photo: [Author](<page link>), [<license>](<license_url>), via Wikimedia Commons*` (or `via Flickr` / the result's `provider`). Set `heroImage` to the best one.
 - Search requests use `"source": "auto"` (Pexels first, then Commons, then Openverse). For a named hotel, resort or small landmark, Commons usually has it when Pexels does not.
 - Hotels, villas and resorts: use a Commons photo of the property itself when one exists under an open licence; otherwise use photos of the area (Palm Jumeirah, a Brač bay) captioned as the area, never as a hotel.
+- Never reuse a photo that another post already uses (grep `src/content/posts` for the file name), and never use two near-identical shots in one post. Each post gets its own photos.
 - Minimum 4 photos per post, aim for 6. If a search returns nothing usable, try a wider or local-language name once (Zlatni Rat -> "Bol Brač beach"); if still nothing, set the item's `"photos": "needed"` and list the missing places in its note. If the Action reports "PEXELS_API_KEY secret is not set", fall back to WebSearch `site:pexels.com <place>` + WebFetch for IDs.
 
 ## Prices (the most important part)
