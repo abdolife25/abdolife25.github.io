@@ -30,7 +30,7 @@ Vietnam is a paradise for budget travelers, offering stunning landscapes, rich c
 - **Pro Tip**: Always ask before snapping photos of locals, especially in rural areas. It’s all about respect!
 - **Weekly Budget**: $350–$490
 
-**2. [Thailand](/2024/09/your-ultimate-travel-guide-to-thailand.html)**
+**2. [Thailand](/best-things-to-do-in-thailand.html)**
 
 ![Top 10 Cheapest Destinations: Affordable, Unforgettable, and Worth It!](/images/f233eebbf679.webp)
 

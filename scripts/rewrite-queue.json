@@ -113,8 +113,12 @@
    "plan": "Content Plan #23 (week 5, High, demand 24,071): 'Rebuild the old post; keep its URL working.' Ahrefs KD (US): things to do in thailand 2.",
    "title": "Best Things to Do in Thailand: A Budget List with Real Prices",
    "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency THB (add support).",
-   "status": "claimed",
-   "claimedAt": "2026-12-12T12:12:31.825Z"
+   "status": "done",
+   "claimedAt": "2026-12-12T12:12:31.825Z",
+   "doneAt": "2026-12-12T12:17:35.453Z",
+   "prices": 75,
+   "photos": "needed",
+   "note": "9 sights ranked by ticket price, cheapest first (no single rating source covers all). 2 Pexels photos (Grand Palace, Wat Arun); no clearly labelled Pexels photos of Ayutthaya, White Temple, Doi Suthep or Phi Phi found, so more photos needed. Added THB support to the price scripts (ECB list). Conflicts shown: Wat Pho 300 vs 200 baht, Wat Arun 200 vs 100 baht (Khao San Road lower). Doi Suthep temple fee 30 baht from one 2026 traveler account. Tourist entry fee: not charged yet; 450 baht planned for early 2027 (VnExpress Aug 2026). Visa-free length not verified today, so the page tells readers to check with the embassy. No Tiqets/Klook product links: no Thailand entries in tiqets.json/klook.json and no th country mapping; generic Klook CTA used. Compensair tip added. Old link in cheapest-destinations post updated."
   },
   {
    "id": 8,
