@@ -108,7 +108,7 @@ Take the morning train back to Bucharest (about {{p:56}}) and leave a margin bef
 - **Strada Sforii, Brașov.** One of the narrowest streets in Europe, a short walk from Council Square, near Catherine's Gate. It is free.
 - **Sinaia Monastery.** A 17th-century monastery on the walk from Sinaia town up to Peleș, quiet even when the castle is busy.
 
-## Romania by the sea: Constanța and the Black Sea
+## Constanța, Romania: the Black Sea add-on
 
 If you want a beach, add two or three days on the Black Sea after Bucharest. The InterRegio train from Bucharest to Constanța takes about 2 hours 15 minutes to 2 hours 30 minutes and cost {{p:59}} in second class on the fares reported in December 2025. In Constanța, the Art Nouveau Casino on the seafront reopened after restoration. A full visit costs {{p:60}} for adults on the 2025 price list, Wednesday to Sunday.
 
@@ -128,9 +128,9 @@ For Romania travel rules, start with this: Romania is in the Schengen Area, so t
 
 **What are the best things to do in Romania for a first trip?** Bucharest's Palace of Parliament, Brașov's old town, Peleș Castle in Sinaia, Bran Castle and the walled town of Sighișoara. All five fit into the 7-day route above.
 
-**Is Romania good for budget travel?** Yes. Romania budget travel is cheap by European standards. Hostel beds start at about {{p:71}} in Bucharest and a cheap restaurant meal costs about {{p:72}}.
+**Is Romania budget travel cheap?** Yes, by European standards. Hostel beds start at about {{p:71}} in Bucharest and a cheap restaurant meal costs about {{p:72}}.
 
-**How much is the train from Bucharest to Brașov?** About {{p:73}} on the InterRegio, including the seat reservation. The trip takes about 2 hours 30 minutes.
+**What is the Romania trip cost per day?** About {{p:12}} on a tight budget and {{p:13}} at mid-range, flights not included. Beds and food are the cheapest parts; castle tickets and trains add the most.
 
 **Which is better, Peleș or Bran Castle?** Peleș, for its rooms. Bran is famous for the Dracula story but is smaller and busier. Peleș costs {{p:74}} and Bran {{p:75}}.
 
