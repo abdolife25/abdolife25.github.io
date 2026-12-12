@@ -28,8 +28,12 @@
    "plan": "Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'things to do in bucharest' 10K-100K (High competition) - the strongest Romania keyword, so the Bucharest post becomes its own page. Ahrefs KD (US): things to do in bucharest 3.",
    "title": "Things to Do in Bucharest: What Is Worth Your Money and What Is Not",
    "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Link to /romania-trip-cost.html. Currency RON.",
-   "status": "claimed",
-   "claimedAt": "2026-12-12T07:12:36.941Z"
+   "status": "done",
+   "claimedAt": "2026-12-12T07:12:36.941Z",
+   "doneAt": "2026-12-12T07:17:23.193Z",
+   "prices": 57,
+   "photos": "needed",
+   "note": "1 Pexels photo (Palace of the Parliament); Pexels search showed no other clearly labelled Bucharest landmarks, so more photos needed. Village Museum price conflicts (30 vs 40 lei), both shown. Metro fare: 5 lei per the June 2026 cancellation report, bucharest.ro still says 7 lei, both shown. No ticket price found for Mogosoaia or Therme transport. Added Tiqets Ceausescu Mansion entry and Romania (ro) to tiqets-links.mjs."
   },
   {
    "id": 3,
