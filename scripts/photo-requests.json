@@ -21,14 +21,17 @@
  },
  {
   "pexels": 17853910,
-  "file": "romania-peles-castle-sinaia.jpg"
+  "file": "romania-peles-castle-sinaia.jpg",
+  "status": "done"
  },
  {
   "pexels": 18703670,
-  "file": "romania-bran-castle.jpg"
+  "file": "romania-bran-castle.jpg",
+  "status": "done"
  },
  {
   "pexels": 19349866,
-  "file": "romania-sighisoara-clock-tower.jpg"
+  "file": "romania-sighisoara-clock-tower.jpg",
+  "status": "done"
  }
 ]
