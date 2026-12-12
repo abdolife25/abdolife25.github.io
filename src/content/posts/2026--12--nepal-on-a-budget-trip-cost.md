@@ -102,6 +102,12 @@ Most first trips are only Kathmandu and Pokhara. These are cheap to add and far 
 
 ## Beyond the week: Chitwan and trekking
 
+![A greater one-horned rhino mother and calf grazing in Chitwan National Park](/images/nepal-chitwan-rhino.jpg)
+*Chitwan National Park, Nepal · Photo: [Aditya Pal](https://commons.wikimedia.org/wiki/File:Greater_one-horned_rhinoceros_at_Chitwan.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
+![Blue ridges fading into mist seen from a trail in the Annapurna Conservation Area](/images/nepal-annapurna-mardi.jpg)
+*Annapurna Conservation Area near Mardi Himal, Nepal · Photo: [Anuppanthi](https://commons.wikimedia.org/wiki/File:Annapurna_Conservation_Area_Mardi.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
 **Chitwan National Park** is the best add-on if you want wildlife: rhinos, elephants and, with luck, a tiger. The park fee for foreigners is {{p:54}} per day plus 13% VAT, about {{p:55}} a day, according to the Nepal Tourism Board. A shared jeep safari is about {{p:56}}.
 
 **Trekking** is why many people come. The Annapurna Conservation Area permit is {{p:57}}, about {{p:58}}. Since April 2023, Nepal has required foreign trekkers in national parks and conservation areas to hire a licensed guide. Reports from the Annapurna region say enforcement varies, and the rules around the TIMS card have also changed more than once, so check the latest rules with the Nepal Tourism Board before you plan a trek, and budget for a guide.

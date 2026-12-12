@@ -1785,5 +1785,35 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "search": "Chichen Itza",
+  "prefix": "mexico-chichen-itza-alt",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Cancun beach hotel zone",
+  "prefix": "mexico-cancun-beach-alt",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Ribeira Porto",
+  "prefix": "portugal-porto-ribeira-alt",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Pula Arena Istria",
+  "prefix": "croatia-pula-istria",
+  "count": 3,
+  "source": "auto"
+ },
+ {
+  "search": "Dubrovnik Lapad bay",
+  "prefix": "croatia-dubrovnik-lapad",
+  "count": 3,
+  "source": "auto"
  }
 ]

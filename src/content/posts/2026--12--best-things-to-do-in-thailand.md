@@ -33,13 +33,28 @@ The order is by price, from free to expensive. No single rating site covers all 
 
 **1. Street food and night markets.** A street meal costs {{p:14}} and a pad thai {{p:15}}. A meal in a local restaurant is {{p:16}}. Walking a night market costs nothing, so this is the best value in the country.
 
+![Grilled sausages, fish balls and chicken skewers on a Thai street food stall](/images/thailand-street-food-skewers.jpg)
+*Street food stall, Thailand · Photo: [Per Meistrup](https://commons.wikimedia.org/wiki/File:FishBall-ChickenStick-Sausage_IMG_7461.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
 **2. Doi Suthep.** The hilltop temple above Chiang Mai charges foreigners {{p:17}}, according to one 2026 guide. A red songthaew (a shared pick-up truck taxi) is about {{p:18}} each way per person once about ten people fill it. Chiang Mai Citylife reports that the national park fee of {{p:19}} for foreign adults, charged since 1 October 2025, covers the trails and waterfalls, not the temple by the main road.
+
+![The golden chedi of Wat Phra That Doi Suthep against a blue sky](/images/thailand-doi-suthep.jpg)
+*Wat Phra That Doi Suthep, Chiang Mai, Thailand · Photo: [ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - เทวประภาส มากคล้าย](https://commons.wikimedia.org/wiki/File:Phra_That_Doi_Suthep_01.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons*
 
 **3. Ayutthaya.** The old capital is an easy day trip from Bangkok. Each major temple charges foreigners {{p:20}}, or a combined ticket covers seven sites for {{p:21}}. A third-class train from Bangkok is {{p:22}}, a bicycle rents for {{p:23}} a day, and a tuk-tuk from the station to the park is about {{p:24}}. Buy the combined ticket only if you will see five or more temples.
 
+![Red-brick prang and ruined walls at Wat Mahathat in Ayutthaya](/images/thailand-ayutthaya-wat-mahathat.jpg)
+*Wat Mahathat, Ayutthaya, Thailand · Photo: [Diego Delso](https://commons.wikimedia.org/wiki/File:Templo_Mahathat,_Ayutthaya,_Tailandia,_2013-08-23,_DD_06.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
+
 **4. Golden Mount.** The hilltop temple in the old city costs {{p:25}} and gives one of the best free-feeling views of Bangkok for the price.
 
+![The golden chedi on top of the Golden Mount at Wat Saket](/images/thailand-golden-mount.jpg)
+*Golden Mount (Wat Saket), Bangkok, Thailand · Photo: [Vyacheslav Argenberg](https://commons.wikimedia.org/wiki/File:Wat_Saket,_Golden_Mount,_Bangkok,_Thailand.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons*
+
 **5. White Temple.** Wat Rong Khun doubled its fee for foreign visitors to {{p:26}} from 1 January 2026, according to Khaosod English. Visitors aged 70 and over and children under 120 cm go free. Some 2026 blog posts still show the old fee, so do not trust those.
+
+![The all-white Wat Rong Khun reflected in its pond](/images/thailand-white-temple.jpg)
+*Wat Rong Khun (White Temple), Chiang Rai, Thailand · Photo: [Chainwit.](https://commons.wikimedia.org/wiki/File:Chiang_Rai_-_Wat_Rong_Khun_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%B8%E0%B9%88%E0%B8%99_(2026)_-_img_11.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons*
 
 **6. Wat Arun.** In Your Pocket and Your Thai Guide list {{p:27}}, and In Your Pocket says a small bottle of water is included. Khao San Road lists about {{p:28}}. Take the cross-river ferry from Tha Tien pier, about {{p:29}}.
 
@@ -48,7 +63,13 @@ The order is by price, from free to expensive. No single rating site covers all 
 
 **7. Wat Pho.** The temple of the reclining Buddha is {{p:30}} according to In Your Pocket and Your Thai Guide, but Khao San Road lists about {{p:31}}. It opens about 8:00 to 18:30. It is next to the Grand Palace, so do the two on one morning.
 
+![The gold-covered Reclining Buddha inside Wat Pho](/images/thailand-wat-pho-reclining-buddha.jpg)
+*Reclining Buddha, Wat Pho, Bangkok, Thailand · Photo: [Diego Delso](https://commons.wikimedia.org/wiki/File:Wat_Pho,_Bangkok,_Tailandia,_2013-08-22,_DD_06.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
+
 **8. Koh Phi Phi.** A ferry from Phuket is {{p:32}} one way and a speedboat {{p:33}}. From Krabi a ferry is {{p:34}}. Add a {{p:35}} pier fee at Tonsai and the Maya Bay park fee of {{p:36}}, cash only. Visit Thailand Today says Maya Bay is closed from 1 August to 30 September. The Phuket News reported that Phuket–Phi Phi boat and tour operators raised prices by up to {{p:37}} from 5 April 2026, so older price lists are too low.
+
+![Long-tail boats on the white sand of Maya Bay below limestone cliffs](/images/thailand-maya-bay.jpg)
+*Maya Bay, Koh Phi Phi Leh, Thailand · Photo: [Diego Delso](https://commons.wikimedia.org/wiki/File:Playa_Maya,_Ko_Phi_Phi,_Tailandia,_2013-08-19,_DD_13.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
 
 **9. Grand Palace.** The ticket is {{p:38}} on the official site. It covers the palace, the Temple of the Emerald Buddha and the Queen Sirikit Museum of Textiles. Tickets are sold from 8:30 to 15:30 and the grounds close at 16:30. The ticket also covers one visit to the Arts of the Kingdom Museum at Koh Kerd within 7 days. Shoulders and knees must be covered: no sleeveless tops, shorts, short skirts or torn trousers.
 

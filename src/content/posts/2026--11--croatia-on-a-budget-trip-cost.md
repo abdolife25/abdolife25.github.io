@@ -78,6 +78,9 @@ The bus from Split to Dubrovnik takes about 3 hours 45 minutes, and FlixBus fare
 
 ## Camping in Croatia on a budget
 
+![Tents under pine trees at a seaside campsite on Brač](/images/croatia-brac-campsite.jpg)
+*Campsite near Supetar, Brač, Croatia · Photo: [Falk2](https://commons.wikimedia.org/wiki/File:J32_553_Supetar,_Zeltplatz_%C2%BBWaterman_Beach_Village%C2%AB.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
 Camping in Croatia is not the cheap option it is in most of Europe. PiNCAMP's 2026 price check put Croatia at the top of its list, with an average peak-season night of {{p:59}} against a European average of {{p:60}}. That figure is for a family (two adults and a child) on a caravan or motorhome pitch, not a tent. A separate June 2026 report in Total Croatia gave about {{p:61}} a night for two adults in peak summer, but it does not name its source, so treat the two as a range.
 
 The saving comes from the season and the region, not the tent:
@@ -104,6 +107,15 @@ These seven beaches are listed from the quickest to reach to the longest trip, s
 5. **Zlatni Rat, Bol (Brač island).** The pebble spit that changes shape with the wind. Take the Jadrolinija ferry from Split to Supetar (50 minutes, {{p:74}} per adult), then the Arriva bus to Bol (about 1 hour 15 minutes, {{p:75}}), and walk 20–30 minutes west along the promenade. From mid-May to September a Kapetan Luka catamaran goes direct from Split to Bol for {{p:76}}.
 6. **Stiniva, Vis island.** A small cove inside high cliffs. The Split–Vis Jadrolinija ferry costs {{p:77}} from June to September and {{p:78}} the rest of the year. From the island the path down is steep; a taxi boat is the easier way in, so go early.
 7. **Sakarun, Dugi Otok.** About 800 metres of white pebbles and shallow water, good for children. The Jadrolinija ferry from Zadar to Brbinj takes 1 hour 40 minutes, and the 2026 price list shows {{p:79}} one way per adult (we read this from the PDF list, so check it when you book). From Brbinj you need a car or the local bus to reach the beach.
+
+![The pine-topped Kamen Brela rock in clear water off Brela](/images/croatia-brela-punta-rata.jpg)
+*Kamen Brela rock near Punta Rata, Brela, Croatia · Photo: [Berthold Werner](https://commons.wikimedia.org/wiki/File:Brela_BW_2024-10-04_16-50-10.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
+![Aerial view of the curving pebble spit of Zlatni Rat beach](/images/croatia-zlatni-rat.jpg)
+*Zlatni Rat beach, Bol, Brač, Croatia · Photo: [Marin0110](https://commons.wikimedia.org/wiki/File:Zlatni_rat_beach_twist_-_Bol_Brac_Croatia.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
+![Aerial view of the cliff-framed Stiniva cove on Vis](/images/croatia-stiniva-vis.jpg)
+*Stiniva cove, Vis island, Croatia · Photo: [dronepicr](https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Adriatic_Sea_at_Stiniva_Bay_on_Vis_island_in_Croatia_(48608804397).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons*
 
 **Booking tips.** Buy ferry tickets on the Jadrolinija website or app the day before in July and August, because a bought ticket reserves your place on that boat. Catamarans for foot passengers sell out first. Fares for Dugi Otok and Lokrum boats in winter are limited or suspended, so check before you plan a day trip from November to March.
 

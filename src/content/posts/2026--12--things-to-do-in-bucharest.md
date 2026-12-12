@@ -29,6 +29,18 @@ heroImage: "/images/romania-bucharest-palace-of-parliament.jpg"
 
 **1. The Old Town and Calea Victoriei.** The best things here are free. Walk the lanes of the Old Town (Lipscani), step into the courtyard of Stavropoleos Monastery, then follow Calea Victoriei, the city's grand old avenue, past the Romanian Athenaeum (the round concert hall) to Revolution Square, where Ceaușescu gave his last speech in December 1989. A coffee on the way is about {{p:8}} according to ViaTravelers.
 
+![The domed concert hall of the Romanian Athenaeum with its columned front](/images/romania-bucharest-athenaeum.jpg)
+*Romanian Athenaeum, Bucharest, Romania · Photo: [Diego Delso](https://commons.wikimedia.org/wiki/File:Ateneo_Rumano,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_74.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
+![The carved stone arches of Stavropoleos Church in Bucharest Old Town](/images/romania-bucharest-stavropoleos.jpg)
+*Stavropoleos Church, Old Town, Bucharest, Romania · Photo: [Neoclassicism Enthusiast](https://commons.wikimedia.org/wiki/File:The_Stavropoleos_Church_and_Monastery_from_downtown_Bucharest_(Romania).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
+![People walking down the cobbled Strada Lipscani in Bucharest Old Town](/images/romania-bucharest-lipscani.jpg)
+*Strada Lipscani, Old Town, Bucharest, Romania · Photo: [Joe Mabel](https://commons.wikimedia.org/wiki/File:Bucharest_-_looking_west_on_Strada_Lipscani_from_roughly_in_front_of_no._70.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
+![An ornate early-1900s building with a spire on Calea Victoriei](/images/romania-bucharest-calea-victoriei.jpg)
+*Calea Victoriei, Bucharest, Romania · Photo: [Neoclassicism Enthusiast](https://commons.wikimedia.org/wiki/File:56_Calea_Victoriei,_Bucharest_(03).jpg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), via Wikimedia Commons*
+
 **2. The Palace of the Parliament.** One of the largest administrative buildings in the world. The standard tour is {{p:9}} for adults and {{p:10}} for students, on the visitor office's price list. It is not sold online. You book by phone at least one day ahead (Monday to Friday, so a Monday visit is booked on Friday), pay at the desk on the day and show a passport or ID card. A driver's licence is not accepted.
 
 ![The ornate facade of the Palace of the Parliament under a clear blue sky](/images/romania-bucharest-palace-of-parliament.jpg)
@@ -36,7 +48,13 @@ heroImage: "/images/romania-bucharest-palace-of-parliament.jpg"
 
 **3. The National Village Museum.** Old farmhouses, churches and mills from all over Romania, set up in the open air beside King Michael I Park. Sources differ: a 2024 article lists {{p:11}} for adults, while bucharest.ro's 2026 guide and WhichMuseum list {{p:12}}. Budget for {{p:13}}. It is open Wednesday to Sunday.
 
+![A whitewashed village house with blue windows at the open-air National Village Museum](/images/romania-bucharest-village-museum.jpg)
+*National Village Museum, Bucharest, Romania · Photo: [Pudelek (Marcin Szala)](https://commons.wikimedia.org/wiki/File:Bucharest_-_Village_Museum_6.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
+
 **4. The parks.** Cișmigiu Gardens in the centre and King Michael I Park (still often called Herăstrău) in the north are free and good for an afternoon break.
+
+![Willows and a small bridge over the lake in Cișmigiu Gardens](/images/romania-bucharest-cismigiu.jpg)
+*Cișmigiu Gardens, Bucharest, Romania · Photo: [Mastermindsro](https://commons.wikimedia.org/wiki/File:Cismigiu-Garden-Bucharest-3.jpg), [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons*
 
 **5. The National Museum of Art of Romania.** It sits in the former royal palace on Revolution Square. Bucharest.ro lists {{p:14}} depending on which galleries and tours you choose. It is closed on Mondays and Tuesdays.
 

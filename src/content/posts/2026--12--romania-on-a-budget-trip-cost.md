@@ -65,9 +65,15 @@ Bran Castle is the one to check. A Romanian guide checked in February 2026 lists
 
 #### Days 1–2: Bucharest
 
+![The Romanian Athenaeum concert hall in Bucharest under a blue sky](/images/romania-bucharest-athenaeum-garden.jpg)
+*Romanian Athenaeum, Bucharest, Romania · Photo: [Diego Delso](https://commons.wikimedia.org/wiki/File:Ateneo_Rumano,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_73.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
 Spend day 1 in the Old Town and on Calea Victoriei, the city's grand old avenue. On day 2, take the standard tour of the Palace of Parliament ({{p:42}}), one of the largest administrative buildings in the world. Book it by phone the day before. The metro is the cheapest way across the city at {{p:43}} a ride. A planned rise to {{p:44}} was cancelled in June 2026. For the full list of Bucharest sights, free options and a one-day route, see our guide to [things to do in Bucharest](/things-to-do-in-bucharest.html).
 
 #### Day 3: train to Brașov
+
+![Red roofs around Council Square in Brașov, seen from Tâmpa Mountain](/images/romania-brasov-council-square.jpg)
+*Council Square, Brașov, Romania · Photo: [Andrei Stroe](https://commons.wikimedia.org/wiki/File:RO_BV_Council_Square_from_Tampa.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
 The InterRegio train from Bucharest Nord to Brașov takes about 2 hours 30 minutes and costs {{p:45}} for second class plus a {{p:46}} seat reservation, about {{p:47}} in all, on the CFR fares in force since December 2025. In Brașov, walk the Council Square and visit the Black Church ({{p:48}}), one of the largest Gothic churches in southeastern Europe. In the evening, ride the Tâmpa cable car ({{p:49}} return) or hike up the mountain for free for the view over the red roofs.
 
@@ -109,6 +115,9 @@ Take the morning train back to Bucharest (about {{p:56}}) and leave a margin bef
 - **Sinaia Monastery.** A 17th-century monastery on the walk from Sinaia town up to Peleș, quiet even when the castle is busy.
 
 ## Constanța, Romania: the Black Sea add-on
+
+![The Art Nouveau Constanța Casino on the Black Sea at blue hour](/images/romania-constanta-casino.jpg)
+*Constanța Casino, Constanța, Romania · Photo: [Diego Delso](https://commons.wikimedia.org/wiki/File:Casino_de_Constanza,_Constanza,_Rumania,_2016-05-27,_DD_01-03_HDR.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
 If you want a beach, add two or three days on the Black Sea after Bucharest. The InterRegio train from Bucharest to Constanța takes about 2 hours 15 minutes to 2 hours 30 minutes and cost {{p:59}} in second class on the fares reported in December 2025. In Constanța, the Art Nouveau Casino on the seafront reopened after restoration. A full visit costs {{p:60}} for adults on the 2025 price list, Wednesday to Sunday.
 

@@ -6,7 +6,7 @@ pubDate: "2024-05-22T17:47:00Z"
 updatedDate: "2026-12-12T13:00:00Z"
 labels: ["Croatia", "Splurge", "Europe"]
 path: "/croatia-villa-rental.html"
-heroImage: "/images/croatia-hvar-harbour-view.jpg"
+heroImage: "/images/croatia-stari-grad-hvar.jpg"
 ---
 
 **Villa rental in Croatia costs from about {{p:1}} a night for a small pool house near Split to {{p:2}} a night for a large Istrian villa in July, and Istria gives the most villa for the money.** This is a splurge pick for readers with a bonus to spend. If you want Croatia for less, read our [Croatia trip cost guide](/croatia-trip-cost.html) instead.
@@ -33,14 +33,14 @@ Counts and prices are what each site showed on 12 December 2026. The Hvar and Du
 
 ## Villa rental in Istria: the best value
 
+![Aerial view of the hilltop town of Motovun above the Istrian countryside](/images/croatia-motovun-istria.jpg)
+*Motovun, Istria, Croatia · Photo: [Ekaterina Polischuk](https://commons.wikimedia.org/wiki/File:Aerial_view_to_Motovun.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
 Istria, the green peninsula in the north-west, has the most villas with pools in Croatia: Interhome lists 4,036 there, out of 9,493 pool properties nationwide. Most sit inland among olive groves and hill towns, 15–30 minutes by car from the coast at Poreč, Rovinj or Pula.
 
 - **Easyreserve's luxury Istria list** (41 villas) starts at {{p:9}} a night and runs to {{p:10}} at Panoramica near Labin, which sleeps 8. The 11 villas we read averaged about {{p:11}} a night as a "from" price. Most pools there are open only from April to September or October, so check the pool season before you book a spring or autumn stay.
 - **Smiling House** (134 Istria homes, updated December 2026) showed real totals for 13–18 December: from about {{p:12}} a night for a three-bedroom villa in Radetici to about {{p:13}} a night in Momjan, before fees and taxes.
 - **Interhome** has the widest range: from {{p:14}} a night for a small house to {{p:15}} for House Villa Dany in Kaštel.
-
-![Aerial view of Rovinj old town on the Istrian coast at sunset](/images/croatia-rovinj-aerial.jpg)
-*Rovinj, Istria, Croatia · Photo: [Mikhail Nilov](https://www.pexels.com/photo/8430512/) on [Pexels](https://www.pexels.com)*
 
 ### Two Istrian villas with full season prices
 
@@ -49,6 +49,9 @@ Istria, the green peninsula in the north-west, has the most villas with pools in
 **Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from {{p:22}} a night in winter and October to {{p:23}} from 4 July to 21 August, with {{p:24}} in late May and September and {{p:25}} in late June and over Christmas. The minimum stay is 6 nights in high summer. Final cleaning and tourist tax are extra (amounts not published), and the security deposit is {{p:26}}. The 40% booking deposit is not refundable. Good for two families sharing.
 
 ## Villas near Split and Makarska: the cheapest pool villas
+
+![A pebble beach under pines on the Makarska Riviera with Biokovo mountain behind](/images/croatia-makarska-riviera-brela.jpg)
+*Soline Beach, Brela, Makarska Riviera, Croatia · Photo: [enblomskan](https://commons.wikimedia.org/wiki/File:Makarska_Riviera,_Brela_(7403556450).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons*
 
 VIP Holiday Booker's "budget" list had the lowest prices we found for a whole villa with its own pool:
 
@@ -62,9 +65,15 @@ These are "from" prices. The site did not show summer rates on the list page, so
 
 ## Brač: a villa near a beach town
 
+![The harbour and church tower of Supetar on Brač](/images/croatia-supetar-brac.jpg)
+*Supetar, Brač, Croatia · Photo: [K. Korlevic](https://commons.wikimedia.org/wiki/File:Supetar_Brac_2004.jpg), Public domain, via Wikimedia Commons*
+
 Brač is the big island one hour by car ferry from Split. Interhome lists 83 homes there, from {{p:32}} a night for a 3-bedroom apartment by the beach in Bol to {{p:33}} for a 6-bedroom house with a pool in Pučišća. House Villa Blanca in Bol (12 guests, 6 bedrooms) starts at {{p:34}} a night. Bol is home to Zlatni Rat beach; see our [Croatia beaches section](/croatia-trip-cost.html) for how to get there.
 
 ## Hvar: the most expensive island
+
+![Aerial view of Stari Grad bay on the island of Hvar](/images/croatia-stari-grad-hvar.jpg)
+*Stari Grad, Hvar, Croatia · Photo: [Carsten Steger](https://commons.wikimedia.org/wiki/File:Aerial_image_of_Stari_Grad,_island_of_Hvar_(view_from_the_south).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
 Hvar is where prices climb fastest. Marriott Homes & Villas lists 73 pool homes on the island. Examples with the dates the price applies to:
 
@@ -76,15 +85,9 @@ Hvar is where prices climb fastest. Marriott Homes & Villas lists 73 pool homes 
 
 Vrboska, Jelsa and Stari Grad are quieter and cheaper bases than Hvar Town, which is the party end of the island.
 
-![Red roofs and the harbour of Hvar Town seen from the fortress](/images/croatia-hvar-harbour-view.jpg)
-*Hvar Town, Hvar Island, Croatia · Photo: [Butch Aleksich](https://www.pexels.com/photo/34199846/) on [Pexels](https://www.pexels.com)*
-
 ## Dubrovnik: short stays close to the old town
 
 Dubrovnik has fewer villas than the islands: Marriott Homes & Villas lists 44 with pools. Villa Salt Water near the old town (4 bedrooms) was {{p:40}} a night in late March, Villa Knill (3 bedrooms) {{p:41}} in early March, Villa Orvnik in Vrbica (5 bedrooms) {{p:42}} before Christmas, and Villa Adrian (6 bedrooms, 14 guests) {{p:43}} in mid-March. For a short city stay, a villa only beats a hotel if you fill every bedroom.
-
-![Aerial view of Dubrovnik's old town, city walls and harbour](/images/croatia-dubrovnik-old-town-aerial.jpg)
-*Old Town, Dubrovnik, Croatia · Photo: [Diego F. Parra](https://www.pexels.com/photo/15552995/) on [Pexels](https://www.pexels.com)*
 
 ## Croatia villas with pool: what the price leaves out
 

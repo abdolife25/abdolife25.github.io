@@ -71,6 +71,12 @@ Angkor tickets are called the Angkor Pass. They are priced and sold in US dollar
 
 #### Days 1–2: Phnom Penh
 
+![The golden-roofed Throne Hall of the Royal Palace in Phnom Penh](/images/cambodia-royal-palace-phnom-penh.jpg)
+*Royal Palace, Phnom Penh, Cambodia · Photo: [Hanay](https://commons.wikimedia.org/wiki/File:Royal_Palace,_Phnom_Penh_Cambodia_1.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
+
+![Palm trees and flags along the riverside promenade in Phnom Penh](/images/cambodia-phnom-penh-riverside.jpg)
+*Riverside promenade, Phnom Penh, Cambodia · Photo: [Jakub Hałun](https://commons.wikimedia.org/wiki/File:20171125_Promenada_nad_Mekongiem_Phnom_Penh_4445_DxO.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
 Start at the Royal Palace and Silver Pagoda ({{p:52}}, cash). It opens 8:00–11:00 and 14:00–17:00 and closes over lunch. Cover your shoulders and knees, as the dress code is enforced. Next door, the National Museum ({{p:53}}) holds the best collection of Khmer statues in the country. In the evening, walk Sisowath Quay along the river, which is free.
 
 Day 2 is the hard day, and the most important one. Tuol Sleng (S-21) was a school that the Khmer Rouge turned into a prison. Entry is {{p:54}}, and the audio guide costs {{p:55}} more and is worth it. Then take a tuk-tuk to Choeung Ek, the "killing fields" outside the city ({{p:56}} with the audio guide). Visit both in the morning and keep the afternoon quiet.
@@ -97,6 +103,9 @@ The bus takes about 6 hours. GeckoRoutes lists the cheapest seat at {{p:57}}, wi
 *Ta Prohm, Angkor, Cambodia · Photo: [K](https://www.pexels.com/photo/19142402/) on [Pexels](https://www.pexels.com)*
 
 #### Day 7: fly home, or add a stop
+
+![A quiet white-sand beach with a small jetty on Koh Rong Sanloem](/images/cambodia-koh-rong-sanloem.jpg)
+*Sunset Beach, Koh Rong Sanloem, Cambodia · Photo: [Treehill](https://commons.wikimedia.org/wiki/File:Sunset_Beach,_Koh_Rong_Ranloem_-_1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
 Fly out from Siem Reap, or add Battambang or Kampot (below) before you leave.
 
