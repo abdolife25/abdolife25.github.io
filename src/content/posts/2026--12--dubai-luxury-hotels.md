@@ -49,8 +49,6 @@ No single review site rates all eight hotels, so the table is ordered by price, 
 
 The price sources disagree a lot, because some quote the cheapest night they found and others an average. Use the averages to plan, and the "from" prices as the floor in quiet weeks.
 
-![Atlantis, The Palm at the tip of Palm Jumeirah, seen from the air](/images/f601dc61f4f8.webp)
-
 *Atlantis, The Palm, Dubai*
 
 ## Luxury hotels in Dubai, one by one
@@ -70,8 +68,6 @@ A smaller resort on its own island, Jumeirah Bay, linked to the mainland by a br
 
 Low-rise villas and gardens on the west side of the Palm, and the highest-scoring hotel on TripExpert's Dubai list we checked (96/100). TripExpert shows rates from {{p:22}} a night, Luxury Hotel Compare from {{p:23}}. It suits couples, not families looking for slides.
 
-![Pool lined with palm trees at One&Only The Palm](/images/bbd23401f6b4.webp)
-
 *One&Only The Palm, Dubai*
 
 ### Four Seasons Resort Dubai at Jumeirah Beach
@@ -84,8 +80,6 @@ A beach resort on Jumeirah Beach Road, between Downtown and the Palm. It has the
 *Jumeirah Beach Hotel and Wild Wadi, Dubai, United Arab Emirates (2007 photo) · Photo: [ICOLEF / visualtravelguide.com](https://commons.wikimedia.org/wiki/File:Wild_Wadi_Water_Park_et_h%C3%B4tel_Jumeirah_Beach,_Duba%C3%AF_(2007).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
 The wave-shaped hotel next to Burj Al Arab. It is open, but expect works: Jumeirah's own page says the Wild Wadi water park "will remain closed until further notice", and recent guest reviews mention construction near the hotel. Guests still have the Leisure, Family and Lap pools and the private beach. HotelsCombined showed rooms from {{p:27}} a night for 19 December, with guests paying about {{p:28}} on average. Kayak's monthly averages run from {{p:29}} in June to {{p:30}} in December.
-
-![Jumeirah Beach Hotel seen from the sea](/images/4e8a31d83d3b.webp)
 
 *Jumeirah Beach Hotel, Dubai*
 
@@ -103,8 +97,6 @@ A large, quieter resort on the west crescent of the Palm, with a 9.0/10 score on
 ### The Ritz-Carlton, Dubai
 
 A low-rise beach hotel at JBR, where you can walk to the beach promenade and dozens of restaurants. TripExpert lists rates from {{p:40}} a night, the lowest "from" price of the beach resorts here, and scores it 92/100. We found only one current price source for it, so check your dates.
-
-![Pools and gardens at The Ritz-Carlton, Dubai, with the Ain Dubai wheel behind](/images/77bbef1f8070.webp)
 
 *The Ritz-Carlton, Dubai, JBR*
 
