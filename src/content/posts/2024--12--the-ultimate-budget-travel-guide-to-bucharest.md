@@ -24,7 +24,7 @@ Bucharest is served by Henri Coandă International Airport (OTP), located approx
 
 **Additional Benefit:** Opting for public transportation offers not only savings but also an authentic glimpse into local life.
 
-For budget-friendly tips on exploring Romania, check out this [Budget Travel Guide to Romania](/2024/10/budget-travel-guide-to-romania-explore.html).
+For budget-friendly tips on exploring Romania, check out this [Budget Travel Guide to Romania](/romania-trip-cost.html).
 
 ### **2. Affordable Attractions and Cultural Landmarks**
 
@@ -52,7 +52,7 @@ This historically significant square, with unrestricted public access, memoriali
 
 #### **Constanța**
 
-Combine your Bucharest visit with a trip to [Constanța](/2024/12/explore-constanta-romania-beach-lovers.html), a charming coastal city. Renowned for its beaches, Constanța offers a delightful blend of relaxation and cultural experiences.
+Combine your Bucharest visit with a trip to [Constanța](/romania-trip-cost.html), a charming coastal city. Renowned for its beaches, Constanța offers a delightful blend of relaxation and cultural experiences.
 
 ### **3. Green Spaces and Recreational Activities**
 

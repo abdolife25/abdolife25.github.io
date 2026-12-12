@@ -1,0 +1,1819 @@
+{
+ "post": "2026--12--romania-on-a-budget-trip-cost",
+ "path": "/romania-trip-cost.html",
+ "currency": "RON",
+ "fx": {
+  "usdPerLocal": 0.20242914979757085,
+  "text": "about 4.94 lei to $1 (the National Bank of Romania rate on 11 December 2026",
+  "date": "2026-12-12"
+ },
+ "checked": "2026-12-12",
+ "items": {
+  "1": {
+   "kind": "u",
+   "text": "$330",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 330,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "description",
+   "context": "Things to do in Romania on a 7-day itinerary: Bucharest, Brașov, Peleș and Bran castles, Sighișoara, with checked prices from about $330 (flights extra).",
+   "section": ""
+  },
+  "2": {
+   "kind": "u",
+   "text": "$49",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 49,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Romania fit into one week: two days in Bucharest, then Brașov as a base for Peleș Castle, Bran Castle and Sighișoara, for about $49 a day on a tight budget and $92 a day at mid-range, flights not included.** Beds and food are cheap. The costs that add up are the castle tickets and the train and bus fares between towns, so the route below keeps the moves short and uses on",
+   "section": ""
+  },
+  "3": {
+   "kind": "u",
+   "text": "$92",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 92,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Romania fit into one week: two days in Bucharest, then Brașov as a base for Peleș Castle, Bran Castle and Sighișoara, for about $49 a day on a tight budget and $92 a day at mid-range, flights not included.** Beds and food are cheap. The costs that add up are the castle tickets and the train and bus fares between towns, so the route below keeps the moves short and uses on",
+   "section": ""
+  },
+  "4": {
+   "kind": "u",
+   "text": "$11–16",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $11–16 | Share a 3-star double, $25–35 each |",
+   "section": "What Romania costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 2,
+    "col": 1,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "5": {
+   "kind": "u",
+   "text": "$25–35",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $11–16 | Share a 3-star double, $25–35 each |",
+   "section": "What Romania costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 2,
+    "col": 2,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "6": {
+   "kind": "u",
+   "text": "$15",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $15 | $35 |",
+   "section": "What Romania costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "u",
+   "text": "$35",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $15 | $35 |",
+   "section": "What Romania costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "u",
+   "text": "$11",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport, trains and buses (averaged) | $11 | $14 |",
+   "section": "What Romania costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 4,
+    "col": 1,
+    "label": "Local transport, trains and buses (averaged)",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "u",
+   "text": "$14",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport, trains and buses (averaged) | $11 | $14 |",
+   "section": "What Romania costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 4,
+    "col": 2,
+    "label": "Local transport, trains and buses (averaged)",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "u",
+   "text": "$10",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights (weekly average) | $10 | $13 |",
+   "section": "What Romania costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 5,
+    "col": 1,
+    "label": "Sights (weekly average)",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "u",
+   "text": "$13",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights (weekly average) | $10 | $13 |",
+   "section": "What Romania costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 5,
+    "col": 2,
+    "label": "Sights (weekly average)",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "u",
+   "text": "$49",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 49,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $49** | **about $92** |",
+   "section": "What Romania costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 6,
+    "col": 1,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "13": {
+   "kind": "u",
+   "text": "$92",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 92,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $49** | **about $92** |",
+   "section": "What Romania costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 6,
+    "col": 2,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "14": {
+   "kind": "u",
+   "text": "$11",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Beds are the cheapest part. Hostelz lists one-night dorm prices from about $11 in Bucharest and $14 in Brașov, and Via Travelers puts three-star hotels outside Bucharest's Old Town at 250–350 lei ($51–71) a night for the room. Food is next. Via Travelers gives about 42 lei ($9) for a meal in a cheap restaurant, and the *meniul zilei* (weekday set lunch) is the best deal in any town: Romanian Frien",
+   "section": "What Romania costs per day (2027)"
+  },
+  "15": {
+   "kind": "u",
+   "text": "$14",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Beds are the cheapest part. Hostelz lists one-night dorm prices from about $11 in Bucharest and $14 in Brașov, and Via Travelers puts three-star hotels outside Bucharest's Old Town at 250–350 lei ($51–71) a night for the room. Food is next. Via Travelers gives about 42 lei ($9) for a meal in a cheap restaurant, and the *meniul zilei* (weekday set lunch) is the best deal in any town: Romanian Frien",
+   "section": "What Romania costs per day (2027)"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "250–350 lei ($51–71)",
+   "tpl": "{0}–{1} lei (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 250,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 350,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 51,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 71,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Beds are the cheapest part. Hostelz lists one-night dorm prices from about $11 in Bucharest and $14 in Brașov, and Via Travelers puts three-star hotels outside Bucharest's Old Town at 250–350 lei ($51–71) a night for the room. Food is next. Via Travelers gives about 42 lei ($9) for a meal in a cheap restaurant, and the *meniul zilei* (weekday set lunch) is the best deal in any town: Romanian Frien",
+   "section": "What Romania costs per day (2027)"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "42 lei ($9)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 42,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Beds are the cheapest part. Hostelz lists one-night dorm prices from about $11 in Bucharest and $14 in Brașov, and Via Travelers puts three-star hotels outside Bucharest's Old Town at 250–350 lei ($51–71) a night for the room. Food is next. Via Travelers gives about 42 lei ($9) for a meal in a cheap restaurant, and the *meniul zilei* (weekday set lunch) is the best deal in any town: Romanian Frien",
+   "section": "What Romania costs per day (2027)"
+  },
+  "18": {
+   "kind": "u",
+   "text": "$5–10",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Beds are the cheapest part. Hostelz lists one-night dorm prices from about $11 in Bucharest and $14 in Brașov, and Via Travelers puts three-star hotels outside Bucharest's Old Town at 250–350 lei ($51–71) a night for the room. Food is next. Via Travelers gives about 42 lei ($9) for a meal in a cheap restaurant, and the *meniul zilei* (weekday set lunch) is the best deal in any town: Romanian Frien",
+   "section": "What Romania costs per day (2027)"
+  },
+  "19": {
+   "kind": "u",
+   "text": "$43–65",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 43,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "These sources do not all agree. Romanian Friend's 2026 guide puts a budget day at about $43–65 and Hostelz models a backpacker day at about $38, so treat the table as a planning range, not a quote.",
+   "section": "What Romania costs per day (2027)"
+  },
+  "20": {
+   "kind": "u",
+   "text": "$38",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "These sources do not all agree. Romanian Friend's 2026 guide puts a budget day at about $43–65 and Hostelz models a backpacker day at about $38, so treat the table as a planning range, not a quote.",
+   "section": "What Romania costs per day (2027)"
+  },
+  "21": {
+   "kind": "u",
+   "text": "$78",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 78,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds (6 nights) | $78 | $180 |",
+   "section": "What 7 days costs in Romania",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 2,
+    "col": 1,
+    "label": "Beds (6 nights)",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "22": {
+   "kind": "u",
+   "text": "$180",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 180,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds (6 nights) | $78 | $180 |",
+   "section": "What 7 days costs in Romania",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 2,
+    "col": 2,
+    "label": "Beds (6 nights)",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "23": {
+   "kind": "u",
+   "text": "$105",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 105,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $105 | $245 |",
+   "section": "What 7 days costs in Romania",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "24": {
+   "kind": "u",
+   "text": "$245",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 245,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $105 | $245 |",
+   "section": "What 7 days costs in Romania",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "25": {
+   "kind": "u",
+   "text": "$78",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 78,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Trains, buses and local transport | $78 | $100 |",
+   "section": "What 7 days costs in Romania",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 4,
+    "col": 1,
+    "label": "Trains, buses and local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "26": {
+   "kind": "u",
+   "text": "$100",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Trains, buses and local transport | $78 | $100 |",
+   "section": "What 7 days costs in Romania",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 4,
+    "col": 2,
+    "label": "Trains, buses and local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "27": {
+   "kind": "u",
+   "text": "$67",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 67,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights and activities | $67 | $88 |",
+   "section": "What 7 days costs in Romania",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 5,
+    "col": 1,
+    "label": "Sights and activities",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "28": {
+   "kind": "u",
+   "text": "$88",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 88,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Sights and activities | $67 | $88 |",
+   "section": "What 7 days costs in Romania",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 5,
+    "col": 2,
+    "label": "Sights and activities",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   }
+  },
+  "29": {
+   "kind": "u",
+   "text": "$330",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 330,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $330** | **about $615** |",
+   "section": "What 7 days costs in Romania",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 6,
+    "col": 1,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "30": {
+   "kind": "u",
+   "text": "$615",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 615,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $330** | **about $615** |",
+   "section": "What 7 days costs in Romania",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 6,
+    "col": 2,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   }
+  },
+  "31": {
+   "kind": "l",
+   "text": "4.94 lei",
+   "tpl": "{0} lei",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.94,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "These are adult prices on recent price lists, converted at about 4.94 lei = $1. Prices change and some sources differ, so confirm before you go.",
+   "section": "Things to do in Romania: sight tickets"
+  },
+  "32": {
+   "kind": "u",
+   "text": "$1",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "These are adult prices on recent price lists, converted at about 4.94 lei = $1. Prices change and some sources differ, so confirm before you go.",
+   "section": "Things to do in Romania: sight tickets"
+  },
+  "33": {
+   "kind": "u",
+   "text": "$17",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Palace of Parliament, Bucharest (standard tour) | 85 | $17 |",
+   "section": "Things to do in Romania: sight tickets",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "Palace of Parliament, Bucharest (standard tour)",
+    "head": [
+     "Sight",
+     "Price (lei)",
+     "About (USD)"
+    ],
+    "total": false
+   }
+  },
+  "34": {
+   "kind": "u",
+   "text": "$20",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Peleș Castle, Sinaia (ground and first floor) | 100 | $20 |",
+   "section": "Things to do in Romania: sight tickets",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "Peleș Castle, Sinaia (ground and first floor)",
+    "head": [
+     "Sight",
+     "Price (lei)",
+     "About (USD)"
+    ],
+    "total": false
+   }
+  },
+  "35": {
+   "kind": "u",
+   "text": "$6",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Pelișor Castle, Sinaia | 30 | $6 |",
+   "section": "Things to do in Romania: sight tickets",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "Pelișor Castle, Sinaia",
+    "head": [
+     "Sight",
+     "Price (lei)",
+     "About (USD)"
+    ],
+    "total": false
+   }
+  },
+  "36": {
+   "kind": "u",
+   "text": "$14–20",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bran Castle | 70–100 | $14–20 |",
+   "section": "Things to do in Romania: sight tickets",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "Bran Castle",
+    "head": [
+     "Sight",
+     "Price (lei)",
+     "About (USD)"
+    ],
+    "total": false
+   }
+  },
+  "37": {
+   "kind": "u",
+   "text": "$6",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Black Church, Brașov | 30 | $6 |",
+   "section": "Things to do in Romania: sight tickets",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 6,
+    "col": 2,
+    "label": "Black Church, Brașov",
+    "head": [
+     "Sight",
+     "Price (lei)",
+     "About (USD)"
+    ],
+    "total": false
+   }
+  },
+  "38": {
+   "kind": "u",
+   "text": "$9",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Tâmpa cable car, Brașov (return) | 45 | $9 |",
+   "section": "Things to do in Romania: sight tickets",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 7,
+    "col": 2,
+    "label": "Tâmpa cable car, Brașov (return)",
+    "head": [
+     "Sight",
+     "Price (lei)",
+     "About (USD)"
+    ],
+    "total": false
+   }
+  },
+  "39": {
+   "kind": "u",
+   "text": "$4",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Clock Tower and History Museum, Sighișoara | 18–20 | $4 |",
+   "section": "Things to do in Romania: sight tickets",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 8,
+    "col": 2,
+    "label": "Clock Tower and History Museum, Sighișoara",
+    "head": [
+     "Sight",
+     "Price (lei)",
+     "About (USD)"
+    ],
+    "total": false
+   }
+  },
+  "40": {
+   "kind": "lu",
+   "text": "70 lei ($14)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Bran Castle is the one to check. A Romanian guide checked in February 2026 lists 70 lei ($14) for adults, while an unofficial ticket guide checked in December 2026 lists 100 lei ($20). Budget for the higher price. At Peleș, tickets are sold only online at bilete.peles.ro or at the SelfPay machines on site, the castle is closed on Mondays and Tuesdays, and it is also closed on 25–26 December 2026 a",
+   "section": "Things to do in Romania: sight tickets"
+  },
+  "41": {
+   "kind": "lu",
+   "text": "100 lei ($20)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Bran Castle is the one to check. A Romanian guide checked in February 2026 lists 70 lei ($14) for adults, while an unofficial ticket guide checked in December 2026 lists 100 lei ($20). Budget for the higher price. At Peleș, tickets are sold only online at bilete.peles.ro or at the SelfPay machines on site, the castle is closed on Mondays and Tuesdays, and it is also closed on 25–26 December 2026 a",
+   "section": "Things to do in Romania: sight tickets"
+  },
+  "42": {
+   "kind": "lu",
+   "text": "85 lei ($17)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 85,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Spend day 1 in the Old Town and on Calea Victoriei, the city's grand old avenue. On day 2, take the standard tour of the Palace of Parliament (85 lei ($17)), one of the largest administrative buildings in the world. Book it by phone the day before. The metro is the cheapest way across the city at 5 lei ($1) a ride. A planned rise to 7 lei was cancelled in June 2026. For the full list of Bucharest ",
+   "section": "Days 1–2: Bucharest"
+  },
+  "43": {
+   "kind": "lu",
+   "text": "5 lei ($1)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Spend day 1 in the Old Town and on Calea Victoriei, the city's grand old avenue. On day 2, take the standard tour of the Palace of Parliament (85 lei ($17)), one of the largest administrative buildings in the world. Book it by phone the day before. The metro is the cheapest way across the city at 5 lei ($1) a ride. A planned rise to 7 lei was cancelled in June 2026. For the full list of Bucharest ",
+   "section": "Days 1–2: Bucharest"
+  },
+  "44": {
+   "kind": "l",
+   "text": "7 lei",
+   "tpl": "{0} lei",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Spend day 1 in the Old Town and on Calea Victoriei, the city's grand old avenue. On day 2, take the standard tour of the Palace of Parliament (85 lei ($17)), one of the largest administrative buildings in the world. Book it by phone the day before. The metro is the cheapest way across the city at 5 lei ($1) a ride. A planned rise to 7 lei was cancelled in June 2026. For the full list of Bucharest ",
+   "section": "Days 1–2: Bucharest"
+  },
+  "45": {
+   "kind": "l",
+   "text": "68.50 lei",
+   "tpl": "{0} lei",
+   "parts": [
+    {
+     "side": "local",
+     "v": 68.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The InterRegio train from Bucharest Nord to Brașov takes about 2 hours 30 minutes and costs 68.50 lei for second class plus a 6.50 lei seat reservation, about 75 lei ($15) in all, on the CFR fares in force since December 2025. In Brașov, walk the Council Square and visit the Black Church (30 lei ($6)), one of the largest Gothic churches in southeastern Europe. In the evening, ride the Tâmpa cable ",
+   "section": "Day 3: train to Brașov"
+  },
+  "46": {
+   "kind": "l",
+   "text": "6.50 lei",
+   "tpl": "{0} lei",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The InterRegio train from Bucharest Nord to Brașov takes about 2 hours 30 minutes and costs 68.50 lei for second class plus a 6.50 lei seat reservation, about 75 lei ($15) in all, on the CFR fares in force since December 2025. In Brașov, walk the Council Square and visit the Black Church (30 lei ($6)), one of the largest Gothic churches in southeastern Europe. In the evening, ride the Tâmpa cable ",
+   "section": "Day 3: train to Brașov"
+  },
+  "47": {
+   "kind": "lu",
+   "text": "75 lei ($15)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The InterRegio train from Bucharest Nord to Brașov takes about 2 hours 30 minutes and costs 68.50 lei for second class plus a 6.50 lei seat reservation, about 75 lei ($15) in all, on the CFR fares in force since December 2025. In Brașov, walk the Council Square and visit the Black Church (30 lei ($6)), one of the largest Gothic churches in southeastern Europe. In the evening, ride the Tâmpa cable ",
+   "section": "Day 3: train to Brașov"
+  },
+  "48": {
+   "kind": "lu",
+   "text": "30 lei ($6)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The InterRegio train from Bucharest Nord to Brașov takes about 2 hours 30 minutes and costs 68.50 lei for second class plus a 6.50 lei seat reservation, about 75 lei ($15) in all, on the CFR fares in force since December 2025. In Brașov, walk the Council Square and visit the Black Church (30 lei ($6)), one of the largest Gothic churches in southeastern Europe. In the evening, ride the Tâmpa cable ",
+   "section": "Day 3: train to Brașov"
+  },
+  "49": {
+   "kind": "lu",
+   "text": "45 lei ($9)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 45,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The InterRegio train from Bucharest Nord to Brașov takes about 2 hours 30 minutes and costs 68.50 lei for second class plus a 6.50 lei seat reservation, about 75 lei ($15) in all, on the CFR fares in force since December 2025. In Brașov, walk the Council Square and visit the Black Church (30 lei ($6)), one of the largest Gothic churches in southeastern Europe. In the evening, ride the Tâmpa cable ",
+   "section": "Day 3: train to Brașov"
+  },
+  "50": {
+   "kind": "lu",
+   "text": "15–25 lei ($3–5)",
+   "tpl": "{0}–{1} lei (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Bran (day 4).** Buses to Bran leave Brașov many times a day and cost 15–25 lei ($3–5) each way on Bileteria's timetable. The ride takes under an hour. Bran Castle is sold as \"Dracula's Castle\", but its real story is the Romanian royal family. Queen Marie made it her home in the 1920s. On the way back, get off in Râșnov, where the bus passes below the hilltop fortress.",
+   "section": "Days 4–6: day trips from Brașov"
+  },
+  "51": {
+   "kind": "u",
+   "text": "$6",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Sinaia (day 5).** FlixBus runs from Brașov to Sinaia from about $6, in about 55 minutes, and trains run on the same line. Peleș Castle (100 lei ($20)) was the summer palace of Romania's first king. Its carved wood and glass rooms are the finest interiors in the country. Pelișor (30 lei ($6)) is a smaller castle a few minutes' walk away. Remember that both close on Mondays and Tuesdays.",
+   "section": "Days 4–6: day trips from Brașov"
+  },
+  "52": {
+   "kind": "lu",
+   "text": "100 lei ($20)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Sinaia (day 5).** FlixBus runs from Brașov to Sinaia from about $6, in about 55 minutes, and trains run on the same line. Peleș Castle (100 lei ($20)) was the summer palace of Romania's first king. Its carved wood and glass rooms are the finest interiors in the country. Pelișor (30 lei ($6)) is a smaller castle a few minutes' walk away. Remember that both close on Mondays and Tuesdays.",
+   "section": "Days 4–6: day trips from Brașov"
+  },
+  "53": {
+   "kind": "lu",
+   "text": "30 lei ($6)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Sinaia (day 5).** FlixBus runs from Brașov to Sinaia from about $6, in about 55 minutes, and trains run on the same line. Peleș Castle (100 lei ($20)) was the summer palace of Romania's first king. Its carved wood and glass rooms are the finest interiors in the country. Pelișor (30 lei ($6)) is a smaller castle a few minutes' walk away. Remember that both close on Mondays and Tuesdays.",
+   "section": "Days 4–6: day trips from Brașov"
+  },
+  "54": {
+   "kind": "u",
+   "text": "$10",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Sighișoara (day 6).** FlixBus runs from Brașov to Sighișoara from about $10 each way, in about 1 hour 50 minutes. The walled hilltop town is a UNESCO World Heritage Site. Climb the Clock Tower, which holds the History Museum (about 18–20 lei ($4) on a 2026 guide, so carry cash), then walk the covered wooden stairway up to the church on the hill.",
+   "section": "Days 4–6: day trips from Brașov"
+  },
+  "55": {
+   "kind": "lu",
+   "text": "18–20 lei ($4)",
+   "tpl": "{0}–{1} lei (${2})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Sighișoara (day 6).** FlixBus runs from Brașov to Sighișoara from about $10 each way, in about 1 hour 50 minutes. The walled hilltop town is a UNESCO World Heritage Site. Climb the Clock Tower, which holds the History Museum (about 18–20 lei ($4) on a 2026 guide, so carry cash), then walk the covered wooden stairway up to the church on the hill.",
+   "section": "Days 4–6: day trips from Brașov"
+  },
+  "56": {
+   "kind": "lu",
+   "text": "75 lei ($15)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the morning train back to Bucharest (about 75 lei ($15)) and leave a margin before an evening flight. Trains on this line run about every hour.",
+   "section": "Day 7: back to Bucharest"
+  },
+  "57": {
+   "kind": "lu",
+   "text": "30 lei ($6)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Pelișor Castle.** Most visitors see only Peleș. Pelișor, a few minutes' walk uphill in the same park, has Art Nouveau rooms and costs 30 lei ($6) on top.",
+   "section": "Places most visitors miss"
+  },
+  "58": {
+   "kind": "lu",
+   "text": "10 lei ($2)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Râșnov.** A hilltop fortress town on the bus road between Brașov and Bran. The citadel itself is closed for restoration, but a recent report says the garden and the Báthory Tower open for 10 lei ($2), paid by card only.",
+   "section": "Places most visitors miss"
+  },
+  "59": {
+   "kind": "lu",
+   "text": "93 lei ($19)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 93,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "If you want a beach, add two or three days on the Black Sea after Bucharest. The InterRegio train from Bucharest to Constanța takes about 2 hours 15 minutes to 2 hours 30 minutes and cost 93 lei ($19) in second class on the fares reported in December 2025. In Constanța, the Art Nouveau Casino on the seafront reopened after restoration. A full visit costs 50 lei ($10) for adults on the 2025 price l",
+   "section": "Romania by the sea: Constanța and the Black Sea"
+  },
+  "60": {
+   "kind": "lu",
+   "text": "50 lei ($10)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "If you want a beach, add two or three days on the Black Sea after Bucharest. The InterRegio train from Bucharest to Constanța takes about 2 hours 15 minutes to 2 hours 30 minutes and cost 93 lei ($19) in second class on the fares reported in December 2025. In Constanța, the Art Nouveau Casino on the seafront reopened after restoration. A full visit costs 50 lei ($10) for adults on the 2025 price l",
+   "section": "Romania by the sea: Constanța and the Black Sea"
+  },
+  "61": {
+   "kind": "lu",
+   "text": "50 lei ($10)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The sand is free, but sunbeds are not. In July 2026 Playtech reported sunbeds at up to 50 lei ($10) a day in Mamaia, 100–150 lei ($20–30) for two sunbeds and an umbrella in peak season, from about 25 lei ($5) in Eforie Nord and Constanța, and 50 lei ($10) on weekdays and 80 lei ($16) at weekends in Vama Veche, the bohemian beach near the Bulgarian border. The season runs from June to September. Ou",
+   "section": "Romania by the sea: Constanța and the Black Sea"
+  },
+  "62": {
+   "kind": "lu",
+   "text": "100–150 lei ($20–30)",
+   "tpl": "{0}–{1} lei (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 150,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The sand is free, but sunbeds are not. In July 2026 Playtech reported sunbeds at up to 50 lei ($10) a day in Mamaia, 100–150 lei ($20–30) for two sunbeds and an umbrella in peak season, from about 25 lei ($5) in Eforie Nord and Constanța, and 50 lei ($10) on weekdays and 80 lei ($16) at weekends in Vama Veche, the bohemian beach near the Bulgarian border. The season runs from June to September. Ou",
+   "section": "Romania by the sea: Constanța and the Black Sea"
+  },
+  "63": {
+   "kind": "lu",
+   "text": "25 lei ($5)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The sand is free, but sunbeds are not. In July 2026 Playtech reported sunbeds at up to 50 lei ($10) a day in Mamaia, 100–150 lei ($20–30) for two sunbeds and an umbrella in peak season, from about 25 lei ($5) in Eforie Nord and Constanța, and 50 lei ($10) on weekdays and 80 lei ($16) at weekends in Vama Veche, the bohemian beach near the Bulgarian border. The season runs from June to September. Ou",
+   "section": "Romania by the sea: Constanța and the Black Sea"
+  },
+  "64": {
+   "kind": "lu",
+   "text": "50 lei ($10)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The sand is free, but sunbeds are not. In July 2026 Playtech reported sunbeds at up to 50 lei ($10) a day in Mamaia, 100–150 lei ($20–30) for two sunbeds and an umbrella in peak season, from about 25 lei ($5) in Eforie Nord and Constanța, and 50 lei ($10) on weekdays and 80 lei ($16) at weekends in Vama Veche, the bohemian beach near the Bulgarian border. The season runs from June to September. Ou",
+   "section": "Romania by the sea: Constanța and the Black Sea"
+  },
+  "65": {
+   "kind": "lu",
+   "text": "80 lei ($16)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The sand is free, but sunbeds are not. In July 2026 Playtech reported sunbeds at up to 50 lei ($10) a day in Mamaia, 100–150 lei ($20–30) for two sunbeds and an umbrella in peak season, from about 25 lei ($5) in Eforie Nord and Constanța, and 50 lei ($10) on weekdays and 80 lei ($16) at weekends in Vama Veche, the bohemian beach near the Bulgarian border. The season runs from June to September. Ou",
+   "section": "Romania by the sea: Constanța and the Black Sea"
+  },
+  "66": {
+   "kind": "u",
+   "text": "$15",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Hostelz's monthly averages show Romanian dorm beds cheapest in November (about $15 a night) and dearest in July (about $18). But November has short days and cold weather in the mountains, and in 2026 Peleș was closed for almost all of it. The best value is May, June or September: warm, long days, everything open and lower prices than July and August. Winter is cheap and good for Christmas markets,",
+   "section": "Cheapest time to go"
+  },
+  "67": {
+   "kind": "u",
+   "text": "$18",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Hostelz's monthly averages show Romanian dorm beds cheapest in November (about $15 a night) and dearest in July (about $18). But November has short days and cold weather in the mountains, and in 2026 Peleș was closed for almost all of it. The best value is May, June or September: warm, long days, everything open and lower prices than July and August. Winter is cheap and good for Christmas markets,",
+   "section": "Cheapest time to go"
+  },
+  "68": {
+   "kind": "u",
+   "text": "$22",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Romania is in the Schengen Area, so the usual Schengen short-stay rules apply. ETIAS, the EU's new travel authorisation for visa-free visitors, is planned for 2027 with a fee of about $22 (€20), according to the European Commission and the Polish government, but no start date has been set yet. Check your own government's travel advice before you book. For most visitors the flight to Bucharest is t",
+   "section": "Planning Romania from your country",
+   "native": "USD"
+  },
+  "69": {
+   "kind": "u",
+   "text": "$330",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 330,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in Romania?** About $330 for a tight budget and $615 at mid-range, excluding flights, based on the Bucharest and Brașov route above.",
+   "section": "Frequently asked questions"
+  },
+  "70": {
+   "kind": "u",
+   "text": "$615",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 615,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 7 days in Romania?** About $330 for a tight budget and $615 at mid-range, excluding flights, based on the Bucharest and Brașov route above.",
+   "section": "Frequently asked questions"
+  },
+  "71": {
+   "kind": "u",
+   "text": "$11",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Romania cheap to visit?** Yes, by European standards. Hostel beds start at about $11 in Bucharest and a cheap restaurant meal costs about 42 lei ($9).",
+   "section": "Frequently asked questions"
+  },
+  "72": {
+   "kind": "lu",
+   "text": "42 lei ($9)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 42,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Romania cheap to visit?** Yes, by European standards. Hostel beds start at about $11 in Bucharest and a cheap restaurant meal costs about 42 lei ($9).",
+   "section": "Frequently asked questions"
+  },
+  "73": {
+   "kind": "lu",
+   "text": "75 lei ($15)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the train from Bucharest to Brașov?** About 75 lei ($15) on the InterRegio, including the seat reservation. The trip takes about 2 hours 30 minutes.",
+   "section": "Frequently asked questions"
+  },
+  "74": {
+   "kind": "lu",
+   "text": "100 lei ($20)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Which is better, Peleș or Bran Castle?** Peleș, for its rooms. Bran is famous for the Dracula story but is smaller and busier. Peleș costs 100 lei ($20) and Bran 70–100 lei ($14–20).",
+   "section": "Frequently asked questions"
+  },
+  "75": {
+   "kind": "lu",
+   "text": "70–100 lei ($14–20)",
+   "tpl": "{0}–{1} lei (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Which is better, Peleș or Bran Castle?** Peleș, for its rooms. Bran is famous for the Dracula story but is smaller and busier. Peleș costs 100 lei ($20) and Bran 70–100 lei ($14–20).",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "12 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about 4.94 lei to $1 (the National Bank of Romania rate on 11 December 2026"
+  }
+ }
+}

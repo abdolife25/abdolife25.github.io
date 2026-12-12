@@ -165,7 +165,7 @@ Greece is all about ancient history, stunning islands, and delicious food. And g
 
 For a deeper dive into all things Greece, check out our [Greece trip cost guide](/greece-trip-cost.html). It’s packed with tips, must-see places, and everything you need to know for your Greek adventure!
 
-**9. [Romania](/2024/10/budget-travel-guide-to-romania-explore.html)**
+**9. [Romania](/romania-trip-cost.html)**
 
 ![Top 10 Cheapest Destinations: Affordable, Unforgettable, and Worth It!](/images/a05524090924.webp)
 
