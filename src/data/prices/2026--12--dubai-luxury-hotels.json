@@ -1,0 +1,1140 @@
+{
+ "post": "2026--12--dubai-luxury-hotels",
+ "path": "/dubai-luxury-hotels.html",
+ "currency": "AED",
+ "fx": {
+  "usdPerLocal": 0.2724795640326976,
+  "text": "about 3.67 dirhams (AED) per dollar (the dirham is pegged to the dollar)",
+  "date": "2026-12-12"
+ },
+ "checked": "2026-12-12",
+ "items": {
+  "1": {
+   "kind": "u",
+   "text": "$300",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 300,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Luxury hotels in Dubai start at about $300 a night for a beach resort in low season and run past $1,000 a night on Palm Jumeirah in December, and two of the most famous names, Burj Al Arab and the Armani Hotel, are closed until 2027.** This is a splurge pick for readers with a bonus to spend. If you want Dubai for less, read our [Dubai trip cost guide](/dubai-trip-cost.html) instead.",
+   "section": "",
+   "native": "USD"
+  },
+  "2": {
+   "kind": "u",
+   "text": "$1,000",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Luxury hotels in Dubai start at about $300 a night for a beach resort in low season and run past $1,000 a night on Palm Jumeirah in December, and two of the most famous names, Burj Al Arab and the Armani Hotel, are closed until 2027.** This is a splurge pick for readers with a bonus to spend. If you want Dubai for less, read our [Dubai trip cost guide](/dubai-trip-cost.html) instead.",
+   "section": "",
+   "native": "USD"
+  },
+  "3": {
+   "kind": "u",
+   "text": "$461",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 461,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Atlantis The Royal | Palm Jumeirah | from $461 (Kayak); $1,020–$1,400 on luxury guides | 9.2/10 (Kayak, 1,145 reviews) | Big-budget couples, food lovers |",
+   "section": "The best hotels in Dubai for a splurge, compared",
+   "table": {
+    "t": 23,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "Atlantis The Royal",
+    "head": [
+     "Hotel",
+     "Area",
+     "Checked price per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "4": {
+   "kind": "u",
+   "text": "$1,020–$1,400",
+   "tpl": "${0}–${1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1020,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1400,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Atlantis The Royal | Palm Jumeirah | from $461 (Kayak); $1,020–$1,400 on luxury guides | 9.2/10 (Kayak, 1,145 reviews) | Big-budget couples, food lovers |",
+   "section": "The best hotels in Dubai for a splurge, compared",
+   "table": {
+    "t": 23,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "Atlantis The Royal",
+    "head": [
+     "Hotel",
+     "Area",
+     "Checked price per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "5": {
+   "kind": "u",
+   "text": "$1,100–$1,140",
+   "tpl": "${0}–${1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1100,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1140,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Bulgari Resort Dubai | Jumeirah Bay Island | from $1,100–$1,140 | none found | Privacy, quiet |",
+   "section": "The best hotels in Dubai for a splurge, compared",
+   "table": {
+    "t": 23,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "Bulgari Resort Dubai",
+    "head": [
+     "Hotel",
+     "Area",
+     "Checked price per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "6": {
+   "kind": "u",
+   "text": "$890–$1,005",
+   "tpl": "${0}–${1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 890,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1005,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| One&Only The Palm | Palm Jumeirah | from $890–$1,005 | 96/100 (TripExpert) | Couples, honeymoons |",
+   "section": "The best hotels in Dubai for a splurge, compared",
+   "table": {
+    "t": 23,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "One&Only The Palm",
+    "head": [
+     "Hotel",
+     "Area",
+     "Checked price per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "7": {
+   "kind": "u",
+   "text": "$332",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 332,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Four Seasons Resort Dubai at Jumeirah Beach | Jumeirah | from $332 (Kayak); averages $470–$1,457 by month | 9.4/10 (Kayak, 1,220 reviews) | A beach stay close to the city |",
+   "section": "The best hotels in Dubai for a splurge, compared",
+   "table": {
+    "t": 23,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "Four Seasons Resort Dubai at Jumeirah Beach",
+    "head": [
+     "Hotel",
+     "Area",
+     "Checked price per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "8": {
+   "kind": "u",
+   "text": "$470–$1,457",
+   "tpl": "${0}–${1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 470,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1457,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Four Seasons Resort Dubai at Jumeirah Beach | Jumeirah | from $332 (Kayak); averages $470–$1,457 by month | 9.4/10 (Kayak, 1,220 reviews) | A beach stay close to the city |",
+   "section": "The best hotels in Dubai for a splurge, compared",
+   "table": {
+    "t": 23,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "Four Seasons Resort Dubai at Jumeirah Beach",
+    "head": [
+     "Hotel",
+     "Area",
+     "Checked price per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "9": {
+   "kind": "u",
+   "text": "$303",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 303,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Jumeirah Beach Hotel | Umm Suqeim | from $303 (HotelsCombined); guests pay about $907 on average | 8.9/10 (HotelsCombined, 4,278 reviews) | Families who want a big beach |",
+   "section": "The best hotels in Dubai for a splurge, compared",
+   "table": {
+    "t": 23,
+    "kind": "other",
+    "row": 6,
+    "col": 2,
+    "label": "Jumeirah Beach Hotel",
+    "head": [
+     "Hotel",
+     "Area",
+     "Checked price per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "10": {
+   "kind": "u",
+   "text": "$907",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 907,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Jumeirah Beach Hotel | Umm Suqeim | from $303 (HotelsCombined); guests pay about $907 on average | 8.9/10 (HotelsCombined, 4,278 reviews) | Families who want a big beach |",
+   "section": "The best hotels in Dubai for a splurge, compared",
+   "table": {
+    "t": 23,
+    "kind": "other",
+    "row": 6,
+    "col": 2,
+    "label": "Jumeirah Beach Hotel",
+    "head": [
+     "Hotel",
+     "Area",
+     "Checked price per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "11": {
+   "kind": "u",
+   "text": "$593",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 593,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Atlantis, The Palm | Palm Jumeirah | about $593 average, $304–$1,549 | 4.6/5 (Tripadvisor, via Roomscout) | Families with children |",
+   "section": "The best hotels in Dubai for a splurge, compared",
+   "table": {
+    "t": 23,
+    "kind": "other",
+    "row": 7,
+    "col": 2,
+    "label": "Atlantis, The Palm",
+    "head": [
+     "Hotel",
+     "Area",
+     "Checked price per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "12": {
+   "kind": "u",
+   "text": "$304–$1,549",
+   "tpl": "${0}–${1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 304,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1549,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Atlantis, The Palm | Palm Jumeirah | about $593 average, $304–$1,549 | 4.6/5 (Tripadvisor, via Roomscout) | Families with children |",
+   "section": "The best hotels in Dubai for a splurge, compared",
+   "table": {
+    "t": 23,
+    "kind": "other",
+    "row": 7,
+    "col": 2,
+    "label": "Atlantis, The Palm",
+    "head": [
+     "Hotel",
+     "Area",
+     "Checked price per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "13": {
+   "kind": "u",
+   "text": "$544",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 544,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Raffles The Palm | Palm Jumeirah | about $544 average, $260–$1,191 | 9.0/10 (HotelMonitor) | Large rooms, a calmer Palm stay |",
+   "section": "The best hotels in Dubai for a splurge, compared",
+   "table": {
+    "t": 23,
+    "kind": "other",
+    "row": 8,
+    "col": 2,
+    "label": "Raffles The Palm",
+    "head": [
+     "Hotel",
+     "Area",
+     "Checked price per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "14": {
+   "kind": "u",
+   "text": "$260–$1,191",
+   "tpl": "${0}–${1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 260,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1191,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Raffles The Palm | Palm Jumeirah | about $544 average, $260–$1,191 | 9.0/10 (HotelMonitor) | Large rooms, a calmer Palm stay |",
+   "section": "The best hotels in Dubai for a splurge, compared",
+   "table": {
+    "t": 23,
+    "kind": "other",
+    "row": 8,
+    "col": 2,
+    "label": "Raffles The Palm",
+    "head": [
+     "Hotel",
+     "Area",
+     "Checked price per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "15": {
+   "kind": "u",
+   "text": "$436",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 436,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| The Ritz-Carlton, Dubai | JBR (Jumeirah Beach Residence) | from $436 | 92/100 (TripExpert) | Beach plus walkable restaurants |",
+   "section": "The best hotels in Dubai for a splurge, compared",
+   "table": {
+    "t": 23,
+    "kind": "other",
+    "row": 9,
+    "col": 2,
+    "label": "The Ritz-Carlton, Dubai",
+    "head": [
+     "Hotel",
+     "Area",
+     "Checked price per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "16": {
+   "kind": "u",
+   "text": "$461",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 461,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The newest big name on Palm Jumeirah, open since 2023, next door to Atlantis, The Palm. Kayak shows deals from $461 a night, but its two-week average was $1,162 on weeknights, and Luxury Hotel Compare (rates checked August 2026) lists it from $1,020. Riiiich puts the starting rate at $1,400. Kayak lists a free water park with a lazy river for guests. Kayak's prices are lowest in July and highest i",
+   "section": "Atlantis The Royal",
+   "native": "USD"
+  },
+  "17": {
+   "kind": "u",
+   "text": "$1,162",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1162,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "The newest big name on Palm Jumeirah, open since 2023, next door to Atlantis, The Palm. Kayak shows deals from $461 a night, but its two-week average was $1,162 on weeknights, and Luxury Hotel Compare (rates checked August 2026) lists it from $1,020. Riiiich puts the starting rate at $1,400. Kayak lists a free water park with a lazy river for guests. Kayak's prices are lowest in July and highest i",
+   "section": "Atlantis The Royal",
+   "native": "USD"
+  },
+  "18": {
+   "kind": "u",
+   "text": "$1,020",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1020,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "The newest big name on Palm Jumeirah, open since 2023, next door to Atlantis, The Palm. Kayak shows deals from $461 a night, but its two-week average was $1,162 on weeknights, and Luxury Hotel Compare (rates checked August 2026) lists it from $1,020. Riiiich puts the starting rate at $1,400. Kayak lists a free water park with a lazy river for guests. Kayak's prices are lowest in July and highest i",
+   "section": "Atlantis The Royal",
+   "native": "USD"
+  },
+  "19": {
+   "kind": "u",
+   "text": "$1,400",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1400,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "The newest big name on Palm Jumeirah, open since 2023, next door to Atlantis, The Palm. Kayak shows deals from $461 a night, but its two-week average was $1,162 on weeknights, and Luxury Hotel Compare (rates checked August 2026) lists it from $1,020. Riiiich puts the starting rate at $1,400. Kayak lists a free water park with a lazy river for guests. Kayak's prices are lowest in July and highest i",
+   "section": "Atlantis The Royal",
+   "native": "USD"
+  },
+  "20": {
+   "kind": "u",
+   "text": "$1,140",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1140,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "A smaller resort on its own island, Jumeirah Bay, linked to the mainland by a bridge. Luxury Hotel Compare lists it from $1,140 a night and Riiiich from $1,100; both were updated in August 2026, and we found no newer price. Pick it for quiet and privacy rather than activities.",
+   "section": "Bulgari Resort Dubai",
+   "native": "USD"
+  },
+  "21": {
+   "kind": "u",
+   "text": "$1,100",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1100,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "A smaller resort on its own island, Jumeirah Bay, linked to the mainland by a bridge. Luxury Hotel Compare lists it from $1,140 a night and Riiiich from $1,100; both were updated in August 2026, and we found no newer price. Pick it for quiet and privacy rather than activities.",
+   "section": "Bulgari Resort Dubai",
+   "native": "USD"
+  },
+  "22": {
+   "kind": "u",
+   "text": "$1,005",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1005,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "Low-rise villas and gardens on the west side of the Palm, and the highest-scoring hotel on TripExpert's Dubai list we checked (96/100). TripExpert shows rates from $1,005 a night, Luxury Hotel Compare from $890. It suits couples, not families looking for slides.",
+   "section": "One&Only The Palm",
+   "native": "USD"
+  },
+  "23": {
+   "kind": "u",
+   "text": "$890",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 890,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Low-rise villas and gardens on the west side of the Palm, and the highest-scoring hotel on TripExpert's Dubai list we checked (96/100). TripExpert shows rates from $1,005 a night, Luxury Hotel Compare from $890. It suits couples, not families looking for slides.",
+   "section": "One&Only The Palm",
+   "native": "USD"
+  },
+  "24": {
+   "kind": "u",
+   "text": "$332",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 332,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A beach resort on Jumeirah Beach Road, between Downtown and the Palm. It has the best review score we found (9.4/10 on Kayak). Kayak's cheapest deal on 11 December was $332 a night for a standard room on 18 December, but the monthly averages range from $470 in July to $1,457 in November. Kayak says booking about 9 weeks ahead saved about 43%.",
+   "section": "Four Seasons Resort Dubai at Jumeirah Beach",
+   "native": "USD"
+  },
+  "25": {
+   "kind": "u",
+   "text": "$470",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 470,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A beach resort on Jumeirah Beach Road, between Downtown and the Palm. It has the best review score we found (9.4/10 on Kayak). Kayak's cheapest deal on 11 December was $332 a night for a standard room on 18 December, but the monthly averages range from $470 in July to $1,457 in November. Kayak says booking about 9 weeks ahead saved about 43%.",
+   "section": "Four Seasons Resort Dubai at Jumeirah Beach",
+   "native": "USD"
+  },
+  "26": {
+   "kind": "u",
+   "text": "$1,457",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1457,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "A beach resort on Jumeirah Beach Road, between Downtown and the Palm. It has the best review score we found (9.4/10 on Kayak). Kayak's cheapest deal on 11 December was $332 a night for a standard room on 18 December, but the monthly averages range from $470 in July to $1,457 in November. Kayak says booking about 9 weeks ahead saved about 43%.",
+   "section": "Four Seasons Resort Dubai at Jumeirah Beach",
+   "native": "USD"
+  },
+  "27": {
+   "kind": "u",
+   "text": "$303",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 303,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The wave-shaped hotel next to Burj Al Arab. It is open, but expect works: Jumeirah's own page says the Wild Wadi water park \"will remain closed until further notice\", and recent guest reviews mention construction near the hotel. Guests still have the Leisure, Family and Lap pools and the private beach. HotelsCombined showed rooms from $303 a night for 19 December, with guests paying about $907 on ",
+   "section": "Jumeirah Beach Hotel",
+   "native": "USD"
+  },
+  "28": {
+   "kind": "u",
+   "text": "$907",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 907,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The wave-shaped hotel next to Burj Al Arab. It is open, but expect works: Jumeirah's own page says the Wild Wadi water park \"will remain closed until further notice\", and recent guest reviews mention construction near the hotel. Guests still have the Leisure, Family and Lap pools and the private beach. HotelsCombined showed rooms from $303 a night for 19 December, with guests paying about $907 on ",
+   "section": "Jumeirah Beach Hotel",
+   "native": "USD"
+  },
+  "29": {
+   "kind": "u",
+   "text": "$324",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 324,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The wave-shaped hotel next to Burj Al Arab. It is open, but expect works: Jumeirah's own page says the Wild Wadi water park \"will remain closed until further notice\", and recent guest reviews mention construction near the hotel. Guests still have the Leisure, Family and Lap pools and the private beach. HotelsCombined showed rooms from $303 a night for 19 December, with guests paying about $907 on ",
+   "section": "Jumeirah Beach Hotel",
+   "native": "USD"
+  },
+  "30": {
+   "kind": "u",
+   "text": "$1,015",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1015,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "The wave-shaped hotel next to Burj Al Arab. It is open, but expect works: Jumeirah's own page says the Wild Wadi water park \"will remain closed until further notice\", and recent guest reviews mention construction near the hotel. Guests still have the Leisure, Family and Lap pools and the private beach. HotelsCombined showed rooms from $303 a night for 19 December, with guests paying about $907 on ",
+   "section": "Jumeirah Beach Hotel",
+   "native": "USD"
+  },
+  "31": {
+   "kind": "u",
+   "text": "$593",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 593,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The pink hotel at the top of the Palm, with the Aquaventure water park and an aquarium. HotelMonitor's scans over 12 months average $593 a night (range $304–$1,549). Its cheapest measured month is January 2027 at about $541, and its dearest December 2026 at about $1,089. Its latest scan found $770 a night for February 2027. The best family choice on this list.",
+   "section": "Atlantis, The Palm",
+   "native": "USD"
+  },
+  "32": {
+   "kind": "u",
+   "text": "$304–$1,549",
+   "tpl": "${0}–${1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 304,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1549,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "The pink hotel at the top of the Palm, with the Aquaventure water park and an aquarium. HotelMonitor's scans over 12 months average $593 a night (range $304–$1,549). Its cheapest measured month is January 2027 at about $541, and its dearest December 2026 at about $1,089. Its latest scan found $770 a night for February 2027. The best family choice on this list.",
+   "section": "Atlantis, The Palm",
+   "native": "USD"
+  },
+  "33": {
+   "kind": "u",
+   "text": "$541",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 541,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The pink hotel at the top of the Palm, with the Aquaventure water park and an aquarium. HotelMonitor's scans over 12 months average $593 a night (range $304–$1,549). Its cheapest measured month is January 2027 at about $541, and its dearest December 2026 at about $1,089. Its latest scan found $770 a night for February 2027. The best family choice on this list.",
+   "section": "Atlantis, The Palm",
+   "native": "USD"
+  },
+  "34": {
+   "kind": "u",
+   "text": "$1,089",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1089,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "The pink hotel at the top of the Palm, with the Aquaventure water park and an aquarium. HotelMonitor's scans over 12 months average $593 a night (range $304–$1,549). Its cheapest measured month is January 2027 at about $541, and its dearest December 2026 at about $1,089. Its latest scan found $770 a night for February 2027. The best family choice on this list.",
+   "section": "Atlantis, The Palm",
+   "native": "USD"
+  },
+  "35": {
+   "kind": "u",
+   "text": "$770",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 770,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The pink hotel at the top of the Palm, with the Aquaventure water park and an aquarium. HotelMonitor's scans over 12 months average $593 a night (range $304–$1,549). Its cheapest measured month is January 2027 at about $541, and its dearest December 2026 at about $1,089. Its latest scan found $770 a night for February 2027. The best family choice on this list.",
+   "section": "Atlantis, The Palm",
+   "native": "USD"
+  },
+  "36": {
+   "kind": "u",
+   "text": "$544",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 544,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A large, quieter resort on the west crescent of the Palm, with a 9.0/10 score on HotelMonitor. Its scans average $544 a night (range $260–$1,191), with February 2027 the cheapest measured month at about $488 and December 2026 the dearest at about $792. Good value for the Palm if you do not need a water park.",
+   "section": "Raffles The Palm",
+   "native": "USD"
+  },
+  "37": {
+   "kind": "u",
+   "text": "$260–$1,191",
+   "tpl": "${0}–${1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 260,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1191,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "A large, quieter resort on the west crescent of the Palm, with a 9.0/10 score on HotelMonitor. Its scans average $544 a night (range $260–$1,191), with February 2027 the cheapest measured month at about $488 and December 2026 the dearest at about $792. Good value for the Palm if you do not need a water park.",
+   "section": "Raffles The Palm",
+   "native": "USD"
+  },
+  "38": {
+   "kind": "u",
+   "text": "$488",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 488,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A large, quieter resort on the west crescent of the Palm, with a 9.0/10 score on HotelMonitor. Its scans average $544 a night (range $260–$1,191), with February 2027 the cheapest measured month at about $488 and December 2026 the dearest at about $792. Good value for the Palm if you do not need a water park.",
+   "section": "Raffles The Palm",
+   "native": "USD"
+  },
+  "39": {
+   "kind": "u",
+   "text": "$792",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 792,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A large, quieter resort on the west crescent of the Palm, with a 9.0/10 score on HotelMonitor. Its scans average $544 a night (range $260–$1,191), with February 2027 the cheapest measured month at about $488 and December 2026 the dearest at about $792. Good value for the Palm if you do not need a water park.",
+   "section": "Raffles The Palm",
+   "native": "USD"
+  },
+  "40": {
+   "kind": "u",
+   "text": "$436",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 436,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A low-rise beach hotel at JBR, where you can walk to the beach promenade and dozens of restaurants. TripExpert lists rates from $436 a night, the lowest \"from\" price of the beach resorts here, and scores it 92/100. We found only one current price source for it, so check your dates.",
+   "section": "The Ritz-Carlton, Dubai",
+   "native": "USD"
+  },
+  "41": {
+   "kind": "u",
+   "text": "$1,089",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1089,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "- **Avoid December.** Every tracker we checked shows December as one of the dearest months: Atlantis, The Palm averages about $1,089 then, against about $541 in January.",
+   "section": "How to pay less for a luxury hotel in Dubai",
+   "native": "USD"
+  },
+  "42": {
+   "kind": "u",
+   "text": "$541",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 541,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Avoid December.** Every tracker we checked shows December as one of the dearest months: Atlantis, The Palm averages about $1,089 then, against about $541 in January.",
+   "section": "How to pay less for a luxury hotel in Dubai",
+   "native": "USD"
+  },
+  "43": {
+   "kind": "l",
+   "text": "20 AED",
+   "tpl": "{0} AED",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Check the tourism fee.** Dubai normally adds a \"tourism dirham\" (a city fee per room per night) to the bill, about 20 AED a night at five-star hotels according to Superdestinations. The National reported in May 2026 that Dubai halted hotel and restaurant fees as part of a relief package, so read your booking to see if it applies.",
+   "section": "How to pay less for a luxury hotel in Dubai"
+  },
+  "44": {
+   "kind": "l",
+   "text": "20–30 AED",
+   "tpl": "{0}–{1} AED",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Alserkal Avenue**: warehouse art galleries in Al Quoz, mostly free to enter and closed on Fridays. There is no metro; take bus 361 from Business Bay station or a taxi for about 20–30 AED from Downtown (Hostelworld).",
+   "section": "Places most visitors miss"
+  },
+  "45": {
+   "kind": "l",
+   "text": "50–75 AED",
+   "tpl": "{0}–{1} AED",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Hatta**: a dam with kayaks (about 50–75 AED for 1–2 hours) and mountain trails, about 2 hours south-east of the city by car or tour (Hostelworld).",
+   "section": "Places most visitors miss"
+  },
+  "46": {
+   "kind": "u",
+   "text": "$324",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 324,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "For luxury hotels, the cheapest months are June and July, based on Kayak's monthly averages for Jumeirah Beach Hotel ($324) and the Four Seasons ($470). January is the best mix of price and weather: HotelMonitor measured January 2027 as the cheapest month at Atlantis, The Palm, and February 2027 at Raffles The Palm. December is the dearest month at almost every hotel above.",
+   "section": "Cheapest time to go",
+   "native": "USD"
+  },
+  "47": {
+   "kind": "u",
+   "text": "$470",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 470,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "For luxury hotels, the cheapest months are June and July, based on Kayak's monthly averages for Jumeirah Beach Hotel ($324) and the Four Seasons ($470). January is the best mix of price and weather: HotelMonitor measured January 2027 as the cheapest month at Atlantis, The Palm, and February 2027 at Raffles The Palm. December is the dearest month at almost every hotel above.",
+   "section": "Cheapest time to go",
+   "native": "USD"
+  },
+  "48": {
+   "kind": "u",
+   "text": "$300",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 300,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does a luxury hotel in Dubai cost per night?** From about $300 a night at a beach resort in a quiet week to over $1,000 on Palm Jumeirah in December. Averages we found run from about $544 (Raffles The Palm) to about $1,162 (Atlantis The Royal on weeknights).",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "49": {
+   "kind": "u",
+   "text": "$1,000",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much does a luxury hotel in Dubai cost per night?** From about $300 a night at a beach resort in a quiet week to over $1,000 on Palm Jumeirah in December. Averages we found run from about $544 (Raffles The Palm) to about $1,162 (Atlantis The Royal on weeknights).",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "50": {
+   "kind": "u",
+   "text": "$544",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 544,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does a luxury hotel in Dubai cost per night?** From about $300 a night at a beach resort in a quiet week to over $1,000 on Palm Jumeirah in December. Averages we found run from about $544 (Raffles The Palm) to about $1,162 (Atlantis The Royal on weeknights).",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "51": {
+   "kind": "u",
+   "text": "$1,162",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1162,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much does a luxury hotel in Dubai cost per night?** From about $300 a night at a beach resort in a quiet week to over $1,000 on Palm Jumeirah in December. Averages we found run from about $544 (Raffles The Palm) to about $1,162 (Atlantis The Royal on weeknights).",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "12 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about 3.67 dirhams (AED) per dollar (the dirham is pegged to the dollar)"
+  }
+ }
+}

@@ -85,7 +85,7 @@ The cheapest months are May to September, when hotel and flight prices can be 40
 
 For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Middle East guides](/tags/middle-east.html).
 
-**Got a bonus to spend?** See our [luxury Dubai hotel guide](/2024/05/Dubai3.html) or browse all [splurge picks](/tags/splurge.html). They are separate from this budget guide.
+**Got a bonus to spend?** See our [luxury Dubai hotel guide](/dubai-luxury-hotels.html) or browse all [splurge picks](/tags/splurge.html). They are separate from this budget guide.
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=dubai-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Dubai flights</a></div>
 
