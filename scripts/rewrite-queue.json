@@ -79,7 +79,8 @@
    "plan": "Keywords tab: 'Croatia camping' (5,000/mo) and 'best beaches in Croatia' (5,000/mo) are both 'Strengthen in country page'. So the camping and beaches posts merge into the live Croatia trip-cost page as two new H2 sections, and both old URLs 301 there. Ahrefs KD (US): croatia camping 0, best beaches in croatia 1.",
    "title": "(keep the existing title)",
    "must": "Add '## Camping in Croatia on a budget' (campsite pitch and mobile-home prices checked, best regions, wild-camping rule) and '## Best beaches in Croatia' (5-7 beaches, how to reach by bus or ferry with fares). Run extract.mjs on the edited post only if it reports new prices; check its existing price JSON still matches. Currency EUR.",
-   "status": "todo"
+   "status": "claimed",
+   "claimedAt": "2026-12-12T10:12:38.978Z"
   },
   {
    "id": 6,
