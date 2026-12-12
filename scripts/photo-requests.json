@@ -56,10 +56,12 @@
  },
  {
   "pexels": 30322239,
-  "file": "thailand-grand-palace.jpg"
+  "file": "thailand-grand-palace.jpg",
+  "status": "done"
  },
  {
   "pexels": 11799421,
-  "file": "thailand-wat-arun-river.jpg"
+  "file": "thailand-wat-arun-river.jpg",
+  "status": "done"
  }
 ]
