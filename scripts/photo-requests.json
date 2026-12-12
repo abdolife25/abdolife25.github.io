@@ -63,5 +63,17 @@
   "pexels": 11799421,
   "file": "thailand-wat-arun-river.jpg",
   "status": "done"
+ },
+ {
+  "search": "Zlatni Rat Bol Brač",
+  "prefix": "croatia-zlatni-rat",
+  "count": 4,
+  "source": "commons"
+ },
+ {
+  "search": "Atlantis The Royal Dubai",
+  "prefix": "dubai-atlantis-the-royal",
+  "count": 4,
+  "source": "commons"
  }
 ]
