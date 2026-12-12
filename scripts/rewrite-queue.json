@@ -113,7 +113,8 @@
    "plan": "Content Plan #23 (week 5, High, demand 24,071): 'Rebuild the old post; keep its URL working.' Ahrefs KD (US): things to do in thailand 2.",
    "title": "Best Things to Do in Thailand: A Budget List with Real Prices",
    "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency THB (add support).",
-   "status": "todo"
+   "status": "claimed",
+   "claimedAt": "2026-12-12T12:12:31.825Z"
   },
   {
    "id": 8,
