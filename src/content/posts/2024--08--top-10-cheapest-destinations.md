@@ -30,7 +30,7 @@ Vietnam is a paradise for budget travelers, offering stunning landscapes, rich c
 - **Pro Tip**: Always ask before snapping photos of locals, especially in rural areas. It’s all about respect!
 - **Weekly Budget**: $350–$490
 
-**2. [Thailand](/2024/09/your-ultimate-travel-guide-to-thailand.html)**
+**2. [Thailand](/best-things-to-do-in-thailand.html)**
 
 ![Top 10 Cheapest Destinations: Affordable, Unforgettable, and Worth It!](/images/f233eebbf679.webp)
 
@@ -49,7 +49,7 @@ Thailand is the ultimate travel playground—think stunning beaches, lively citi
 - **Pro Tip**: Cover your shoulders and knees when visiting temples. Trust me, you’ll blend right in!
 - **Weekly Budget**: $420–$700
 
-**3. [Cambodia](/2024/09/your-ultimate-travel-guide-to-cambodia.html)**
+**3. [Cambodia](/cambodia-itinerary.html)**
 
 ![Top 10 Cheapest Destinations: Affordable, Unforgettable, and Worth It!](/images/9d35f12869d6.webp)
 
@@ -165,7 +165,7 @@ Greece is all about ancient history, stunning islands, and delicious food. And g
 
 For a deeper dive into all things Greece, check out our [Greece trip cost guide](/greece-trip-cost.html). It’s packed with tips, must-see places, and everything you need to know for your Greek adventure!
 
-**9. [Romania](/2024/10/budget-travel-guide-to-romania-explore.html)**
+**9. [Romania](/romania-trip-cost.html)**
 
 ![Top 10 Cheapest Destinations: Affordable, Unforgettable, and Worth It!](/images/a05524090924.webp)
 
@@ -184,7 +184,7 @@ Romania is Europe’s hidden gem with fairy-tale castles, picturesque towns, and
 - **Pro Tip**: While tipping isn’t mandatory, it’s appreciated. A 5-10% tip in restaurants is standard.
 - **Weekly Budget**: $420–$700
 
-**10. [Nepal](/2024/10/ultimate-travel-guide-to-nepal.html)**
+**10. [Nepal](/nepal-trip-cost.html)**
 
 ![Top 10 Cheapest Destinations: Affordable, Unforgettable, and Worth It!](/images/2d49646bc577.webp)
 

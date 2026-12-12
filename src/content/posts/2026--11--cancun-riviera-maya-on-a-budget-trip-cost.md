@@ -6,7 +6,7 @@ pubDate: "2026-11-28T12:00:00Z"
 updatedDate: "2026-11-28T12:00:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/cancun-riviera-maya-trip-cost.html"
-heroImage: "/images/mexico-cancun-hotel-zone.jpg"
+heroImage: "/images/mexico-cancun-white-sand-beach.jpg"
 ---
 
 **Cancún and the Riviera Maya cost roughly {{p:4}} a day on a tight budget and {{p:5}} a day at mid-range, flights not included.** It is cheapest in downtown Cancún and Playa del Carmen away from the beach, and in September, October, May and June. It is most expensive in the Hotel Zone, Tulum's beach strip and between December and April. The budget tricks are a downtown hostel, public buses and colectivos instead of taxis and transfers, and a short list of paid sights.
@@ -51,6 +51,9 @@ The low end assumes dorm beds, tacos and market lunches, public buses and travel
 
 #### Days 1–3: Cancún
 
+![White sand and turquoise water on a Cancún beach with hotels in the distance](/images/mexico-cancun-white-sand-beach.jpg)
+*Cancún beach, Quintana Roo, Mexico · Photo: [Luka Peternel](https://commons.wikimedia.org/wiki/File:Cancun-beach-Mexico-2016-Luka-Peternel.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
 Fly into Cancún. Skip the taxi: the R1 and R2 city buses between the Hotel Zone and downtown are {{p:37}}, while a taxi is about {{p:38}}. Stay downtown, eat at the market stalls and Parque de las Palapas, and spend a day on Isla Mujeres: the Xailing ferry is about {{p:39}} round trip. The public beaches in the Hotel Zone cost nothing.
 
 ![Sunset over the sea and a stone house on the shore of Isla Mujeres](/images/cancun-isla-mujeres-sunset.jpg)
@@ -70,8 +73,8 @@ Playa del Carmen is the budget base: dorm beds from about {{p:44}} and walkable 
 ![A turquoise cenote surrounded by trees at dusk](/images/cancun-cenote-yucatan.jpg)
 *Cenote, Yucatán Peninsula, Mexico · Photo: [Nik Cvetkovic](https://www.pexels.com/photo/35029021/) on [Pexels](https://www.pexels.com)*
 
-![El Castillo pyramid at Chichén Itzá against a blue sky](/images/mexico-chichen-itza-el-castillo.jpg)
-*El Castillo, Chichén Itzá, Yucatán, Mexico · Photo: [Ollie Craig](https://www.pexels.com/photo/28121859/) on [Pexels](https://www.pexels.com)*
+![El Castillo, the pyramid of Kukulcán, at Chichén Itzá](/images/mexico-chichen-itza-castillo-schwen.jpg)
+*El Castillo, Chichén Itzá, Yucatán, Mexico · Photo: [Daniel Schwen](https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
 #### Day 7: home from Cancún
 

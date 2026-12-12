@@ -1,0 +1,1990 @@
+{
+ "post": "2026--12--cambodia-itinerary",
+ "path": "/cambodia-itinerary.html",
+ "currency": "KHR",
+ "fx": {
+  "usdPerLocal": 0.00024551927326295114,
+  "text": "about 4,073 riel to $1 (the National Bank of Cambodia rate on 11 December",
+  "date": "2026-12-12"
+ },
+ "checked": "2026-12-12",
+ "items": {
+  "4": {
+   "kind": "u",
+   "text": "$8",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $8 | Share an air-con double, $15 each |",
+   "section": "What Cambodia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 2,
+    "col": 1,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "5": {
+   "kind": "u",
+   "text": "$15",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bed | Hostel dorm $8 | Share an air-con double, $15 each |",
+   "section": "What Cambodia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 2,
+    "col": 2,
+    "label": "Bed",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "6": {
+   "kind": "u",
+   "text": "$8",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $8 | $18 |",
+   "section": "What Cambodia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "7": {
+   "kind": "u",
+   "text": "$18",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $8 | $18 |",
+   "section": "What Cambodia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "8": {
+   "kind": "u",
+   "text": "$4",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport and buses (averaged) | $4 | $8 |",
+   "section": "What Cambodia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 4,
+    "col": 1,
+    "label": "Local transport and buses (averaged)",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "9": {
+   "kind": "u",
+   "text": "$8",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Local transport and buses (averaged) | $4 | $8 |",
+   "section": "What Cambodia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 4,
+    "col": 2,
+    "label": "Local transport and buses (averaged)",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "10": {
+   "kind": "u",
+   "text": "$18",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Angkor pass, tuk-tuks and sights (weekly average) | $18 | $23 |",
+   "section": "What Cambodia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 5,
+    "col": 1,
+    "label": "Angkor pass, tuk-tuks and sights (weekly average)",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "11": {
+   "kind": "u",
+   "text": "$23",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 23,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Angkor pass, tuk-tuks and sights (weekly average) | $18 | $23 |",
+   "section": "What Cambodia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 5,
+    "col": 2,
+    "label": "Angkor pass, tuk-tuks and sights (weekly average)",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "12": {
+   "kind": "u",
+   "text": "$38",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $38** | **about $64** |",
+   "section": "What Cambodia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 6,
+    "col": 1,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   },
+   "native": "USD"
+  },
+  "13": {
+   "kind": "u",
+   "text": "$64",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 64,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Per day** | **about $38** | **about $64** |",
+   "section": "What Cambodia costs per day (2027)",
+   "table": {
+    "t": 10,
+    "kind": "day",
+    "row": 6,
+    "col": 2,
+    "label": "Per day",
+    "head": [
+     "",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   },
+   "native": "USD"
+  },
+  "14": {
+   "kind": "u",
+   "text": "$5–12",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Beds are the cheapest part. Cambodia Unlock (June 2026) puts dorm beds at $5–12 a night, and TravelDojo lists air-con double rooms at $15–30. Food is next: a plate of street food or a noodle soup costs $1–3, and a main in a Khmer restaurant (local Cambodian food) costs $4–8 on TravelDojo's list. A short tuk-tuk ride across town costs $1.50–3 if you book it on the PassApp or Grab apps, a little mor",
+   "section": "What Cambodia costs per day (2027)",
+   "native": "USD"
+  },
+  "15": {
+   "kind": "u",
+   "text": "$15–30",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Beds are the cheapest part. Cambodia Unlock (June 2026) puts dorm beds at $5–12 a night, and TravelDojo lists air-con double rooms at $15–30. Food is next: a plate of street food or a noodle soup costs $1–3, and a main in a Khmer restaurant (local Cambodian food) costs $4–8 on TravelDojo's list. A short tuk-tuk ride across town costs $1.50–3 if you book it on the PassApp or Grab apps, a little mor",
+   "section": "What Cambodia costs per day (2027)",
+   "native": "USD"
+  },
+  "16": {
+   "kind": "u",
+   "text": "$1–3",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Beds are the cheapest part. Cambodia Unlock (June 2026) puts dorm beds at $5–12 a night, and TravelDojo lists air-con double rooms at $15–30. Food is next: a plate of street food or a noodle soup costs $1–3, and a main in a Khmer restaurant (local Cambodian food) costs $4–8 on TravelDojo's list. A short tuk-tuk ride across town costs $1.50–3 if you book it on the PassApp or Grab apps, a little mor",
+   "section": "What Cambodia costs per day (2027)",
+   "native": "USD"
+  },
+  "17": {
+   "kind": "u",
+   "text": "$4–8",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Beds are the cheapest part. Cambodia Unlock (June 2026) puts dorm beds at $5–12 a night, and TravelDojo lists air-con double rooms at $15–30. Food is next: a plate of street food or a noodle soup costs $1–3, and a main in a Khmer restaurant (local Cambodian food) costs $4–8 on TravelDojo's list. A short tuk-tuk ride across town costs $1.50–3 if you book it on the PassApp or Grab apps, a little mor",
+   "section": "What Cambodia costs per day (2027)",
+   "native": "USD"
+  },
+  "18": {
+   "kind": "u",
+   "text": "$1.50–3",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Beds are the cheapest part. Cambodia Unlock (June 2026) puts dorm beds at $5–12 a night, and TravelDojo lists air-con double rooms at $15–30. Food is next: a plate of street food or a noodle soup costs $1–3, and a main in a Khmer restaurant (local Cambodian food) costs $4–8 on TravelDojo's list. A short tuk-tuk ride across town costs $1.50–3 if you book it on the PassApp or Grab apps, a little mor",
+   "section": "What Cambodia costs per day (2027)",
+   "native": "USD"
+  },
+  "19": {
+   "kind": "u",
+   "text": "$25–35",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The sources do not all agree. Cambodia Unlock puts a tight backpacker day at $25–35 and a mid-range day at $55–85, while Travel Cool Places (November 2026) gives $25–35 for backpackers and $55–95 for mid-range. Our figures sit higher at the tight end because they include the Angkor pass, so treat the table as a planning range, not a quote.",
+   "section": "What Cambodia costs per day (2027)",
+   "native": "USD"
+  },
+  "20": {
+   "kind": "u",
+   "text": "$55–85",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 55,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 85,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The sources do not all agree. Cambodia Unlock puts a tight backpacker day at $25–35 and a mid-range day at $55–85, while Travel Cool Places (November 2026) gives $25–35 for backpackers and $55–95 for mid-range. Our figures sit higher at the tight end because they include the Angkor pass, so treat the table as a planning range, not a quote.",
+   "section": "What Cambodia costs per day (2027)",
+   "native": "USD"
+  },
+  "21": {
+   "kind": "u",
+   "text": "$25–35",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The sources do not all agree. Cambodia Unlock puts a tight backpacker day at $25–35 and a mid-range day at $55–85, while Travel Cool Places (November 2026) gives $25–35 for backpackers and $55–95 for mid-range. Our figures sit higher at the tight end because they include the Angkor pass, so treat the table as a planning range, not a quote.",
+   "section": "What Cambodia costs per day (2027)",
+   "native": "USD"
+  },
+  "22": {
+   "kind": "u",
+   "text": "$55–95",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 55,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 95,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The sources do not all agree. Cambodia Unlock puts a tight backpacker day at $25–35 and a mid-range day at $55–85, while Travel Cool Places (November 2026) gives $25–35 for backpackers and $55–95 for mid-range. Our figures sit higher at the tight end because they include the Angkor pass, so treat the table as a planning range, not a quote.",
+   "section": "What Cambodia costs per day (2027)",
+   "native": "USD"
+  },
+  "23": {
+   "kind": "u",
+   "text": "$48",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 48,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds (6 nights) | $48 | $90 |",
+   "section": "What 7 days costs in Cambodia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 2,
+    "col": 1,
+    "label": "Beds (6 nights)",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "24": {
+   "kind": "u",
+   "text": "$90",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Beds (6 nights) | $48 | $90 |",
+   "section": "What 7 days costs in Cambodia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 2,
+    "col": 2,
+    "label": "Beds (6 nights)",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "25": {
+   "kind": "u",
+   "text": "$56",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 56,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $56 | $126 |",
+   "section": "What 7 days costs in Cambodia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 3,
+    "col": 1,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "26": {
+   "kind": "u",
+   "text": "$126",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 126,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Food | $56 | $126 |",
+   "section": "What 7 days costs in Cambodia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 3,
+    "col": 2,
+    "label": "Food",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "27": {
+   "kind": "u",
+   "text": "$28",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Buses and local transport | $28 | $56 |",
+   "section": "What 7 days costs in Cambodia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 4,
+    "col": 1,
+    "label": "Buses and local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "28": {
+   "kind": "u",
+   "text": "$56",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 56,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Buses and local transport | $28 | $56 |",
+   "section": "What 7 days costs in Cambodia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 4,
+    "col": 2,
+    "label": "Buses and local transport",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "29": {
+   "kind": "u",
+   "text": "$128",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 128,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Angkor pass, tuk-tuks and sights | $128 | $158 |",
+   "section": "What 7 days costs in Cambodia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 5,
+    "col": 1,
+    "label": "Angkor pass, tuk-tuks and sights",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "30": {
+   "kind": "u",
+   "text": "$158",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 158,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Angkor pass, tuk-tuks and sights | $128 | $158 |",
+   "section": "What 7 days costs in Cambodia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 5,
+    "col": 2,
+    "label": "Angkor pass, tuk-tuks and sights",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "31": {
+   "kind": "u",
+   "text": "$260",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 260,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $260** | **about $430** |",
+   "section": "What 7 days costs in Cambodia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 6,
+    "col": 1,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   },
+   "native": "USD"
+  },
+  "32": {
+   "kind": "u",
+   "text": "$430",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 430,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| **Total** | **about $260** | **about $430** |",
+   "section": "What 7 days costs in Cambodia",
+   "table": {
+    "t": 26,
+    "kind": "cost",
+    "row": 6,
+    "col": 2,
+    "label": "Total",
+    "head": [
+     "Cost (6 nights, 7 days)",
+     "Tight budget",
+     "Mid-range"
+    ],
+    "total": true
+   },
+   "native": "USD"
+  },
+  "33": {
+   "kind": "u",
+   "text": "$30",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The low end uses dorms, street food, the cheapest bus from Phnom Penh to Siem Reap, a 3-day Angkor pass, a small-circuit tuk-tuk on each temple day and three sights in Phnom Penh. The mid-range adds a shared double room, sit-down meals, the Giant Ibis bus, app tuk-tuks, the Tuol Sleng audio guide and the National Museum. Add the $30 tourist visa and 10–15% for extras.",
+   "section": "What 7 days costs in Cambodia",
+   "native": "USD"
+  },
+  "34": {
+   "kind": "u",
+   "text": "$37",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 37,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Angkor Pass, 1 day | $37 | 151,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 2,
+    "col": 1,
+    "label": "Angkor Pass, 1 day",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "35": {
+   "kind": "l",
+   "text": "151,000 riel",
+   "tpl": "{0} riel",
+   "parts": [
+    {
+     "side": "local",
+     "v": 151000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Angkor Pass, 1 day | $37 | 151,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "Angkor Pass, 1 day",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "36": {
+   "kind": "u",
+   "text": "$62",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 62,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Angkor Pass, 3 days | $62 | 253,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 3,
+    "col": 1,
+    "label": "Angkor Pass, 3 days",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "37": {
+   "kind": "l",
+   "text": "253,000 riel",
+   "tpl": "{0} riel",
+   "parts": [
+    {
+     "side": "local",
+     "v": 253000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Angkor Pass, 3 days | $62 | 253,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "Angkor Pass, 3 days",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "38": {
+   "kind": "u",
+   "text": "$72",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 72,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Angkor Pass, 7 days | $72 | 293,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 4,
+    "col": 1,
+    "label": "Angkor Pass, 7 days",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "39": {
+   "kind": "l",
+   "text": "293,000 riel",
+   "tpl": "{0} riel",
+   "parts": [
+    {
+     "side": "local",
+     "v": 293000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Angkor Pass, 7 days | $72 | 293,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "Angkor Pass, 7 days",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "40": {
+   "kind": "u",
+   "text": "$15",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Koh Ker (not on the Angkor Pass) | $15 | 61,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 5,
+    "col": 1,
+    "label": "Koh Ker (not on the Angkor Pass)",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "41": {
+   "kind": "l",
+   "text": "61,000 riel",
+   "tpl": "{0} riel",
+   "parts": [
+    {
+     "side": "local",
+     "v": 61000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Koh Ker (not on the Angkor Pass) | $15 | 61,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "Koh Ker (not on the Angkor Pass)",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "42": {
+   "kind": "u",
+   "text": "$20",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Phnom Kulen (not on the Angkor Pass) | $20 | 81,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 6,
+    "col": 1,
+    "label": "Phnom Kulen (not on the Angkor Pass)",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "43": {
+   "kind": "l",
+   "text": "81,000 riel",
+   "tpl": "{0} riel",
+   "parts": [
+    {
+     "side": "local",
+     "v": 81000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Phnom Kulen (not on the Angkor Pass) | $20 | 81,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 6,
+    "col": 2,
+    "label": "Phnom Kulen (not on the Angkor Pass)",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "44": {
+   "kind": "u",
+   "text": "$10",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Royal Palace and Silver Pagoda, Phnom Penh | $10 | 41,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 7,
+    "col": 1,
+    "label": "Royal Palace and Silver Pagoda, Phnom Penh",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "45": {
+   "kind": "l",
+   "text": "41,000 riel",
+   "tpl": "{0} riel",
+   "parts": [
+    {
+     "side": "local",
+     "v": 41000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Royal Palace and Silver Pagoda, Phnom Penh | $10 | 41,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 7,
+    "col": 2,
+    "label": "Royal Palace and Silver Pagoda, Phnom Penh",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "46": {
+   "kind": "u",
+   "text": "$10",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| National Museum, Phnom Penh | $10 | 41,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 8,
+    "col": 1,
+    "label": "National Museum, Phnom Penh",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "47": {
+   "kind": "l",
+   "text": "41,000 riel",
+   "tpl": "{0} riel",
+   "parts": [
+    {
+     "side": "local",
+     "v": 41000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| National Museum, Phnom Penh | $10 | 41,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 8,
+    "col": 2,
+    "label": "National Museum, Phnom Penh",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "48": {
+   "kind": "u",
+   "text": "$5",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Tuol Sleng Genocide Museum (S-21), Phnom Penh | $5 | 20,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 9,
+    "col": 1,
+    "label": "Tuol Sleng Genocide Museum (S-21), Phnom Penh",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "49": {
+   "kind": "l",
+   "text": "20,000 riel",
+   "tpl": "{0} riel",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Tuol Sleng Genocide Museum (S-21), Phnom Penh | $5 | 20,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 9,
+    "col": 2,
+    "label": "Tuol Sleng Genocide Museum (S-21), Phnom Penh",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "50": {
+   "kind": "u",
+   "text": "$6",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Choeung Ek Genocidal Center, with audio guide | $6 | 24,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 10,
+    "col": 1,
+    "label": "Choeung Ek Genocidal Center, with audio guide",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "51": {
+   "kind": "l",
+   "text": "24,000 riel",
+   "tpl": "{0} riel",
+   "parts": [
+    {
+     "side": "local",
+     "v": 24000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Choeung Ek Genocidal Center, with audio guide | $6 | 24,000 riel |",
+   "section": "Angkor Wat tickets: price per pass and where to buy",
+   "table": {
+    "t": 40,
+    "kind": "other",
+    "row": 10,
+    "col": 2,
+    "label": "Choeung Ek Genocidal Center, with audio guide",
+    "head": [
+     "Ticket",
+     "Price (USD)",
+     "About (riel)"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "52": {
+   "kind": "u",
+   "text": "$10",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Start at the Royal Palace and Silver Pagoda ($10, cash). It opens 8:00–11:00 and 14:00–17:00 and closes over lunch. Cover your shoulders and knees, as the dress code is enforced. Next door, the National Museum ($10) holds the best collection of Khmer statues in the country. In the evening, walk Sisowath Quay along the river, which is free.",
+   "section": "Days 1–2: Phnom Penh",
+   "native": "USD"
+  },
+  "53": {
+   "kind": "u",
+   "text": "$10",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Start at the Royal Palace and Silver Pagoda ($10, cash). It opens 8:00–11:00 and 14:00–17:00 and closes over lunch. Cover your shoulders and knees, as the dress code is enforced. Next door, the National Museum ($10) holds the best collection of Khmer statues in the country. In the evening, walk Sisowath Quay along the river, which is free.",
+   "section": "Days 1–2: Phnom Penh",
+   "native": "USD"
+  },
+  "54": {
+   "kind": "u",
+   "text": "$5",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Day 2 is the hard day, and the most important one. Tuol Sleng (S-21) was a school that the Khmer Rouge turned into a prison. Entry is $5, and the audio guide costs $5 more and is worth it. Then take a tuk-tuk to Choeung Ek, the \"killing fields\" outside the city ($6 with the audio guide). Visit both in the morning and keep the afternoon quiet.",
+   "section": "Days 1–2: Phnom Penh",
+   "native": "USD"
+  },
+  "55": {
+   "kind": "u",
+   "text": "$5",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Day 2 is the hard day, and the most important one. Tuol Sleng (S-21) was a school that the Khmer Rouge turned into a prison. Entry is $5, and the audio guide costs $5 more and is worth it. Then take a tuk-tuk to Choeung Ek, the \"killing fields\" outside the city ($6 with the audio guide). Visit both in the morning and keep the afternoon quiet.",
+   "section": "Days 1–2: Phnom Penh",
+   "native": "USD"
+  },
+  "56": {
+   "kind": "u",
+   "text": "$6",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Day 2 is the hard day, and the most important one. Tuol Sleng (S-21) was a school that the Khmer Rouge turned into a prison. Entry is $5, and the audio guide costs $5 more and is worth it. Then take a tuk-tuk to Choeung Ek, the \"killing fields\" outside the city ($6 with the audio guide). Visit both in the morning and keep the afternoon quiet.",
+   "section": "Days 1–2: Phnom Penh",
+   "native": "USD"
+  },
+  "57": {
+   "kind": "lu",
+   "text": "39,000 riel ($9.50)",
+   "tpl": "{0} riel (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 39000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 9.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The bus takes about 6 hours. GeckoRoutes lists the cheapest seat at 39,000 riel ($9.50), with VIP buses at $11–13. Phnom Penh Newsroom (November 2026) gives $11–15 for vans and sleeper buses and $17–25 for Giant Ibis. In the wet season (June to November) a boat runs on the Tonlé Sap lake for about $49, but it takes 7–8 hours, so most people take the bus. In the evening, buy your Angkor Pass after ",
+   "section": "Day 3: bus to Siem Reap",
+   "native": "USD"
+  },
+  "58": {
+   "kind": "u",
+   "text": "$11–13",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The bus takes about 6 hours. GeckoRoutes lists the cheapest seat at 39,000 riel ($9.50), with VIP buses at $11–13. Phnom Penh Newsroom (November 2026) gives $11–15 for vans and sleeper buses and $17–25 for Giant Ibis. In the wet season (June to November) a boat runs on the Tonlé Sap lake for about $49, but it takes 7–8 hours, so most people take the bus. In the evening, buy your Angkor Pass after ",
+   "section": "Day 3: bus to Siem Reap",
+   "native": "USD"
+  },
+  "59": {
+   "kind": "u",
+   "text": "$11–15",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The bus takes about 6 hours. GeckoRoutes lists the cheapest seat at 39,000 riel ($9.50), with VIP buses at $11–13. Phnom Penh Newsroom (November 2026) gives $11–15 for vans and sleeper buses and $17–25 for Giant Ibis. In the wet season (June to November) a boat runs on the Tonlé Sap lake for about $49, but it takes 7–8 hours, so most people take the bus. In the evening, buy your Angkor Pass after ",
+   "section": "Day 3: bus to Siem Reap",
+   "native": "USD"
+  },
+  "60": {
+   "kind": "u",
+   "text": "$17–25",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The bus takes about 6 hours. GeckoRoutes lists the cheapest seat at 39,000 riel ($9.50), with VIP buses at $11–13. Phnom Penh Newsroom (November 2026) gives $11–15 for vans and sleeper buses and $17–25 for Giant Ibis. In the wet season (June to November) a boat runs on the Tonlé Sap lake for about $49, but it takes 7–8 hours, so most people take the bus. In the evening, buy your Angkor Pass after ",
+   "section": "Day 3: bus to Siem Reap",
+   "native": "USD"
+  },
+  "61": {
+   "kind": "u",
+   "text": "$49",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 49,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The bus takes about 6 hours. GeckoRoutes lists the cheapest seat at 39,000 riel ($9.50), with VIP buses at $11–13. Phnom Penh Newsroom (November 2026) gives $11–15 for vans and sleeper buses and $17–25 for Giant Ibis. In the wet season (June to November) a boat runs on the Tonlé Sap lake for about $49, but it takes 7–8 hours, so most people take the bus. In the evening, buy your Angkor Pass after ",
+   "section": "Day 3: bus to Siem Reap",
+   "native": "USD"
+  },
+  "62": {
+   "kind": "u",
+   "text": "$15–20",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Day 4, the small circuit.** Hire a tuk-tuk for the day: TravelDojo lists $15–20 for the small circuit and Cambodia Unlock lists $20. Start at Angkor Wat for sunrise, then go to Angkor Thom, the walled city with the Bayon temple and its stone faces, and end at Ta Prohm, the temple held together by tree roots.",
+   "section": "Days 4–6: the Angkor temples",
+   "native": "USD"
+  },
+  "63": {
+   "kind": "u",
+   "text": "$20",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Day 4, the small circuit.** Hire a tuk-tuk for the day: TravelDojo lists $15–20 for the small circuit and Cambodia Unlock lists $20. Start at Angkor Wat for sunrise, then go to Angkor Thom, the walled city with the Bayon temple and its stone faces, and end at Ta Prohm, the temple held together by tree roots.",
+   "section": "Days 4–6: the Angkor temples",
+   "native": "USD"
+  },
+  "64": {
+   "kind": "u",
+   "text": "$20–25",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Day 5, the grand circuit.** A longer loop costs $20–25 by tuk-tuk on both guides. It takes in Preah Khan, Neak Pean and Pre Rup, which have fewer visitors than the big three.",
+   "section": "Days 4–6: the Angkor temples",
+   "native": "USD"
+  },
+  "65": {
+   "kind": "u",
+   "text": "$10",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Day 6, Banteay Srei or Beng Mealea.** Use your last pass day for Banteay Srei, a small pink-stone temple known for its carvings, or for Beng Mealea, a jungle ruin that the Angkor Pass also covers ($10 without it).",
+   "section": "Days 4–6: the Angkor temples",
+   "native": "USD"
+  },
+  "66": {
+   "kind": "u",
+   "text": "$30",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Angkor Pass sellers and e-visa sites that are not official.** Buy the pass only from Angkor Enterprise and the e-visa only from evisa.gov.kh. Copycat sites charge more than $30 for the visa.",
+   "section": "What to skip",
+   "native": "USD"
+  },
+  "67": {
+   "kind": "u",
+   "text": "$25",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **A 1-day pass if you want more than the big three.** The 3-day pass costs $25 more and lets you see Banteay Srei and the grand circuit without rushing.",
+   "section": "What to skip",
+   "native": "USD"
+  },
+  "68": {
+   "kind": "u",
+   "text": "$5–10",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Planning to rent a motorbike in Siem Reap.** TravelDojo says tourists cannot rent motorbikes there. Use tuk-tuks, or rent a scooter elsewhere ($5–10 a day).",
+   "section": "What to skip",
+   "native": "USD"
+  },
+  "69": {
+   "kind": "u",
+   "text": "$6–8",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Battambang.** A quiet river town with French colonial streets. The bus from Siem Reap takes about 3–4 hours and costs $6–8 on Cambodia Unlock or $8–12 on TravelDojo.",
+   "section": "Places most visitors miss",
+   "native": "USD"
+  },
+  "70": {
+   "kind": "u",
+   "text": "$8–12",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Battambang.** A quiet river town with French colonial streets. The bus from Siem Reap takes about 3–4 hours and costs $6–8 on Cambodia Unlock or $8–12 on TravelDojo.",
+   "section": "Places most visitors miss",
+   "native": "USD"
+  },
+  "71": {
+   "kind": "u",
+   "text": "$6.38–10.75",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6.38,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.75,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Kampot and Kep.** Kampot is a riverside town in pepper country, and Kep is a small seaside town known for its crab market. Vans from Phnom Penh to Kampot take about 3 hours and cost $6.38–10.75 on Phnom Penh Newsroom's December 2026 list; Kep costs $6–14.62.",
+   "section": "Places most visitors miss",
+   "native": "USD"
+  },
+  "72": {
+   "kind": "u",
+   "text": "$6–14.62",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14.62,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Kampot and Kep.** Kampot is a riverside town in pepper country, and Kep is a small seaside town known for its crab market. Vans from Phnom Penh to Kampot take about 3 hours and cost $6.38–10.75 on Phnom Penh Newsroom's December 2026 list; Kep costs $6–14.62.",
+   "section": "Places most visitors miss",
+   "native": "USD"
+  },
+  "73": {
+   "kind": "u",
+   "text": "$15",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Koh Ker.** A remote temple group with a seven-level pyramid. It is not on the Angkor Pass: entry is $15.",
+   "section": "Places most visitors miss",
+   "native": "USD"
+  },
+  "74": {
+   "kind": "u",
+   "text": "$20",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Phnom Kulen.** A sacred hill with a waterfall and a river with carvings in its bed. Entry is $20 per person, separate from the Angkor Pass.",
+   "section": "Places most visitors miss",
+   "native": "USD"
+  },
+  "75": {
+   "kind": "u",
+   "text": "$12",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Koh Rong.** If you want a beach, the ferry from Sihanoukville costs $12 each way on Cambodia Unlock ($10–15 on TravelDojo). Buses from Phnom Penh to Sihanoukville take 3–4 hours on the expressway and cost $10.75–15.",
+   "section": "Places most visitors miss",
+   "native": "USD"
+  },
+  "76": {
+   "kind": "u",
+   "text": "$10–15",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Koh Rong.** If you want a beach, the ferry from Sihanoukville costs $12 each way on Cambodia Unlock ($10–15 on TravelDojo). Buses from Phnom Penh to Sihanoukville take 3–4 hours on the expressway and cost $10.75–15.",
+   "section": "Places most visitors miss",
+   "native": "USD"
+  },
+  "77": {
+   "kind": "u",
+   "text": "$10.75–15",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 10.75,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Koh Rong.** If you want a beach, the ferry from Sihanoukville costs $12 each way on Cambodia Unlock ($10–15 on TravelDojo). Buses from Phnom Penh to Sihanoukville take 3–4 hours on the expressway and cost $10.75–15.",
+   "section": "Places most visitors miss",
+   "native": "USD"
+  },
+  "78": {
+   "kind": "u",
+   "text": "$30",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Most visitors need a visa. The official e-visa costs $30 at evisa.gov.kh, takes about 3 business days and allows a 30-day stay. A visa on arrival is also $30, paid in cash dollars, with a passport photo. You also fill in a free e-Arrival card online at arrival.gov.kh within 7 days before you land, and your passport must be valid for more than six months. Phnom Penh Newsroom reported in November 20",
+   "section": "Planning Cambodia from your country",
+   "native": "USD"
+  },
+  "79": {
+   "kind": "u",
+   "text": "$30",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Most visitors need a visa. The official e-visa costs $30 at evisa.gov.kh, takes about 3 business days and allows a 30-day stay. A visa on arrival is also $30, paid in cash dollars, with a passport photo. You also fill in a free e-Arrival card online at arrival.gov.kh within 7 days before you land, and your passport must be valid for more than six months. Phnom Penh Newsroom reported in November 20",
+   "section": "Planning Cambodia from your country",
+   "native": "USD"
+  },
+  "82": {
+   "kind": "u",
+   "text": "$37",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 37,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much are Angkor Wat tickets?** The Angkor Pass costs $37 for 1 day, $62 for 3 days and $72 for 7 days. Children under 12 enter free. Buy it from the official Angkor Enterprise website or ticket center only.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "83": {
+   "kind": "u",
+   "text": "$62",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 62,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much are Angkor Wat tickets?** The Angkor Pass costs $37 for 1 day, $62 for 3 days and $72 for 7 days. Children under 12 enter free. Buy it from the official Angkor Enterprise website or ticket center only.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "84": {
+   "kind": "u",
+   "text": "$72",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 72,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much are Angkor Wat tickets?** The Angkor Pass costs $37 for 1 day, $62 for 3 days and $72 for 7 days. Children under 12 enter free. Buy it from the official Angkor Enterprise website or ticket center only.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "12 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about 4,073 riel to $1 (the National Bank of Cambodia rate on 11 December"
+  }
+ }
+}

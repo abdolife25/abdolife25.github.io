@@ -56,7 +56,7 @@ Start in Deira and Bur Dubai, the cheapest parts of the city. Walk through the A
 
 #### Days 3–4: Downtown and the big views
 
-The [Burj Khalifa](/go/t/burj-khalifa.html?s=dubai-trip-cost) observation deck (At the Top) costs from about {{p:34}} off-peak (about {{p:35}}) and 240+ AED (about {{p:36}}+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm (the [lake ride](/go/t/dubai-fountain.html?s=dubai-trip-cost) on the same show is paid), and the [Dubai Frame](/go/t/dubai-frame.html?s=dubai-trip-cost) is about {{p:37}}. The [Museum of the Future](/go/t/museum-of-the-future.html?s=dubai-trip-cost) is {{p:38}}.
+The [Burj Khalifa](/go/t/burj-khalifa.html?s=dubai-trip-cost) observation deck (At the Top) costs from about {{p:34}} off-peak (about {{p:35}}) and 240+ AED (about {{p:36}}+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm (the [lake ride](/go/t/dubai-fountain.html?s=dubai-trip-cost) on the same show is paid), and the [Dubai Frame](/go/t/dubai-frame.html?s=dubai-trip-cost) is about {{p:37}}. The Museum of the Future closed on 1 September 2026 for a major refit and is expected to reopen in the first quarter of 2027, according to Gulf News, so check it is open before you plan around it (tickets were {{p:38}} before it closed).
 
 ![The Burj Khalifa rising above the Dubai skyline at sunset](/images/dubai-burj-khalifa-sunset.jpg)
 *Burj Khalifa, Dubai, UAE · Photo: [rasul70](https://www.pexels.com/photo/36260020/) on [Pexels](https://www.pexels.com)*
@@ -85,7 +85,7 @@ The cheapest months are May to September, when hotel and flight prices can be 40
 
 For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Middle East guides](/tags/middle-east.html).
 
-**Got a bonus to spend?** See our [luxury Dubai hotel guide](/2024/05/Dubai3.html) or browse all [splurge picks](/tags/splurge.html). They are separate from this budget guide.
+**Got a bonus to spend?** See our [luxury Dubai hotel guide](/dubai-luxury-hotels.html) or browse all [splurge picks](/tags/splurge.html). They are separate from this budget guide.
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=dubai-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Dubai flights</a></div>
 

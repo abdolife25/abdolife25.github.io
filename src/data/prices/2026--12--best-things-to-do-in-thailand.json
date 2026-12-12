@@ -1,0 +1,2117 @@
+{
+ "post": "2026--12--best-things-to-do-in-thailand",
+ "path": "/best-things-to-do-in-thailand.html",
+ "currency": "THB",
+ "fx": {
+  "usdPerLocal": 0.02945508100147275,
+  "text": "about 33.95 baht to $1 (Trading Economics, 11 December 2026)",
+  "date": "2026-12-12"
+ },
+ "checked": "2026-12-12",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "40–80 baht ($1.20–2.40)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Thailand are cheap if you pick them well: a street-food meal is 40–80 baht ($1.20–2.40), the Ayutthaya ruins are 80 baht ($2.40) a temple and the most expensive big sight, the Grand Palace, is 500 baht ($15).** The costs that add up are island boats, elephant camps and shows, not temples. This list puts the main sights in order of what they cost, cheapest first, with tim",
+   "section": ""
+  },
+  "2": {
+   "kind": "lu",
+   "text": "80 baht ($2.40)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Thailand are cheap if you pick them well: a street-food meal is 40–80 baht ($1.20–2.40), the Ayutthaya ruins are 80 baht ($2.40) a temple and the most expensive big sight, the Grand Palace, is 500 baht ($15).** The costs that add up are island boats, elephant camps and shows, not temples. This list puts the main sights in order of what they cost, cheapest first, with tim",
+   "section": ""
+  },
+  "3": {
+   "kind": "lu",
+   "text": "500 baht ($15)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 500,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Thailand are cheap if you pick them well: a street-food meal is 40–80 baht ($1.20–2.40), the Ayutthaya ruins are 80 baht ($2.40) a temple and the most expensive big sight, the Grand Palace, is 500 baht ($15).** The costs that add up are island boats, elephant camps and shows, not temples. This list puts the main sights in order of what they cost, cheapest first, with tim",
+   "section": ""
+  },
+  "4": {
+   "kind": "lu",
+   "text": "40–80 baht ($1.20–2.40)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | Street food and night markets | 40–80 baht ($1.20–2.40) a meal | An evening |",
+   "section": "The best things to do in Thailand, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "1",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "5": {
+   "kind": "lu",
+   "text": "30 baht ($0.90)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.9,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Wat Phra That Doi Suthep, Chiang Mai | 30 baht ($0.90) | Half a day |",
+   "section": "The best things to do in Thailand, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "2",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "6": {
+   "kind": "lu",
+   "text": "80 baht ($2.40)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Ayutthaya ruins | 80 baht ($2.40) a temple, 300 baht ($9) for seven | A full day |",
+   "section": "The best things to do in Thailand, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "3",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "lu",
+   "text": "300 baht ($9)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 300,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Ayutthaya ruins | 80 baht ($2.40) a temple, 300 baht ($9) for seven | A full day |",
+   "section": "The best things to do in Thailand, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "3",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "lu",
+   "text": "100 baht ($3)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Golden Mount (Wat Saket), Bangkok | 100 baht ($3) | 1 hour |",
+   "section": "The best things to do in Thailand, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "4",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "lu",
+   "text": "200 baht ($6)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | White Temple (Wat Rong Khun), Chiang Rai | 200 baht ($6) | 1–2 hours |",
+   "section": "The best things to do in Thailand, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 6,
+    "col": 2,
+    "label": "5",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "lu",
+   "text": "200 baht ($6)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 6 | Wat Arun, Bangkok | 200 baht ($6) | 1 hour |",
+   "section": "The best things to do in Thailand, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 7,
+    "col": 2,
+    "label": "6",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "lu",
+   "text": "300 baht ($9)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 300,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 7 | Wat Pho, Bangkok | 300 baht ($9) | 1–2 hours |",
+   "section": "The best things to do in Thailand, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 8,
+    "col": 2,
+    "label": "7",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "lu",
+   "text": "400 baht ($12)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 400,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 8 | Koh Phi Phi and Maya Bay | 400 baht ($12) park fee, plus the boat | 2 days or more |",
+   "section": "The best things to do in Thailand, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 9,
+    "col": 2,
+    "label": "8",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "lu",
+   "text": "500 baht ($15)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 500,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 9 | Grand Palace and Wat Phra Kaew, Bangkok | 500 baht ($15) | 2–3 hours |",
+   "section": "The best things to do in Thailand, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 10,
+    "col": 2,
+    "label": "9",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "lu",
+   "text": "40–80 baht ($1.20–2.40)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. Street food and night markets.** A street meal costs 40–80 baht ($1.20–2.40) and a pad thai 50–80 baht ($1.50–2.40). A meal in a local restaurant is 100–250 baht ($3–7). Walking a night market costs nothing, so this is the best value in the country.",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "15": {
+   "kind": "lu",
+   "text": "50–80 baht ($1.50–2.40)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. Street food and night markets.** A street meal costs 40–80 baht ($1.20–2.40) and a pad thai 50–80 baht ($1.50–2.40). A meal in a local restaurant is 100–250 baht ($3–7). Walking a night market costs nothing, so this is the best value in the country.",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "100–250 baht ($3–7)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 250,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. Street food and night markets.** A street meal costs 40–80 baht ($1.20–2.40) and a pad thai 50–80 baht ($1.50–2.40). A meal in a local restaurant is 100–250 baht ($3–7). Walking a night market costs nothing, so this is the best value in the country.",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "30 baht ($0.90)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.9,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Doi Suthep.** The hilltop temple above Chiang Mai charges foreigners 30 baht ($0.90), according to one 2026 guide. A red songthaew (a shared pick-up truck taxi) is about 50 baht ($1.50) each way per person once about ten people fill it. Chiang Mai Citylife reports that the national park fee of 100 baht ($3) for foreign adults, charged since 1 October 2025, covers the trails and waterfalls, no",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "50 baht ($1.50)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Doi Suthep.** The hilltop temple above Chiang Mai charges foreigners 30 baht ($0.90), according to one 2026 guide. A red songthaew (a shared pick-up truck taxi) is about 50 baht ($1.50) each way per person once about ten people fill it. Chiang Mai Citylife reports that the national park fee of 100 baht ($3) for foreign adults, charged since 1 October 2025, covers the trails and waterfalls, no",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "100 baht ($3)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Doi Suthep.** The hilltop temple above Chiang Mai charges foreigners 30 baht ($0.90), according to one 2026 guide. A red songthaew (a shared pick-up truck taxi) is about 50 baht ($1.50) each way per person once about ten people fill it. Chiang Mai Citylife reports that the national park fee of 100 baht ($3) for foreign adults, charged since 1 October 2025, covers the trails and waterfalls, no",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "80 baht ($2.40)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. Ayutthaya.** The old capital is an easy day trip from Bangkok. Each major temple charges foreigners 80 baht ($2.40), or a combined ticket covers seven sites for 300 baht ($9). A third-class train from Bangkok is 15–20 baht ($0.40–0.60), a bicycle rents for 60–100 baht ($1.80–2.90) a day, and a tuk-tuk from the station to the park is about 150 baht ($4.40). Buy the combined ticket only if you ",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "300 baht ($9)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 300,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. Ayutthaya.** The old capital is an easy day trip from Bangkok. Each major temple charges foreigners 80 baht ($2.40), or a combined ticket covers seven sites for 300 baht ($9). A third-class train from Bangkok is 15–20 baht ($0.40–0.60), a bicycle rents for 60–100 baht ($1.80–2.90) a day, and a tuk-tuk from the station to the park is about 150 baht ($4.40). Buy the combined ticket only if you ",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "15–20 baht ($0.40–0.60)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. Ayutthaya.** The old capital is an easy day trip from Bangkok. Each major temple charges foreigners 80 baht ($2.40), or a combined ticket covers seven sites for 300 baht ($9). A third-class train from Bangkok is 15–20 baht ($0.40–0.60), a bicycle rents for 60–100 baht ($1.80–2.90) a day, and a tuk-tuk from the station to the park is about 150 baht ($4.40). Buy the combined ticket only if you ",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "60–100 baht ($1.80–2.90)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 60,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.9,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. Ayutthaya.** The old capital is an easy day trip from Bangkok. Each major temple charges foreigners 80 baht ($2.40), or a combined ticket covers seven sites for 300 baht ($9). A third-class train from Bangkok is 15–20 baht ($0.40–0.60), a bicycle rents for 60–100 baht ($1.80–2.90) a day, and a tuk-tuk from the station to the park is about 150 baht ($4.40). Buy the combined ticket only if you ",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "150 baht ($4.40)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 150,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. Ayutthaya.** The old capital is an easy day trip from Bangkok. Each major temple charges foreigners 80 baht ($2.40), or a combined ticket covers seven sites for 300 baht ($9). A third-class train from Bangkok is 15–20 baht ($0.40–0.60), a bicycle rents for 60–100 baht ($1.80–2.90) a day, and a tuk-tuk from the station to the park is about 150 baht ($4.40). Buy the combined ticket only if you ",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "100 baht ($3)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. Golden Mount.** The hilltop temple in the old city costs 100 baht ($3) and gives one of the best free-feeling views of Bangkok for the price.",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "200 baht ($6)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. White Temple.** Wat Rong Khun doubled its fee for foreign visitors to 200 baht ($6) from 1 January 2026, according to Khaosod English. Visitors aged 70 and over and children under 120 cm go free. Some 2026 blog posts still show the old fee, so do not trust those.",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "200 baht ($6)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Wat Arun.** In Your Pocket and Your Thai Guide list 200 baht ($6), and In Your Pocket says a small bottle of water is included. Khao San Road lists about 100 baht ($3). Take the cross-river ferry from Tha Tien pier, about 8 baht ($0.20).",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "100 baht ($3)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Wat Arun.** In Your Pocket and Your Thai Guide list 200 baht ($6), and In Your Pocket says a small bottle of water is included. Khao San Road lists about 100 baht ($3). Take the cross-river ferry from Tha Tien pier, about 8 baht ($0.20).",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "29": {
+   "kind": "lu",
+   "text": "8 baht ($0.20)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.2,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Wat Arun.** In Your Pocket and Your Thai Guide list 200 baht ($6), and In Your Pocket says a small bottle of water is included. Khao San Road lists about 100 baht ($3). Take the cross-river ferry from Tha Tien pier, about 8 baht ($0.20).",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "30": {
+   "kind": "lu",
+   "text": "300 baht ($9)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 300,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Wat Pho.** The temple of the reclining Buddha is 300 baht ($9) according to In Your Pocket and Your Thai Guide, but Khao San Road lists about 200 baht ($6). It opens about 8:00 to 18:30. It is next to the Grand Palace, so do the two on one morning.",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "31": {
+   "kind": "lu",
+   "text": "200 baht ($6)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Wat Pho.** The temple of the reclining Buddha is 300 baht ($9) according to In Your Pocket and Your Thai Guide, but Khao San Road lists about 200 baht ($6). It opens about 8:00 to 18:30. It is next to the Grand Palace, so do the two on one morning.",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "32": {
+   "kind": "lu",
+   "text": "400–700 baht ($12–21)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 400,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 700,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Koh Phi Phi.** A ferry from Phuket is 400–700 baht ($12–21) one way and a speedboat 580–800 baht ($17–24). From Krabi a ferry is 430–515 baht ($13–15). Add a 20 baht ($0.60) pier fee at Tonsai and the Maya Bay park fee of 400 baht ($12), cash only. Visit Thailand Today says Maya Bay is closed from 1 August to 30 September. The Phuket News reported that Phuket–Phi Phi boat and tour operators r",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "33": {
+   "kind": "lu",
+   "text": "580–800 baht ($17–24)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 580,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 800,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Koh Phi Phi.** A ferry from Phuket is 400–700 baht ($12–21) one way and a speedboat 580–800 baht ($17–24). From Krabi a ferry is 430–515 baht ($13–15). Add a 20 baht ($0.60) pier fee at Tonsai and the Maya Bay park fee of 400 baht ($12), cash only. Visit Thailand Today says Maya Bay is closed from 1 August to 30 September. The Phuket News reported that Phuket–Phi Phi boat and tour operators r",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "34": {
+   "kind": "lu",
+   "text": "430–515 baht ($13–15)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 430,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 515,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Koh Phi Phi.** A ferry from Phuket is 400–700 baht ($12–21) one way and a speedboat 580–800 baht ($17–24). From Krabi a ferry is 430–515 baht ($13–15). Add a 20 baht ($0.60) pier fee at Tonsai and the Maya Bay park fee of 400 baht ($12), cash only. Visit Thailand Today says Maya Bay is closed from 1 August to 30 September. The Phuket News reported that Phuket–Phi Phi boat and tour operators r",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "35": {
+   "kind": "lu",
+   "text": "20 baht ($0.60)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Koh Phi Phi.** A ferry from Phuket is 400–700 baht ($12–21) one way and a speedboat 580–800 baht ($17–24). From Krabi a ferry is 430–515 baht ($13–15). Add a 20 baht ($0.60) pier fee at Tonsai and the Maya Bay park fee of 400 baht ($12), cash only. Visit Thailand Today says Maya Bay is closed from 1 August to 30 September. The Phuket News reported that Phuket–Phi Phi boat and tour operators r",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "36": {
+   "kind": "lu",
+   "text": "400 baht ($12)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 400,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Koh Phi Phi.** A ferry from Phuket is 400–700 baht ($12–21) one way and a speedboat 580–800 baht ($17–24). From Krabi a ferry is 430–515 baht ($13–15). Add a 20 baht ($0.60) pier fee at Tonsai and the Maya Bay park fee of 400 baht ($12), cash only. Visit Thailand Today says Maya Bay is closed from 1 August to 30 September. The Phuket News reported that Phuket–Phi Phi boat and tour operators r",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "200 baht ($6)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Koh Phi Phi.** A ferry from Phuket is 400–700 baht ($12–21) one way and a speedboat 580–800 baht ($17–24). From Krabi a ferry is 430–515 baht ($13–15). Add a 20 baht ($0.60) pier fee at Tonsai and the Maya Bay park fee of 400 baht ($12), cash only. Visit Thailand Today says Maya Bay is closed from 1 August to 30 September. The Phuket News reported that Phuket–Phi Phi boat and tour operators r",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "500 baht ($15)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 500,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Grand Palace.** The ticket is 500 baht ($15) on the official site. It covers the palace, the Temple of the Emerald Buddha and the Queen Sirikit Museum of Textiles. Tickets are sold from 8:30 to 15:30 and the grounds close at 16:30. The ticket also covers one visit to the Arts of the Kingdom Museum at Koh Kerd within 7 days. Shoulders and knees must be covered: no sleeveless tops, shorts, shor",
+   "section": "The best things to do in Thailand, ranked by cost"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "800–1,500 baht ($24–44)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 800,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 1500,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 44,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Thai cooking class.** 800–1,500 baht ($24–44) in Chiang Mai or Bangkok, according to MileAsia. Good value because it includes a big meal.",
+   "section": "Paid extras: worth it or not"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "250–400 baht ($7–12)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 250,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 400,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Thai massage.** One hour is 250–400 baht ($7–12) in a local shop. Hotel spas charge much more.",
+   "section": "Paid extras: worth it or not"
+  },
+  "41": {
+   "kind": "lu",
+   "text": "1,000–2,500 baht ($29–74)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 2500,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 74,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Muay Thai (Thai boxing).** Stadium tickets run 1,000–2,500 baht ($29–74) per MileAsia, and Your Thai Guide lists a minimum of 2,000 baht ($59) in Bangkok. Worth it only if you really want to see a fight.",
+   "section": "Paid extras: worth it or not"
+  },
+  "42": {
+   "kind": "lu",
+   "text": "2,000 baht ($59)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 59,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Muay Thai (Thai boxing).** Stadium tickets run 1,000–2,500 baht ($29–74) per MileAsia, and Your Thai Guide lists a minimum of 2,000 baht ($59) in Bangkok. Worth it only if you really want to see a fight.",
+   "section": "Paid extras: worth it or not"
+  },
+  "43": {
+   "kind": "lu",
+   "text": "2,500–4,000 baht ($74–118)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2500,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 4000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 74,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 118,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Elephant sanctuary.** A half day at an ethical sanctuary near Chiang Mai is 2,500–4,000 baht ($74–118). Pick one with no riding and no shows.",
+   "section": "Paid extras: worth it or not"
+  },
+  "44": {
+   "kind": "lu",
+   "text": "1,200–1,500 baht ($35–44)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1200,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 1500,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 44,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Phi Phi longtail tour.** A shared longtail (a narrow wooden boat) tour around Phi Phi Leh is 1,200–1,500 baht ($35–44).",
+   "section": "Paid extras: worth it or not"
+  },
+  "45": {
+   "kind": "u",
+   "text": "$35",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "## A one-day Bangkok route for under $35",
+   "section": "A one-day Bangkok route for under "
+  },
+  "46": {
+   "kind": "lu",
+   "text": "500 baht ($15)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 500,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Grand Palace at 8:30 when it opens, 500 baht ($15). Walk on to Wat Pho, 300 baht ($9). Lunch: street food near Tha Tien, about 60 baht ($1.80). Afternoon: the ferry to Wat Arun, about 8 baht ($0.20), and the 200 baht ($6) ticket. Evening: the Chao Phraya Express boat back, 16–20 baht ($0.50–0.60), and dinner at a night market for about 80 baht ($2.40). A Grab ride for a short city hop",
+   "section": "A one-day Bangkok route for under $35"
+  },
+  "47": {
+   "kind": "lu",
+   "text": "300 baht ($9)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 300,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Grand Palace at 8:30 when it opens, 500 baht ($15). Walk on to Wat Pho, 300 baht ($9). Lunch: street food near Tha Tien, about 60 baht ($1.80). Afternoon: the ferry to Wat Arun, about 8 baht ($0.20), and the 200 baht ($6) ticket. Evening: the Chao Phraya Express boat back, 16–20 baht ($0.50–0.60), and dinner at a night market for about 80 baht ($2.40). A Grab ride for a short city hop",
+   "section": "A one-day Bangkok route for under $35"
+  },
+  "48": {
+   "kind": "lu",
+   "text": "60 baht ($1.80)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 60,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.8,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Grand Palace at 8:30 when it opens, 500 baht ($15). Walk on to Wat Pho, 300 baht ($9). Lunch: street food near Tha Tien, about 60 baht ($1.80). Afternoon: the ferry to Wat Arun, about 8 baht ($0.20), and the 200 baht ($6) ticket. Evening: the Chao Phraya Express boat back, 16–20 baht ($0.50–0.60), and dinner at a night market for about 80 baht ($2.40). A Grab ride for a short city hop",
+   "section": "A one-day Bangkok route for under $35"
+  },
+  "49": {
+   "kind": "lu",
+   "text": "8 baht ($0.20)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.2,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Grand Palace at 8:30 when it opens, 500 baht ($15). Walk on to Wat Pho, 300 baht ($9). Lunch: street food near Tha Tien, about 60 baht ($1.80). Afternoon: the ferry to Wat Arun, about 8 baht ($0.20), and the 200 baht ($6) ticket. Evening: the Chao Phraya Express boat back, 16–20 baht ($0.50–0.60), and dinner at a night market for about 80 baht ($2.40). A Grab ride for a short city hop",
+   "section": "A one-day Bangkok route for under $35"
+  },
+  "50": {
+   "kind": "lu",
+   "text": "200 baht ($6)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Grand Palace at 8:30 when it opens, 500 baht ($15). Walk on to Wat Pho, 300 baht ($9). Lunch: street food near Tha Tien, about 60 baht ($1.80). Afternoon: the ferry to Wat Arun, about 8 baht ($0.20), and the 200 baht ($6) ticket. Evening: the Chao Phraya Express boat back, 16–20 baht ($0.50–0.60), and dinner at a night market for about 80 baht ($2.40). A Grab ride for a short city hop",
+   "section": "A one-day Bangkok route for under $35"
+  },
+  "51": {
+   "kind": "lu",
+   "text": "16–20 baht ($0.50–0.60)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Grand Palace at 8:30 when it opens, 500 baht ($15). Walk on to Wat Pho, 300 baht ($9). Lunch: street food near Tha Tien, about 60 baht ($1.80). Afternoon: the ferry to Wat Arun, about 8 baht ($0.20), and the 200 baht ($6) ticket. Evening: the Chao Phraya Express boat back, 16–20 baht ($0.50–0.60), and dinner at a night market for about 80 baht ($2.40). A Grab ride for a short city hop",
+   "section": "A one-day Bangkok route for under $35"
+  },
+  "52": {
+   "kind": "lu",
+   "text": "80 baht ($2.40)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Grand Palace at 8:30 when it opens, 500 baht ($15). Walk on to Wat Pho, 300 baht ($9). Lunch: street food near Tha Tien, about 60 baht ($1.80). Afternoon: the ferry to Wat Arun, about 8 baht ($0.20), and the 200 baht ($6) ticket. Evening: the Chao Phraya Express boat back, 16–20 baht ($0.50–0.60), and dinner at a night market for about 80 baht ($2.40). A Grab ride for a short city hop",
+   "section": "A one-day Bangkok route for under $35"
+  },
+  "53": {
+   "kind": "lu",
+   "text": "60–150 baht ($1.80–4.40)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 60,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 150,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Grand Palace at 8:30 when it opens, 500 baht ($15). Walk on to Wat Pho, 300 baht ($9). Lunch: street food near Tha Tien, about 60 baht ($1.80). Afternoon: the ferry to Wat Arun, about 8 baht ($0.20), and the 200 baht ($6) ticket. Evening: the Chao Phraya Express boat back, 16–20 baht ($0.50–0.60), and dinner at a night market for about 80 baht ($2.40). A Grab ride for a short city hop",
+   "section": "A one-day Bangkok route for under $35"
+  },
+  "54": {
+   "kind": "lu",
+   "text": "1,170 baht ($34)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1170,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 34,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Grand Palace at 8:30 when it opens, 500 baht ($15). Walk on to Wat Pho, 300 baht ($9). Lunch: street food near Tha Tien, about 60 baht ($1.80). Afternoon: the ferry to Wat Arun, about 8 baht ($0.20), and the 200 baht ($6) ticket. Evening: the Chao Phraya Express boat back, 16–20 baht ($0.50–0.60), and dinner at a night market for about 80 baht ($2.40). A Grab ride for a short city hop",
+   "section": "A one-day Bangkok route for under $35"
+  },
+  "55": {
+   "kind": "lu",
+   "text": "1,000 baht ($29)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Visit Thailand Today puts a tight budget at about 1,000 baht ($29) a day, in a band of 900–1,500 baht ($27–44), and mid-range at about 2,700 baht ($80), in a band of 2,500–4,000 baht ($74–118). A hostel dorm bed is 250–600 baht ($7–18), a budget hotel room 500–1,500 baht ($15–44) and a mid-range hotel 1,500–4,000 baht ($44–118). The BTS Skytrain and MRT in Bangkok cost 17–65 baht ($0.50–1.90) a tr",
+   "section": "What it costs per day"
+  },
+  "56": {
+   "kind": "lu",
+   "text": "900–1,500 baht ($27–44)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 900,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 1500,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 44,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Visit Thailand Today puts a tight budget at about 1,000 baht ($29) a day, in a band of 900–1,500 baht ($27–44), and mid-range at about 2,700 baht ($80), in a band of 2,500–4,000 baht ($74–118). A hostel dorm bed is 250–600 baht ($7–18), a budget hotel room 500–1,500 baht ($15–44) and a mid-range hotel 1,500–4,000 baht ($44–118). The BTS Skytrain and MRT in Bangkok cost 17–65 baht ($0.50–1.90) a tr",
+   "section": "What it costs per day"
+  },
+  "57": {
+   "kind": "lu",
+   "text": "2,700 baht ($80)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2700,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Visit Thailand Today puts a tight budget at about 1,000 baht ($29) a day, in a band of 900–1,500 baht ($27–44), and mid-range at about 2,700 baht ($80), in a band of 2,500–4,000 baht ($74–118). A hostel dorm bed is 250–600 baht ($7–18), a budget hotel room 500–1,500 baht ($15–44) and a mid-range hotel 1,500–4,000 baht ($44–118). The BTS Skytrain and MRT in Bangkok cost 17–65 baht ($0.50–1.90) a tr",
+   "section": "What it costs per day"
+  },
+  "58": {
+   "kind": "lu",
+   "text": "2,500–4,000 baht ($74–118)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2500,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 4000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 74,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 118,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Visit Thailand Today puts a tight budget at about 1,000 baht ($29) a day, in a band of 900–1,500 baht ($27–44), and mid-range at about 2,700 baht ($80), in a band of 2,500–4,000 baht ($74–118). A hostel dorm bed is 250–600 baht ($7–18), a budget hotel room 500–1,500 baht ($15–44) and a mid-range hotel 1,500–4,000 baht ($44–118). The BTS Skytrain and MRT in Bangkok cost 17–65 baht ($0.50–1.90) a tr",
+   "section": "What it costs per day"
+  },
+  "59": {
+   "kind": "lu",
+   "text": "250–600 baht ($7–18)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 250,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 600,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Visit Thailand Today puts a tight budget at about 1,000 baht ($29) a day, in a band of 900–1,500 baht ($27–44), and mid-range at about 2,700 baht ($80), in a band of 2,500–4,000 baht ($74–118). A hostel dorm bed is 250–600 baht ($7–18), a budget hotel room 500–1,500 baht ($15–44) and a mid-range hotel 1,500–4,000 baht ($44–118). The BTS Skytrain and MRT in Bangkok cost 17–65 baht ($0.50–1.90) a tr",
+   "section": "What it costs per day"
+  },
+  "60": {
+   "kind": "lu",
+   "text": "500–1,500 baht ($15–44)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 500,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 1500,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 44,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Visit Thailand Today puts a tight budget at about 1,000 baht ($29) a day, in a band of 900–1,500 baht ($27–44), and mid-range at about 2,700 baht ($80), in a band of 2,500–4,000 baht ($74–118). A hostel dorm bed is 250–600 baht ($7–18), a budget hotel room 500–1,500 baht ($15–44) and a mid-range hotel 1,500–4,000 baht ($44–118). The BTS Skytrain and MRT in Bangkok cost 17–65 baht ($0.50–1.90) a tr",
+   "section": "What it costs per day"
+  },
+  "61": {
+   "kind": "lu",
+   "text": "1,500–4,000 baht ($44–118)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1500,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 4000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 44,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 118,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Visit Thailand Today puts a tight budget at about 1,000 baht ($29) a day, in a band of 900–1,500 baht ($27–44), and mid-range at about 2,700 baht ($80), in a band of 2,500–4,000 baht ($74–118). A hostel dorm bed is 250–600 baht ($7–18), a budget hotel room 500–1,500 baht ($15–44) and a mid-range hotel 1,500–4,000 baht ($44–118). The BTS Skytrain and MRT in Bangkok cost 17–65 baht ($0.50–1.90) a tr",
+   "section": "What it costs per day"
+  },
+  "62": {
+   "kind": "lu",
+   "text": "17–65 baht ($0.50–1.90)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.9,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Visit Thailand Today puts a tight budget at about 1,000 baht ($29) a day, in a band of 900–1,500 baht ($27–44), and mid-range at about 2,700 baht ($80), in a band of 2,500–4,000 baht ($74–118). A hostel dorm bed is 250–600 baht ($7–18), a budget hotel room 500–1,500 baht ($15–44) and a mid-range hotel 1,500–4,000 baht ($44–118). The BTS Skytrain and MRT in Bangkok cost 17–65 baht ($0.50–1.90) a tr",
+   "section": "What it costs per day"
+  },
+  "63": {
+   "kind": "lu",
+   "text": "688–1,653 baht ($20–49)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 688,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 1653,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 49,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Visit Thailand Today puts a tight budget at about 1,000 baht ($29) a day, in a band of 900–1,500 baht ($27–44), and mid-range at about 2,700 baht ($80), in a band of 2,500–4,000 baht ($74–118). A hostel dorm bed is 250–600 baht ($7–18), a budget hotel room 500–1,500 baht ($15–44) and a mid-range hotel 1,500–4,000 baht ($44–118). The BTS Skytrain and MRT in Bangkok cost 17–65 baht ($0.50–1.90) a tr",
+   "section": "What it costs per day"
+  },
+  "64": {
+   "kind": "lu",
+   "text": "20 baht ($0.60)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Wat Ratchanatdaram (Loha Prasat), Bangkok.** A temple with a tiered, many-spired tower near the Golden Mount, for 20 baht ($0.60). Combine it with Wat Saket on the same walk.",
+   "section": "Places most visitors miss"
+  },
+  "65": {
+   "kind": "lu",
+   "text": "120 baht ($3.50)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Chanthara Kasem National Museum, Ayutthaya.** A former palace turned museum, 120 baht ($3.50) for foreigners. Add it to your Ayutthaya day by tuk-tuk or bicycle.",
+   "section": "Places most visitors miss"
+  },
+  "66": {
+   "kind": "lu",
+   "text": "700 baht ($21)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 700,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Khon Kaen.** Visit Thailand Today names it the cheapest place in the country, with a budget day of about 700 baht ($21). It is in the northeast, reached by train or bus from Bangkok.",
+   "section": "Places most visitors miss"
+  },
+  "67": {
+   "kind": "lu",
+   "text": "250–350 baht ($7–10)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 250,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 350,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Using a Tonsai ATM on Phi Phi.** Foreign cards are charged 250–350 baht ($7–10) a withdrawal. Bring cash for the park fees.",
+   "section": "Common mistakes"
+  },
+  "68": {
+   "kind": "lu",
+   "text": "450 baht ($13)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 450,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Most visitors can enter without a visa, but the rules change, so check your country's rules with the Thai embassy before you book. Fill in the free Thailand Digital Arrival Card (TDAC) online within 72 hours before your flight, according to Wego. A tourist entry fee is planned but not yet charged: VnExpress reported in August 2026 that a 450 baht ($13) fee for air arrivals could start in early 202",
+   "section": "Planning your trip"
+  },
+  "69": {
+   "kind": "lu",
+   "text": "500 baht ($15)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 500,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the Grand Palace ticket?** 500 baht ($15) for foreigners. It includes the Temple of the Emerald Buddha and the textile museum, and tickets are sold from 8:30 to 15:30.",
+   "section": "Frequently asked questions"
+  },
+  "70": {
+   "kind": "lu",
+   "text": "300 baht ($9)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 300,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is Wat Pho?** 300 baht ($9) according to In Your Pocket and Your Thai Guide; one other guide lists about 200 baht ($6). Check at the gate.",
+   "section": "Frequently asked questions"
+  },
+  "71": {
+   "kind": "lu",
+   "text": "200 baht ($6)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is Wat Pho?** 300 baht ($9) according to In Your Pocket and Your Thai Guide; one other guide lists about 200 baht ($6). Check at the gate.",
+   "section": "Frequently asked questions"
+  },
+  "72": {
+   "kind": "lu",
+   "text": "200 baht ($6)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does the White Temple cost?** 200 baht ($6) for foreign visitors since 1 January 2026.",
+   "section": "Frequently asked questions"
+  },
+  "73": {
+   "kind": "lu",
+   "text": "40–80 baht ($1.20–2.40)",
+   "tpl": "{0}–{1} baht (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Thailand still cheap in 2027?** Yes for food and transport. A street meal is 40–80 baht ($1.20–2.40) and a tight daily budget is about 1,000 baht ($29). Island boats and tours are the big costs.",
+   "section": "Frequently asked questions"
+  },
+  "74": {
+   "kind": "lu",
+   "text": "1,000 baht ($29)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Thailand still cheap in 2027?** Yes for food and transport. A street meal is 40–80 baht ($1.20–2.40) and a tight daily budget is about 1,000 baht ($29). Island boats and tours are the big costs.",
+   "section": "Frequently asked questions"
+  },
+  "75": {
+   "kind": "lu",
+   "text": "450 baht ($13)",
+   "tpl": "{0} baht (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 450,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is there a tourist entry fee for Thailand?** Not yet, as of December 2026. A 450 baht ($13) fee is planned for air arrivals, possibly from early 2027.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "12 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about 33.95 baht to $1 (Trading Economics, 11 December 2026)"
+  }
+ }
+}
