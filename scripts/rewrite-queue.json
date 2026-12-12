@@ -1,256 +1,257 @@
 {
- "note": "Old-post 2027 rewrites, mapped to the SEO plan in the Voyagelo task sheet (Content Plan, Keywords and Coverage tabs, plus the 11 Dec Keyword Planner check). One item per scheduled run. status: todo | claimed | done | failed. A claim older than 3 hours that is not done counts as todo. 'plan' says which plan row the post is built for; use 'title' as the H1/title (add the year where it reads naturally) and 'must' as the required depth. Two tiers only (tight budget, mid-range) even where the plan text says 3.",
- "items": [
-  {
-   "id": 1,
-   "old": [
-    "2024--10--budget-travel-guide-to-romania-explore.md",
-    "2024--12--explore-constanta-romania-beach-lovers.md"
-   ],
-   "new": "2026--12--romania-on-a-budget-trip-cost.md",
-   "path": "/romania-trip-cost.html",
-   "plan": "Coverage tab, Romania: 'Next (build order 4)' - 'Build trip-cost page and merge old posts'. All 3 old Romania posts merge into this one page and 301 to it. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'things to do in romania' 1K-10K (High), 'romania travel' 1K-10K, 'romania itinerary' 100-1K; trip-cost phrases only 10-100, so lead with things to do and travel, not cost. 'constanta romania' 100K-1M is mostly local, navigational searches, so Constanta is a section (Black Sea add-on), not its own page. Ahrefs KD (US): things to do in romania 5, romania itinerary 0, romania travel 38 (too hard for a new site, so not the title).",
-   "title": "Things to Do in Romania 2027: A 7-Day Itinerary with Real Costs",
-   "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. Put 'things to do in Romania' and 'Romania itinerary' in H2s; Bucharest gets a short section that links to /things-to-do-in-bucharest.html. Currency RON (lei).",
-   "status": "done",
-   "claimedAt": "2026-12-12T06:04:59.145Z",
-   "doneAt": "2026-12-12T06:12:57.786Z",
-   "prices": 75,
-   "note": "3 Pexels photos (Peles, Bran, Sighisoara). Bran adult price conflicts (70 vs 100 lei), both shown. Tiqets skipped: Bran product page could not be opened to verify. Links to /things-to-do-in-bucharest.html, which item 2 creates."
-  },
-  {
-   "id": 2,
-   "old": [
-    "2024--12--the-ultimate-budget-travel-guide-to-bucharest.md"
-   ],
-   "new": "2026--12--things-to-do-in-bucharest.md",
-   "path": "/things-to-do-in-bucharest.html",
-   "plan": "Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'things to do in bucharest' 10K-100K (High competition) - the strongest Romania keyword, so the Bucharest post becomes its own page. Ahrefs KD (US): things to do in bucharest 3.",
-   "title": "Things to Do in Bucharest: What Is Worth Your Money and What Is Not",
-   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Link to /romania-trip-cost.html. Currency RON.",
-   "status": "done",
-   "claimedAt": "2026-12-12T07:12:36.941Z",
-   "doneAt": "2026-12-12T07:17:23.193Z",
-   "prices": 57,
-   "photos": "needed",
-   "note": "1 Pexels photo (Palace of the Parliament); Pexels search showed no other clearly labelled Bucharest landmarks, so more photos needed. Village Museum price conflicts (30 vs 40 lei), both shown. Metro fare: 5 lei per the June 2026 cancellation report, bucharest.ro still says 7 lei, both shown. No ticket price found for Mogosoaia or Therme transport. Added Tiqets Ceausescu Mansion entry and Romania (ro) to tiqets-links.mjs."
-  },
-  {
-   "id": 3,
-   "old": [
-    "2024--09--your-ultimate-travel-guide-to-cambodia.md"
-   ],
-   "new": "2026--12--cambodia-itinerary.md",
-   "path": "/cambodia-itinerary.html",
-   "plan": "Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'angkor wat tickets' 10K-100K, 'cambodia itinerary', 'things to do in cambodia', 'best time to visit cambodia', 'cambodia travel' 1K-10K each (Low); 'cambodia trip cost' 100-1K. Ahrefs KD (US): cambodia itinerary 0, things to do in cambodia 2, angkor wat tickets 20.",
-   "title": "Cambodia Itinerary 2027: Things to Do, Angkor Wat Tickets and Real Costs",
-   "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. H2s for Angkor Wat tickets (price per pass, where to buy), things to do, best time to visit. Currency USD unless riel dominates.",
-   "status": "done",
-   "claimedAt": "2026-12-12T08:12:29.057Z",
-   "doneAt": "2026-12-12T08:22:23.001Z",
-   "prices": 79,
-   "note": "3 Pexels photos (Angkor Wat, Bayon, Ta Prohm); no clearly labelled Phnom Penh photo found. Currency key KHR (riel) for the extractor, but every price is marked native USD so --fx riel moves do not change dollar prices. Angkor Pass validity conflicts (3-day within 7 vs 10 days), both shown. Thailand land border reported closed (Phnom Penh Newsroom, Nov 2026), mentioned with a check-advice line. No Tiqets/Klook links: no Cambodia entries and no country mapping for Cambodia. No flight price shown (no source checked)."
-  },
-  {
-   "id": 4,
-   "old": [
-    "2024--05--Dubai3.md"
-   ],
-   "new": "2026--12--dubai-luxury-hotels.md",
-   "path": "/dubai-luxury-hotels.html",
-   "plan": "Coverage tab, Dubai: 'Splurge post'. Keywords tab: 'cheap hotels in Dubai' is 'Strengthen in country page', so this page is for the splurge reader only. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'luxury hotels dubai' and 'best hotels in dubai' 10K-100K each (High). Ahrefs KD (US): luxury hotels dubai 20, best hotels in dubai 16.",
-   "title": "Luxury Hotels in Dubai 2027: The Best Splurge Stays, With Real Prices",
-   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Currency AED.",
-   "status": "todo"
-  },
-  {
-   "id": 5,
-   "old": [
-    "2024--05--Croatia2.md",
-    "2024--05--Croatia3.md"
-   ],
-   "new": "(edit existing) 2026--11--croatia-on-a-budget-trip-cost.md",
-   "path": "/croatia-trip-cost.html",
-   "plan": "Keywords tab: 'Croatia camping' (5,000/mo) and 'best beaches in Croatia' (5,000/mo) are both 'Strengthen in country page'. So the camping and beaches posts merge into the live Croatia trip-cost page as two new H2 sections, and both old URLs 301 there. Ahrefs KD (US): croatia camping 0, best beaches in croatia 1.",
-   "title": "(keep the existing title)",
-   "must": "Add '## Camping in Croatia on a budget' (campsite pitch and mobile-home prices checked, best regions, wild-camping rule) and '## Best beaches in Croatia' (5-7 beaches, how to reach by bus or ferry with fares). Run extract.mjs on the edited post only if it reports new prices; check its existing price JSON still matches. Currency EUR.",
-   "status": "todo"
-  },
-  {
-   "id": 6,
-   "old": [
-    "2024--05--Croatia4.md"
-   ],
-   "new": "2026--12--croatia-villa-rental.md",
-   "path": "/croatia-villa-rental.html",
-   "plan": "Coverage tab, Croatia: 'Splurge post'. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'croatia villas' and 'villa rental croatia' 1K-10K (Medium), 'luxury villas croatia' 100-1K. Ahrefs KD (US): villa rental croatia 5, luxury villas croatia 4, croatia villas with pool 0, croatia villas 33 (too hard, used only in a heading).",
-   "title": "Villa Rental Croatia 2027: Villas Worth a Splurge, With Real Prices",
-   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Currency EUR.",
-   "status": "todo"
-  },
-  {
-   "id": 7,
-   "old": [
-    "2024--09--your-ultimate-travel-guide-to-thailand.md"
-   ],
-   "new": "2026--12--best-things-to-do-in-thailand.md",
-   "path": "/best-things-to-do-in-thailand.html",
-   "plan": "Content Plan #23 (week 5, High, demand 24,071): 'Rebuild the old post; keep its URL working.' Ahrefs KD (US): things to do in thailand 2.",
-   "title": "Best Things to Do in Thailand: A Budget List with Real Prices",
-   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency THB (add support).",
-   "status": "todo"
-  },
-  {
-   "id": 8,
-   "old": [
-    "2024--09--your-ultimate-travel-guide-to-vietnam.md"
-   ],
-   "new": "2026--12--best-things-to-do-in-vietnam.md",
-   "path": "/best-things-to-do-in-vietnam.html",
-   "plan": "Content Plan #91 (week 12, demand 16,126): 'Rebuild the old post; keep its URL working.' Ahrefs KD (US): things to do in vietnam 6.",
-   "title": "Best Things to Do in Vietnam: A Budget List with Real Prices",
-   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency VND (add support). Link to /vietnam-itinerary.html.",
-   "status": "todo"
-  },
-  {
-   "id": 9,
-   "old": [
-    "2024--10--plan-your-vietnam-trip.md"
-   ],
-   "new": "2026--12--vietnam-itinerary.md",
-   "path": "/vietnam-itinerary.html",
-   "plan": "Coverage tab, Vietnam: 'Next (build order 5)' - 'Build trip-cost page and merge old posts'. The old 7-day itinerary post becomes the trip-cost page (Keywords: '7 day itinerary' lives on trip-cost pages). Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'vietnam itinerary' 10K-100K (Medium) beats 'vietnam trip cost' and 'vietnam budget travel' (1K-10K each), so the page is led by the itinerary. Ahrefs KD (US): vietnam itinerary 0.",
-   "title": "Vietnam Itinerary on a Budget: 7 Days with Real Costs (2027)",
-   "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. Currency VND. Link to /best-things-to-do-in-vietnam.html.",
-   "status": "todo"
-  },
-  {
-   "id": 10,
-   "old": [
-    "2024--09--your-ultimate-travel-guide-to-indonesia.md"
-   ],
-   "new": "2026--12--best-things-to-do-in-indonesia.md",
-   "path": "/best-things-to-do-in-indonesia.html",
-   "plan": "Content Plan #70 (week 10, demand 18,870): 'Rebuild the old post; keep its URL working.' Ahrefs KD (US): things to do in indonesia 2.",
-   "title": "Best Things to Do in Indonesia: A Budget List with Real Prices",
-   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Klook for tickets (Indonesia). Link to the Yogyakarta guide. Currency IDR.",
-   "status": "todo"
-  },
-  {
-   "id": 11,
-   "old": [
-    "2024--05--DestinationsUK2.md"
-   ],
-   "new": "2026--12--best-things-to-do-in-uk.md",
-   "path": "/best-things-to-do-in-uk.html",
-   "plan": "Content Plan #38 (week 7, High, demand 49,093 - highest in the plan): 'Rebuild the old post; keep its URL working.' Ahrefs KD (US): things to do in uk 6.",
-   "title": "Best Things to Do in the UK: A Budget List with Real Prices",
-   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency GBP (add support). Big Bus Tours only where a city bus tour exists (London, Edinburgh). Also change the existing line '/2024/05/DestinationsUK1.html /2024/05/DestinationsUK2.html 301' in public/_redirects so it points straight to the new path (no redirect chain).",
-   "status": "todo"
-  },
-  {
-   "id": 12,
-   "old": [
-    "2024--05--Canada1TravelGuide.md"
-   ],
-   "new": "2026--12--best-things-to-do-in-canada.md",
-   "path": "/best-things-to-do-in-canada.html",
-   "plan": "Content Plan #42 (week 7, Medium, demand 19,194). Ahrefs KD (US): things to do in canada 15.",
-   "title": "Best Things to Do in Canada: A Budget List with Real Prices",
-   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency CAD (add support).",
-   "status": "todo"
-  },
-  {
-   "id": 13,
-   "old": [
-    "2024--05--DestinationsNorway1.md"
-   ],
-   "new": "2026--12--things-to-do-in-oslo.md",
-   "path": "/things-to-do-in-oslo.html",
-   "plan": "Content Plan #109 (week 14, demand 9,220) is the only Norway row; the Keywords tab has no Norway rows. The old Norway post is rebuilt as this Oslo page; add a short 'Beyond Oslo: fjords on a budget' section so Norway-wide visitors still get an answer. Ahrefs KD (US): things to do in oslo 7.",
-   "title": "Things to Do in Oslo: What Is Worth Your Money and What Is Not",
-   "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency NOK (add support).",
-   "status": "todo"
-  },
-  {
-   "id": 14,
-   "old": [
-    "2024--06--Caribbean1UltimateGetawayGuide.md"
-   ],
-   "new": "2026--12--caribbean-all-inclusive-resorts.md",
-   "path": "/caribbean-all-inclusive-resorts.html",
-   "plan": "Coverage tab, Caribbean: 'Splurge post'. (Content Plan #95 'Caribbean on a Budget' is a separate, later new post.) Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'best all inclusive resorts caribbean' 10K-100K, 'caribbean all inclusive resorts' 1K-10K (High). Ahrefs KD (US): best all inclusive resorts caribbean 12.",
-   "title": "Best All-Inclusive Resorts in the Caribbean 2027 (Splurge Picks)",
-   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Bahia Principe (our CJ partner) only where it fits. Currency USD.",
-   "status": "todo"
-  },
-  {
-   "id": 15,
-   "old": [
-    "2024--06--top-10-all-inclusive-resorts-in-italy.md"
-   ],
-   "new": "2026--12--italy-all-inclusive-resorts.md",
-   "path": "/italy-all-inclusive-resorts.html",
-   "plan": "Coverage tab, Italy: 'Splurge post'. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'all inclusive resorts italy' and 'italy all inclusive' 1K-10K (Medium). Ahrefs KD (US): all inclusive resorts italy 0.",
-   "title": "All-Inclusive Resorts in Italy 2027: Splurge Picks Worth the Money",
-   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Link to /italy-trip-cost.html. Currency EUR.",
-   "status": "todo"
-  },
-  {
-   "id": 16,
-   "old": [
-    "2024--06--top-10-all-inclusive-resorts-in-spain.md"
-   ],
-   "new": "2026--12--spain-all-inclusive-resorts.md",
-   "path": "/spain-all-inclusive-resorts.html",
-   "plan": "Coverage tab, Spain: 'Splurge post'. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'all inclusive resorts spain' and 'spain all inclusive' 1K-10K (High). Ahrefs KD (US): all inclusive resorts spain 2.",
-   "title": "All-Inclusive Resorts in Spain 2027: Splurge Picks Worth the Money",
-   "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Keep the existing Tiqets links that fit. Link to /spain-trip-cost.html. Currency EUR.",
-   "status": "todo"
-  },
-  {
-   "id": 17,
-   "old": [
-    "2024--06--top-beach-destinations-in-italy-your.md"
-   ],
-   "new": "2026--12--best-beaches-in-italy.md",
-   "path": "/best-beaches-in-italy.html",
-   "plan": "Content Plan #105 (week 13, demand 5,919): 'Rebuild the old post; keep its URL working.' Keywords: 'best beaches in Italy' 50,000/mo. Ahrefs KD (US): best beaches in italy 0.",
-   "title": "Best Beaches in Italy: Easy to Reach, Honest Costs",
-   "must": "Beaches ranked, how to get there by public transport, costs (lido sunbeds vs free beach), best months, crowds, FAQ. Currency EUR.",
-   "status": "todo"
-  },
-  {
-   "id": 18,
-   "old": [
-    "2024--08--top-10-cheapest-destinations.md"
-   ],
-   "new": "2026--12--cheapest-places-to-travel.md",
-   "path": "/cheapest-places-to-travel.html",
-   "plan": "Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'cheapest places to travel', 'cheapest countries to visit', 'cheap travel destinations' 10K-100K each (Low competition). Ahrefs KD (US): cheapest places to travel 28, cheapest countries to visit 26.",
-   "title": "Cheapest Places to Travel in 2027: Real Daily Costs from Our Guides",
-   "must": "Rank only destinations we have a guide for; each with daily tight-budget and mid-range cost and a link. Currency USD.",
-   "status": "todo"
-  },
-  {
-   "id": 19,
-   "old": [],
-   "new": "",
-   "path": "",
-   "plan": "",
-   "title": "",
-   "must": "SPARE SLOT: redo any item marked failed or left claimed; if none, mark done.",
-   "status": "todo"
-  },
-  {
-   "id": 20,
-   "old": [],
-   "new": "",
-   "path": "",
-   "plan": "",
-   "title": "",
-   "must": "FINAL QA: clean build; every redirect line resolves; grep src for links to deleted old URLs and fix them; every new post has a src/data/prices JSON and node scripts/prices/apply.mjs runs clean; write docs/rewrite-report.md (one line per item: URL, plan row, prices in DB, photos).",
-   "status": "todo"
-  }
- ]
+  "note": "Old-post 2027 rewrites, mapped to the SEO plan in the Voyagelo task sheet (Content Plan, Keywords and Coverage tabs, plus the 11 Dec Keyword Planner check). One item per scheduled run. status: todo | claimed | done | failed. A claim older than 3 hours that is not done counts as todo. 'plan' says which plan row the post is built for; use 'title' as the H1/title (add the year where it reads naturally) and 'must' as the required depth. Two tiers only (tight budget, mid-range) even where the plan text says 3.",
+  "items": [
+    {
+      "id": 1,
+      "old": [
+        "2024--10--budget-travel-guide-to-romania-explore.md",
+        "2024--12--explore-constanta-romania-beach-lovers.md"
+      ],
+      "new": "2026--12--romania-on-a-budget-trip-cost.md",
+      "path": "/romania-trip-cost.html",
+      "plan": "Coverage tab, Romania: 'Next (build order 4)' - 'Build trip-cost page and merge old posts'. All 3 old Romania posts merge into this one page and 301 to it. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'things to do in romania' 1K-10K (High), 'romania travel' 1K-10K, 'romania itinerary' 100-1K; trip-cost phrases only 10-100, so lead with things to do and travel, not cost. 'constanta romania' 100K-1M is mostly local, navigational searches, so Constanta is a section (Black Sea add-on), not its own page. Ahrefs KD (US): things to do in romania 5, romania itinerary 0, romania travel 38 (too hard for a new site, so not the title).",
+      "title": "Things to Do in Romania 2027: A 7-Day Itinerary with Real Costs",
+      "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. Put 'things to do in Romania' and 'Romania itinerary' in H2s; Bucharest gets a short section that links to /things-to-do-in-bucharest.html. Currency RON (lei).",
+      "status": "done",
+      "claimedAt": "2026-12-12T06:04:59.145Z",
+      "doneAt": "2026-12-12T06:12:57.786Z",
+      "prices": 75,
+      "note": "3 Pexels photos (Peles, Bran, Sighisoara). Bran adult price conflicts (70 vs 100 lei), both shown. Tiqets skipped: Bran product page could not be opened to verify. Links to /things-to-do-in-bucharest.html, which item 2 creates."
+    },
+    {
+      "id": 2,
+      "old": [
+        "2024--12--the-ultimate-budget-travel-guide-to-bucharest.md"
+      ],
+      "new": "2026--12--things-to-do-in-bucharest.md",
+      "path": "/things-to-do-in-bucharest.html",
+      "plan": "Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'things to do in bucharest' 10K-100K (High competition) - the strongest Romania keyword, so the Bucharest post becomes its own page. Ahrefs KD (US): things to do in bucharest 3.",
+      "title": "Things to Do in Bucharest: What Is Worth Your Money and What Is Not",
+      "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Link to /romania-trip-cost.html. Currency RON.",
+      "status": "done",
+      "claimedAt": "2026-12-12T07:12:36.941Z",
+      "doneAt": "2026-12-12T07:17:23.193Z",
+      "prices": 57,
+      "photos": "needed",
+      "note": "1 Pexels photo (Palace of the Parliament); Pexels search showed no other clearly labelled Bucharest landmarks, so more photos needed. Village Museum price conflicts (30 vs 40 lei), both shown. Metro fare: 5 lei per the June 2026 cancellation report, bucharest.ro still says 7 lei, both shown. No ticket price found for Mogosoaia or Therme transport. Added Tiqets Ceausescu Mansion entry and Romania (ro) to tiqets-links.mjs."
+    },
+    {
+      "id": 3,
+      "old": [
+        "2024--09--your-ultimate-travel-guide-to-cambodia.md"
+      ],
+      "new": "2026--12--cambodia-itinerary.md",
+      "path": "/cambodia-itinerary.html",
+      "plan": "Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'angkor wat tickets' 10K-100K, 'cambodia itinerary', 'things to do in cambodia', 'best time to visit cambodia', 'cambodia travel' 1K-10K each (Low); 'cambodia trip cost' 100-1K. Ahrefs KD (US): cambodia itinerary 0, things to do in cambodia 2, angkor wat tickets 20.",
+      "title": "Cambodia Itinerary 2027: Things to Do, Angkor Wat Tickets and Real Costs",
+      "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. H2s for Angkor Wat tickets (price per pass, where to buy), things to do, best time to visit. Currency USD unless riel dominates.",
+      "status": "done",
+      "claimedAt": "2026-12-12T08:12:29.057Z",
+      "doneAt": "2026-12-12T08:22:23.001Z",
+      "prices": 79,
+      "note": "3 Pexels photos (Angkor Wat, Bayon, Ta Prohm); no clearly labelled Phnom Penh photo found. Currency key KHR (riel) for the extractor, but every price is marked native USD so --fx riel moves do not change dollar prices. Angkor Pass validity conflicts (3-day within 7 vs 10 days), both shown. Thailand land border reported closed (Phnom Penh Newsroom, Nov 2026), mentioned with a check-advice line. No Tiqets/Klook links: no Cambodia entries and no country mapping for Cambodia. No flight price shown (no source checked)."
+    },
+    {
+      "id": 4,
+      "old": [
+        "2024--05--Dubai3.md"
+      ],
+      "new": "2026--12--dubai-luxury-hotels.md",
+      "path": "/dubai-luxury-hotels.html",
+      "plan": "Coverage tab, Dubai: 'Splurge post'. Keywords tab: 'cheap hotels in Dubai' is 'Strengthen in country page', so this page is for the splurge reader only. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'luxury hotels dubai' and 'best hotels in dubai' 10K-100K each (High). Ahrefs KD (US): luxury hotels dubai 20, best hotels in dubai 16.",
+      "title": "Luxury Hotels in Dubai 2027: The Best Splurge Stays, With Real Prices",
+      "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Currency AED.",
+      "status": "claimed",
+      "claimedAt": "2026-12-12T09:12:30.764Z"
+    },
+    {
+      "id": 5,
+      "old": [
+        "2024--05--Croatia2.md",
+        "2024--05--Croatia3.md"
+      ],
+      "new": "(edit existing) 2026--11--croatia-on-a-budget-trip-cost.md",
+      "path": "/croatia-trip-cost.html",
+      "plan": "Keywords tab: 'Croatia camping' (5,000/mo) and 'best beaches in Croatia' (5,000/mo) are both 'Strengthen in country page'. So the camping and beaches posts merge into the live Croatia trip-cost page as two new H2 sections, and both old URLs 301 there. Ahrefs KD (US): croatia camping 0, best beaches in croatia 1.",
+      "title": "(keep the existing title)",
+      "must": "Add '## Camping in Croatia on a budget' (campsite pitch and mobile-home prices checked, best regions, wild-camping rule) and '## Best beaches in Croatia' (5-7 beaches, how to reach by bus or ferry with fares). Run extract.mjs on the edited post only if it reports new prices; check its existing price JSON still matches. Currency EUR.",
+      "status": "todo"
+    },
+    {
+      "id": 6,
+      "old": [
+        "2024--05--Croatia4.md"
+      ],
+      "new": "2026--12--croatia-villa-rental.md",
+      "path": "/croatia-villa-rental.html",
+      "plan": "Coverage tab, Croatia: 'Splurge post'. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'croatia villas' and 'villa rental croatia' 1K-10K (Medium), 'luxury villas croatia' 100-1K. Ahrefs KD (US): villa rental croatia 5, luxury villas croatia 4, croatia villas with pool 0, croatia villas 33 (too hard, used only in a heading).",
+      "title": "Villa Rental Croatia 2027: Villas Worth a Splurge, With Real Prices",
+      "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Currency EUR.",
+      "status": "todo"
+    },
+    {
+      "id": 7,
+      "old": [
+        "2024--09--your-ultimate-travel-guide-to-thailand.md"
+      ],
+      "new": "2026--12--best-things-to-do-in-thailand.md",
+      "path": "/best-things-to-do-in-thailand.html",
+      "plan": "Content Plan #23 (week 5, High, demand 24,071): 'Rebuild the old post; keep its URL working.' Ahrefs KD (US): things to do in thailand 2.",
+      "title": "Best Things to Do in Thailand: A Budget List with Real Prices",
+      "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency THB (add support).",
+      "status": "todo"
+    },
+    {
+      "id": 8,
+      "old": [
+        "2024--09--your-ultimate-travel-guide-to-vietnam.md"
+      ],
+      "new": "2026--12--best-things-to-do-in-vietnam.md",
+      "path": "/best-things-to-do-in-vietnam.html",
+      "plan": "Content Plan #91 (week 12, demand 16,126): 'Rebuild the old post; keep its URL working.' Ahrefs KD (US): things to do in vietnam 6.",
+      "title": "Best Things to Do in Vietnam: A Budget List with Real Prices",
+      "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency VND (add support). Link to /vietnam-itinerary.html.",
+      "status": "todo"
+    },
+    {
+      "id": 9,
+      "old": [
+        "2024--10--plan-your-vietnam-trip.md"
+      ],
+      "new": "2026--12--vietnam-itinerary.md",
+      "path": "/vietnam-itinerary.html",
+      "plan": "Coverage tab, Vietnam: 'Next (build order 5)' - 'Build trip-cost page and merge old posts'. The old 7-day itinerary post becomes the trip-cost page (Keywords: '7 day itinerary' lives on trip-cost pages). Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'vietnam itinerary' 10K-100K (Medium) beats 'vietnam trip cost' and 'vietnam budget travel' (1K-10K each), so the page is led by the itinerary. Ahrefs KD (US): vietnam itinerary 0.",
+      "title": "Vietnam Itinerary on a Budget: 7 Days with Real Costs (2027)",
+      "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. Currency VND. Link to /best-things-to-do-in-vietnam.html.",
+      "status": "todo"
+    },
+    {
+      "id": 10,
+      "old": [
+        "2024--09--your-ultimate-travel-guide-to-indonesia.md"
+      ],
+      "new": "2026--12--best-things-to-do-in-indonesia.md",
+      "path": "/best-things-to-do-in-indonesia.html",
+      "plan": "Content Plan #70 (week 10, demand 18,870): 'Rebuild the old post; keep its URL working.' Ahrefs KD (US): things to do in indonesia 2.",
+      "title": "Best Things to Do in Indonesia: A Budget List with Real Prices",
+      "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Klook for tickets (Indonesia). Link to the Yogyakarta guide. Currency IDR.",
+      "status": "todo"
+    },
+    {
+      "id": 11,
+      "old": [
+        "2024--05--DestinationsUK2.md"
+      ],
+      "new": "2026--12--best-things-to-do-in-uk.md",
+      "path": "/best-things-to-do-in-uk.html",
+      "plan": "Content Plan #38 (week 7, High, demand 49,093 - highest in the plan): 'Rebuild the old post; keep its URL working.' Ahrefs KD (US): things to do in uk 6.",
+      "title": "Best Things to Do in the UK: A Budget List with Real Prices",
+      "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency GBP (add support). Big Bus Tours only where a city bus tour exists (London, Edinburgh). Also change the existing line '/2024/05/DestinationsUK1.html /2024/05/DestinationsUK2.html 301' in public/_redirects so it points straight to the new path (no redirect chain).",
+      "status": "todo"
+    },
+    {
+      "id": 12,
+      "old": [
+        "2024--05--Canada1TravelGuide.md"
+      ],
+      "new": "2026--12--best-things-to-do-in-canada.md",
+      "path": "/best-things-to-do-in-canada.html",
+      "plan": "Content Plan #42 (week 7, Medium, demand 19,194). Ahrefs KD (US): things to do in canada 15.",
+      "title": "Best Things to Do in Canada: A Budget List with Real Prices",
+      "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency CAD (add support).",
+      "status": "todo"
+    },
+    {
+      "id": 13,
+      "old": [
+        "2024--05--DestinationsNorway1.md"
+      ],
+      "new": "2026--12--things-to-do-in-oslo.md",
+      "path": "/things-to-do-in-oslo.html",
+      "plan": "Content Plan #109 (week 14, demand 9,220) is the only Norway row; the Keywords tab has no Norway rows. The old Norway post is rebuilt as this Oslo page; add a short 'Beyond Oslo: fjords on a budget' section so Norway-wide visitors still get an answer. Ahrefs KD (US): things to do in oslo 7.",
+      "title": "Things to Do in Oslo: What Is Worth Your Money and What Is Not",
+      "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency NOK (add support).",
+      "status": "todo"
+    },
+    {
+      "id": 14,
+      "old": [
+        "2024--06--Caribbean1UltimateGetawayGuide.md"
+      ],
+      "new": "2026--12--caribbean-all-inclusive-resorts.md",
+      "path": "/caribbean-all-inclusive-resorts.html",
+      "plan": "Coverage tab, Caribbean: 'Splurge post'. (Content Plan #95 'Caribbean on a Budget' is a separate, later new post.) Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'best all inclusive resorts caribbean' 10K-100K, 'caribbean all inclusive resorts' 1K-10K (High). Ahrefs KD (US): best all inclusive resorts caribbean 12.",
+      "title": "Best All-Inclusive Resorts in the Caribbean 2027 (Splurge Picks)",
+      "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Bahia Principe (our CJ partner) only where it fits. Currency USD.",
+      "status": "todo"
+    },
+    {
+      "id": 15,
+      "old": [
+        "2024--06--top-10-all-inclusive-resorts-in-italy.md"
+      ],
+      "new": "2026--12--italy-all-inclusive-resorts.md",
+      "path": "/italy-all-inclusive-resorts.html",
+      "plan": "Coverage tab, Italy: 'Splurge post'. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'all inclusive resorts italy' and 'italy all inclusive' 1K-10K (Medium). Ahrefs KD (US): all inclusive resorts italy 0.",
+      "title": "All-Inclusive Resorts in Italy 2027: Splurge Picks Worth the Money",
+      "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Link to /italy-trip-cost.html. Currency EUR.",
+      "status": "todo"
+    },
+    {
+      "id": 16,
+      "old": [
+        "2024--06--top-10-all-inclusive-resorts-in-spain.md"
+      ],
+      "new": "2026--12--spain-all-inclusive-resorts.md",
+      "path": "/spain-all-inclusive-resorts.html",
+      "plan": "Coverage tab, Spain: 'Splurge post'. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'all inclusive resorts spain' and 'spain all inclusive' 1K-10K (High). Ahrefs KD (US): all inclusive resorts spain 2.",
+      "title": "All-Inclusive Resorts in Spain 2027: Splurge Picks Worth the Money",
+      "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Keep the existing Tiqets links that fit. Link to /spain-trip-cost.html. Currency EUR.",
+      "status": "todo"
+    },
+    {
+      "id": 17,
+      "old": [
+        "2024--06--top-beach-destinations-in-italy-your.md"
+      ],
+      "new": "2026--12--best-beaches-in-italy.md",
+      "path": "/best-beaches-in-italy.html",
+      "plan": "Content Plan #105 (week 13, demand 5,919): 'Rebuild the old post; keep its URL working.' Keywords: 'best beaches in Italy' 50,000/mo. Ahrefs KD (US): best beaches in italy 0.",
+      "title": "Best Beaches in Italy: Easy to Reach, Honest Costs",
+      "must": "Beaches ranked, how to get there by public transport, costs (lido sunbeds vs free beach), best months, crowds, FAQ. Currency EUR.",
+      "status": "todo"
+    },
+    {
+      "id": 18,
+      "old": [
+        "2024--08--top-10-cheapest-destinations.md"
+      ],
+      "new": "2026--12--cheapest-places-to-travel.md",
+      "path": "/cheapest-places-to-travel.html",
+      "plan": "Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'cheapest places to travel', 'cheapest countries to visit', 'cheap travel destinations' 10K-100K each (Low competition). Ahrefs KD (US): cheapest places to travel 28, cheapest countries to visit 26.",
+      "title": "Cheapest Places to Travel in 2027: Real Daily Costs from Our Guides",
+      "must": "Rank only destinations we have a guide for; each with daily tight-budget and mid-range cost and a link. Currency USD.",
+      "status": "todo"
+    },
+    {
+      "id": 19,
+      "old": [],
+      "new": "",
+      "path": "",
+      "plan": "",
+      "title": "",
+      "must": "SPARE SLOT: redo any item marked failed or left claimed; if none, mark done.",
+      "status": "todo"
+    },
+    {
+      "id": 20,
+      "old": [],
+      "new": "",
+      "path": "",
+      "plan": "",
+      "title": "",
+      "must": "FINAL QA: clean build; every redirect line resolves; grep src for links to deleted old URLs and fix them; every new post has a src/data/prices JSON and node scripts/prices/apply.mjs runs clean; write docs/rewrite-report.md (one line per item: URL, plan row, prices in DB, photos).",
+      "status": "todo"
+    }
+  ]
 }
