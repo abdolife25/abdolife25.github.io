@@ -11,7 +11,7 @@ heroImage: "/images/fc04053c495f.webp"
 
 Traveling doesn't have to empty your wallet. Some of the best places on Earth are also the most affordable. I’ve rounded up the top 10 budget-friendly destinations where you can have an amazing time without spending a fortune. From vibrant cities to serene beaches, these spots offer everything you need for a memorable trip. Let’s dive in!
 
-**1. [Vietnam](/2024/09/your-ultimate-travel-guide-to-vietnam.html)**
+**1. [Vietnam](/best-things-to-do-in-vietnam.html)**
 
 ![Top 10 Cheapest Destinations: Affordable, Unforgettable, and Worth It!](/images/fc04053c495f.webp)
 

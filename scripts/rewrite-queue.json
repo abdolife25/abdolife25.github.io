@@ -130,8 +130,12 @@
       "plan": "Content Plan #91 (week 12, demand 16,126): 'Rebuild the old post; keep its URL working.' Ahrefs KD (US): things to do in vietnam 6.",
       "title": "Best Things to Do in Vietnam: A Budget List with Real Prices",
       "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency VND (add support). Link to /vietnam-itinerary.html.",
-      "status": "claimed",
-      "claimedAt": "2026-12-13T06:12:38.300Z"
+      "status": "done",
+      "claimedAt": "2026-12-13T06:12:38.300Z",
+      "doneAt": "2026-12-13T06:19:05.203Z",
+      "prices": 95,
+      "photos": "needed",
+      "note": "11 sights ranked by ticket price, cheapest first (no single rating source covers all). 7 credited Wikimedia Commons photos (Ha Long, Trang An, Hoi An, Hue Meridian Gate, Temple of Literature, a Phong Nha-Ke Bang cave, pho); Cu Chi candidates were only portraits and no Mausoleum/Hoa Lo/War Remnants photos were requested, so more photos would help. Added VND support to the price scripts (er-api list, key \"dong\"); FX 26,200 per $1 (Vietcombank 26,260 on 11 Dec, VnExpress). Conflicts shown: War Remnants 60,000 vs 40,000 dong; Cu Chi 125,000 (VinWonders) vs 135,000 (VietnamSpot). Hue prices from a Jan 2026 blog list and Trang An from a Jan 2026-checked guide, no official page reached. E-visa fee ($25/$50) from an agency, page tells readers to use evisa.gov.vn. No cheapest month named by any source; page says so and names peak (Dec-Jan, Tet). No Tiqets/Klook product links (no Vietnam entries, no vn mapping); generic Klook CTA. Links to /vietnam-itinerary.html (item 9 creates it). Note: tiqets-links.mjs re-adds the Museum of the Future link to the Dubai budget post (closed, removed on purpose); reverted here, but the tiqets.json entry should be removed or paused."
     },
     {
       "id": 9,

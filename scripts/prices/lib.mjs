@@ -15,6 +15,7 @@ export const LOCAL = {
   NPR: String.raw`NPR ?(?:${N})(?:–(?:${N}))?`,
   KHR: String.raw`(?:${N})(?:–(?:${N}))? riel`,
   THB: String.raw`(?:${N})(?:–(?:${N}))? baht`,
+  VND: String.raw`(?:${N})(?:–(?:${N}))? dong`,
 };
 export const USD = String.raw`(?:US)?\$(?:${N})(?:–\$?(?:${N}))?`;
 const SOFT = String.raw`(?:about |around |roughly |approx\. |approximately |under |over |from )?`;

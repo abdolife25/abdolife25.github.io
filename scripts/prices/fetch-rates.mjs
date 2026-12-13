@@ -1,5 +1,5 @@
 // Monthly exchange rates for the price database. ECB reference rates (via Frankfurter) for EUR, JPY,
-// INR, MXN, IDR, RON and THB; open.er-api.com for the Egyptian pound, Nepalese rupee and Cambodian riel; the dirham is pegged at 3.6725 per dollar.
+// INR, MXN, IDR, RON and THB; open.er-api.com for the Egyptian pound, Nepalese rupee, Cambodian riel and Vietnamese dong; the dirham is pegged at 3.6725 per dollar.
 // Writes src/data/prices/_rates.json as dollars per one unit of local currency.
 import fs from 'node:fs';
 const OUT = 'src/data/prices/_rates.json';
@@ -10,7 +10,7 @@ for (const [c, perUsd] of Object.entries(ecb.rates)) { usdPer[c] = 1 / perUsd; s
 const ecbDate = ecb.date;
 try {
   const er = await get('https://open.er-api.com/v6/latest/USD');
-  if (er.result === 'success') for (const c of ['EGP', 'NPR', 'KHR']) if (er.rates[c]) { usdPer[c] = 1 / er.rates[c]; source[c] = 'market'; }
+  if (er.result === 'success') for (const c of ['EGP', 'NPR', 'KHR', 'VND']) if (er.rates[c]) { usdPer[c] = 1 / er.rates[c]; source[c] = 'market'; }
 } catch (e) { console.warn('EGP rate not available:', e.message); }
 usdPer.AED = 1 / 3.6725; source.AED = 'peg';
 const out = { date: ecbDate, fetched: new Date().toISOString(), usdPer, source };
