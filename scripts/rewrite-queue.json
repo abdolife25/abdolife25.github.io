@@ -178,8 +178,10 @@
       "plan": "Content Plan #38 (week 7, High, demand 49,093 - highest in the plan): 'Rebuild the old post; keep its URL working.' Ahrefs KD (US): things to do in uk 6.",
       "title": "Best Things to Do in the UK: A Budget List with Real Prices",
       "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency GBP (add support). Big Bus Tours only where a city bus tour exists (London, Edinburgh). Also change the existing line '/2024/05/DestinationsUK1.html /2024/05/DestinationsUK2.html 301' in public/_redirects so it points straight to the new path (no redirect chain).",
-      "status": "claimed",
-      "claimedAt": "2026-12-13T09:12:41.699Z"
+      "status": "done",
+      "claimedAt": "2026-12-13T09:12:41.699Z",
+      "doneAt": "2026-12-13T09:21:24.802Z",
+      "note": "95 prices (GBP added to the price scripts). Sights chosen from ALVA 2025 visitor figures plus the old post, ranked by adult online price. Roman Baths, York Minster, King's College and Giant's Causeway have no ALVA figure in the sources read, so they stay from the old post. The time-needed column is labelled as our estimate (no source gives visit lengths). Cliffs of Moher dropped (Ireland, not UK). Tower of London shows £37 and £38 (the HRP page disagrees with itself). Stonehenge price from Loudavým krokem; the English Heritage table did not render. Roman Baths prices change on 19 Dec 2026: recheck. 12 Commons photos. 5 UK Tiqets venues added; Big Bus inline CTA sits alongside Tiqets sight links (both 'tickets' in affiliates.ts)."
     },
     {
       "id": 12,

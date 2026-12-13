@@ -1,0 +1,2367 @@
+{
+ "post": "2026--12--best-things-to-do-in-uk",
+ "path": "/best-things-to-do-in-uk.html",
+ "currency": "GBP",
+ "fx": {
+  "usdPerLocal": 1.29,
+  "text": "about £1 = $1.29 (the Pound Sterling Live close on 11 December was 1.2920)",
+  "date": "2026-12-13"
+ },
+ "checked": "2026-12-13",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "£0 ($0)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 0,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in the UK start at £0 ($0) in London's big museums and go up to £37–38 ($48–49) for the Tower of London, and a supermarket meal deal (a sandwich, snack and drink sold together) costs about £4–5 ($5–6).** Most famous sights cost £15–38 ($19–49) for an adult, and booking online the day before is almost always cheaper than the gate. This list puts the main sights in order of w",
+   "section": ""
+  },
+  "2": {
+   "kind": "lu",
+   "text": "£37–38 ($48–49)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 37,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 48,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 49,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in the UK start at £0 ($0) in London's big museums and go up to £37–38 ($48–49) for the Tower of London, and a supermarket meal deal (a sandwich, snack and drink sold together) costs about £4–5 ($5–6).** Most famous sights cost £15–38 ($19–49) for an adult, and booking online the day before is almost always cheaper than the gate. This list puts the main sights in order of w",
+   "section": ""
+  },
+  "3": {
+   "kind": "lu",
+   "text": "£4–5 ($5–6)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in the UK start at £0 ($0) in London's big museums and go up to £37–38 ($48–49) for the Tower of London, and a supermarket meal deal (a sandwich, snack and drink sold together) costs about £4–5 ($5–6).** Most famous sights cost £15–38 ($19–49) for an adult, and booking online the day before is almost always cheaper than the gate. This list puts the main sights in order of w",
+   "section": ""
+  },
+  "4": {
+   "kind": "lu",
+   "text": "£15–38 ($19–49)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 49,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in the UK start at £0 ($0) in London's big museums and go up to £37–38 ($48–49) for the Tower of London, and a supermarket meal deal (a sandwich, snack and drink sold together) costs about £4–5 ($5–6).** Most famous sights cost £15–38 ($19–49) for an adult, and booking online the day before is almost always cheaper than the gate. This list puts the main sights in order of w",
+   "section": ""
+  },
+  "5": {
+   "kind": "lu",
+   "text": "£15 ($19)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Giant's Causeway, Northern Ireland | £15 ($19) visitor centre | 2–3 hours |",
+   "section": "The best things to do in the UK, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "2",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (adult, booked online)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "6": {
+   "kind": "lu",
+   "text": "£15.75 ($20)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15.75,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | King's College Chapel, Cambridge | £15.75 ($20) on weekdays | 1 hour |",
+   "section": "The best things to do in the UK, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "3",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (adult, booked online)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "lu",
+   "text": "£20 ($26)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | York Minster, York | £20 ($26) | 1.5–2 hours |",
+   "section": "The best things to do in the UK, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "4",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (adult, booked online)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "lu",
+   "text": "£23.50 ($30)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 23.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Edinburgh Castle, Edinburgh | £23.50 ($30) | 2–3 hours |",
+   "section": "The best things to do in the UK, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 6,
+    "col": 2,
+    "label": "5",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (adult, booked online)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "lu",
+   "text": "£23.50 ($30)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 23.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 6 | Roman Baths, Bath | £23.50 ($30) on weekdays | 2 hours |",
+   "section": "The best things to do in the UK, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 7,
+    "col": 2,
+    "label": "6",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (adult, booked online)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "lu",
+   "text": "£27.20 ($35)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 7 | Stonehenge, Wiltshire | £27.20 ($35) | Half a day from Salisbury |",
+   "section": "The best things to do in the UK, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 8,
+    "col": 2,
+    "label": "7",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (adult, booked online)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "lu",
+   "text": "£32 ($41)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 32,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 41,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 8 | Westminster Abbey, London | £32 ($41) | 1.5–2 hours |",
+   "section": "The best things to do in the UK, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 9,
+    "col": 2,
+    "label": "8",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (adult, booked online)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "lu",
+   "text": "£33 ($43)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 33,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 43,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 9 | Windsor Castle, Windsor | £33 ($43) in 2027 | Half a day from London |",
+   "section": "The best things to do in the UK, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 10,
+    "col": 2,
+    "label": "9",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (adult, booked online)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "lu",
+   "text": "£37–38 ($48–49)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 37,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 48,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 49,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 10 | Tower of London, London | £37–38 ($48–49) | 3 hours |",
+   "section": "The best things to do in the UK, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 11,
+    "col": 2,
+    "label": "10",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (adult, booked online)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "lu",
+   "text": "£15 ($19)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Giant's Causeway.** The National Trust charges £15 ($19) for an adult and £7.50 ($10) for a child aged 5–17 for the Visitor Experience (the visitor centre ticket), and under-5s are free. A family ticket is £37.50 ($48). Pre-book online for the best rate. The coastline is open dawn to dusk. Walkers who park at the Causeway Coast Way car park pay £12 ($16) a car. The visitor centre was open 10:",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "15": {
+   "kind": "lu",
+   "text": "£7.50 ($10)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Giant's Causeway.** The National Trust charges £15 ($19) for an adult and £7.50 ($10) for a child aged 5–17 for the Visitor Experience (the visitor centre ticket), and under-5s are free. A family ticket is £37.50 ($48). Pre-book online for the best rate. The coastline is open dawn to dusk. Walkers who park at the Causeway Coast Way car park pay £12 ($16) a car. The visitor centre was open 10:",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "£37.50 ($48)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 37.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 48,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Giant's Causeway.** The National Trust charges £15 ($19) for an adult and £7.50 ($10) for a child aged 5–17 for the Visitor Experience (the visitor centre ticket), and under-5s are free. A family ticket is £37.50 ($48). Pre-book online for the best rate. The coastline is open dawn to dusk. Walkers who park at the Causeway Coast Way car park pay £12 ($16) a car. The visitor centre was open 10:",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "£12 ($16)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Giant's Causeway.** The National Trust charges £15 ($19) for an adult and £7.50 ($10) for a child aged 5–17 for the Visitor Experience (the visitor centre ticket), and under-5s are free. A family ticket is £37.50 ($48). Pre-book online for the best rate. The coastline is open dawn to dusk. Walkers who park at the Causeway Coast Way car park pay £12 ($16) a car. The visitor centre was open 10:",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "£15.75 ($20)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15.75,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. King's College Chapel.** A self-guided ticket is £15.75 ($20) online on weekdays and £16.75 ($22) at weekends; at the door it is £17 ($22) and £18 ($23), according to the King's College shop page (December 2026). Students and children aged 5–17 pay £13.25 ($17) online on weekdays. Numbers are limited, so the college cannot promise tickets on the day.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "£16.75 ($22)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 16.75,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. King's College Chapel.** A self-guided ticket is £15.75 ($20) online on weekdays and £16.75 ($22) at weekends; at the door it is £17 ($22) and £18 ($23), according to the King's College shop page (December 2026). Students and children aged 5–17 pay £13.25 ($17) online on weekdays. Numbers are limited, so the college cannot promise tickets on the day.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "£17 ($22)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. King's College Chapel.** A self-guided ticket is £15.75 ($20) online on weekdays and £16.75 ($22) at weekends; at the door it is £17 ($22) and £18 ($23), according to the King's College shop page (December 2026). Students and children aged 5–17 pay £13.25 ($17) online on weekdays. Numbers are limited, so the college cannot promise tickets on the day.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "£18 ($23)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 23,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. King's College Chapel.** A self-guided ticket is £15.75 ($20) online on weekdays and £16.75 ($22) at weekends; at the door it is £17 ($22) and £18 ($23), according to the King's College shop page (December 2026). Students and children aged 5–17 pay £13.25 ($17) online on weekdays. Numbers are limited, so the college cannot promise tickets on the day.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "£13.25 ($17)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 13.25,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. King's College Chapel.** A self-guided ticket is £15.75 ($20) online on weekdays and £16.75 ($22) at weekends; at the door it is £17 ($22) and £18 ($23), according to the King's College shop page (December 2026). Students and children aged 5–17 pay £13.25 ($17) online on weekdays. Numbers are limited, so the college cannot promise tickets on the day.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "£20 ($26)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. York Minster.** Entry to the cathedral is £20 ($26) for adults; with the central tower climb it is £26 ($34), and £6 ($8) for a child aged 8–17 on the tower ticket. Up to four children aged 17 and under go free with one paying adult on the cathedral-only ticket. Sightseeing hours are 9:30–16:00 Monday to Saturday but only 12:45–14:30 on Sunday, according to York Minster.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "£26 ($34)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 34,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. York Minster.** Entry to the cathedral is £20 ($26) for adults; with the central tower climb it is £26 ($34), and £6 ($8) for a child aged 8–17 on the tower ticket. Up to four children aged 17 and under go free with one paying adult on the cathedral-only ticket. Sightseeing hours are 9:30–16:00 Monday to Saturday but only 12:45–14:30 on Sunday, according to York Minster.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "£6 ($8)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. York Minster.** Entry to the cathedral is £20 ($26) for adults; with the central tower climb it is £26 ($34), and £6 ($8) for a child aged 8–17 on the tower ticket. Up to four children aged 17 and under go free with one paying adult on the cathedral-only ticket. Sightseeing hours are 9:30–16:00 Monday to Saturday but only 12:45–14:30 on Sunday, according to York Minster.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "£23.50 ($30)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 23.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. Edinburgh Castle.** Adults pay £23.50 ($30) online and £26 ($34) at the gate; children aged 7–15 pay £11.50 ($15) online, according to Historic Environment Scotland. Tickets \"often sell out far in advance\", so book. Opening is 9:30–17:00 from October to March and 9:30–18:00 from April to September, with last entry an hour before closing. It is closed on 25 and 26 December.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "£26 ($34)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 34,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. Edinburgh Castle.** Adults pay £23.50 ($30) online and £26 ($34) at the gate; children aged 7–15 pay £11.50 ($15) online, according to Historic Environment Scotland. Tickets \"often sell out far in advance\", so book. Opening is 9:30–17:00 from October to March and 9:30–18:00 from April to September, with last entry an hour before closing. It is closed on 25 and 26 December.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "£11.50 ($15)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 11.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. Edinburgh Castle.** Adults pay £23.50 ($30) online and £26 ($34) at the gate; children aged 7–15 pay £11.50 ($15) online, according to Historic Environment Scotland. Tickets \"often sell out far in advance\", so book. Opening is 9:30–17:00 from October to March and 9:30–18:00 from April to September, with last entry an hour before closing. It is closed on 25 and 26 December.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "29": {
+   "kind": "lu",
+   "text": "£23.50 ($30)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 23.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Roman Baths.** From 1 November to 18 December 2026 adults pay £23.50 ($30) on weekdays and £26.50 ($34) at weekends and bank holidays, booked in advance, according to the Roman Baths. Children aged 6–18 pay £16.50 ($21) on weekdays. On-the-day tickets cost £2 ($3) more. A new price period starts on 19 December, so check the date you want. Free shared guided tours start every hour from 10:00 t",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "30": {
+   "kind": "lu",
+   "text": "£26.50 ($34)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 34,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Roman Baths.** From 1 November to 18 December 2026 adults pay £23.50 ($30) on weekdays and £26.50 ($34) at weekends and bank holidays, booked in advance, according to the Roman Baths. Children aged 6–18 pay £16.50 ($21) on weekdays. On-the-day tickets cost £2 ($3) more. A new price period starts on 19 December, so check the date you want. Free shared guided tours start every hour from 10:00 t",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "31": {
+   "kind": "lu",
+   "text": "£16.50 ($21)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 16.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Roman Baths.** From 1 November to 18 December 2026 adults pay £23.50 ($30) on weekdays and £26.50 ($34) at weekends and bank holidays, booked in advance, according to the Roman Baths. Children aged 6–18 pay £16.50 ($21) on weekdays. On-the-day tickets cost £2 ($3) more. A new price period starts on 19 December, so check the date you want. Free shared guided tours start every hour from 10:00 t",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "32": {
+   "kind": "lu",
+   "text": "£2 ($3)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Roman Baths.** From 1 November to 18 December 2026 adults pay £23.50 ($30) on weekdays and £26.50 ($34) at weekends and bank holidays, booked in advance, according to the Roman Baths. Children aged 6–18 pay £16.50 ($21) on weekdays. On-the-day tickets cost £2 ($3) more. A new price period starts on 19 December, so check the date you want. Free shared guided tours start every hour from 10:00 t",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "33": {
+   "kind": "lu",
+   "text": "£27.20 ($35)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Stonehenge.** English Heritage says booking early saves up to 15% and that tickets bought on the day are full price, but its price table did not show when we checked. Loudavým krokem (updated 27 November 2026) lists £27.20 ($35) online and £32 ($41) at the gate for adults, and £17.20 ($22) for children aged 5–17. Parking is included with a ticket. Advance trains from London Waterloo to Salisb",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "34": {
+   "kind": "lu",
+   "text": "£32 ($41)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 32,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 41,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Stonehenge.** English Heritage says booking early saves up to 15% and that tickets bought on the day are full price, but its price table did not show when we checked. Loudavým krokem (updated 27 November 2026) lists £27.20 ($35) online and £32 ($41) at the gate for adults, and £17.20 ($22) for children aged 5–17. Parking is included with a ticket. Advance trains from London Waterloo to Salisb",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "35": {
+   "kind": "lu",
+   "text": "£17.20 ($22)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Stonehenge.** English Heritage says booking early saves up to 15% and that tickets bought on the day are full price, but its price table did not show when we checked. Loudavým krokem (updated 27 November 2026) lists £27.20 ($35) online and £32 ($41) at the gate for adults, and £17.20 ($22) for children aged 5–17. Parking is included with a ticket. Advance trains from London Waterloo to Salisb",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "36": {
+   "kind": "lu",
+   "text": "£10–12 ($13–16)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Stonehenge.** English Heritage says booking early saves up to 15% and that tickets bought on the day are full price, but its price table did not show when we checked. Loudavým krokem (updated 27 November 2026) lists £27.20 ($35) online and £32 ($41) at the gate for adults, and £17.20 ($22) for children aged 5–17. Parking is included with a ticket. Advance trains from London Waterloo to Salisb",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "£39 ($50)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 39,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Stonehenge.** English Heritage says booking early saves up to 15% and that tickets bought on the day are full price, but its price table did not show when we checked. Loudavým krokem (updated 27 November 2026) lists £27.20 ($35) online and £32 ($41) at the gate for adults, and £17.20 ($22) for children aged 5–17. Parking is included with a ticket. Advance trains from London Waterloo to Salisb",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "£32 ($41)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 32,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 41,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Westminster Abbey.** Adults pay £32 ($41), people over 65 and students £29 ($37), children aged 6–17 £14 ($18), and under-6s go free, according to Westminster Abbey. On a sample Monday in November 2026, sightseeing entry was 9:30–15:30. Attending a daily service costs nothing, but you see the church as a worshipper, not as a sightseer. The Abbey can close at short notice.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "£29 ($37)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 37,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Westminster Abbey.** Adults pay £32 ($41), people over 65 and students £29 ($37), children aged 6–17 £14 ($18), and under-6s go free, according to Westminster Abbey. On a sample Monday in November 2026, sightseeing entry was 9:30–15:30. Attending a daily service costs nothing, but you see the church as a worshipper, not as a sightseer. The Abbey can close at short notice.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "£14 ($18)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Westminster Abbey.** Adults pay £32 ($41), people over 65 and students £29 ($37), children aged 6–17 £14 ($18), and under-6s go free, according to Westminster Abbey. On a sample Monday in November 2026, sightseeing entry was 9:30–15:30. Attending a daily service costs nothing, but you see the church as a worshipper, not as a sightseer. The Abbey can close at short notice.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "41": {
+   "kind": "lu",
+   "text": "£33 ($43)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 33,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 43,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Windsor Castle.** The Royal Collection Trust lists 2027 prices of £33 ($43) in advance and £37 ($48) on the day for adults. In 2026 it was £32 ($41) and £36 ($47). Young people aged 18–24 paid £21 ($27) in advance in 2026, and children aged 5–17 £16 ($21). Under-5s are free.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "42": {
+   "kind": "lu",
+   "text": "£37 ($48)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 37,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 48,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Windsor Castle.** The Royal Collection Trust lists 2027 prices of £33 ($43) in advance and £37 ($48) on the day for adults. In 2026 it was £32 ($41) and £36 ($47). Young people aged 18–24 paid £21 ($27) in advance in 2026, and children aged 5–17 £16 ($21). Under-5s are free.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "43": {
+   "kind": "lu",
+   "text": "£32 ($41)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 32,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 41,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Windsor Castle.** The Royal Collection Trust lists 2027 prices of £33 ($43) in advance and £37 ($48) on the day for adults. In 2026 it was £32 ($41) and £36 ($47). Young people aged 18–24 paid £21 ($27) in advance in 2026, and children aged 5–17 £16 ($21). Under-5s are free.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "44": {
+   "kind": "lu",
+   "text": "£36 ($47)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 36,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 47,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Windsor Castle.** The Royal Collection Trust lists 2027 prices of £33 ($43) in advance and £37 ($48) on the day for adults. In 2026 it was £32 ($41) and £36 ($47). Young people aged 18–24 paid £21 ($27) in advance in 2026, and children aged 5–17 £16 ($21). Under-5s are free.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "45": {
+   "kind": "lu",
+   "text": "£21 ($27)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Windsor Castle.** The Royal Collection Trust lists 2027 prices of £33 ($43) in advance and £37 ($48) on the day for adults. In 2026 it was £32 ($41) and £36 ($47). Young people aged 18–24 paid £21 ($27) in advance in 2026, and children aged 5–17 £16 ($21). Under-5s are free.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "46": {
+   "kind": "lu",
+   "text": "£16 ($21)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Windsor Castle.** The Royal Collection Trust lists 2027 prices of £33 ($43) in advance and £37 ($48) on the day for adults. In 2026 it was £32 ($41) and £36 ($47). Young people aged 18–24 paid £21 ($27) in advance in 2026, and children aged 5–17 £16 ($21). Under-5s are free.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "47": {
+   "kind": "l",
+   "text": "£37",
+   "tpl": "£{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 37,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**10. Tower of London.** Historic Royal Palaces gives an adult price \"from £37\" in its page summary and £38 ($49) in its price list, or £41.80 ($54) with a donation. Children aged 5–15 pay £19 ($25). Last entry is 15:00 and the last Yeoman Warder (Beefeater guide) tour starts at 14:30 in winter, so arrive in the morning.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "48": {
+   "kind": "lu",
+   "text": "£38 ($49)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 49,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**10. Tower of London.** Historic Royal Palaces gives an adult price \"from £37\" in its page summary and £38 ($49) in its price list, or £41.80 ($54) with a donation. Children aged 5–15 pay £19 ($25). Last entry is 15:00 and the last Yeoman Warder (Beefeater guide) tour starts at 14:30 in winter, so arrive in the morning.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "49": {
+   "kind": "lu",
+   "text": "£41.80 ($54)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 41.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 54,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**10. Tower of London.** Historic Royal Palaces gives an adult price \"from £37\" in its page summary and £38 ($49) in its price list, or £41.80 ($54) with a donation. Children aged 5–15 pay £19 ($25). Last entry is 15:00 and the last Yeoman Warder (Beefeater guide) tour starts at 14:30 in winter, so arrive in the morning.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "50": {
+   "kind": "lu",
+   "text": "£19 ($25)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**10. Tower of London.** Historic Royal Palaces gives an adult price \"from £37\" in its page summary and £38 ($49) in its price list, or £41.80 ($54) with a donation. Children aged 5–15 pay £19 ($25). Last entry is 15:00 and the last Yeoman Warder (Beefeater guide) tour starts at 14:30 in winter, so arrive in the morning.",
+   "section": "The best things to do in the UK, ranked by cost"
+  },
+  "51": {
+   "kind": "lu",
+   "text": "£32 ($41)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 32,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 41,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Big Bus Tours.** In London a one-day hop-on hop-off ticket is from £32 ($41) online; in Edinburgh the 24-hour Discover ticket is from £20 ($26), according to Big Bus Tours. In London that is about the price of a Tower ticket, and buses and the Tube cover the same streets for less. In Edinburgh the sights are close together, so walk unless you have one day only.",
+   "section": "Paid extras: worth it or not"
+  },
+  "52": {
+   "kind": "lu",
+   "text": "£20 ($26)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Big Bus Tours.** In London a one-day hop-on hop-off ticket is from £32 ($41) online; in Edinburgh the 24-hour Discover ticket is from £20 ($26), according to Big Bus Tours. In London that is about the price of a Tower ticket, and buses and the Tube cover the same streets for less. In Edinburgh the sights are close together, so walk unless you have one day only.",
+   "section": "Paid extras: worth it or not"
+  },
+  "53": {
+   "kind": "lu",
+   "text": "£6 ($8)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **York Minster tower.** £6 ($8) more than the cathedral ticket. Worth it for the view over the old city if you can manage the climb; you must be 8 or older.",
+   "section": "Paid extras: worth it or not"
+  },
+  "54": {
+   "kind": "lu",
+   "text": "£70 ($90)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Stonehenge Stone Circle Experience.** £70 ($90) for adults to walk among the stones outside normal hours, according to Loudavým krokem. It is not run in October or November. Skip it unless the stones are the reason for your trip.",
+   "section": "Paid extras: worth it or not"
+  },
+  "55": {
+   "kind": "lu",
+   "text": "£2 ($3)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Buying on the day.** It costs £2 ($3) more at the Roman Baths, £2.50 ($3) more at Edinburgh Castle and £4 ($5) more at Windsor. Book the day before.",
+   "section": "Paid extras: worth it or not"
+  },
+  "56": {
+   "kind": "lu",
+   "text": "£2.50 ($3)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Buying on the day.** It costs £2 ($3) more at the Roman Baths, £2.50 ($3) more at Edinburgh Castle and £4 ($5) more at Windsor. Book the day before.",
+   "section": "Paid extras: worth it or not"
+  },
+  "57": {
+   "kind": "lu",
+   "text": "£4 ($5)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Buying on the day.** It costs £2 ($3) more at the Roman Baths, £2.50 ($3) more at Edinburgh Castle and £4 ($5) more at Windsor. Book the day before.",
+   "section": "Paid extras: worth it or not"
+  },
+  "58": {
+   "kind": "lu",
+   "text": "£15 ($19)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "## A one-day London route for under £15 ($19)",
+   "section": "A one-day London route for under "
+  },
+  "59": {
+   "kind": "lu",
+   "text": "£4–5 ($5–6)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the British Museum, free. Lunch: a supermarket meal deal, about £4–5 ($5–6). Afternoon: walk south to the Thames and cross the Millennium Bridge to Tate Modern, free. Late afternoon: Evensong at St Paul's, free. Travel: a contactless bank card on the Tube and buses stops charging at the daily cap of £8.90 ($11) for zones 1–2, according to Explore London (December 2026). Lunch plus a full ",
+   "section": "A one-day London route for under £15 ($19)"
+  },
+  "60": {
+   "kind": "lu",
+   "text": "£8.90 ($11)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.9,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the British Museum, free. Lunch: a supermarket meal deal, about £4–5 ($5–6). Afternoon: walk south to the Thames and cross the Millennium Bridge to Tate Modern, free. Late afternoon: Evensong at St Paul's, free. Travel: a contactless bank card on the Tube and buses stops charging at the daily cap of £8.90 ($11) for zones 1–2, according to Explore London (December 2026). Lunch plus a full ",
+   "section": "A one-day London route for under £15 ($19)"
+  },
+  "61": {
+   "kind": "lu",
+   "text": "£14 ($18)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the British Museum, free. Lunch: a supermarket meal deal, about £4–5 ($5–6). Afternoon: walk south to the Thames and cross the Millennium Bridge to Tate Modern, free. Late afternoon: Evensong at St Paul's, free. Travel: a contactless bank card on the Tube and buses stops charging at the daily cap of £8.90 ($11) for zones 1–2, according to Explore London (December 2026). Lunch plus a full ",
+   "section": "A one-day London route for under £15 ($19)"
+  },
+  "62": {
+   "kind": "lu",
+   "text": "£70–100 ($90–129)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 129,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Guides disagree. For London, Lonely Planet (August 2026) puts a solo **tight budget** at £70–100 ($90–129) a day. The World Was Here First gives £75–260 ($97–336) a day for two people sharing, with a central dorm bed at \"at least £35\" ($45) a night. For **mid-range**, a 2026 London budget guide on machupicchu.org gives £160–275 ($207–355) a day and budget chain hotels at £80–130 ($103–168) a night",
+   "section": "What it costs per day"
+  },
+  "63": {
+   "kind": "lu",
+   "text": "£75–260 ($97–336)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 260,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 97,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 336,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Guides disagree. For London, Lonely Planet (August 2026) puts a solo **tight budget** at £70–100 ($90–129) a day. The World Was Here First gives £75–260 ($97–336) a day for two people sharing, with a central dorm bed at \"at least £35\" ($45) a night. For **mid-range**, a 2026 London budget guide on machupicchu.org gives £160–275 ($207–355) a day and budget chain hotels at £80–130 ($103–168) a night",
+   "section": "What it costs per day"
+  },
+  "64": {
+   "kind": "l",
+   "text": "£35",
+   "tpl": "£{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Guides disagree. For London, Lonely Planet (August 2026) puts a solo **tight budget** at £70–100 ($90–129) a day. The World Was Here First gives £75–260 ($97–336) a day for two people sharing, with a central dorm bed at \"at least £35\" ($45) a night. For **mid-range**, a 2026 London budget guide on machupicchu.org gives £160–275 ($207–355) a day and budget chain hotels at £80–130 ($103–168) a night",
+   "section": "What it costs per day"
+  },
+  "65": {
+   "kind": "u",
+   "text": "$45",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 45,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Guides disagree. For London, Lonely Planet (August 2026) puts a solo **tight budget** at £70–100 ($90–129) a day. The World Was Here First gives £75–260 ($97–336) a day for two people sharing, with a central dorm bed at \"at least £35\" ($45) a night. For **mid-range**, a 2026 London budget guide on machupicchu.org gives £160–275 ($207–355) a day and budget chain hotels at £80–130 ($103–168) a night",
+   "section": "What it costs per day"
+  },
+  "66": {
+   "kind": "lu",
+   "text": "£160–275 ($207–355)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 160,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 275,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 207,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 355,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Guides disagree. For London, Lonely Planet (August 2026) puts a solo **tight budget** at £70–100 ($90–129) a day. The World Was Here First gives £75–260 ($97–336) a day for two people sharing, with a central dorm bed at \"at least £35\" ($45) a night. For **mid-range**, a 2026 London budget guide on machupicchu.org gives £160–275 ($207–355) a day and budget chain hotels at £80–130 ($103–168) a night",
+   "section": "What it costs per day"
+  },
+  "67": {
+   "kind": "lu",
+   "text": "£80–130 ($103–168)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 130,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 103,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 168,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Guides disagree. For London, Lonely Planet (August 2026) puts a solo **tight budget** at £70–100 ($90–129) a day. The World Was Here First gives £75–260 ($97–336) a day for two people sharing, with a central dorm bed at \"at least £35\" ($45) a night. For **mid-range**, a 2026 London budget guide on machupicchu.org gives £160–275 ($207–355) a day and budget chain hotels at £80–130 ($103–168) a night",
+   "section": "What it costs per day"
+  },
+  "68": {
+   "kind": "lu",
+   "text": "£25 ($32)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 32,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Edinburgh is a little cheaper out of season. Edinburgh Tourism (December 2026) gives dorm beds from about £25 ($32) a night from November to March, £35–50 ($45–65) in summer and £60–80 ($78–103) in August, and a budget day at £57–115 ($74–149). Since 24 July 2026 Edinburgh adds a visitor levy (tourist tax) of 5% of the room price for the first five nights.",
+   "section": "What it costs per day"
+  },
+  "69": {
+   "kind": "lu",
+   "text": "£35–50 ($45–65)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 45,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Edinburgh is a little cheaper out of season. Edinburgh Tourism (December 2026) gives dorm beds from about £25 ($32) a night from November to March, £35–50 ($45–65) in summer and £60–80 ($78–103) in August, and a budget day at £57–115 ($74–149). Since 24 July 2026 Edinburgh adds a visitor levy (tourist tax) of 5% of the room price for the first five nights.",
+   "section": "What it costs per day"
+  },
+  "70": {
+   "kind": "lu",
+   "text": "£60–80 ($78–103)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 60,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 78,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 103,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Edinburgh is a little cheaper out of season. Edinburgh Tourism (December 2026) gives dorm beds from about £25 ($32) a night from November to March, £35–50 ($45–65) in summer and £60–80 ($78–103) in August, and a budget day at £57–115 ($74–149). Since 24 July 2026 Edinburgh adds a visitor levy (tourist tax) of 5% of the room price for the first five nights.",
+   "section": "What it costs per day"
+  },
+  "71": {
+   "kind": "lu",
+   "text": "£57–115 ($74–149)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 57,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 115,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 74,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 149,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Edinburgh is a little cheaper out of season. Edinburgh Tourism (December 2026) gives dorm beds from about £25 ($32) a night from November to March, £35–50 ($45–65) in summer and £60–80 ($78–103) in August, and a budget day at £57–115 ($74–149). Since 24 July 2026 Edinburgh adds a visitor levy (tourist tax) of 5% of the room price for the first five nights.",
+   "section": "What it costs per day"
+  },
+  "72": {
+   "kind": "lu",
+   "text": "£3.10 ($4)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.1,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "In London a single Tube ride in zone 1 is £3.10 ($4) at peak times and £3 ($4) off-peak, a bus ride is £1.85 ($2.39) and buses stop charging at £5.55 ($7) a day (Explore London). A Visitor Oyster card has a £10.50 ($14) fee you do not get back, so use a contactless card instead. Coaches from London to Edinburgh start from about £16 ($21) booked well ahead, according to Omio, but the cheapest seat ",
+   "section": "What it costs per day"
+  },
+  "73": {
+   "kind": "lu",
+   "text": "£3 ($4)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "In London a single Tube ride in zone 1 is £3.10 ($4) at peak times and £3 ($4) off-peak, a bus ride is £1.85 ($2.39) and buses stop charging at £5.55 ($7) a day (Explore London). A Visitor Oyster card has a £10.50 ($14) fee you do not get back, so use a contactless card instead. Coaches from London to Edinburgh start from about £16 ($21) booked well ahead, according to Omio, but the cheapest seat ",
+   "section": "What it costs per day"
+  },
+  "74": {
+   "kind": "lu",
+   "text": "£1.85 ($2.39)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.85,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.39,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "In London a single Tube ride in zone 1 is £3.10 ($4) at peak times and £3 ($4) off-peak, a bus ride is £1.85 ($2.39) and buses stop charging at £5.55 ($7) a day (Explore London). A Visitor Oyster card has a £10.50 ($14) fee you do not get back, so use a contactless card instead. Coaches from London to Edinburgh start from about £16 ($21) booked well ahead, according to Omio, but the cheapest seat ",
+   "section": "What it costs per day"
+  },
+  "75": {
+   "kind": "lu",
+   "text": "£5.55 ($7)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5.55,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "In London a single Tube ride in zone 1 is £3.10 ($4) at peak times and £3 ($4) off-peak, a bus ride is £1.85 ($2.39) and buses stop charging at £5.55 ($7) a day (Explore London). A Visitor Oyster card has a £10.50 ($14) fee you do not get back, so use a contactless card instead. Coaches from London to Edinburgh start from about £16 ($21) booked well ahead, according to Omio, but the cheapest seat ",
+   "section": "What it costs per day"
+  },
+  "76": {
+   "kind": "lu",
+   "text": "£10.50 ($14)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "In London a single Tube ride in zone 1 is £3.10 ($4) at peak times and £3 ($4) off-peak, a bus ride is £1.85 ($2.39) and buses stop charging at £5.55 ($7) a day (Explore London). A Visitor Oyster card has a £10.50 ($14) fee you do not get back, so use a contactless card instead. Coaches from London to Edinburgh start from about £16 ($21) booked well ahead, according to Omio, but the cheapest seat ",
+   "section": "What it costs per day"
+  },
+  "77": {
+   "kind": "lu",
+   "text": "£16 ($21)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "In London a single Tube ride in zone 1 is £3.10 ($4) at peak times and £3 ($4) off-peak, a bus ride is £1.85 ($2.39) and buses stop charging at £5.55 ($7) a day (Explore London). A Visitor Oyster card has a £10.50 ($14) fee you do not get back, so use a contactless card instead. Coaches from London to Edinburgh start from about £16 ($21) booked well ahead, according to Omio, but the cheapest seat ",
+   "section": "What it costs per day"
+  },
+  "78": {
+   "kind": "lu",
+   "text": "£40 ($52)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 52,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "In London a single Tube ride in zone 1 is £3.10 ($4) at peak times and £3 ($4) off-peak, a bus ride is £1.85 ($2.39) and buses stop charging at £5.55 ($7) a day (Explore London). A Visitor Oyster card has a £10.50 ($14) fee you do not get back, so use a contactless card instead. Coaches from London to Edinburgh start from about £16 ($21) booked well ahead, according to Omio, but the cheapest seat ",
+   "section": "What it costs per day"
+  },
+  "79": {
+   "kind": "lu",
+   "text": "£7 ($9)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Avebury, Wiltshire.** A stone circle big enough to have a village inside it, run by the National Trust with free access and parking at £7 ($9), according to Loudavým krokem. Pair it with Stonehenge if you have a car.",
+   "section": "Places most visitors miss"
+  },
+  "80": {
+   "kind": "lu",
+   "text": "£15 ($19)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Kenwood House and Hampstead Heath, London.** Lonely Planet says a day on the heath with Kenwood House and a pub costs under £15 ($19) if you take the bus.",
+   "section": "Places most visitors miss"
+  },
+  "81": {
+   "kind": "lu",
+   "text": "£25 ($32)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 32,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "For London hostels, Hostelz (December 2026) finds January, February and November the cheapest months and June, July and October the dearest. In Edinburgh, dorm beds are about £25 ($32) from November to March, outside Christmas and New Year, and £60–80 ($78–103) in August, the festival month (Edinburgh Tourism). At the Roman Baths, weekdays are £3 ($4) cheaper than weekends.",
+   "section": "Cheapest time to go"
+  },
+  "82": {
+   "kind": "lu",
+   "text": "£60–80 ($78–103)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 60,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 78,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 103,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "For London hostels, Hostelz (December 2026) finds January, February and November the cheapest months and June, July and October the dearest. In Edinburgh, dorm beds are about £25 ($32) from November to March, outside Christmas and New Year, and £60–80 ($78–103) in August, the festival month (Edinburgh Tourism). At the Roman Baths, weekdays are £3 ($4) cheaper than weekends.",
+   "section": "Cheapest time to go"
+  },
+  "83": {
+   "kind": "lu",
+   "text": "£3 ($4)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "For London hostels, Hostelz (December 2026) finds January, February and November the cheapest months and June, July and October the dearest. In Edinburgh, dorm beds are about £25 ($32) from November to March, outside Christmas and New Year, and £60–80 ($78–103) in August, the festival month (Edinburgh Tourism). At the Roman Baths, weekdays are £3 ($4) cheaper than weekends.",
+   "section": "Cheapest time to go"
+  },
+  "84": {
+   "kind": "lu",
+   "text": "£10.50 ($14)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Buying a Visitor Oyster card.** The £10.50 ($14) fee is lost; a contactless card gets the same daily cap.",
+   "section": "Common mistakes"
+  },
+  "85": {
+   "kind": "lu",
+   "text": "£20 ($26)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Most visitors who do not need a visa need an ETA (electronic travel authorisation), including visitors from Europe, the USA, Canada and Australia, and including babies and children. It costs £20 ($26) on GOV.UK, and other websites may charge more. In February 2026 The Points Guy reported a planned rise of up to 25%, with no start date confirmed, so check gov.uk/eta before you book. If a delay on t",
+   "section": "Planning your trip"
+  },
+  "86": {
+   "kind": "lu",
+   "text": "£37–38 ($48–49)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 37,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 48,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 49,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is a Tower of London ticket?** £37–38 ($48–49) for an adult; Historic Royal Palaces shows both figures. With a donation it is £41.80 ($54). Children aged 5–15 pay £19 ($25).",
+   "section": "Frequently asked questions"
+  },
+  "87": {
+   "kind": "lu",
+   "text": "£41.80 ($54)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 41.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 54,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is a Tower of London ticket?** £37–38 ($48–49) for an adult; Historic Royal Palaces shows both figures. With a donation it is £41.80 ($54). Children aged 5–15 pay £19 ($25).",
+   "section": "Frequently asked questions"
+  },
+  "88": {
+   "kind": "lu",
+   "text": "£19 ($25)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is a Tower of London ticket?** £37–38 ($48–49) for an adult; Historic Royal Palaces shows both figures. With a donation it is £41.80 ($54). Children aged 5–15 pay £19 ($25).",
+   "section": "Frequently asked questions"
+  },
+  "89": {
+   "kind": "lu",
+   "text": "£27.20 ($35)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does Stonehenge cost?** £27.20 ($35) online and £32 ($41) at the gate for an adult, according to a November 2026 guide. English Heritage says booking early saves up to 15%.",
+   "section": "Frequently asked questions"
+  },
+  "90": {
+   "kind": "lu",
+   "text": "£32 ($41)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 32,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 41,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does Stonehenge cost?** £27.20 ($35) online and £32 ($41) at the gate for an adult, according to a November 2026 guide. English Heritage says booking early saves up to 15%.",
+   "section": "Frequently asked questions"
+  },
+  "91": {
+   "kind": "lu",
+   "text": "£70–100 ($90–129)",
+   "tpl": "£{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 129,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is the UK expensive to visit in 2027?** Yes for beds and big sights, less so for food and transport. A solo tight budget in London is £70–100 ($90–129) a day according to Lonely Planet, and the Tube stops charging at £8.90 ($11) a day in zones 1–2.",
+   "section": "Frequently asked questions"
+  },
+  "92": {
+   "kind": "lu",
+   "text": "£8.90 ($11)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.9,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is the UK expensive to visit in 2027?** Yes for beds and big sights, less so for food and transport. A solo tight budget in London is £70–100 ($90–129) a day according to Lonely Planet, and the Tube stops charging at £8.90 ($11) a day in zones 1–2.",
+   "section": "Frequently asked questions"
+  },
+  "93": {
+   "kind": "lu",
+   "text": "£20 ($26)",
+   "tpl": "£{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do I need an ETA to visit the UK?** Most visitors who do not need a visa do, including Americans, Canadians, Australians and Europeans. It costs £20 ($26) on GOV.UK; a rise of up to 25% has been announced with no date.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "13 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about £1 = $1.29 (the Pound Sterling Live close on 11 December was 1.2920)"
+  }
+ }
+}

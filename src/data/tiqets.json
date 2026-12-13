@@ -498,5 +498,50 @@
    "Ceaușescu Mansion"
   ],
   "url": "https://www.tiqets.com/en/ceausescu-mansion-tickets-l165841/?partner=voyagelo-192223"
+ },
+ "tower-of-london": {
+  "name": "Tower of London",
+  "city": "London",
+  "country": "gb",
+  "aliases": [
+   "Tower of London"
+  ],
+  "url": "https://www.tiqets.com/en/tower-of-london-tickets-l124320/?partner=voyagelo-192223"
+ },
+ "stonehenge": {
+  "name": "Stonehenge",
+  "city": "Salisbury",
+  "country": "gb",
+  "aliases": [
+   "Stonehenge"
+  ],
+  "url": "https://www.tiqets.com/en/stonehenge-tickets-l133236/?partner=voyagelo-192223"
+ },
+ "westminster-abbey": {
+  "name": "Westminster Abbey",
+  "city": "London",
+  "country": "gb",
+  "aliases": [
+   "Westminster Abbey"
+  ],
+  "url": "https://www.tiqets.com/en/westminster-abbey-tickets-l146688/?partner=voyagelo-192223"
+ },
+ "windsor-castle": {
+  "name": "Windsor Castle",
+  "city": "Windsor",
+  "country": "gb",
+  "aliases": [
+   "Windsor Castle"
+  ],
+  "url": "https://www.tiqets.com/en/windsor-castle-tickets-l146337/?partner=voyagelo-192223"
+ },
+ "edinburgh-castle": {
+  "name": "Edinburgh Castle",
+  "city": "Edinburgh",
+  "country": "gb",
+  "aliases": [
+   "Edinburgh Castle"
+  ],
+  "url": "https://www.tiqets.com/en/edinburgh-castle-tickets-l145936/?partner=voyagelo-192223"
  }
 }
