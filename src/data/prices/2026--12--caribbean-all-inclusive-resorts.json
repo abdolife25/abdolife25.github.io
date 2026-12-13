@@ -1,0 +1,1552 @@
+{
+ "post": "2026--12--caribbean-all-inclusive-resorts",
+ "path": "/caribbean-all-inclusive-resorts.html",
+ "currency": "MXN",
+ "fx": {
+  "usdPerLocal": 0.04980079681274901,
+  "text": "about 20.08 pesos to $1 (11 December, News247Plus), though every resort price here was quoted in dollars",
+  "date": "2026-12-13"
+ },
+ "checked": "2026-12-13",
+ "items": {
+  "1": {
+   "kind": "u",
+   "text": "$157",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 157,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best all-inclusive resorts in the Caribbean for 2027 run from about $157 a night at a family resort in Punta Cana to over $1,800 a night at Sandals on Saint Vincent in March, and the two Bahia Principe resorts in Jamaica are open again after Hurricane Melissa.** This is a splurge pick for readers with a bonus to spend. If you want the Caribbean coast for less, read our [Cancún and Riviera Ma",
+   "section": "",
+   "native": "USD"
+  },
+  "2": {
+   "kind": "u",
+   "text": "$1,800",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1800,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**The best all-inclusive resorts in the Caribbean for 2027 run from about $157 a night at a family resort in Punta Cana to over $1,800 a night at Sandals on Saint Vincent in March, and the two Bahia Principe resorts in Jamaica are open again after Hurricane Melissa.** This is a splurge pick for readers with a bonus to spend. If you want the Caribbean coast for less, read our [Cancún and Riviera Ma",
+   "section": "",
+   "native": "USD"
+  },
+  "3": {
+   "kind": "u",
+   "text": "$1,036",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1036,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Sandals Saint Vincent and the Grenadines | Saint Vincent | $1,036 | $1,243 | none found; Travvy 2026 gold | Couples (adults only) |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "Sandals Saint Vincent and the Grenadines",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "4": {
+   "kind": "u",
+   "text": "$1,243",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1243,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Sandals Saint Vincent and the Grenadines | Saint Vincent | $1,036 | $1,243 | none found; Travvy 2026 gold | Couples (adults only) |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 2,
+    "col": 3,
+    "label": "Sandals Saint Vincent and the Grenadines",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "5": {
+   "kind": "u",
+   "text": "$802",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 802,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Cayo Levantado Resort | Samaná, Dominican Republic | $802 | $870 | 9.7/10 (168 reviews) | Couples who want a private island |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "Cayo Levantado Resort",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "6": {
+   "kind": "u",
+   "text": "$870",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 870,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Cayo Levantado Resort | Samaná, Dominican Republic | $802 | $870 | 9.7/10 (168 reviews) | Couples who want a private island |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 3,
+    "col": 3,
+    "label": "Cayo Levantado Resort",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "7": {
+   "kind": "u",
+   "text": "$430",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 430,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Le Blanc Spa Resort | Cancún, Mexico | $430 | $829 | 9.3/10 (401 reviews) | Adults who want a spa |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "Le Blanc Spa Resort",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "8": {
+   "kind": "u",
+   "text": "$829",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 829,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Le Blanc Spa Resort | Cancún, Mexico | $430 | $829 | 9.3/10 (401 reviews) | Adults who want a spa |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 4,
+    "col": 3,
+    "label": "Le Blanc Spa Resort",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "9": {
+   "kind": "u",
+   "text": "$472",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 472,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Hyatt Zilara Cap Cana | Punta Cana, Dominican Republic | $472 | $734 | 9.3/10 (470 reviews) | Adults, food lovers |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "Hyatt Zilara Cap Cana",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "10": {
+   "kind": "u",
+   "text": "$734",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 734,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Hyatt Zilara Cap Cana | Punta Cana, Dominican Republic | $472 | $734 | 9.3/10 (470 reviews) | Adults, food lovers |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 5,
+    "col": 3,
+    "label": "Hyatt Zilara Cap Cana",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "11": {
+   "kind": "u",
+   "text": "$449",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 449,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Coconut Bay Beach Resort & Spa | Vieux Fort, Saint Lucia | $449 | $694 | 8.6/10 (200 reviews) | Families and couples on one site |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 6,
+    "col": 2,
+    "label": "Coconut Bay Beach Resort & Spa",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "12": {
+   "kind": "u",
+   "text": "$694",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 694,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Coconut Bay Beach Resort & Spa | Vieux Fort, Saint Lucia | $449 | $694 | 8.6/10 (200 reviews) | Families and couples on one site |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 6,
+    "col": 3,
+    "label": "Coconut Bay Beach Resort & Spa",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "13": {
+   "kind": "u",
+   "text": "$185",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 185,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bahia Principe Escape Ambar | Punta Cana, Dominican Republic | $185 | $353 | 8.6/10 (950 reviews) | Adults on a smaller splurge |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 7,
+    "col": 2,
+    "label": "Bahia Principe Escape Ambar",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "14": {
+   "kind": "u",
+   "text": "$353",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 353,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bahia Principe Escape Ambar | Punta Cana, Dominican Republic | $185 | $353 | 8.6/10 (950 reviews) | Adults on a smaller splurge |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 7,
+    "col": 3,
+    "label": "Bahia Principe Escape Ambar",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "15": {
+   "kind": "u",
+   "text": "$157",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 157,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bahia Principe Explore Legend | Punta Cana, Dominican Republic | $157 | $361 | 8.4/10 (1,079 reviews) | Families with young children |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 8,
+    "col": 2,
+    "label": "Bahia Principe Explore Legend",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "16": {
+   "kind": "u",
+   "text": "$361",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 361,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bahia Principe Explore Legend | Punta Cana, Dominican Republic | $157 | $361 | 8.4/10 (1,079 reviews) | Families with young children |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 8,
+    "col": 3,
+    "label": "Bahia Principe Explore Legend",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "17": {
+   "kind": "u",
+   "text": "$200",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bahia Principe Explore Akumal | Akumal, Mexico | $200 | $327 | 8.1/10 (437 reviews) | Families who want snorkelling |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 9,
+    "col": 2,
+    "label": "Bahia Principe Explore Akumal",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "18": {
+   "kind": "u",
+   "text": "$327",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 327,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bahia Principe Explore Akumal | Akumal, Mexico | $200 | $327 | 8.1/10 (437 reviews) | Families who want snorkelling |",
+   "section": "The best all-inclusive resorts in the Caribbean, compared",
+   "table": {
+    "t": 22,
+    "kind": "other",
+    "row": 9,
+    "col": 3,
+    "label": "Bahia Principe Explore Akumal",
+    "head": [
+     "Resort",
+     "Where",
+     "From per night",
+     "Average per night",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "19": {
+   "kind": "u",
+   "text": "$1,036",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1036,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "One of the newest Sandals resorts, with 301 rooms (AFAR). It won first place among all-inclusive resorts in the 2026 Travvy Awards, a vote of travel advisors (TravelPulse, November 2026). Kayak's cheapest night was $1,036 for a standard room, and its two-week average $1,243 on weeknights and $1,348 on weekend nights. Its monthly averages run from $1,067 in August to $1,868 in March. Magic Guides (",
+   "section": "Sandals Saint Vincent and the Grenadines",
+   "native": "USD"
+  },
+  "20": {
+   "kind": "u",
+   "text": "$1,243",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1243,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "One of the newest Sandals resorts, with 301 rooms (AFAR). It won first place among all-inclusive resorts in the 2026 Travvy Awards, a vote of travel advisors (TravelPulse, November 2026). Kayak's cheapest night was $1,036 for a standard room, and its two-week average $1,243 on weeknights and $1,348 on weekend nights. Its monthly averages run from $1,067 in August to $1,868 in March. Magic Guides (",
+   "section": "Sandals Saint Vincent and the Grenadines",
+   "native": "USD"
+  },
+  "21": {
+   "kind": "u",
+   "text": "$1,348",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1348,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "One of the newest Sandals resorts, with 301 rooms (AFAR). It won first place among all-inclusive resorts in the 2026 Travvy Awards, a vote of travel advisors (TravelPulse, November 2026). Kayak's cheapest night was $1,036 for a standard room, and its two-week average $1,243 on weeknights and $1,348 on weekend nights. Its monthly averages run from $1,067 in August to $1,868 in March. Magic Guides (",
+   "section": "Sandals Saint Vincent and the Grenadines",
+   "native": "USD"
+  },
+  "22": {
+   "kind": "u",
+   "text": "$1,067",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1067,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "One of the newest Sandals resorts, with 301 rooms (AFAR). It won first place among all-inclusive resorts in the 2026 Travvy Awards, a vote of travel advisors (TravelPulse, November 2026). Kayak's cheapest night was $1,036 for a standard room, and its two-week average $1,243 on weeknights and $1,348 on weekend nights. Its monthly averages run from $1,067 in August to $1,868 in March. Magic Guides (",
+   "section": "Sandals Saint Vincent and the Grenadines",
+   "native": "USD"
+  },
+  "23": {
+   "kind": "u",
+   "text": "$1,868",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1868,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "One of the newest Sandals resorts, with 301 rooms (AFAR). It won first place among all-inclusive resorts in the 2026 Travvy Awards, a vote of travel advisors (TravelPulse, November 2026). Kayak's cheapest night was $1,036 for a standard room, and its two-week average $1,243 on weeknights and $1,348 on weekend nights. Its monthly averages run from $1,067 in August to $1,868 in March. Magic Guides (",
+   "section": "Sandals Saint Vincent and the Grenadines",
+   "native": "USD"
+  },
+  "24": {
+   "kind": "u",
+   "text": "$400",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 400,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "One of the newest Sandals resorts, with 301 rooms (AFAR). It won first place among all-inclusive resorts in the 2026 Travvy Awards, a vote of travel advisors (TravelPulse, November 2026). Kayak's cheapest night was $1,036 for a standard room, and its two-week average $1,243 on weeknights and $1,348 on weekend nights. Its monthly averages run from $1,067 in August to $1,868 in March. Magic Guides (",
+   "section": "Sandals Saint Vincent and the Grenadines",
+   "native": "USD"
+  },
+  "25": {
+   "kind": "u",
+   "text": "$850",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 850,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "One of the newest Sandals resorts, with 301 rooms (AFAR). It won first place among all-inclusive resorts in the 2026 Travvy Awards, a vote of travel advisors (TravelPulse, November 2026). Kayak's cheapest night was $1,036 for a standard room, and its two-week average $1,243 on weeknights and $1,348 on weekend nights. Its monthly averages run from $1,067 in August to $1,868 in March. Magic Guides (",
+   "section": "Sandals Saint Vincent and the Grenadines",
+   "native": "USD"
+  },
+  "26": {
+   "kind": "u",
+   "text": "$802",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 802,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A 218-room resort on its own small island in Samaná Bay (TravelPulse). It has the highest review score we found: 9.7/10 on Kayak (168 reviews). Kayak's cheapest night was $802, and its two-week average $870 on weeknights and $875 at weekends. December is the dearest month at about $1,400; the cheapest month is January at about $817 in Kayak's FAQ, but August in its season table, so the two disagre",
+   "section": "Cayo Levantado Resort",
+   "native": "USD"
+  },
+  "27": {
+   "kind": "u",
+   "text": "$870",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 870,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A 218-room resort on its own small island in Samaná Bay (TravelPulse). It has the highest review score we found: 9.7/10 on Kayak (168 reviews). Kayak's cheapest night was $802, and its two-week average $870 on weeknights and $875 at weekends. December is the dearest month at about $1,400; the cheapest month is January at about $817 in Kayak's FAQ, but August in its season table, so the two disagre",
+   "section": "Cayo Levantado Resort",
+   "native": "USD"
+  },
+  "28": {
+   "kind": "u",
+   "text": "$875",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 875,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A 218-room resort on its own small island in Samaná Bay (TravelPulse). It has the highest review score we found: 9.7/10 on Kayak (168 reviews). Kayak's cheapest night was $802, and its two-week average $870 on weeknights and $875 at weekends. December is the dearest month at about $1,400; the cheapest month is January at about $817 in Kayak's FAQ, but August in its season table, so the two disagre",
+   "section": "Cayo Levantado Resort",
+   "native": "USD"
+  },
+  "29": {
+   "kind": "u",
+   "text": "$1,400",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1400,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "A 218-room resort on its own small island in Samaná Bay (TravelPulse). It has the highest review score we found: 9.7/10 on Kayak (168 reviews). Kayak's cheapest night was $802, and its two-week average $870 on weeknights and $875 at weekends. December is the dearest month at about $1,400; the cheapest month is January at about $817 in Kayak's FAQ, but August in its season table, so the two disagre",
+   "section": "Cayo Levantado Resort",
+   "native": "USD"
+  },
+  "30": {
+   "kind": "u",
+   "text": "$817",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 817,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A 218-room resort on its own small island in Samaná Bay (TravelPulse). It has the highest review score we found: 9.7/10 on Kayak (168 reviews). Kayak's cheapest night was $802, and its two-week average $870 on weeknights and $875 at weekends. December is the dearest month at about $1,400; the cheapest month is January at about $817 in Kayak's FAQ, but August in its season table, so the two disagre",
+   "section": "Cayo Levantado Resort",
+   "native": "USD"
+  },
+  "31": {
+   "kind": "u",
+   "text": "$430",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 430,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "An adults-only resort in Cancún, named in Tripadvisor's 2026 Travelers' Choice picks of oceanfront all-inclusives (Travel Off Path, July 2026). Kayak scores it 9.3/10 (401 reviews). Its cheapest night was $430, but its two-week average was $829 on weeknights and $909 at weekends. The monthly averages run from about $682 in August to about $1,192 in February. Kayak says booking about 12 weeks ahead",
+   "section": "Le Blanc Spa Resort",
+   "native": "USD"
+  },
+  "32": {
+   "kind": "u",
+   "text": "$829",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 829,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "An adults-only resort in Cancún, named in Tripadvisor's 2026 Travelers' Choice picks of oceanfront all-inclusives (Travel Off Path, July 2026). Kayak scores it 9.3/10 (401 reviews). Its cheapest night was $430, but its two-week average was $829 on weeknights and $909 at weekends. The monthly averages run from about $682 in August to about $1,192 in February. Kayak says booking about 12 weeks ahead",
+   "section": "Le Blanc Spa Resort",
+   "native": "USD"
+  },
+  "33": {
+   "kind": "u",
+   "text": "$909",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 909,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "An adults-only resort in Cancún, named in Tripadvisor's 2026 Travelers' Choice picks of oceanfront all-inclusives (Travel Off Path, July 2026). Kayak scores it 9.3/10 (401 reviews). Its cheapest night was $430, but its two-week average was $829 on weeknights and $909 at weekends. The monthly averages run from about $682 in August to about $1,192 in February. Kayak says booking about 12 weeks ahead",
+   "section": "Le Blanc Spa Resort",
+   "native": "USD"
+  },
+  "34": {
+   "kind": "u",
+   "text": "$682",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 682,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "An adults-only resort in Cancún, named in Tripadvisor's 2026 Travelers' Choice picks of oceanfront all-inclusives (Travel Off Path, July 2026). Kayak scores it 9.3/10 (401 reviews). Its cheapest night was $430, but its two-week average was $829 on weeknights and $909 at weekends. The monthly averages run from about $682 in August to about $1,192 in February. Kayak says booking about 12 weeks ahead",
+   "section": "Le Blanc Spa Resort",
+   "native": "USD"
+  },
+  "35": {
+   "kind": "u",
+   "text": "$1,192",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1192,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "An adults-only resort in Cancún, named in Tripadvisor's 2026 Travelers' Choice picks of oceanfront all-inclusives (Travel Off Path, July 2026). Kayak scores it 9.3/10 (401 reviews). Its cheapest night was $430, but its two-week average was $829 on weeknights and $909 at weekends. The monthly averages run from about $682 in August to about $1,192 in February. Kayak says booking about 12 weeks ahead",
+   "section": "Le Blanc Spa Resort",
+   "native": "USD"
+  },
+  "36": {
+   "kind": "u",
+   "text": "$472",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 472,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Tripadvisor named it the best all-inclusive resort in the Caribbean in its 2026 Best of the Best awards (Acento, June 2026). Adults only, inside the gated Cap Cana area south of Punta Cana. Kayak scores it 9.3/10 (470 reviews). The cheapest night was $472, the two-week average $734 on weeknights and $753 at weekends. Kayak's FAQ says September is cheapest at about $648 and February dearest at abou",
+   "section": "Hyatt Zilara Cap Cana",
+   "native": "USD"
+  },
+  "37": {
+   "kind": "u",
+   "text": "$734",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 734,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Tripadvisor named it the best all-inclusive resort in the Caribbean in its 2026 Best of the Best awards (Acento, June 2026). Adults only, inside the gated Cap Cana area south of Punta Cana. Kayak scores it 9.3/10 (470 reviews). The cheapest night was $472, the two-week average $734 on weeknights and $753 at weekends. Kayak's FAQ says September is cheapest at about $648 and February dearest at abou",
+   "section": "Hyatt Zilara Cap Cana",
+   "native": "USD"
+  },
+  "38": {
+   "kind": "u",
+   "text": "$753",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 753,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Tripadvisor named it the best all-inclusive resort in the Caribbean in its 2026 Best of the Best awards (Acento, June 2026). Adults only, inside the gated Cap Cana area south of Punta Cana. Kayak scores it 9.3/10 (470 reviews). The cheapest night was $472, the two-week average $734 on weeknights and $753 at weekends. Kayak's FAQ says September is cheapest at about $648 and February dearest at abou",
+   "section": "Hyatt Zilara Cap Cana",
+   "native": "USD"
+  },
+  "39": {
+   "kind": "u",
+   "text": "$648",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 648,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Tripadvisor named it the best all-inclusive resort in the Caribbean in its 2026 Best of the Best awards (Acento, June 2026). Adults only, inside the gated Cap Cana area south of Punta Cana. Kayak scores it 9.3/10 (470 reviews). The cheapest night was $472, the two-week average $734 on weeknights and $753 at weekends. Kayak's FAQ says September is cheapest at about $648 and February dearest at abou",
+   "section": "Hyatt Zilara Cap Cana",
+   "native": "USD"
+  },
+  "40": {
+   "kind": "u",
+   "text": "$1,139",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1139,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "Tripadvisor named it the best all-inclusive resort in the Caribbean in its 2026 Best of the Best awards (Acento, June 2026). Adults only, inside the gated Cap Cana area south of Punta Cana. Kayak scores it 9.3/10 (470 reviews). The cheapest night was $472, the two-week average $734 on weeknights and $753 at weekends. Kayak's FAQ says September is cheapest at about $648 and February dearest at abou",
+   "section": "Hyatt Zilara Cap Cana",
+   "native": "USD"
+  },
+  "41": {
+   "kind": "u",
+   "text": "$449",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 449,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A resort at Vieux Fort, in the south of Saint Lucia, with a family wing (Splash) and an adults-only wing (Harmony), according to its own site. Sunwing lists it as a 2026 Tripadvisor Travelers' Choice winner. Kayak scores it 8.6/10 (200 reviews), with a cheapest night of $449 and a two-week average of $694 on weeknights. Its winter 2027 offer must be booked by 8 January 2027; extra children cost $3",
+   "section": "Coconut Bay Beach Resort & Spa",
+   "native": "USD"
+  },
+  "42": {
+   "kind": "u",
+   "text": "$694",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 694,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A resort at Vieux Fort, in the south of Saint Lucia, with a family wing (Splash) and an adults-only wing (Harmony), according to its own site. Sunwing lists it as a 2026 Tripadvisor Travelers' Choice winner. Kayak scores it 8.6/10 (200 reviews), with a cheapest night of $449 and a two-week average of $694 on weeknights. Its winter 2027 offer must be booked by 8 January 2027; extra children cost $3",
+   "section": "Coconut Bay Beach Resort & Spa",
+   "native": "USD"
+  },
+  "43": {
+   "kind": "u",
+   "text": "$39",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 39,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A resort at Vieux Fort, in the south of Saint Lucia, with a family wing (Splash) and an adults-only wing (Harmony), according to its own site. Sunwing lists it as a 2026 Tripadvisor Travelers' Choice winner. Kayak scores it 8.6/10 (200 reviews), with a cheapest night of $449 and a two-week average of $694 on weeknights. Its winter 2027 offer must be booked by 8 January 2027; extra children cost $3",
+   "section": "Coconut Bay Beach Resort & Spa",
+   "native": "USD"
+  },
+  "44": {
+   "kind": "u",
+   "text": "$59",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 59,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A resort at Vieux Fort, in the south of Saint Lucia, with a family wing (Splash) and an adults-only wing (Harmony), according to its own site. Sunwing lists it as a 2026 Tripadvisor Travelers' Choice winner. Kayak scores it 8.6/10 (200 reviews), with a cheapest night of $449 and a two-week average of $694 on weeknights. Its winter 2027 offer must be booked by 8 January 2027; extra children cost $3",
+   "section": "Coconut Bay Beach Resort & Spa",
+   "native": "USD"
+  },
+  "45": {
+   "kind": "u",
+   "text": "$6",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A resort at Vieux Fort, in the south of Saint Lucia, with a family wing (Splash) and an adults-only wing (Harmony), according to its own site. Sunwing lists it as a 2026 Tripadvisor Travelers' Choice winner. Kayak scores it 8.6/10 (200 reviews), with a cheapest night of $449 and a two-week average of $694 on weeknights. Its winter 2027 offer must be booked by 8 January 2027; extra children cost $3",
+   "section": "Coconut Bay Beach Resort & Spa",
+   "native": "USD"
+  },
+  "46": {
+   "kind": "u",
+   "text": "$3",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A resort at Vieux Fort, in the south of Saint Lucia, with a family wing (Splash) and an adults-only wing (Harmony), according to its own site. Sunwing lists it as a 2026 Tripadvisor Travelers' Choice winner. Kayak scores it 8.6/10 (200 reviews), with a cheapest night of $449 and a two-week average of $694 on weeknights. Its winter 2027 offer must be booked by 8 January 2027; extra children cost $3",
+   "section": "Coconut Bay Beach Resort & Spa",
+   "native": "USD"
+  },
+  "47": {
+   "kind": "u",
+   "text": "$185",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 185,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "An adults-only Bahia Principe resort in Punta Cana (formerly Luxury Ambar). Kayak scores it 8.6/10 (950 reviews). The cheapest night was $185 and the two-week average $353 on weeknights and $403 at weekends. September is cheapest at about $292 and December dearest at about $576. The best-value adults-only pick on this list.",
+   "section": "Bahia Principe Escape Ambar",
+   "native": "USD"
+  },
+  "48": {
+   "kind": "u",
+   "text": "$353",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 353,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "An adults-only Bahia Principe resort in Punta Cana (formerly Luxury Ambar). Kayak scores it 8.6/10 (950 reviews). The cheapest night was $185 and the two-week average $353 on weeknights and $403 at weekends. September is cheapest at about $292 and December dearest at about $576. The best-value adults-only pick on this list.",
+   "section": "Bahia Principe Escape Ambar",
+   "native": "USD"
+  },
+  "49": {
+   "kind": "u",
+   "text": "$403",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 403,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "An adults-only Bahia Principe resort in Punta Cana (formerly Luxury Ambar). Kayak scores it 8.6/10 (950 reviews). The cheapest night was $185 and the two-week average $353 on weeknights and $403 at weekends. September is cheapest at about $292 and December dearest at about $576. The best-value adults-only pick on this list.",
+   "section": "Bahia Principe Escape Ambar",
+   "native": "USD"
+  },
+  "50": {
+   "kind": "u",
+   "text": "$292",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 292,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "An adults-only Bahia Principe resort in Punta Cana (formerly Luxury Ambar). Kayak scores it 8.6/10 (950 reviews). The cheapest night was $185 and the two-week average $353 on weeknights and $403 at weekends. September is cheapest at about $292 and December dearest at about $576. The best-value adults-only pick on this list.",
+   "section": "Bahia Principe Escape Ambar",
+   "native": "USD"
+  },
+  "51": {
+   "kind": "u",
+   "text": "$576",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 576,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "An adults-only Bahia Principe resort in Punta Cana (formerly Luxury Ambar). Kayak scores it 8.6/10 (950 reviews). The cheapest night was $185 and the two-week average $353 on weeknights and $403 at weekends. September is cheapest at about $292 and December dearest at about $576. The best-value adults-only pick on this list.",
+   "section": "Bahia Principe Escape Ambar",
+   "native": "USD"
+  },
+  "52": {
+   "kind": "u",
+   "text": "$134",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 134,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "If you want to pay even less, its neighbour **Bahia Principe Escape Aquamarine** (also adults only) scores 8.3/10 (608 reviews) on Kayak, from $134 a night and about $302 on average.",
+   "section": "Bahia Principe Escape Ambar",
+   "native": "USD"
+  },
+  "53": {
+   "kind": "u",
+   "text": "$302",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 302,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "If you want to pay even less, its neighbour **Bahia Principe Escape Aquamarine** (also adults only) scores 8.3/10 (608 reviews) on Kayak, from $134 a night and about $302 on average.",
+   "section": "Bahia Principe Escape Ambar",
+   "native": "USD"
+  },
+  "54": {
+   "kind": "u",
+   "text": "$157",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 157,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The former Fantasia Punta Cana (Hyatt), a family resort with a kids' club (Kayak). Kayak scores it 8.4/10 (1,079 reviews). The cheapest night was $157, and the two-week average $361 on weeknights but $224 at weekends. September is cheapest at about $247 and December dearest at about $549. Kayak says booking about 9 weeks ahead saved about 44%, the biggest saving we found. The best family choice on",
+   "section": "Bahia Principe Explore Legend",
+   "native": "USD"
+  },
+  "55": {
+   "kind": "u",
+   "text": "$361",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 361,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The former Fantasia Punta Cana (Hyatt), a family resort with a kids' club (Kayak). Kayak scores it 8.4/10 (1,079 reviews). The cheapest night was $157, and the two-week average $361 on weeknights but $224 at weekends. September is cheapest at about $247 and December dearest at about $549. Kayak says booking about 9 weeks ahead saved about 44%, the biggest saving we found. The best family choice on",
+   "section": "Bahia Principe Explore Legend",
+   "native": "USD"
+  },
+  "56": {
+   "kind": "u",
+   "text": "$224",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 224,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The former Fantasia Punta Cana (Hyatt), a family resort with a kids' club (Kayak). Kayak scores it 8.4/10 (1,079 reviews). The cheapest night was $157, and the two-week average $361 on weeknights but $224 at weekends. September is cheapest at about $247 and December dearest at about $549. Kayak says booking about 9 weeks ahead saved about 44%, the biggest saving we found. The best family choice on",
+   "section": "Bahia Principe Explore Legend",
+   "native": "USD"
+  },
+  "57": {
+   "kind": "u",
+   "text": "$247",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 247,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The former Fantasia Punta Cana (Hyatt), a family resort with a kids' club (Kayak). Kayak scores it 8.4/10 (1,079 reviews). The cheapest night was $157, and the two-week average $361 on weeknights but $224 at weekends. September is cheapest at about $247 and December dearest at about $549. Kayak says booking about 9 weeks ahead saved about 44%, the biggest saving we found. The best family choice on",
+   "section": "Bahia Principe Explore Legend",
+   "native": "USD"
+  },
+  "58": {
+   "kind": "u",
+   "text": "$549",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 549,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The former Fantasia Punta Cana (Hyatt), a family resort with a kids' club (Kayak). Kayak scores it 8.4/10 (1,079 reviews). The cheapest night was $157, and the two-week average $361 on weeknights but $224 at weekends. September is cheapest at about $247 and December dearest at about $549. Kayak says booking about 9 weeks ahead saved about 44%, the biggest saving we found. The best family choice on",
+   "section": "Bahia Principe Explore Legend",
+   "native": "USD"
+  },
+  "59": {
+   "kind": "u",
+   "text": "$288",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 288,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A family resort in Akumal on Mexico's Caribbean coast, with a kids' club for ages 4–11 and a teens' club for 11–16. Its 232 rooms were to be remodelled in 2026 (Hotel Management, January 2026), so ask which rooms you are booking. Kayak Canada scores it 8.1/10 (437 reviews), from C$288 (about $200) a night, with a two-week average of C$471 (about $327). Kayak says booking about 10 weeks ahead saved",
+   "section": "Bahia Principe Explore Akumal",
+   "native": "USD"
+  },
+  "60": {
+   "kind": "u",
+   "text": "$200",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 200,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A family resort in Akumal on Mexico's Caribbean coast, with a kids' club for ages 4–11 and a teens' club for 11–16. Its 232 rooms were to be remodelled in 2026 (Hotel Management, January 2026), so ask which rooms you are booking. Kayak Canada scores it 8.1/10 (437 reviews), from C$288 (about $200) a night, with a two-week average of C$471 (about $327). Kayak says booking about 10 weeks ahead saved",
+   "section": "Bahia Principe Explore Akumal",
+   "native": "USD"
+  },
+  "61": {
+   "kind": "u",
+   "text": "$471",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 471,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A family resort in Akumal on Mexico's Caribbean coast, with a kids' club for ages 4–11 and a teens' club for 11–16. Its 232 rooms were to be remodelled in 2026 (Hotel Management, January 2026), so ask which rooms you are booking. Kayak Canada scores it 8.1/10 (437 reviews), from C$288 (about $200) a night, with a two-week average of C$471 (about $327). Kayak says booking about 10 weeks ahead saved",
+   "section": "Bahia Principe Explore Akumal",
+   "native": "USD"
+  },
+  "62": {
+   "kind": "u",
+   "text": "$327",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 327,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A family resort in Akumal on Mexico's Caribbean coast, with a kids' club for ages 4–11 and a teens' club for 11–16. Its 232 rooms were to be remodelled in 2026 (Hotel Management, January 2026), so ask which rooms you are booking. Kayak Canada scores it 8.1/10 (437 reviews), from C$288 (about $200) a night, with a two-week average of C$471 (about $327). Kayak says booking about 10 weeks ahead saved",
+   "section": "Bahia Principe Explore Akumal",
+   "native": "USD"
+  },
+  "63": {
+   "kind": "u",
+   "text": "$224",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 224,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Check the weekend rate.** At Explore Legend the weekend average ($224) was well below the weeknight average ($361); at Escape Ambar it was the other way round.",
+   "section": "How to pay less for an all-inclusive in the Caribbean",
+   "native": "USD"
+  },
+  "64": {
+   "kind": "u",
+   "text": "$361",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 361,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Check the weekend rate.** At Explore Legend the weekend average ($224) was well below the weeknight average ($361); at Escape Ambar it was the other way round.",
+   "section": "How to pay less for an all-inclusive in the Caribbean",
+   "native": "USD"
+  },
+  "65": {
+   "kind": "u",
+   "text": "$6",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Add the taxes.** Saint Lucia adds a levy on arrival ($6 per adult per night). Read what your rate includes before you pay.",
+   "section": "How to pay less for an all-inclusive in the Caribbean",
+   "native": "USD"
+  },
+  "66": {
+   "kind": "u",
+   "text": "$302",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 302,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Skip paying adults-only prices if you only want a pool and a beach: Escape Aquamarine averages about $302 against $734 at Hyatt Zilara. Skip Bahia Principe Explore Punta Cana unless the price is very low: it scores only 7.3/10 on Kayak (1,385 reviews), the lowest of the Bahia Principe resorts we checked. And skip resorts with no recent price or reviews, which is why seven resorts from our old guid",
+   "section": "What to skip",
+   "native": "USD"
+  },
+  "67": {
+   "kind": "u",
+   "text": "$734",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 734,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Skip paying adults-only prices if you only want a pool and a beach: Escape Aquamarine averages about $302 against $734 at Hyatt Zilara. Skip Bahia Principe Explore Punta Cana unless the price is very low: it scores only 7.3/10 on Kayak (1,385 reviews), the lowest of the Bahia Principe resorts we checked. And skip resorts with no recent price or reviews, which is why seven resorts from our old guid",
+   "section": "What to skip",
+   "native": "USD"
+  },
+  "68": {
+   "kind": "u",
+   "text": "$69",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 69,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Los Haitises National Park**: a national park across Samaná Bay, where you walk through caves with old rock drawings. A boat and walking tour from Samaná port costs $69 per adult, including park fees and lunch on Cayo Levantado (Expedia; only 1 review).",
+   "section": "Places most visitors miss",
+   "native": "USD"
+  },
+  "69": {
+   "kind": "u",
+   "text": "$63",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 63,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Salto El Limón**: a waterfall on the Samaná peninsula, reached on foot or on horseback, with a swim. A 3-hour tour from Parada la Manzana in El Limón costs $63 per adult with lunch (Expedia, 3 reviews).",
+   "section": "Places most visitors miss",
+   "native": "USD"
+  },
+  "70": {
+   "kind": "u",
+   "text": "$132",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 132,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Sulphur Springs, Saint Lucia**: mud baths at a volcano near Soufrière. A 5-hour tour with hotel pickup, the mud bath and Toraille Waterfall costs $132 per adult (Expedia, 9.6/10 from 182 reviews).",
+   "section": "Places most visitors miss",
+   "native": "USD"
+  },
+  "71": {
+   "kind": "u",
+   "text": "$20",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Bequia**: a small Grenadines island reached by ferry from Saint Vincent, about $20 return per person in 2024 (AFAR, an older price).",
+   "section": "Places most visitors miss",
+   "native": "USD"
+  },
+  "72": {
+   "kind": "u",
+   "text": "$157",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 157,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does a Caribbean all-inclusive cost per night?** From about $157 a night for two at a Punta Cana family resort in a quiet week to over $1,800 a night at Sandals Saint Vincent in March. The averages we found run from about $327 (Explore Akumal) to about $1,243 (Sandals Saint Vincent).",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "73": {
+   "kind": "u",
+   "text": "$1,800",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1800,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much does a Caribbean all-inclusive cost per night?** From about $157 a night for two at a Punta Cana family resort in a quiet week to over $1,800 a night at Sandals Saint Vincent in March. The averages we found run from about $327 (Explore Akumal) to about $1,243 (Sandals Saint Vincent).",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "74": {
+   "kind": "u",
+   "text": "$327",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 327,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does a Caribbean all-inclusive cost per night?** From about $157 a night for two at a Punta Cana family resort in a quiet week to over $1,800 a night at Sandals Saint Vincent in March. The averages we found run from about $327 (Explore Akumal) to about $1,243 (Sandals Saint Vincent).",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "75": {
+   "kind": "u",
+   "text": "$1,243",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1243,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much does a Caribbean all-inclusive cost per night?** From about $157 a night for two at a Punta Cana family resort in a quiet week to over $1,800 a night at Sandals Saint Vincent in March. The averages we found run from about $327 (Explore Akumal) to about $1,243 (Sandals Saint Vincent).",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "13 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about 20.08 pesos to $1 (11 December, News247Plus), though every resort price here was quoted in dollars"
+  }
+ }
+}
