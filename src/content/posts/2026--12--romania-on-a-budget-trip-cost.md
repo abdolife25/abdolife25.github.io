@@ -9,6 +9,8 @@ path: "/romania-trip-cost.html"
 heroImage: "/images/romania-peles-castle-sinaia.jpg"
 ---
 
+Carpathian castles, medieval Saxon towns and the castle tied to the Dracula legend: Romania is also one of the cheapest countries in the European Union to travel in.
+
 **The best things to do in Romania fit into one week: two days in Bucharest, then Brașov as a base for Peleș Castle, Bran Castle and Sighișoara, for about {{p:2}} a day on a tight budget and {{p:3}} a day at mid-range, flights not included.** Beds and food are cheap. The costs that add up are the castle tickets and the train and bus fares between towns, so the route below keeps the moves short and uses one base in Transylvania.
 
 *Prices checked {{checked}} against the Palace of Parliament visitor office, CFR Călători train fares, Peleș and Bran Castle price lists, Hostelz, Via Travelers, Romanian Friend and FlixBus. All prices are in US dollars, converted at {{fx}}; euro figures from sources converted at about $1.08).*

@@ -9,6 +9,8 @@ path: "/vietnam-itinerary.html"
 heroImage: "/images/vietnam-japanese-bridge-hoi-an.jpg"
 ---
 
+In seven days you can sail past the limestone islands of Ha Long Bay, take a rowing boat through the caves of Ninh Binh and walk the lantern-lit lanes of Hoi An.
+
 **This Vietnam itinerary covers 7 days from Hanoi to Hoi An for about {{p:1}} on a tight budget and about {{p:2}} at mid-range, flights and visa not included.** Beds, street food and buses are cheap. What adds up is a Ha Long Bay day tour ({{p:3}} on a standard boat), the overnight leg from the north to Hue, and nicer rooms if you want them. The route goes north to centre on purpose: Hanoi, a day on Ha Long Bay, the Ninh Binh karsts, Hue and Hoi An, with one overnight bus or train so you do not pay for a bed that night.
 
 *Prices checked {{checked}} against Vietnam Tourism, the Ha Long Bay Management Board, the Hoi An Heritage Conservation Center, Good Morning Hoi An, Hostelz, 12Go, Vietnam Airlines, Jungle Boss Tours, Bhaya Cruises, MyVietnamVisa and VnExpress International. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*

@@ -9,6 +9,8 @@ path: "/croatia-villa-rental.html"
 heroImage: "/images/croatia-stari-grad-hvar.jpg"
 ---
 
+A stone villa with its own pool, a short drive from the Adriatic, is one of the best ways to spend a bonus in Croatia.
+
 **Villa rental in Croatia costs from about {{p:1}} a night for a small pool house near Split to {{p:2}} a night for a large Istrian villa in July, and Istria gives the most villa for the money.** This is a splurge pick for readers with a bonus to spend. If you want Croatia for less, read our [Croatia trip cost guide](/croatia-trip-cost.html) instead.
 
 *Prices checked {{checked}} against Interhome, Easyreserve, VIP Holiday Booker, Smiling House, Marriott Homes & Villas, Villas Croatia and Private Villas of Croatia. All prices are in US dollars, converted at {{fx}}.*

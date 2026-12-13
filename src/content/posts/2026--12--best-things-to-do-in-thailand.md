@@ -9,6 +9,8 @@ path: "/best-things-to-do-in-thailand.html"
 heroImage: "/images/thailand-grand-palace.jpg"
 ---
 
+Golden temples, night markets and islands framed by limestone cliffs: Thailand is one of the easiest countries in Asia to explore on a small budget.
+
 **The best things to do in Thailand are cheap if you pick them well: a street-food meal is {{p:1}}, the Ayutthaya ruins are {{p:2}} a temple and the most expensive big sight, the Grand Palace, is {{p:3}}.** The costs that add up are island boats, elephant camps and shows, not temples. This list puts the main sights in order of what they cost, cheapest first, with time needed and how to book.
 
 *Prices checked {{checked}} against the Royal Grand Palace ticket page, Your Thai Guide's 2026 Bangkok entry-fee list, In Your Pocket Bangkok, Khao San Road, Ayutthaya-history.com, Visit Thailand Today, Chiang Mai Citylife, Trvlogue, Khaosod English, Phuket Ferry, The Phuket News, MileAsia and VnExpress. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*

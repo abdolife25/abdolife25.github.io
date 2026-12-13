@@ -9,6 +9,8 @@ path: "/things-to-do-in-oslo.html"
 heroImage: "/images/norway-oslo-vigeland-park.jpg"
 ---
 
+Oslo sits at the head of a fjord, with forest trails and swimming islands a short tram or ferry ride from the city centre.
+
 **The best things to do in Oslo start free, with Vigeland Park, the Opera House roof and the Akershus Fortress grounds, and the big museums cost {{p:1}} each for an adult.** Oslo is an expensive city, but its best sights are outdoors, children under 18 get into many museums free, and one transport ticket also covers the harbour ferries. This guide ranks the main sights by what they cost, cheapest first, says when the Oslo Pass pays for itself, and ends with a cheap way to see the fjords.
 
 *Prices checked {{checked}} against the Munch museum, VisitOSLO, the Norsk Folkemuseum, the Fram Museum, the Kon-Tiki Museum, the Norwegian Maritime Museum, Routes North, WhichMuseum, Oslo Spirit, Hostelz, Loudavým krokem, Fjord Line and Visit Norway. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*

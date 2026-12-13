@@ -9,6 +9,8 @@ path: "/best-things-to-do-in-vietnam.html"
 heroImage: "/images/vietnam-ha-long-bay.jpg"
 ---
 
+From the limestone islands of Ha Long Bay to the lantern-lit lanes of Hoi An, Vietnam packs world-famous sights into a country where street food is often the best meal of the day.
+
 **The best things to do in Vietnam cost little if you pick them well: a bowl of pho (beef noodle soup) is {{p:1}}, the Temple of Literature in Hanoi is {{p:2}} and the most expensive big sights, Ha Long Bay and the Trang An boats, are {{p:3}} a ticket.** The costs that add up are cruises, tours and long train rides, not temples. This list puts the main sights in order of what they cost, cheapest first, with time needed and how to book.
 
 *Prices checked {{checked}} against the Ha Long Bay Management Board, the Hoi An Heritage Conservation Center, Da Nang Fantasticity, Vietnam Tourism, VietnamSpot, VinWonders, Good Morning Hoi An, Jungle Boss Tours, MyVietnamVisa and VnExpress International. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*

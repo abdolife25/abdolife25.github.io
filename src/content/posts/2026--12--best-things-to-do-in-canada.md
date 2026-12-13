@@ -9,6 +9,8 @@ path: "/best-things-to-do-in-canada.html"
 heroImage: "/images/canada-moraine-lake.jpg"
 ---
 
+Canada has more lakes than any other country, and many of its best views cost nothing to see.
+
 **The best things to do in Canada start free in Vancouver's Stanley Park and go up to {{p:1}} for the [Capilano Suspension Bridge](/go/t/capilano-suspension-bridge-park.html?s=best-things-to-do-in-canada), and a day in Banff National Park costs {{p:2}} for an adult.** Most big sights cost {{p:3}} for an adult, and many quote prices before tax, so add 13% in Ontario. This list puts the main sights in order of what they cost, cheapest first, with time needed and how to book.
 
 *Prices checked {{checked}} against Parks Canada, the CN Tower, Niagara Parks, Notre-Dame Basilica, La Citadelle de Québec, The Butchart Gardens, Capilano Suspension Bridge Park, the TTC, Daily Hive, Government of Canada, Budget Your Trip, Canada Spirit, Hostelz, TorontoTourism.org and the TonyBet ranking reported by Yahoo. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*

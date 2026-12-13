@@ -9,6 +9,8 @@ path: "/dubai-luxury-hotels.html"
 heroImage: "/images/dubai-palm-jumeirah-aerial.jpg"
 ---
 
+Dubai has some of the most famous hotels in the world, and one splurge night can become the highlight of the whole trip.
+
 **Luxury hotels in Dubai start at about {{p:1}} a night for a beach resort in low season and run past {{p:2}} a night on Palm Jumeirah in December, and two of the most famous names, Burj Al Arab and the Armani Hotel, are closed until 2027.** This is a splurge pick for readers with a bonus to spend. If you want Dubai for less, read our [Dubai trip cost guide](/dubai-trip-cost.html) instead.
 
 ![Aerial view of the Palm Jumeirah island with Atlantis at its tip and Dubai Marina behind](/images/dubai-palm-jumeirah-aerial.jpg)

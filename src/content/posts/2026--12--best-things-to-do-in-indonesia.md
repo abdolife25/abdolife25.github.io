@@ -9,6 +9,8 @@ path: "/best-things-to-do-in-indonesia.html"
 heroImage: "/images/indonesia-mount-bromo.jpg"
 ---
 
+Indonesia stretches across more than 17,000 islands, so one week can hold a volcano sunrise, a 1,200-year-old temple and a walk through green rice terraces.
+
 **The best things to do in Indonesia range from a rice-terrace walk for {{p:1}} to a [Borobudur](/go/k/borobudur.html?s=best-things-to-do-in-indonesia) climb for {{p:2}}, and a warung (small family eatery) meal costs about {{p:3}}.** Volcano sunrises and the Komodo dragons sit in the middle, but the boat, jeep or tour that gets you there often costs more than the ticket. This list puts the main sights in order of what they cost, cheapest first, with time needed and how to book.
 
 *Prices checked {{checked}} against Bali.live, The Bali Sun, Wira Tour Bali, Hey Bali, Travjoy, Loudavým krokem, Backindo, Komodo Resort, Divebooker, Ocean Earth Travels, Klook, Wego, Bali Holiday Secrets, Inivie, The Star and RRI. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*

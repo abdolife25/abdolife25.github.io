@@ -9,6 +9,8 @@ path: "/best-things-to-do-in-uk.html"
 heroImage: "/images/uk-stonehenge.jpg"
 ---
 
+Many of Britain's greatest museums, including the British Museum and the National Gallery, are free to walk into.
+
 **The best things to do in the UK start at {{p:1}} in London's big museums and go up to {{p:2}} for the [Tower of London](/go/t/tower-of-london.html?s=best-things-to-do-in-uk), and a supermarket meal deal (a sandwich, snack and drink sold together) costs about {{p:3}}.** Most famous sights cost {{p:4}} for an adult, and booking online the day before is almost always cheaper than the gate. This list puts the main sights in order of what they cost, cheapest first, with time needed and how to book.
 
 *Prices checked {{checked}} against Historic Royal Palaces, English Heritage, Historic Environment Scotland, the Roman Baths, Westminster Abbey, the Royal Collection Trust, York Minster, King's College, the National Trust, Big Bus Tours, GOV.UK, Explore London, Lonely Planet, Loudavým krokem, The World Was Here First, Edinburgh Tourism, Hostelz, Omio and the ALVA 2025 visitor figures. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*

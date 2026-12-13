@@ -9,6 +9,8 @@ path: "/things-to-do-in-bucharest.html"
 heroImage: "/images/romania-bucharest-palace-of-parliament.jpg"
 ---
 
+Bucharest has one of the largest government buildings in the world, wide boulevards that earned it the nickname "Little Paris", and Old Town churches older than both.
+
 **The best things to do in Bucharest cost little: the Old Town, Calea Victoriei and the big parks are free, a metro ride is {{p:1}} and the one big ticket, the Palace of the Parliament tour, is {{p:2}}.** The money traps are airport taxis, Old Town bars with imported drinks and tours you could do yourself by metro. This guide ranks what is worth paying for, with prices in US dollars.
 
 *Prices checked {{checked}} against the Palace of the Parliament visitor office (CIC), the TPBI ticket list, bucharest.ro, Le Petit Journal, Playtech, Bugetul, Tiqets, Hostelz and ViaTravelers. All prices are in US dollars, converted at {{fx}}. Some sources disagree, so ranges are shown and you should confirm before you pay.*

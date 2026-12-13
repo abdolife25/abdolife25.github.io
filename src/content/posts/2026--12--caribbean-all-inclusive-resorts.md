@@ -9,6 +9,8 @@ path: "/caribbean-all-inclusive-resorts.html"
 heroImage: "/images/caribbean-cayo-levantado.jpg"
 ---
 
+Turquoise water, white sand and every meal already paid for: an all-inclusive week is the Caribbean trip where you know most of the bill before you land.
+
 **The best all-inclusive resorts in the Caribbean for 2027 run from about {{p:1}} a night at a family resort in Punta Cana to over {{p:2}} a night at Sandals on Saint Vincent in March, and the two Bahia Principe resorts in Jamaica are open again after Hurricane Melissa.** This is a splurge pick for readers with a bonus to spend. If you want the Caribbean coast for less, read our [Cancún and Riviera Maya trip cost guide](/cancun-riviera-maya-trip-cost.html) instead.
 
 *Prices checked {{checked}} against Kayak (hotel pages with prices from October to December 2026), Magic Guides, Coconut Bay's own site and Expedia, with awards from Tripadvisor (via Acento and Travel Off Path) and TravelPulse, and resort news from Hyatt, Caribbean Journal and Travel Market Report. All prices are in US dollars, converted at {{fx}}; the Akumal price was quoted in Canadian dollars and converted at about C$1.44 to $1 (Trading Economics, 10 December).*
