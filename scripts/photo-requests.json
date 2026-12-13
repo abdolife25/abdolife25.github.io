@@ -1995,48 +1995,362 @@
   "search": "Ha Long Bay, Quang Ninh, Vietnam",
   "prefix": "vietnam-ha-long-bay",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-ha-long-bay-1.jpg",
+    "source": "commons",
+    "author": "Thomas Hirsch / User:Ravn",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Halong_Bay_in_Vietnam.jpg",
+    "alt": "Hạ Long Bay, in Vietnam.",
+    "title": "File:Halong Bay in Vietnam.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-ha-long-bay-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_sea_from_Titov_Island,_Ha_Long_Bay,_Vietnam,_20240128_1337_3732.jpg",
+    "alt": "View of sea and tourist boats from Titov Island, Ha Long Bay, Vietnam",
+    "title": "File:View of sea from Titov Island, Ha Long Bay, Vietnam, 20240128 1337 3732.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-ha-long-bay-3.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bai_Chay_beach,_Ha_Long,_Vietnam,_20240129_0915_3958.jpg",
+    "alt": "Bai Chay beach, Ha Long, Vietnam",
+    "title": "File:Bai Chay beach, Ha Long, Vietnam, 20240129 0915 3958.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-ha-long-bay-4.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vietnamese_flag_in_Ha_Long_Bay,_Vietnam.jpg",
+    "alt": "Spectacular Ha Long Bay (Halong Bay) in North Vietnam, a UNESCO World Heritage Site.",
+    "title": "File:Vietnamese flag in Ha Long Bay, Vietnam.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Trang An, Ninh Binh, Vietnam",
   "prefix": "vietnam-trang-an",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-trang-an-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trang_An_Landscape_Complex,_Ninh_Binh_Province,_Vietnam,_20240202_1456_5313.jpg",
+    "alt": "Trang An Landscape Complex, Ninh Binh Province, Vietnam",
+    "title": "File:Trang An Landscape Complex, Ninh Binh Province, Vietnam, 20240202 1456 5313.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-trang-an-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trang_An_Landscape_Complex,_Ninh_Binh_Province,_Vietnam,_20240202_1447_5310.jpg",
+    "alt": "Trang An Landscape Complex, Ninh Binh Province, Vietnam",
+    "title": "File:Trang An Landscape Complex, Ninh Binh Province, Vietnam, 20240202 1447 5310.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-trang-an-3.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vietnam,_Ninh_Binh,_Trang_An_Area.jpg",
+    "alt": "Tràng An scenic area near Ninh Binh, Vietnam with limestone mountains, rivers and wetlands. A UNESCO World Heritage Site since 2014.",
+    "title": "File:Vietnam, Ninh Binh, Trang An Area.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-trang-an-4.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trang_An_Landscape_Complex,_Ninh_Binh_Province,_Vietnam,_20240202_1340_5144.jpg",
+    "alt": "Trang An Landscape Complex, Ninh Binh Province, Vietnam",
+    "title": "File:Trang An Landscape Complex, Ninh Binh Province, Vietnam, 20240202 1340 5144.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Hoi An Ancient Town, Vietnam",
   "prefix": "vietnam-hoi-an",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-hoi-an-1.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-11.jpg",
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – houses",
+    "title": "File:Hội An, Ancient Town, 2020-01 CN-11.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hoi-an-2.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-06.jpg",
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – houses",
+    "title": "File:Hội An, Ancient Town, 2020-01 CN-06.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hoi-an-3.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-05.jpg",
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – houses",
+    "title": "File:Hội An, Ancient Town, 2020-01 CN-05.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hoi-an-4.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-10.jpg",
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – Tran Phu Street",
+    "title": "File:Hội An, Ancient Town, 2020-01 CN-10.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Imperial City Hue, Vietnam",
   "prefix": "vietnam-hue-imperial-city",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-hue-imperial-city-1.jpg",
+    "source": "commons",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Hu%C3%A9,_1932_%E2%80%93_La_Ville_Imp%C3%A9riale_%E2%80%93_Vue_a%C3%A9rienne.jpg",
+    "alt": "The aerial view of the Imperial City in Hue 11-9-1932 during the feast in honor of the takeover of Emperor Bảo Đại",
+    "title": "File:Hué, 1932 – La Ville Impériale – Vue aérienne.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hue-imperial-city-2.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Citadel-of-Hu%E1%BA%BF-13.jpg",
+    "alt": "Hue, Vietnam: Decorated gate of the Imperial palace in Hue",
+    "title": "File:Hue Vietnam Citadel-of-Huế-13.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hue-imperial-city-3.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Citadel-of-Hu%E1%BA%BF-18.jpg",
+    "alt": "Hue, Vietnam: Yellow wall with two decorated windows in the Imperial palace in Hue",
+    "title": "File:Hue Vietnam Citadel-of-Huế-18.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hue-imperial-city-4.jpg",
+    "source": "commons",
+    "author": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Meridian_Gate,_Hue_(I).jpg",
+    "alt": "The Meridian Gate (Vietnamese: Ngọ Môn, Chinese character: 午門), also known as the South Gate, is the main gate to the Imperial City, Huế, located within the citadel of Huế.",
+    "title": "File:Meridian Gate, Hue (I).jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Temple of Literature, Hanoi, Vietnam",
   "prefix": "vietnam-temple-of-literature",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-temple-of-literature-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Constellation_of_Literature_pavilion,_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0939_3103.jpg",
+    "alt": "Constellation of Literature pavilion, Temple of Literature, Hanoi, Vietnam",
+    "title": "File:Constellation of Literature pavilion, Temple of Literature, Hanoi, Vietnam, 20240123 0939 3103.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-temple-of-literature-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Main_gate_of_the_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0929_3068.jpg",
+    "alt": "Main gate of the Temple of Literature in Hanoi - view from inside the complex",
+    "title": "File:Main gate of the Temple of Literature, Hanoi, Vietnam, 20240123 0929 3068.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-temple-of-literature-3.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dai_Trung_gate,_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0929_3066.jpg",
+    "alt": "Dai Trung gate, Temple of Literature, Hanoi, Vietnam",
+    "title": "File:Dai Trung gate, Temple of Literature, Hanoi, Vietnam, 20240123 0929 3066.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-temple-of-literature-4.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dai_Trung_gate,_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0928_3065.jpg",
+    "alt": "Dai Trung gate, Temple of Literature, Hanoi, Vietnam",
+    "title": "File:Dai Trung gate, Temple of Literature, Hanoi, Vietnam, 20240123 0928 3065.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Phong Nha Cave, Quang Binh, Vietnam",
   "prefix": "vietnam-phong-nha",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-phong-nha-1.jpg",
+    "source": "commons",
+    "author": "Dave Bunnell",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_(1).jpg",
+    "alt": "Large stalagmites in the passage of Hang Son Doong in Vietnam. The tallest has been measured at 70 meters in height.",
+    "title": "File:Son Doong Cave DB (1).jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-phong-nha-2.jpg",
+    "source": "commons",
+    "author": "Dave Bunnell, edited by Cart",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_(2)-edited.jpg",
+    "alt": "Large stalagmites in the Hang Son Doong, Vietnam. This passage is said to have the greatest cross sectional area of any cave in the world.",
+    "title": "File:Son Doong Cave DB (2)-edited.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-phong-nha-3.jpg",
+    "source": "commons",
+    "author": "Doug Knuth from Woodstock, IL",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_5.jpg",
+    "alt": "Son Doong-47",
+    "title": "File:Son Doong Cave 5.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-phong-nha-4.jpg",
+    "source": "commons",
+    "author": "[Tycho] talk , http://shansov.net",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Phong_Nha-Ke_Bang_cave3.jpg",
+    "alt": "One of amazing caves in the Phong Nha-Kẻ Bàng National Park, Vietnam.",
+    "title": "File:Phong Nha-Ke Bang cave3.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Cu Chi Tunnels, Ho Chi Minh City, Vietnam",
   "prefix": "vietnam-cu-chi",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-cu-chi-1.jpg",
+    "source": "commons",
+    "author": "flowcomm",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cu_Chi_Tunnels,_Ho_Chi_Minh_City,_Vietnam_(49579800651).jpg",
+    "alt": "Co Chi Tunnels, Ho Chi Minh City, Vietnam",
+    "title": "File:Cu Chi Tunnels, Ho Chi Minh City, Vietnam (49579800651).jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-cu-chi-2.jpg",
+    "source": "commons",
+    "author": "flowcomm",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cu_Chi_Tunnels,_Ho_Chi_Minh_City,_Vietnam_(49579796441).jpg",
+    "alt": "Co Chi Tunnels, Ho Chi Minh City, Vietnam",
+    "title": "File:Cu Chi Tunnels, Ho Chi Minh City, Vietnam (49579796441).jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-cu-chi-3.jpg",
+    "source": "commons",
+    "author": "flowcomm",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cu_Chi_Tunnels,_Ho_Chi_Minh_City,_Vietnam_(49579798986).jpg",
+    "alt": "Co Chi Tunnels, Ho Chi Minh City, Vietnam",
+    "title": "File:Cu Chi Tunnels, Ho Chi Minh City, Vietnam (49579798986).jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-cu-chi-4.jpg",
+    "source": "commons",
+    "author": "flowcomm",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cu_Chi_Tunnels,_Ho_Chi_Minh_City,_Vietnam_(49579303068).jpg",
+    "alt": "Co Chi Tunnels, Ho Chi Minh City, Vietnam",
+    "title": "File:Cu Chi Tunnels, Ho Chi Minh City, Vietnam (49579303068).jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Pho bo Hanoi street food",
   "prefix": "vietnam-pho",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-pho-1.jpg",
+    "source": "commons",
+    "author": "David McKelvey from Brisbane, Australia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pho_ga_(noodle_soup_with_chicken),_Hanoi_(6945821707).jpg",
+    "alt": "Phở or pho is a Vietnamese noodle soup consisting of broth, rice noodles called bánh phở, a few herbs, and meat, primarily made with either beef or chicken. Phở is a popular street food in Vietnam and",
+    "title": "File:Pho ga (noodle soup with chicken), Hanoi (6945821707).jpg"
+   }
+  ],
+  "status": "done"
  }
 ]
