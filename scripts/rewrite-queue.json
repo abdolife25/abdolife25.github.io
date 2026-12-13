@@ -147,8 +147,11 @@
       "plan": "Coverage tab, Vietnam: 'Next (build order 5)' - 'Build trip-cost page and merge old posts'. The old 7-day itinerary post becomes the trip-cost page (Keywords: '7 day itinerary' lives on trip-cost pages). Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'vietnam itinerary' 10K-100K (Medium) beats 'vietnam trip cost' and 'vietnam budget travel' (1K-10K each), so the page is led by the itinerary. Ahrefs KD (US): vietnam itinerary 0.",
       "title": "Vietnam Itinerary on a Budget: 7 Days with Real Costs (2027)",
       "must": "7-day budget in USD by category (tight budget and mid-range only), every price checked against a named source, cheapest month, what to skip, FAQ. Currency VND. Link to /best-things-to-do-in-vietnam.html.",
-      "status": "claimed",
-      "claimedAt": "2026-12-13T07:12:36.762Z"
+      "status": "done",
+      "claimedAt": "2026-12-13T07:12:36.762Z",
+      "doneAt": "2026-12-13T07:18:47.741Z",
+      "prices": 80,
+      "note": "7 days Hanoi-Ha Long day trip-Ninh Binh-overnight to Hue-Hoi An (north and centre only; south listed under what to skip with flight prices). Totals: tight $207, mid-range $519 (5 bed nights + 1 overnight bus/train), compared on page with Hostelz $219/week and Vietnam Tourism $259-419. FX 26,200 per $1 (Vietcombank sell 26,260 on 11 Dec, VnExpress). Conflicts shown: Ninh Binh-Hue bus 300k-400k dong local vs $33-38 agency; Hue-Hoi An $6.90 (12Go) vs $26-27 agency. Sight fees reuse the sources checked this morning for item 8 (Hue fees from a Jan 2026 list). No Ninh Binh-Hue train fare found (page gives the Hanoi-Hue fare and says check Vietnam Railways). Ha Long day-tour price from Jungle Boss Tours, which does not say if the park fee is included; page tells readers to ask. Cheapest months per Vietnam Tourism: Mar, Apr, Sep, Oct. 5 credited Wikimedia Commons photos (Hoan Kiem Lake, Tam Coc, Khai Dinh Tomb, Thien Mu Pagoda, Japanese Covered Bridge); Mua Cave search returned nothing. No Tiqets/Klook products for Vietnam; generic Klook CTA. tiqets-links.mjs again re-added Museum of the Future to the Dubai budget post; reverted."
     },
     {
       "id": 10,
