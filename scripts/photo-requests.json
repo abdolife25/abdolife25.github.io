@@ -3787,72 +3787,588 @@
   "search": "Stanley Park seawall, Vancouver, Canada",
   "prefix": "canada-stanley-park",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-stanley-park-1.jpg",
+    "source": "commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vancouver_(BC,_Canada),_Stanley_Park,_Stanley_Park_Seawall_Path_--_2022_--_2056.jpg",
+    "alt": "Stanley Park Seawall Path, Stanley Park in Vancouver, British Columbia, Canada",
+    "title": "File:Vancouver (BC, Canada), Stanley Park, Stanley Park Seawall Path -- 2022 -- 2056.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-stanley-park-2.jpg",
+    "source": "commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vancouver_(BC,_Canada),_Stanley_Park,_Ufer_zum_Hafen_--_2022_--_2118.jpg",
+    "alt": "Shore at the Seawall (Stanley Park) in Vancouver, British Columbia, Canada",
+    "title": "File:Vancouver (BC, Canada), Stanley Park, Ufer zum Hafen -- 2022 -- 2118.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-stanley-park-3.jpg",
+    "source": "commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vancouver_(BC,_Canada),_Stanley_Park,_Ufer_zum_Hafen_--_2022_--_2067.jpg",
+    "alt": "Shore at the Seawall (Stanley Park) in Vancouver, British Columbia, Canada",
+    "title": "File:Vancouver (BC, Canada), Stanley Park, Ufer zum Hafen -- 2022 -- 2067.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-stanley-park-4.jpg",
+    "source": "commons",
+    "author": "bobanny",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Stanley_Seawall.jpg",
+    "alt": "Stanley Park seawall, Vancouver, Canada",
+    "title": "File:Stanley Seawall.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Moraine Lake, Banff National Park, Canada",
   "prefix": "canada-moraine-lake",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-moraine-lake-1.jpg",
+    "source": "commons",
+    "author": "Gorgo",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg",
+    "alt": "Valley of the Ten Peaks and Moraine Lake, Banff National Park, Canada. Mountains from left to right: Tonsa (3057 m), Mount Perren (3051 m), Mount Allen (3310 m), Mount Tuzo (3246 m), Deltaform Mountai",
+    "title": "File:Moraine Lake 17092005.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-moraine-lake-2.jpg",
+    "source": "commons",
+    "author": "Tobias Alt, Tobi 87",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Moraine_Lake-Banff_NP.JPG",
+    "alt": "An attraction of the Banff National Park in the canadian province Alberta: the turquoise Moraine Lake seen from a viewpoint at its north bank.",
+    "title": "File:Moraine Lake-Banff NP.JPG"
+   },
+   {
+    "file": "photo-candidates/canada-moraine-lake-3.jpg",
+    "source": "commons",
+    "author": "Chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1_moraine_lake_pano_2019.jpg",
+    "alt": "Moraine lake, Alberta, Canada, sunrise 2019 banff lake louise",
+    "title": "File:1 moraine lake pano 2019.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-moraine-lake-4.jpg",
+    "source": "commons",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Richardson%27s_red_squirrel_(Tamiasciurus_hudsonicus_richardsoni)_Moraine_Lake.jpg",
+    "alt": "Richardson's red squirrel (Tamiasciurus hudsonicus richardsoni), Moraine Lake, AB, Canada",
+    "title": "File:Richardson's red squirrel (Tamiasciurus hudsonicus richardsoni) Moraine Lake.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Notre-Dame Basilica interior, Montreal, Canada",
   "prefix": "canada-notre-dame-basilica",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-notre-dame-basilica-1.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Notre-Dame,_Montreal,_Canad%C3%A1,_2017-08-12,_DD_22-24_HDR.jpg",
+    "alt": "Interior of the Notre-Dame Basilica, located in the historic district of Old Montreal, in Montreal, Quebec, Canada. The interior of the basilica, built in Gothic Revival style, is impressive with vivi",
+    "title": "File:Basílica de Notre-Dame, Montreal, Canadá, 2017-08-12, DD 22-24 HDR.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-notre-dame-basilica-2.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Notre-Dame,_Montreal,_Canad%C3%A1,_2017-08-12,_DD_28-30_HDR.jpg",
+    "alt": "Interior of the Notre-Dame Basilica, located in the historic district of Old Montreal, in Montreal, Quebec, Canada. The interior of the basilica, built in Gothic Revival style, is impressive with vivi",
+    "title": "File:Basílica de Notre-Dame, Montreal, Canadá, 2017-08-12, DD 28-30 HDR.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-notre-dame-basilica-3.jpg",
+    "source": "commons",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Notre-Dame_Basilica_Interior,_Montreal,_Canada_-_Diliff.jpg",
+    "alt": "The interior of Notre-Dame Basilica in Montreal, Quebec, Canada.",
+    "title": "File:Notre-Dame Basilica Interior, Montreal, Canada - Diliff.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-notre-dame-basilica-4.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Notre-Dame,_Montreal,_Canad%C3%A1,_2017-08-12,_DD_10-12_HDR.jpg",
+    "alt": "Interior of the Notre-Dame Basilica, located in the historic district of Old Montreal, in Montreal, Quebec, Canada. The interior of the basilica, built in Gothic Revival style, is impressive with vivi",
+    "title": "File:Basílica de Notre-Dame, Montreal, Canadá, 2017-08-12, DD 10-12 HDR.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Chateau Frontenac, Old Quebec, Quebec City, Canada",
   "prefix": "canada-old-quebec",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-old-quebec-1.jpg",
+    "source": "commons",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Petit_Champlain_at_night,_Quebec_city.jpg",
+    "alt": "Quartier du Petit Champlain is a small commercial zone in Quebec City, Quebec, Canada. It is located in the neighbourhood of Vieux-Québec–Cap-Blanc–colline Parlementaire in the borough of La Cité-Limo",
+    "title": "File:Petit Champlain at night, Quebec city.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-old-quebec-2.jpg",
+    "source": "commons",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_from_a_street_in_Old_Quebec.jpg",
+    "alt": "The Château Frontenac from a street of Vieux-Québec. Quebec City, Quebec, Canada.",
+    "title": "File:Chateau Frontenac from a street in Old Quebec.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-old-quebec-3.jpg",
+    "source": "commons",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Night_view_of_Boulevard_Champlain_in_Old_Quebec.jpg",
+    "alt": "boulevard champlain, Old Quebec, Quebec city",
+    "title": "File:Night view of Boulevard Champlain in Old Quebec.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-old-quebec-4.jpg",
+    "source": "commons",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Quebec_City.jpg",
+    "alt": "Québec City seen from Terrasse de Lévis, Canada",
+    "title": "File:Panorama of Quebec City.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Horseshoe Falls, Niagara Falls, Ontario, Canada",
   "prefix": "canada-niagara-falls",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-niagara-falls-1.jpg",
+    "source": "commons",
+    "author": "Robert F. Tobler",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Niagara_Falls_USA_Canada_from_Skylon_Tower_on_2002-05-28.png",
+    "alt": "The Niagara Falls in the USA and Canada from Skylon Tower on May 28, 2002.",
+    "title": "File:Niagara Falls USA Canada from Skylon Tower on 2002-05-28.png"
+   },
+   {
+    "file": "photo-candidates/canada-niagara-falls-2.jpg",
+    "source": "commons",
+    "author": "DXR",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maid_of_the_Mist_VII_approaching_the_Horseshoe_Falls,_West_view_20170418_1.jpg",
+    "alt": "A west view of the Horseshoe Falls, shown as Maid of the Mist VII is approaching. A rainbow is visible due to the large amount of mist caused by the waterfall",
+    "title": "File:Maid of the Mist VII approaching the Horseshoe Falls, West view 20170418 1.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-niagara-falls-3.jpg",
+    "source": "commons",
+    "author": "Pierre André",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Canadian_Niagara_Wonder_at_Horseshoe_Falls_,_Ontario_in_2017.jpg",
+    "alt": "Canadian Niagara Wonder à Niagara Falls, Ontario",
+    "title": "File:Canadian Niagara Wonder at Horseshoe Falls , Ontario in 2017.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-niagara-falls-4.jpg",
+    "source": "commons",
+    "author": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:3Falls_Niagara.jpg",
+    "alt": "A view of the American, Bridal Veil and Horseshoe Falls from the Presidential Suite of the Sheraton Fallsview Hotel, Niagara Falls, Ontario, Canada.",
+    "title": "File:3Falls Niagara.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Butchart Gardens sunken garden, Victoria, Canada",
   "prefix": "canada-butchart-gardens",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-butchart-gardens-1.jpg",
+    "source": "commons",
+    "author": "Fyre Mael",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Butchart_Gardens_-_Victoria,_British_Columbia,_Canada_(29080690361).jpg",
+    "alt": "Butchart Gardens - Victoria, British Columbia, Canada",
+    "title": "File:Butchart Gardens - Victoria, British Columbia, Canada (29080690361).jpg"
+   },
+   {
+    "file": "photo-candidates/canada-butchart-gardens-2.jpg",
+    "source": "commons",
+    "author": "bynyalcin",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Butchart_garden_victoria_canada_-_panoramio.jpg",
+    "alt": "butchart garden victoria canada",
+    "title": "File:Butchart garden victoria canada - panoramio.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-butchart-gardens-3.jpg",
+    "source": "commons",
+    "author": "Warfieldian",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Butchart_Sunken_Gardens.jpg",
+    "alt": "The Sunken Garden at Butchart Gardens in Victoria, BC",
+    "title": "File:Butchart Sunken Gardens.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-butchart-gardens-4.jpg",
+    "source": "commons",
+    "author": "bynyalcin",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Butchart_garden_victoria_canada_-_panoramio_(1).jpg",
+    "alt": "butchart garden victoria canada",
+    "title": "File:Butchart garden victoria canada - panoramio (1).jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "CN Tower, Toronto, Canada",
   "prefix": "canada-cn-tower",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-cn-tower-1.jpg",
+    "source": "commons",
+    "author": "Wladyslaw",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Toronto_Harbourfront7.jpg",
+    "alt": "The CN Tower and the Toronto Harbour viewed from the Toronto City Centre Airport.",
+    "title": "File:Toronto - ON - Toronto Harbourfront7.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-cn-tower-2.jpg",
+    "source": "commons",
+    "author": "Scott Webb scottwebb",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:CN_Tower,_Toronto,_Canada_(Unsplash_DJ_kOgH5u0o).jpg",
+    "alt": "CN Tower, Toronto, Canada.",
+    "title": "File:CN Tower, Toronto, Canada (Unsplash DJ kOgH5u0o).jpg"
+   },
+   {
+    "file": "photo-candidates/canada-cn-tower-3.jpg",
+    "source": "commons",
+    "author": "Wladyslaw, Correction of perspective distortion: Niabot",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_CN_Tower_bei_Nacht2.jpg",
+    "alt": "Illuminated CN Tower in Toronto at night.",
+    "title": "File:Toronto - ON - CN Tower bei Nacht2.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-cn-tower-4.jpg",
+    "source": "commons",
+    "author": "Wladyslaw (talk)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Schaft_des_CN_Tower.jpg",
+    "alt": "Tyndall effect at CN Tower, Toronto",
+    "title": "File:Toronto - ON - Schaft des CN Tower.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Capilano Suspension Bridge, North Vancouver, Canada",
   "prefix": "canada-capilano-bridge",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-capilano-bridge-1.jpg",
+    "source": "commons",
+    "author": "Markus Säynevirta",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Capilano_Suspension_Bridge,_Vancouver,_Canada_(July_2016)_1.jpg",
+    "alt": "Capilano Suspension Bridge in Vancouver, Canada. Photographed in July 2016.",
+    "title": "File:Capilano Suspension Bridge, Vancouver, Canada (July 2016) 1.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-capilano-bridge-2.jpg",
+    "source": "commons",
+    "author": "alyssa BLACK. from toronto, canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vancouver_capilano_suspension_bridge._(12225426414).jpg",
+    "alt": "The Capilano Suspension Bridge is a simple suspension bridge crossing the Capilano River in the District of North Vancouver, British Columbia, Canada. The current bridge is 140 metres (460 ft) long an",
+    "title": "File:Vancouver capilano suspension bridge. (12225426414).jpg"
+   },
+   {
+    "file": "photo-candidates/canada-capilano-bridge-3.jpg",
+    "source": "commons",
+    "author": "Tetiana Stepanets",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Suspension_bridge_and_cliffwalk_in_the_rainforest,_Capilano_Suspension_Bridge,_North_Vancouver_(DSC06627).jpg",
+    "alt": "Suspension bridge and cliffwalk in the rainforest, Capilano Suspension Bridge, North Vancouver",
+    "title": "File:Suspension bridge and cliffwalk in the rainforest, Capilano Suspension Bridge, North Vancouver (DSC06627).jpg"
+   },
+   {
+    "file": "photo-candidates/canada-capilano-bridge-4.jpg",
+    "source": "commons",
+    "author": "Priscilla Jordao",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Capilano_Suspension_Bridge_(49939270).jpeg",
+    "alt": "500px provided description: Capilano Suspension Bridge [#park ,#canada ,#people ,#vancouver ,#nature ,#river ,#north ,#british ,#bridge ,#crow ,#bc ,#columbia ,#national ,#british columbia ,#suspensio",
+    "title": "File:Capilano Suspension Bridge (49939270).jpeg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Peyto Lake, Banff National Park, Canada",
   "prefix": "canada-peyto-lake",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-peyto-lake-1.jpg",
+    "source": "commons",
+    "author": "Tobias Alt, Tobi 87",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Peyto_Lake-Banff_NP-Canada.jpg",
+    "alt": "An attraction of Banff National Park in the Canadian province of Alberta: the turquoise Peyto Lake seen from a viewpoint at Icefields Parkway. This water colour is caused by glacier water, carrying wh",
+    "title": "File:Peyto Lake-Banff NP-Canada.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-peyto-lake-2.jpg",
+    "source": "commons",
+    "author": "Jakub Fryš",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Peyto_Lake_in_winter.jpg",
+    "alt": "Peyto Lake in winter, Banff National Park, Alberta, Canada",
+    "title": "File:Peyto Lake in winter.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-peyto-lake-3.jpg",
+    "source": "commons",
+    "author": "Thomas Fuhrmann",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Peyto_Lake_panoramic_view.jpg",
+    "alt": "Peyto Lake panoramic view",
+    "title": "File:Peyto Lake panoramic view.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-peyto-lake-4.jpg",
+    "source": "commons",
+    "author": "Ethan Sahagun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Peyto_Lake,_Banff_National_Park,_Alberta,_Canada.jpg",
+    "alt": "Peyto Lake, a glacier-fed lake known for its turquoise colour, seen from Bow Summit, Banff National Park, Alberta, Canada.",
+    "title": "File:Panorama of Peyto Lake, Banff National Park, Alberta, Canada.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Athabasca Falls, Jasper National Park, Canada",
   "prefix": "canada-athabasca-falls",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-athabasca-falls-1.jpg",
+    "source": "commons",
+    "author": "Jakub Fryš",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Athabasca_Falls_-_Jasper.jpg",
+    "alt": "Athabasca Falls in snowy Jasper National Park, Alberta, Canada",
+    "title": "File:Athabasca Falls - Jasper.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-athabasca-falls-2.jpg",
+    "source": "commons",
+    "author": "Giorgio Galeotti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Athabasca_Falls_-_Jasper_National_Park,_Improvement_District_No._12,_Alberta,_Canada_-_July_1990_01.jpg",
+    "alt": "Athabasca Falls - Jasper National Park, Improvement District No. 12, Alberta, Canada",
+    "title": "File:Athabasca Falls - Jasper National Park, Improvement District No. 12, Alberta, Canada - July 1990 01.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-athabasca-falls-3.jpg",
+    "source": "commons",
+    "author": "Giorgio Galeotti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Athabasca_Falls_-_Jasper_National_Park,_Improvement_District_No._12,_Alberta,_Canada_-_July_1990_02.jpg",
+    "alt": "Athabasca Falls - Jasper National Park, Improvement District No. 12, Alberta, Canada",
+    "title": "File:Athabasca Falls - Jasper National Park, Improvement District No. 12, Alberta, Canada - July 1990 02.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-athabasca-falls-4.jpg",
+    "source": "commons",
+    "author": "Giorgio Galeotti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Athabasca_Falls_-_Jasper_National_Park,_Improvement_District_No._12,_Alberta,_Canada_-_July_1990.jpg",
+    "alt": "Athabasca Falls - Jasper National Park, Improvement District No. 12, Alberta, Canada",
+    "title": "File:Athabasca Falls - Jasper National Park, Improvement District No. 12, Alberta, Canada - July 1990.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Hopewell Rocks, Bay of Fundy, New Brunswick, Canada",
   "prefix": "canada-hopewell-rocks",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-hopewell-rocks-1.jpg",
+    "source": "commons",
+    "author": "Jared Rover from Toronto, Canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hopewell_Rocks_New_Brunswick_Canada_Bay_of_Fundy-2_(38514784104).jpg",
+    "alt": "Views from hopewell rocks bay of fundy, new brunswick side, Canada. No people in any of the photos. Shot around sunset (or within 1 hour).",
+    "title": "File:Hopewell Rocks New Brunswick Canada Bay of Fundy-2 (38514784104).jpg"
+   },
+   {
+    "file": "photo-candidates/canada-hopewell-rocks-2.jpg",
+    "source": "commons",
+    "author": "Z3lvs",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_and_the_far_shore_from_a_lookout,_Hopewell_Rocks,_Hopewell_Cape,_New_Brunswick.jpg",
+    "alt": "Bay of Fundy and the far shore from a lookout, Hopewell Rocks, Hopewell Cape, New Brunswick. In the National Ecological Framework for Canada, this image was captured in the Chignecto–Minas Shore Ecodi",
+    "title": "File:Bay of Fundy and the far shore from a lookout, Hopewell Rocks, Hopewell Cape, New Brunswick.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-hopewell-rocks-3.jpg",
+    "source": "commons",
+    "author": "Z3lvs",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Sea_stack_seen_through_spruce_with_the_Bay_of_Fundy_beyond,_Hopewell_Rocks,_Hopewell_Cape,_New_Brunswick.jpg",
+    "alt": "Sea stack seen through spruce with the Bay of Fundy beyond, Hopewell Rocks, Hopewell Cape, New Brunswick. In the National Ecological Framework for Canada, this image was captured in the Chignecto–Mina",
+    "title": "File:Sea stack seen through spruce with the Bay of Fundy beyond, Hopewell Rocks, Hopewell Cape, New Brunswick.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-hopewell-rocks-4.jpg",
+    "source": "commons",
+    "author": "Z3lvs",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_shore_seen_through_spruce_from_a_lookout,_Hopewell_Rocks,_Hopewell_Cape,_New_Brunswick.jpg",
+    "alt": "Bay of Fundy shore seen through spruce from a lookout, Hopewell Rocks, Hopewell Cape, New Brunswick. In the National Ecological Framework for Canada, this image was captured in the Chignecto–Minas Sho",
+    "title": "File:Bay of Fundy shore seen through spruce from a lookout, Hopewell Rocks, Hopewell Cape, New Brunswick.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Long Beach, Pacific Rim National Park Reserve, Tofino, Canada",
   "prefix": "canada-pacific-rim",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-pacific-rim-1.jpg",
+    "source": "commons",
+    "author": "SandraPaquin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Long_Beach,_Tofino_BC.jpg",
+    "alt": "Solitude on Sandy West Coast BC",
+    "title": "File:Long Beach, Tofino BC.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-pacific-rim-2.jpg",
+    "source": "commons",
+    "author": "Reclaimerr",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Long_Beach,_Tofino_B.C.jpg",
+    "alt": "Long Beach, Tofino, within Pacific Rim National Park Reserve",
+    "title": "File:Long Beach, Tofino B.C.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-pacific-rim-3.jpg",
+    "source": "commons",
+    "author": "Reclaimerr",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Long_Beach,_Tofino_entry.jpg",
+    "alt": "Entrance to Long Beach, B.C, Tofino. Inside Pacific Rim National Nature Reserve",
+    "title": "File:Long Beach, Tofino entry.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-pacific-rim-4.jpg",
+    "source": "commons",
+    "author": "Sarena D",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lone_Rock_at_Long_Beach,_Tofino.jpg",
+    "alt": "Long Beach, Tofino",
+    "title": "File:Lone Rock at Long Beach, Tofino.jpg"
+   }
+  ],
+  "status": "done"
  }
 ]
