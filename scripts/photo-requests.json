@@ -65,7 +65,7 @@
   "status": "done"
  },
  {
-  "search": "Zlatni Rat Bol Bra\u010d",
+  "search": "Zlatni Rat Bol Brač",
   "prefix": "croatia-zlatni-rat",
   "count": 4,
   "source": "commons",
@@ -97,7 +97,7 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:J32_653_Bol,_Zlatni_Rat,_Hvar.jpg",
-    "alt": "Vom Gipfel Vidova Gora Richtung S\u00fcdost, an der K\u00fcste liegt Bol zwischen Dominikanerkloster und der Landspitze Zlatni rat. Im Hintergrund liegen die Inseln Hvar und Kor\u010dula.",
+    "alt": "Vom Gipfel Vidova Gora Richtung Südost, an der Küste liegt Bol zwischen Dominikanerkloster und der Landspitze Zlatni rat. Im Hintergrund liegen die Inseln Hvar und Korčula.",
     "title": "File:J32 653 Bol, Zlatni Rat, Hvar.jpg"
    },
    {
@@ -107,8 +107,8 @@
     "license": "CC0",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "page": "https://commons.wikimedia.org/wiki/File:Bol_na_Bra%C4%8Du_-_pogled_na_pla%C5%BEu_Zlatni_rat_sa_zapada.jpg",
-    "alt": "Bol, Island of Bra\u010d, Croatia - west view of the Zlatni Rat beach",
-    "title": "File:Bol na Bra\u010du - pogled na pla\u017eu Zlatni rat sa zapada.jpg"
+    "alt": "Bol, Island of Brač, Croatia - west view of the Zlatni Rat beach",
+    "title": "File:Bol na Braču - pogled na plažu Zlatni rat sa zapada.jpg"
    }
   ],
   "status": "done"
@@ -313,7 +313,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Wild_Wadi_Water_Park_et_h%C3%B4tel_Jumeirah_Beach,_Duba%C3%AF_(2007).jpg",
     "alt": "Overview of Wild Wadi Water Park with the Jumeirah Beach Hotel in the background, Dubai (United Arab Emirates).",
-    "title": "File:Wild Wadi Water Park et h\u00f4tel Jumeirah Beach, Duba\u00ef (2007).jpg"
+    "title": "File:Wild Wadi Water Park et hôtel Jumeirah Beach, Dubaï (2007).jpg"
    },
    {
     "file": "photo-candidates/dubai-jumeirah-beach-hotel-2.jpg",
@@ -438,8 +438,8 @@
     "license": "Public domain",
     "license_url": "",
     "page": "https://commons.wikimedia.org/wiki/File:Atlantis,_The_Palm_from_Le_Royal_M%C3%A9ridien_Beach_Resort_and_Spa_in_Dubai_3.jpg",
-    "alt": "View towards the Atlantis, The Palm and Palm Jumeirah from a tower room of Le Royal M\u00e9ridien Beach Resort and Spa, Dubai Marina, Dubai, United Arab Emirates.",
-    "title": "File:Atlantis, The Palm from Le Royal M\u00e9ridien Beach Resort and Spa in Dubai 3.jpg"
+    "alt": "View towards the Atlantis, The Palm and Palm Jumeirah from a tower room of Le Royal Méridien Beach Resort and Spa, Dubai Marina, Dubai, United Arab Emirates.",
+    "title": "File:Atlantis, The Palm from Le Royal Méridien Beach Resort and Spa in Dubai 3.jpg"
    },
    {
     "file": "photo-candidates/dubai-atlantis-the-palm-3.jpg",
@@ -448,8 +448,8 @@
     "license": "Public domain",
     "license_url": "",
     "page": "https://commons.wikimedia.org/wiki/File:Atlantis,_The_Palm_from_Le_Royal_M%C3%A9ridien_Beach_Resort_and_Spa_in_Dubai_2.jpg",
-    "alt": "View towards the Atlantis, The Palm and Palm Jumeirah from a tower room of Le Royal M\u00e9ridien Beach Resort and Spa, Dubai Marina, Dubai, United Arab Emirates.",
-    "title": "File:Atlantis, The Palm from Le Royal M\u00e9ridien Beach Resort and Spa in Dubai 2.jpg"
+    "alt": "View towards the Atlantis, The Palm and Palm Jumeirah from a tower room of Le Royal Méridien Beach Resort and Spa, Dubai Marina, Dubai, United Arab Emirates.",
+    "title": "File:Atlantis, The Palm from Le Royal Méridien Beach Resort and Spa in Dubai 2.jpg"
    },
    {
     "file": "photo-candidates/dubai-atlantis-the-palm-4.jpg",
@@ -477,7 +477,7 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Bucharest_-_Stavropoleos_Monastery_by_nickispeaki_2018_01.jpg",
-    "alt": "Stavropoleos Monastery \u0443 \u0446\u0435\u043d\u0442\u0440\u0456 \u0411\u0443\u0445\u0430\u0440\u0435\u0441\u0442\u0430",
+    "alt": "Stavropoleos Monastery у центрі Бухареста",
     "title": "File:Bucharest - Stavropoleos Monastery by nickispeaki 2018 01.jpg"
    },
    {
@@ -497,7 +497,7 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Bucharest_-_Stavropoleos_Monastery_by_nickispeaki_2018_02.jpg",
-    "alt": "Stavropoleos Monastery \u0443 \u0446\u0435\u043d\u0442\u0440\u0456 \u0411\u0443\u0445\u0430\u0440\u0435\u0441\u0442\u0430",
+    "alt": "Stavropoleos Monastery у центрі Бухареста",
     "title": "File:Bucharest - Stavropoleos Monastery by nickispeaki 2018 02.jpg"
    },
    {
@@ -612,7 +612,7 @@
   "status": "done"
  },
  {
-  "search": "Ci\u0219migiu Gardens Bucharest",
+  "search": "Cișmigiu Gardens Bucharest",
   "prefix": "romania-bucharest-cismigiu",
   "count": 4,
   "source": "auto",
@@ -674,7 +674,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Ateneo_Rumano,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_73.jpg",
     "alt": "Romanian Athenaeum, Bucharest, Romania",
-    "title": "File:Ateneo Rumano, Bucarest, Ruman\u00eda, 2016-05-29, DD 73.jpg"
+    "title": "File:Ateneo Rumano, Bucarest, Rumanía, 2016-05-29, DD 73.jpg"
    },
    {
     "file": "photo-candidates/romania-bucharest-athenaeum-2.jpg",
@@ -684,7 +684,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Ateneo_Rumano,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_74.jpg",
     "alt": "Romanian Athenaeum, Bucharest, Romania",
-    "title": "File:Ateneo Rumano, Bucarest, Ruman\u00eda, 2016-05-29, DD 74.jpg"
+    "title": "File:Ateneo Rumano, Bucarest, Rumanía, 2016-05-29, DD 74.jpg"
    },
    {
     "file": "photo-candidates/romania-bucharest-athenaeum-3.jpg",
@@ -693,8 +693,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Ateneul_Rom%C3%A2n_1.jpg",
-    "alt": "Ateneul Rom\u00e2n (Romanian Athenaeum) in the evening, Bucharest",
-    "title": "File:Ateneul Rom\u00e2n 1.jpg"
+    "alt": "Ateneul Român (Romanian Athenaeum) in the evening, Bucharest",
+    "title": "File:Ateneul Român 1.jpg"
    },
    {
     "file": "photo-candidates/romania-bucharest-athenaeum-4.jpg",
@@ -710,7 +710,7 @@
   "status": "done"
  },
  {
-  "search": "C\u0103rture\u0219ti Carusel Bucharest",
+  "search": "Cărturești Carusel Bucharest",
   "prefix": "romania-bucharest-carturesti-carusel",
   "count": 4,
   "source": "auto",
@@ -722,8 +722,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Libraria_C%C4%83rture%C8%99ti_Carusel,_Bucharest_(45562434525).jpg",
-    "alt": "Libraria C\u0103rture\u0219ti Carusel, Bucharest",
-    "title": "File:Libraria C\u0103rture\u0219ti Carusel, Bucharest (45562434525).jpg"
+    "alt": "Libraria Cărturești Carusel, Bucharest",
+    "title": "File:Libraria Cărturești Carusel, Bucharest (45562434525).jpg"
    },
    {
     "file": "photo-candidates/romania-bucharest-carturesti-carusel-2.jpg",
@@ -732,8 +732,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:View_of_Sala_Rapsodia_and_C%C4%83rture%C8%99ti_Carusel_on_Strada_Lipscani_in_Bucharest,_Romania.jpg",
-    "alt": "View of Sala Rapsodia and C\u0103rture\u0219ti Carusel on Strada Lipscani in Bucharest, Romania",
-    "title": "File:View of Sala Rapsodia and C\u0103rture\u0219ti Carusel on Strada Lipscani in Bucharest, Romania.jpg"
+    "alt": "View of Sala Rapsodia and Cărturești Carusel on Strada Lipscani in Bucharest, Romania",
+    "title": "File:View of Sala Rapsodia and Cărturești Carusel on Strada Lipscani in Bucharest, Romania.jpg"
    },
    {
     "file": "photo-candidates/romania-bucharest-carturesti-carusel-3.jpg",
@@ -752,8 +752,8 @@
     "license": "CC0",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "page": "https://commons.wikimedia.org/wiki/File:Bistro_Carusel,_C%C4%83rture%C8%99ti_Carusel,_Bucharest,_2017.jpg",
-    "alt": "Bistro Carusel, C\u0103rture\u0219ti Carusel, Bucharest, 2017",
-    "title": "File:Bistro Carusel, C\u0103rture\u0219ti Carusel, Bucharest, 2017.jpg"
+    "alt": "Bistro Carusel, Cărturești Carusel, Bucharest, 2017",
+    "title": "File:Bistro Carusel, Cărturești Carusel, Bucharest, 2017.jpg"
    }
   ],
   "status": "done"
@@ -767,7 +767,7 @@
    {
     "file": "photo-candidates/romania-bucharest-old-town-1.jpg",
     "source": "commons",
-    "author": "\u0218tefan Jurc\u0103 from Munich, Germany",
+    "author": "Ștefan Jurcă from Munich, Germany",
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Bucharest_-_Sunset_on_Lipscani_Street_(28592940111).jpg",
@@ -808,7 +808,7 @@
   "status": "done"
  },
  {
-  "search": "Council Square Bra\u0219ov",
+  "search": "Council Square Brașov",
   "prefix": "romania-brasov-council-square",
   "count": 4,
   "source": "auto",
@@ -820,8 +820,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Bra%C8%99ov_-_Palatul_Friedrich_Czell_din_Pia%C8%9Ba_Sfatului_(2023)_-_IMG_04.jpg",
-    "alt": "Friedrich Czell Palace at Pia\u021ba Sfatului .mw-parser-output .monument-istoric{width:400px;max-width:100%;margin:1px;padding:2px;background-color:#800000;color:#fff;text-align:initial;font-size:0.75em;l",
-    "title": "File:Bra\u0219ov - Palatul Friedrich Czell din Pia\u021ba Sfatului (2023) - IMG 04.jpg"
+    "alt": "Friedrich Czell Palace at Piața Sfatului .mw-parser-output .monument-istoric{width:400px;max-width:100%;margin:1px;padding:2px;background-color:#800000;color:#fff;text-align:initial;font-size:0.75em;l",
+    "title": "File:Brașov - Palatul Friedrich Czell din Piața Sfatului (2023) - IMG 04.jpg"
    },
    {
     "file": "photo-candidates/romania-brasov-council-square-2.jpg",
@@ -830,7 +830,7 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:RO_BV_Council_Square_from_Tampa.jpg",
-    "alt": "Council Square, Bra\u0219ov, Romania, seen from T\u00e2mpa",
+    "alt": "Council Square, Brașov, Romania, seen from Tâmpa",
     "title": "File:RO BV Council Square from Tampa.jpg"
    },
    {
@@ -840,8 +840,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Bra%C5%9Fov_(Kronstadt,_Brass%C3%B3)_-_market_square.jpg",
-    "alt": "Bra\u015fov (Kronstadt, Brass\u00f3) - market square (Pia\u0163a Sfatului)",
-    "title": "File:Bra\u015fov (Kronstadt, Brass\u00f3) - market square.jpg"
+    "alt": "Braşov (Kronstadt, Brassó) - market square (Piaţa Sfatului)",
+    "title": "File:Braşov (Kronstadt, Brassó) - market square.jpg"
    },
    {
     "file": "photo-candidates/romania-brasov-council-square-4.jpg",
@@ -857,7 +857,7 @@
   "status": "done"
  },
  {
-  "search": "Constan\u021ba Casino",
+  "search": "Constanța Casino",
   "prefix": "romania-constanta-casino",
   "count": 4,
   "source": "auto",
@@ -869,7 +869,7 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Casino_de_Constanza,_Constanza,_Rumania,_2016-05-27,_DD_01-03_HDR.jpg",
-    "alt": "Blue hour view of the Constan\u021ba Casino, a casino located directly in front of the Black Sea in Constan\u021ba, Romania. The building, listed as historic monument by Romania's Ministry of Culture and Religi",
+    "alt": "Blue hour view of the Constanța Casino, a casino located directly in front of the Black Sea in Constanța, Romania. The building, listed as historic monument by Romania's Ministry of Culture and Religi",
     "title": "File:Casino de Constanza, Constanza, Rumania, 2016-05-27, DD 01-03 HDR.jpg"
    },
    {
@@ -900,7 +900,7 @@
     "license_url": "",
     "page": "https://commons.wikimedia.org/wiki/File:Casino_de_Constan%C8%9Ba_en_1944_(I).jpg",
     "alt": "Casino after the occupation of the port of Constanta by Soviet sailors in 1944.",
-    "title": "File:Casino de Constan\u021ba en 1944 (I).jpg"
+    "title": "File:Casino de Constanța en 1944 (I).jpg"
    }
   ],
   "status": "done"
@@ -968,7 +968,7 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Chiang_Rai_-_Wat_Rong_Khun_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%B8%E0%B9%88%E0%B8%99_(2026)_-_img_11.jpg",
     "alt": "Wat Rong Khun (White Temple), Chiang Rai",
-    "title": "File:Chiang Rai - Wat Rong Khun \u0e27\u0e31\u0e14\u0e23\u0e48\u0e2d\u0e07\u0e02\u0e38\u0e48\u0e19 (2026) - img 11.jpg"
+    "title": "File:Chiang Rai - Wat Rong Khun วัดร่องขุ่น (2026) - img 11.jpg"
    },
    {
     "file": "photo-candidates/thailand-white-temple-2.jpg",
@@ -983,7 +983,7 @@
    {
     "file": "photo-candidates/thailand-white-temple-3.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:20171107_Purgatory_White_Temple_Chiang_Rai_0205_DxO.jpg",
@@ -993,7 +993,7 @@
    {
     "file": "photo-candidates/thailand-white-temple-4.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:20171107_Purgatory_White_Temple_Chiang_Rai_0200_DxO.jpg",
@@ -1012,7 +1012,7 @@
    {
     "file": "photo-candidates/thailand-doi-suthep-1.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:20171106_Wat_Phra_That_Doi_Suthep_0103_DxO.jpg",
@@ -1022,7 +1022,7 @@
    {
     "file": "photo-candidates/thailand-doi-suthep-2.jpg",
     "source": "commons",
-    "author": "\u0e1c\u0e39\u0e49\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e2a\u0e23\u0e23\u0e04\u0e4c\u0e1c\u0e25\u0e07\u0e32\u0e19/\u0e2a\u0e48\u0e07\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e40\u0e01\u0e47\u0e1a\u0e43\u0e19\u0e04\u0e25\u0e31\u0e07\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e40\u0e2a\u0e23\u0e35\u0e27\u0e34\u0e01\u0e34\u0e21\u0e35\u0e40\u0e14\u0e35\u0e22\u0e04\u0e2d\u0e21\u0e21\u0e2d\u0e19\u0e2a\u0e4c - \u0e40\u0e17\u0e27\u0e1b\u0e23\u0e30\u0e20\u0e32\u0e2a \u0e21\u0e32\u0e01\u0e04\u0e25\u0e49\u0e32\u0e22",
+    "author": "ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - เทวประภาส มากคล้าย",
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Phra_That_Doi_Suthep_01.jpg",
@@ -1219,7 +1219,7 @@
    {
     "file": "photo-candidates/thailand-golden-mount-2.jpg",
     "source": "commons",
-    "author": "Rados\u0142aw Botev",
+    "author": "Radosław Botev",
     "license": "CC BY 3.0 pl",
     "license_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
     "page": "https://commons.wikimedia.org/wiki/File:Golden_Mount_of_Wat_Saket_(4).jpg",
@@ -1229,7 +1229,7 @@
    {
     "file": "photo-candidates/thailand-golden-mount-3.jpg",
     "source": "commons",
-    "author": "Rados\u0142aw Botev",
+    "author": "Radosław Botev",
     "license": "CC BY 3.0 pl",
     "license_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
     "page": "https://commons.wikimedia.org/wiki/File:Golden_Mount_of_Wat_Saket_(2).jpg",
@@ -1239,7 +1239,7 @@
    {
     "file": "photo-candidates/thailand-golden-mount-4.jpg",
     "source": "commons",
-    "author": "Rados\u0142aw Botev",
+    "author": "Radosław Botev",
     "license": "CC BY 3.0 pl",
     "license_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
     "page": "https://commons.wikimedia.org/wiki/File:Golden_Mount_of_Wat_Saket_(5).jpg",
@@ -1369,7 +1369,7 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Makarska_riviera.jpg",
-    "alt": "Vrulja, near Omi\u0161. Just 50km south of Split, largest city in Dalmatia on Croatian side of the Adriatic sea is seated in between crystal clear sea and Biokovo mountain beautiful Makarska Riviera",
+    "alt": "Vrulja, near Omiš. Just 50km south of Split, largest city in Dalmatia on Croatian side of the Adriatic sea is seated in between crystal clear sea and Biokovo mountain beautiful Makarska Riviera",
     "title": "File:Makarska riviera.jpg"
    },
    {
@@ -1395,7 +1395,7 @@
    {
     "file": "photo-candidates/croatia-makarska-riviera-4.jpg",
     "source": "commons",
-    "author": "Piotr Marek Kisielew\u2026",
+    "author": "Piotr Marek Kisielew…",
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "page": "https://commons.wikimedia.org/wiki/File:(HR)_Hrvatska_-_Makarska_Rivijera_-_Makarska_Riviera_(2.VIII.2000)_-_panoramio.jpg",
@@ -1455,7 +1455,7 @@
   "status": "done"
  },
  {
-  "search": "Supetar Bra\u010d",
+  "search": "Supetar Brač",
   "prefix": "croatia-supetar-brac",
   "count": 4,
   "source": "auto",
@@ -1477,7 +1477,7 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:J32_559_Supetar,_Rathaus.jpg",
-    "alt": "Supetar, Rathaus. Vor der Stadtkirche Richtung Westen zum Innenhafen, Die Trennung von Kirche und Staat wurde erst mit der franz\u00f6sischen Revolution ein Thema.",
+    "alt": "Supetar, Rathaus. Vor der Stadtkirche Richtung Westen zum Innenhafen, Die Trennung von Kirche und Staat wurde erst mit der französischen Revolution ein Thema.",
     "title": "File:J32 559 Supetar, Rathaus.jpg"
    },
    {
@@ -1487,8 +1487,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:J32_554_Supetar,_Zeltplatz_%C2%BBWaterman_Beach_Village%C2%AB.jpg",
-    "alt": "Der Zeltplatz lebt vor allem von der Vermietung von H\u00fctten an Pauschalreiseveranstalter. F\u00fcr Wohnwagen- und Campingbusbesitzer gibt es die Fl\u00e4che im Bild. Auf G\u00e4ste mit Zelt ist man nicht mehr wirklic",
-    "title": "File:J32 554 Supetar, Zeltplatz \u00bbWaterman Beach Village\u00ab.jpg"
+    "alt": "Der Zeltplatz lebt vor allem von der Vermietung von Hütten an Pauschalreiseveranstalter. Für Wohnwagen- und Campingbusbesitzer gibt es die Fläche im Bild. Auf Gäste mit Zelt ist man nicht mehr wirklic",
+    "title": "File:J32 554 Supetar, Zeltplatz »Waterman Beach Village«.jpg"
    },
    {
     "file": "photo-candidates/croatia-supetar-brac-4.jpg",
@@ -1497,8 +1497,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:J32_553_Supetar,_Zeltplatz_%C2%BBWaterman_Beach_Village%C2%AB.jpg",
-    "alt": "Der Zeltplatz lebt vor allem von der Vermietung von H\u00fctten an Pauschalreiseveranstalter. F\u00fcr Wohnwagen- und Campingbusbesitzer gibt es die Fl\u00e4che im Bild. Auf G\u00e4ste mit Zelt, die mit einer einfachen W",
-    "title": "File:J32 553 Supetar, Zeltplatz \u00bbWaterman Beach Village\u00ab.jpg"
+    "alt": "Der Zeltplatz lebt vor allem von der Vermietung von Hütten an Pauschalreiseveranstalter. Für Wohnwagen- und Campingbusbesitzer gibt es die Fläche im Bild. Auf Gäste mit Zelt, die mit einer einfachen W",
+    "title": "File:J32 553 Supetar, Zeltplatz »Waterman Beach Village«.jpg"
    }
   ],
   "status": "done"
@@ -1566,7 +1566,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Pa%C5%82ac_Kr%C3%B3lewski,_Preah_Tineang_Phhochani_(14).jpg",
     "alt": "Preah Tineang Phochani. Royal Palace. Phnom Penh, .",
-    "title": "File:2016 Phnom Penh, Pa\u0142ac Kr\u00f3lewski, Preah Tineang Phhochani (14).jpg"
+    "title": "File:2016 Phnom Penh, Pałac Królewski, Preah Tineang Phhochani (14).jpg"
    },
    {
     "file": "photo-candidates/cambodia-royal-palace-2.jpg",
@@ -1576,7 +1576,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Pa%C5%82ac_Kr%C3%B3lewski,_Srebrna_Pagoda_(02).jpg",
     "alt": "Silver Pagoda. Royal Palace. Phnom Penh, Cambodia.",
-    "title": "File:2016 Phnom Penh, Pa\u0142ac Kr\u00f3lewski, Srebrna Pagoda (02).jpg"
+    "title": "File:2016 Phnom Penh, Pałac Królewski, Srebrna Pagoda (02).jpg"
    },
    {
     "file": "photo-candidates/cambodia-royal-palace-3.jpg",
@@ -1585,7 +1585,7 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Royal_Palace,_Phnom_Penh_Cambodia_1.jpg",
-    "alt": "Royal Palace including gardens and tombs in pagoda, Phnom Penh Cambodia \u05d4\u05d0\u05e8\u05de\u05d5\u05df \u05d4\u05de\u05dc\u05db\u05d5\u05ea\u05d9 \u05e9\u05e2\u05d9\u05e8 \u05e4\u05e0\u05d5\u05dd \u05e4\u05df \u05d1\u05d9\u05e8\u05ea \u05e7\u05de\u05d1\u05d5\u05d3\u05d9\u05d4. \u05d4\u05d0\u05e8\u05de\u05d5\u05df \u05e0\u05de\u05e6\u05d0 \u05d1\u05de\u05ea\u05d7\u05dd \u05e1\u05d2\u05d5\u05e8 \u05d4\u05db\u05d5\u05dc\u05dc \u05de\u05d1\u05e0\u05d9\u05dd \u05e8\u05d1\u05d9\u05dd \u05d2\u05e0\u05d9\u05dd \u05d5\u05e4\u05d2\u05d5\u05d3\u05d5\u05ea \u05e9\u05d4\u05d9\u05e0\u05dd \u05e7\u05d1\u05e8\u05d9\u05dd \u05e9\u05dc \u05d1\u05e0\u05d9 \u05d4\u05de\u05e9\u05e4\u05d7\u05d4 \u05d4\u05de\u05dc\u05db\u05d5\u05ea\u05d9",
+    "alt": "Royal Palace including gardens and tombs in pagoda, Phnom Penh Cambodia הארמון המלכותי שעיר פנום פן בירת קמבודיה. הארמון נמצא במתחם סגור הכולל מבנים רבים גנים ופגודות שהינם קברים של בני המשפחה המלכותי",
     "title": "File:Royal Palace, Phnom Penh Cambodia 1.jpg"
    },
    {
@@ -1596,7 +1596,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Pa%C5%82ac_Kr%C3%B3lewski,_Pawilon_Chanchhaya_(02).jpg",
     "alt": "Chanchhaya Pavilion. Royal Palace. Phnom Penh, Cambodia.",
-    "title": "File:2016 Phnom Penh, Pa\u0142ac Kr\u00f3lewski, Pawilon Chanchhaya (02).jpg"
+    "title": "File:2016 Phnom Penh, Pałac Królewski, Pawilon Chanchhaya (02).jpg"
    }
   ],
   "status": "done"
@@ -1610,7 +1610,7 @@
    {
     "file": "photo-candidates/cambodia-phnom-penh-riverside-1.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:20171125_Promenada_nad_Mekongiem_Phnom_Penh_4445_DxO.jpg",
@@ -1799,7 +1799,7 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
-    "alt": "El Castillo (pyramid of Kukulc\u00e1n) in Chich\u00e9n Itz\u00e1",
+    "alt": "El Castillo (pyramid of Kukulcán) in Chichén Itzá",
     "title": "File:Chichen Itza 3.jpg"
    },
    {
@@ -1809,7 +1809,7 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_2.jpg",
-    "alt": "El Castillo (pyramidd of Kukulc\u00e1n) in Chich\u00e9n Itz\u00e1",
+    "alt": "El Castillo (pyramidd of Kukulcán) in Chichén Itzá",
     "title": "File:Chichen Itza 2.jpg"
    },
    {
@@ -1819,7 +1819,7 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_1.jpg",
-    "alt": "Temple of Warriors in Chich\u00e9n Itz\u00e1, Mexico.",
+    "alt": "Temple of Warriors in Chichén Itzá, Mexico.",
     "title": "File:Chichen Itza 1.jpg"
    },
    {
@@ -1848,7 +1848,7 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Cancun-beach-Mexico-2016-Luka-Peternel.jpg",
-    "alt": "View of white sand beaches of Canc\u00fan. The view is from the southern tip of the coast and faces north-east.",
+    "alt": "View of white sand beaches of Cancún. The view is from the southern tip of the coast and faces north-east.",
     "title": "File:Cancun-beach-Mexico-2016-Luka-Peternel.jpg"
    },
    {
@@ -1858,7 +1858,7 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Hotel_near_Cancun_Beach.jpg",
-    "alt": "\u0421\u0435\u043d\u0442\u044f\u0431\u0440\u044c 2023 \u0433\u043e\u0434\u0430. \u041e\u0442\u0435\u043b\u044c \u0440\u044f\u0434\u043e\u043c \u0441 \u043f\u043b\u044f\u0436\u0435\u043c \u0432 \u041a\u0430\u043d\u043a\u0443\u043d\u0435 \u0432 \u041c\u0435\u043a\u0441\u0438\u043a\u0435. \u0417\u0430\u043a\u0430\u0442",
+    "alt": "Сентябрь 2023 года. Отель рядом с пляжем в Канкуне в Мексике. Закат",
     "title": "File:Hotel near Cancun Beach.jpg"
    },
    {
@@ -1893,17 +1893,17 @@
    {
     "file": "photo-candidates/portugal-porto-ribeira-alt-1.jpg",
     "source": "commons",
-    "author": "Luis Miguel Bugallo S\u00e1nchez (Lmbuga)",
+    "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Dornas_no_porto_de_Agui%C3%B1o._Ribeira._Galiza_R31.jpg",
-    "alt": "Boats in Agui\u00f1o, Ribeira, Galicia (Spain)",
-    "title": "File:Dornas no porto de Agui\u00f1o. Ribeira. Galiza R31.jpg"
+    "alt": "Boats in Aguiño, Ribeira, Galicia (Spain)",
+    "title": "File:Dornas no porto de Aguiño. Ribeira. Galiza R31.jpg"
    },
    {
     "file": "photo-candidates/portugal-porto-ribeira-alt-2.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:View_of_Ribeira_from_Cais_de_Gaia,_20250605_1628_9890.jpg",
@@ -1913,7 +1913,7 @@
    {
     "file": "photo-candidates/portugal-porto-ribeira-alt-3.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Rabelo_boats_and_Ribeira_seen_from_Cais_de_Gaia,_20250605_1623_9879.jpg",
@@ -1927,7 +1927,7 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Ribeira_da_Janela_(Madeira,_Portugal),_Ilheus_da_Rib_--_2025_--_1582.jpg",
-    "alt": "Rock formation \u201cIlheus da Rib,\u201c Ribeira da Janela, Madeira, PortugalBetween November 11 and 13, 2025, storm Claudia swept across the region. During these days and the days that followed, the storm cau",
+    "alt": "Rock formation “Ilheus da Rib,“ Ribeira da Janela, Madeira, PortugalBetween November 11 and 13, 2025, storm Claudia swept across the region. During these days and the days that followed, the storm cau",
     "title": "File:Ribeira da Janela (Madeira, Portugal), Ilheus da Rib -- 2025 -- 1582.jpg"
    }
   ],
@@ -1981,12 +1981,12 @@
    {
     "file": "photo-candidates/croatia-dubrovnik-lapad-1.jpg",
     "source": "commons",
-    "author": "Flora Jak\u0161i\u0107",
+    "author": "Flora Jakšić",
     "license": "Public domain",
     "license_url": "",
     "page": "https://commons.wikimedia.org/wiki/File:Flora_Jak%C5%A1i%C4%87_-_A_View_of_Lapad_Bay.jpg",
     "alt": "",
-    "title": "File:Flora Jak\u0161i\u0107 - A View of Lapad Bay.jpg"
+    "title": "File:Flora Jakšić - A View of Lapad Bay.jpg"
    }
   ],
   "status": "done"
@@ -2004,13 +2004,13 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Halong_Bay_in_Vietnam.jpg",
-    "alt": "H\u1ea1 Long Bay, in Vietnam.",
+    "alt": "Hạ Long Bay, in Vietnam.",
     "title": "File:Halong Bay in Vietnam.jpg"
    },
    {
     "file": "photo-candidates/vietnam-ha-long-bay-2.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:View_of_sea_from_Titov_Island,_Ha_Long_Bay,_Vietnam,_20240128_1337_3732.jpg",
@@ -2020,7 +2020,7 @@
    {
     "file": "photo-candidates/vietnam-ha-long-bay-3.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Bai_Chay_beach,_Ha_Long,_Vietnam,_20240129_0915_3958.jpg",
@@ -2049,7 +2049,7 @@
    {
     "file": "photo-candidates/vietnam-trang-an-1.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Trang_An_Landscape_Complex,_Ninh_Binh_Province,_Vietnam,_20240202_1456_5313.jpg",
@@ -2059,7 +2059,7 @@
    {
     "file": "photo-candidates/vietnam-trang-an-2.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Trang_An_Landscape_Complex,_Ninh_Binh_Province,_Vietnam,_20240202_1447_5310.jpg",
@@ -2073,13 +2073,13 @@
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Vietnam,_Ninh_Binh,_Trang_An_Area.jpg",
-    "alt": "Tr\u00e0ng An scenic area near Ninh Binh, Vietnam with limestone mountains, rivers and wetlands. A UNESCO World Heritage Site since 2014.",
+    "alt": "Tràng An scenic area near Ninh Binh, Vietnam with limestone mountains, rivers and wetlands. A UNESCO World Heritage Site since 2014.",
     "title": "File:Vietnam, Ninh Binh, Trang An Area.jpg"
    },
    {
     "file": "photo-candidates/vietnam-trang-an-4.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Trang_An_Landscape_Complex,_Ninh_Binh_Province,_Vietnam,_20240202_1340_5144.jpg",
@@ -2102,8 +2102,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-11.jpg",
-    "alt": "H\u1ed9i An (Vietnam) \u2013 World Heritage Site Hoi An Ancient Town \u2013 houses",
-    "title": "File:H\u1ed9i An, Ancient Town, 2020-01 CN-11.jpg"
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – houses",
+    "title": "File:Hội An, Ancient Town, 2020-01 CN-11.jpg"
    },
    {
     "file": "photo-candidates/vietnam-hoi-an-2.jpg",
@@ -2112,8 +2112,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-06.jpg",
-    "alt": "H\u1ed9i An (Vietnam) \u2013 World Heritage Site Hoi An Ancient Town \u2013 houses",
-    "title": "File:H\u1ed9i An, Ancient Town, 2020-01 CN-06.jpg"
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – houses",
+    "title": "File:Hội An, Ancient Town, 2020-01 CN-06.jpg"
    },
    {
     "file": "photo-candidates/vietnam-hoi-an-3.jpg",
@@ -2122,8 +2122,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-05.jpg",
-    "alt": "H\u1ed9i An (Vietnam) \u2013 World Heritage Site Hoi An Ancient Town \u2013 houses",
-    "title": "File:H\u1ed9i An, Ancient Town, 2020-01 CN-05.jpg"
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – houses",
+    "title": "File:Hội An, Ancient Town, 2020-01 CN-05.jpg"
    },
    {
     "file": "photo-candidates/vietnam-hoi-an-4.jpg",
@@ -2132,8 +2132,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-10.jpg",
-    "alt": "H\u1ed9i An (Vietnam) \u2013 World Heritage Site Hoi An Ancient Town \u2013 Tran Phu Street",
-    "title": "File:H\u1ed9i An, Ancient Town, 2020-01 CN-10.jpg"
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – Tran Phu Street",
+    "title": "File:Hội An, Ancient Town, 2020-01 CN-10.jpg"
    }
   ],
   "status": "done"
@@ -2151,8 +2151,8 @@
     "license": "Public domain",
     "license_url": "",
     "page": "https://commons.wikimedia.org/wiki/File:Hu%C3%A9,_1932_%E2%80%93_La_Ville_Imp%C3%A9riale_%E2%80%93_Vue_a%C3%A9rienne.jpg",
-    "alt": "The aerial view of the Imperial City in Hue 11-9-1932 during the feast in honor of the takeover of Emperor B\u1ea3o \u0110\u1ea1i",
-    "title": "File:Hu\u00e9, 1932 \u2013 La Ville Imp\u00e9riale \u2013 Vue a\u00e9rienne.jpg"
+    "alt": "The aerial view of the Imperial City in Hue 11-9-1932 during the feast in honor of the takeover of Emperor Bảo Đại",
+    "title": "File:Hué, 1932 – La Ville Impériale – Vue aérienne.jpg"
    },
    {
     "file": "photo-candidates/vietnam-hue-imperial-city-2.jpg",
@@ -2162,7 +2162,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Citadel-of-Hu%E1%BA%BF-13.jpg",
     "alt": "Hue, Vietnam: Decorated gate of the Imperial palace in Hue",
-    "title": "File:Hue Vietnam Citadel-of-Hu\u1ebf-13.jpg"
+    "title": "File:Hue Vietnam Citadel-of-Huế-13.jpg"
    },
    {
     "file": "photo-candidates/vietnam-hue-imperial-city-3.jpg",
@@ -2172,16 +2172,16 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Citadel-of-Hu%E1%BA%BF-18.jpg",
     "alt": "Hue, Vietnam: Yellow wall with two decorated windows in the Imperial palace in Hue",
-    "title": "File:Hue Vietnam Citadel-of-Hu\u1ebf-18.jpg"
+    "title": "File:Hue Vietnam Citadel-of-Huế-18.jpg"
    },
    {
     "file": "photo-candidates/vietnam-hue-imperial-city-4.jpg",
     "source": "commons",
-    "author": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and may send me a message. (\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e43\u0e0a\u0e49\u0e20\u0e32\u0e1e\u0e44\u0e14\u0e49\u0e2d\u0e34\u0e2a\u0e23\u0e30 \u0e41\u0e15\u0e48\u0e01\u0e23\u0e38\u0e13\u0e32\u0e43\u0e2a\u0e48\u0e40\u0e04\u0e23\u0e14\u0e34\u0e15\u0e1c\u0e39\u0e49\u0e16\u0e48\u0e32\u0e22\u0e41\u0e25\u0e30\u0e2d\u0e32\u0e08\u0e2a\u0e48\u0e07\u0e02\u0e49\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e1a\u0e2d\u0e01\u0e01\u0e25\u0e48\u0e32\u0e27\u0e14\u0e49\u0e27\u0e22) Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "author": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Meridian_Gate,_Hue_(I).jpg",
-    "alt": "The Meridian Gate (Vietnamese: Ng\u1ecd M\u00f4n, Chinese character: \u5348\u9580), also known as the South Gate, is the main gate to the Imperial City, Hu\u1ebf, located within the citadel of Hu\u1ebf.",
+    "alt": "The Meridian Gate (Vietnamese: Ngọ Môn, Chinese character: 午門), also known as the South Gate, is the main gate to the Imperial City, Huế, located within the citadel of Huế.",
     "title": "File:Meridian Gate, Hue (I).jpg"
    }
   ],
@@ -2196,7 +2196,7 @@
    {
     "file": "photo-candidates/vietnam-temple-of-literature-1.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Constellation_of_Literature_pavilion,_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0939_3103.jpg",
@@ -2206,7 +2206,7 @@
    {
     "file": "photo-candidates/vietnam-temple-of-literature-2.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Main_gate_of_the_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0929_3068.jpg",
@@ -2216,7 +2216,7 @@
    {
     "file": "photo-candidates/vietnam-temple-of-literature-3.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Dai_Trung_gate,_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0929_3066.jpg",
@@ -2226,7 +2226,7 @@
    {
     "file": "photo-candidates/vietnam-temple-of-literature-4.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Dai_Trung_gate,_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0928_3065.jpg",
@@ -2279,7 +2279,7 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Phong_Nha-Ke_Bang_cave3.jpg",
-    "alt": "One of amazing caves in the Phong Nha-K\u1ebb B\u00e0ng National Park, Vietnam.",
+    "alt": "One of amazing caves in the Phong Nha-Kẻ Bàng National Park, Vietnam.",
     "title": "File:Phong Nha-Ke Bang cave3.jpg"
    }
   ],
@@ -2347,7 +2347,7 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Pho_ga_(noodle_soup_with_chicken),_Hanoi_(6945821707).jpg",
-    "alt": "Ph\u1edf or pho is a Vietnamese noodle soup consisting of broth, rice noodles called b\u00e1nh ph\u1edf, a few herbs, and meat, primarily made with either beef or chicken. Ph\u1edf is a popular street food in Vietnam and",
+    "alt": "Phở or pho is a Vietnamese noodle soup consisting of broth, rice noodles called bánh phở, a few herbs, and meat, primarily made with either beef or chicken. Phở is a popular street food in Vietnam and",
     "title": "File:Pho ga (noodle soup with chicken), Hanoi (6945821707).jpg"
    }
   ],
@@ -2366,8 +2366,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Hanoi_Vietnam_Shrine-at-Ho%C3%A0n-Ki%E1%BA%BFm-Lake-01.jpg",
-    "alt": "Hanoi, Vietnam: Vietnamese woman bringing offerings to a Vietnamese folk religion shrine at Ho\u00e0n Ki\u1ebfm Lake",
-    "title": "File:Hanoi Vietnam Shrine-at-Ho\u00e0n-Ki\u1ebfm-Lake-01.jpg"
+    "alt": "Hanoi, Vietnam: Vietnamese woman bringing offerings to a Vietnamese folk religion shrine at Hoàn Kiếm Lake",
+    "title": "File:Hanoi Vietnam Shrine-at-Hoàn-Kiếm-Lake-01.jpg"
    },
    {
     "file": "photo-candidates/vietnam-hoan-kiem-lake-2.jpg",
@@ -2376,7 +2376,7 @@
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Hoan_Kiem_Lake.jpg",
-    "alt": "Ho\u00e0n Ki\u1ebfm Lake, \"Lake of the Restored Sword\", Hanoi, Vietnam.",
+    "alt": "Hoàn Kiếm Lake, \"Lake of the Restored Sword\", Hanoi, Vietnam.",
     "title": "File:Hanoi, Vietnam, Hoan Kiem Lake.jpg"
    },
    {
@@ -2386,7 +2386,7 @@
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Tree_branches_at_Hoan_Kiem_Lake.jpg",
-    "alt": "Ho\u00e0n Ki\u1ebfm Lake, \"Lake of the Restored Sword\", Hanoi, Vietnam.",
+    "alt": "Hoàn Kiếm Lake, \"Lake of the Restored Sword\", Hanoi, Vietnam.",
     "title": "File:Hanoi, Vietnam, Tree branches at Hoan Kiem Lake.jpg"
    },
    {
@@ -2396,7 +2396,7 @@
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Sunset_at_Hoan_Kiem_Lake.jpg",
-    "alt": "Sunset at Ho\u00e0n Ki\u1ebfm Lake, \"Lake of the Restored Sword\", Hanoi, Vietnam.",
+    "alt": "Sunset at Hoàn Kiếm Lake, \"Lake of the Restored Sword\", Hanoi, Vietnam.",
     "title": "File:Hanoi, Vietnam, Sunset at Hoan Kiem Lake.jpg"
    }
   ],
@@ -2454,7 +2454,7 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Thien-Mu-Temple-and-Pagoda-04.jpg",
-    "alt": "Hue, Vietnam: The Austin A65 Westminster in which Vietnamese Mahayana Buddhist monk Th\u00edch Qu\u1ea3ng \u0110\u1ee9c travelled to his self-immolationat a busy Saigon road intersection on 11 June 1963.",
+    "alt": "Hue, Vietnam: The Austin A65 Westminster in which Vietnamese Mahayana Buddhist monk Thích Quảng Đức travelled to his self-immolationat a busy Saigon road intersection on 11 June 1963.",
     "title": "File:Hue Vietnam Thien-Mu-Temple-and-Pagoda-04.jpg"
    }
   ],
@@ -2473,8 +2473,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-02.jpg",
-    "alt": "H\u1ed9i An (Vietnam) \u2013 World Heritage Site Hoi An Ancient Town \u2013 Ch\u00f9a C\u1ea7u, \u201cJapanese Covered Bridge\u201d with temple \u2013 view from a southern bridge",
-    "title": "File:H\u1ed9i An, Ch\u00f9a C\u1ea7u, 2020-01 CN-02.jpg"
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – Chùa Cầu, “Japanese Covered Bridge” with temple – view from a southern bridge",
+    "title": "File:Hội An, Chùa Cầu, 2020-01 CN-02.jpg"
    },
    {
     "file": "photo-candidates/vietnam-japanese-bridge-hoi-an-2.jpg",
@@ -2483,8 +2483,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-01.jpg",
-    "alt": "H\u1ed9i An (Vietnam) \u2013 World Heritage Site Hoi An Ancient Town \u2013 Ch\u00f9a C\u1ea7u, \u201cJapanese Covered Bridge\u201d with temple \u2013 view from a southern bridge",
-    "title": "File:H\u1ed9i An, Ch\u00f9a C\u1ea7u, 2020-01 CN-01.jpg"
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – Chùa Cầu, “Japanese Covered Bridge” with temple – view from a southern bridge",
+    "title": "File:Hội An, Chùa Cầu, 2020-01 CN-01.jpg"
    },
    {
     "file": "photo-candidates/vietnam-japanese-bridge-hoi-an-3.jpg",
@@ -2493,8 +2493,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-03.jpg",
-    "alt": "H\u1ed9i An (Vietnam) \u2013 World Heritage Site Hoi An Ancient Town \u2013 Ch\u00f9a C\u1ea7u, \u201cJapanese Covered Bridge\u201d with temple \u2013 view from a southern bridge",
-    "title": "File:H\u1ed9i An, Ch\u00f9a C\u1ea7u, 2020-01 CN-03.jpg"
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – Chùa Cầu, “Japanese Covered Bridge” with temple – view from a southern bridge",
+    "title": "File:Hội An, Chùa Cầu, 2020-01 CN-03.jpg"
    },
    {
     "file": "photo-candidates/vietnam-japanese-bridge-hoi-an-4.jpg",
@@ -2503,8 +2503,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-04.jpg",
-    "alt": "H\u1ed9i An (Vietnam) \u2013 Ch\u00f9a C\u1ea7u, \u201cJapanese Bridge\u201d with temple \u2013 eastern bridge portal",
-    "title": "File:H\u1ed9i An, Ch\u00f9a C\u1ea7u, 2020-01 CN-04.jpg"
+    "alt": "Hội An (Vietnam) – Chùa Cầu, “Japanese Bridge” with temple – eastern bridge portal",
+    "title": "File:Hội An, Chùa Cầu, 2020-01 CN-04.jpg"
    }
   ],
   "status": "done"
@@ -2518,22 +2518,22 @@
    {
     "file": "photo-candidates/vietnam-tam-coc-1.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Goats_in_Ninh_H%E1%BA%A3i,_Ninh_Binh_province,_Vietnam,_20240201_1521_4871.jpg",
-    "alt": "Goats in Ninh H\u1ea3i village, Ninh Binh province, Vietnam",
-    "title": "File:Goats in Ninh H\u1ea3i, Ninh Binh province, Vietnam, 20240201 1521 4871.jpg"
+    "alt": "Goats in Ninh Hải village, Ninh Binh province, Vietnam",
+    "title": "File:Goats in Ninh Hải, Ninh Binh province, Vietnam, 20240201 1521 4871.jpg"
    },
    {
     "file": "photo-candidates/vietnam-tam-coc-2.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Sunset_in_Ninh_H%E1%BA%A3i,_Ninh_Binh_province,_Vietnam,_20240202_1724_5415.jpg",
-    "alt": "Sunset in Ninh H\u1ea3i, Ninh Binh province, Vietnam",
-    "title": "File:Sunset in Ninh H\u1ea3i, Ninh Binh province, Vietnam, 20240202 1724 5415.jpg"
+    "alt": "Sunset in Ninh Hải, Ninh Binh province, Vietnam",
+    "title": "File:Sunset in Ninh Hải, Ninh Binh province, Vietnam, 20240202 1724 5415.jpg"
    },
    {
     "file": "photo-candidates/vietnam-tam-coc-3.jpg",
@@ -2548,12 +2548,12 @@
    {
     "file": "photo-candidates/vietnam-tam-coc-4.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Tam_Coc_Road_in_Ninh_H%E1%BA%A3i,_Ninh_Binh_province,_Vietnam,_20240201_1442_4797.jpg",
-    "alt": "Tam Coc Road in Ninh H\u1ea3i, Ninh Binh province, Vietnam",
-    "title": "File:Tam Coc Road in Ninh H\u1ea3i, Ninh Binh province, Vietnam, 20240201 1442 4797.jpg"
+    "alt": "Tam Coc Road in Ninh Hải, Ninh Binh province, Vietnam",
+    "title": "File:Tam Coc Road in Ninh Hải, Ninh Binh province, Vietnam, 20240201 1442 4797.jpg"
    }
   ],
   "status": "done"
@@ -2626,7 +2626,7 @@
    {
     "file": "photo-candidates/indonesia-mount-bromo-2.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Batok,_view_from_Bromo_volcano,_Java,_Indonesia,_20220820_0539_9409.jpg",
@@ -2665,7 +2665,7 @@
    {
     "file": "photo-candidates/indonesia-ijen-crater-1.jpg",
     "source": "commons",
-    "author": "S\u00e9mhur (talk)",
+    "author": "Sémhur (talk)",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Sulfur_mining_in_Kawah_Ijen_-_Indonesia_-_20110608.jpg",
@@ -2685,7 +2685,7 @@
    {
     "file": "photo-candidates/indonesia-ijen-crater-3.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Crater_of_Kawah_Ijen_volcano,_East_Java,_Indonesia,_20220821_0613_9738.jpg",
@@ -2695,7 +2695,7 @@
    {
     "file": "photo-candidates/indonesia-ijen-crater-4.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Crater_of_Kawah_Ijen_volcano,_East_Java,_Indonesia,_20220821_0612_9731.jpg",
@@ -2724,7 +2724,7 @@
    {
     "file": "photo-candidates/indonesia-komodo-dragon-2.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Varanus_komodoensis,_Komodo_Island,_Indonesia,_20250822_1319_2749.jpg",
@@ -2734,7 +2734,7 @@
    {
     "file": "photo-candidates/indonesia-komodo-dragon-3.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Varanus_komodoensis,_Komodo_Island,_Indonesia,_20250822_1332_2808.jpg",
@@ -2763,7 +2763,7 @@
    {
     "file": "photo-candidates/indonesia-padar-island-1.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0929_2659.jpg",
@@ -2773,7 +2773,7 @@
    {
     "file": "photo-candidates/indonesia-padar-island-2.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0906_2625.jpg",
@@ -2783,7 +2783,7 @@
    {
     "file": "photo-candidates/indonesia-padar-island-3.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0911_2638.jpg",
@@ -2793,7 +2793,7 @@
    {
     "file": "photo-candidates/indonesia-padar-island-4.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0948_2670.jpg",
@@ -2812,7 +2812,7 @@
    {
     "file": "photo-candidates/indonesia-ubud-monkey-forest-1.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Macaca_fascicularis,_Ubud_Monkey_Forest,_Bali,_20220822_1012_9935.jpg",
@@ -2822,7 +2822,7 @@
    {
     "file": "photo-candidates/indonesia-ubud-monkey-forest-2.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Macaca_fascicularis,_Ubud_Monkey_Forest,_Bali,_20220822_1014_9940.jpg",
@@ -2832,7 +2832,7 @@
    {
     "file": "photo-candidates/indonesia-ubud-monkey-forest-3.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Macaca_fascicularis,_Ubud_Monkey_Forest,_Bali,_20220822_1053_0056.jpg",
@@ -2861,7 +2861,7 @@
    {
     "file": "photo-candidates/indonesia-tanah-lot-1.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Tanah_Lot,_Bali,_Indonesia,_20220827_0957_1103.jpg",
@@ -2871,7 +2871,7 @@
    {
     "file": "photo-candidates/indonesia-tanah-lot-2.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Tanah_Lot,_Bali,_Indonesia,_20220827_0959_1118.jpg",
@@ -2891,7 +2891,7 @@
    {
     "file": "photo-candidates/indonesia-tanah-lot-4.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Tanah_Lot,_Bali,_Indonesia,_20220827_1008_1159.jpg",
@@ -2910,7 +2910,7 @@
    {
     "file": "photo-candidates/indonesia-uluwatu-temple-1.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Luhur_Uluwatu_Temple,_Bali,_20220826_0953_1016.jpg",
@@ -2930,7 +2930,7 @@
    {
     "file": "photo-candidates/indonesia-uluwatu-temple-3.jpg",
     "source": "commons",
-    "author": "Jakub Ha\u0142un",
+    "author": "Jakub Hałun",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Cliffs_of_Uluwatu,_Bali,_Indonesia,_20220826_1006_1038.jpg",
@@ -3366,7 +3366,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Ba%C3%B1os_Romanos,_Bath,_Inglaterra,_2014-08-12,_DD_39-41_HDR.JPG",
     "alt": "View of the Great Bath, part of the Roman Baths complex, a site of historical interest in the city of Bath, England. The baths, based on the local hot springs, were built during the Roman occupation o",
-    "title": "File:Ba\u00f1os Romanos, Bath, Inglaterra, 2014-08-12, DD 39-41 HDR.JPG"
+    "title": "File:Baños Romanos, Bath, Inglaterra, 2014-08-12, DD 39-41 HDR.JPG"
    },
    {
     "file": "photo-candidates/uk-roman-baths-3.jpg",
@@ -3381,11 +3381,11 @@
    {
     "file": "photo-candidates/uk-roman-baths-4.jpg",
     "source": "commons",
-    "author": "Fernando Losada Rodr\u00edguez",
+    "author": "Fernando Losada Rodríguez",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:The_Roman_Baths.011_-_Bath.jpg",
-    "alt": "Ba\u00f1os romanos de Bath, en Somerset (Inglaterra, Reino Unido).",
+    "alt": "Baños romanos de Bath, en Somerset (Inglaterra, Reino Unido).",
     "title": "File:The Roman Baths.011 - Bath.jpg"
    }
   ],
@@ -3600,7 +3600,7 @@
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_(14).JPG",
-    "alt": "Giant\u2019s Causeway, Northern Ireland. Hexagonal basalts.",
+    "alt": "Giant’s Causeway, Northern Ireland. Hexagonal basalts.",
     "title": "File:Giant's Causeway (14).JPG"
    },
    {
@@ -3895,7 +3895,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Notre-Dame,_Montreal,_Canad%C3%A1,_2017-08-12,_DD_22-24_HDR.jpg",
     "alt": "Interior of the Notre-Dame Basilica, located in the historic district of Old Montreal, in Montreal, Quebec, Canada. The interior of the basilica, built in Gothic Revival style, is impressive with vivi",
-    "title": "File:Bas\u00edlica de Notre-Dame, Montreal, Canad\u00e1, 2017-08-12, DD 22-24 HDR.jpg"
+    "title": "File:Basílica de Notre-Dame, Montreal, Canadá, 2017-08-12, DD 22-24 HDR.jpg"
    },
    {
     "file": "photo-candidates/canada-notre-dame-basilica-2.jpg",
@@ -3905,7 +3905,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Notre-Dame,_Montreal,_Canad%C3%A1,_2017-08-12,_DD_28-30_HDR.jpg",
     "alt": "Interior of the Notre-Dame Basilica, located in the historic district of Old Montreal, in Montreal, Quebec, Canada. The interior of the basilica, built in Gothic Revival style, is impressive with vivi",
-    "title": "File:Bas\u00edlica de Notre-Dame, Montreal, Canad\u00e1, 2017-08-12, DD 28-30 HDR.jpg"
+    "title": "File:Basílica de Notre-Dame, Montreal, Canadá, 2017-08-12, DD 28-30 HDR.jpg"
    },
    {
     "file": "photo-candidates/canada-notre-dame-basilica-3.jpg",
@@ -3925,7 +3925,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Notre-Dame,_Montreal,_Canad%C3%A1,_2017-08-12,_DD_10-12_HDR.jpg",
     "alt": "Interior of the Notre-Dame Basilica, located in the historic district of Old Montreal, in Montreal, Quebec, Canada. The interior of the basilica, built in Gothic Revival style, is impressive with vivi",
-    "title": "File:Bas\u00edlica de Notre-Dame, Montreal, Canad\u00e1, 2017-08-12, DD 10-12 HDR.jpg"
+    "title": "File:Basílica de Notre-Dame, Montreal, Canadá, 2017-08-12, DD 10-12 HDR.jpg"
    }
   ],
   "status": "done"
@@ -3939,27 +3939,27 @@
    {
     "file": "photo-candidates/canada-old-quebec-1.jpg",
     "source": "commons",
-    "author": "Wilfredo Rodr\u00edguez (Wilfredor)",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
     "license": "CC0",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "page": "https://commons.wikimedia.org/wiki/File:Petit_Champlain_at_night,_Quebec_city.jpg",
-    "alt": "Quartier du Petit Champlain is a small commercial zone in Quebec City, Quebec, Canada. It is located in the neighbourhood of Vieux-Qu\u00e9bec\u2013Cap-Blanc\u2013colline Parlementaire in the borough of La Cit\u00e9-Limo",
+    "alt": "Quartier du Petit Champlain is a small commercial zone in Quebec City, Quebec, Canada. It is located in the neighbourhood of Vieux-Québec–Cap-Blanc–colline Parlementaire in the borough of La Cité-Limo",
     "title": "File:Petit Champlain at night, Quebec city.jpg"
    },
    {
     "file": "photo-candidates/canada-old-quebec-2.jpg",
     "source": "commons",
-    "author": "Wilfredo Rodr\u00edguez (Wilfredor)",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
     "license": "CC0",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "page": "https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_from_a_street_in_Old_Quebec.jpg",
-    "alt": "The Ch\u00e2teau Frontenac from a street of Vieux-Qu\u00e9bec. Quebec City, Quebec, Canada.",
+    "alt": "The Château Frontenac from a street of Vieux-Québec. Quebec City, Quebec, Canada.",
     "title": "File:Chateau Frontenac from a street in Old Quebec.jpg"
    },
    {
     "file": "photo-candidates/canada-old-quebec-3.jpg",
     "source": "commons",
-    "author": "Wilfredo Rodr\u00edguez (Wilfredor)",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
     "license": "CC0",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "page": "https://commons.wikimedia.org/wiki/File:Night_view_of_Boulevard_Champlain_in_Old_Quebec.jpg",
@@ -3973,7 +3973,7 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Quebec_City.jpg",
-    "alt": "Qu\u00e9bec City seen from Terrasse de L\u00e9vis, Canada",
+    "alt": "Québec City seen from Terrasse de Lévis, Canada",
     "title": "File:Panorama of Quebec City.jpg"
    }
   ],
@@ -4008,11 +4008,11 @@
    {
     "file": "photo-candidates/canada-niagara-falls-3.jpg",
     "source": "commons",
-    "author": "Pierre Andr\u00e9",
+    "author": "Pierre André",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Canadian_Niagara_Wonder_at_Horseshoe_Falls_,_Ontario_in_2017.jpg",
-    "alt": "Canadian Niagara Wonder \u00e0 Niagara Falls, Ontario",
+    "alt": "Canadian Niagara Wonder à Niagara Falls, Ontario",
     "title": "File:Canadian Niagara Wonder at Horseshoe Falls , Ontario in 2017.jpg"
    },
    {
@@ -4135,7 +4135,7 @@
    {
     "file": "photo-candidates/canada-capilano-bridge-1.jpg",
     "source": "commons",
-    "author": "Markus S\u00e4ynevirta",
+    "author": "Markus Säynevirta",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Capilano_Suspension_Bridge,_Vancouver,_Canada_(July_2016)_1.jpg",
@@ -4194,7 +4194,7 @@
    {
     "file": "photo-candidates/canada-peyto-lake-2.jpg",
     "source": "commons",
-    "author": "Jakub Fry\u0161",
+    "author": "Jakub Fryš",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Peyto_Lake_in_winter.jpg",
@@ -4233,7 +4233,7 @@
    {
     "file": "photo-candidates/canada-athabasca-falls-1.jpg",
     "source": "commons",
-    "author": "Jakub Fry\u0161",
+    "author": "Jakub Fryš",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Athabasca_Falls_-_Jasper.jpg",
@@ -4296,7 +4296,7 @@
     "license": "CC0",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "page": "https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_and_the_far_shore_from_a_lookout,_Hopewell_Rocks,_Hopewell_Cape,_New_Brunswick.jpg",
-    "alt": "Bay of Fundy and the far shore from a lookout, Hopewell Rocks, Hopewell Cape, New Brunswick. In the National Ecological Framework for Canada, this image was captured in the Chignecto\u2013Minas Shore Ecodi",
+    "alt": "Bay of Fundy and the far shore from a lookout, Hopewell Rocks, Hopewell Cape, New Brunswick. In the National Ecological Framework for Canada, this image was captured in the Chignecto–Minas Shore Ecodi",
     "title": "File:Bay of Fundy and the far shore from a lookout, Hopewell Rocks, Hopewell Cape, New Brunswick.jpg"
    },
    {
@@ -4306,7 +4306,7 @@
     "license": "CC0",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "page": "https://commons.wikimedia.org/wiki/File:Sea_stack_seen_through_spruce_with_the_Bay_of_Fundy_beyond,_Hopewell_Rocks,_Hopewell_Cape,_New_Brunswick.jpg",
-    "alt": "Sea stack seen through spruce with the Bay of Fundy beyond, Hopewell Rocks, Hopewell Cape, New Brunswick. In the National Ecological Framework for Canada, this image was captured in the Chignecto\u2013Mina",
+    "alt": "Sea stack seen through spruce with the Bay of Fundy beyond, Hopewell Rocks, Hopewell Cape, New Brunswick. In the National Ecological Framework for Canada, this image was captured in the Chignecto–Mina",
     "title": "File:Sea stack seen through spruce with the Bay of Fundy beyond, Hopewell Rocks, Hopewell Cape, New Brunswick.jpg"
    },
    {
@@ -4316,7 +4316,7 @@
     "license": "CC0",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "page": "https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_shore_seen_through_spruce_from_a_lookout,_Hopewell_Rocks,_Hopewell_Cape,_New_Brunswick.jpg",
-    "alt": "Bay of Fundy shore seen through spruce from a lookout, Hopewell Rocks, Hopewell Cape, New Brunswick. In the National Ecological Framework for Canada, this image was captured in the Chignecto\u2013Minas Sho",
+    "alt": "Bay of Fundy shore seen through spruce from a lookout, Hopewell Rocks, Hopewell Cape, New Brunswick. In the National Ecological Framework for Canada, this image was captured in the Chignecto–Minas Sho",
     "title": "File:Bay of Fundy shore seen through spruce from a lookout, Hopewell Rocks, Hopewell Cape, New Brunswick.jpg"
    }
   ],
@@ -4375,72 +4375,548 @@
   "search": "Vigeland Sculpture Park, Frogner Park, Oslo, Norway",
   "prefix": "norway-oslo-vigeland-park",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-vigeland-park-1.jpg",
+    "source": "commons",
+    "author": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vigeland_Sculpture_Park_-_Panoramic_view_towards_the_Monolith,_Oslo,_Norway.jpg",
+    "alt": "Panoramic view of Vigeland Sculpture Park (Frognerparken) from the Monolith plateau, showing the main axis, the fountain, the sundial and the surrounding sculptures, Oslo, Norway.",
+    "title": "File:Vigeland Sculpture Park - Panoramic view towards the Monolith, Oslo, Norway.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-vigeland-park-2.jpg",
+    "source": "commons",
+    "author": "Tim Adams",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sculptures_in_Vigeland_Installation_in_Frogner_Park_in_Oslo_Norway.png",
+    "alt": "Sculptures in Vigeland Installation in Frogner Park in Oslo Norway, with view of park and autumn foliage",
+    "title": "File:Sculptures in Vigeland Installation in Frogner Park in Oslo Norway.png"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-vigeland-park-3.jpg",
+    "source": "commons",
+    "author": "Tim Adams",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sculpture_of_woman_with_autumn_foliage_in_Vigeland_Installation_in_Frogner_Park_in_Oslo_Norway.png",
+    "alt": "Sculpture of woman with autumn foliage in Vigeland Installation in Frogner Park in Oslo Norway",
+    "title": "File:Sculpture of woman with autumn foliage in Vigeland Installation in Frogner Park in Oslo Norway.png"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-vigeland-park-4.jpg",
+    "source": "commons",
+    "author": "Joetography LLC",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Monolith_Plateau,_Frogner_Park,_Oslo,_Norway_-_52679734198.jpg",
+    "alt": "The Monolith Plateau is a platform in the north of Frogner Park made of steps that houses the Monolith totem itself. 36 figure groups reside on the elevation, representing a “circle of life” theme.fro",
+    "title": "File:The Monolith Plateau, Frogner Park, Oslo, Norway - 52679734198.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
-  "search": "Oslo Opera House, Bj\u00f8rvika, Oslo, Norway",
+  "search": "Oslo Opera House, Bjørvika, Oslo, Norway",
   "prefix": "norway-oslo-opera-house",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-opera-house-1.jpg",
+    "source": "commons",
+    "author": "Pierre Blaché",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_House_-_2025.jpg",
+    "alt": "Oslo Opera House",
+    "title": "File:Oslo Opera House - 2025.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-opera-house-2.jpg",
+    "source": "commons",
+    "author": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_House_2023_1.jpg",
+    "alt": "Oslo Opera House",
+    "title": "File:Oslo Opera House 2023 1.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-opera-house-3.jpg",
+    "source": "commons",
+    "author": "Beata May",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_house_(2015)(2).jpg",
+    "alt": "Oslo Opera house",
+    "title": "File:Oslo Opera house (2015)(2).jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-opera-house-4.jpg",
+    "source": "commons",
+    "author": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_House_(Den_Norske_Opera_%26_Ballett),_Norway.jpg",
+    "alt": "The Oslo Opera House (Den Norske Opera &amp; Ballett), designed by the Norwegian architectural firm Snøhetta and inaugurated in 2008, seen from the west.",
+    "title": "File:Oslo Opera House (Den Norske Opera & Ballett), Norway.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Akershus Fortress, Oslo, Norway",
   "prefix": "norway-oslo-akershus-fortress",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-akershus-fortress-1.jpg",
+    "source": "commons",
+    "author": "Pudelek (Marcin Szala)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Akershus_festning.jpg",
+    "alt": "Akershus Castle in Oslo, Norway.",
+    "title": "File:Akershus festning.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-akershus-fortress-2.jpg",
+    "source": "commons",
+    "author": "Alhill42",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Armour_Akershus_Fortress_Oslo.jpg",
+    "alt": "Armour at Akershus Fortress or Akershus Castle in Olso, Norway",
+    "title": "File:Armour Akershus Fortress Oslo.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-akershus-fortress-3.jpg",
+    "source": "commons",
+    "author": "Geir Hval (www.MacWhale.eu)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aker_Brygge_Akershus_Festning_Pipervika_Oslo_Norway_(2021.03.17).jpg",
+    "alt": "Aker Brygge med Akershus Festning i mars, Oslo",
+    "title": "File:Aker Brygge Akershus Festning Pipervika Oslo Norway (2021.03.17).jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-akershus-fortress-4.jpg",
+    "source": "commons",
+    "author": "Richard Mortel from Riyadh, Saudi Arabia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway_at_Akershus_Fortress,_Oslo_(36297383982).jpg",
+    "alt": "Flag of Norway at Akershus Fortress, Oslo",
+    "title": "File:Flag of Norway at Akershus Fortress, Oslo (36297383982).jpg"
+   }
+  ],
+  "status": "done"
  },
  {
-  "search": "Munch Museum, Bj\u00f8rvika, Oslo, Norway",
+  "search": "Munch Museum, Bjørvika, Oslo, Norway",
   "prefix": "norway-oslo-munch-museum",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-munch-museum-1.jpg",
+    "source": "commons",
+    "author": "JPBennett1",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oslo_NORWAY_2025-05-29_M%C3%A5ke_seagull_Bj%C3%B8rvika_Opera_house_Munch_Museum_(Flickr_photo_by_JP_Bennett_84_of_109).jpg",
+    "alt": "Photo taken in Oslo, Norway, in late May, early June 2025, copied from the Flickr album Oslo Spring 2025 by JP Bennett",
+    "title": "File:Oslo NORWAY 2025-05-29 Måke seagull Bjørvika Opera house Munch Museum (Flickr photo by JP Bennett 84 of 109).jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-munch-museum-2.jpg",
+    "source": "commons",
+    "author": "JPBennett1",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oslo_NORWAY_2025-06-02_Bj%C3%B8rvika_Munchmuseeet_Edvard_Munch_Museum_pariserhjul_Ferris_wheel_etc_(Flickr_photo_by_JP_Bennett_108_of_109).jpg",
+    "alt": "Photo taken in Oslo, Norway, in late May, early June 2025, copied from the Flickr album Oslo Spring 2025 by JP Bennett",
+    "title": "File:Oslo NORWAY 2025-06-02 Bjørvika Munchmuseeet Edvard Munch Museum pariserhjul Ferris wheel etc (Flickr photo by JP Bennett 108 of 109).jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-munch-museum-3.jpg",
+    "source": "commons",
+    "author": "Asav",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Munch-museet_Bj%C3%B8rvika_2021_HDR.jpg",
+    "alt": "The Edvard Munch art museum in Oslo, Norway",
+    "title": "File:Munch-museet Bjørvika 2021 HDR.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-munch-museum-4.jpg",
+    "source": "commons",
+    "author": "Wolfmann",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AKERSHUS_Fortress_Area_Oslo_Norway_FORSVARSMUSEET_Grev_Wedels_pl_Artillerimagasinet_1870_Gamle_kanoner_Old_guns_cannons_ytre_festning_etc_Munch_Museum_Bj%C3%B8rvika_2022-03-01_IMG_8782.jpg",
+    "alt": "Photo of the old brick buildings and other structures at the Akershus Fortress military area in Oslo, Norway: Grev Wedels Square, a street address for several buildings at Akershus, with cobblestone p",
+    "title": "File:AKERSHUS Fortress Area Oslo Norway FORSVARSMUSEET Grev Wedels pl Artillerimagasinet 1870 Gamle kanoner Old guns cannons ytre festning etc Munch Museum Bjørvika 2022-03-01 IMG 8782.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
-  "search": "Fram Museum, Bygd\u00f8y, Oslo, Norway",
+  "search": "Fram Museum, Bygdøy, Oslo, Norway",
   "prefix": "norway-oslo-fram-museum",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-fram-museum-1.jpg",
+    "source": "commons",
+    "author": "Pudelek (Marcin Szala)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fram_Museum_in_Oslo.JPG",
+    "alt": "Fram Museum in Oslo, Norway.",
+    "title": "File:Fram Museum in Oslo.JPG"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-fram-museum-2.jpg",
+    "source": "commons",
+    "author": "Helge Høifødt",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Fram_Museum_and_Norw_Maritime_Museum.JPG",
+    "alt": "Fram Museum (right) and Norwegian Maritime Museum (Norw. Norsk Sjøfartsmuseum) (left), Bygdøy, Oslo",
+    "title": "File:Fram Museum and Norw Maritime Museum.JPG"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-fram-museum-3.jpg",
+    "source": "commons",
+    "author": "Bjoertvedt",
+    "license": "CC BY-SA 3.0 no",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/no/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Frammuseet_rk_168599_FRAM_IMG_0057.JPG",
+    "alt": "Detalj fra polarskipet FRAM i Frammuseet på Bygdøy, Oslo. Dette er stålwiren til dybdemåling.",
+    "title": "File:Frammuseet rk 168599 FRAM IMG 0057.JPG"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-fram-museum-4.jpg",
+    "source": "commons",
+    "author": "Bjoertvedt",
+    "license": "CC BY-SA 3.0 no",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/no/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Frammuseet_rk_168599_FRAM_IMG_0058.JPG",
+    "alt": "Detalj fra polarskipet FRAM i Frammuseet på Bygdøy, Oslo. Dette er stplwiren til dybdemåling.",
+    "title": "File:Frammuseet rk 168599 FRAM IMG 0058.JPG"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Holmenkollen ski jump, Oslo, Norway",
   "prefix": "norway-oslo-holmenkollen",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-holmenkollen-1.jpg",
+    "source": "commons",
+    "author": "Kvtvfinn",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holmenkollen_ski-jump_Oslo_Norway.jpg",
+    "alt": "Holmenkollen ski-jump Oslo Norway",
+    "title": "File:Holmenkollen ski-jump Oslo Norway.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-holmenkollen-2.jpg",
+    "source": "commons",
+    "author": "EuroVizion from NYC",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:~181-19._--60-1c-113_-_Holmenkollen_Ski_Jump_-_Oslo,_Norway_1987.jpg",
+    "alt": "~181/19. //60/1c/113 - Holmenkollen Ski Jump / Oslo, Norway 1987",
+    "title": "File:~181-19. --60-1c-113 - Holmenkollen Ski Jump - Oslo, Norway 1987.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-holmenkollen-3.jpg",
+    "source": "commons",
+    "author": "Domenico Convertini from Zurich, Schweiz",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holmenkollen,_Oslo,_Norway_(36403417921).jpg",
+    "alt": "Holmenkollen, Oslo, Norway",
+    "title": "File:Holmenkollen, Oslo, Norway (36403417921).jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-holmenkollen-4.jpg",
+    "source": "commons",
+    "author": "Domenico Convertini from Zurich, Schweiz",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holmenkollen,_Oslo,_Norway_(36144406530).jpg",
+    "alt": "Holmenkollen, Oslo, Norway",
+    "title": "File:Holmenkollen, Oslo, Norway (36144406530).jpg"
+   }
+  ],
+  "status": "done"
  },
  {
-  "search": "Norwegian Museum of Cultural History, Bygd\u00f8y, Oslo, Norway",
+  "search": "Norwegian Museum of Cultural History, Bygdøy, Oslo, Norway",
   "prefix": "norway-oslo-folk-museum",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-folk-museum-1.jpg",
+    "source": "commons",
+    "author": "Peulle",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Norsk_Folkemuseum_Utstillingsbygning.jpg",
+    "alt": "Exhibition building of the Norwegian Museum of Cultural History.",
+    "title": "File:Norsk Folkemuseum Utstillingsbygning.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-folk-museum-2.jpg",
+    "source": "commons",
+    "author": "James Cridland from London, UK",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Norsk_folkemuseum_0.jpg",
+    "alt": "This view from Norsk folkemuseum in Oslo includes a (pinkish) townhouse from Oslo built in the 1600s (and the only half-timbered house preserved from the town, which was called Christiania in those da",
+    "title": "File:Norsk folkemuseum 0.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-folk-museum-3.jpg",
+    "source": "commons",
+    "author": "Richard Mortel from Riyadh, Saudi Arabia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Loft_storehouse,_ca._1300,_Norsk_Folkemuseum,_Oslo_(2)_(35658640323).jpg",
+    "alt": "Loft storehouse, ca. 1300, Norsk Folkemuseum, Oslo (2)",
+    "title": "File:Loft storehouse, ca. 1300, Norsk Folkemuseum, Oslo (2) (35658640323).jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-folk-museum-4.jpg",
+    "source": "commons",
+    "author": "Francesco Bini",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Norsk_Folkemuseum,_strada_di_christiania,_01.jpg",
+    "alt": "Norsk Folkemuseum",
+    "title": "File:Norsk Folkemuseum, strada di christiania, 01.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "National Museum of Norway, Oslo",
   "prefix": "norway-oslo-national-museum",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-national-museum-1.jpg",
+    "source": "commons",
+    "author": "Erik Werenskiold",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Erik_Werenskiold_-_Peasant_Burial_-_Google_Art_Project.jpg",
+    "alt": "Peasant Burial, oil painting by Norwegian painter Erik Werenskiold, 1885. High resolution scan.",
+    "title": "File:Erik Werenskiold - Peasant Burial - Google Art Project.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-national-museum-2.jpg",
+    "source": "commons",
+    "author": "Emanuel Vigeland",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Emanuel_Vigeland_-_Adam_and_Eve,_c1897_-_Nasjonalmuseet_for_kunst,_arkitektur_og_design.jpg",
+    "alt": "fall of man",
+    "title": "File:Emanuel Vigeland - Adam and Eve, c1897 - Nasjonalmuseet for kunst, arkitektur og design.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-national-museum-3.jpg",
+    "source": "commons",
+    "author": "Wolfmann",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nasjonalmuseet_for_kunst,_arkitektur_og_design_(National_Museum_of_Norway_building_opened_2022)_fa%C3%A7ade_facing_northwest_Dronning_Mauds_gate_Operatunnelen_OSLO_Norway_2025-12-21_IMG_6184.jpg",
+    "alt": "National Museum of Norway (Norwegian: Nasjonalmuseet for kunst) in Oslo, Norway. Wide-angle photo of the Norwegian slate-clad façade facing northwest, taken from the intersection of Dronning Mauds gat",
+    "title": "File:Nasjonalmuseet for kunst, arkitektur og design (National Museum of Norway building opened 2022) façade facing northwest Dronning Mauds gate Operatunnelen OSLO Norway 2025-12-21 IMG 6184.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-national-museum-4.jpg",
+    "source": "commons",
+    "author": "Bjørn Erik Pedersen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Nasjonalgalleriet_oslo.jpg",
+    "alt": "The national gallery in Oslo, Norway. Architects: Heinrich Ernst Schirmer and Adolf Schirmer. The building was finished in 1882. This is a protected building as of January 2012",
+    "title": "File:Nasjonalgalleriet oslo.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Ekebergparken sculpture park, Oslo, Norway",
   "prefix": "norway-oslo-ekebergparken",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
-  "search": "Hoved\u00f8ya island, Oslofjord, Oslo, Norway",
+  "search": "Hovedøya island, Oslofjord, Oslo, Norway",
   "prefix": "norway-oslo-hovedoya",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-hovedoya-1.jpg",
+    "source": "commons",
+    "author": "Bjoertvedt",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vicia_cracca_fuglevikke_IMG_8799_hoved%C3%B6ya.JPG",
+    "alt": "Photo of plant specie at the Hovedøya island, inner Oslofjord, Oslo municipality (Norway)",
+    "title": "File:Vicia cracca fuglevikke IMG 8799 hovedöya.JPG"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-hovedoya-2.jpg",
+    "source": "commons",
+    "author": "Bjoertvedt",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anchusa_officinalis_oksetunge_IMG_8849_hoved%C3%B6ya.JPG",
+    "alt": "Photo of plant specie at the Hovedøya island, inner Oslofjord, Oslo municipality (Norway)",
+    "title": "File:Anchusa officinalis oksetunge IMG 8849 hovedöya.JPG"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-hovedoya-3.jpg",
+    "source": "commons",
+    "author": "Bjoertvedt",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anchusa_officinalis_oksetunge_IMG_8847_hoved%C3%B6ya.JPG",
+    "alt": "Photo of plant specie at the Hovedøya island, inner Oslofjord, Oslo municipality (Norway)",
+    "title": "File:Anchusa officinalis oksetunge IMG 8847 hovedöya.JPG"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-hovedoya-4.jpg",
+    "source": "commons",
+    "author": "Bjoertvedt",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vicia_cracca_fuglevikke_IMG_8798_hoved%C3%B6ya.JPG",
+    "alt": "Photo of plant specie at the Hovedøya island, inner Oslofjord, Oslo municipality (Norway)",
+    "title": "File:Vicia cracca fuglevikke IMG 8798 hovedöya.JPG"
+   }
+  ],
+  "status": "done"
  },
  {
-  "search": "N\u00e6r\u00f8yfjord, Gudvangen, Norway",
+  "search": "Nærøyfjord, Gudvangen, Norway",
   "prefix": "norway-naeroyfjord",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-naeroyfjord-1.jpg",
+    "source": "commons",
+    "author": "Photochrom Print Collection",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Naerofjord_(i.e.,_N%C3%A6r%C3%B8yfjord)_from_Gudvangen,_Sognefjord,_Norway-LCCN2001700720.jpg",
+    "alt": "",
+    "title": "File:Naerofjord (i.e., Nærøyfjord) from Gudvangen, Sognefjord, Norway-LCCN2001700720.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-naeroyfjord-2.jpg",
+    "source": "commons",
+    "author": "Photochrom Print Collection",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Naerofjord_(i.e.,_N%C3%A6r%C3%B8yfjord)_from_Gudvangen,_Sognefjord,_Norway-LCCN2001700720.tif",
+    "alt": "",
+    "title": "File:Naerofjord (i.e., Nærøyfjord) from Gudvangen, Sognefjord, Norway-LCCN2001700720.tif"
+   },
+   {
+    "file": "photo-candidates/norway-naeroyfjord-3.jpg",
+    "source": "commons",
+    "author": "Rüdiger Stehn from Kiel, Deutschland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Norwegen_1998_(173)_Gudvangen_(36910787030).jpg",
+    "alt": "Fahrt von Gudvangen nach Innvik (Tag 5): Auf der Autofähre Gudvangen - Kaupanger im &lt;a href=\"https://de.wikipedia.org/wiki/Nærøyfjord\" rel=\"noreferrer nofollow\"&gt;Nærøyfjord&lt;/a&gt; - Blick zurü",
+    "title": "File:Norwegen 1998 (173) Gudvangen (36910787030).jpg"
+   },
+   {
+    "file": "photo-candidates/norway-naeroyfjord-4.jpg",
+    "source": "commons",
+    "author": "Rüdiger Stehn from Kiel, Deutschland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Norwegen_1998_(171)_Gudvangen_(36447240154).jpg",
+    "alt": "Fahrt von Gudvangen nach Innvik (Tag 5): die Autofähre nach Kaupanger im Hafen von &lt;a href=\"https://de.wikipedia.org/wiki/Gudvangen\" rel=\"noreferrer nofollow\"&gt;Gudvangen&lt;/a&gt; am Ende des Nær",
+    "title": "File:Norwegen 1998 (171) Gudvangen (36447240154).jpg"
+   }
+  ],
+  "status": "done"
  },
  {
-  "search": "Fl\u00e5m Railway, Fl\u00e5m, Norway",
+  "search": "Flåm Railway, Flåm, Norway",
   "prefix": "norway-flam-railway",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-flam-railway-1.jpg",
+    "source": "commons",
+    "author": "W. Bulach",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:00_2795_Fl%C3%A5m,_a_place_in_Norway.jpg",
+    "alt": "Bahnhof und Hafen von Flåm. Flåm ist ein norwegischer Ort in der Provinz Sogn og Fjordane.und der Endbahnhof der Flåmsbana (Bahnstrecke Flåm – Myrdal).",
+    "title": "File:00 2795 Flåm, a place in Norway.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-flam-railway-2.jpg",
+    "source": "commons",
+    "author": "W. Bulach",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:.00_1230_Fl%C3%A5msbana_und_Bahnhof_von_Fl%C3%A5m,_Norwegen.jpg",
+    "alt": "Flåmsbana locomotive in Flåm station. The Flåmsbana leads from the 866 meter high Myrdal down through the Flåmsdalen to Flåm on the Aurlandsfjord. The railway line of 20.2 kilometers leads through 20 ",
+    "title": "File:.00 1230 Flåmsbana und Bahnhof von Flåm, Norwegen.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-flam-railway-3.jpg",
+    "source": "commons",
+    "author": "Rosser1954",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Flam_Church_and_village,_Norway.jpg",
+    "alt": "Flam Church and village from the Flam - Myrdal Railway, Norway,",
+    "title": "File:Flam Church and village, Norway.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-flam-railway-4.jpg",
+    "source": "commons",
+    "author": "Andrew Bowden from London, United Kingdon",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_from_Fl%C3%A5m_railway.jpg",
+    "alt": "Looking down the Flåmsdalen. This isn't far from Flåm. Taken on day 8 of our fjord based holiday in Norway.",
+    "title": "File:View from Flåm railway.jpg"
+   }
+  ],
+  "status": "done"
  }
 ]
