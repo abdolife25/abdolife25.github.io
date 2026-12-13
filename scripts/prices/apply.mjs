@@ -31,6 +31,10 @@ function fxText(cur, r, rdate, src) {
     case 'RON': return `about ${per.toFixed(2)} lei to $1 (${ref})`;
     case 'NPR': return `about NPR ${fmt(per)} = $1 (${ref})`;
     case 'KHR': return `about ${fmt(Math.round(per / 10) * 10)} riel to $1 (${ref})`;
+    case 'VND': return `about ${fmt(Math.round(per / 100) * 100)} dong to $1 (${ref})`;
+    case 'CAD': return `about CAD ${per.toFixed(2)} = $1 (${ref})`;
+    case 'NOK': return `about NOK ${per.toFixed(2)} = $1 (${ref})`;
+    case 'GBP': return `about £1 = $${r.toFixed(2)} (${ref} was ${r.toFixed(4)})`;
     case 'THB': return `about ${per.toFixed(1)} baht to $1 (${ref})`;
     case 'AED': return `about 3.67 dirhams (AED) per dollar (the dirham is pegged to the dollar)`;
   }

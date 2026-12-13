@@ -5,7 +5,7 @@ import { amountRegex, templateOf } from './lib.mjs';
 
 const POSTS = 'src/content/posts', DB = 'src/data/prices';
 const files = process.argv.slice(2);
-const CUR = [['€1', 'EUR'], ['pesos', 'MXN'], ['dirhams', 'AED'], ['EGP', 'EGP'], ['₹', 'INR'], ['¥', 'JPY'], ['rupiah', 'IDR'], ['lei', 'RON'], ['NPR', 'NPR'], ['riel', 'KHR'], ['baht', 'THB']];
+const CUR = [['€1', 'EUR'], ['pesos', 'MXN'], ['dirhams', 'AED'], ['EGP', 'EGP'], ['₹', 'INR'], ['¥', 'JPY'], ['rupiah', 'IDR'], ['lei', 'RON'], ['NPR', 'NPR'], ['riel', 'KHR'], ['baht', 'THB'], ['dong', 'VND'], ['£1', 'GBP'], ['CAD', 'CAD'], ['NOK', 'NOK']];
 
 for (const f of files) {
   const file = path.join(POSTS, f); let src = fs.readFileSync(file, 'utf8');
@@ -16,7 +16,7 @@ for (const f of files) {
   const conv = noteM[2].match(/converted at (.+?)(?=\.(?:\s|\*|$)|;)/);
   const cur = CUR.find(([k]) => conv[1].includes(k))[1];
   const n = conv[1].match(/[\d,]+(?:\.\d+)?/g).map((x) => Number(x.replace(/,/g, '')));
-  const usdPerLocal = cur === 'EUR' ? n[1] : 1 / n[0];
+  const usdPerLocal = cur === 'EUR' || cur === 'GBP' ? n[1] : 1 / n[0];
   const checked = new Date(noteM[1] + ' UTC').toISOString().slice(0, 10);
   const items = {}; let k = 0;
   // the note: date and the conversion clause become tags

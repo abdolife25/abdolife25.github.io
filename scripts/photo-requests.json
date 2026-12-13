@@ -1990,5 +1990,3344 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "search": "Ha Long Bay, Quang Ninh, Vietnam",
+  "prefix": "vietnam-ha-long-bay",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-ha-long-bay-1.jpg",
+    "source": "commons",
+    "author": "Thomas Hirsch / User:Ravn",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Halong_Bay_in_Vietnam.jpg",
+    "alt": "Hạ Long Bay, in Vietnam.",
+    "title": "File:Halong Bay in Vietnam.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-ha-long-bay-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_sea_from_Titov_Island,_Ha_Long_Bay,_Vietnam,_20240128_1337_3732.jpg",
+    "alt": "View of sea and tourist boats from Titov Island, Ha Long Bay, Vietnam",
+    "title": "File:View of sea from Titov Island, Ha Long Bay, Vietnam, 20240128 1337 3732.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-ha-long-bay-3.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bai_Chay_beach,_Ha_Long,_Vietnam,_20240129_0915_3958.jpg",
+    "alt": "Bai Chay beach, Ha Long, Vietnam",
+    "title": "File:Bai Chay beach, Ha Long, Vietnam, 20240129 0915 3958.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-ha-long-bay-4.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vietnamese_flag_in_Ha_Long_Bay,_Vietnam.jpg",
+    "alt": "Spectacular Ha Long Bay (Halong Bay) in North Vietnam, a UNESCO World Heritage Site.",
+    "title": "File:Vietnamese flag in Ha Long Bay, Vietnam.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Trang An, Ninh Binh, Vietnam",
+  "prefix": "vietnam-trang-an",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-trang-an-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trang_An_Landscape_Complex,_Ninh_Binh_Province,_Vietnam,_20240202_1456_5313.jpg",
+    "alt": "Trang An Landscape Complex, Ninh Binh Province, Vietnam",
+    "title": "File:Trang An Landscape Complex, Ninh Binh Province, Vietnam, 20240202 1456 5313.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-trang-an-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trang_An_Landscape_Complex,_Ninh_Binh_Province,_Vietnam,_20240202_1447_5310.jpg",
+    "alt": "Trang An Landscape Complex, Ninh Binh Province, Vietnam",
+    "title": "File:Trang An Landscape Complex, Ninh Binh Province, Vietnam, 20240202 1447 5310.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-trang-an-3.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vietnam,_Ninh_Binh,_Trang_An_Area.jpg",
+    "alt": "Tràng An scenic area near Ninh Binh, Vietnam with limestone mountains, rivers and wetlands. A UNESCO World Heritage Site since 2014.",
+    "title": "File:Vietnam, Ninh Binh, Trang An Area.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-trang-an-4.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trang_An_Landscape_Complex,_Ninh_Binh_Province,_Vietnam,_20240202_1340_5144.jpg",
+    "alt": "Trang An Landscape Complex, Ninh Binh Province, Vietnam",
+    "title": "File:Trang An Landscape Complex, Ninh Binh Province, Vietnam, 20240202 1340 5144.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Hoi An Ancient Town, Vietnam",
+  "prefix": "vietnam-hoi-an",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-hoi-an-1.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-11.jpg",
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – houses",
+    "title": "File:Hội An, Ancient Town, 2020-01 CN-11.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hoi-an-2.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-06.jpg",
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – houses",
+    "title": "File:Hội An, Ancient Town, 2020-01 CN-06.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hoi-an-3.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-05.jpg",
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – houses",
+    "title": "File:Hội An, Ancient Town, 2020-01 CN-05.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hoi-an-4.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-10.jpg",
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – Tran Phu Street",
+    "title": "File:Hội An, Ancient Town, 2020-01 CN-10.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Imperial City Hue, Vietnam",
+  "prefix": "vietnam-hue-imperial-city",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-hue-imperial-city-1.jpg",
+    "source": "commons",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Hu%C3%A9,_1932_%E2%80%93_La_Ville_Imp%C3%A9riale_%E2%80%93_Vue_a%C3%A9rienne.jpg",
+    "alt": "The aerial view of the Imperial City in Hue 11-9-1932 during the feast in honor of the takeover of Emperor Bảo Đại",
+    "title": "File:Hué, 1932 – La Ville Impériale – Vue aérienne.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hue-imperial-city-2.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Citadel-of-Hu%E1%BA%BF-13.jpg",
+    "alt": "Hue, Vietnam: Decorated gate of the Imperial palace in Hue",
+    "title": "File:Hue Vietnam Citadel-of-Huế-13.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hue-imperial-city-3.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Citadel-of-Hu%E1%BA%BF-18.jpg",
+    "alt": "Hue, Vietnam: Yellow wall with two decorated windows in the Imperial palace in Hue",
+    "title": "File:Hue Vietnam Citadel-of-Huế-18.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hue-imperial-city-4.jpg",
+    "source": "commons",
+    "author": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Meridian_Gate,_Hue_(I).jpg",
+    "alt": "The Meridian Gate (Vietnamese: Ngọ Môn, Chinese character: 午門), also known as the South Gate, is the main gate to the Imperial City, Huế, located within the citadel of Huế.",
+    "title": "File:Meridian Gate, Hue (I).jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Temple of Literature, Hanoi, Vietnam",
+  "prefix": "vietnam-temple-of-literature",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-temple-of-literature-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Constellation_of_Literature_pavilion,_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0939_3103.jpg",
+    "alt": "Constellation of Literature pavilion, Temple of Literature, Hanoi, Vietnam",
+    "title": "File:Constellation of Literature pavilion, Temple of Literature, Hanoi, Vietnam, 20240123 0939 3103.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-temple-of-literature-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Main_gate_of_the_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0929_3068.jpg",
+    "alt": "Main gate of the Temple of Literature in Hanoi - view from inside the complex",
+    "title": "File:Main gate of the Temple of Literature, Hanoi, Vietnam, 20240123 0929 3068.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-temple-of-literature-3.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dai_Trung_gate,_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0929_3066.jpg",
+    "alt": "Dai Trung gate, Temple of Literature, Hanoi, Vietnam",
+    "title": "File:Dai Trung gate, Temple of Literature, Hanoi, Vietnam, 20240123 0929 3066.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-temple-of-literature-4.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dai_Trung_gate,_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0928_3065.jpg",
+    "alt": "Dai Trung gate, Temple of Literature, Hanoi, Vietnam",
+    "title": "File:Dai Trung gate, Temple of Literature, Hanoi, Vietnam, 20240123 0928 3065.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Phong Nha Cave, Quang Binh, Vietnam",
+  "prefix": "vietnam-phong-nha",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-phong-nha-1.jpg",
+    "source": "commons",
+    "author": "Dave Bunnell",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_(1).jpg",
+    "alt": "Large stalagmites in the passage of Hang Son Doong in Vietnam. The tallest has been measured at 70 meters in height.",
+    "title": "File:Son Doong Cave DB (1).jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-phong-nha-2.jpg",
+    "source": "commons",
+    "author": "Dave Bunnell, edited by Cart",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_(2)-edited.jpg",
+    "alt": "Large stalagmites in the Hang Son Doong, Vietnam. This passage is said to have the greatest cross sectional area of any cave in the world.",
+    "title": "File:Son Doong Cave DB (2)-edited.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-phong-nha-3.jpg",
+    "source": "commons",
+    "author": "Doug Knuth from Woodstock, IL",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_5.jpg",
+    "alt": "Son Doong-47",
+    "title": "File:Son Doong Cave 5.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-phong-nha-4.jpg",
+    "source": "commons",
+    "author": "[Tycho] talk , http://shansov.net",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Phong_Nha-Ke_Bang_cave3.jpg",
+    "alt": "One of amazing caves in the Phong Nha-Kẻ Bàng National Park, Vietnam.",
+    "title": "File:Phong Nha-Ke Bang cave3.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Cu Chi Tunnels, Ho Chi Minh City, Vietnam",
+  "prefix": "vietnam-cu-chi",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-cu-chi-1.jpg",
+    "source": "commons",
+    "author": "flowcomm",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cu_Chi_Tunnels,_Ho_Chi_Minh_City,_Vietnam_(49579800651).jpg",
+    "alt": "Co Chi Tunnels, Ho Chi Minh City, Vietnam",
+    "title": "File:Cu Chi Tunnels, Ho Chi Minh City, Vietnam (49579800651).jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-cu-chi-2.jpg",
+    "source": "commons",
+    "author": "flowcomm",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cu_Chi_Tunnels,_Ho_Chi_Minh_City,_Vietnam_(49579796441).jpg",
+    "alt": "Co Chi Tunnels, Ho Chi Minh City, Vietnam",
+    "title": "File:Cu Chi Tunnels, Ho Chi Minh City, Vietnam (49579796441).jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-cu-chi-3.jpg",
+    "source": "commons",
+    "author": "flowcomm",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cu_Chi_Tunnels,_Ho_Chi_Minh_City,_Vietnam_(49579798986).jpg",
+    "alt": "Co Chi Tunnels, Ho Chi Minh City, Vietnam",
+    "title": "File:Cu Chi Tunnels, Ho Chi Minh City, Vietnam (49579798986).jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-cu-chi-4.jpg",
+    "source": "commons",
+    "author": "flowcomm",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cu_Chi_Tunnels,_Ho_Chi_Minh_City,_Vietnam_(49579303068).jpg",
+    "alt": "Co Chi Tunnels, Ho Chi Minh City, Vietnam",
+    "title": "File:Cu Chi Tunnels, Ho Chi Minh City, Vietnam (49579303068).jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Pho bo Hanoi street food",
+  "prefix": "vietnam-pho",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-pho-1.jpg",
+    "source": "commons",
+    "author": "David McKelvey from Brisbane, Australia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pho_ga_(noodle_soup_with_chicken),_Hanoi_(6945821707).jpg",
+    "alt": "Phở or pho is a Vietnamese noodle soup consisting of broth, rice noodles called bánh phở, a few herbs, and meat, primarily made with either beef or chicken. Phở is a popular street food in Vietnam and",
+    "title": "File:Pho ga (noodle soup with chicken), Hanoi (6945821707).jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Hoan Kiem Lake, Hanoi, Vietnam",
+  "prefix": "vietnam-hoan-kiem-lake",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-hoan-kiem-lake-1.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanoi_Vietnam_Shrine-at-Ho%C3%A0n-Ki%E1%BA%BFm-Lake-01.jpg",
+    "alt": "Hanoi, Vietnam: Vietnamese woman bringing offerings to a Vietnamese folk religion shrine at Hoàn Kiếm Lake",
+    "title": "File:Hanoi Vietnam Shrine-at-Hoàn-Kiếm-Lake-01.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hoan-kiem-lake-2.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Hoan_Kiem_Lake.jpg",
+    "alt": "Hoàn Kiếm Lake, \"Lake of the Restored Sword\", Hanoi, Vietnam.",
+    "title": "File:Hanoi, Vietnam, Hoan Kiem Lake.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hoan-kiem-lake-3.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Tree_branches_at_Hoan_Kiem_Lake.jpg",
+    "alt": "Hoàn Kiếm Lake, \"Lake of the Restored Sword\", Hanoi, Vietnam.",
+    "title": "File:Hanoi, Vietnam, Tree branches at Hoan Kiem Lake.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hoan-kiem-lake-4.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Sunset_at_Hoan_Kiem_Lake.jpg",
+    "alt": "Sunset at Hoàn Kiếm Lake, \"Lake of the Restored Sword\", Hanoi, Vietnam.",
+    "title": "File:Hanoi, Vietnam, Sunset at Hoan Kiem Lake.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Mua Cave viewpoint, Ninh Binh, Vietnam",
+  "prefix": "vietnam-mua-cave",
+  "count": 4,
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
+ },
+ {
+  "search": "Thien Mu Pagoda, Hue, Vietnam",
+  "prefix": "vietnam-thien-mu-pagoda",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-thien-mu-pagoda-1.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Thien-Mu-Temple-and-Pagoda-03.jpg",
+    "alt": "Hue, Vietnam: A novice of Buddhist Thien Mu Pagoda.",
+    "title": "File:Hue Vietnam Thien-Mu-Temple-and-Pagoda-03.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-thien-mu-pagoda-2.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Thien-Mu-Temple-and-Pagoda-01.jpg",
+    "alt": "Hue, Vietnam: Thien Mu Temple and Pagoda.",
+    "title": "File:Hue Vietnam Thien-Mu-Temple-and-Pagoda-01.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-thien-mu-pagoda-3.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Thien-Mu-Temple-and-Pagoda-02.jpg",
+    "alt": "Hue, Vietnam: Thien Mu Temple.",
+    "title": "File:Hue Vietnam Thien-Mu-Temple-and-Pagoda-02.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-thien-mu-pagoda-4.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Thien-Mu-Temple-and-Pagoda-04.jpg",
+    "alt": "Hue, Vietnam: The Austin A65 Westminster in which Vietnamese Mahayana Buddhist monk Thích Quảng Đức travelled to his self-immolationat a busy Saigon road intersection on 11 June 1963.",
+    "title": "File:Hue Vietnam Thien-Mu-Temple-and-Pagoda-04.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Japanese Covered Bridge, Hoi An, Vietnam",
+  "prefix": "vietnam-japanese-bridge-hoi-an",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-japanese-bridge-hoi-an-1.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-02.jpg",
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – Chùa Cầu, “Japanese Covered Bridge” with temple – view from a southern bridge",
+    "title": "File:Hội An, Chùa Cầu, 2020-01 CN-02.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-japanese-bridge-hoi-an-2.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-01.jpg",
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – Chùa Cầu, “Japanese Covered Bridge” with temple – view from a southern bridge",
+    "title": "File:Hội An, Chùa Cầu, 2020-01 CN-01.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-japanese-bridge-hoi-an-3.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-03.jpg",
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – Chùa Cầu, “Japanese Covered Bridge” with temple – view from a southern bridge",
+    "title": "File:Hội An, Chùa Cầu, 2020-01 CN-03.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-japanese-bridge-hoi-an-4.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-04.jpg",
+    "alt": "Hội An (Vietnam) – Chùa Cầu, “Japanese Bridge” with temple – eastern bridge portal",
+    "title": "File:Hội An, Chùa Cầu, 2020-01 CN-04.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Tam Coc, Ninh Binh, Vietnam",
+  "prefix": "vietnam-tam-coc",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-tam-coc-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Goats_in_Ninh_H%E1%BA%A3i,_Ninh_Binh_province,_Vietnam,_20240201_1521_4871.jpg",
+    "alt": "Goats in Ninh Hải village, Ninh Binh province, Vietnam",
+    "title": "File:Goats in Ninh Hải, Ninh Binh province, Vietnam, 20240201 1521 4871.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-tam-coc-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunset_in_Ninh_H%E1%BA%A3i,_Ninh_Binh_province,_Vietnam,_20240202_1724_5415.jpg",
+    "alt": "Sunset in Ninh Hải, Ninh Binh province, Vietnam",
+    "title": "File:Sunset in Ninh Hải, Ninh Binh province, Vietnam, 20240202 1724 5415.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-tam-coc-3.jpg",
+    "source": "commons",
+    "author": "GilVon",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tam_Coc,_Ninh_Binh_,Vietnam.jpg",
+    "alt": "",
+    "title": "File:Tam Coc, Ninh Binh ,Vietnam.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-tam-coc-4.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tam_Coc_Road_in_Ninh_H%E1%BA%A3i,_Ninh_Binh_province,_Vietnam,_20240201_1442_4797.jpg",
+    "alt": "Tam Coc Road in Ninh Hải, Ninh Binh province, Vietnam",
+    "title": "File:Tam Coc Road in Ninh Hải, Ninh Binh province, Vietnam, 20240201 1442 4797.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Khai Dinh Tomb, Hue, Vietnam",
+  "prefix": "vietnam-khai-dinh-tomb",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-khai-dinh-tomb-1.jpg",
+    "source": "commons",
+    "author": "dronepicr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Khai_Dinh_Mausoleum_Hue_(27767160179).jpg",
+    "alt": "Khai Dinh Mausoleum Hue Vietnam Saigon",
+    "title": "File:Khai Dinh Mausoleum Hue (27767160179).jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-khai-dinh-tomb-2.jpg",
+    "source": "commons",
+    "author": "dronepicr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grab_von_Kaiser_Khai_Dinh,_Hue_(39513722502).jpg",
+    "alt": "Grab von Kaiser Khai Dinh, Hue Vietnam Saigon",
+    "title": "File:Grab von Kaiser Khai Dinh, Hue (39513722502).jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-khai-dinh-tomb-3.jpg",
+    "source": "commons",
+    "author": "dronepicr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Khai_Dinh_tomb_Hue_(27767136409).jpg",
+    "alt": "Khai Dinh tomb Hue Vietnam Saigon",
+    "title": "File:Khai Dinh tomb Hue (27767136409).jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-khai-dinh-tomb-4.jpg",
+    "source": "commons",
+    "author": "dronepicr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mandarin_soldiers_Khai_Dinh_tomb_Hue_(38647378655).jpg",
+    "alt": "Mandarin soldiers Khai Dinh tomb Hue Vietnam Saigon",
+    "title": "File:Mandarin soldiers Khai Dinh tomb Hue (38647378655).jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Mount Bromo, East Java, Indonesia",
+  "prefix": "indonesia-mount-bromo",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-mount-bromo-1.jpg",
+    "source": "commons",
+    "author": "Thomas Hirsch (= user Ravn)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Bromo_at_sunrise,_showing_its_volcanoes_and_Mount_Semeru_(background).jpg",
+    "alt": "The Tengger massif in Java, Indonesia, at sunrise, showing the volcanoes Mt. Bromo (large crater, smoking), Mt. Semeru (background, smoking), Mount Batok in the foreground, and Mount Widodaren-Mount K",
+    "title": "File:Mount Bromo at sunrise, showing its volcanoes and Mount Semeru (background).jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-mount-bromo-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Batok,_view_from_Bromo_volcano,_Java,_Indonesia,_20220820_0539_9409.jpg",
+    "alt": "Mount Batok in the early morning light - view from the peak of the volcanic cone of Mount Bromo, East Java, Indonesia",
+    "title": "File:Batok, view from Bromo volcano, Java, Indonesia, 20220820 0539 9409.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-mount-bromo-3.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bromo-Tengger-Semeru-National-Park_Indonesia_Horses-02.jpg",
+    "alt": "Bromo Tengger Semeru National Park, East Java, Indonesia: A Java Pony (Equus ferus caballus), resting at the 250 steps after bringing a customer from the jeep parking area to the volcano.",
+    "title": "File:Bromo-Tengger-Semeru-National-Park Indonesia Horses-02.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-mount-bromo-4.jpg",
+    "source": "commons",
+    "author": "Muhammad Iqbal",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pesona_Kabut_Bromo.jpg",
+    "alt": "Tourists enjoy the charm of the morning mist on Mount Bromo, East Java, Indonesia. Bromo Tengger Semeru National Park (Indonesian: Taman Nasional Bromo Tengger Semeru; abbreviated as TNBTS) is a natio",
+    "title": "File:Pesona Kabut Bromo.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Ijen Crater, East Java, Indonesia",
+  "prefix": "indonesia-ijen-crater",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-ijen-crater-1.jpg",
+    "source": "commons",
+    "author": "Sémhur (talk)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sulfur_mining_in_Kawah_Ijen_-_Indonesia_-_20110608.jpg",
+    "alt": "Sulfur mining in Kawah Ijen volcano, Java, Indonesia. At the upper left of the picture, the sulfur, yellow and orange, is emitted as yellowish vapor and forms crystal concretions on the rock face of t",
+    "title": "File:Sulfur mining in Kawah Ijen - Indonesia - 20110608.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-ijen-crater-2.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawah-Ijen_Indonesia_Acidious-Lake-at_the-floor-of-the-crater-01.jpg",
+    "alt": "Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: The lake at the floor of the crater. Its pH is around 0,5 because of the sulfuric acid.",
+    "title": "File:Kawah-Ijen Indonesia Acidious-Lake-at the-floor-of-the-crater-01.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-ijen-crater-3.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Crater_of_Kawah_Ijen_volcano,_East_Java,_Indonesia,_20220821_0613_9738.jpg",
+    "alt": "Crater of Kawah Ijen volcano, East Java, Indonesia",
+    "title": "File:Crater of Kawah Ijen volcano, East Java, Indonesia, 20220821 0613 9738.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-ijen-crater-4.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Crater_of_Kawah_Ijen_volcano,_East_Java,_Indonesia,_20220821_0612_9731.jpg",
+    "alt": "Crater of Kawah Ijen volcano, East Java, Indonesia",
+    "title": "File:Crater of Kawah Ijen volcano, East Java, Indonesia, 20220821 0612 9731.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Komodo dragon, Komodo National Park, Indonesia",
+  "prefix": "indonesia-komodo-dragon",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-komodo-dragon-1.jpg",
+    "source": "commons",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_(Varanus_komodoensis).jpg",
+    "alt": "Komodo dragon (Varanus komodoensis), Komodo National Park, Indonesia",
+    "title": "File:Komodo dragon (Varanus komodoensis).jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-komodo-dragon-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Varanus_komodoensis,_Komodo_Island,_Indonesia,_20250822_1319_2749.jpg",
+    "alt": "Komodo dragon, Komodo Island, Indonesia",
+    "title": "File:Varanus komodoensis, Komodo Island, Indonesia, 20250822 1319 2749.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-komodo-dragon-3.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Varanus_komodoensis,_Komodo_Island,_Indonesia,_20250822_1332_2808.jpg",
+    "alt": "Komodo dragon (Varanus komodoensis), Komodo Island, Indonesia. Zebra dove (Geopelia striata) in the foreground",
+    "title": "File:Varanus komodoensis, Komodo Island, Indonesia, 20250822 1332 2808.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-komodo-dragon-4.jpg",
+    "source": "commons",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Komodo_dragons_(Varanus_komodoensis)_fighting.jpg",
+    "alt": "Komodo dragons (Varanus komodoensis), males fighting on Rinca, Komodo National Park, Indonesia",
+    "title": "File:Komodo dragons (Varanus komodoensis) fighting.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Padar Island, Komodo National Park, Indonesia",
+  "prefix": "indonesia-padar-island",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-padar-island-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0929_2659.jpg",
+    "alt": "View of Padar Island from the southern viewpoint, Komodo National Park, Indonesia",
+    "title": "File:Padar Island, Komodo National Park, Indonesia, 20250822 0929 2659.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-padar-island-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0906_2625.jpg",
+    "alt": "Trekking path on Padar Island, Komodo National Park, Indonesia",
+    "title": "File:Padar Island, Komodo National Park, Indonesia, 20250822 0906 2625.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-padar-island-3.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0911_2638.jpg",
+    "alt": "View of Padar Island from the southern viewpoint, Komodo National Park, Indonesia",
+    "title": "File:Padar Island, Komodo National Park, Indonesia, 20250822 0911 2638.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-padar-island-4.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0948_2670.jpg",
+    "alt": "Trekking path on Padar Island, Komodo National Park, Indonesia",
+    "title": "File:Padar Island, Komodo National Park, Indonesia, 20250822 0948 2670.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Sacred Monkey Forest Sanctuary, Ubud, Bali",
+  "prefix": "indonesia-ubud-monkey-forest",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-ubud-monkey-forest-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Macaca_fascicularis,_Ubud_Monkey_Forest,_Bali,_20220822_1012_9935.jpg",
+    "alt": "Crab-eating macaque (Macaca fascicularis) in Ubud Monkey Forest, Bali",
+    "title": "File:Macaca fascicularis, Ubud Monkey Forest, Bali, 20220822 1012 9935.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-ubud-monkey-forest-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Macaca_fascicularis,_Ubud_Monkey_Forest,_Bali,_20220822_1014_9940.jpg",
+    "alt": "Crab-eating macaque (Macaca fascicularis) in Ubud Monkey Forest, Bali",
+    "title": "File:Macaca fascicularis, Ubud Monkey Forest, Bali, 20220822 1014 9940.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-ubud-monkey-forest-3.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Macaca_fascicularis,_Ubud_Monkey_Forest,_Bali,_20220822_1053_0056.jpg",
+    "alt": "Crab-eating macaque (Macaca fascicularis) in Ubud Monkey Forest, Bali",
+    "title": "File:Macaca fascicularis, Ubud Monkey Forest, Bali, 20220822 1053 0056.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-ubud-monkey-forest-4.jpg",
+    "source": "commons",
+    "author": "Jakub",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Macaca_fascicularis,_Ubud_Monkey_Forest,_Bali,_20220822_0957_9910.jpg",
+    "alt": "Crab-eating macaque (Macaca fascicularis) in Ubud Monkey Forest, Bali",
+    "title": "File:Macaca fascicularis, Ubud Monkey Forest, Bali, 20220822 0957 9910.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Tanah Lot temple, Bali, Indonesia",
+  "prefix": "indonesia-tanah-lot",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-tanah-lot-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanah_Lot,_Bali,_Indonesia,_20220827_0957_1103.jpg",
+    "alt": "Tanah Lot, Bali, Indonesia",
+    "title": "File:Tanah Lot, Bali, Indonesia, 20220827 0957 1103.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-tanah-lot-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanah_Lot,_Bali,_Indonesia,_20220827_0959_1118.jpg",
+    "alt": "Tanah Lot, Bali, Indonesia",
+    "title": "File:Tanah Lot, Bali, Indonesia, 20220827 0959 1118.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-tanah-lot-3.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanah-Lot_Bali_Indonesia_Pura-Tanah-Lot-01.jpg",
+    "alt": "Tanah Lot, Bali, Indonesia: Pura Tanah Lot at sunset",
+    "title": "File:Tanah-Lot Bali Indonesia Pura-Tanah-Lot-01.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-tanah-lot-4.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanah_Lot,_Bali,_Indonesia,_20220827_1008_1159.jpg",
+    "alt": "Tanah Lot, Bali, Indonesia",
+    "title": "File:Tanah Lot, Bali, Indonesia, 20220827 1008 1159.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Uluwatu Temple, Bali, Indonesia",
+  "prefix": "indonesia-uluwatu-temple",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-uluwatu-temple-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luhur_Uluwatu_Temple,_Bali,_20220826_0953_1016.jpg",
+    "alt": "Luhur Temple, Uluwatu, Bali",
+    "title": "File:Luhur Uluwatu Temple, Bali, 20220826 0953 1016.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-uluwatu-temple-2.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuta_Bali_Indonesia_Pura-Luhur-Uluwatu-03.jpg",
+    "alt": "Kuta, Bali, Indonesia: The temple of Pura Luhur Uluwatu above the cliffs",
+    "title": "File:Kuta Bali Indonesia Pura-Luhur-Uluwatu-03.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-uluwatu-temple-3.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cliffs_of_Uluwatu,_Bali,_Indonesia,_20220826_1006_1038.jpg",
+    "alt": "Cliffs of Uluwatu with Luhur Uluwatu temple, Bali, Indonesia",
+    "title": "File:Cliffs of Uluwatu, Bali, Indonesia, 20220826 1006 1038.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-uluwatu-temple-4.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuta_Bali_Indonesia_Pura-Luhur-Uluwatu-04.jpg",
+    "alt": "Kuta, Bali, Indonesia: Sunset at the temple of Pura Luhur Uluwatu above the cliffs",
+    "title": "File:Kuta Bali Indonesia Pura-Luhur-Uluwatu-04.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Tegallalang rice terraces, Ubud, Bali",
+  "prefix": "indonesia-tegallalang",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-tegallalang-1.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_terraces,_Bali.jpg",
+    "alt": "Rice terraces in Bali. Rice fields. Traditional rice farming in Bali. This is probably one of the most photographed in-land places in Bali. Tegallalang, Ubud. Bali, Indonesia.",
+    "title": "File:Rice terraces, Bali.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-tegallalang-2.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_terraces,_Ubud,_Bali.jpg",
+    "alt": "Rice terraces in Bali. Rice fields. Traditional rice farming in Bali. This is probably one of the most photographed in-land places in Bali. Tegallalang, Ubud. Bali, Indonesia.",
+    "title": "File:Rice terraces, Ubud, Bali.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-tegallalang-3.jpg",
+    "source": "commons",
+    "author": "Freddy eduardo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tegalalang_Rice_Terraces.jpg",
+    "alt": "Rice terraces in Tegalalang, close to Ubud, Bali.",
+    "title": "File:Tegalalang Rice Terraces.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-tegallalang-4.jpg",
+    "source": "commons",
+    "author": "Shalma Dinda",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Terrace_River_Pool_Swing_Bali.jpg",
+    "alt": "Terrace River Pool Swing Bali terletak di Jalan Raya Tegallalang(Around Tegallalang Post Office) in ALAS HARUM LUWAK COFFEE, Tegallalang, Gianyar, Bali. Di Terrace River Pool Swing Bali terdapat sawah",
+    "title": "File:Terrace River Pool Swing Bali.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Kelingking Beach, Nusa Penida, Indonesia",
+  "prefix": "indonesia-kelingking-nusa-penida",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-kelingking-nusa-penida-1.jpg",
+    "source": "commons",
+    "author": "Chainwit.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Construction_of_glass_lift_at_Kelingking_Beach,_Nusa_Penida_(2025_April)_-_IMG_04.jpg",
+    "alt": "Construction of the infamous glass lift / glass elevator at the Kelingking Beach, Nusa Penida, Bali, as photographed in April 2025",
+    "title": "File:Construction of glass lift at Kelingking Beach, Nusa Penida (2025 April) - IMG 04.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-kelingking-nusa-penida-2.jpg",
+    "source": "commons",
+    "author": "Chainwit.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Construction_of_glass_lift_at_Kelingking_Beach,_Nusa_Penida_(2025_April)_-_IMG_03.jpg",
+    "alt": "Construction of the infamous glass lift / glass elevator at the Kelingking Beach, Nusa Penida, Bali, as photographed in April 2025",
+    "title": "File:Construction of glass lift at Kelingking Beach, Nusa Penida (2025 April) - IMG 03.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-kelingking-nusa-penida-3.jpg",
+    "source": "commons",
+    "author": "Chainwit.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Construction_of_glass_lift_at_Kelingking_Beach,_Nusa_Penida_(2025_April)_-_IMG_01.jpg",
+    "alt": "Construction of the infamous glass lift / glass elevator at the Kelingking Beach, Nusa Penida, Bali, as photographed in April 2025",
+    "title": "File:Construction of glass lift at Kelingking Beach, Nusa Penida (2025 April) - IMG 01.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-kelingking-nusa-penida-4.jpg",
+    "source": "commons",
+    "author": "Chainwit.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Construction_of_glass_lift_at_Kelingking_Beach,_Nusa_Penida_(2025_April)_-_IMG_02.jpg",
+    "alt": "Construction of the infamous glass lift / glass elevator at the Kelingking Beach, Nusa Penida, Bali, as photographed in April 2025",
+    "title": "File:Construction of glass lift at Kelingking Beach, Nusa Penida (2025 April) - IMG 02.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Mount Batur, Bali, Indonesia",
+  "prefix": "indonesia-mount-batur",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-mount-batur-1.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bangly-Regency_Bali_Indonesia_Lake-Batur-01.jpg",
+    "alt": "Bangly Regency, Bali, Indonesia: Lake Batur with the Gungung Batur volcano at the left side.",
+    "title": "File:Bangly-Regency Bali Indonesia Lake-Batur-01.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-mount-batur-2.jpg",
+    "source": "commons",
+    "author": "Eka343",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gunung_Batur,_Kintamani_MWD_15.jpg",
+    "alt": "Mount Batur (Gunung Batur) as seen from the northeast, in Kintamani, Bali, Indonesia.",
+    "title": "File:Gunung Batur, Kintamani MWD 15.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-mount-batur-3.jpg",
+    "source": "commons",
+    "author": "Philip Nalangan",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Batur_Bali_1.jpg",
+    "alt": "Mount Batur is an active volcano in Bali, Indonesia.",
+    "title": "File:Mount Batur Bali 1.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-mount-batur-4.jpg",
+    "source": "commons",
+    "author": "Philip Nalangan",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Batur_Bali.jpg",
+    "alt": "Mount Batur is an active volcano in Bali, Indonesia.",
+    "title": "File:Mount Batur Bali.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Borobudur temple, Magelang, Indonesia",
+  "prefix": "indonesia-borobudur-temple",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-borobudur-temple-1.jpg",
+    "source": "commons",
+    "author": "Gunawan Kartapranata",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Borobudur-Nothwest-view.jpg",
+    "alt": "Borobudur temple view from northwest plateau, Central Java, Indonesia.",
+    "title": "File:Borobudur-Nothwest-view.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-borobudur-temple-2.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-04.jpg",
+    "alt": "Borobudur temple Park, Indonesia: Open stupa at sunrise.",
+    "title": "File:Borobudur-Temple-Park Indonesia Stupas-of-Borobudur-04.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-borobudur-temple-3.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-11.jpg",
+    "alt": "Borobudur temple Park, Indonesia: Early morning atmosphere in Borobudu Temple Park.",
+    "title": "File:Borobudur-Temple-Park Indonesia Stupas-of-Borobudur-11.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-borobudur-temple-4.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-01.jpg",
+    "alt": "Borobudur temple Park, Indonesia: Perforated Stupas .",
+    "title": "File:Borobudur-Temple-Park Indonesia Stupas-of-Borobudur-01.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Gili Trawangan, Lombok, Indonesia",
+  "prefix": "indonesia-gili-trawangan",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-gili-trawangan-1.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gili_Trawangan_Island,_View_of_Bali_and_Agung_Volcano,_Sunset_over_Lombok_Strait,_Indonesia.jpg",
+    "alt": "View of Bali and Agung Volcano. Sunset over Lombok Strait. Gili Trawangan (island), Lesser Sunda Islands, West Nusa Tenggara, Indonesia.",
+    "title": "File:Gili Trawangan Island, View of Bali and Agung Volcano, Sunset over Lombok Strait, Indonesia.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-gili-trawangan-2.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gili_Trawangan_Island,_Twilight,_Blue_hour,_Indonesia.jpg",
+    "alt": "Twilight. Blue hour. Gili Trawangan (island), Lesser Sunda Islands, West Nusa Tenggara, Indonesia.",
+    "title": "File:Gili Trawangan Island, Twilight, Blue hour, Indonesia.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-gili-trawangan-3.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gili_Trawangan_Island,_Beach_party,_Twilight,_Indonesia.jpg",
+    "alt": "Beach party. Twilight. Blue hour. Gili Trawangan (island), Lesser Sunda Islands, West Nusa Tenggara, Indonesia.",
+    "title": "File:Gili Trawangan Island, Beach party, Twilight, Indonesia.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-gili-trawangan-4.jpg",
+    "source": "commons",
+    "author": "yeowatzup",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gili_Trawangan,_Indonesia.jpg",
+    "alt": "Lombok Island from Gili Trawangan Island, West Nusa Tenggara",
+    "title": "File:Gili Trawangan, Indonesia.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Stonehenge, Wiltshire, England",
+  "prefix": "uk-stonehenge",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/uk-stonehenge-1.jpg",
+    "source": "commons",
+    "author": "DeFacto",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stonehenge_Heel_Stone.jpg",
+    "alt": "Stonehenge Heel Stone.",
+    "title": "File:Stonehenge Heel Stone.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-stonehenge-2.jpg",
+    "source": "commons",
+    "author": "garethwiscombe",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+    "alt": "Stonehenge",
+    "title": "File:Stonehenge2007 07 30.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-stonehenge-3.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stonehenge,_Condado_de_Wiltshire,_Inglaterra,_2014-08-12,_DD_09.JPG",
+    "alt": "Stonehenge, Wiltshire, England This is a photo of listed building number 1010140.",
+    "title": "File:Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 09.JPG"
+   },
+   {
+    "file": "photo-candidates/uk-stonehenge-4.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stonehenge,_Condado_de_Wiltshire,_Inglaterra,_2014-08-12,_DD_18.JPG",
+    "alt": "Stonehenge, Wiltshire, England This is a photo of listed building number 1010140.",
+    "title": "File:Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 18.JPG"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Tower of London, London, England",
+  "prefix": "uk-tower-of-london",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/uk-tower-of-london-1.jpg",
+    "source": "commons",
+    "author": "Colin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jubilee_and_Munin,_Ravens,_Tower_of_London_2016-04-30.jpg",
+    "alt": "Jubilee and Munin, Ravens of the Tower of London. Jubilee (left) was hatched in Somerset in 2012 and wears a gold band. He was given to the Queen on her Diamond Jubilee. Munin (right) was hatched in N",
+    "title": "File:Jubilee and Munin, Ravens, Tower of London 2016-04-30.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-tower-of-london-2.jpg",
+    "source": "commons",
+    "author": "Bob Collowan",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tower_of_London_viewed_from_the_River_Thames.jpg",
+    "alt": "Tower of London viewed from the River Thames.",
+    "title": "File:Tower of London viewed from the River Thames.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-tower-of-london-3.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puente_de_la_Torre,_Londres,_Inglaterra,_2014-08-11,_DD_092.JPG",
+    "alt": "The Tower Bridge is a bascule and suspension bridge located in the center of London that crosses the River Thames. Its name is taken from the Tower of London, located nearby and has become an iconic s",
+    "title": "File:Puente de la Torre, Londres, Inglaterra, 2014-08-11, DD 092.JPG"
+   },
+   {
+    "file": "photo-candidates/uk-tower-of-london-4.jpg",
+    "source": "commons",
+    "author": "Diliff",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg",
+    "alt": "The Palace of Westminster at night as seen from the opposite side of the River Thames. Victoria Tower and the House of Lords is on the left. The Clock Tower of Big Ben and the House of Commons is on t",
+    "title": "File:Palace of Westminster, London - Feb 2007.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Edinburgh Castle, Edinburgh, Scotland",
+  "prefix": "uk-edinburgh-castle",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/uk-edinburgh-castle-1.jpg",
+    "source": "commons",
+    "author": "George Washington Wilson / Adam Cuerden",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Grass_Market.jpg",
+    "alt": "Edinburgh Castle from the Grass Market",
+    "title": "File:Edinburgh Castle from Grass Market.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-edinburgh-castle-2.jpg",
+    "source": "commons",
+    "author": "Eusebius",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_castle_-_Nemo_me_impune_lacessit.jpg",
+    "alt": "Arms and motto of Scotland above the main entrance of Edinburgh Castle.",
+    "title": "File:Edinburgh castle - Nemo me impune lacessit.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-edinburgh-castle-3.jpg",
+    "source": "commons",
+    "author": "Daniel Kraft",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Esplanade_20211019.jpg",
+    "alt": "View of Edinburgh Castle and the main gate from the castle Esplanade, shortly before it opened to the public on the day.",
+    "title": "File:Edinburgh Castle from Esplanade 20211019.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-edinburgh-castle-4.jpg",
+    "source": "commons",
+    "author": "Daniel Kraft",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_gate_20211019.jpg",
+    "alt": "The main gate (with gatehouse) of Edinburgh Castle in the morning shortly before opening to the public.",
+    "title": "File:Edinburgh Castle gate 20211019.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Roman Baths, Bath, England",
+  "prefix": "uk-roman-baths",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/uk-roman-baths-1.jpg",
+    "source": "commons",
+    "author": "Diliff",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Roman_Baths_in_Bath_Spa,_England_-_July_2006.jpg",
+    "alt": "The Roman Baths (Thermae) of Bath, England. This is a 6 segment panorama taken by myself with a Canon 5D and 24-105mm f/4L IS lens.",
+    "title": "File:Roman Baths in Bath Spa, England - July 2006.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-roman-baths-2.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ba%C3%B1os_Romanos,_Bath,_Inglaterra,_2014-08-12,_DD_39-41_HDR.JPG",
+    "alt": "View of the Great Bath, part of the Roman Baths complex, a site of historical interest in the city of Bath, England. The baths, based on the local hot springs, were built during the Roman occupation o",
+    "title": "File:Baños Romanos, Bath, Inglaterra, 2014-08-12, DD 39-41 HDR.JPG"
+   },
+   {
+    "file": "photo-candidates/uk-roman-baths-3.jpg",
+    "source": "commons",
+    "author": "Diliff (with modifications by uploader; see original)",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Roman_Baths_in_Bath_Spa,_England_-_July_2006_edit3.jpg",
+    "alt": "The Roman Baths (Thermae) of Bath, England. This is a 6 segment panorama taken by myself with a Canon 5D and 24-105mm f/4L IS lens.",
+    "title": "File:Roman Baths in Bath Spa, England - July 2006 edit3.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-roman-baths-4.jpg",
+    "source": "commons",
+    "author": "Fernando Losada Rodríguez",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Roman_Baths.011_-_Bath.jpg",
+    "alt": "Baños romanos de Bath, en Somerset (Inglaterra, Reino Unido).",
+    "title": "File:The Roman Baths.011 - Bath.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Westminster Abbey, London, England",
+  "prefix": "uk-westminster-abbey",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/uk-westminster-abbey-1.jpg",
+    "source": "commons",
+    "author": "Diliff",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg",
+    "alt": "The Palace of Westminster at night as seen from the opposite side of the River Thames. Victoria Tower and the House of Lords is on the left. The Clock Tower of Big Ben and the House of Commons is on t",
+    "title": "File:Palace of Westminster, London - Feb 2007.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-westminster-abbey-2.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Catedral_de_Westminster,_Londres,_Inglaterra,_2022-11-23,_DD_43-45_HDR.jpg",
+    "alt": "Chapel of St Joseph and the Holy Family in the Westminster Cathedral, City of Westminster, London, England. This cathedral is the mother church of the Catholic Church in England and Wales. It is the l",
+    "title": "File:Catedral de Westminster, Londres, Inglaterra, 2022-11-23, DD 43-45 HDR.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-westminster-abbey-3.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Catedral_de_Westminster,_Londres,_Inglaterra,_2022-11-23,_DD_37-39_HDR.jpg",
+    "alt": "Westminster Cathedral, London, England",
+    "title": "File:Catedral de Westminster, Londres, Inglaterra, 2022-11-23, DD 37-39 HDR.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-westminster-abbey-4.jpg",
+    "source": "commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:London,_Westminster_Abbey_--_2016_--_4811.jpg",
+    "alt": "Westminster Abbey, London, England, United Kingdom",
+    "title": "File:London, Westminster Abbey -- 2016 -- 4811.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Windsor Castle, Windsor, England",
+  "prefix": "uk-windsor-castle",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/uk-windsor-castle-1.jpg",
+    "source": "commons",
+    "author": "Diliff",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_Upper_Ward_Quadrangle_2_-_Nov_2006.jpg",
+    "alt": "Windsor Castle Upper Ward Quadrangle panoramic view.",
+    "title": "File:Windsor Castle Upper Ward Quadrangle 2 - Nov 2006.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-windsor-castle-2.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Windsor,_Inglaterra,_2014-08-12,_DD_14.JPG",
+    "alt": "Windsor Castle, Windsor, England This is a photo of listed building number 1117776.",
+    "title": "File:Castillo de Windsor, Inglaterra, 2014-08-12, DD 14.JPG"
+   },
+   {
+    "file": "photo-candidates/uk-windsor-castle-3.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Windsor,_Inglaterra,_2014-08-12,_DD_15.JPG",
+    "alt": "Windsor Castle, Windsor, England This is a photo of listed building number 1117776.",
+    "title": "File:Castillo de Windsor, Inglaterra, 2014-08-12, DD 15.JPG"
+   },
+   {
+    "file": "photo-candidates/uk-windsor-castle-4.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Windsor,_Inglaterra,_2014-08-12,_DD_16.JPG",
+    "alt": "Windsor Castle, Windsor, England This is a photo of listed building number 1117776.",
+    "title": "File:Castillo de Windsor, Inglaterra, 2014-08-12, DD 16.JPG"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "York Minster, York, England",
+  "prefix": "uk-york-minster",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/uk-york-minster-1.jpg",
+    "source": "commons",
+    "author": "Michael D Beckwith",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:York_Minster_Chapter_House_Ceiling.jpg",
+    "alt": "Here is a photograph taken from the ceiling in the chapter house inside York Minster. Located in York, Yorkshire, England, UK.",
+    "title": "File:York Minster Chapter House Ceiling.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-york-minster-2.jpg",
+    "source": "commons",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:York_Minster_Nave_2,_Nth_Yorkshire,_UK_-_Diliff.jpg",
+    "alt": "The nave of York Minster looking towards the West Window in North Yorkshire, England.",
+    "title": "File:York Minster Nave 2, Nth Yorkshire, UK - Diliff.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-york-minster-3.jpg",
+    "source": "commons",
+    "author": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:York_-_Minster-_Interior_-_02.jpg",
+    "alt": "York (North Yorkshire, England, UK) - Minster (cathedral) - Vault of the Chapter house",
+    "title": "File:York - Minster- Interior - 02.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-york-minster-4.jpg",
+    "source": "commons",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:York_Minster_Nave_1,_Nth_Yorkshire,_UK_-_Diliff.jpg",
+    "alt": "The nave of York Minster in North Yorkshire, England.",
+    "title": "File:York Minster Nave 1, Nth Yorkshire, UK - Diliff.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "King's College Chapel, Cambridge, England",
+  "prefix": "uk-kings-college-chapel",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/uk-kings-college-chapel-1.jpg",
+    "source": "commons",
+    "author": "Martinvl",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kings_College_Cambridge_Chapel_from_the_river.jpg",
+    "alt": "West end of Kings College Cambridge chapel from across the River Cam. The chapel was built between 1446 and 1515 and the stained glass, which are one of the finest and most complete sets of late medie",
+    "title": "File:Kings College Cambridge Chapel from the river.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-kings-college-chapel-2.jpg",
+    "source": "commons",
+    "author": "Sumit Surai",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:King%27s_College_Chapel_Reflection_Cam_River.jpg",
+    "alt": "King's College Chapel .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-ne",
+    "title": "File:King's College Chapel Reflection Cam River.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-kings-college-chapel-3.jpg",
+    "source": "commons",
+    "author": "Dmitry Tonkonog",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20130808_Kings_College_Chapel_01.jpg",
+    "alt": "King's College Chapel, Cambridge. View from front court.",
+    "title": "File:20130808 Kings College Chapel 01.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-kings-college-chapel-4.jpg",
+    "source": "commons",
+    "author": "Sumit Surai",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Inside_King%27s_College_Chapel.jpg",
+    "alt": "King's College Chapel .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-ne",
+    "title": "File:Inside King's College Chapel.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Giant's Causeway, County Antrim, Northern Ireland",
+  "prefix": "uk-giants-causeway",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/uk-giants-causeway-1.jpg",
+    "source": "commons",
+    "author": "Chmee2",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_(14).JPG",
+    "alt": "Giant’s Causeway, Northern Ireland. Hexagonal basalts.",
+    "title": "File:Giant's Causeway (14).JPG"
+   },
+   {
+    "file": "photo-candidates/uk-giants-causeway-2.jpg",
+    "source": "commons",
+    "author": "P. Hughes",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:County_Antrim_-_Giant%27s_Causeway_01.jpg",
+    "alt": "Giant's Causeway, County Antrim, Northern Ireland",
+    "title": "File:County Antrim - Giant's Causeway 01.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-giants-causeway-3.jpg",
+    "source": "commons",
+    "author": "P. Hughes",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:County_Antrim_-_Giant%27s_Causeway_03.jpg",
+    "alt": "Giant's Causeway, County Antrim, Northern Ireland",
+    "title": "File:County Antrim - Giant's Causeway 03.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-giants-causeway-4.jpg",
+    "source": "commons",
+    "author": "P. Hughes",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:County_Antrim_-_Giant%27s_Causeway_02.jpg",
+    "alt": "Giant's Causeway, County Antrim, Northern Ireland",
+    "title": "File:County Antrim - Giant's Causeway 02.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Natural History Museum, London, England",
+  "prefix": "uk-natural-history-museum",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/uk-natural-history-museum-1.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_de_Historia_Natural,_Londres,_Inglaterra,_2022-11-25,_DD_50-52_HDR.jpg",
+    "alt": "Blue whale skeleton at the Central Hall of the Natural History Museum, London, England. 'Hope', nickname of the blue whale skeleton, is 25.2 metres (83 ft) long and has been suspended from the ceiling",
+    "title": "File:Museo de Historia Natural, Londres, Inglaterra, 2022-11-25, DD 50-52 HDR.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-natural-history-museum-2.jpg",
+    "source": "commons",
+    "author": "Julian Herzog (Website)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_London_South_Facade_2020_01.jpg",
+    "alt": "Southern facade of the Natural History Museum in London seen from across Cromwell Road, 2020.",
+    "title": "File:Natural History Museum London South Facade 2020 01.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-natural-history-museum-3.jpg",
+    "source": "commons",
+    "author": "Mdbeckwith",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_HDR.jpg",
+    "alt": "Natural History Museum. The use of tripods is forbidden in this place. The photograph was taken with a photographic bean bag placed on railings, not on a tripod.",
+    "title": "File:Natural History Museum HDR.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-natural-history-museum-4.jpg",
+    "source": "commons",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_Main_Hall,_London,_UK_-_Diliff.jpg",
+    "alt": "The Main Hall of the Natural History Museum in London, United Kingdom.",
+    "title": "File:Natural History Museum Main Hall, London, UK - Diliff.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Avebury stone circle, Wiltshire, England",
+  "prefix": "uk-avebury",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/uk-avebury-1.jpg",
+    "source": "commons",
+    "author": "Bo&amp;Ko",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Avebury_Stone_Circles,_England_15.08.2013.jpg",
+    "alt": "Avebury Stone Circles, England",
+    "title": "File:Avebury Stone Circles, England 15.08.2013.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-avebury-2.jpg",
+    "source": "commons",
+    "author": "Tilman2007",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Avebury,_Avebury_Henge,_Outer_Stone_Circle,_North-east_sector_Wiltshire_1015546_20230817_0115.jpg",
+    "alt": "Avebury, Avebury Henge, Outer Stone Circle, North-east sector",
+    "title": "File:Avebury, Avebury Henge, Outer Stone Circle, North-east sector Wiltshire 1015546 20230817 0115.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-avebury-3.jpg",
+    "source": "commons",
+    "author": "Tilman2007",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Avebury,_Avebury_Henge,_Outer_Stone_Circle,_North-east_sector_Wiltshire_1015546_20230817_0113.jpg",
+    "alt": "Avebury, Avebury Henge, Outer Stone Circle, North-east sector",
+    "title": "File:Avebury, Avebury Henge, Outer Stone Circle, North-east sector Wiltshire 1015546 20230817 0113.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-avebury-4.jpg",
+    "source": "commons",
+    "author": "Tilman2007",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Avebury,_Avebury_Henge,_Outer_Stone_Circle,_South-east_sector_Wiltshire_1015546_20230817_0107.jpg",
+    "alt": "Avebury, Avebury Henge, Outer Stone Circle, South-east sector",
+    "title": "File:Avebury, Avebury Henge, Outer Stone Circle, South-east sector Wiltshire 1015546 20230817 0107.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Royal Mile, Edinburgh, Scotland",
+  "prefix": "uk-royal-mile",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/uk-royal-mile-1.jpg",
+    "source": "commons",
+    "author": "Daniel Kraft",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_Royal_Mile_from_Salisbury_Crags_20211019.jpg",
+    "alt": "Panoramic view of the old town of Edinburgh, in particular the Royal Mile, from Salisbury Crags. This is a panoramic in cylindrical projection, with a horizontal field of view of about 120 degrees.",
+    "title": "File:Edinburgh Royal Mile from Salisbury Crags 20211019.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-royal-mile-2.jpg",
+    "source": "commons",
+    "author": "Lirazelf",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ceilidh_advertising,_Royal_Mile,_Edinburgh.jpg",
+    "alt": "Text advertisement for a Ceilidh on a fence on the Royal Mile, Edinburgh, Scotland",
+    "title": "File:Ceilidh advertising, Royal Mile, Edinburgh.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-royal-mile-3.jpg",
+    "source": "commons",
+    "author": "Lirazelf",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Street_performer,_Royal_Mile,_Edinburgh.jpg",
+    "alt": "Street performer surrounded by a crowd on the Royal Mile, Edinburgh",
+    "title": "File:Street performer, Royal Mile, Edinburgh.jpg"
+   },
+   {
+    "file": "photo-candidates/uk-royal-mile-4.jpg",
+    "source": "commons",
+    "author": "rboed*",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Royal_Mile,_Edinburgh,_Scotland.jpg",
+    "alt": "The Royal Mile",
+    "title": "File:The Royal Mile, Edinburgh, Scotland.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Stanley Park seawall, Vancouver, Canada",
+  "prefix": "canada-stanley-park",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-stanley-park-1.jpg",
+    "source": "commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vancouver_(BC,_Canada),_Stanley_Park,_Stanley_Park_Seawall_Path_--_2022_--_2056.jpg",
+    "alt": "Stanley Park Seawall Path, Stanley Park in Vancouver, British Columbia, Canada",
+    "title": "File:Vancouver (BC, Canada), Stanley Park, Stanley Park Seawall Path -- 2022 -- 2056.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-stanley-park-2.jpg",
+    "source": "commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vancouver_(BC,_Canada),_Stanley_Park,_Ufer_zum_Hafen_--_2022_--_2118.jpg",
+    "alt": "Shore at the Seawall (Stanley Park) in Vancouver, British Columbia, Canada",
+    "title": "File:Vancouver (BC, Canada), Stanley Park, Ufer zum Hafen -- 2022 -- 2118.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-stanley-park-3.jpg",
+    "source": "commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vancouver_(BC,_Canada),_Stanley_Park,_Ufer_zum_Hafen_--_2022_--_2067.jpg",
+    "alt": "Shore at the Seawall (Stanley Park) in Vancouver, British Columbia, Canada",
+    "title": "File:Vancouver (BC, Canada), Stanley Park, Ufer zum Hafen -- 2022 -- 2067.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-stanley-park-4.jpg",
+    "source": "commons",
+    "author": "bobanny",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Stanley_Seawall.jpg",
+    "alt": "Stanley Park seawall, Vancouver, Canada",
+    "title": "File:Stanley Seawall.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Moraine Lake, Banff National Park, Canada",
+  "prefix": "canada-moraine-lake",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-moraine-lake-1.jpg",
+    "source": "commons",
+    "author": "Gorgo",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg",
+    "alt": "Valley of the Ten Peaks and Moraine Lake, Banff National Park, Canada. Mountains from left to right: Tonsa (3057 m), Mount Perren (3051 m), Mount Allen (3310 m), Mount Tuzo (3246 m), Deltaform Mountai",
+    "title": "File:Moraine Lake 17092005.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-moraine-lake-2.jpg",
+    "source": "commons",
+    "author": "Tobias Alt, Tobi 87",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Moraine_Lake-Banff_NP.JPG",
+    "alt": "An attraction of the Banff National Park in the canadian province Alberta: the turquoise Moraine Lake seen from a viewpoint at its north bank.",
+    "title": "File:Moraine Lake-Banff NP.JPG"
+   },
+   {
+    "file": "photo-candidates/canada-moraine-lake-3.jpg",
+    "source": "commons",
+    "author": "Chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1_moraine_lake_pano_2019.jpg",
+    "alt": "Moraine lake, Alberta, Canada, sunrise 2019 banff lake louise",
+    "title": "File:1 moraine lake pano 2019.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-moraine-lake-4.jpg",
+    "source": "commons",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Richardson%27s_red_squirrel_(Tamiasciurus_hudsonicus_richardsoni)_Moraine_Lake.jpg",
+    "alt": "Richardson's red squirrel (Tamiasciurus hudsonicus richardsoni), Moraine Lake, AB, Canada",
+    "title": "File:Richardson's red squirrel (Tamiasciurus hudsonicus richardsoni) Moraine Lake.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Notre-Dame Basilica interior, Montreal, Canada",
+  "prefix": "canada-notre-dame-basilica",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-notre-dame-basilica-1.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Notre-Dame,_Montreal,_Canad%C3%A1,_2017-08-12,_DD_22-24_HDR.jpg",
+    "alt": "Interior of the Notre-Dame Basilica, located in the historic district of Old Montreal, in Montreal, Quebec, Canada. The interior of the basilica, built in Gothic Revival style, is impressive with vivi",
+    "title": "File:Basílica de Notre-Dame, Montreal, Canadá, 2017-08-12, DD 22-24 HDR.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-notre-dame-basilica-2.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Notre-Dame,_Montreal,_Canad%C3%A1,_2017-08-12,_DD_28-30_HDR.jpg",
+    "alt": "Interior of the Notre-Dame Basilica, located in the historic district of Old Montreal, in Montreal, Quebec, Canada. The interior of the basilica, built in Gothic Revival style, is impressive with vivi",
+    "title": "File:Basílica de Notre-Dame, Montreal, Canadá, 2017-08-12, DD 28-30 HDR.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-notre-dame-basilica-3.jpg",
+    "source": "commons",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Notre-Dame_Basilica_Interior,_Montreal,_Canada_-_Diliff.jpg",
+    "alt": "The interior of Notre-Dame Basilica in Montreal, Quebec, Canada.",
+    "title": "File:Notre-Dame Basilica Interior, Montreal, Canada - Diliff.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-notre-dame-basilica-4.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Notre-Dame,_Montreal,_Canad%C3%A1,_2017-08-12,_DD_10-12_HDR.jpg",
+    "alt": "Interior of the Notre-Dame Basilica, located in the historic district of Old Montreal, in Montreal, Quebec, Canada. The interior of the basilica, built in Gothic Revival style, is impressive with vivi",
+    "title": "File:Basílica de Notre-Dame, Montreal, Canadá, 2017-08-12, DD 10-12 HDR.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Chateau Frontenac, Old Quebec, Quebec City, Canada",
+  "prefix": "canada-old-quebec",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-old-quebec-1.jpg",
+    "source": "commons",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Petit_Champlain_at_night,_Quebec_city.jpg",
+    "alt": "Quartier du Petit Champlain is a small commercial zone in Quebec City, Quebec, Canada. It is located in the neighbourhood of Vieux-Québec–Cap-Blanc–colline Parlementaire in the borough of La Cité-Limo",
+    "title": "File:Petit Champlain at night, Quebec city.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-old-quebec-2.jpg",
+    "source": "commons",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_from_a_street_in_Old_Quebec.jpg",
+    "alt": "The Château Frontenac from a street of Vieux-Québec. Quebec City, Quebec, Canada.",
+    "title": "File:Chateau Frontenac from a street in Old Quebec.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-old-quebec-3.jpg",
+    "source": "commons",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Night_view_of_Boulevard_Champlain_in_Old_Quebec.jpg",
+    "alt": "boulevard champlain, Old Quebec, Quebec city",
+    "title": "File:Night view of Boulevard Champlain in Old Quebec.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-old-quebec-4.jpg",
+    "source": "commons",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Quebec_City.jpg",
+    "alt": "Québec City seen from Terrasse de Lévis, Canada",
+    "title": "File:Panorama of Quebec City.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Horseshoe Falls, Niagara Falls, Ontario, Canada",
+  "prefix": "canada-niagara-falls",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-niagara-falls-1.jpg",
+    "source": "commons",
+    "author": "Robert F. Tobler",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Niagara_Falls_USA_Canada_from_Skylon_Tower_on_2002-05-28.png",
+    "alt": "The Niagara Falls in the USA and Canada from Skylon Tower on May 28, 2002.",
+    "title": "File:Niagara Falls USA Canada from Skylon Tower on 2002-05-28.png"
+   },
+   {
+    "file": "photo-candidates/canada-niagara-falls-2.jpg",
+    "source": "commons",
+    "author": "DXR",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maid_of_the_Mist_VII_approaching_the_Horseshoe_Falls,_West_view_20170418_1.jpg",
+    "alt": "A west view of the Horseshoe Falls, shown as Maid of the Mist VII is approaching. A rainbow is visible due to the large amount of mist caused by the waterfall",
+    "title": "File:Maid of the Mist VII approaching the Horseshoe Falls, West view 20170418 1.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-niagara-falls-3.jpg",
+    "source": "commons",
+    "author": "Pierre André",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Canadian_Niagara_Wonder_at_Horseshoe_Falls_,_Ontario_in_2017.jpg",
+    "alt": "Canadian Niagara Wonder à Niagara Falls, Ontario",
+    "title": "File:Canadian Niagara Wonder at Horseshoe Falls , Ontario in 2017.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-niagara-falls-4.jpg",
+    "source": "commons",
+    "author": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:3Falls_Niagara.jpg",
+    "alt": "A view of the American, Bridal Veil and Horseshoe Falls from the Presidential Suite of the Sheraton Fallsview Hotel, Niagara Falls, Ontario, Canada.",
+    "title": "File:3Falls Niagara.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Butchart Gardens sunken garden, Victoria, Canada",
+  "prefix": "canada-butchart-gardens",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-butchart-gardens-1.jpg",
+    "source": "commons",
+    "author": "Fyre Mael",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Butchart_Gardens_-_Victoria,_British_Columbia,_Canada_(29080690361).jpg",
+    "alt": "Butchart Gardens - Victoria, British Columbia, Canada",
+    "title": "File:Butchart Gardens - Victoria, British Columbia, Canada (29080690361).jpg"
+   },
+   {
+    "file": "photo-candidates/canada-butchart-gardens-2.jpg",
+    "source": "commons",
+    "author": "bynyalcin",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Butchart_garden_victoria_canada_-_panoramio.jpg",
+    "alt": "butchart garden victoria canada",
+    "title": "File:Butchart garden victoria canada - panoramio.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-butchart-gardens-3.jpg",
+    "source": "commons",
+    "author": "Warfieldian",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Butchart_Sunken_Gardens.jpg",
+    "alt": "The Sunken Garden at Butchart Gardens in Victoria, BC",
+    "title": "File:Butchart Sunken Gardens.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-butchart-gardens-4.jpg",
+    "source": "commons",
+    "author": "bynyalcin",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Butchart_garden_victoria_canada_-_panoramio_(1).jpg",
+    "alt": "butchart garden victoria canada",
+    "title": "File:Butchart garden victoria canada - panoramio (1).jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "CN Tower, Toronto, Canada",
+  "prefix": "canada-cn-tower",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-cn-tower-1.jpg",
+    "source": "commons",
+    "author": "Wladyslaw",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Toronto_Harbourfront7.jpg",
+    "alt": "The CN Tower and the Toronto Harbour viewed from the Toronto City Centre Airport.",
+    "title": "File:Toronto - ON - Toronto Harbourfront7.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-cn-tower-2.jpg",
+    "source": "commons",
+    "author": "Scott Webb scottwebb",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:CN_Tower,_Toronto,_Canada_(Unsplash_DJ_kOgH5u0o).jpg",
+    "alt": "CN Tower, Toronto, Canada.",
+    "title": "File:CN Tower, Toronto, Canada (Unsplash DJ kOgH5u0o).jpg"
+   },
+   {
+    "file": "photo-candidates/canada-cn-tower-3.jpg",
+    "source": "commons",
+    "author": "Wladyslaw, Correction of perspective distortion: Niabot",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_CN_Tower_bei_Nacht2.jpg",
+    "alt": "Illuminated CN Tower in Toronto at night.",
+    "title": "File:Toronto - ON - CN Tower bei Nacht2.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-cn-tower-4.jpg",
+    "source": "commons",
+    "author": "Wladyslaw (talk)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Schaft_des_CN_Tower.jpg",
+    "alt": "Tyndall effect at CN Tower, Toronto",
+    "title": "File:Toronto - ON - Schaft des CN Tower.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Capilano Suspension Bridge, North Vancouver, Canada",
+  "prefix": "canada-capilano-bridge",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-capilano-bridge-1.jpg",
+    "source": "commons",
+    "author": "Markus Säynevirta",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Capilano_Suspension_Bridge,_Vancouver,_Canada_(July_2016)_1.jpg",
+    "alt": "Capilano Suspension Bridge in Vancouver, Canada. Photographed in July 2016.",
+    "title": "File:Capilano Suspension Bridge, Vancouver, Canada (July 2016) 1.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-capilano-bridge-2.jpg",
+    "source": "commons",
+    "author": "alyssa BLACK. from toronto, canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vancouver_capilano_suspension_bridge._(12225426414).jpg",
+    "alt": "The Capilano Suspension Bridge is a simple suspension bridge crossing the Capilano River in the District of North Vancouver, British Columbia, Canada. The current bridge is 140 metres (460 ft) long an",
+    "title": "File:Vancouver capilano suspension bridge. (12225426414).jpg"
+   },
+   {
+    "file": "photo-candidates/canada-capilano-bridge-3.jpg",
+    "source": "commons",
+    "author": "Tetiana Stepanets",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Suspension_bridge_and_cliffwalk_in_the_rainforest,_Capilano_Suspension_Bridge,_North_Vancouver_(DSC06627).jpg",
+    "alt": "Suspension bridge and cliffwalk in the rainforest, Capilano Suspension Bridge, North Vancouver",
+    "title": "File:Suspension bridge and cliffwalk in the rainforest, Capilano Suspension Bridge, North Vancouver (DSC06627).jpg"
+   },
+   {
+    "file": "photo-candidates/canada-capilano-bridge-4.jpg",
+    "source": "commons",
+    "author": "Priscilla Jordao",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Capilano_Suspension_Bridge_(49939270).jpeg",
+    "alt": "500px provided description: Capilano Suspension Bridge [#park ,#canada ,#people ,#vancouver ,#nature ,#river ,#north ,#british ,#bridge ,#crow ,#bc ,#columbia ,#national ,#british columbia ,#suspensio",
+    "title": "File:Capilano Suspension Bridge (49939270).jpeg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Peyto Lake, Banff National Park, Canada",
+  "prefix": "canada-peyto-lake",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-peyto-lake-1.jpg",
+    "source": "commons",
+    "author": "Tobias Alt, Tobi 87",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Peyto_Lake-Banff_NP-Canada.jpg",
+    "alt": "An attraction of Banff National Park in the Canadian province of Alberta: the turquoise Peyto Lake seen from a viewpoint at Icefields Parkway. This water colour is caused by glacier water, carrying wh",
+    "title": "File:Peyto Lake-Banff NP-Canada.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-peyto-lake-2.jpg",
+    "source": "commons",
+    "author": "Jakub Fryš",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Peyto_Lake_in_winter.jpg",
+    "alt": "Peyto Lake in winter, Banff National Park, Alberta, Canada",
+    "title": "File:Peyto Lake in winter.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-peyto-lake-3.jpg",
+    "source": "commons",
+    "author": "Thomas Fuhrmann",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Peyto_Lake_panoramic_view.jpg",
+    "alt": "Peyto Lake panoramic view",
+    "title": "File:Peyto Lake panoramic view.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-peyto-lake-4.jpg",
+    "source": "commons",
+    "author": "Ethan Sahagun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Peyto_Lake,_Banff_National_Park,_Alberta,_Canada.jpg",
+    "alt": "Peyto Lake, a glacier-fed lake known for its turquoise colour, seen from Bow Summit, Banff National Park, Alberta, Canada.",
+    "title": "File:Panorama of Peyto Lake, Banff National Park, Alberta, Canada.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Athabasca Falls, Jasper National Park, Canada",
+  "prefix": "canada-athabasca-falls",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-athabasca-falls-1.jpg",
+    "source": "commons",
+    "author": "Jakub Fryš",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Athabasca_Falls_-_Jasper.jpg",
+    "alt": "Athabasca Falls in snowy Jasper National Park, Alberta, Canada",
+    "title": "File:Athabasca Falls - Jasper.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-athabasca-falls-2.jpg",
+    "source": "commons",
+    "author": "Giorgio Galeotti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Athabasca_Falls_-_Jasper_National_Park,_Improvement_District_No._12,_Alberta,_Canada_-_July_1990_01.jpg",
+    "alt": "Athabasca Falls - Jasper National Park, Improvement District No. 12, Alberta, Canada",
+    "title": "File:Athabasca Falls - Jasper National Park, Improvement District No. 12, Alberta, Canada - July 1990 01.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-athabasca-falls-3.jpg",
+    "source": "commons",
+    "author": "Giorgio Galeotti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Athabasca_Falls_-_Jasper_National_Park,_Improvement_District_No._12,_Alberta,_Canada_-_July_1990_02.jpg",
+    "alt": "Athabasca Falls - Jasper National Park, Improvement District No. 12, Alberta, Canada",
+    "title": "File:Athabasca Falls - Jasper National Park, Improvement District No. 12, Alberta, Canada - July 1990 02.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-athabasca-falls-4.jpg",
+    "source": "commons",
+    "author": "Giorgio Galeotti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Athabasca_Falls_-_Jasper_National_Park,_Improvement_District_No._12,_Alberta,_Canada_-_July_1990.jpg",
+    "alt": "Athabasca Falls - Jasper National Park, Improvement District No. 12, Alberta, Canada",
+    "title": "File:Athabasca Falls - Jasper National Park, Improvement District No. 12, Alberta, Canada - July 1990.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Hopewell Rocks, Bay of Fundy, New Brunswick, Canada",
+  "prefix": "canada-hopewell-rocks",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-hopewell-rocks-1.jpg",
+    "source": "commons",
+    "author": "Jared Rover from Toronto, Canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hopewell_Rocks_New_Brunswick_Canada_Bay_of_Fundy-2_(38514784104).jpg",
+    "alt": "Views from hopewell rocks bay of fundy, new brunswick side, Canada. No people in any of the photos. Shot around sunset (or within 1 hour).",
+    "title": "File:Hopewell Rocks New Brunswick Canada Bay of Fundy-2 (38514784104).jpg"
+   },
+   {
+    "file": "photo-candidates/canada-hopewell-rocks-2.jpg",
+    "source": "commons",
+    "author": "Z3lvs",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_and_the_far_shore_from_a_lookout,_Hopewell_Rocks,_Hopewell_Cape,_New_Brunswick.jpg",
+    "alt": "Bay of Fundy and the far shore from a lookout, Hopewell Rocks, Hopewell Cape, New Brunswick. In the National Ecological Framework for Canada, this image was captured in the Chignecto–Minas Shore Ecodi",
+    "title": "File:Bay of Fundy and the far shore from a lookout, Hopewell Rocks, Hopewell Cape, New Brunswick.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-hopewell-rocks-3.jpg",
+    "source": "commons",
+    "author": "Z3lvs",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Sea_stack_seen_through_spruce_with_the_Bay_of_Fundy_beyond,_Hopewell_Rocks,_Hopewell_Cape,_New_Brunswick.jpg",
+    "alt": "Sea stack seen through spruce with the Bay of Fundy beyond, Hopewell Rocks, Hopewell Cape, New Brunswick. In the National Ecological Framework for Canada, this image was captured in the Chignecto–Mina",
+    "title": "File:Sea stack seen through spruce with the Bay of Fundy beyond, Hopewell Rocks, Hopewell Cape, New Brunswick.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-hopewell-rocks-4.jpg",
+    "source": "commons",
+    "author": "Z3lvs",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_shore_seen_through_spruce_from_a_lookout,_Hopewell_Rocks,_Hopewell_Cape,_New_Brunswick.jpg",
+    "alt": "Bay of Fundy shore seen through spruce from a lookout, Hopewell Rocks, Hopewell Cape, New Brunswick. In the National Ecological Framework for Canada, this image was captured in the Chignecto–Minas Sho",
+    "title": "File:Bay of Fundy shore seen through spruce from a lookout, Hopewell Rocks, Hopewell Cape, New Brunswick.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Long Beach, Pacific Rim National Park Reserve, Tofino, Canada",
+  "prefix": "canada-pacific-rim",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/canada-pacific-rim-1.jpg",
+    "source": "commons",
+    "author": "SandraPaquin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Long_Beach,_Tofino_BC.jpg",
+    "alt": "Solitude on Sandy West Coast BC",
+    "title": "File:Long Beach, Tofino BC.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-pacific-rim-2.jpg",
+    "source": "commons",
+    "author": "Reclaimerr",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Long_Beach,_Tofino_B.C.jpg",
+    "alt": "Long Beach, Tofino, within Pacific Rim National Park Reserve",
+    "title": "File:Long Beach, Tofino B.C.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-pacific-rim-3.jpg",
+    "source": "commons",
+    "author": "Reclaimerr",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Long_Beach,_Tofino_entry.jpg",
+    "alt": "Entrance to Long Beach, B.C, Tofino. Inside Pacific Rim National Nature Reserve",
+    "title": "File:Long Beach, Tofino entry.jpg"
+   },
+   {
+    "file": "photo-candidates/canada-pacific-rim-4.jpg",
+    "source": "commons",
+    "author": "Sarena D",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lone_Rock_at_Long_Beach,_Tofino.jpg",
+    "alt": "Long Beach, Tofino",
+    "title": "File:Lone Rock at Long Beach, Tofino.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Vigeland Sculpture Park, Frogner Park, Oslo, Norway",
+  "prefix": "norway-oslo-vigeland-park",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-vigeland-park-1.jpg",
+    "source": "commons",
+    "author": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vigeland_Sculpture_Park_-_Panoramic_view_towards_the_Monolith,_Oslo,_Norway.jpg",
+    "alt": "Panoramic view of Vigeland Sculpture Park (Frognerparken) from the Monolith plateau, showing the main axis, the fountain, the sundial and the surrounding sculptures, Oslo, Norway.",
+    "title": "File:Vigeland Sculpture Park - Panoramic view towards the Monolith, Oslo, Norway.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-vigeland-park-2.jpg",
+    "source": "commons",
+    "author": "Tim Adams",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sculptures_in_Vigeland_Installation_in_Frogner_Park_in_Oslo_Norway.png",
+    "alt": "Sculptures in Vigeland Installation in Frogner Park in Oslo Norway, with view of park and autumn foliage",
+    "title": "File:Sculptures in Vigeland Installation in Frogner Park in Oslo Norway.png"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-vigeland-park-3.jpg",
+    "source": "commons",
+    "author": "Tim Adams",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sculpture_of_woman_with_autumn_foliage_in_Vigeland_Installation_in_Frogner_Park_in_Oslo_Norway.png",
+    "alt": "Sculpture of woman with autumn foliage in Vigeland Installation in Frogner Park in Oslo Norway",
+    "title": "File:Sculpture of woman with autumn foliage in Vigeland Installation in Frogner Park in Oslo Norway.png"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-vigeland-park-4.jpg",
+    "source": "commons",
+    "author": "Joetography LLC",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Monolith_Plateau,_Frogner_Park,_Oslo,_Norway_-_52679734198.jpg",
+    "alt": "The Monolith Plateau is a platform in the north of Frogner Park made of steps that houses the Monolith totem itself. 36 figure groups reside on the elevation, representing a “circle of life” theme.fro",
+    "title": "File:The Monolith Plateau, Frogner Park, Oslo, Norway - 52679734198.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Oslo Opera House, Bjørvika, Oslo, Norway",
+  "prefix": "norway-oslo-opera-house",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-opera-house-1.jpg",
+    "source": "commons",
+    "author": "Pierre Blaché",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_House_-_2025.jpg",
+    "alt": "Oslo Opera House",
+    "title": "File:Oslo Opera House - 2025.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-opera-house-2.jpg",
+    "source": "commons",
+    "author": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_House_2023_1.jpg",
+    "alt": "Oslo Opera House",
+    "title": "File:Oslo Opera House 2023 1.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-opera-house-3.jpg",
+    "source": "commons",
+    "author": "Beata May",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_house_(2015)(2).jpg",
+    "alt": "Oslo Opera house",
+    "title": "File:Oslo Opera house (2015)(2).jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-opera-house-4.jpg",
+    "source": "commons",
+    "author": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_House_(Den_Norske_Opera_%26_Ballett),_Norway.jpg",
+    "alt": "The Oslo Opera House (Den Norske Opera &amp; Ballett), designed by the Norwegian architectural firm Snøhetta and inaugurated in 2008, seen from the west.",
+    "title": "File:Oslo Opera House (Den Norske Opera & Ballett), Norway.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Akershus Fortress, Oslo, Norway",
+  "prefix": "norway-oslo-akershus-fortress",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-akershus-fortress-1.jpg",
+    "source": "commons",
+    "author": "Pudelek (Marcin Szala)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Akershus_festning.jpg",
+    "alt": "Akershus Castle in Oslo, Norway.",
+    "title": "File:Akershus festning.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-akershus-fortress-2.jpg",
+    "source": "commons",
+    "author": "Alhill42",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Armour_Akershus_Fortress_Oslo.jpg",
+    "alt": "Armour at Akershus Fortress or Akershus Castle in Olso, Norway",
+    "title": "File:Armour Akershus Fortress Oslo.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-akershus-fortress-3.jpg",
+    "source": "commons",
+    "author": "Geir Hval (www.MacWhale.eu)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aker_Brygge_Akershus_Festning_Pipervika_Oslo_Norway_(2021.03.17).jpg",
+    "alt": "Aker Brygge med Akershus Festning i mars, Oslo",
+    "title": "File:Aker Brygge Akershus Festning Pipervika Oslo Norway (2021.03.17).jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-akershus-fortress-4.jpg",
+    "source": "commons",
+    "author": "Richard Mortel from Riyadh, Saudi Arabia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway_at_Akershus_Fortress,_Oslo_(36297383982).jpg",
+    "alt": "Flag of Norway at Akershus Fortress, Oslo",
+    "title": "File:Flag of Norway at Akershus Fortress, Oslo (36297383982).jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Munch Museum, Bjørvika, Oslo, Norway",
+  "prefix": "norway-oslo-munch-museum",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-munch-museum-1.jpg",
+    "source": "commons",
+    "author": "JPBennett1",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oslo_NORWAY_2025-05-29_M%C3%A5ke_seagull_Bj%C3%B8rvika_Opera_house_Munch_Museum_(Flickr_photo_by_JP_Bennett_84_of_109).jpg",
+    "alt": "Photo taken in Oslo, Norway, in late May, early June 2025, copied from the Flickr album Oslo Spring 2025 by JP Bennett",
+    "title": "File:Oslo NORWAY 2025-05-29 Måke seagull Bjørvika Opera house Munch Museum (Flickr photo by JP Bennett 84 of 109).jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-munch-museum-2.jpg",
+    "source": "commons",
+    "author": "JPBennett1",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oslo_NORWAY_2025-06-02_Bj%C3%B8rvika_Munchmuseeet_Edvard_Munch_Museum_pariserhjul_Ferris_wheel_etc_(Flickr_photo_by_JP_Bennett_108_of_109).jpg",
+    "alt": "Photo taken in Oslo, Norway, in late May, early June 2025, copied from the Flickr album Oslo Spring 2025 by JP Bennett",
+    "title": "File:Oslo NORWAY 2025-06-02 Bjørvika Munchmuseeet Edvard Munch Museum pariserhjul Ferris wheel etc (Flickr photo by JP Bennett 108 of 109).jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-munch-museum-3.jpg",
+    "source": "commons",
+    "author": "Asav",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Munch-museet_Bj%C3%B8rvika_2021_HDR.jpg",
+    "alt": "The Edvard Munch art museum in Oslo, Norway",
+    "title": "File:Munch-museet Bjørvika 2021 HDR.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-munch-museum-4.jpg",
+    "source": "commons",
+    "author": "Wolfmann",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AKERSHUS_Fortress_Area_Oslo_Norway_FORSVARSMUSEET_Grev_Wedels_pl_Artillerimagasinet_1870_Gamle_kanoner_Old_guns_cannons_ytre_festning_etc_Munch_Museum_Bj%C3%B8rvika_2022-03-01_IMG_8782.jpg",
+    "alt": "Photo of the old brick buildings and other structures at the Akershus Fortress military area in Oslo, Norway: Grev Wedels Square, a street address for several buildings at Akershus, with cobblestone p",
+    "title": "File:AKERSHUS Fortress Area Oslo Norway FORSVARSMUSEET Grev Wedels pl Artillerimagasinet 1870 Gamle kanoner Old guns cannons ytre festning etc Munch Museum Bjørvika 2022-03-01 IMG 8782.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Fram Museum, Bygdøy, Oslo, Norway",
+  "prefix": "norway-oslo-fram-museum",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-fram-museum-1.jpg",
+    "source": "commons",
+    "author": "Pudelek (Marcin Szala)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fram_Museum_in_Oslo.JPG",
+    "alt": "Fram Museum in Oslo, Norway.",
+    "title": "File:Fram Museum in Oslo.JPG"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-fram-museum-2.jpg",
+    "source": "commons",
+    "author": "Helge Høifødt",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Fram_Museum_and_Norw_Maritime_Museum.JPG",
+    "alt": "Fram Museum (right) and Norwegian Maritime Museum (Norw. Norsk Sjøfartsmuseum) (left), Bygdøy, Oslo",
+    "title": "File:Fram Museum and Norw Maritime Museum.JPG"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-fram-museum-3.jpg",
+    "source": "commons",
+    "author": "Bjoertvedt",
+    "license": "CC BY-SA 3.0 no",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/no/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Frammuseet_rk_168599_FRAM_IMG_0057.JPG",
+    "alt": "Detalj fra polarskipet FRAM i Frammuseet på Bygdøy, Oslo. Dette er stålwiren til dybdemåling.",
+    "title": "File:Frammuseet rk 168599 FRAM IMG 0057.JPG"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-fram-museum-4.jpg",
+    "source": "commons",
+    "author": "Bjoertvedt",
+    "license": "CC BY-SA 3.0 no",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/no/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Frammuseet_rk_168599_FRAM_IMG_0058.JPG",
+    "alt": "Detalj fra polarskipet FRAM i Frammuseet på Bygdøy, Oslo. Dette er stplwiren til dybdemåling.",
+    "title": "File:Frammuseet rk 168599 FRAM IMG 0058.JPG"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Holmenkollen ski jump, Oslo, Norway",
+  "prefix": "norway-oslo-holmenkollen",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-holmenkollen-1.jpg",
+    "source": "commons",
+    "author": "Kvtvfinn",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holmenkollen_ski-jump_Oslo_Norway.jpg",
+    "alt": "Holmenkollen ski-jump Oslo Norway",
+    "title": "File:Holmenkollen ski-jump Oslo Norway.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-holmenkollen-2.jpg",
+    "source": "commons",
+    "author": "EuroVizion from NYC",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:~181-19._--60-1c-113_-_Holmenkollen_Ski_Jump_-_Oslo,_Norway_1987.jpg",
+    "alt": "~181/19. //60/1c/113 - Holmenkollen Ski Jump / Oslo, Norway 1987",
+    "title": "File:~181-19. --60-1c-113 - Holmenkollen Ski Jump - Oslo, Norway 1987.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-holmenkollen-3.jpg",
+    "source": "commons",
+    "author": "Domenico Convertini from Zurich, Schweiz",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holmenkollen,_Oslo,_Norway_(36403417921).jpg",
+    "alt": "Holmenkollen, Oslo, Norway",
+    "title": "File:Holmenkollen, Oslo, Norway (36403417921).jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-holmenkollen-4.jpg",
+    "source": "commons",
+    "author": "Domenico Convertini from Zurich, Schweiz",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holmenkollen,_Oslo,_Norway_(36144406530).jpg",
+    "alt": "Holmenkollen, Oslo, Norway",
+    "title": "File:Holmenkollen, Oslo, Norway (36144406530).jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Norwegian Museum of Cultural History, Bygdøy, Oslo, Norway",
+  "prefix": "norway-oslo-folk-museum",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-folk-museum-1.jpg",
+    "source": "commons",
+    "author": "Peulle",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Norsk_Folkemuseum_Utstillingsbygning.jpg",
+    "alt": "Exhibition building of the Norwegian Museum of Cultural History.",
+    "title": "File:Norsk Folkemuseum Utstillingsbygning.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-folk-museum-2.jpg",
+    "source": "commons",
+    "author": "James Cridland from London, UK",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Norsk_folkemuseum_0.jpg",
+    "alt": "This view from Norsk folkemuseum in Oslo includes a (pinkish) townhouse from Oslo built in the 1600s (and the only half-timbered house preserved from the town, which was called Christiania in those da",
+    "title": "File:Norsk folkemuseum 0.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-folk-museum-3.jpg",
+    "source": "commons",
+    "author": "Richard Mortel from Riyadh, Saudi Arabia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Loft_storehouse,_ca._1300,_Norsk_Folkemuseum,_Oslo_(2)_(35658640323).jpg",
+    "alt": "Loft storehouse, ca. 1300, Norsk Folkemuseum, Oslo (2)",
+    "title": "File:Loft storehouse, ca. 1300, Norsk Folkemuseum, Oslo (2) (35658640323).jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-folk-museum-4.jpg",
+    "source": "commons",
+    "author": "Francesco Bini",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Norsk_Folkemuseum,_strada_di_christiania,_01.jpg",
+    "alt": "Norsk Folkemuseum",
+    "title": "File:Norsk Folkemuseum, strada di christiania, 01.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "National Museum of Norway, Oslo",
+  "prefix": "norway-oslo-national-museum",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-national-museum-1.jpg",
+    "source": "commons",
+    "author": "Erik Werenskiold",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Erik_Werenskiold_-_Peasant_Burial_-_Google_Art_Project.jpg",
+    "alt": "Peasant Burial, oil painting by Norwegian painter Erik Werenskiold, 1885. High resolution scan.",
+    "title": "File:Erik Werenskiold - Peasant Burial - Google Art Project.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-national-museum-2.jpg",
+    "source": "commons",
+    "author": "Emanuel Vigeland",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Emanuel_Vigeland_-_Adam_and_Eve,_c1897_-_Nasjonalmuseet_for_kunst,_arkitektur_og_design.jpg",
+    "alt": "fall of man",
+    "title": "File:Emanuel Vigeland - Adam and Eve, c1897 - Nasjonalmuseet for kunst, arkitektur og design.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-national-museum-3.jpg",
+    "source": "commons",
+    "author": "Wolfmann",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nasjonalmuseet_for_kunst,_arkitektur_og_design_(National_Museum_of_Norway_building_opened_2022)_fa%C3%A7ade_facing_northwest_Dronning_Mauds_gate_Operatunnelen_OSLO_Norway_2025-12-21_IMG_6184.jpg",
+    "alt": "National Museum of Norway (Norwegian: Nasjonalmuseet for kunst) in Oslo, Norway. Wide-angle photo of the Norwegian slate-clad façade facing northwest, taken from the intersection of Dronning Mauds gat",
+    "title": "File:Nasjonalmuseet for kunst, arkitektur og design (National Museum of Norway building opened 2022) façade facing northwest Dronning Mauds gate Operatunnelen OSLO Norway 2025-12-21 IMG 6184.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-national-museum-4.jpg",
+    "source": "commons",
+    "author": "Bjørn Erik Pedersen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Nasjonalgalleriet_oslo.jpg",
+    "alt": "The national gallery in Oslo, Norway. Architects: Heinrich Ernst Schirmer and Adolf Schirmer. The building was finished in 1882. This is a protected building as of January 2012",
+    "title": "File:Nasjonalgalleriet oslo.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Ekebergparken sculpture park, Oslo, Norway",
+  "prefix": "norway-oslo-ekebergparken",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-ekebergparken-1.jpg",
+    "source": "commons",
+    "author": "Helge Høifødt",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ekebergparken_garden_with_Karlsborg.JPG",
+    "alt": "The sculpture park Ekebergparken, Oslo, garden with the building Karlsborg to the right, sculpture close is \"Nue Sans Draperie\" by Aristide Maillol, close to the building is \"Cariatide à l´urne\" by Au",
+    "title": "File:Ekebergparken garden with Karlsborg.JPG"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-ekebergparken-2.jpg",
+    "source": "commons",
+    "author": "MOs810",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ekebergparken,_Oslo,_stairs.jpg",
+    "alt": "Ekebergparken w Oslo - schodki do przystanku tramwajowego.",
+    "title": "File:Ekebergparken, Oslo, stairs.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-ekebergparken-3.jpg",
+    "source": "commons",
+    "author": "Kjetil Ree",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ekebergparken_-_2014-06-01_at_16-53-15.jpg",
+    "alt": "Fra Ekebergparken i Oslo.",
+    "title": "File:Ekebergparken - 2014-06-01 at 16-53-15.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-ekebergparken-4.jpg",
+    "source": "commons",
+    "author": "Helge Høifødt",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ekebergparken_trappen_ved_krigskirkeg%C3%A5rden_til_Svenskesletta.jpg",
+    "alt": "Ekebergparken, trappen ved krigskirkegården ned til Svenskesletta",
+    "title": "File:Ekebergparken trappen ved krigskirkegården til Svenskesletta.jpg"
+   }
+  ],
+  "status": "done",
+  "reason": "no results"
+ },
+ {
+  "search": "Hovedøya island, Oslofjord, Oslo, Norway",
+  "prefix": "norway-oslo-hovedoya",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-hovedoya-1.jpg",
+    "source": "commons",
+    "author": "Bjoertvedt",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vicia_cracca_fuglevikke_IMG_8799_hoved%C3%B6ya.JPG",
+    "alt": "Photo of plant specie at the Hovedøya island, inner Oslofjord, Oslo municipality (Norway)",
+    "title": "File:Vicia cracca fuglevikke IMG 8799 hovedöya.JPG"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-hovedoya-2.jpg",
+    "source": "commons",
+    "author": "Bjoertvedt",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anchusa_officinalis_oksetunge_IMG_8849_hoved%C3%B6ya.JPG",
+    "alt": "Photo of plant specie at the Hovedøya island, inner Oslofjord, Oslo municipality (Norway)",
+    "title": "File:Anchusa officinalis oksetunge IMG 8849 hovedöya.JPG"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-hovedoya-3.jpg",
+    "source": "commons",
+    "author": "Bjoertvedt",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anchusa_officinalis_oksetunge_IMG_8847_hoved%C3%B6ya.JPG",
+    "alt": "Photo of plant specie at the Hovedøya island, inner Oslofjord, Oslo municipality (Norway)",
+    "title": "File:Anchusa officinalis oksetunge IMG 8847 hovedöya.JPG"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-hovedoya-4.jpg",
+    "source": "commons",
+    "author": "Bjoertvedt",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vicia_cracca_fuglevikke_IMG_8798_hoved%C3%B6ya.JPG",
+    "alt": "Photo of plant specie at the Hovedøya island, inner Oslofjord, Oslo municipality (Norway)",
+    "title": "File:Vicia cracca fuglevikke IMG 8798 hovedöya.JPG"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Nærøyfjord, Gudvangen, Norway",
+  "prefix": "norway-naeroyfjord",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-naeroyfjord-1.jpg",
+    "source": "commons",
+    "author": "Photochrom Print Collection",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Naerofjord_(i.e.,_N%C3%A6r%C3%B8yfjord)_from_Gudvangen,_Sognefjord,_Norway-LCCN2001700720.jpg",
+    "alt": "",
+    "title": "File:Naerofjord (i.e., Nærøyfjord) from Gudvangen, Sognefjord, Norway-LCCN2001700720.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-naeroyfjord-2.jpg",
+    "source": "commons",
+    "author": "Photochrom Print Collection",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Naerofjord_(i.e.,_N%C3%A6r%C3%B8yfjord)_from_Gudvangen,_Sognefjord,_Norway-LCCN2001700720.tif",
+    "alt": "",
+    "title": "File:Naerofjord (i.e., Nærøyfjord) from Gudvangen, Sognefjord, Norway-LCCN2001700720.tif"
+   },
+   {
+    "file": "photo-candidates/norway-naeroyfjord-3.jpg",
+    "source": "commons",
+    "author": "Rüdiger Stehn from Kiel, Deutschland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Norwegen_1998_(173)_Gudvangen_(36910787030).jpg",
+    "alt": "Fahrt von Gudvangen nach Innvik (Tag 5): Auf der Autofähre Gudvangen - Kaupanger im &lt;a href=\"https://de.wikipedia.org/wiki/Nærøyfjord\" rel=\"noreferrer nofollow\"&gt;Nærøyfjord&lt;/a&gt; - Blick zurü",
+    "title": "File:Norwegen 1998 (173) Gudvangen (36910787030).jpg"
+   },
+   {
+    "file": "photo-candidates/norway-naeroyfjord-4.jpg",
+    "source": "commons",
+    "author": "Rüdiger Stehn from Kiel, Deutschland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Norwegen_1998_(171)_Gudvangen_(36447240154).jpg",
+    "alt": "Fahrt von Gudvangen nach Innvik (Tag 5): die Autofähre nach Kaupanger im Hafen von &lt;a href=\"https://de.wikipedia.org/wiki/Gudvangen\" rel=\"noreferrer nofollow\"&gt;Gudvangen&lt;/a&gt; am Ende des Nær",
+    "title": "File:Norwegen 1998 (171) Gudvangen (36447240154).jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Flåm Railway, Flåm, Norway",
+  "prefix": "norway-flam-railway",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/norway-flam-railway-1.jpg",
+    "source": "commons",
+    "author": "W. Bulach",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:00_2795_Fl%C3%A5m,_a_place_in_Norway.jpg",
+    "alt": "Bahnhof und Hafen von Flåm. Flåm ist ein norwegischer Ort in der Provinz Sogn og Fjordane.und der Endbahnhof der Flåmsbana (Bahnstrecke Flåm – Myrdal).",
+    "title": "File:00 2795 Flåm, a place in Norway.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-flam-railway-2.jpg",
+    "source": "commons",
+    "author": "W. Bulach",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:.00_1230_Fl%C3%A5msbana_und_Bahnhof_von_Fl%C3%A5m,_Norwegen.jpg",
+    "alt": "Flåmsbana locomotive in Flåm station. The Flåmsbana leads from the 866 meter high Myrdal down through the Flåmsdalen to Flåm on the Aurlandsfjord. The railway line of 20.2 kilometers leads through 20 ",
+    "title": "File:.00 1230 Flåmsbana und Bahnhof von Flåm, Norwegen.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-flam-railway-3.jpg",
+    "source": "commons",
+    "author": "Rosser1954",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Flam_Church_and_village,_Norway.jpg",
+    "alt": "Flam Church and village from the Flam - Myrdal Railway, Norway,",
+    "title": "File:Flam Church and village, Norway.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-flam-railway-4.jpg",
+    "source": "commons",
+    "author": "Andrew Bowden from London, United Kingdon",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_from_Fl%C3%A5m_railway.jpg",
+    "alt": "Looking down the Flåmsdalen. This isn't far from Flåm. Taken on day 8 of our fjord based holiday in Norway.",
+    "title": "File:View from Flåm railway.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Cayo Levantado island Samana Dominican Republic",
+  "prefix": "caribbean-cayo-levantado",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-cayo-levantado-1.jpg",
+    "source": "commons",
+    "author": "Jens Jäpel",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:DomRep_Bacardi_Insel.jpg",
+    "alt": "Dominikaniche Republik: Insel Cayo Levantado auf der angeblich ein Werbespot eines Rum Herstellers gedreht wurde",
+    "title": "File:DomRep Bacardi Insel.jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-cayo-levantado-2.jpg",
+    "source": "commons",
+    "author": "Jorge Brazil from Brazil",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cayo_Levantado_(Saman%C3%A1)_Dominican_Republic_(16168312283).jpg",
+    "alt": "República Dominicana",
+    "title": "File:Cayo Levantado (Samaná) Dominican Republic (16168312283).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-cayo-levantado-3.jpg",
+    "source": "commons",
+    "author": "Jorge Brazil from Brazil",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cayo_Levantado_(Saman%C3%A1)_Dominican_Republic_(16602113279).jpg",
+    "alt": "República Dominicana",
+    "title": "File:Cayo Levantado (Samaná) Dominican Republic (16602113279).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-cayo-levantado-4.jpg",
+    "source": "commons",
+    "author": "Максим Улитин",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cayo_Levantado,_Saman%C3%A1_32000,_Dominican_Republic_-_panoramio.jpg",
+    "alt": "Cayo Levantado, Samaná 32000, Dominican Republic",
+    "title": "File:Cayo Levantado, Samaná 32000, Dominican Republic - panoramio.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Cap Cana beach Punta Cana Dominican Republic",
+  "prefix": "caribbean-cap-cana",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-cap-cana-1.jpg",
+    "source": "commons",
+    "author": "https://www.flickr.com/photos/uira/",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dominican_Republic_Houses_Punta_Cana.jpg",
+    "alt": "Houses in Cap Cana area of Punta Cana, Dominican Republic",
+    "title": "File:Dominican Republic Houses Punta Cana.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Bavaro beach Punta Cana Dominican Republic",
+  "prefix": "caribbean-bavaro-beach",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-bavaro-beach-1.jpg",
+    "source": "commons",
+    "author": "carlos adan",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_Bibijagua,_Punta_Cana_23000,_Dominican_Republic_-_panoramio_(3).jpg",
+    "alt": "Playa Bibijagua, Punta Cana 23000, Dominican Republic",
+    "title": "File:Playa Bibijagua, Punta Cana 23000, Dominican Republic - panoramio (3).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-bavaro-beach-2.jpg",
+    "source": "commons",
+    "author": "Joe deSousa",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Caribbean_Sunset,_Bavaro,_Dominican_Republic_(14702746147).jpg",
+    "alt": "The sun sets over the Dominican Republic while walking on the beach in Bavaro, near Punta Cana.",
+    "title": "File:Caribbean Sunset, Bavaro, Dominican Republic (14702746147).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-bavaro-beach-3.jpg",
+    "source": "commons",
+    "author": "Cid Penteado Jr",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:PUNTA_CANA_-_panoramio.jpg",
+    "alt": "PUNTA CANA",
+    "title": "File:PUNTA CANA - panoramio.jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-bavaro-beach-4.jpg",
+    "source": "commons",
+    "author": "Federico Mata",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bavaro_beach_-_panoramio.jpg",
+    "alt": "Bavaro beach",
+    "title": "File:Bavaro beach - panoramio.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Kingstown Saint Vincent and the Grenadines",
+  "prefix": "caribbean-saint-vincent",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-saint-vincent-1.jpg",
+    "source": "commons",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Vincent_-_The_Landing_Place,_Kingstown.jpg",
+    "alt": "Photomechanical print (postcard) : collotype Undivided back",
+    "title": "File:St. Vincent - The Landing Place, Kingstown.jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-saint-vincent-2.jpg",
+    "source": "commons",
+    "author": "giggel",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Vincent,_Karibik_-_Kingstown_City_-_panoramio.jpg",
+    "alt": "St. Vincent, Karibik - Kingstown City",
+    "title": "File:St. Vincent, Karibik - Kingstown City - panoramio.jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-saint-vincent-3.jpg",
+    "source": "commons",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Vincent_-_Kingstown.jpg",
+    "alt": "Photomechanical print (postcard) : collotype Undivided back",
+    "title": "File:St. Vincent - Kingstown.jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-saint-vincent-4.jpg",
+    "source": "commons",
+    "author": "W. C. Proudfoot",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Kingstown_-_Public_library_and_telegraph_office.jpg",
+    "alt": "Photomechanical print (postcard) : collotype Undivided back",
+    "title": "File:Kingstown - Public library and telegraph office.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Pitons Saint Lucia",
+  "prefix": "caribbean-pitons-saint-lucia",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-pitons-saint-lucia-1.jpg",
+    "source": "commons",
+    "author": "Jayen466",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:PetitPiton.JPG",
+    "alt": "Petit Piton, St. Lucia, seen from the Ladera Hotel restaurant. UNESCO World Heritage Site.",
+    "title": "File:PetitPiton.JPG"
+   },
+   {
+    "file": "photo-candidates/caribbean-pitons-saint-lucia-2.jpg",
+    "source": "commons",
+    "author": "M. &amp; C.",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_Lucia_-_The_two_Pitons.jpg",
+    "alt": "Photomechanical print (postcard) Undivided back",
+    "title": "File:Saint Lucia - The two Pitons.jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-pitons-saint-lucia-3.jpg",
+    "source": "commons",
+    "author": "DavidMPyle",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Soufriere_town_and_the_Pitons,_Saint_Lucia_(wide_view).jpg",
+    "alt": "The Qualibou caldera, Soufriere town and the Pitons, Saint Lucia",
+    "title": "File:Soufriere town and the Pitons, Saint Lucia (wide view).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-pitons-saint-lucia-4.jpg",
+    "source": "commons",
+    "author": "Unknown",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Pitons_at_Soufriere_Saint_Lucia.jpg",
+    "alt": "",
+    "title": "File:The Pitons at Soufriere Saint Lucia.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Akumal beach Quintana Roo Mexico",
+  "prefix": "caribbean-akumal",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-akumal-1.jpg",
+    "source": "commons",
+    "author": "Serge Melki from Indianapolis, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Akumal_Beach_-_Mexico_(4303204764).jpg",
+    "alt": "better geotag [?]",
+    "title": "File:Akumal Beach - Mexico (4303204764).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-akumal-2.jpg",
+    "source": "commons",
+    "author": "Serge Melki from Indianapolis, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Akumal_Beach_-_Mexico_(4303205262).jpg",
+    "alt": "walked on the beach around 6:30am watching sunrise because yahoo maps suck [?]",
+    "title": "File:Akumal Beach - Mexico (4303205262).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-akumal-3.jpg",
+    "source": "commons",
+    "author": "Serge Melki from Indianapolis, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Akumal_Beach_-_Mexico_Pano_(4302455471).jpg",
+    "alt": "Pano made of 6 shots. this is side to side of the bay. taken around 6:40am better geotag [?]",
+    "title": "File:Akumal Beach - Mexico Pano (4302455471).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-akumal-4.jpg",
+    "source": "commons",
+    "author": "Alfonzo Buscemi",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Akumal_Trail,_Yodzonot,_Akumal,_Q.R.,_Mexico_-_panoramio.jpg",
+    "alt": "Akumal Trail, Yodzonot, Akumal, Q.R., Mexico",
+    "title": "File:Akumal Trail, Yodzonot, Akumal, Q.R., Mexico - panoramio.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Los Haitises National Park Dominican Republic",
+  "prefix": "caribbean-los-haitises",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-los-haitises-1.jpg",
+    "source": "commons",
+    "author": "Anton Bielousov",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Los_Haitises_Park.jpeg",
+    "alt": "Los Haitises National Park as seen from San Lorenzo Bay (Dominican Republic)",
+    "title": "File:Los Haitises Park.jpeg"
+   },
+   {
+    "file": "photo-candidates/caribbean-los-haitises-2.jpg",
+    "source": "commons",
+    "author": "Anton Bielousov",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dominican_Republic_Los_Haitises_birds_island.jpeg",
+    "alt": "An island with nesting birds in San Lorenzo bay (Los Haitises National Park, Dominican Republic)",
+    "title": "File:Dominican Republic Los Haitises birds island.jpeg"
+   },
+   {
+    "file": "photo-candidates/caribbean-los-haitises-3.jpg",
+    "source": "commons",
+    "author": "Anton Bielousov",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dominican_republic_Los_Haitises_mangroves.jpeg",
+    "alt": "Mangroves in Los Haitises National Park (Dominican Republic)",
+    "title": "File:Dominican republic Los Haitises mangroves.jpeg"
+   },
+   {
+    "file": "photo-candidates/caribbean-los-haitises-4.jpg",
+    "source": "commons",
+    "author": "Jason Boldero",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Los_Haitises_National_Park_-_Flickr_-_J_a_s_o_n_B_o_l_d_e_r_o.jpg",
+    "alt": "the stunning beauty of The Dominican Republic's north coast",
+    "title": "File:Los Haitises National Park - Flickr - J a s o n B o l d e r o.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Salto El Limon waterfall Samana",
+  "prefix": "caribbean-el-limon",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-el-limon-1.jpg",
+    "source": "commons",
+    "author": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DOM_Santa_B%C3%A1rbara_de_Saman%C3%A1,_El_Lim%C3%B3n,_Monumento_Natural_Salto_El_Lim%C3%B3n_0014.jpg",
+    "alt": "In Santa Bárbara de Samaná, Provinz Samaná, Dominikanische Republik.",
+    "title": "File:DOM Santa Bárbara de Samaná, El Limón, Monumento Natural Salto El Limón 0014.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Runaway Bay Jamaica",
+  "prefix": "caribbean-runaway-bay",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-runaway-bay-1.jpg",
+    "source": "commons",
+    "author": "James Johnston",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Dr_James_Johnston_-_Fisher_Boys,_Runaway_Bay,_Jamaica,_ca_1890_7242147958.jpg",
+    "alt": "Dr James Johnston, was a Scotsman who made his home in Brown's Town when he came to Jamaica in 1874, and who founded the Jamaica Evangelistic Mission as a breakaway movement from the established Bapti",
+    "title": "File:Dr James Johnston - Fisher Boys, Runaway Bay, Jamaica, ca 1890 7242147958.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Punta Cancun hotel zone beach Cancun",
+  "prefix": "caribbean-cancun-hotel-zone",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-cancun-hotel-zone-1.jpg",
+    "source": "commons",
+    "author": "Own work",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Canc%C3%BAn_-_Playa_Gaviota_Azul_-_05.jpg",
+    "alt": "Aerial view of Zona Hotelera (hotel zone) of Cancún from Gaviota Azul Beach, Cancun, Quintana Roo, Mexico.",
+    "title": "File:Cancún - Playa Gaviota Azul - 05.jpg"
+   }
+  ],
+  "status": "done"
  }
 ]

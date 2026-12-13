@@ -498,5 +498,87 @@
    "Ceaușescu Mansion"
   ],
   "url": "https://www.tiqets.com/en/ceausescu-mansion-tickets-l165841/?partner=voyagelo-192223"
+ },
+ "tower-of-london": {
+  "name": "Tower of London",
+  "city": "London",
+  "country": "gb",
+  "aliases": [
+   "Tower of London"
+  ],
+  "url": "https://www.tiqets.com/en/tower-of-london-tickets-l124320/?partner=voyagelo-192223"
+ },
+ "stonehenge": {
+  "name": "Stonehenge",
+  "city": "Salisbury",
+  "country": "gb",
+  "aliases": [
+   "Stonehenge"
+  ],
+  "url": "https://www.tiqets.com/en/stonehenge-tickets-l133236/?partner=voyagelo-192223"
+ },
+ "westminster-abbey": {
+  "name": "Westminster Abbey",
+  "city": "London",
+  "country": "gb",
+  "aliases": [
+   "Westminster Abbey"
+  ],
+  "url": "https://www.tiqets.com/en/westminster-abbey-tickets-l146688/?partner=voyagelo-192223"
+ },
+ "windsor-castle": {
+  "name": "Windsor Castle",
+  "city": "Windsor",
+  "country": "gb",
+  "aliases": [
+   "Windsor Castle"
+  ],
+  "url": "https://www.tiqets.com/en/windsor-castle-tickets-l146337/?partner=voyagelo-192223"
+ },
+ "edinburgh-castle": {
+  "name": "Edinburgh Castle",
+  "city": "Edinburgh",
+  "country": "gb",
+  "aliases": [
+   "Edinburgh Castle"
+  ],
+  "url": "https://www.tiqets.com/en/edinburgh-castle-tickets-l145936/?partner=voyagelo-192223"
+ },
+ "cn-tower": {
+  "name": "CN Tower",
+  "city": "Toronto",
+  "country": "ca",
+  "aliases": [
+   "CN Tower"
+  ],
+  "url": "https://www.tiqets.com/en/cn-tower-tickets-l144073/?partner=voyagelo-192223"
+ },
+ "capilano-suspension-bridge-park": {
+  "name": "Capilano Suspension Bridge Park",
+  "city": "Vancouver",
+  "country": "ca",
+  "aliases": [
+   "Capilano Suspension Bridge Park",
+   "Capilano Suspension Bridge"
+  ],
+  "url": "https://www.tiqets.com/en/capilano-suspension-bridge-park-tickets-l146857/?partner=voyagelo-192223"
+ },
+ "journey-behind-the-falls": {
+  "name": "Journey Behind the Falls",
+  "city": "Niagara Falls",
+  "country": "ca",
+  "aliases": [
+   "Journey Behind the Falls"
+  ],
+  "url": "https://www.tiqets.com/en/journey-behind-the-falls-tickets-l175185/?partner=voyagelo-192223"
+ },
+ "oslo-pass": {
+  "name": "Oslo Pass",
+  "city": "Oslo",
+  "country": "no",
+  "aliases": [
+   "Oslo Pass"
+  ],
+  "url": "https://www.tiqets.com/en/oslo-attractions-c75084/tickets-for-oslo-pass-p976675/?partner=voyagelo-192223"
  }
 }

@@ -7,8 +7,32 @@ const AFFILIATE = [
 ];
 const isAff = (host) => AFFILIATE.some((d) => host === d || host.endsWith('.' + d));
 
+const textOf = (n) => (n.type === 'text' ? n.value : (n.children || []).map(textOf).join(''));
+const TOTAL = /^(total|per day|summary|conclusion|in total|grand total)\b/i;
+
 export function rehypeLinks() {
-  return (tree) => {
+  return (tree, file) => {
+    // 1. Hero first: the photo set as heroImage (with its credit line) opens the article.
+    const hero = file?.data?.astro?.frontmatter?.heroImage;
+    if (hero) {
+      const i = tree.children.findIndex((c) => c.type === 'element' && c.tagName === 'p' &&
+        (c.children || []).some((x) => x.type === 'element' && x.tagName === 'img' && x.properties?.src === hero));
+      if (i > 0) { const [p] = tree.children.splice(i, 1); p.properties = { ...(p.properties || {}), className: ['hero-photo'] }; tree.children.unshift(p); }
+    }
+    // 2. Tables: wrap for sideways scrolling; highlight only a real total or summary row.
+    const wrapTables = (node) => {
+      (node.children || []).forEach((c, k) => {
+        if (c.type === 'element' && c.tagName === 'table') {
+          node.children[k] = { type: 'element', tagName: 'div', properties: { className: ['table-wrap'] }, children: [c] };
+          const body = (c.children || []).find((x) => x.tagName === 'tbody');
+          const rows = (body?.children || []).filter((x) => x.tagName === 'tr');
+          const last = rows[rows.length - 1];
+          const first = last && (last.children || []).find((x) => x.tagName === 'td');
+          if (first && TOTAL.test(textOf(first).trim())) last.properties = { ...(last.properties || {}), className: ['total-row'] };
+        } else if (c.children) wrapTables(c);
+      });
+    };
+    wrapTables(tree);
     let images = 0;
     const walk = (node) => {
       if (node.type === 'element' && node.tagName === 'a' && node.properties?.href) {

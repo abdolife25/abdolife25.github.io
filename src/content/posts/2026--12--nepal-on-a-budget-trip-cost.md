@@ -9,6 +9,8 @@ path: "/nepal-trip-cost.html"
 heroImage: "/images/nepal-pokhara-phewa-lake.jpg"
 ---
 
+Eight of the world's ten highest mountains, Everest included, stand in Nepal or on its borders.
+
 **Nepal costs roughly {{p:4}} a day on a tight budget and {{p:5}} a day at mid-range, flights and visa not included.** Beds, food and buses are very cheap. The costs that add up are the heritage-site fees in the Kathmandu Valley, the visa and any adventure you book, such as a paragliding flight in Pokhara at about {{p:6}}. The trick is to sleep in Thamel or Lakeside guesthouses, eat dal bhat and momos, and take the tourist bus between the two cities.
 
 *Prices checked {{checked}} against the Nepal Tourism Board, recent travel-cost guides and bus and activity price lists. All prices are in US dollars, converted at {{fx}}. Site fees are set in rupees.*

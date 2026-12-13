@@ -16,6 +16,12 @@ Each queue item names the plan row it is built for ("plan"), the target title ("
 - Things-to-do guide: `src/content/posts/2026--11--yogyakarta-java-things-to-do.md`
 - Splurge posts: keep `labels` including "Splurge"; open with one line saying this is a splurge pick for readers with a bonus and link the budget country page.
 
+## Opening (owner's feedback, 13 Dec)
+- The hero photo opens the article automatically: set `heroImage` to a wide, inviting photo of the destination that also appears in the body with its credit (the layout moves it to the top).
+- First body paragraph: ONE factual hook sentence that makes the reader want to go (a striking, checkable fact about the place, no hype words). Then the bold answer line with the key price. Never put the hook after the answer, and never more than one sentence.
+- Do not add budget-calculator boxes or links; the layout adds the Trip Cost Radar box itself.
+- Tables: only a last row that starts with Total, Per day or Summary gets highlighted, automatically. Don't end a table with a bold row that isn't a total.
+
 ## Writing rules
 - Plain, short sentences. Explain any local word in brackets. No hype words ("ultimate", "breathtaking", "paradise").
 - Site voice: an explorer's guide for budget travelers. Two tiers only: **tight budget** and **mid-range**. No 10–14 day totals.
@@ -33,6 +39,7 @@ Each queue item names the plan row it is built for ("plan"), the target title ("
 - Search requests use `"source": "auto"` (Pexels first, then Commons, then Openverse). For a named hotel, resort or small landmark, Commons usually has it when Pexels does not.
 - Hotels, villas and resorts: use a Commons photo of the property itself when one exists under an open licence; otherwise use photos of the area (Palm Jumeirah, a Brač bay) captioned as the area, never as a hotel.
 - Never reuse a photo that another post already uses (grep `src/content/posts` for the file name), and never use two near-identical shots in one post. Each post gets its own photos.
+- Rhythm like the Thailand post: about one photo every 250-350 words, placed right after the sight or place it shows; every sight with a Tiqets or Klook link gets a photo where a free one exists.
 - Minimum 4 photos per post, aim for 6. If a search returns nothing usable, try a wider or local-language name once (Zlatni Rat -> "Bol Brač beach"); if still nothing, set the item's `"photos": "needed"` and list the missing places in its note. If the Action reports "PEXELS_API_KEY secret is not set", fall back to WebSearch `site:pexels.com <place>` + WebFetch for IDs.
 
 ## Prices (the most important part)

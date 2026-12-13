@@ -9,6 +9,8 @@ path: "/cambodia-itinerary.html"
 heroImage: "/images/cambodia-angkor-wat.jpg"
 ---
 
+Angkor Wat is the largest religious monument in the world, and on a three-day pass you can watch the sun rise behind its towers on your first morning.
+
 **This Cambodia itinerary covers the main things to do in one week: two days in Phnom Penh, a bus to Siem Reap, then three days at the Angkor temples, for about {{p:12}} a day on a tight budget and {{p:13}} a day at mid-range, flights and the visa not included.** Beds and food are cheap. The cost that adds up is Angkor: the 3-day pass and a tuk-tuk (a motorbike-pulled cart) for each temple day are almost half of a tight budget.
 
 *Prices checked {{checked}} against Angkor Enterprise pass prices (via Wander Khmer and My Siem Reap Tours), evisa.gov.kh (via Cambodia Transport Guide), the Royal Palace visitor guide, Tr4vel, Cambodia Unlock, TravelDojo, Travel Cool Places, GeckoRoutes and Phnom Penh Newsroom. All prices are in US dollars, converted at {{fx}}; dollars are used day to day and riel for small change).*

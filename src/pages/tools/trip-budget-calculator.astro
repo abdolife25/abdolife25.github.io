@@ -17,10 +17,17 @@ const daily = [
 ];
 ---
 <Base title="Trip budget calculator" description="Plan a trip budget in a minute: flights, stays, food, transport and activities, with a safety buffer. Share the result with a link.">
-  <div class="wrap page-head">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools.html">Trip tools</a></nav>
-    <h1>Trip budget calculator</h1>
-    <p>Enter what you expect to spend. The total updates as you type. Every field starts at zero, so the numbers are yours, not guesses.</p>
+  <div class="wrap page-head calc-head">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools.html">Trip tools</a></nav>
+      <h1>Trip budget calculator</h1>
+      <p>Enter what you expect to spend. The total updates as you type. Every field starts at zero, so the numbers are yours, not guesses.</p>
+    </div>
+    <aside class="plan calc-radar">
+      <h3>Not sure what to enter?</h3>
+      <p>The Trip Cost Radar fills in real, checked costs for a week in each destination, with flights from your city.</p>
+      <a class="btn sun" href="/tools/trip-cost-radar.html" data-astro-reload>Open the Trip Cost Radar</a>
+    </aside>
   </div>
   <div class="wrap calc" data-calc>
     <div class="calc-grid">

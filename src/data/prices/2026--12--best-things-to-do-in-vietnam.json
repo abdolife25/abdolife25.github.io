@@ -1,0 +1,2610 @@
+{
+ "post": "2026--12--best-things-to-do-in-vietnam",
+ "path": "/best-things-to-do-in-vietnam.html",
+ "currency": "VND",
+ "fx": {
+  "usdPerLocal": 0.00003816793893129771,
+  "text": "about 26,200 dong to $1 (the Vietcombank selling rate on 11 December was 26,260)",
+  "date": "2026-12-13"
+ },
+ "checked": "2026-12-13",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "40,000–80,000 dong ($1.53–3.05)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 80000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.53,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.05,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Vietnam cost little if you pick them well: a bowl of pho (beef noodle soup) is 40,000–80,000 dong ($1.53–3.05), the Temple of Literature in Hanoi is 70,000 dong ($2.67) and the most expensive big sights, Ha Long Bay and the Trang An boats, are 250,000 dong ($9.54) a ticket.** The costs that add up are cruises, tours and long train rides, not temples. This list puts the m",
+   "section": ""
+  },
+  "2": {
+   "kind": "lu",
+   "text": "70,000 dong ($2.67)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 2.67,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Vietnam cost little if you pick them well: a bowl of pho (beef noodle soup) is 40,000–80,000 dong ($1.53–3.05), the Temple of Literature in Hanoi is 70,000 dong ($2.67) and the most expensive big sights, Ha Long Bay and the Trang An boats, are 250,000 dong ($9.54) a ticket.** The costs that add up are cruises, tours and long train rides, not temples. This list puts the m",
+   "section": ""
+  },
+  "3": {
+   "kind": "lu",
+   "text": "250,000 dong ($9.54)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 250000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 9.54,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Vietnam cost little if you pick them well: a bowl of pho (beef noodle soup) is 40,000–80,000 dong ($1.53–3.05), the Temple of Literature in Hanoi is 70,000 dong ($2.67) and the most expensive big sights, Ha Long Bay and the Trang An boats, are 250,000 dong ($9.54) a ticket.** The costs that add up are cruises, tours and long train rides, not temples. This list puts the m",
+   "section": ""
+  },
+  "4": {
+   "kind": "lu",
+   "text": "40,000–80,000 dong ($1.53–3.05)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 80000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.53,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.05,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Street food in Hanoi's Old Quarter | 40,000–80,000 dong ($1.53–3.05) a bowl of pho | An evening |",
+   "section": "The best things to do in Vietnam, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "2",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "5": {
+   "kind": "lu",
+   "text": "50,000 dong ($1.91)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.91,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Hoa Lo Prison, Hanoi | 50,000 dong ($1.91) | 1–2 hours |",
+   "section": "The best things to do in Vietnam, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "3",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "6": {
+   "kind": "lu",
+   "text": "40,000–60,000 dong ($1.53–2.29)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 60000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.53,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.29,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | War Remnants Museum, Ho Chi Minh City | 40,000–60,000 dong ($1.53–2.29) | 2–3 hours |",
+   "section": "The best things to do in Vietnam, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "4",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "lu",
+   "text": "70,000 dong ($2.67)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 2.67,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Temple of Literature, Hanoi | 70,000 dong ($2.67) | 1 hour |",
+   "section": "The best things to do in Vietnam, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 6,
+    "col": 2,
+    "label": "5",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "lu",
+   "text": "80,000 dong ($3.05)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 80000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 3.05,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 6 | Hoi An Ancient Town | 80,000 dong ($3.05) or 120,000 dong ($4.58) | A full day |",
+   "section": "The best things to do in Vietnam, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 7,
+    "col": 2,
+    "label": "6",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "lu",
+   "text": "120,000 dong ($4.58)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 120000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 4.58,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 6 | Hoi An Ancient Town | 80,000 dong ($3.05) or 120,000 dong ($4.58) | A full day |",
+   "section": "The best things to do in Vietnam, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 7,
+    "col": 2,
+    "label": "6",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "lu",
+   "text": "125,000–135,000 dong ($4.77–5.15)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 125000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 135000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 4.77,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.15,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 7 | Cu Chi Tunnels, near Ho Chi Minh City | 125,000–135,000 dong ($4.77–5.15) with guide | Half a day |",
+   "section": "The best things to do in Vietnam, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 8,
+    "col": 2,
+    "label": "7",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "lu",
+   "text": "200,000 dong ($7.63)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 7.63,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 8 | Imperial City, Hue | 200,000 dong ($7.63) | Half a day |",
+   "section": "The best things to do in Vietnam, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 9,
+    "col": 2,
+    "label": "8",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "lu",
+   "text": "205,000 dong ($7.82)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 205000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 7.82,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 9 | Phong Nha Cave | 205,000 dong ($7.82) with the boat | 2–3 hours |",
+   "section": "The best things to do in Vietnam, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 10,
+    "col": 2,
+    "label": "9",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "lu",
+   "text": "250,000 dong ($9.54)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 250000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 9.54,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 10 | Trang An boat trip, Ninh Binh | 250,000 dong ($9.54) | 2.5–3.5 hours |",
+   "section": "The best things to do in Vietnam, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 11,
+    "col": 2,
+    "label": "10",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "lu",
+   "text": "250,000 dong ($9.54)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 250000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 9.54,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 11 | Ha Long Bay | 250,000 dong ($9.54) park fee, plus the boat | A full day or more |",
+   "section": "The best things to do in Vietnam, ranked by cost",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 12,
+    "col": 2,
+    "label": "11",
+    "head": [
+     "Rank",
+     "What",
+     "Cost (foreign adult)",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "15": {
+   "kind": "lu",
+   "text": "40,000–80,000 dong ($1.53–3.05)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 80000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.53,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.05,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Street food in the Old Quarter.** Vietnam Tourism lists pho at 40,000–80,000 dong ($1.53–3.05), bun cha (grilled pork with noodles) at 40,000–80,000 dong ($1.53–3.05) and banh mi (a filled baguette) at 15,000–45,000 dong ($0.57–1.72). A glass of bia hoi (fresh draught beer) is 10,000 dong ($0.38) and an iced coffee with milk is 15,000 dong ($0.57) at a local stall. Walking the streets costs n",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "40,000–80,000 dong ($1.53–3.05)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 80000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.53,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.05,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Street food in the Old Quarter.** Vietnam Tourism lists pho at 40,000–80,000 dong ($1.53–3.05), bun cha (grilled pork with noodles) at 40,000–80,000 dong ($1.53–3.05) and banh mi (a filled baguette) at 15,000–45,000 dong ($0.57–1.72). A glass of bia hoi (fresh draught beer) is 10,000 dong ($0.38) and an iced coffee with milk is 15,000 dong ($0.57) at a local stall. Walking the streets costs n",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "15,000–45,000 dong ($0.57–1.72)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 45000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 0.57,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.72,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Street food in the Old Quarter.** Vietnam Tourism lists pho at 40,000–80,000 dong ($1.53–3.05), bun cha (grilled pork with noodles) at 40,000–80,000 dong ($1.53–3.05) and banh mi (a filled baguette) at 15,000–45,000 dong ($0.57–1.72). A glass of bia hoi (fresh draught beer) is 10,000 dong ($0.38) and an iced coffee with milk is 15,000 dong ($0.57) at a local stall. Walking the streets costs n",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "10,000 dong ($0.38)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 0.38,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Street food in the Old Quarter.** Vietnam Tourism lists pho at 40,000–80,000 dong ($1.53–3.05), bun cha (grilled pork with noodles) at 40,000–80,000 dong ($1.53–3.05) and banh mi (a filled baguette) at 15,000–45,000 dong ($0.57–1.72). A glass of bia hoi (fresh draught beer) is 10,000 dong ($0.38) and an iced coffee with milk is 15,000 dong ($0.57) at a local stall. Walking the streets costs n",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "15,000 dong ($0.57)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 0.57,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Street food in the Old Quarter.** Vietnam Tourism lists pho at 40,000–80,000 dong ($1.53–3.05), bun cha (grilled pork with noodles) at 40,000–80,000 dong ($1.53–3.05) and banh mi (a filled baguette) at 15,000–45,000 dong ($0.57–1.72). A glass of bia hoi (fresh draught beer) is 10,000 dong ($0.38) and an iced coffee with milk is 15,000 dong ($0.57) at a local stall. Walking the streets costs n",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "50,000 dong ($1.91)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.91,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. Hoa Lo Prison.** The old French prison, later called the \"Hanoi Hilton\", costs 50,000 dong ($1.91) and opens 8:00–17:00, according to VietnamSpot. Plan one to two hours.",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "60,000 dong ($2.29)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 60000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 2.29,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. War Remnants Museum.** VietnamSpot lists 60,000 dong ($2.29) from October 2026, while a November 2026 Vietnam Tourism guide still lists 40,000 dong ($1.53). It opens 7:30–17:30, last entry 17:00. Plan two to three hours; some rooms show hard images of the war.",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "40,000 dong ($1.53)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.53,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. War Remnants Museum.** VietnamSpot lists 60,000 dong ($2.29) from October 2026, while a November 2026 Vietnam Tourism guide still lists 40,000 dong ($1.53). It opens 7:30–17:30, last entry 17:00. Plan two to three hours; some rooms show hard images of the war.",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "70,000 dong ($2.67)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 2.67,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. Temple of Literature.** The old temple and national university costs 70,000 dong ($2.67) for adults and is free for children under 15, according to Vietnam Tourism. It opens 8:00–17:00, last entry 16:30, and tickets are cash only at the gate. A night tour on some evenings, usually Thursday to Sunday, is 199,000 dong ($7.60).",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "199,000 dong ($7.60)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 199000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 7.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. Temple of Literature.** The old temple and national university costs 70,000 dong ($2.67) for adults and is free for children under 15, according to Vietnam Tourism. It opens 8:00–17:00, last entry 16:30, and tickets are cash only at the gate. A night tour on some evenings, usually Thursday to Sunday, is 199,000 dong ($7.60).",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "80,000 dong ($3.05)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 80000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 3.05,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Hoi An Ancient Town.** The Hoi An Heritage Conservation Center sells two tickets. The 80,000 dong ($3.05) ticket covers the old town plus three sites, one of them the Japanese Covered Bridge or Quan Cong Temple. The 120,000 dong ($4.58) ticket adds a museum and three more sites. One ticket is valid for up to three days, so keep the stub. Children under 16 go free. A 20-minute boat ride on the",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "120,000 dong ($4.58)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 120000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 4.58,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Hoi An Ancient Town.** The Hoi An Heritage Conservation Center sells two tickets. The 80,000 dong ($3.05) ticket covers the old town plus three sites, one of them the Japanese Covered Bridge or Quan Cong Temple. The 120,000 dong ($4.58) ticket adds a museum and three more sites. One ticket is valid for up to three days, so keep the stub. Children under 16 go free. A 20-minute boat ride on the",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "150,000 dong ($5.73)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 150000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 5.73,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Hoi An Ancient Town.** The Hoi An Heritage Conservation Center sells two tickets. The 80,000 dong ($3.05) ticket covers the old town plus three sites, one of them the Japanese Covered Bridge or Quan Cong Temple. The 120,000 dong ($4.58) ticket adds a museum and three more sites. One ticket is valid for up to three days, so keep the stub. Children under 16 go free. A 20-minute boat ride on the",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "30,000–50,000 dong ($1.15–1.91)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 30000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 50000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.15,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.91,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Hoi An Ancient Town.** The Hoi An Heritage Conservation Center sells two tickets. The 80,000 dong ($3.05) ticket covers the old town plus three sites, one of them the Japanese Covered Bridge or Quan Cong Temple. The 120,000 dong ($4.58) ticket adds a museum and three more sites. One ticket is valid for up to three days, so keep the stub. Children under 16 go free. A 20-minute boat ride on the",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "29": {
+   "kind": "lu",
+   "text": "35,000 dong ($1.34)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 35000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.34,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Cu Chi Tunnels.** The war tunnels at Ben Dinh and Ben Duoc charge foreigners an entry fee plus a guide fee. VinWonders lists 35,000 dong ($1.34) entry and 90,000 dong ($3.44) for the guide, 125,000 dong ($4.77) in total. VietnamSpot lists 135,000 dong ($5.15) from February 2026, guide and film included. Both open 7:00–17:00. A group half-day tour from Ho Chi Minh City starts at 200,000 dong (",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "30": {
+   "kind": "lu",
+   "text": "90,000 dong ($3.44)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 90000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 3.44,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Cu Chi Tunnels.** The war tunnels at Ben Dinh and Ben Duoc charge foreigners an entry fee plus a guide fee. VinWonders lists 35,000 dong ($1.34) entry and 90,000 dong ($3.44) for the guide, 125,000 dong ($4.77) in total. VietnamSpot lists 135,000 dong ($5.15) from February 2026, guide and film included. Both open 7:00–17:00. A group half-day tour from Ho Chi Minh City starts at 200,000 dong (",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "31": {
+   "kind": "lu",
+   "text": "125,000 dong ($4.77)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 125000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 4.77,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Cu Chi Tunnels.** The war tunnels at Ben Dinh and Ben Duoc charge foreigners an entry fee plus a guide fee. VinWonders lists 35,000 dong ($1.34) entry and 90,000 dong ($3.44) for the guide, 125,000 dong ($4.77) in total. VietnamSpot lists 135,000 dong ($5.15) from February 2026, guide and film included. Both open 7:00–17:00. A group half-day tour from Ho Chi Minh City starts at 200,000 dong (",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "32": {
+   "kind": "lu",
+   "text": "135,000 dong ($5.15)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 135000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 5.15,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Cu Chi Tunnels.** The war tunnels at Ben Dinh and Ben Duoc charge foreigners an entry fee plus a guide fee. VinWonders lists 35,000 dong ($1.34) entry and 90,000 dong ($3.44) for the guide, 125,000 dong ($4.77) in total. VietnamSpot lists 135,000 dong ($5.15) from February 2026, guide and film included. Both open 7:00–17:00. A group half-day tour from Ho Chi Minh City starts at 200,000 dong (",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "33": {
+   "kind": "lu",
+   "text": "200,000 dong ($7.63)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 7.63,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Cu Chi Tunnels.** The war tunnels at Ben Dinh and Ben Duoc charge foreigners an entry fee plus a guide fee. VinWonders lists 35,000 dong ($1.34) entry and 90,000 dong ($3.44) for the guide, 125,000 dong ($4.77) in total. VietnamSpot lists 135,000 dong ($5.15) from February 2026, guide and film included. Both open 7:00–17:00. A group half-day tour from Ho Chi Minh City starts at 200,000 dong (",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "34": {
+   "kind": "lu",
+   "text": "350,000–400,000 dong ($13–15)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 350000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 400000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Cu Chi Tunnels.** The war tunnels at Ben Dinh and Ben Duoc charge foreigners an entry fee plus a guide fee. VinWonders lists 35,000 dong ($1.34) entry and 90,000 dong ($3.44) for the guide, 125,000 dong ($4.77) in total. VietnamSpot lists 135,000 dong ($5.15) from February 2026, guide and film included. Both open 7:00–17:00. A group half-day tour from Ho Chi Minh City starts at 200,000 dong (",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "35": {
+   "kind": "lu",
+   "text": "40,000–60,000 dong ($1.53–2.29)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 60000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.53,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.29,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Cu Chi Tunnels.** The war tunnels at Ben Dinh and Ben Duoc charge foreigners an entry fee plus a guide fee. VinWonders lists 35,000 dong ($1.34) entry and 90,000 dong ($3.44) for the guide, 125,000 dong ($4.77) in total. VietnamSpot lists 135,000 dong ($5.15) from February 2026, guide and film included. Both open 7:00–17:00. A group half-day tour from Ho Chi Minh City starts at 200,000 dong (",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "36": {
+   "kind": "lu",
+   "text": "200,000 dong ($7.63)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 7.63,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Imperial City, Hue.** The walled palace of the Nguyen kings is 200,000 dong ($7.63), according to Good Morning Hoi An (January 2026 list). The tombs of Minh Mang, Tu Duc and Khai Dinh are 150,000 dong ($5.73) each. If you want three tombs, the combined ticket for the Imperial City and all three is 530,000 dong ($20); that saves 120,000 dong ($4.58) against single tickets.",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "150,000 dong ($5.73)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 150000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 5.73,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Imperial City, Hue.** The walled palace of the Nguyen kings is 200,000 dong ($7.63), according to Good Morning Hoi An (January 2026 list). The tombs of Minh Mang, Tu Duc and Khai Dinh are 150,000 dong ($5.73) each. If you want three tombs, the combined ticket for the Imperial City and all three is 530,000 dong ($20); that saves 120,000 dong ($4.58) against single tickets.",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "530,000 dong ($20)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 530000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Imperial City, Hue.** The walled palace of the Nguyen kings is 200,000 dong ($7.63), according to Good Morning Hoi An (January 2026 list). The tombs of Minh Mang, Tu Duc and Khai Dinh are 150,000 dong ($5.73) each. If you want three tombs, the combined ticket for the Imperial City and all three is 530,000 dong ($20); that saves 120,000 dong ($4.58) against single tickets.",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "120,000 dong ($4.58)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 120000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 4.58,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Imperial City, Hue.** The walled palace of the Nguyen kings is 200,000 dong ($7.63), according to Good Morning Hoi An (January 2026 list). The tombs of Minh Mang, Tu Duc and Khai Dinh are 150,000 dong ($5.73) each. If you want three tombs, the combined ticket for the Imperial City and all three is 530,000 dong ($20); that saves 120,000 dong ($4.58) against single tickets.",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "150,000 dong ($5.73)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 150000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 5.73,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Phong Nha Cave.** Entry is 150,000 dong ($5.73), plus 55,000 dong ($2.10) a person for a seat on the river boat, according to Vietnam Tourism (205,000 dong ($7.82) in total). The same guide lists Paradise Cave at 250,000 dong ($9.54), with an optional buggy at 60,000 dong ($2.29) return, and Dark Cave at 350,000 dong ($13), which includes the zipline and kayak and is booked through a tour ope",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "41": {
+   "kind": "lu",
+   "text": "55,000 dong ($2.10)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 55000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 2.1,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Phong Nha Cave.** Entry is 150,000 dong ($5.73), plus 55,000 dong ($2.10) a person for a seat on the river boat, according to Vietnam Tourism (205,000 dong ($7.82) in total). The same guide lists Paradise Cave at 250,000 dong ($9.54), with an optional buggy at 60,000 dong ($2.29) return, and Dark Cave at 350,000 dong ($13), which includes the zipline and kayak and is booked through a tour ope",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "42": {
+   "kind": "lu",
+   "text": "205,000 dong ($7.82)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 205000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 7.82,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Phong Nha Cave.** Entry is 150,000 dong ($5.73), plus 55,000 dong ($2.10) a person for a seat on the river boat, according to Vietnam Tourism (205,000 dong ($7.82) in total). The same guide lists Paradise Cave at 250,000 dong ($9.54), with an optional buggy at 60,000 dong ($2.29) return, and Dark Cave at 350,000 dong ($13), which includes the zipline and kayak and is booked through a tour ope",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "43": {
+   "kind": "lu",
+   "text": "250,000 dong ($9.54)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 250000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 9.54,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Phong Nha Cave.** Entry is 150,000 dong ($5.73), plus 55,000 dong ($2.10) a person for a seat on the river boat, according to Vietnam Tourism (205,000 dong ($7.82) in total). The same guide lists Paradise Cave at 250,000 dong ($9.54), with an optional buggy at 60,000 dong ($2.29) return, and Dark Cave at 350,000 dong ($13), which includes the zipline and kayak and is booked through a tour ope",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "44": {
+   "kind": "lu",
+   "text": "60,000 dong ($2.29)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 60000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 2.29,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Phong Nha Cave.** Entry is 150,000 dong ($5.73), plus 55,000 dong ($2.10) a person for a seat on the river boat, according to Vietnam Tourism (205,000 dong ($7.82) in total). The same guide lists Paradise Cave at 250,000 dong ($9.54), with an optional buggy at 60,000 dong ($2.29) return, and Dark Cave at 350,000 dong ($13), which includes the zipline and kayak and is booked through a tour ope",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "45": {
+   "kind": "lu",
+   "text": "350,000 dong ($13)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 350000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Phong Nha Cave.** Entry is 150,000 dong ($5.73), plus 55,000 dong ($2.10) a person for a seat on the river boat, according to Vietnam Tourism (205,000 dong ($7.82) in total). The same guide lists Paradise Cave at 250,000 dong ($9.54), with an optional buggy at 60,000 dong ($2.29) return, and Dark Cave at 350,000 dong ($13), which includes the zipline and kayak and is booked through a tour ope",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "46": {
+   "kind": "lu",
+   "text": "250,000 dong ($9.54)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 250000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 9.54,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**10. Trang An, Ninh Binh.** A rowing boat through the karst caves costs 250,000 dong ($9.54) a person on any of the three routes, according to Vietnam Tourism (prices checked January 2026). Children under 1.3 m pay 120,000 dong ($4.58). Route 1 takes 3–3.5 hours and passes nine caves; route 2, the most popular, takes 2.5–3 hours. Boats leave 7:00–16:00. Rowers expect a tip of 50,000–100,000 dong ",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "47": {
+   "kind": "lu",
+   "text": "120,000 dong ($4.58)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 120000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 4.58,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**10. Trang An, Ninh Binh.** A rowing boat through the karst caves costs 250,000 dong ($9.54) a person on any of the three routes, according to Vietnam Tourism (prices checked January 2026). Children under 1.3 m pay 120,000 dong ($4.58). Route 1 takes 3–3.5 hours and passes nine caves; route 2, the most popular, takes 2.5–3 hours. Boats leave 7:00–16:00. Rowers expect a tip of 50,000–100,000 dong ",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "48": {
+   "kind": "lu",
+   "text": "50,000–100,000 dong ($1.91–3.82)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 100000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.91,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.82,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**10. Trang An, Ninh Binh.** A rowing boat through the karst caves costs 250,000 dong ($9.54) a person on any of the three routes, according to Vietnam Tourism (prices checked January 2026). Children under 1.3 m pay 120,000 dong ($4.58). Route 1 takes 3–3.5 hours and passes nine caves; route 2, the most popular, takes 2.5–3 hours. Boats leave 7:00–16:00. Rowers expect a tip of 50,000–100,000 dong ",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "49": {
+   "kind": "lu",
+   "text": "100,000–180,000 dong ($3.82–6.87)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 180000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 3.82,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6.87,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**10. Trang An, Ninh Binh.** A rowing boat through the karst caves costs 250,000 dong ($9.54) a person on any of the three routes, according to Vietnam Tourism (prices checked January 2026). Children under 1.3 m pay 120,000 dong ($4.58). Route 1 takes 3–3.5 hours and passes nine caves; route 2, the most popular, takes 2.5–3 hours. Boats leave 7:00–16:00. Rowers expect a tip of 50,000–100,000 dong ",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "50": {
+   "kind": "lu",
+   "text": "80,000–120,000 dong ($3.05–4.58)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 80000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 120000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 3.05,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.58,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**10. Trang An, Ninh Binh.** A rowing boat through the karst caves costs 250,000 dong ($9.54) a person on any of the three routes, according to Vietnam Tourism (prices checked January 2026). Children under 1.3 m pay 120,000 dong ($4.58). Route 1 takes 3–3.5 hours and passes nine caves; route 2, the most popular, takes 2.5–3 hours. Boats leave 7:00–16:00. Rowers expect a tip of 50,000–100,000 dong ",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "51": {
+   "kind": "lu",
+   "text": "250,000 dong ($9.54)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 250000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 9.54,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**11. Ha Long Bay.** The Ha Long Bay Management Board charges 250,000 dong ($9.54) a person for a day on routes 1, 2 and 5, and 200,000 dong ($7.63) on routes 3 and 4. A night on route 2 is 550,000 dong ($21). Since 1 May 2025 a new route 7 that combines routes 1–4 costs 600,000 dong ($23). Jungle Boss Tours puts standard day trips from Hanoi at $35–50 and luxury day cruises at $70–100 or more, wi",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "52": {
+   "kind": "lu",
+   "text": "200,000 dong ($7.63)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 7.63,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**11. Ha Long Bay.** The Ha Long Bay Management Board charges 250,000 dong ($9.54) a person for a day on routes 1, 2 and 5, and 200,000 dong ($7.63) on routes 3 and 4. A night on route 2 is 550,000 dong ($21). Since 1 May 2025 a new route 7 that combines routes 1–4 costs 600,000 dong ($23). Jungle Boss Tours puts standard day trips from Hanoi at $35–50 and luxury day cruises at $70–100 or more, wi",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "53": {
+   "kind": "lu",
+   "text": "550,000 dong ($21)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 550000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**11. Ha Long Bay.** The Ha Long Bay Management Board charges 250,000 dong ($9.54) a person for a day on routes 1, 2 and 5, and 200,000 dong ($7.63) on routes 3 and 4. A night on route 2 is 550,000 dong ($21). Since 1 May 2025 a new route 7 that combines routes 1–4 costs 600,000 dong ($23). Jungle Boss Tours puts standard day trips from Hanoi at $35–50 and luxury day cruises at $70–100 or more, wi",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "54": {
+   "kind": "lu",
+   "text": "600,000 dong ($23)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 600000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 23,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**11. Ha Long Bay.** The Ha Long Bay Management Board charges 250,000 dong ($9.54) a person for a day on routes 1, 2 and 5, and 200,000 dong ($7.63) on routes 3 and 4. A night on route 2 is 550,000 dong ($21). Since 1 May 2025 a new route 7 that combines routes 1–4 costs 600,000 dong ($23). Jungle Boss Tours puts standard day trips from Hanoi at $35–50 and luxury day cruises at $70–100 or more, wi",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "55": {
+   "kind": "u",
+   "text": "$35–50",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**11. Ha Long Bay.** The Ha Long Bay Management Board charges 250,000 dong ($9.54) a person for a day on routes 1, 2 and 5, and 200,000 dong ($7.63) on routes 3 and 4. A night on route 2 is 550,000 dong ($21). Since 1 May 2025 a new route 7 that combines routes 1–4 costs 600,000 dong ($23). Jungle Boss Tours puts standard day trips from Hanoi at $35–50 and luxury day cruises at $70–100 or more, wi",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "56": {
+   "kind": "u",
+   "text": "$70–100",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**11. Ha Long Bay.** The Ha Long Bay Management Board charges 250,000 dong ($9.54) a person for a day on routes 1, 2 and 5, and 200,000 dong ($7.63) on routes 3 and 4. A night on route 2 is 550,000 dong ($21). Since 1 May 2025 a new route 7 that combines routes 1–4 costs 600,000 dong ($23). Jungle Boss Tours puts standard day trips from Hanoi at $35–50 and luxury day cruises at $70–100 or more, wi",
+   "section": "The best things to do in Vietnam, ranked by cost"
+  },
+  "57": {
+   "kind": "u",
+   "text": "$389–445",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 389,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 445,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Ha Long overnight cruise.** Vietnam Tourism lists two-day cruises at about $389–445 for two people. Worth it only if you want the quiet morning on the bay; a day trip shows the same islands for much less.",
+   "section": "Paid extras: worth it or not"
+  },
+  "58": {
+   "kind": "lu",
+   "text": "350,000 dong ($13)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 350000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Dark Cave.** At 350,000 dong ($13) it is the most expensive cave, but it includes the zipline, kayak and mud bath. Good value if you want an active day.",
+   "section": "Paid extras: worth it or not"
+  },
+  "59": {
+   "kind": "lu",
+   "text": "1,500,000–3,000,000 dong ($57–115)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1500000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 3000000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 57,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 115,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **A tailored suit in Hoi An.** Vietnam Tourism lists 1,500,000–3,000,000 dong ($57–115) for a full suit and 400,000–600,000 dong ($15–23) for a shirt. Order on day one so there is time for a fitting.",
+   "section": "Paid extras: worth it or not"
+  },
+  "60": {
+   "kind": "lu",
+   "text": "400,000–600,000 dong ($15–23)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 400000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 600000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 23,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **A tailored suit in Hoi An.** Vietnam Tourism lists 1,500,000–3,000,000 dong ($57–115) for a full suit and 400,000–600,000 dong ($15–23) for a shirt. Order on day one so there is time for a fitting.",
+   "section": "Paid extras: worth it or not"
+  },
+  "61": {
+   "kind": "lu",
+   "text": "40,000–60,000 dong ($1.53–2.29)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 60000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.53,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.29,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Shooting at Cu Chi.** At 40,000–60,000 dong ($1.53–2.29) a bullet it adds up fast. Skip it.",
+   "section": "Paid extras: worth it or not"
+  },
+  "62": {
+   "kind": "lu",
+   "text": "400,000 dong ($15)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 400000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "## A one-day Hanoi route for under 400,000 dong ($15)",
+   "section": "A one-day Hanoi route for under "
+  },
+  "63": {
+   "kind": "lu",
+   "text": "70,000 dong ($2.67)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 2.67,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Ho Chi Minh Mausoleum when it opens (free; not Monday or Friday). Walk on to the Temple of Literature, 70,000 dong ($2.67). Lunch: bun cha, 40,000–80,000 dong ($1.53–3.05). Afternoon: Hoa Lo Prison, 50,000 dong ($1.91), then a Grab motorbike to the Old Quarter, 15,000–40,000 dong ($0.57–1.53). Evening: a walk round Hoan Kiem Lake, a bowl of pho for 40,000–80,000 dong ($1.53–3.05) and ",
+   "section": "A one-day Hanoi route for under 400,000 dong ($15)"
+  },
+  "64": {
+   "kind": "lu",
+   "text": "40,000–80,000 dong ($1.53–3.05)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 80000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.53,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.05,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Ho Chi Minh Mausoleum when it opens (free; not Monday or Friday). Walk on to the Temple of Literature, 70,000 dong ($2.67). Lunch: bun cha, 40,000–80,000 dong ($1.53–3.05). Afternoon: Hoa Lo Prison, 50,000 dong ($1.91), then a Grab motorbike to the Old Quarter, 15,000–40,000 dong ($0.57–1.53). Evening: a walk round Hoan Kiem Lake, a bowl of pho for 40,000–80,000 dong ($1.53–3.05) and ",
+   "section": "A one-day Hanoi route for under 400,000 dong ($15)"
+  },
+  "65": {
+   "kind": "lu",
+   "text": "50,000 dong ($1.91)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.91,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Ho Chi Minh Mausoleum when it opens (free; not Monday or Friday). Walk on to the Temple of Literature, 70,000 dong ($2.67). Lunch: bun cha, 40,000–80,000 dong ($1.53–3.05). Afternoon: Hoa Lo Prison, 50,000 dong ($1.91), then a Grab motorbike to the Old Quarter, 15,000–40,000 dong ($0.57–1.53). Evening: a walk round Hoan Kiem Lake, a bowl of pho for 40,000–80,000 dong ($1.53–3.05) and ",
+   "section": "A one-day Hanoi route for under 400,000 dong ($15)"
+  },
+  "66": {
+   "kind": "lu",
+   "text": "15,000–40,000 dong ($0.57–1.53)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 40000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 0.57,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.53,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Ho Chi Minh Mausoleum when it opens (free; not Monday or Friday). Walk on to the Temple of Literature, 70,000 dong ($2.67). Lunch: bun cha, 40,000–80,000 dong ($1.53–3.05). Afternoon: Hoa Lo Prison, 50,000 dong ($1.91), then a Grab motorbike to the Old Quarter, 15,000–40,000 dong ($0.57–1.53). Evening: a walk round Hoan Kiem Lake, a bowl of pho for 40,000–80,000 dong ($1.53–3.05) and ",
+   "section": "A one-day Hanoi route for under 400,000 dong ($15)"
+  },
+  "67": {
+   "kind": "lu",
+   "text": "40,000–80,000 dong ($1.53–3.05)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 80000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.53,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.05,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Ho Chi Minh Mausoleum when it opens (free; not Monday or Friday). Walk on to the Temple of Literature, 70,000 dong ($2.67). Lunch: bun cha, 40,000–80,000 dong ($1.53–3.05). Afternoon: Hoa Lo Prison, 50,000 dong ($1.91), then a Grab motorbike to the Old Quarter, 15,000–40,000 dong ($0.57–1.53). Evening: a walk round Hoan Kiem Lake, a bowl of pho for 40,000–80,000 dong ($1.53–3.05) and ",
+   "section": "A one-day Hanoi route for under 400,000 dong ($15)"
+  },
+  "68": {
+   "kind": "lu",
+   "text": "10,000 dong ($0.38)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 0.38,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Ho Chi Minh Mausoleum when it opens (free; not Monday or Friday). Walk on to the Temple of Literature, 70,000 dong ($2.67). Lunch: bun cha, 40,000–80,000 dong ($1.53–3.05). Afternoon: Hoa Lo Prison, 50,000 dong ($1.91), then a Grab motorbike to the Old Quarter, 15,000–40,000 dong ($0.57–1.53). Evening: a walk round Hoan Kiem Lake, a bowl of pho for 40,000–80,000 dong ($1.53–3.05) and ",
+   "section": "A one-day Hanoi route for under 400,000 dong ($15)"
+  },
+  "69": {
+   "kind": "lu",
+   "text": "225,000–330,000 dong ($8.59–13)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 225000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 330000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 8.59,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Ho Chi Minh Mausoleum when it opens (free; not Monday or Friday). Walk on to the Temple of Literature, 70,000 dong ($2.67). Lunch: bun cha, 40,000–80,000 dong ($1.53–3.05). Afternoon: Hoa Lo Prison, 50,000 dong ($1.91), then a Grab motorbike to the Old Quarter, 15,000–40,000 dong ($0.57–1.53). Evening: a walk round Hoan Kiem Lake, a bowl of pho for 40,000–80,000 dong ($1.53–3.05) and ",
+   "section": "A one-day Hanoi route for under 400,000 dong ($15)"
+  },
+  "70": {
+   "kind": "lu",
+   "text": "450,000–850,000 dong ($17–32)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 450000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 850000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 32,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A November 2026 Vietnam Tourism guide puts a **tight budget** in Ho Chi Minh City at 450,000–850,000 dong ($17–32) a day: a dorm bed, street food, buses and a few tickets. **Mid-range** is 1,200,000–2,500,000 dong ($46–95) a day with a private room and local restaurants. A dorm bed is 120,000–200,000 dong ($4.58–7.63) in Hoi An, and a 3-star hotel in Hanoi, Ho Chi Minh City or Da Nang is $35–70 a ",
+   "section": "What it costs per day"
+  },
+  "71": {
+   "kind": "lu",
+   "text": "1,200,000–2,500,000 dong ($46–95)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1200000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 2500000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 46,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 95,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A November 2026 Vietnam Tourism guide puts a **tight budget** in Ho Chi Minh City at 450,000–850,000 dong ($17–32) a day: a dorm bed, street food, buses and a few tickets. **Mid-range** is 1,200,000–2,500,000 dong ($46–95) a day with a private room and local restaurants. A dorm bed is 120,000–200,000 dong ($4.58–7.63) in Hoi An, and a 3-star hotel in Hanoi, Ho Chi Minh City or Da Nang is $35–70 a ",
+   "section": "What it costs per day"
+  },
+  "72": {
+   "kind": "lu",
+   "text": "120,000–200,000 dong ($4.58–7.63)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 120000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 200000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 4.58,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.63,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A November 2026 Vietnam Tourism guide puts a **tight budget** in Ho Chi Minh City at 450,000–850,000 dong ($17–32) a day: a dorm bed, street food, buses and a few tickets. **Mid-range** is 1,200,000–2,500,000 dong ($46–95) a day with a private room and local restaurants. A dorm bed is 120,000–200,000 dong ($4.58–7.63) in Hoi An, and a 3-star hotel in Hanoi, Ho Chi Minh City or Da Nang is $35–70 a ",
+   "section": "What it costs per day"
+  },
+  "73": {
+   "kind": "u",
+   "text": "$35–70",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A November 2026 Vietnam Tourism guide puts a **tight budget** in Ho Chi Minh City at 450,000–850,000 dong ($17–32) a day: a dorm bed, street food, buses and a few tickets. **Mid-range** is 1,200,000–2,500,000 dong ($46–95) a day with a private room and local restaurants. A dorm bed is 120,000–200,000 dong ($4.58–7.63) in Hoi An, and a 3-star hotel in Hanoi, Ho Chi Minh City or Da Nang is $35–70 a ",
+   "section": "What it costs per day"
+  },
+  "74": {
+   "kind": "lu",
+   "text": "15,000–40,000 dong ($0.57–1.53)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 40000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 0.57,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.53,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A November 2026 Vietnam Tourism guide puts a **tight budget** in Ho Chi Minh City at 450,000–850,000 dong ($17–32) a day: a dorm bed, street food, buses and a few tickets. **Mid-range** is 1,200,000–2,500,000 dong ($46–95) a day with a private room and local restaurants. A dorm bed is 120,000–200,000 dong ($4.58–7.63) in Hoi An, and a 3-star hotel in Hanoi, Ho Chi Minh City or Da Nang is $35–70 a ",
+   "section": "What it costs per day"
+  },
+  "75": {
+   "kind": "lu",
+   "text": "500,000–620,000 dong ($19–24)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 500000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 620000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Between cities, the Hanoi–Hue train is 12.5–15 hours. Vietnam Tourism lists the official fares at 500,000–620,000 dong ($19–24) for a soft seat, 740,000–1,250,000 dong ($28–48) for a hard sleeper (six berths) and 1,000,000–1,370,000 dong ($38–52) for a soft sleeper (four berths). A sleeper bus on the same route starts at 490,000 dong ($19).",
+   "section": "What it costs per day"
+  },
+  "76": {
+   "kind": "lu",
+   "text": "740,000–1,250,000 dong ($28–48)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 740000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 1250000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 48,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Between cities, the Hanoi–Hue train is 12.5–15 hours. Vietnam Tourism lists the official fares at 500,000–620,000 dong ($19–24) for a soft seat, 740,000–1,250,000 dong ($28–48) for a hard sleeper (six berths) and 1,000,000–1,370,000 dong ($38–52) for a soft sleeper (four berths). A sleeper bus on the same route starts at 490,000 dong ($19).",
+   "section": "What it costs per day"
+  },
+  "77": {
+   "kind": "lu",
+   "text": "1,000,000–1,370,000 dong ($38–52)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1000000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 1370000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 52,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Between cities, the Hanoi–Hue train is 12.5–15 hours. Vietnam Tourism lists the official fares at 500,000–620,000 dong ($19–24) for a soft seat, 740,000–1,250,000 dong ($28–48) for a hard sleeper (six berths) and 1,000,000–1,370,000 dong ($38–52) for a soft sleeper (four berths). A sleeper bus on the same route starts at 490,000 dong ($19).",
+   "section": "What it costs per day"
+  },
+  "78": {
+   "kind": "lu",
+   "text": "490,000 dong ($19)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 490000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Between cities, the Hanoi–Hue train is 12.5–15 hours. Vietnam Tourism lists the official fares at 500,000–620,000 dong ($19–24) for a soft seat, 740,000–1,250,000 dong ($28–48) for a hard sleeper (six berths) and 1,000,000–1,370,000 dong ($38–52) for a soft sleeper (four berths). A sleeper bus on the same route starts at 490,000 dong ($19).",
+   "section": "What it costs per day"
+  },
+  "79": {
+   "kind": "lu",
+   "text": "100,000 dong ($3.82)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 3.82,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Mua Cave viewpoint, Ninh Binh.** About 500 steps to a view over Tam Coc, for 100,000 dong ($3.82), according to Vietnam Tourism. It is 6 km from Tam Coc; cycle there before 8:00.",
+   "section": "Places most visitors miss"
+  },
+  "80": {
+   "kind": "lu",
+   "text": "20,000 dong ($0.76)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 0.76,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Bich Dong Pagoda, Ninh Binh.** A pagoda built into a cliff, for 20,000 dong ($0.76). It is at the end of the Tam Coc road, so add it to a bike day.",
+   "section": "Places most visitors miss"
+  },
+  "81": {
+   "kind": "lu",
+   "text": "50,000 dong ($1.91)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.91,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Thieu Tri Tomb, Hue.** A quiet royal tomb for 50,000 dong ($1.91), against 150,000 dong ($5.73) for the famous ones. Go by Grab or bicycle from the city.",
+   "section": "Places most visitors miss"
+  },
+  "82": {
+   "kind": "lu",
+   "text": "150,000 dong ($5.73)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 150000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 5.73,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Thieu Tri Tomb, Hue.** A quiet royal tomb for 50,000 dong ($1.91), against 150,000 dong ($5.73) for the famous ones. Go by Grab or bicycle from the city.",
+   "section": "Places most visitors miss"
+  },
+  "83": {
+   "kind": "lu",
+   "text": "50,000–70,000 dong ($1.91–2.67)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 70000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.91,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.67,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **An Bang Beach, Hoi An.** A local beach 15–20 minutes by bicycle from the old town; a Grab is 50,000–70,000 dong ($1.91–2.67).",
+   "section": "Places most visitors miss"
+  },
+  "84": {
+   "kind": "lu",
+   "text": "250,000 dong ($9.54)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 250000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 9.54,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Paradise Cave, Phong Nha.** A huge dry cave that most Phong Nha day-trippers skip for the boat cave, for 250,000 dong ($9.54). Book a seat on a tour or take a taxi from Phong Nha town.",
+   "section": "Places most visitors miss"
+  },
+  "85": {
+   "kind": "u",
+   "text": "$25",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Most visitors need an e-visa. MyVietnamVisa, a private agency, gives the government fee as $25 for single entry and $50 for multiple entry, valid for up to 90 days; apply on the official evisa.gov.vn site to avoid agency fees, and check your country's rules before you book. Flights to Vietnam often connect in Asia or the Gulf, and if a delay makes you miss a connection, [Compensair](/go/compensair",
+   "section": "Planning your trip",
+   "native": "USD"
+  },
+  "86": {
+   "kind": "u",
+   "text": "$50",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Most visitors need an e-visa. MyVietnamVisa, a private agency, gives the government fee as $25 for single entry and $50 for multiple entry, valid for up to 90 days; apply on the official evisa.gov.vn site to avoid agency fees, and check your country's rules before you book. Flights to Vietnam often connect in Asia or the Gulf, and if a delay makes you miss a connection, [Compensair](/go/compensair",
+   "section": "Planning your trip",
+   "native": "USD"
+  },
+  "87": {
+   "kind": "lu",
+   "text": "250,000 dong ($9.54)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 250000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 9.54,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the Ha Long Bay entrance fee?** 250,000 dong ($9.54) a person for a day on routes 1, 2 and 5, and 200,000 dong ($7.63) on routes 3 and 4, according to the Ha Long Bay Management Board.",
+   "section": "Frequently asked questions"
+  },
+  "88": {
+   "kind": "lu",
+   "text": "200,000 dong ($7.63)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 200000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 7.63,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the Ha Long Bay entrance fee?** 250,000 dong ($9.54) a person for a day on routes 1, 2 and 5, and 200,000 dong ($7.63) on routes 3 and 4, according to the Ha Long Bay Management Board.",
+   "section": "Frequently asked questions"
+  },
+  "89": {
+   "kind": "lu",
+   "text": "80,000 dong ($3.05)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 80000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 3.05,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the Hoi An ancient town ticket?** 80,000 dong ($3.05) for the old town plus three sites, or 120,000 dong ($4.58) with a museum and three more sites. It is valid for up to three days.",
+   "section": "Frequently asked questions"
+  },
+  "90": {
+   "kind": "lu",
+   "text": "120,000 dong ($4.58)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 120000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 4.58,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the Hoi An ancient town ticket?** 80,000 dong ($3.05) for the old town plus three sites, or 120,000 dong ($4.58) with a museum and three more sites. It is valid for up to three days.",
+   "section": "Frequently asked questions"
+  },
+  "91": {
+   "kind": "lu",
+   "text": "125,000 dong ($4.77)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 125000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 4.77,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much are the Cu Chi Tunnels?** 125,000 dong ($4.77) with the compulsory guide according to VinWonders; VietnamSpot lists 135,000 dong ($5.15).",
+   "section": "Frequently asked questions"
+  },
+  "92": {
+   "kind": "lu",
+   "text": "135,000 dong ($5.15)",
+   "tpl": "{0} dong (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 135000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 5.15,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much are the Cu Chi Tunnels?** 125,000 dong ($4.77) with the compulsory guide according to VinWonders; VietnamSpot lists 135,000 dong ($5.15).",
+   "section": "Frequently asked questions"
+  },
+  "93": {
+   "kind": "lu",
+   "text": "40,000–80,000 dong ($1.53–3.05)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 80000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1.53,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.05,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Vietnam still cheap in 2027?** Yes for food and transport. A bowl of pho is 40,000–80,000 dong ($1.53–3.05) and a tight daily budget is about 450,000–850,000 dong ($17–32). Cruises, tours and long trains are the big costs.",
+   "section": "Frequently asked questions"
+  },
+  "94": {
+   "kind": "lu",
+   "text": "450,000–850,000 dong ($17–32)",
+   "tpl": "{0}–{1} dong (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 450000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "local",
+     "v": 850000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 32,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Vietnam still cheap in 2027?** Yes for food and transport. A bowl of pho is 40,000–80,000 dong ($1.53–3.05) and a tight daily budget is about 450,000–850,000 dong ($17–32). Cruises, tours and long trains are the big costs.",
+   "section": "Frequently asked questions"
+  },
+  "95": {
+   "kind": "u",
+   "text": "$25",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do I need a visa for Vietnam?** Most visitors need an e-visa: $25 for single entry, valid for up to 90 days. Check your country's rules on evisa.gov.vn.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "13 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about 26,200 dong to $1 (the Vietcombank selling rate on 11 December was 26,260)"
+  }
+ }
+}
