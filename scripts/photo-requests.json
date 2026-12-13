@@ -2606,5 +2606,77 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "search": "Mount Bromo, East Java, Indonesia",
+  "prefix": "indonesia-mount-bromo",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Ijen Crater, East Java, Indonesia",
+  "prefix": "indonesia-ijen-crater",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Komodo dragon, Komodo National Park, Indonesia",
+  "prefix": "indonesia-komodo-dragon",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Padar Island, Komodo National Park, Indonesia",
+  "prefix": "indonesia-padar-island",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Sacred Monkey Forest Sanctuary, Ubud, Bali",
+  "prefix": "indonesia-ubud-monkey-forest",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Tanah Lot temple, Bali, Indonesia",
+  "prefix": "indonesia-tanah-lot",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Uluwatu Temple, Bali, Indonesia",
+  "prefix": "indonesia-uluwatu-temple",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Tegallalang rice terraces, Ubud, Bali",
+  "prefix": "indonesia-tegallalang",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Kelingking Beach, Nusa Penida, Indonesia",
+  "prefix": "indonesia-kelingking-nusa-penida",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Mount Batur, Bali, Indonesia",
+  "prefix": "indonesia-mount-batur",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Borobudur temple, Magelang, Indonesia",
+  "prefix": "indonesia-borobudur-temple",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Gili Trawangan, Lombok, Indonesia",
+  "prefix": "indonesia-gili-trawangan",
+  "count": 4,
+  "source": "auto"
  }
 ]
