@@ -1990,5 +1990,53 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "search": "Ha Long Bay, Quang Ninh, Vietnam",
+  "prefix": "vietnam-ha-long-bay",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Trang An, Ninh Binh, Vietnam",
+  "prefix": "vietnam-trang-an",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Hoi An Ancient Town, Vietnam",
+  "prefix": "vietnam-hoi-an",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Imperial City Hue, Vietnam",
+  "prefix": "vietnam-hue-imperial-city",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Temple of Literature, Hanoi, Vietnam",
+  "prefix": "vietnam-temple-of-literature",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Phong Nha Cave, Quang Binh, Vietnam",
+  "prefix": "vietnam-phong-nha",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Cu Chi Tunnels, Ho Chi Minh City, Vietnam",
+  "prefix": "vietnam-cu-chi",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Pho bo Hanoi street food",
+  "prefix": "vietnam-pho",
+  "count": 4,
+  "source": "auto"
  }
 ]
