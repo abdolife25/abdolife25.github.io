@@ -87,7 +87,7 @@ India is a sensory overload—in the best way possible. From vibrant cities to p
 - **Pro Tip**: Watch out for scams, especially around major tourist attractions. Keep your wits about you!
 - **Weekly Budget**: $280–$490
 
-**5. [Bali, Indonesia](/2024/09/your-ultimate-travel-guide-to-indonesia.html)**
+**5. [Bali, Indonesia](/best-things-to-do-in-indonesia.html)**
 
 ![Top 10 Cheapest Destinations: Affordable, Unforgettable, and Worth It!](/images/19f52a7c4b64.webp)
 
