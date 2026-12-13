@@ -2357,36 +2357,254 @@
   "search": "Hoan Kiem Lake, Hanoi, Vietnam",
   "prefix": "vietnam-hoan-kiem-lake",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-hoan-kiem-lake-1.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanoi_Vietnam_Shrine-at-Ho%C3%A0n-Ki%E1%BA%BFm-Lake-01.jpg",
+    "alt": "Hanoi, Vietnam: Vietnamese woman bringing offerings to a Vietnamese folk religion shrine at Hoàn Kiếm Lake",
+    "title": "File:Hanoi Vietnam Shrine-at-Hoàn-Kiếm-Lake-01.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hoan-kiem-lake-2.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Hoan_Kiem_Lake.jpg",
+    "alt": "Hoàn Kiếm Lake, \"Lake of the Restored Sword\", Hanoi, Vietnam.",
+    "title": "File:Hanoi, Vietnam, Hoan Kiem Lake.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hoan-kiem-lake-3.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Tree_branches_at_Hoan_Kiem_Lake.jpg",
+    "alt": "Hoàn Kiếm Lake, \"Lake of the Restored Sword\", Hanoi, Vietnam.",
+    "title": "File:Hanoi, Vietnam, Tree branches at Hoan Kiem Lake.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-hoan-kiem-lake-4.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Sunset_at_Hoan_Kiem_Lake.jpg",
+    "alt": "Sunset at Hoàn Kiếm Lake, \"Lake of the Restored Sword\", Hanoi, Vietnam.",
+    "title": "File:Hanoi, Vietnam, Sunset at Hoan Kiem Lake.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Mua Cave viewpoint, Ninh Binh, Vietnam",
   "prefix": "vietnam-mua-cave",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Thien Mu Pagoda, Hue, Vietnam",
   "prefix": "vietnam-thien-mu-pagoda",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-thien-mu-pagoda-1.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Thien-Mu-Temple-and-Pagoda-03.jpg",
+    "alt": "Hue, Vietnam: A novice of Buddhist Thien Mu Pagoda.",
+    "title": "File:Hue Vietnam Thien-Mu-Temple-and-Pagoda-03.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-thien-mu-pagoda-2.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Thien-Mu-Temple-and-Pagoda-01.jpg",
+    "alt": "Hue, Vietnam: Thien Mu Temple and Pagoda.",
+    "title": "File:Hue Vietnam Thien-Mu-Temple-and-Pagoda-01.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-thien-mu-pagoda-3.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Thien-Mu-Temple-and-Pagoda-02.jpg",
+    "alt": "Hue, Vietnam: Thien Mu Temple.",
+    "title": "File:Hue Vietnam Thien-Mu-Temple-and-Pagoda-02.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-thien-mu-pagoda-4.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Thien-Mu-Temple-and-Pagoda-04.jpg",
+    "alt": "Hue, Vietnam: The Austin A65 Westminster in which Vietnamese Mahayana Buddhist monk Thích Quảng Đức travelled to his self-immolationat a busy Saigon road intersection on 11 June 1963.",
+    "title": "File:Hue Vietnam Thien-Mu-Temple-and-Pagoda-04.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Japanese Covered Bridge, Hoi An, Vietnam",
   "prefix": "vietnam-japanese-bridge-hoi-an",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-japanese-bridge-hoi-an-1.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-02.jpg",
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – Chùa Cầu, “Japanese Covered Bridge” with temple – view from a southern bridge",
+    "title": "File:Hội An, Chùa Cầu, 2020-01 CN-02.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-japanese-bridge-hoi-an-2.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-01.jpg",
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – Chùa Cầu, “Japanese Covered Bridge” with temple – view from a southern bridge",
+    "title": "File:Hội An, Chùa Cầu, 2020-01 CN-01.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-japanese-bridge-hoi-an-3.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-03.jpg",
+    "alt": "Hội An (Vietnam) – World Heritage Site Hoi An Ancient Town – Chùa Cầu, “Japanese Covered Bridge” with temple – view from a southern bridge",
+    "title": "File:Hội An, Chùa Cầu, 2020-01 CN-03.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-japanese-bridge-hoi-an-4.jpg",
+    "source": "commons",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-04.jpg",
+    "alt": "Hội An (Vietnam) – Chùa Cầu, “Japanese Bridge” with temple – eastern bridge portal",
+    "title": "File:Hội An, Chùa Cầu, 2020-01 CN-04.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Tam Coc, Ninh Binh, Vietnam",
   "prefix": "vietnam-tam-coc",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-tam-coc-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Goats_in_Ninh_H%E1%BA%A3i,_Ninh_Binh_province,_Vietnam,_20240201_1521_4871.jpg",
+    "alt": "Goats in Ninh Hải village, Ninh Binh province, Vietnam",
+    "title": "File:Goats in Ninh Hải, Ninh Binh province, Vietnam, 20240201 1521 4871.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-tam-coc-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunset_in_Ninh_H%E1%BA%A3i,_Ninh_Binh_province,_Vietnam,_20240202_1724_5415.jpg",
+    "alt": "Sunset in Ninh Hải, Ninh Binh province, Vietnam",
+    "title": "File:Sunset in Ninh Hải, Ninh Binh province, Vietnam, 20240202 1724 5415.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-tam-coc-3.jpg",
+    "source": "commons",
+    "author": "GilVon",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tam_Coc,_Ninh_Binh_,Vietnam.jpg",
+    "alt": "",
+    "title": "File:Tam Coc, Ninh Binh ,Vietnam.jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-tam-coc-4.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tam_Coc_Road_in_Ninh_H%E1%BA%A3i,_Ninh_Binh_province,_Vietnam,_20240201_1442_4797.jpg",
+    "alt": "Tam Coc Road in Ninh Hải, Ninh Binh province, Vietnam",
+    "title": "File:Tam Coc Road in Ninh Hải, Ninh Binh province, Vietnam, 20240201 1442 4797.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Khai Dinh Tomb, Hue, Vietnam",
   "prefix": "vietnam-khai-dinh-tomb",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-khai-dinh-tomb-1.jpg",
+    "source": "commons",
+    "author": "dronepicr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Khai_Dinh_Mausoleum_Hue_(27767160179).jpg",
+    "alt": "Khai Dinh Mausoleum Hue Vietnam Saigon",
+    "title": "File:Khai Dinh Mausoleum Hue (27767160179).jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-khai-dinh-tomb-2.jpg",
+    "source": "commons",
+    "author": "dronepicr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grab_von_Kaiser_Khai_Dinh,_Hue_(39513722502).jpg",
+    "alt": "Grab von Kaiser Khai Dinh, Hue Vietnam Saigon",
+    "title": "File:Grab von Kaiser Khai Dinh, Hue (39513722502).jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-khai-dinh-tomb-3.jpg",
+    "source": "commons",
+    "author": "dronepicr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Khai_Dinh_tomb_Hue_(27767136409).jpg",
+    "alt": "Khai Dinh tomb Hue Vietnam Saigon",
+    "title": "File:Khai Dinh tomb Hue (27767136409).jpg"
+   },
+   {
+    "file": "photo-candidates/vietnam-khai-dinh-tomb-4.jpg",
+    "source": "commons",
+    "author": "dronepicr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mandarin_soldiers_Khai_Dinh_tomb_Hue_(38647378655).jpg",
+    "alt": "Mandarin soldiers Khai Dinh tomb Hue Vietnam Saigon",
+    "title": "File:Mandarin soldiers Khai Dinh tomb Hue (38647378655).jpg"
+   }
+  ],
+  "status": "done"
  }
 ]
