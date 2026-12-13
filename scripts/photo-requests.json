@@ -2352,5 +2352,41 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "search": "Hoan Kiem Lake, Hanoi, Vietnam",
+  "prefix": "vietnam-hoan-kiem-lake",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Mua Cave viewpoint, Ninh Binh, Vietnam",
+  "prefix": "vietnam-mua-cave",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Thien Mu Pagoda, Hue, Vietnam",
+  "prefix": "vietnam-thien-mu-pagoda",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Japanese Covered Bridge, Hoi An, Vietnam",
+  "prefix": "vietnam-japanese-bridge-hoi-an",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Tam Coc, Ninh Binh, Vietnam",
+  "prefix": "vietnam-tam-coc",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Khai Dinh Tomb, Hue, Vietnam",
+  "prefix": "vietnam-khai-dinh-tomb",
+  "count": 4,
+  "source": "auto"
  }
 ]
