@@ -193,7 +193,8 @@
       "plan": "Content Plan #42 (week 7, Medium, demand 19,194). Ahrefs KD (US): things to do in canada 15.",
       "title": "Best Things to Do in Canada: A Budget List with Real Prices",
       "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency CAD (add support).",
-      "status": "todo"
+      "status": "claimed",
+      "claimedAt": "2026-12-13T10:12:51.000Z"
     },
     {
       "id": 13,
