@@ -18,6 +18,7 @@ export const LOCAL = {
   VND: String.raw`(?:${N})(?:–(?:${N}))? dong`,
   GBP: String.raw`£(?:${N})(?:–£?(?:${N}))?`,
   CAD: String.raw`CAD ?(?:${N})(?:–(?:${N}))?`,
+  NOK: String.raw`NOK ?(?:${N})(?:–(?:${N}))?`,
 };
 export const USD = String.raw`(?:US)?\$(?:${N})(?:–\$?(?:${N}))?`;
 const SOFT = String.raw`(?:about |around |roughly |approx\. |approximately |under |over |from )?`;

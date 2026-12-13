@@ -208,8 +208,11 @@
       "plan": "Content Plan #109 (week 14, demand 9,220) is the only Norway row; the Keywords tab has no Norway rows. The old Norway post is rebuilt as this Oslo page; add a short 'Beyond Oslo: fjords on a budget' section so Norway-wide visitors still get an answer. Ahrefs KD (US): things to do in oslo 7.",
       "title": "Things to Do in Oslo: What Is Worth Your Money and What Is Not",
       "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency NOK (add support).",
-      "status": "claimed",
-      "claimedAt": "2026-12-13T11:12:46.000Z"
+      "status": "done",
+      "claimedAt": "2026-12-13T11:12:46.000Z",
+      "doneAt": "2026-12-13T11:24:12.000Z",
+      "prices": 79,
+      "note": "79 prices (NOK added to the price scripts; ECB publishes NOK). FX NOK 9.93 = $1 (Trading Economics, 11 Dec). Sights from Fjord Line's Oslo top 10 (2026), the museums in Routes North's May 2026 Oslo Pass check and the old post; ranked by adult price, cheapest first (no single rating source). Time-needed column is our estimate except the National Museum (Oslo Spirit). Conflicts shown: Holmenkollen NOK 170 (Routes North) vs 190 (WhichMuseum, undated); Viking Ship Museum reopening 2027 (Blooloop, Norway Explained) vs 2028 (Visit Norway). National Museum price (NOK 200) from Routes North only; the museum's own pages showed no price. Ruter fares (46/137/379) and all daily costs from Oslo Spirit only; Ruter's PDF price list could not be opened. Maritime Museum page is labelled 2025. Fjord section uses Loudavým krokem summer 2026 prices. Natural History Museum and TusenFryd (on Fjord Line's list) left out: no price checked. 'Beyond Oslo: fjords on a budget' section added as the plan asks. 10 credited Commons photos; no usable Hovedøya (only plant close-ups) or Ekebergparken (search failed) photo. Tiqets: added Oslo Pass product (verified page) and a Norway mapping in tiqets-links.mjs. tiqets-links.mjs again re-added Museum of the Future to the Dubai budget post; reverted."
     },
     {
       "id": 14,
