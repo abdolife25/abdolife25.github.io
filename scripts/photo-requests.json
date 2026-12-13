@@ -4918,5 +4918,65 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "search": "Cayo Levantado island Samana Dominican Republic",
+  "prefix": "caribbean-cayo-levantado",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Cap Cana beach Punta Cana Dominican Republic",
+  "prefix": "caribbean-cap-cana",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Bavaro beach Punta Cana Dominican Republic",
+  "prefix": "caribbean-bavaro-beach",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Kingstown Saint Vincent and the Grenadines",
+  "prefix": "caribbean-saint-vincent",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Pitons Saint Lucia",
+  "prefix": "caribbean-pitons-saint-lucia",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Akumal beach Quintana Roo Mexico",
+  "prefix": "caribbean-akumal",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Los Haitises National Park Dominican Republic",
+  "prefix": "caribbean-los-haitises",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Salto El Limon waterfall Samana",
+  "prefix": "caribbean-el-limon",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Runaway Bay Jamaica",
+  "prefix": "caribbean-runaway-bay",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Punta Cancun hotel zone beach Cancun",
+  "prefix": "caribbean-cancun-hotel-zone",
+  "count": 4,
+  "source": "auto"
  }
 ]
