@@ -4768,8 +4768,49 @@
   "prefix": "norway-oslo-ekebergparken",
   "count": 4,
   "source": "auto",
-  "results": [],
-  "status": "failed",
+  "results": [
+   {
+    "file": "photo-candidates/norway-oslo-ekebergparken-1.jpg",
+    "source": "commons",
+    "author": "Helge Høifødt",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ekebergparken_garden_with_Karlsborg.JPG",
+    "alt": "The sculpture park Ekebergparken, Oslo, garden with the building Karlsborg to the right, sculpture close is \"Nue Sans Draperie\" by Aristide Maillol, close to the building is \"Cariatide à l´urne\" by Au",
+    "title": "File:Ekebergparken garden with Karlsborg.JPG"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-ekebergparken-2.jpg",
+    "source": "commons",
+    "author": "MOs810",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ekebergparken,_Oslo,_stairs.jpg",
+    "alt": "Ekebergparken w Oslo - schodki do przystanku tramwajowego.",
+    "title": "File:Ekebergparken, Oslo, stairs.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-ekebergparken-3.jpg",
+    "source": "commons",
+    "author": "Kjetil Ree",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ekebergparken_-_2014-06-01_at_16-53-15.jpg",
+    "alt": "Fra Ekebergparken i Oslo.",
+    "title": "File:Ekebergparken - 2014-06-01 at 16-53-15.jpg"
+   },
+   {
+    "file": "photo-candidates/norway-oslo-ekebergparken-4.jpg",
+    "source": "commons",
+    "author": "Helge Høifødt",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ekebergparken_trappen_ved_krigskirkeg%C3%A5rden_til_Svenskesletta.jpg",
+    "alt": "Ekebergparken, trappen ved krigskirkegården ned til Svenskesletta",
+    "title": "File:Ekebergparken trappen ved krigskirkegården til Svenskesletta.jpg"
+   }
+  ],
+  "status": "done",
   "reason": "no results"
  },
  {
@@ -4923,60 +4964,370 @@
   "search": "Cayo Levantado island Samana Dominican Republic",
   "prefix": "caribbean-cayo-levantado",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-cayo-levantado-1.jpg",
+    "source": "commons",
+    "author": "Jens Jäpel",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:DomRep_Bacardi_Insel.jpg",
+    "alt": "Dominikaniche Republik: Insel Cayo Levantado auf der angeblich ein Werbespot eines Rum Herstellers gedreht wurde",
+    "title": "File:DomRep Bacardi Insel.jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-cayo-levantado-2.jpg",
+    "source": "commons",
+    "author": "Jorge Brazil from Brazil",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cayo_Levantado_(Saman%C3%A1)_Dominican_Republic_(16168312283).jpg",
+    "alt": "República Dominicana",
+    "title": "File:Cayo Levantado (Samaná) Dominican Republic (16168312283).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-cayo-levantado-3.jpg",
+    "source": "commons",
+    "author": "Jorge Brazil from Brazil",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cayo_Levantado_(Saman%C3%A1)_Dominican_Republic_(16602113279).jpg",
+    "alt": "República Dominicana",
+    "title": "File:Cayo Levantado (Samaná) Dominican Republic (16602113279).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-cayo-levantado-4.jpg",
+    "source": "commons",
+    "author": "Максим Улитин",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cayo_Levantado,_Saman%C3%A1_32000,_Dominican_Republic_-_panoramio.jpg",
+    "alt": "Cayo Levantado, Samaná 32000, Dominican Republic",
+    "title": "File:Cayo Levantado, Samaná 32000, Dominican Republic - panoramio.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Cap Cana beach Punta Cana Dominican Republic",
   "prefix": "caribbean-cap-cana",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-cap-cana-1.jpg",
+    "source": "commons",
+    "author": "https://www.flickr.com/photos/uira/",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dominican_Republic_Houses_Punta_Cana.jpg",
+    "alt": "Houses in Cap Cana area of Punta Cana, Dominican Republic",
+    "title": "File:Dominican Republic Houses Punta Cana.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Bavaro beach Punta Cana Dominican Republic",
   "prefix": "caribbean-bavaro-beach",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-bavaro-beach-1.jpg",
+    "source": "commons",
+    "author": "carlos adan",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_Bibijagua,_Punta_Cana_23000,_Dominican_Republic_-_panoramio_(3).jpg",
+    "alt": "Playa Bibijagua, Punta Cana 23000, Dominican Republic",
+    "title": "File:Playa Bibijagua, Punta Cana 23000, Dominican Republic - panoramio (3).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-bavaro-beach-2.jpg",
+    "source": "commons",
+    "author": "Joe deSousa",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Caribbean_Sunset,_Bavaro,_Dominican_Republic_(14702746147).jpg",
+    "alt": "The sun sets over the Dominican Republic while walking on the beach in Bavaro, near Punta Cana.",
+    "title": "File:Caribbean Sunset, Bavaro, Dominican Republic (14702746147).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-bavaro-beach-3.jpg",
+    "source": "commons",
+    "author": "Cid Penteado Jr",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:PUNTA_CANA_-_panoramio.jpg",
+    "alt": "PUNTA CANA",
+    "title": "File:PUNTA CANA - panoramio.jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-bavaro-beach-4.jpg",
+    "source": "commons",
+    "author": "Federico Mata",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bavaro_beach_-_panoramio.jpg",
+    "alt": "Bavaro beach",
+    "title": "File:Bavaro beach - panoramio.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Kingstown Saint Vincent and the Grenadines",
   "prefix": "caribbean-saint-vincent",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-saint-vincent-1.jpg",
+    "source": "commons",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Vincent_-_The_Landing_Place,_Kingstown.jpg",
+    "alt": "Photomechanical print (postcard) : collotype Undivided back",
+    "title": "File:St. Vincent - The Landing Place, Kingstown.jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-saint-vincent-2.jpg",
+    "source": "commons",
+    "author": "giggel",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Vincent,_Karibik_-_Kingstown_City_-_panoramio.jpg",
+    "alt": "St. Vincent, Karibik - Kingstown City",
+    "title": "File:St. Vincent, Karibik - Kingstown City - panoramio.jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-saint-vincent-3.jpg",
+    "source": "commons",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Vincent_-_Kingstown.jpg",
+    "alt": "Photomechanical print (postcard) : collotype Undivided back",
+    "title": "File:St. Vincent - Kingstown.jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-saint-vincent-4.jpg",
+    "source": "commons",
+    "author": "W. C. Proudfoot",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Kingstown_-_Public_library_and_telegraph_office.jpg",
+    "alt": "Photomechanical print (postcard) : collotype Undivided back",
+    "title": "File:Kingstown - Public library and telegraph office.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Pitons Saint Lucia",
   "prefix": "caribbean-pitons-saint-lucia",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-pitons-saint-lucia-1.jpg",
+    "source": "commons",
+    "author": "Jayen466",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:PetitPiton.JPG",
+    "alt": "Petit Piton, St. Lucia, seen from the Ladera Hotel restaurant. UNESCO World Heritage Site.",
+    "title": "File:PetitPiton.JPG"
+   },
+   {
+    "file": "photo-candidates/caribbean-pitons-saint-lucia-2.jpg",
+    "source": "commons",
+    "author": "M. &amp; C.",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_Lucia_-_The_two_Pitons.jpg",
+    "alt": "Photomechanical print (postcard) Undivided back",
+    "title": "File:Saint Lucia - The two Pitons.jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-pitons-saint-lucia-3.jpg",
+    "source": "commons",
+    "author": "DavidMPyle",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Soufriere_town_and_the_Pitons,_Saint_Lucia_(wide_view).jpg",
+    "alt": "The Qualibou caldera, Soufriere town and the Pitons, Saint Lucia",
+    "title": "File:Soufriere town and the Pitons, Saint Lucia (wide view).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-pitons-saint-lucia-4.jpg",
+    "source": "commons",
+    "author": "Unknown",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Pitons_at_Soufriere_Saint_Lucia.jpg",
+    "alt": "",
+    "title": "File:The Pitons at Soufriere Saint Lucia.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Akumal beach Quintana Roo Mexico",
   "prefix": "caribbean-akumal",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-akumal-1.jpg",
+    "source": "commons",
+    "author": "Serge Melki from Indianapolis, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Akumal_Beach_-_Mexico_(4303204764).jpg",
+    "alt": "better geotag [?]",
+    "title": "File:Akumal Beach - Mexico (4303204764).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-akumal-2.jpg",
+    "source": "commons",
+    "author": "Serge Melki from Indianapolis, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Akumal_Beach_-_Mexico_(4303205262).jpg",
+    "alt": "walked on the beach around 6:30am watching sunrise because yahoo maps suck [?]",
+    "title": "File:Akumal Beach - Mexico (4303205262).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-akumal-3.jpg",
+    "source": "commons",
+    "author": "Serge Melki from Indianapolis, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Akumal_Beach_-_Mexico_Pano_(4302455471).jpg",
+    "alt": "Pano made of 6 shots. this is side to side of the bay. taken around 6:40am better geotag [?]",
+    "title": "File:Akumal Beach - Mexico Pano (4302455471).jpg"
+   },
+   {
+    "file": "photo-candidates/caribbean-akumal-4.jpg",
+    "source": "commons",
+    "author": "Alfonzo Buscemi",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Akumal_Trail,_Yodzonot,_Akumal,_Q.R.,_Mexico_-_panoramio.jpg",
+    "alt": "Akumal Trail, Yodzonot, Akumal, Q.R., Mexico",
+    "title": "File:Akumal Trail, Yodzonot, Akumal, Q.R., Mexico - panoramio.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Los Haitises National Park Dominican Republic",
   "prefix": "caribbean-los-haitises",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-los-haitises-1.jpg",
+    "source": "commons",
+    "author": "Anton Bielousov",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Los_Haitises_Park.jpeg",
+    "alt": "Los Haitises National Park as seen from San Lorenzo Bay (Dominican Republic)",
+    "title": "File:Los Haitises Park.jpeg"
+   },
+   {
+    "file": "photo-candidates/caribbean-los-haitises-2.jpg",
+    "source": "commons",
+    "author": "Anton Bielousov",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dominican_Republic_Los_Haitises_birds_island.jpeg",
+    "alt": "An island with nesting birds in San Lorenzo bay (Los Haitises National Park, Dominican Republic)",
+    "title": "File:Dominican Republic Los Haitises birds island.jpeg"
+   },
+   {
+    "file": "photo-candidates/caribbean-los-haitises-3.jpg",
+    "source": "commons",
+    "author": "Anton Bielousov",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dominican_republic_Los_Haitises_mangroves.jpeg",
+    "alt": "Mangroves in Los Haitises National Park (Dominican Republic)",
+    "title": "File:Dominican republic Los Haitises mangroves.jpeg"
+   },
+   {
+    "file": "photo-candidates/caribbean-los-haitises-4.jpg",
+    "source": "commons",
+    "author": "Jason Boldero",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Los_Haitises_National_Park_-_Flickr_-_J_a_s_o_n_B_o_l_d_e_r_o.jpg",
+    "alt": "the stunning beauty of The Dominican Republic's north coast",
+    "title": "File:Los Haitises National Park - Flickr - J a s o n B o l d e r o.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Salto El Limon waterfall Samana",
   "prefix": "caribbean-el-limon",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-el-limon-1.jpg",
+    "source": "commons",
+    "author": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DOM_Santa_B%C3%A1rbara_de_Saman%C3%A1,_El_Lim%C3%B3n,_Monumento_Natural_Salto_El_Lim%C3%B3n_0014.jpg",
+    "alt": "In Santa Bárbara de Samaná, Provinz Samaná, Dominikanische Republik.",
+    "title": "File:DOM Santa Bárbara de Samaná, El Limón, Monumento Natural Salto El Limón 0014.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Runaway Bay Jamaica",
   "prefix": "caribbean-runaway-bay",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-runaway-bay-1.jpg",
+    "source": "commons",
+    "author": "James Johnston",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Dr_James_Johnston_-_Fisher_Boys,_Runaway_Bay,_Jamaica,_ca_1890_7242147958.jpg",
+    "alt": "Dr James Johnston, was a Scotsman who made his home in Brown's Town when he came to Jamaica in 1874, and who founded the Jamaica Evangelistic Mission as a breakaway movement from the established Bapti",
+    "title": "File:Dr James Johnston - Fisher Boys, Runaway Bay, Jamaica, ca 1890 7242147958.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Punta Cancun hotel zone beach Cancun",
   "prefix": "caribbean-cancun-hotel-zone",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/caribbean-cancun-hotel-zone-1.jpg",
+    "source": "commons",
+    "author": "Own work",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Canc%C3%BAn_-_Playa_Gaviota_Azul_-_05.jpg",
+    "alt": "Aerial view of Zona Hotelera (hotel zone) of Cancún from Gaviota Azul Beach, Cancun, Quintana Roo, Mexico.",
+    "title": "File:Cancún - Playa Gaviota Azul - 05.jpg"
+   }
+  ],
+  "status": "done"
  }
 ]
