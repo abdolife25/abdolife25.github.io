@@ -2611,72 +2611,588 @@
   "search": "Mount Bromo, East Java, Indonesia",
   "prefix": "indonesia-mount-bromo",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-mount-bromo-1.jpg",
+    "source": "commons",
+    "author": "Thomas Hirsch (= user Ravn)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Bromo_at_sunrise,_showing_its_volcanoes_and_Mount_Semeru_(background).jpg",
+    "alt": "The Tengger massif in Java, Indonesia, at sunrise, showing the volcanoes Mt. Bromo (large crater, smoking), Mt. Semeru (background, smoking), Mount Batok in the foreground, and Mount Widodaren-Mount K",
+    "title": "File:Mount Bromo at sunrise, showing its volcanoes and Mount Semeru (background).jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-mount-bromo-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Batok,_view_from_Bromo_volcano,_Java,_Indonesia,_20220820_0539_9409.jpg",
+    "alt": "Mount Batok in the early morning light - view from the peak of the volcanic cone of Mount Bromo, East Java, Indonesia",
+    "title": "File:Batok, view from Bromo volcano, Java, Indonesia, 20220820 0539 9409.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-mount-bromo-3.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bromo-Tengger-Semeru-National-Park_Indonesia_Horses-02.jpg",
+    "alt": "Bromo Tengger Semeru National Park, East Java, Indonesia: A Java Pony (Equus ferus caballus), resting at the 250 steps after bringing a customer from the jeep parking area to the volcano.",
+    "title": "File:Bromo-Tengger-Semeru-National-Park Indonesia Horses-02.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-mount-bromo-4.jpg",
+    "source": "commons",
+    "author": "Muhammad Iqbal",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pesona_Kabut_Bromo.jpg",
+    "alt": "Tourists enjoy the charm of the morning mist on Mount Bromo, East Java, Indonesia. Bromo Tengger Semeru National Park (Indonesian: Taman Nasional Bromo Tengger Semeru; abbreviated as TNBTS) is a natio",
+    "title": "File:Pesona Kabut Bromo.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Ijen Crater, East Java, Indonesia",
   "prefix": "indonesia-ijen-crater",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-ijen-crater-1.jpg",
+    "source": "commons",
+    "author": "Sémhur (talk)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sulfur_mining_in_Kawah_Ijen_-_Indonesia_-_20110608.jpg",
+    "alt": "Sulfur mining in Kawah Ijen volcano, Java, Indonesia. At the upper left of the picture, the sulfur, yellow and orange, is emitted as yellowish vapor and forms crystal concretions on the rock face of t",
+    "title": "File:Sulfur mining in Kawah Ijen - Indonesia - 20110608.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-ijen-crater-2.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawah-Ijen_Indonesia_Acidious-Lake-at_the-floor-of-the-crater-01.jpg",
+    "alt": "Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: The lake at the floor of the crater. Its pH is around 0,5 because of the sulfuric acid.",
+    "title": "File:Kawah-Ijen Indonesia Acidious-Lake-at the-floor-of-the-crater-01.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-ijen-crater-3.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Crater_of_Kawah_Ijen_volcano,_East_Java,_Indonesia,_20220821_0613_9738.jpg",
+    "alt": "Crater of Kawah Ijen volcano, East Java, Indonesia",
+    "title": "File:Crater of Kawah Ijen volcano, East Java, Indonesia, 20220821 0613 9738.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-ijen-crater-4.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Crater_of_Kawah_Ijen_volcano,_East_Java,_Indonesia,_20220821_0612_9731.jpg",
+    "alt": "Crater of Kawah Ijen volcano, East Java, Indonesia",
+    "title": "File:Crater of Kawah Ijen volcano, East Java, Indonesia, 20220821 0612 9731.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Komodo dragon, Komodo National Park, Indonesia",
   "prefix": "indonesia-komodo-dragon",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-komodo-dragon-1.jpg",
+    "source": "commons",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_(Varanus_komodoensis).jpg",
+    "alt": "Komodo dragon (Varanus komodoensis), Komodo National Park, Indonesia",
+    "title": "File:Komodo dragon (Varanus komodoensis).jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-komodo-dragon-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Varanus_komodoensis,_Komodo_Island,_Indonesia,_20250822_1319_2749.jpg",
+    "alt": "Komodo dragon, Komodo Island, Indonesia",
+    "title": "File:Varanus komodoensis, Komodo Island, Indonesia, 20250822 1319 2749.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-komodo-dragon-3.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Varanus_komodoensis,_Komodo_Island,_Indonesia,_20250822_1332_2808.jpg",
+    "alt": "Komodo dragon (Varanus komodoensis), Komodo Island, Indonesia. Zebra dove (Geopelia striata) in the foreground",
+    "title": "File:Varanus komodoensis, Komodo Island, Indonesia, 20250822 1332 2808.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-komodo-dragon-4.jpg",
+    "source": "commons",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Komodo_dragons_(Varanus_komodoensis)_fighting.jpg",
+    "alt": "Komodo dragons (Varanus komodoensis), males fighting on Rinca, Komodo National Park, Indonesia",
+    "title": "File:Komodo dragons (Varanus komodoensis) fighting.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Padar Island, Komodo National Park, Indonesia",
   "prefix": "indonesia-padar-island",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-padar-island-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0929_2659.jpg",
+    "alt": "View of Padar Island from the southern viewpoint, Komodo National Park, Indonesia",
+    "title": "File:Padar Island, Komodo National Park, Indonesia, 20250822 0929 2659.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-padar-island-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0906_2625.jpg",
+    "alt": "Trekking path on Padar Island, Komodo National Park, Indonesia",
+    "title": "File:Padar Island, Komodo National Park, Indonesia, 20250822 0906 2625.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-padar-island-3.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0911_2638.jpg",
+    "alt": "View of Padar Island from the southern viewpoint, Komodo National Park, Indonesia",
+    "title": "File:Padar Island, Komodo National Park, Indonesia, 20250822 0911 2638.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-padar-island-4.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0948_2670.jpg",
+    "alt": "Trekking path on Padar Island, Komodo National Park, Indonesia",
+    "title": "File:Padar Island, Komodo National Park, Indonesia, 20250822 0948 2670.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Sacred Monkey Forest Sanctuary, Ubud, Bali",
   "prefix": "indonesia-ubud-monkey-forest",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-ubud-monkey-forest-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Macaca_fascicularis,_Ubud_Monkey_Forest,_Bali,_20220822_1012_9935.jpg",
+    "alt": "Crab-eating macaque (Macaca fascicularis) in Ubud Monkey Forest, Bali",
+    "title": "File:Macaca fascicularis, Ubud Monkey Forest, Bali, 20220822 1012 9935.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-ubud-monkey-forest-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Macaca_fascicularis,_Ubud_Monkey_Forest,_Bali,_20220822_1014_9940.jpg",
+    "alt": "Crab-eating macaque (Macaca fascicularis) in Ubud Monkey Forest, Bali",
+    "title": "File:Macaca fascicularis, Ubud Monkey Forest, Bali, 20220822 1014 9940.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-ubud-monkey-forest-3.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Macaca_fascicularis,_Ubud_Monkey_Forest,_Bali,_20220822_1053_0056.jpg",
+    "alt": "Crab-eating macaque (Macaca fascicularis) in Ubud Monkey Forest, Bali",
+    "title": "File:Macaca fascicularis, Ubud Monkey Forest, Bali, 20220822 1053 0056.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-ubud-monkey-forest-4.jpg",
+    "source": "commons",
+    "author": "Jakub",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Macaca_fascicularis,_Ubud_Monkey_Forest,_Bali,_20220822_0957_9910.jpg",
+    "alt": "Crab-eating macaque (Macaca fascicularis) in Ubud Monkey Forest, Bali",
+    "title": "File:Macaca fascicularis, Ubud Monkey Forest, Bali, 20220822 0957 9910.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Tanah Lot temple, Bali, Indonesia",
   "prefix": "indonesia-tanah-lot",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-tanah-lot-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanah_Lot,_Bali,_Indonesia,_20220827_0957_1103.jpg",
+    "alt": "Tanah Lot, Bali, Indonesia",
+    "title": "File:Tanah Lot, Bali, Indonesia, 20220827 0957 1103.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-tanah-lot-2.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanah_Lot,_Bali,_Indonesia,_20220827_0959_1118.jpg",
+    "alt": "Tanah Lot, Bali, Indonesia",
+    "title": "File:Tanah Lot, Bali, Indonesia, 20220827 0959 1118.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-tanah-lot-3.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanah-Lot_Bali_Indonesia_Pura-Tanah-Lot-01.jpg",
+    "alt": "Tanah Lot, Bali, Indonesia: Pura Tanah Lot at sunset",
+    "title": "File:Tanah-Lot Bali Indonesia Pura-Tanah-Lot-01.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-tanah-lot-4.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanah_Lot,_Bali,_Indonesia,_20220827_1008_1159.jpg",
+    "alt": "Tanah Lot, Bali, Indonesia",
+    "title": "File:Tanah Lot, Bali, Indonesia, 20220827 1008 1159.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Uluwatu Temple, Bali, Indonesia",
   "prefix": "indonesia-uluwatu-temple",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-uluwatu-temple-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luhur_Uluwatu_Temple,_Bali,_20220826_0953_1016.jpg",
+    "alt": "Luhur Temple, Uluwatu, Bali",
+    "title": "File:Luhur Uluwatu Temple, Bali, 20220826 0953 1016.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-uluwatu-temple-2.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuta_Bali_Indonesia_Pura-Luhur-Uluwatu-03.jpg",
+    "alt": "Kuta, Bali, Indonesia: The temple of Pura Luhur Uluwatu above the cliffs",
+    "title": "File:Kuta Bali Indonesia Pura-Luhur-Uluwatu-03.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-uluwatu-temple-3.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cliffs_of_Uluwatu,_Bali,_Indonesia,_20220826_1006_1038.jpg",
+    "alt": "Cliffs of Uluwatu with Luhur Uluwatu temple, Bali, Indonesia",
+    "title": "File:Cliffs of Uluwatu, Bali, Indonesia, 20220826 1006 1038.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-uluwatu-temple-4.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuta_Bali_Indonesia_Pura-Luhur-Uluwatu-04.jpg",
+    "alt": "Kuta, Bali, Indonesia: Sunset at the temple of Pura Luhur Uluwatu above the cliffs",
+    "title": "File:Kuta Bali Indonesia Pura-Luhur-Uluwatu-04.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Tegallalang rice terraces, Ubud, Bali",
   "prefix": "indonesia-tegallalang",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-tegallalang-1.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_terraces,_Bali.jpg",
+    "alt": "Rice terraces in Bali. Rice fields. Traditional rice farming in Bali. This is probably one of the most photographed in-land places in Bali. Tegallalang, Ubud. Bali, Indonesia.",
+    "title": "File:Rice terraces, Bali.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-tegallalang-2.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_terraces,_Ubud,_Bali.jpg",
+    "alt": "Rice terraces in Bali. Rice fields. Traditional rice farming in Bali. This is probably one of the most photographed in-land places in Bali. Tegallalang, Ubud. Bali, Indonesia.",
+    "title": "File:Rice terraces, Ubud, Bali.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-tegallalang-3.jpg",
+    "source": "commons",
+    "author": "Freddy eduardo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tegalalang_Rice_Terraces.jpg",
+    "alt": "Rice terraces in Tegalalang, close to Ubud, Bali.",
+    "title": "File:Tegalalang Rice Terraces.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-tegallalang-4.jpg",
+    "source": "commons",
+    "author": "Shalma Dinda",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Terrace_River_Pool_Swing_Bali.jpg",
+    "alt": "Terrace River Pool Swing Bali terletak di Jalan Raya Tegallalang(Around Tegallalang Post Office) in ALAS HARUM LUWAK COFFEE, Tegallalang, Gianyar, Bali. Di Terrace River Pool Swing Bali terdapat sawah",
+    "title": "File:Terrace River Pool Swing Bali.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Kelingking Beach, Nusa Penida, Indonesia",
   "prefix": "indonesia-kelingking-nusa-penida",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-kelingking-nusa-penida-1.jpg",
+    "source": "commons",
+    "author": "Chainwit.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Construction_of_glass_lift_at_Kelingking_Beach,_Nusa_Penida_(2025_April)_-_IMG_04.jpg",
+    "alt": "Construction of the infamous glass lift / glass elevator at the Kelingking Beach, Nusa Penida, Bali, as photographed in April 2025",
+    "title": "File:Construction of glass lift at Kelingking Beach, Nusa Penida (2025 April) - IMG 04.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-kelingking-nusa-penida-2.jpg",
+    "source": "commons",
+    "author": "Chainwit.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Construction_of_glass_lift_at_Kelingking_Beach,_Nusa_Penida_(2025_April)_-_IMG_03.jpg",
+    "alt": "Construction of the infamous glass lift / glass elevator at the Kelingking Beach, Nusa Penida, Bali, as photographed in April 2025",
+    "title": "File:Construction of glass lift at Kelingking Beach, Nusa Penida (2025 April) - IMG 03.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-kelingking-nusa-penida-3.jpg",
+    "source": "commons",
+    "author": "Chainwit.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Construction_of_glass_lift_at_Kelingking_Beach,_Nusa_Penida_(2025_April)_-_IMG_01.jpg",
+    "alt": "Construction of the infamous glass lift / glass elevator at the Kelingking Beach, Nusa Penida, Bali, as photographed in April 2025",
+    "title": "File:Construction of glass lift at Kelingking Beach, Nusa Penida (2025 April) - IMG 01.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-kelingking-nusa-penida-4.jpg",
+    "source": "commons",
+    "author": "Chainwit.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Construction_of_glass_lift_at_Kelingking_Beach,_Nusa_Penida_(2025_April)_-_IMG_02.jpg",
+    "alt": "Construction of the infamous glass lift / glass elevator at the Kelingking Beach, Nusa Penida, Bali, as photographed in April 2025",
+    "title": "File:Construction of glass lift at Kelingking Beach, Nusa Penida (2025 April) - IMG 02.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Mount Batur, Bali, Indonesia",
   "prefix": "indonesia-mount-batur",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-mount-batur-1.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bangly-Regency_Bali_Indonesia_Lake-Batur-01.jpg",
+    "alt": "Bangly Regency, Bali, Indonesia: Lake Batur with the Gungung Batur volcano at the left side.",
+    "title": "File:Bangly-Regency Bali Indonesia Lake-Batur-01.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-mount-batur-2.jpg",
+    "source": "commons",
+    "author": "Eka343",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gunung_Batur,_Kintamani_MWD_15.jpg",
+    "alt": "Mount Batur (Gunung Batur) as seen from the northeast, in Kintamani, Bali, Indonesia.",
+    "title": "File:Gunung Batur, Kintamani MWD 15.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-mount-batur-3.jpg",
+    "source": "commons",
+    "author": "Philip Nalangan",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Batur_Bali_1.jpg",
+    "alt": "Mount Batur is an active volcano in Bali, Indonesia.",
+    "title": "File:Mount Batur Bali 1.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-mount-batur-4.jpg",
+    "source": "commons",
+    "author": "Philip Nalangan",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Batur_Bali.jpg",
+    "alt": "Mount Batur is an active volcano in Bali, Indonesia.",
+    "title": "File:Mount Batur Bali.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Borobudur temple, Magelang, Indonesia",
   "prefix": "indonesia-borobudur-temple",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-borobudur-temple-1.jpg",
+    "source": "commons",
+    "author": "Gunawan Kartapranata",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Borobudur-Nothwest-view.jpg",
+    "alt": "Borobudur temple view from northwest plateau, Central Java, Indonesia.",
+    "title": "File:Borobudur-Nothwest-view.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-borobudur-temple-2.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-04.jpg",
+    "alt": "Borobudur temple Park, Indonesia: Open stupa at sunrise.",
+    "title": "File:Borobudur-Temple-Park Indonesia Stupas-of-Borobudur-04.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-borobudur-temple-3.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-11.jpg",
+    "alt": "Borobudur temple Park, Indonesia: Early morning atmosphere in Borobudu Temple Park.",
+    "title": "File:Borobudur-Temple-Park Indonesia Stupas-of-Borobudur-11.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-borobudur-temple-4.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-01.jpg",
+    "alt": "Borobudur temple Park, Indonesia: Perforated Stupas .",
+    "title": "File:Borobudur-Temple-Park Indonesia Stupas-of-Borobudur-01.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Gili Trawangan, Lombok, Indonesia",
   "prefix": "indonesia-gili-trawangan",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-gili-trawangan-1.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gili_Trawangan_Island,_View_of_Bali_and_Agung_Volcano,_Sunset_over_Lombok_Strait,_Indonesia.jpg",
+    "alt": "View of Bali and Agung Volcano. Sunset over Lombok Strait. Gili Trawangan (island), Lesser Sunda Islands, West Nusa Tenggara, Indonesia.",
+    "title": "File:Gili Trawangan Island, View of Bali and Agung Volcano, Sunset over Lombok Strait, Indonesia.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-gili-trawangan-2.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gili_Trawangan_Island,_Twilight,_Blue_hour,_Indonesia.jpg",
+    "alt": "Twilight. Blue hour. Gili Trawangan (island), Lesser Sunda Islands, West Nusa Tenggara, Indonesia.",
+    "title": "File:Gili Trawangan Island, Twilight, Blue hour, Indonesia.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-gili-trawangan-3.jpg",
+    "source": "commons",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gili_Trawangan_Island,_Beach_party,_Twilight,_Indonesia.jpg",
+    "alt": "Beach party. Twilight. Blue hour. Gili Trawangan (island), Lesser Sunda Islands, West Nusa Tenggara, Indonesia.",
+    "title": "File:Gili Trawangan Island, Beach party, Twilight, Indonesia.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-gili-trawangan-4.jpg",
+    "source": "commons",
+    "author": "yeowatzup",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gili_Trawangan,_Indonesia.jpg",
+    "alt": "Lombok Island from Gili Trawangan Island, West Nusa Tenggara",
+    "title": "File:Gili Trawangan, Indonesia.jpg"
+   }
+  ],
+  "status": "done"
  }
 ]
