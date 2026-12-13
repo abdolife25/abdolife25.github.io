@@ -193,8 +193,10 @@
       "plan": "Content Plan #42 (week 7, Medium, demand 19,194). Ahrefs KD (US): things to do in canada 15.",
       "title": "Best Things to Do in Canada: A Budget List with Real Prices",
       "must": "Ranked list with real prices and booking tips, time needed, free options, a one-day route, common mistakes, FAQ. Currency CAD (add support).",
-      "status": "claimed",
-      "claimedAt": "2026-12-13T10:12:51.000Z"
+      "status": "done",
+      "claimedAt": "2026-12-13T10:12:51.000Z",
+      "doneAt": "2026-12-13T10:26:49.000Z",
+      "note": "86 prices (CAD added to the price scripts; ECB publishes CAD). FX CAD 1.44 = $1 from ExchangeRatesNow (11 Dec; Bank of Canada page blocked). Sights chosen from the TonyBet review-data ranking (Yahoo, Aug 2024), Parks Canada visit figures (via Made in CA, 2024/25) and the old post; ranked by adult price. The TonyBet ranking is review-based, not visitor counts, and is from 2024. Time-needed column labelled as our estimate. Capilano rates page shows two blocks (CAD 71.95 and an older 'approximate USD' block); CAD used, page tells readers to check. Banff Gondola left out (no price found on BanffBound; operator page redirected). Hostelz dorm figures skipped (currency unclear), used only for cheapest months. Niagara Parks prices exclude 13% HST. Butchart prices are seasonal (Christmas CAD 41 until 6 Jan). 12 Commons photos. 3 Canada Tiqets venues added (CN Tower, Capilano, Journey Behind the Falls); tiqets-links matches Canada pages."
     },
     {
       "id": 13,

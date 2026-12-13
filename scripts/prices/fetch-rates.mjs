@@ -1,11 +1,11 @@
 // Monthly exchange rates for the price database. ECB reference rates (via Frankfurter) for EUR, JPY,
-// INR, MXN, IDR, RON, THB and GBP; open.er-api.com for the Egyptian pound, Nepalese rupee, Cambodian riel and Vietnamese dong; the dirham is pegged at 3.6725 per dollar.
+// INR, MXN, IDR, RON, THB, GBP and CAD; open.er-api.com for the Egyptian pound, Nepalese rupee, Cambodian riel and Vietnamese dong; the dirham is pegged at 3.6725 per dollar.
 // Writes src/data/prices/_rates.json as dollars per one unit of local currency.
 import fs from 'node:fs';
 const OUT = 'src/data/prices/_rates.json';
 const get = async (u) => { const r = await fetch(u, { headers: { 'user-agent': 'voyagelo-prices' } }); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); };
 const usdPer = {}, source = {};
-const ecb = await get('https://api.frankfurter.dev/v1/latest?base=USD&symbols=EUR,JPY,INR,MXN,IDR,RON,THB,GBP');
+const ecb = await get('https://api.frankfurter.dev/v1/latest?base=USD&symbols=EUR,JPY,INR,MXN,IDR,RON,THB,GBP,CAD');
 for (const [c, perUsd] of Object.entries(ecb.rates)) { usdPer[c] = 1 / perUsd; source[c] = 'ECB'; }
 const ecbDate = ecb.date;
 try {

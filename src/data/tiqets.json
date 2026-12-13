@@ -543,5 +543,33 @@
    "Edinburgh Castle"
   ],
   "url": "https://www.tiqets.com/en/edinburgh-castle-tickets-l145936/?partner=voyagelo-192223"
+ },
+ "cn-tower": {
+  "name": "CN Tower",
+  "city": "Toronto",
+  "country": "ca",
+  "aliases": [
+   "CN Tower"
+  ],
+  "url": "https://www.tiqets.com/en/cn-tower-tickets-l144073/?partner=voyagelo-192223"
+ },
+ "capilano-suspension-bridge-park": {
+  "name": "Capilano Suspension Bridge Park",
+  "city": "Vancouver",
+  "country": "ca",
+  "aliases": [
+   "Capilano Suspension Bridge Park",
+   "Capilano Suspension Bridge"
+  ],
+  "url": "https://www.tiqets.com/en/capilano-suspension-bridge-park-tickets-l146857/?partner=voyagelo-192223"
+ },
+ "journey-behind-the-falls": {
+  "name": "Journey Behind the Falls",
+  "city": "Niagara Falls",
+  "country": "ca",
+  "aliases": [
+   "Journey Behind the Falls"
+  ],
+  "url": "https://www.tiqets.com/en/journey-behind-the-falls-tickets-l175185/?partner=voyagelo-192223"
  }
 }
