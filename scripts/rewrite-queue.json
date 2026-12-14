@@ -317,8 +317,10 @@
       "plan": "",
       "title": "",
       "must": "FINAL QA: clean build; every redirect line resolves; grep src for links to deleted old URLs and fix them; every new post has a src/data/prices JSON and node scripts/prices/apply.mjs runs clean; write docs/rewrite-report.md (one line per item: URL, plan row, prices in DB, photos). Also check photos site-wide: no image file used by two posts, and no near-identical pair (pip install imagehash; phash distance 8 or less), then replace any found with new free photos.",
-      "status": "claimed",
-      "claimedAt": "2026-12-14T11:12:49.000Z"
+      "status": "done",
+      "claimedAt": "2026-12-14T11:12:49.000Z",
+      "doneAt": "2026-12-14T11:16:13.000Z",
+      "note": "Final QA, 14 Dec 2026. Clean build (182 pages). 64 redirects: all targets exist, no chains. No built links to deleted URLs. Fixed: /plans/nepal.pdf and /plans/romania.pdf were missing (404 on /plans.html) and are now generated; Romania price DB orphan #73 removed. apply.mjs clean (0 flagged). 18 pages, 1,365 prices. Photos: no file shared between posts, no near-identical pair (pHash <=8, closest 16), so nothing replaced. tiqets-links.mjs now skips closed venues (Museum of the Future issue resolved). Test merge into origin/main had no conflicts. Report: docs/rewrite-report.md."
     }
   ]
 }
