@@ -5329,5 +5329,65 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "search": "Cefalu beach and old town, Sicily, Italy",
+  "prefix": "italy-cefalu",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "La Rocca Cefalu Temple of Diana, Sicily",
+  "prefix": "italy-cefalu-rocca",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Campofelice di Roccella beach, Sicily",
+  "prefix": "italy-campofelice-roccella",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Selinunte temple, Sicily, Italy",
+  "prefix": "italy-selinunte",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Borgo Egnazia Savelletri Puglia",
+  "prefix": "italy-borgo-egnazia",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Egnazia archaeological park, Fasano, Puglia",
+  "prefix": "italy-egnazia-ruins",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Sciacca, Sicily, Italy",
+  "prefix": "italy-sciacca",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Forte Village Santa Margherita di Pula, Sardinia",
+  "prefix": "italy-forte-village",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Nora archaeological site, Pula, Sardinia",
+  "prefix": "italy-nora",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Himera archaeological site, Termini Imerese, Sicily",
+  "prefix": "italy-himera",
+  "count": 4,
+  "source": "auto"
  }
 ]
