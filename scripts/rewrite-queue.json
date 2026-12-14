@@ -275,8 +275,11 @@
       "plan": "Content Plan #105 (week 13, demand 5,919): 'Rebuild the old post; keep its URL working.' Keywords: 'best beaches in Italy' 50,000/mo. Ahrefs KD (US): best beaches in italy 0.",
       "title": "Best Beaches in Italy: Easy to Reach, Honest Costs",
       "must": "Beaches ranked, how to get there by public transport, costs (lido sunbeds vs free beach), best months, crowds, FAQ. Currency EUR.",
-      "status": "claimed",
-      "claimedAt": "2026-12-14T08:12:44.785Z"
+      "status": "done",
+      "claimedAt": "2026-12-14T08:12:44.785Z",
+      "doneAt": "2026-12-14T08:27:31.171Z",
+      "prices": 64,
+      "note": "9 beaches. Ranks 1-3 from Tripadvisor's 2026 Travellers' Choice world list (La Pelosa 8th, Spiaggia dei Conigli 18th, La Cinta 24th; reviews Dec 2024-Dec 2025, via Il Fatto Quotidiano and greenMe). Ranks 4-9 are the old post's beaches, ordered by public-transport day-trip cost from the nearest city (Isola Bella, Positano, Polignano, Monterosso, San Vito Lo Capo, Cala Goloritze), because no single source rates them all; time needed is our estimate. Access fees and caps are the 2026 season's (SiViaggia Jul 2026, Euronews Jun 2026); 2027 rules not yet published, page says so. Lido costs from Altroconsumo's Aug 2026 survey (10 towns, weekly) and Federconsumatori's daily pass EUR37.35. Conflicts shown: Lampedusa ferry from EUR42 (Openferry) vs EUR47.88 (Ferryhopper). Not found: Olbia-San Teodoro bus fare, Lampedusa local bus fare, San Vito lido price; San Vito bus only in USD (Busbud, marked native USD). Cinque Terre single fares from cinqueterre-travel.com (third party; official FAQ page blocked). Positano SITA EUR2.40 rests on BlueKeys citing the May 2024 Unico Campania band. FX EUR 1.0855 (ECB 10 Dec, as item 15). 10 credited Commons photos (all 9 beaches + Cala Brandinchi). No Tiqets/Klook product fits beaches; Hostelworld + GetRentACar CTAs, Compensair tip. Italy trip-cost link updated. tiqets-links.mjs again re-added Museum of the Future to the Dubai budget post; reverted."
     },
     {
       "id": 18,
