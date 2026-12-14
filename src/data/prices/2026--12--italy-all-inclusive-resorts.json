@@ -1,0 +1,1189 @@
+{
+ "post": "2026--12--italy-all-inclusive-resorts",
+ "path": "/italy-all-inclusive-resorts.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0855,
+  "text": "about €1 = $1.0855 (ECB reference rate, 10 December 2026)",
+  "date": "2026-12-14"
+ },
+ "checked": "2026-12-14",
+ "items": {
+  "1": {
+   "kind": "u",
+   "text": "$114",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 114,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**All-inclusive resorts in Italy run from about $114 per person a night at Grand Palladium Sicilia to about $296 per person at Club Med Cefalù, while the famous luxury resorts (Borgo Egnazia, Verdura, Forte Village) are not all-inclusive and cost $460 to $1,600 a room before dinner.** This is a splurge pick for readers with a bonus to spend. For Italy on a normal budget, read our [Italy trip cost ",
+   "section": "",
+   "native": "USD"
+  },
+  "2": {
+   "kind": "u",
+   "text": "$296",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 296,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**All-inclusive resorts in Italy run from about $114 per person a night at Grand Palladium Sicilia to about $296 per person at Club Med Cefalù, while the famous luxury resorts (Borgo Egnazia, Verdura, Forte Village) are not all-inclusive and cost $460 to $1,600 a room before dinner.** This is a splurge pick for readers with a bonus to spend. For Italy on a normal budget, read our [Italy trip cost ",
+   "section": "",
+   "native": "USD"
+  },
+  "3": {
+   "kind": "u",
+   "text": "$460",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 460,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**All-inclusive resorts in Italy run from about $114 per person a night at Grand Palladium Sicilia to about $296 per person at Club Med Cefalù, while the famous luxury resorts (Borgo Egnazia, Verdura, Forte Village) are not all-inclusive and cost $460 to $1,600 a room before dinner.** This is a splurge pick for readers with a bonus to spend. For Italy on a normal budget, read our [Italy trip cost ",
+   "section": "",
+   "native": "USD"
+  },
+  "4": {
+   "kind": "u",
+   "text": "$1,600",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1600,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**All-inclusive resorts in Italy run from about $114 per person a night at Grand Palladium Sicilia to about $296 per person at Club Med Cefalù, while the famous luxury resorts (Borgo Egnazia, Verdura, Forte Village) are not all-inclusive and cost $460 to $1,600 a room before dinner.** This is a splurge pick for readers with a bonus to spend. For Italy on a normal budget, read our [Italy trip cost ",
+   "section": "",
+   "native": "USD"
+  },
+  "5": {
+   "kind": "u",
+   "text": "$114",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 114,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Grand Palladium Sicilia Resort & Spa | Campofelice di Roccella, Sicily | All-inclusive | from $114 per person (It's All Inclusive); room from $227, average $522 on weeknights (Kayak) | 8.4/10 (1,726 reviews, Kayak) | Families on a smaller splurge |",
+   "section": "All-inclusive resorts in Italy, compared",
+   "table": {
+    "t": 30,
+    "kind": "other",
+    "row": 2,
+    "col": 3,
+    "label": "Grand Palladium Sicilia Resort & Spa",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "6": {
+   "kind": "u",
+   "text": "$227",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 227,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Grand Palladium Sicilia Resort & Spa | Campofelice di Roccella, Sicily | All-inclusive | from $114 per person (It's All Inclusive); room from $227, average $522 on weeknights (Kayak) | 8.4/10 (1,726 reviews, Kayak) | Families on a smaller splurge |",
+   "section": "All-inclusive resorts in Italy, compared",
+   "table": {
+    "t": 30,
+    "kind": "other",
+    "row": 2,
+    "col": 3,
+    "label": "Grand Palladium Sicilia Resort & Spa",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "7": {
+   "kind": "u",
+   "text": "$522",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 522,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Grand Palladium Sicilia Resort & Spa | Campofelice di Roccella, Sicily | All-inclusive | from $114 per person (It's All Inclusive); room from $227, average $522 on weeknights (Kayak) | 8.4/10 (1,726 reviews, Kayak) | Families on a smaller splurge |",
+   "section": "All-inclusive resorts in Italy, compared",
+   "table": {
+    "t": 30,
+    "kind": "other",
+    "row": 2,
+    "col": 3,
+    "label": "Grand Palladium Sicilia Resort & Spa",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "8": {
+   "kind": "u",
+   "text": "$124",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 124,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Mangia's Selinunte Resort | near Selinunte, Sicily | All-inclusive | from $124 per person (It's All Inclusive) | 4.4/5 (1,994, It's All Inclusive) | Temple visits from the beach |",
+   "section": "All-inclusive resorts in Italy, compared",
+   "table": {
+    "t": 30,
+    "kind": "other",
+    "row": 3,
+    "col": 3,
+    "label": "Mangia's Selinunte Resort",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "9": {
+   "kind": "u",
+   "text": "$168",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 168,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Mangia's Himera Resort | Campofelice di Roccella, Sicily | All-inclusive | from $168 per person (It's All Inclusive) | 4.6/5 (1,632 Tripadvisor reviews, Jet2) | Families in summer |",
+   "section": "All-inclusive resorts in Italy, compared",
+   "table": {
+    "t": 30,
+    "kind": "other",
+    "row": 4,
+    "col": 3,
+    "label": "Mangia's Himera Resort",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "10": {
+   "kind": "u",
+   "text": "$296",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 296,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Club Med Cefalù | Cefalù, Sicily | All-inclusive | from $296 per person (It's All Inclusive) | 4.6/5 (4,950 Tripadvisor reviews) | Couples and families with children aged 8+ |",
+   "section": "All-inclusive resorts in Italy, compared",
+   "table": {
+    "t": 30,
+    "kind": "other",
+    "row": 5,
+    "col": 3,
+    "label": "Club Med Cefalù",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "11": {
+   "kind": "u",
+   "text": "$460",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 460,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Verdura Resort | Sciacca, Sicily | Room only, meal plans extra | room from $460, average $1,263 on weeknights (Kayak) | 9.1/10 (495, Kayak) | Golf and a long private beach |",
+   "section": "All-inclusive resorts in Italy, compared",
+   "table": {
+    "t": 30,
+    "kind": "other",
+    "row": 6,
+    "col": 3,
+    "label": "Verdura Resort",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "12": {
+   "kind": "u",
+   "text": "$1,263",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1263,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Verdura Resort | Sciacca, Sicily | Room only, meal plans extra | room from $460, average $1,263 on weeknights (Kayak) | 9.1/10 (495, Kayak) | Golf and a long private beach |",
+   "section": "All-inclusive resorts in Italy, compared",
+   "table": {
+    "t": 30,
+    "kind": "other",
+    "row": 6,
+    "col": 3,
+    "label": "Verdura Resort",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "13": {
+   "kind": "lu",
+   "text": "€580 ($630)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 580,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 630,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Borgo Egnazia | Savelletri, Puglia | Breakfast included | room from €580 ($630, Mr & Mrs Smith); average $1,618 on weeknights (Kayak) | 9.5/10 (890, Kayak) | Families who want three kids' clubs |",
+   "section": "All-inclusive resorts in Italy, compared",
+   "table": {
+    "t": 30,
+    "kind": "other",
+    "row": 7,
+    "col": 3,
+    "label": "Borgo Egnazia",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "15": {
+   "kind": "u",
+   "text": "$1,618",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1618,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Borgo Egnazia | Savelletri, Puglia | Breakfast included | room from €580 ($630, Mr & Mrs Smith); average $1,618 on weeknights (Kayak) | 9.5/10 (890, Kayak) | Families who want three kids' clubs |",
+   "section": "All-inclusive resorts in Italy, compared",
+   "table": {
+    "t": 30,
+    "kind": "other",
+    "row": 7,
+    "col": 3,
+    "label": "Borgo Egnazia",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "16": {
+   "kind": "u",
+   "text": "$791",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 791,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Forte Village Resort | Santa Margherita di Pula, Sardinia | Half board; full board on some packages | room from $791 at Il Borgo, average $1,336 on weeknights at Pineta (Kayak) | 8.4/10 (12) and 7.5/10 (7), Kayak | Families who want a resort that never ends |",
+   "section": "All-inclusive resorts in Italy, compared",
+   "table": {
+    "t": 30,
+    "kind": "other",
+    "row": 8,
+    "col": 3,
+    "label": "Forte Village Resort",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "17": {
+   "kind": "u",
+   "text": "$1,336",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1336,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "| Forte Village Resort | Santa Margherita di Pula, Sardinia | Half board; full board on some packages | room from $791 at Il Borgo, average $1,336 on weeknights at Pineta (Kayak) | 8.4/10 (12) and 7.5/10 (7), Kayak | Families who want a resort that never ends |",
+   "section": "All-inclusive resorts in Italy, compared",
+   "table": {
+    "t": 30,
+    "kind": "other",
+    "row": 8,
+    "col": 3,
+    "label": "Forte Village Resort",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "18": {
+   "kind": "u",
+   "text": "$114",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 114,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The cheapest true all-inclusive we found: from $114 per person a night on It's All Inclusive, which calls its plan an \"official all-inclusive plan with multiple restaurants and bars\". Palladium's own page lists 469 rooms, a show-cooking buffet, à la carte restaurants, 6 bars and a kids' club for several age groups; the spa costs extra. Kayak scores it 8.4/10 (1,726 reviews), with rooms from $227 a",
+   "section": "Grand Palladium Sicilia Resort & Spa",
+   "native": "USD"
+  },
+  "19": {
+   "kind": "u",
+   "text": "$227",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 227,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The cheapest true all-inclusive we found: from $114 per person a night on It's All Inclusive, which calls its plan an \"official all-inclusive plan with multiple restaurants and bars\". Palladium's own page lists 469 rooms, a show-cooking buffet, à la carte restaurants, 6 bars and a kids' club for several age groups; the spa costs extra. Kayak scores it 8.4/10 (1,726 reviews), with rooms from $227 a",
+   "section": "Grand Palladium Sicilia Resort & Spa",
+   "native": "USD"
+  },
+  "20": {
+   "kind": "u",
+   "text": "$522",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 522,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The cheapest true all-inclusive we found: from $114 per person a night on It's All Inclusive, which calls its plan an \"official all-inclusive plan with multiple restaurants and bars\". Palladium's own page lists 469 rooms, a show-cooking buffet, à la carte restaurants, 6 bars and a kids' club for several age groups; the spa costs extra. Kayak scores it 8.4/10 (1,726 reviews), with rooms from $227 a",
+   "section": "Grand Palladium Sicilia Resort & Spa",
+   "native": "USD"
+  },
+  "21": {
+   "kind": "u",
+   "text": "$424",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 424,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The cheapest true all-inclusive we found: from $114 per person a night on It's All Inclusive, which calls its plan an \"official all-inclusive plan with multiple restaurants and bars\". Palladium's own page lists 469 rooms, a show-cooking buffet, à la carte restaurants, 6 bars and a kids' club for several age groups; the spa costs extra. Kayak scores it 8.4/10 (1,726 reviews), with rooms from $227 a",
+   "section": "Grand Palladium Sicilia Resort & Spa",
+   "native": "USD"
+  },
+  "22": {
+   "kind": "u",
+   "text": "$124",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 124,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A true all-inclusive near the Greek temples of Selinunte, on Sicily's south-west coast, from $124 per person a night (It's All Inclusive). It is the lowest-scored resort on that ranking's top 10, with 4.4/5 from 1,994 reviews. Pick it if you want the [Selinunte Archaeological Park](/go/t/selinunte-archaeological-park.html?s=italy-all-inclusive-resorts) on your doorstep.",
+   "section": "Mangia's Selinunte Resort",
+   "native": "USD"
+  },
+  "23": {
+   "kind": "u",
+   "text": "$168",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 168,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A 148-room all-inclusive on the north coast near Cefalù, from $168 per person a night (It's All Inclusive). Jet2 lists breakfast, lunch and dinner as buffets and drinks from 10am to 11pm, with a Tripadvisor score of 4.6 from 1,632 reviews. The children's club (ages 4–12) runs from 1 June to 15 September and the evening shows from 1 June to 30 September, based on last season (Jet2). Pick it for a s",
+   "section": "Mangia's Himera Resort",
+   "native": "USD"
+  },
+  "24": {
+   "kind": "u",
+   "text": "$296",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 296,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The only resort from our old guide that is truly all-inclusive, and the most expensive of the four: from $296 per person a night (It's All Inclusive). Club Med says meals from breakfast to dinner are included, with Champagne by the glass from 6pm, and lists 28 included activities. Tripadvisor scores it 4.6/5 from 4,950 reviews, with \"value\" its lowest sub-score (4.1). The minimum age is 8 and ther",
+   "section": "Club Med Cefalù",
+   "native": "USD"
+  },
+  "25": {
+   "kind": "u",
+   "text": "$460",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 460,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A Rocco Forte resort on Sicily's south-west coast with two golf courses. Kayak scores it 9.1/10 (495 reviews). Its cheapest room was $460 a night, but the two-week average was $1,263 on weeknights and $1,168 at weekends (Kayak, October 2026 copy). November is its cheapest month (about 62% below average) and June the dearest. Kayak says booking about 9 weeks ahead saved about 68%. It is sold room o",
+   "section": "Verdura Resort",
+   "native": "USD"
+  },
+  "26": {
+   "kind": "u",
+   "text": "$1,263",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1263,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "A Rocco Forte resort on Sicily's south-west coast with two golf courses. Kayak scores it 9.1/10 (495 reviews). Its cheapest room was $460 a night, but the two-week average was $1,263 on weeknights and $1,168 at weekends (Kayak, October 2026 copy). November is its cheapest month (about 62% below average) and June the dearest. Kayak says booking about 9 weeks ahead saved about 68%. It is sold room o",
+   "section": "Verdura Resort",
+   "native": "USD"
+  },
+  "27": {
+   "kind": "u",
+   "text": "$1,168",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1168,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "A Rocco Forte resort on Sicily's south-west coast with two golf courses. Kayak scores it 9.1/10 (495 reviews). Its cheapest room was $460 a night, but the two-week average was $1,263 on weeknights and $1,168 at weekends (Kayak, October 2026 copy). November is its cheapest month (about 62% below average) and June the dearest. Kayak says booking about 9 weeks ahead saved about 68%. It is sold room o",
+   "section": "Verdura Resort",
+   "native": "USD"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "€284 ($308)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 284,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 308,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A Rocco Forte resort on Sicily's south-west coast with two golf courses. Kayak scores it 9.1/10 (495 reviews). Its cheapest room was $460 a night, but the two-week average was $1,263 on weeknights and $1,168 at weekends (Kayak, October 2026 copy). November is its cheapest month (about 62% below average) and June the dearest. Kayak says booking about 9 weeks ahead saved about 68%. It is sold room o",
+   "section": "Verdura Resort"
+  },
+  "29": {
+   "kind": "lu",
+   "text": "€580 ($630)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 580,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 630,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A resort built like a Puglian village near Savelletri, with the highest score here: 9.5/10 on Kayak (890 reviews). Mr & Mrs Smith shows the cheapest double in the next 60 days from €580 ($630) a night with breakfast. Kayak's two-week average was $1,618 on weeknights and $1,246 at weekends; March is cheapest (about 63% below average) and August dearest (about 90% above). Pickyourtrail lists it from",
+   "section": "Borgo Egnazia"
+  },
+  "30": {
+   "kind": "u",
+   "text": "$1,618",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1618,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "A resort built like a Puglian village near Savelletri, with the highest score here: 9.5/10 on Kayak (890 reviews). Mr & Mrs Smith shows the cheapest double in the next 60 days from €580 ($630) a night with breakfast. Kayak's two-week average was $1,618 on weeknights and $1,246 at weekends; March is cheapest (about 63% below average) and August dearest (about 90% above). Pickyourtrail lists it from",
+   "section": "Borgo Egnazia",
+   "native": "USD"
+  },
+  "31": {
+   "kind": "u",
+   "text": "$1,246",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1246,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "A resort built like a Puglian village near Savelletri, with the highest score here: 9.5/10 on Kayak (890 reviews). Mr & Mrs Smith shows the cheapest double in the next 60 days from €580 ($630) a night with breakfast. Kayak's two-week average was $1,618 on weeknights and $1,246 at weekends; March is cheapest (about 63% below average) and August dearest (about 90% above). Pickyourtrail lists it from",
+   "section": "Borgo Egnazia",
+   "native": "USD"
+  },
+  "32": {
+   "kind": "lu",
+   "text": "€327 ($355)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 327,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 355,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A resort built like a Puglian village near Savelletri, with the highest score here: 9.5/10 on Kayak (890 reviews). Mr & Mrs Smith shows the cheapest double in the next 60 days from €580 ($630) a night with breakfast. Kayak's two-week average was $1,618 on weeknights and $1,246 at weekends; March is cheapest (about 63% below average) and August dearest (about 90% above). Pickyourtrail lists it from",
+   "section": "Borgo Egnazia"
+  },
+  "33": {
+   "kind": "lu",
+   "text": "€160 ($174)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 160,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 174,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A resort built like a Puglian village near Savelletri, with the highest score here: 9.5/10 on Kayak (890 reviews). Mr & Mrs Smith shows the cheapest double in the next 60 days from €580 ($630) a night with breakfast. Kayak's two-week average was $1,618 on weeknights and $1,246 at weekends; March is cheapest (about 63% below average) and August dearest (about 90% above). Pickyourtrail lists it from",
+   "section": "Borgo Egnazia"
+  },
+  "34": {
+   "kind": "u",
+   "text": "$791",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 791,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A resort of eight hotels on Sardinia's south coast (British Airways Holidays). Its rooms are sold half board (British Airways Holidays, Kuoni), and Pickyourtrail says full all-inclusive is offered only in some seasons; we found no all-inclusive price. Kayak lists Il Borgo from $791 a night (average $963 on weeknights) and Pineta from $825 (average $1,336 on weeknights, $1,543 at weekends), but eac",
+   "section": "Forte Village Resort",
+   "native": "USD"
+  },
+  "35": {
+   "kind": "u",
+   "text": "$963",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 963,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A resort of eight hotels on Sardinia's south coast (British Airways Holidays). Its rooms are sold half board (British Airways Holidays, Kuoni), and Pickyourtrail says full all-inclusive is offered only in some seasons; we found no all-inclusive price. Kayak lists Il Borgo from $791 a night (average $963 on weeknights) and Pineta from $825 (average $1,336 on weeknights, $1,543 at weekends), but eac",
+   "section": "Forte Village Resort",
+   "native": "USD"
+  },
+  "36": {
+   "kind": "u",
+   "text": "$825",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 825,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A resort of eight hotels on Sardinia's south coast (British Airways Holidays). Its rooms are sold half board (British Airways Holidays, Kuoni), and Pickyourtrail says full all-inclusive is offered only in some seasons; we found no all-inclusive price. Kayak lists Il Borgo from $791 a night (average $963 on weeknights) and Pineta from $825 (average $1,336 on weeknights, $1,543 at weekends), but eac",
+   "section": "Forte Village Resort",
+   "native": "USD"
+  },
+  "37": {
+   "kind": "u",
+   "text": "$1,336",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1336,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "A resort of eight hotels on Sardinia's south coast (British Airways Holidays). Its rooms are sold half board (British Airways Holidays, Kuoni), and Pickyourtrail says full all-inclusive is offered only in some seasons; we found no all-inclusive price. Kayak lists Il Borgo from $791 a night (average $963 on weeknights) and Pineta from $825 (average $1,336 on weeknights, $1,543 at weekends), but eac",
+   "section": "Forte Village Resort",
+   "native": "USD"
+  },
+  "38": {
+   "kind": "u",
+   "text": "$1,543",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1543,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "A resort of eight hotels on Sardinia's south coast (British Airways Holidays). Its rooms are sold half board (British Airways Holidays, Kuoni), and Pickyourtrail says full all-inclusive is offered only in some seasons; we found no all-inclusive price. Kayak lists Il Borgo from $791 a night (average $963 on weeknights) and Pineta from $825 (average $1,336 on weeknights, $1,543 at weekends), but eac",
+   "section": "Forte Village Resort",
+   "native": "USD"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "€1,325 ($1,438)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1325,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1438,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "A resort of eight hotels on Sardinia's south coast (British Airways Holidays). Its rooms are sold half board (British Airways Holidays, Kuoni), and Pickyourtrail says full all-inclusive is offered only in some seasons; we found no all-inclusive price. Kayak lists Il Borgo from $791 a night (average $963 on weeknights) and Pineta from $825 (average $1,336 on weeknights, $1,543 at weekends), but eac",
+   "section": "Forte Village Resort"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "€620 ($673)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 620,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 673,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A resort of eight hotels on Sardinia's south coast (British Airways Holidays). Its rooms are sold half board (British Airways Holidays, Kuoni), and Pickyourtrail says full all-inclusive is offered only in some seasons; we found no all-inclusive price. Kayak lists Il Borgo from $791 a night (average $963 on weeknights) and Pineta from $825 (average $1,336 on weeknights, $1,543 at weekends), but eac",
+   "section": "Forte Village Resort"
+  },
+  "41": {
+   "kind": "lu",
+   "text": "€17 ($18)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Selinunte Archaeological Park**: Greek temples above the sea, near Mangia's Selinunte. Entry costs €17 ($18) or €10 ($11) reduced; €25 ($27) adds the internal shuttle to the Acropolis (CoopCulture). Visitors under 18 enter free. Take the Autoservizi Salemi bus from Castelvetrano to Marinella di Selinunte, about 30 minutes. Tiqets sells entry with a return shuttle from $22.83.",
+   "section": "Places most visitors miss"
+  },
+  "42": {
+   "kind": "lu",
+   "text": "€10 ($11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Selinunte Archaeological Park**: Greek temples above the sea, near Mangia's Selinunte. Entry costs €17 ($18) or €10 ($11) reduced; €25 ($27) adds the internal shuttle to the Acropolis (CoopCulture). Visitors under 18 enter free. Take the Autoservizi Salemi bus from Castelvetrano to Marinella di Selinunte, about 30 minutes. Tiqets sells entry with a return shuttle from $22.83.",
+   "section": "Places most visitors miss"
+  },
+  "43": {
+   "kind": "lu",
+   "text": "€25 ($27)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Selinunte Archaeological Park**: Greek temples above the sea, near Mangia's Selinunte. Entry costs €17 ($18) or €10 ($11) reduced; €25 ($27) adds the internal shuttle to the Acropolis (CoopCulture). Visitors under 18 enter free. Take the Autoservizi Salemi bus from Castelvetrano to Marinella di Selinunte, about 30 minutes. Tiqets sells entry with a return shuttle from $22.83.",
+   "section": "Places most visitors miss"
+  },
+  "44": {
+   "kind": "u",
+   "text": "$22.83",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 22.83,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Selinunte Archaeological Park**: Greek temples above the sea, near Mangia's Selinunte. Entry costs €17 ($18) or €10 ($11) reduced; €25 ($27) adds the internal shuttle to the Acropolis (CoopCulture). Visitors under 18 enter free. Take the Autoservizi Salemi bus from Castelvetrano to Marinella di Selinunte, about 30 minutes. Tiqets sells entry with a return shuttle from $22.83.",
+   "section": "Places most visitors miss",
+   "native": "USD"
+  },
+  "45": {
+   "kind": "lu",
+   "text": "€5 ($5)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **La Rocca di Cefalù**: the rock above Cefalù, with a Temple of Diana and castle walls. Entry costs €5 ($5), or €2.50 ($3) for ages 6–14 and over 65; allow 2–3 hours (Travel Made Me Do It, August 2026). It starts about 650 m from Cefalù station.",
+   "section": "Places most visitors miss"
+  },
+  "46": {
+   "kind": "lu",
+   "text": "€2.50 ($3)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **La Rocca di Cefalù**: the rock above Cefalù, with a Temple of Diana and castle walls. Entry costs €5 ($5), or €2.50 ($3) for ages 6–14 and over 65; allow 2–3 hours (Travel Made Me Do It, August 2026). It starts about 650 m from Cefalù station.",
+   "section": "Places most visitors miss"
+  },
+  "47": {
+   "kind": "lu",
+   "text": "€10 ($11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Egnazia Archaeological Park**: a Roman town by the sea, a few minutes from Borgo Egnazia. Museum and park cost €10 ($11), reduced €2 ($2); the park is open 9:30am to 1:30pm (Italy's culture ministry, June 2026).",
+   "section": "Places most visitors miss"
+  },
+  "48": {
+   "kind": "lu",
+   "text": "€2 ($2)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Egnazia Archaeological Park**: a Roman town by the sea, a few minutes from Borgo Egnazia. Museum and park cost €10 ($11), reduced €2 ($2); the park is open 9:30am to 1:30pm (Italy's culture ministry, June 2026).",
+   "section": "Places most visitors miss"
+  },
+  "49": {
+   "kind": "u",
+   "text": "$86",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 86,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Nora**: a Phoenician and Roman town on a headland near Pula, close to Forte Village. A 4-hour guided tour from Cagliari with entry costs $86 per adult (Expedia); we found no stand-alone entry price.",
+   "section": "Places most visitors miss",
+   "native": "USD"
+  },
+  "50": {
+   "kind": "u",
+   "text": "$114",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 114,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does an all-inclusive in Italy cost per night?** From about $114 per person at Grand Palladium Sicilia to about $296 per person at Club Med Cefalù (It's All Inclusive). Luxury resorts that are not all-inclusive cost more: Kayak's weeknight averages were $1,263 at Verdura and $1,618 at Borgo Egnazia per room.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "51": {
+   "kind": "u",
+   "text": "$296",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 296,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does an all-inclusive in Italy cost per night?** From about $114 per person at Grand Palladium Sicilia to about $296 per person at Club Med Cefalù (It's All Inclusive). Luxury resorts that are not all-inclusive cost more: Kayak's weeknight averages were $1,263 at Verdura and $1,618 at Borgo Egnazia per room.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "52": {
+   "kind": "u",
+   "text": "$1,263",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1263,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much does an all-inclusive in Italy cost per night?** From about $114 per person at Grand Palladium Sicilia to about $296 per person at Club Med Cefalù (It's All Inclusive). Luxury resorts that are not all-inclusive cost more: Kayak's weeknight averages were $1,263 at Verdura and $1,618 at Borgo Egnazia per room.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "53": {
+   "kind": "u",
+   "text": "$1,618",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1618,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much does an all-inclusive in Italy cost per night?** From about $114 per person at Grand Palladium Sicilia to about $296 per person at Club Med Cefalù (It's All Inclusive). Luxury resorts that are not all-inclusive cost more: Kayak's weeknight averages were $1,263 at Verdura and $1,618 at Borgo Egnazia per room.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "54": {
+   "kind": "lu",
+   "text": "€580 ($630)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 580,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 630,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Borgo Egnazia all-inclusive?** No. Mr & Mrs Smith says its rates usually include breakfast, from €580 ($630) a night. Lunch, dinner and drinks are extra.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "14 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0855 (ECB reference rate, 10 December 2026)"
+  }
+ }
+}

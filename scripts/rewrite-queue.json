@@ -241,8 +241,12 @@
       "plan": "Coverage tab, Italy: 'Splurge post'. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'all inclusive resorts italy' and 'italy all inclusive' 1K-10K (Medium). Ahrefs KD (US): all inclusive resorts italy 0.",
       "title": "All-Inclusive Resorts in Italy 2027: Splurge Picks Worth the Money",
       "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Link to /italy-trip-cost.html. Currency EUR.",
-      "status": "claimed",
-      "claimedAt": "2026-12-14T06:13:08.831Z"
+      "status": "done",
+      "claimedAt": "2026-12-14T06:13:08.831Z",
+      "doneAt": "2026-12-14T06:20:29.761Z",
+      "prices": 53,
+      "photos": "needed",
+      "note": "7 resorts in two groups: 4 true all-inclusives (Grand Palladium Sicilia, Mangia's Selinunte, Mangia's Himera, Club Med Cefalu) taken from It's All Inclusive's 2026 ranking (reviewed Sep 2026; per-person prices, dates/room not stated), and 3 luxury non-all-inclusive picks kept from the old post (Verdura, Borgo Egnazia, Forte Village) with Kayak prices (stored copies Oct-Dec 2026) and Mr & Mrs Smith. Table ordered by price (no single site scores all 7). Dropped as not all-inclusive and not price-checked: Lefay, Baia di Chia, Tremezzo, Villa d'Este, San Domenico Palace, Hotel Caruso. Conflicts shown: Pickyourtrail prices for Verdura (EUR284) and Borgo Egnazia (EUR327) far below Kayak/Mr & Mrs Smith; Kayak US vs UK disagree on Grand Palladium cheapest month; Club Med kids' club (none per Thomas Cook/BA FAQ vs promo block). No all-inclusive price found for Forte Village (half board; full-board Easter 2026 package EUR620 pp/2 nights, Luxuo). No Club Med official price (date-gated). FX EUR 1.0855 (ECB 10 Dec via Pound Sterling Live); 39 USD-sourced prices marked native USD. Selinunte Tiqets entry added to tiqets.json. 5 credited Commons photos (Cefalu x2, Selinunte, Sciacca, Nora); still needed: Borgo Egnazia/Savelletri (Commons results were political summit photos), Campofelice di Roccella beach, Forte Village/Santa Margherita di Pula, Egnazia ruins (searches failed). tiqets-links.mjs again re-added Museum of the Future to the Dubai budget post; reverted. Italy trip-cost link updated."
     },
     {
       "id": 16,
