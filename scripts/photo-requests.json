@@ -5329,5 +5329,1509 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "search": "Cefalu beach and old town, Sicily, Italy",
+  "prefix": "italy-cefalu",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-cefalu-1.jpg",
+    "source": "commons",
+    "author": "l0da_ralta",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cefalu_beach_and_mountain,_Sicily,_Italy_(9449659111).jpg",
+    "alt": "A view from the beach of Cefalu to the old part of the town and its cathedral - Duomo di Cefalu and the castle of Cefalu, Sicily, Italy. Check out some of our latest travel tips at: www.xcellenttrip.c",
+    "title": "File:Cefalu beach and mountain, Sicily, Italy (9449659111).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-cefalu-2.jpg",
+    "source": "commons",
+    "author": "Miguel Virkkunen Carvalho from Lahti, Finland",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cefal%C3%B9_(4).jpg",
+    "alt": "Old town of Cefalù by night. Sicily, Italy. Jul 2010",
+    "title": "File:Cefalù (4).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-cefalu-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "l0da_ralta",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=27602392",
+    "alt": "Cefalu beach and mountain, Sicily, Italy (9449659111)",
+    "title": "Cefalu beach and mountain, Sicily, Italy (9449659111)"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "La Rocca Cefalu Temple of Diana, Sicily",
+  "prefix": "italy-cefalu-rocca",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-cefalu-rocca-1.jpg",
+    "source": "commons",
+    "author": "l0da_ralta",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cefalu_sea_viewed,_Sicily,_Italy_(9449830531).jpg",
+    "alt": "Shot is made from the sea. This is a panoramic view of the old part of Cefalu, Sicily, Italy. You can see the Duomo di Cefalu, the mountains with the temple of Diana and the castle of Cefalu on the to",
+    "title": "File:Cefalu sea viewed, Sicily, Italy (9449830531).jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Campofelice di Roccella beach, Sicily",
+  "prefix": "italy-campofelice-roccella",
+  "count": 4,
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
+ },
+ {
+  "search": "Selinunte temple, Sicily, Italy",
+  "prefix": "italy-selinunte",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-selinunte-1.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel, Mörfelden-Walldorf, Germany",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Selinunte_Sicily_Italy_04.jpg",
+    "alt": "Selinunte Trapani: view of temple G and temple F until temple E",
+    "title": "File:Selinunte Sicily Italy 04.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-selinunte-2.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel, Mörfelden-Walldorf, Germany",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Selinunte_Sicily_Italy_05.jpg",
+    "alt": "Selinunte, Sicily, Italy",
+    "title": "File:Selinunte Sicily Italy 05.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-selinunte-3.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel, Mörfelden-Walldorf, Germany",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Selinunte_Sicily_Italy_02.jpg",
+    "alt": "Selinunte, Sicily, Italy",
+    "title": "File:Selinunte Sicily Italy 02.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-selinunte-4.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel, Mörfelden-Walldorf, Germany",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Selinunte_Sicily_Italy_03.jpg",
+    "alt": "Selinunte, Sicily, Italy",
+    "title": "File:Selinunte Sicily Italy 03.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Borgo Egnazia Savelletri Puglia",
+  "prefix": "italy-borgo-egnazia",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-borgo-egnazia-1.jpg",
+    "source": "commons",
+    "author": "The White House",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Joe_Biden_at_Working_Session_I,_Africa,_Climate_Change_and_Development_at_the_2024_G7_Summit,_June_13,_2024,_at_Borgo_Egnazia_in_Apulia,_Italy.jpg",
+    "alt": "President Joe Biden participates in Working Session I: Africa, Climate Change and Development at the 2024 G7 Summit, Thursday, June 13, 2024, at Borgo Egnazia in Apulia, Italy. (Official White House P",
+    "title": "File:President Joe Biden at Working Session I, Africa, Climate Change and Development at the 2024 G7 Summit, June 13, 2024, at Borgo Egnazia in Apulia, Italy.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-borgo-egnazia-2.jpg",
+    "source": "commons",
+    "author": "Number 10",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Rishi_Sunak_holds_a_bilateral_meeting_with_Ukrainian_President_Volodymyr_Zelenskyy_at_the_G7_Summit_in_Borgo_Egnazia_(Fasano)_in_Apulia,_Italy,_13_June_2024_(cropped).jpg",
+    "alt": "13/06/2024. Fasano, Italy. Prime Minister Rishi Sunak holds a bilateral meeting with Ukrainian President Volodymyr Zelenskyy at the G7 Summit in Borgo Egnazia (Fasano) in Apulia, Italy. Picture by Sim",
+    "title": "File:Prime Minister Rishi Sunak holds a bilateral meeting with Ukrainian President Volodymyr Zelenskyy at the G7 Summit in Borgo Egnazia (Fasano) in Apulia, Italy, 13 June 2024 (cropped).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-borgo-egnazia-3.jpg",
+    "source": "commons",
+    "author": "Number 10",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Rishi_Sunak_holds_a_bilateral_meeting_with_Ukrainian_President_Volodymyr_Zelenskyy_at_the_G7_Summit_in_Borgo_Egnazia_(Fasano)_in_Apulia,_Italy_on_13_June_2024_(cropped).jpg",
+    "alt": "13/06/2024. Fasano, Italy. Prime Minister Rishi Sunak holds a bilateral meeting with Ukrainian President Volodymyr Zelenskyy at the G7 Summit in Borgo Egnazia (Fasano) in Apulia, Italy. Picture by Sim",
+    "title": "File:Prime Minister Rishi Sunak holds a bilateral meeting with Ukrainian President Volodymyr Zelenskyy at the G7 Summit in Borgo Egnazia (Fasano) in Apulia, Italy on 13 June 2024 (cropped).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-borgo-egnazia-4.jpg",
+    "source": "commons",
+    "author": "The White House",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Joe_Biden_participates_in_a_bilateral_meeting_with_Italian_Prime_Minister_Georgia_Meloni,_Friday,_June_14,_2024,_during_the_2024_G7_Summit_at_Borgo_Egnazia_in_Apulia,_Italy.jpg",
+    "alt": "President Joe Biden participates in a bilateral meeting with Italian Prime Minister Georgia Meloni, Friday, June 14, 2024, during the 2024 G7 Summit at Borgo Egnazia in Apulia, Italy. (Official White ",
+    "title": "File:President Joe Biden participates in a bilateral meeting with Italian Prime Minister Georgia Meloni, Friday, June 14, 2024, during the 2024 G7 Summit at Borgo Egnazia in Apulia, Italy.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Egnazia archaeological park, Fasano, Puglia",
+  "prefix": "italy-egnazia-ruins",
+  "count": 4,
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
+ },
+ {
+  "search": "Sciacca, Sicily, Italy",
+  "prefix": "italy-sciacca",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-sciacca-1.jpg",
+    "source": "commons",
+    "author": "Tiberio Frascari",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:318_Sciacca_(Ag)_-_Sicily.jpg",
+    "alt": "318 Sciacca (Ag) - Sicily",
+    "title": "File:318 Sciacca (Ag) - Sicily.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-sciacca-2.jpg",
+    "source": "commons",
+    "author": "Touring Club Italiano",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Map_of_Sciacca_2008_-_Touring_Club_Italiano_Sciacca.tif",
+    "alt": "Map of Sciacca. Scale 1:13 000. In Guida Rossa Sicilia Touring Club Italiano. ©2008 Touring Editore.",
+    "title": "File:Map of Sciacca 2008 - Touring Club Italiano Sciacca.tif"
+   },
+   {
+    "file": "photo-candidates/italy-sciacca-3.jpg",
+    "source": "commons",
+    "author": "Edward Lear",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Sciacca,_Sicily_MET_DP881597.jpg",
+    "alt": "",
+    "title": "File:View of Sciacca, Sicily MET DP881597.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-sciacca-4.jpg",
+    "source": "commons",
+    "author": "trolvag",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lungomare_Terme,_Sciacca,_Agrigento,_Sicily,_Italy_-_panoramio.jpg",
+    "alt": "Lungomare Terme, Sciacca, Agrigento, Sicily, Italy",
+    "title": "File:Lungomare Terme, Sciacca, Agrigento, Sicily, Italy - panoramio.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Forte Village Santa Margherita di Pula, Sardinia",
+  "prefix": "italy-forte-village",
+  "count": 4,
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
+ },
+ {
+  "search": "Nora archaeological site, Pula, Sardinia",
+  "prefix": "italy-nora",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-nora-1.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Archaeological_site_Nora_-_Pula_-_Sardinia_-_Italy_-_26.jpg",
+    "alt": "Mosaics at the floor, archaeological site Nora, Pula, Sardinia, Italy.",
+    "title": "File:Archaeological site Nora - Pula - Sardinia - Italy - 26.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-nora-2.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Archaeological_site_Nora_-_Pula_-_Sardinia_-_Italy_-_15.jpg",
+    "alt": "Therme a mare (right), archaeological site Nora, Pula, Sardinia, Italy.",
+    "title": "File:Archaeological site Nora - Pula - Sardinia - Italy - 15.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-nora-3.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Archaeological_site_Nora_-_Pula_-_Sardinia_-_Italy_-_17.jpg",
+    "alt": "Therme a mare, archaeological site Nora, Pula, Sardinia, Italy.",
+    "title": "File:Archaeological site Nora - Pula - Sardinia - Italy - 17.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-nora-4.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Archaeological_site_Nora_-_Pula_-_Sardinia_-_Italy_-_24.jpg",
+    "alt": "Archaeological site Nora, Pula, Sardinia, Italy.",
+    "title": "File:Archaeological site Nora - Pula - Sardinia - Italy - 24.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Himera archaeological site, Termini Imerese, Sicily",
+  "prefix": "italy-himera",
+  "count": 4,
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
+ },
+ {
+  "search": "Golf del Sur, San Miguel de Abona, Tenerife",
+  "prefix": "spain-golf-del-sur",
+  "count": 4,
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
+ },
+ {
+  "search": "Playa Paraiso, Adeje, Tenerife",
+  "prefix": "spain-playa-paraiso",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-playa-paraiso-1.jpg",
+    "source": "commons",
+    "author": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ESP_Tenerife,_Adeje,_Playa_Para%C3%ADso,_Avenida_Adeje_300_0006.jpg",
+    "alt": "In Adeje, Provinz Santa Cruz de Tenerife, Teneriffa, Kanarische Inseln, Spanien.",
+    "title": "File:ESP Tenerife, Adeje, Playa Paraíso, Avenida Adeje 300 0006.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-playa-paraiso-2.jpg",
+    "source": "commons",
+    "author": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ESP_Tenerife,_Adeje,_Playa_Para%C3%ADso,_Avenida_Adeje_300_0009.jpg",
+    "alt": "In Adeje, Provinz Santa Cruz de Tenerife, Teneriffa, Kanarische Inseln, Spanien.",
+    "title": "File:ESP Tenerife, Adeje, Playa Paraíso, Avenida Adeje 300 0009.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-playa-paraiso-3.jpg",
+    "source": "commons",
+    "author": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ESP_Tenerife,_Adeje,_Playa_Para%C3%ADso,_Avenida_Adeje_300_0008.jpg",
+    "alt": "In Adeje, Provinz Santa Cruz de Tenerife, Teneriffa, Kanarische Inseln, Spanien.",
+    "title": "File:ESP Tenerife, Adeje, Playa Paraíso, Avenida Adeje 300 0008.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-playa-paraiso-4.jpg",
+    "source": "commons",
+    "author": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ESP_Tenerife,_Adeje,_Playa_Para%C3%ADso,_Avenida_Adeje_300_0010.jpg",
+    "alt": "In Adeje, Provinz Santa Cruz de Tenerife, Teneriffa, Kanarische Inseln, Spanien.",
+    "title": "File:ESP Tenerife, Adeje, Playa Paraíso, Avenida Adeje 300 0010.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Palmanova beach, Calvia, Mallorca",
+  "prefix": "spain-palmanova",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-palmanova-1.jpg",
+    "source": "commons",
+    "author": "Liilia Moroz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mallorca_Palmanova_2024.jpg",
+    "alt": "Mallorca, Palmanova. View of Palmanova beach from the Leonardo Royal Hotel.",
+    "title": "File:Mallorca Palmanova 2024.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-palmanova-2.jpg",
+    "source": "commons",
+    "author": "TrisHR",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caramelo_Calvi%C3%A1_Beach,_Palma_Nova.jpg",
+    "alt": "Caramelo Calviá Beach",
+    "title": "File:Caramelo Calviá Beach, Palma Nova.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-palmanova-3.jpg",
+    "source": "commons",
+    "author": "Liilia Moroz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palmanova_Mallorca_2010_3.jpg",
+    "alt": "Palmanova, Mallorca, 2010",
+    "title": "File:Palmanova Mallorca 2010 3.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-palmanova-4.jpg",
+    "source": "commons",
+    "author": "Liilia Moroz",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_Son_Matis_Palmanova_Mallorca_2.jpg",
+    "alt": "Playa Son Matis, Palmanova, Mallorca 2010",
+    "title": "File:Playa Son Matis Palmanova Mallorca 2.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Playa de Muro, Mallorca",
+  "prefix": "spain-playa-de-muro",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-playa-de-muro-1.jpg",
+    "source": "commons",
+    "author": "Strubbl",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_vom_Playa_de_Muro_2021-10-14.jpg",
+    "alt": "Panorama vom Playa de Muro",
+    "title": "File:Panorama vom Playa de Muro 2021-10-14.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-playa-de-muro-2.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "iwib2009",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=53727876",
+    "alt": "Playa de Muro, Alcudia, Mallorca, Ca'n Picafort - panoramio",
+    "title": "Playa de Muro, Alcudia, Mallorca, Ca'n Picafort - panoramio"
+   },
+   {
+    "file": "photo-candidates/spain-playa-de-muro-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Lerato",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=24216218",
+    "alt": "File:IBEROSTAR Playa de Muro.JPG",
+    "title": "File:IBEROSTAR Playa de Muro.JPG"
+   },
+   {
+    "file": "photo-candidates/spain-playa-de-muro-4.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "vitsoft",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=54796467",
+    "alt": "Mallorca, Playa de Muro, bridge over the channel - panoramio",
+    "title": "Mallorca, Playa de Muro, bridge over the channel - panoramio"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Cala d'Or, Santanyi, Mallorca",
+  "prefix": "spain-cala-dor",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-cala-dor-1.jpg",
+    "source": "commons",
+    "author": "dronepicr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_d%27Or_y_Porto_Petro,_en_Santa%C3%B1%C3%AD_(Baleares,_Espa%C3%B1a).jpg",
+    "alt": "Mallorca schönste Strände Cala D'Or; Portopetro (front); Cala d'Or (behind)",
+    "title": "File:Cala d'Or y Porto Petro, en Santañí (Baleares, España).jpg"
+   },
+   {
+    "file": "photo-candidates/spain-cala-dor-2.jpg",
+    "source": "commons",
+    "author": "Dronepicr",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mallorca_Sch%C3%B6nste_Str%C3%A4nde_Cala_D_Or_(181610303).jpeg",
+    "alt": "500px provided description: Mallorca Schönste Strände Cala D Or [#beach ,#travel ,#island ,#aerial ,#mallorca ,#party ,#holiday ,#phantom ,#es ,#strand ,#urlaub ,#spanien ,#insel ,#ferien ,#geotagged ",
+    "title": "File:Mallorca Schönste Strände Cala D Or (181610303).jpeg"
+   },
+   {
+    "file": "photo-candidates/spain-cala-dor-3.jpg",
+    "source": "commons",
+    "author": "dronepicr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mallorca_sch%C3%B6nste_Str%C3%A4nde_Cala_D%27or_(30777481446).jpg",
+    "alt": "Mallorca schönste Strände Cala D'Or; Portopetro (front); Cala d'Or (behind)",
+    "title": "File:Mallorca schönste Strände Cala D'or (30777481446).jpg"
+   },
+   {
+    "file": "photo-candidates/spain-cala-dor-4.jpg",
+    "source": "commons",
+    "author": "Xxlstier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plaza_Redona_(Cala_d%27Or)_02.jpg",
+    "alt": "Plaza Redona, Cala d'Or (village), Santanyí (Mallorca)",
+    "title": "File:Plaza Redona (Cala d'Or) 02.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Estepona beach, Malaga, Spain",
+  "prefix": "spain-estepona",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-estepona-1.jpg",
+    "source": "commons",
+    "author": "Ekecdnkoewihdouuepiw",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rio_Monterroso_Estepona_Malaga.jpg",
+    "alt": "Outfall of a culvert discharging to the Estepona Playa central beach; the rio Monterroso embovedado at 3,805ft - 1,160 metres long, and possessing a 32 foot- 10 metre span. The culvert outfall outputt",
+    "title": "File:Rio Monterroso Estepona Malaga.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-estepona-2.jpg",
+    "source": "commons",
+    "author": "Ekecdnkoewihdouuepiw",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rio_Monterroso_Estepona_Malaga_3.jpg",
+    "alt": "Outfall of the largest culvert in the world, discharging to the Estepona Playa central beach; the rio Monterroso embovedado at 3,805ft - 1,160 metres long, and possessing a 32 foot- 10 metre span. Cop",
+    "title": "File:Rio Monterroso Estepona Malaga 3.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-estepona-3.jpg",
+    "source": "commons",
+    "author": "Ekecdnkoewihdouuepiw",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Underground_walkway_to_Playa_Central_Estepona,_Malaga.png",
+    "alt": "Now long closed walkway to the central beach of Estepona, Malaga. Located to the western side of the rio monterroso outfall. The walkway was shut and gate closed permanently in the late 1980s as it wa",
+    "title": "File:Underground walkway to Playa Central Estepona, Malaga.png"
+   },
+   {
+    "file": "photo-candidates/spain-estepona-4.jpg",
+    "source": "commons",
+    "author": "Ekecdnkoewihdouuepiw",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rio_Monterroso_Estepona_Malaga_2.png",
+    "alt": "Outfall of the largest culvert in the world, discharging to the Estepona Playa central beach; the rio Monterroso embovedado at 3,805ft - 1,160 metres long, and possessing a 32 foot- 10 metre span. Cop",
+    "title": "File:Rio Monterroso Estepona Malaga 2.png"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Marbella Golden Mile beach, Spain",
+  "prefix": "spain-marbella",
+  "count": 4,
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
+ },
+ {
+  "search": "S'Albufera Natural Park, Mallorca",
+  "prefix": "spain-albufera",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-albufera-1.jpg",
+    "source": "commons",
+    "author": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_natural_de_s%E2%80%99Albufera_de_Mallorca_10.jpg",
+    "alt": "Landschaft im Parc natural de s’Albufera de Mallorca, Mallorca, Spanien",
+    "title": "File:Parc natural de s’Albufera de Mallorca 10.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-albufera-2.jpg",
+    "source": "commons",
+    "author": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_natural_de_s%E2%80%99Albufera_de_Mallorca_08.jpg",
+    "alt": "Teich im Parc natural de s’Albufera de Mallorca, Mallorca, Spanien",
+    "title": "File:Parc natural de s’Albufera de Mallorca 08.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-albufera-3.jpg",
+    "source": "commons",
+    "author": "Unknown",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Badia_d%27Alc%C3%BAdia.jpg",
+    "alt": "",
+    "title": "File:Badia d'Alcúdia.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-albufera-4.jpg",
+    "source": "commons",
+    "author": "Steffen Mokosch",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Badia_d%27Alcudia_Can_Picafort_Platja_de_Muro_aerial_view.jpg",
+    "alt": "Oblique aerial view of the Bay of Alcúdia in northern Mallorca, looking northwest. Can Picafort is in the foreground, followed by the long sandy beaches of Platja de Muro and Platja d’Alcúdia along th",
+    "title": "File:Badia d'Alcudia Can Picafort Platja de Muro aerial view.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Cala Mondrago, Mallorca",
+  "prefix": "spain-mondrago",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-mondrago-1.jpg",
+    "source": "commons",
+    "author": "Xxlstier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_Mondrag%C3%B3_07.jpg",
+    "alt": "Cala Mondragó, Bay, municipi de Santanyí (Mallorca), Spain",
+    "title": "File:Cala Mondragó 07.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-mondrago-2.jpg",
+    "source": "commons",
+    "author": "Xxlstier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_Mondrag%C3%B3_08.jpg",
+    "alt": "Cala Mondragó, Bay, municipi de Santanyí (Mallorca), Spain",
+    "title": "File:Cala Mondragó 08.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-mondrago-3.jpg",
+    "source": "commons",
+    "author": "Xxlstier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_Mondrag%C3%B3_11.jpg",
+    "alt": "Cala Mondragó, Bay, municipi de Santanyí (Mallorca), Spain",
+    "title": "File:Cala Mondragó 11.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-mondrago-4.jpg",
+    "source": "commons",
+    "author": "Xxlstier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_Mondrag%C3%B3_10.jpg",
+    "alt": "Cala Mondragó, Bay, municipi de Santanyí (Mallorca), Spain",
+    "title": "File:Cala Mondragó 10.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Masca village, Tenerife",
+  "prefix": "spain-masca",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-masca-1.jpg",
+    "source": "commons",
+    "author": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Masca_auf_Teneriffa_(Zuschnitt).jpg",
+    "alt": "Masca in Tenerife, Spain",
+    "title": "File:Masca auf Teneriffa (Zuschnitt).jpg"
+   },
+   {
+    "file": "photo-candidates/spain-masca-2.jpg",
+    "source": "commons",
+    "author": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tenerife_Masca_R01.jpg",
+    "alt": "Masca (municipality of Buenavista del Norte, Tenerife, Canary Islands, Spain): landscape around the village",
+    "title": "File:Tenerife Masca R01.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-masca-3.jpg",
+    "source": "commons",
+    "author": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tenerife_Masca_R02.jpg",
+    "alt": "Masca (municipality of Buenavista del Norte, Tenerife, Canary Islands, Spain): landscape around the village",
+    "title": "File:Tenerife Masca R02.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-masca-4.jpg",
+    "source": "commons",
+    "author": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tenerife_Masca_R03.jpg",
+    "alt": "Masca (municipality of Buenavista del Norte, Tenerife, Canary Islands, Spain): landscape around the village",
+    "title": "File:Tenerife Masca R03.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Casares village, Malaga, Spain",
+  "prefix": "spain-casares",
+  "count": 4,
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
+ },
+ {
+  "search": "La Pelosa beach, Stintino, Sardinia",
+  "prefix": "italy-la-pelosa",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-la-pelosa-1.jpg",
+    "source": "commons",
+    "author": "Tommie Hansen from Stockholm, Sweden",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Pelosa_beach,_north_Sardinia_(Italy)_(23565649234).jpg",
+    "alt": "La Pelosa beach, north Sardinia (Italy)La Pelosa beach, north Sardinia (Italy)",
+    "title": "File:La Pelosa beach, north Sardinia (Italy) (23565649234).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-la-pelosa-2.jpg",
+    "source": "commons",
+    "author": "Tommie Hansen from Stockholm, Sweden",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Pelosa_beach,_north_Sardinia_(Italy)_(24174772006).jpg",
+    "alt": "La Pelosa beach, north Sardinia (Italy)",
+    "title": "File:La Pelosa beach, north Sardinia (Italy) (24174772006).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-la-pelosa-3.jpg",
+    "source": "commons",
+    "author": "Tommie Hansen from Stockholm, Sweden",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Pelosa_beach,_north_Sardinia_(Italy)_(23568981644).jpg",
+    "alt": "La Pelosa beach, north Sardinia (Italy)",
+    "title": "File:La Pelosa beach, north Sardinia (Italy) (23568981644).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-la-pelosa-4.jpg",
+    "source": "commons",
+    "author": "Tommie Hansen from Stockholm, Sweden",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Woman_at_La_Pelosa_beach,_north_Sardinia_(Italy)_(23568985804).jpg",
+    "alt": "Woman at La Pelosa beach, north Sardinia (Italy)",
+    "title": "File:Woman at La Pelosa beach, north Sardinia (Italy) (23568985804).jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Spiaggia dei Conigli, Lampedusa",
+  "prefix": "italy-conigli",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-conigli-1.jpg",
+    "source": "commons",
+    "author": "ALY MOHAMED YOUSSEF",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SPIAGGIA_DEI_CONIGLI_LAMPEDUSA_2.jpg",
+    "alt": "Spiaggia dei conigli a Lampedusa a Luglio 2033, durante il cambio tra i 2 turni del mattino e del pomeriggio",
+    "title": "File:SPIAGGIA DEI CONIGLI LAMPEDUSA 2.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-conigli-2.jpg",
+    "source": "commons",
+    "author": "ALY MOHAMED YOUSSEF",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SPIAGGIA_DEI_CONIGLI_LAMPEDUSA_3.jpg",
+    "alt": "Spiaggia dei conigli a Lampedusa a Luglio 2033, durante il cambio tra i 2 turni del mattino e del pomeriggio",
+    "title": "File:SPIAGGIA DEI CONIGLI LAMPEDUSA 3.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-conigli-3.jpg",
+    "source": "commons",
+    "author": "ALY MOHAMED YOUSSEF",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SPIAGGIA_DEI_CONIGLI_LAMPEDUSA_1.jpg",
+    "alt": "Spiaggia dei conigli a Lampedusa a Luglio 2033, durante il cambio tra i 2 turni del mattino e del pomeriggio",
+    "title": "File:SPIAGGIA DEI CONIGLI LAMPEDUSA 1.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-conigli-4.jpg",
+    "source": "commons",
+    "author": "Giuseppe palumbo",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Spiaggia_dei_conigli_lampedusa_carmen_fiano_wiki.jpg",
+    "alt": "spiaggia dei conigli lampedusa (ag), modella carmen fiano",
+    "title": "File:Spiaggia dei conigli lampedusa carmen fiano wiki.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "La Cinta beach, San Teodoro, Sardinia",
+  "prefix": "italy-la-cinta",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-la-cinta-1.jpg",
+    "source": "commons",
+    "author": "trolvag",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Cinta_-_panoramio.jpg",
+    "alt": "La Cinta",
+    "title": "File:La Cinta - panoramio.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-la-cinta-2.jpg",
+    "source": "commons",
+    "author": "trolvag",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Cinta_-_panoramio_(1).jpg",
+    "alt": "La Cinta",
+    "title": "File:La Cinta - panoramio (1).jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Cala Goloritzè, Baunei, Sardinia",
+  "prefix": "italy-goloritze",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-goloritze-1.jpg",
+    "source": "commons",
+    "author": "Unukorno",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sardegna_Cala_Goloritze.jpg",
+    "alt": "view onto Cala Goloritzé, Sardinia",
+    "title": "File:Sardegna Cala Goloritze.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-goloritze-2.jpg",
+    "source": "commons",
+    "author": "heatheronhertravels",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Golfo_di_Orosei.jpg",
+    "alt": "Sardinia, Italy",
+    "title": "File:Golfo di Orosei.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Monterosso al Mare beach, Cinque Terre",
+  "prefix": "italy-monterosso",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-monterosso-1.jpg",
+    "source": "commons",
+    "author": "Mathieu Chollet",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monterosso_al_Mare,_Cinque_Terre,_Liguria,_Italy,_April_2026.jpg",
+    "alt": "View of Monterosso al Mare beach and village (Cinque Terre, Liguria, Italy), April 2026",
+    "title": "File:Monterosso al Mare, Cinque Terre, Liguria, Italy, April 2026.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-monterosso-2.jpg",
+    "source": "commons",
+    "author": "trolvag",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_long_beach,_Monterosso_Al_Mare,_Cinque_Terre,_Liguria,_Italy_-_panoramio.jpg",
+    "alt": "The long beach, Monterosso Al Mare, Cinque Terre, Liguria, Italy",
+    "title": "File:The long beach, Monterosso Al Mare, Cinque Terre, Liguria, Italy - panoramio.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-monterosso-3.jpg",
+    "source": "commons",
+    "author": "trolvag",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_short_beach,_Monterosso_al_Mare_SP,_Cinque_Terre,_Liguria,_Italy_-_panoramio.jpg",
+    "alt": "The short beach, Monterosso al Mare SP, Cinque Terre, Liguria, Italy",
+    "title": "File:The short beach, Monterosso al Mare SP, Cinque Terre, Liguria, Italy - panoramio.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-monterosso-4.jpg",
+    "source": "commons",
+    "author": "trolvag",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monterosso_al_Mare_SP,_Cinque_Terre,_Liguria,_Italy_-_panoramio_(3).jpg",
+    "alt": "Monterosso al Mare SP, Cinque Terre, Liguria, Italy",
+    "title": "File:Monterosso al Mare SP, Cinque Terre, Liguria, Italy - panoramio (3).jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Spiaggia Grande, Positano",
+  "prefix": "italy-positano",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-positano-1.jpg",
+    "source": "commons",
+    "author": "Rudolfo Kithera",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Spiaggia_Grande_(Positano)_-_1.jpg",
+    "alt": "Spiaggia Grande (Positano) - 1",
+    "title": "File:Spiaggia Grande (Positano) - 1.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-positano-2.jpg",
+    "source": "commons",
+    "author": "Rudolfo Kithera",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Spiaggia_Grande_(Positano)_-_2.jpg",
+    "alt": "Spiaggia Grande (Positano) - 2",
+    "title": "File:Spiaggia Grande (Positano) - 2.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-positano-3.jpg",
+    "source": "commons",
+    "author": "Rudolfo Kithera",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Spiaggia_Grande_(Positano)_-_3.jpg",
+    "alt": "Spiaggia Grande (Positano) - 3",
+    "title": "File:Spiaggia Grande (Positano) - 3.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-positano-4.jpg",
+    "source": "commons",
+    "author": "Rudolfo Kithera",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Spiaggia_Grande_(Positano)_-_5.jpg",
+    "alt": "Spiaggia Grande (Positano) - 5",
+    "title": "File:Spiaggia Grande (Positano) - 5.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Isola Bella, Taormina",
+  "prefix": "italy-isola-bella",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-isola-bella-1.jpg",
+    "source": "commons",
+    "author": "Scott Wylie",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Isola_Bella_Island_Taormina_Sicily_09.jpg",
+    "alt": "Processed with VSCO with al3 preset",
+    "title": "File:Isola Bella Island Taormina Sicily 09.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-isola-bella-2.jpg",
+    "source": "commons",
+    "author": "Scott Wylie",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Isola_Bella_Island_Taormina_Sicily_07.jpg",
+    "alt": "Processed with VSCO with n3 preset",
+    "title": "File:Isola Bella Island Taormina Sicily 07.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-isola-bella-3.jpg",
+    "source": "commons",
+    "author": "Scott Wylie",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Isola_Bella_Island_Taormina_Sicily_18.jpg",
+    "alt": "Processed with VSCO with n3 preset",
+    "title": "File:Isola Bella Island Taormina Sicily 18.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-isola-bella-4.jpg",
+    "source": "commons",
+    "author": "Scott Wylie",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Isola_Bella_Island_Taormina_Sicily_05.jpg",
+    "alt": "Processed with VSCO with l4 preset",
+    "title": "File:Isola Bella Island Taormina Sicily 05.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Lama Monachile, Polignano a Mare",
+  "prefix": "italy-polignano",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-polignano-1.jpg",
+    "source": "commons",
+    "author": "Calogero77",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lama_Monachile.jpg",
+    "alt": "Lama Monachile",
+    "title": "File:Lama Monachile.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-polignano-2.jpg",
+    "source": "commons",
+    "author": "Marzano Enrico",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Polignano_a_Mare_-_lama_Monachile_-_202109120604.jpg",
+    "alt": "Polignano a Mare - bagnanti nella spiaggia di lama Monachile",
+    "title": "File:Polignano a Mare - lama Monachile - 202109120604.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-polignano-3.jpg",
+    "source": "commons",
+    "author": "Fumarolafotografia",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Polignano_a_Mare_-_lama_Monachile_-_202209301554.jpg",
+    "alt": "Polignano a Mare - lama Monachile",
+    "title": "File:Polignano a Mare - lama Monachile - 202209301554.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-polignano-4.jpg",
+    "source": "commons",
+    "author": "Marzano Enrico",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Polignano_a_Mare_-_lama_Monachile_-_202109150511.jpg",
+    "alt": "Polignano a Mare - spiaggia lama Monachile con il bastione di Santo Stefano",
+    "title": "File:Polignano a Mare - lama Monachile - 202109150511.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "San Vito Lo Capo beach, Sicily",
+  "prefix": "italy-san-vito",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-san-vito-1.jpg",
+    "source": "commons",
+    "author": "Fabio Macor from Parma, Italia",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Vito_Lo_Capo_-_Sicily_2008.jpg",
+    "alt": "San Vito",
+    "title": "File:San Vito Lo Capo - Sicily 2008.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-san-vito-2.jpg",
+    "source": "commons",
+    "author": "Roberto Fontana from Mantova, Italia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Vito_Lo_Capo_(1).jpg",
+    "alt": "Sicilia giugno 2012",
+    "title": "File:San Vito Lo Capo (1).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-san-vito-3.jpg",
+    "source": "commons",
+    "author": "Effems",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Vito_Lo_Capo_29_09_2012_03.jpg",
+    "alt": "Colori della spiaggia di San Vito Lo Capo durante il 15° Cous Cous Fest, dopo un copioso temporale di fine estate.",
+    "title": "File:San Vito Lo Capo 29 09 2012 03.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-san-vito-4.jpg",
+    "source": "commons",
+    "author": "trolvag",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Constrada_Sughero,_San_Vito_lo_capo_TP,_Sicily,_Italy_-_panoramio.jpg",
+    "alt": "Constrada Sughero, San Vito lo capo TP, Sicily, Italy",
+    "title": "File:Constrada Sughero, San Vito lo capo TP, Sicily, Italy - panoramio.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Cala Brandinchi, San Teodoro",
+  "prefix": "italy-brandinchi",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-brandinchi-1.jpg",
+    "source": "commons",
+    "author": "alvise79",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_Brandinchi,_San_Teodoro,_OT_-_panoramio.jpg",
+    "alt": "Cala Brandinchi, San Teodoro, OT",
+    "title": "File:Cala Brandinchi, San Teodoro, OT - panoramio.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-brandinchi-2.jpg",
+    "source": "commons",
+    "author": "alvise79",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_Brandinchi,_San_Teodoro,_OT_-_panoramio_(1).jpg",
+    "alt": "Cala Brandinchi, San Teodoro, OT",
+    "title": "File:Cala Brandinchi, San Teodoro, OT - panoramio (1).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-brandinchi-3.jpg",
+    "source": "commons",
+    "author": "Benoît Prieur",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Teodoro_-_Sardinia_-_2017_-_Cala_Brandinchi.JPG",
+    "alt": "Image de San Teodoro en Sardaigne.",
+    "title": "File:San Teodoro - Sardinia - 2017 - Cala Brandinchi.JPG"
+   },
+   {
+    "file": "photo-candidates/italy-brandinchi-4.jpg",
+    "source": "commons",
+    "author": "Patrice Garcia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_Brandinchi,_Sardaigne_-_panoramio.jpg",
+    "alt": "Cala Brandinchi, Sardaigne",
+    "title": "File:Cala Brandinchi, Sardaigne - panoramio.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Patan Durbar Square, Lalitpur, Nepal",
+  "prefix": "nepal-patan-durbar-square",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/nepal-patan-durbar-square-1.jpg",
+    "source": "commons",
+    "author": "Alexander Shafir",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nepal_Patan_Durbar_Square_10_(full_res).jpg",
+    "alt": "Patan Durbar Square is situated at the centre of Lalitpur city. It is one of the three Durbar Squares in the Kathmandu Valley, all of which are UNESCO World Heritage Sites.",
+    "title": "File:Nepal Patan Durbar Square 10 (full res).jpg"
+   },
+   {
+    "file": "photo-candidates/nepal-patan-durbar-square-2.jpg",
+    "source": "commons",
+    "author": "Chainwit.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lalitpur_Patan_Durbar_Square_2023_02.jpg",
+    "alt": "Krishna Mandir, Lalitpur Patan Durbar Square in 2023",
+    "title": "File:Lalitpur Patan Durbar Square 2023 02.jpg"
+   },
+   {
+    "file": "photo-candidates/nepal-patan-durbar-square-3.jpg",
+    "source": "commons",
+    "author": "Shadow Ayush",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Big_Bell,_Patan_Durbar_Square_in_the_evening.jpg",
+    "alt": "Big Bell, Patan Durbar Square and the glowing sky in the back at sunset.",
+    "title": "File:Big Bell, Patan Durbar Square in the evening.jpg"
+   },
+   {
+    "file": "photo-candidates/nepal-patan-durbar-square-4.jpg",
+    "source": "commons",
+    "author": "Bijay Chaurasia",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Patan_Durbar_Square-2644.jpg",
+    "alt": "This is a photo of a monument in Nepal identified by the ID",
+    "title": "File:Patan Durbar Square-2644.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Wat Chedi Luang, Chiang Mai, Thailand",
+  "prefix": "thailand-wat-chedi-luang",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/thailand-wat-chedi-luang-1.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Adam Jones from Kelowna, BC, Canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=64172498",
+    "alt": "Detail of Interior - City Pillar Hall - Wat Chedi Luang - Chiang Mai - Thailand (34304079073)",
+    "title": "Detail of Interior - City Pillar Hall - Wat Chedi Luang - Chiang Mai - Thailand (34304079073)"
+   },
+   {
+    "file": "photo-candidates/thailand-wat-chedi-luang-2.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Adam Jones from Kelowna, BC, Canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=64172525",
+    "alt": "Girl with Bells - Wat Chedi Luang - Chiang Mai - Thailand (34984000701)",
+    "title": "Girl with Bells - Wat Chedi Luang - Chiang Mai - Thailand (34984000701)"
+   },
+   {
+    "file": "photo-candidates/thailand-wat-chedi-luang-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Adam Jones from Kelowna, BC, Canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=64172521",
+    "alt": "Dragon Figures at Base of Chedi - Wat Chedi Luang - Chiang Mai - Thailand (34304832143)",
+    "title": "Dragon Figures at Base of Chedi - Wat Chedi Luang - Chiang Mai - Thailand (34304832143)"
+   },
+   {
+    "file": "photo-candidates/thailand-wat-chedi-luang-4.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Adam Jones from Kelowna, BC, Canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=64172565",
+    "alt": "Seated Buddha with Dragon Guardians - Chedi at Wat Chedi Luang - Chiang Mai - Thailand (35112468055)",
+    "title": "Seated Buddha with Dragon Guardians - Chedi at Wat Chedi Luang - Chiang Mai - Thailand (35112468055)"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Hanoi Old Quarter street, Vietnam",
+  "prefix": "vietnam-hanoi-old-quarter",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/vietnam-hanoi-old-quarter-1.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=85840493",
+    "alt": "Vietnam, Hanoi, Life on the streets of Hanoi 2",
+    "title": "Vietnam, Hanoi, Life on the streets of Hanoi 2"
+   },
+   {
+    "file": "photo-candidates/vietnam-hanoi-old-quarter-2.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=85840495",
+    "alt": "Vietnam, Hanoi, Streets of central Hanoi 2",
+    "title": "Vietnam, Hanoi, Streets of central Hanoi 2"
+   },
+   {
+    "file": "photo-candidates/vietnam-hanoi-old-quarter-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Adam Jones from Kelowna, BC, Canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=80542951",
+    "alt": "Old Quarter Street Scene - Hanoi - Vietnam (48256301206)",
+    "title": "Old Quarter Street Scene - Hanoi - Vietnam (48256301206)"
+   },
+   {
+    "file": "photo-candidates/vietnam-hanoi-old-quarter-4.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Maryam Laura Moazedi, www.moazedi.org",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=3635148",
+    "alt": "File:Vietnam hanoi old quarter.jpg",
+    "title": "File:Vietnam hanoi old quarter.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Jatiluwih rice terraces, Bali, Indonesia",
+  "prefix": "indonesia-jatiluwih",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/indonesia-jatiluwih-1.jpg",
+    "source": "commons",
+    "author": "Paxson Woelber",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_fields_at_Jatiluwih._Bali,_Indonesia.JPG",
+    "alt": "The unbelievably green rice fields at Jatiluwih are one of the most popular attractions for tourists in Bali, Indonesia",
+    "title": "File:Rice fields at Jatiluwih. Bali, Indonesia.JPG"
+   },
+   {
+    "file": "photo-candidates/indonesia-jatiluwih-2.jpg",
+    "source": "commons",
+    "author": "Thomas Fuhrmann",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_terraces_on_Bali_-_Jatiluwih_Rice_Terraces_-_Indonesia_1.jpg",
+    "alt": "Jatiluwih Rice Terrace – Bali UNESCO World Heritages - taken during a photo trip to Indonesia in 2018 - taken by Thomas Fuhrmann, SnowmanStudios - see more pictures on / mehr Aufnahmen auf www.snowman",
+    "title": "File:Rice terraces on Bali - Jatiluwih Rice Terraces - Indonesia 1.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-jatiluwih-3.jpg",
+    "source": "commons",
+    "author": "Thomas Fuhrmann",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_terraces_on_Bali_-_Jatiluwih_Rice_Terraces_-_Indonesia_2.jpg",
+    "alt": "Jatiluwih Rice Terrace– Bali UNESCO World Heritages - taken during a photo trip to Indonesia in 2018 - by Thomas Fuhrmann - see more pictures on www.snowmanstudios.de",
+    "title": "File:Rice terraces on Bali - Jatiluwih Rice Terraces - Indonesia 2.jpg"
+   },
+   {
+    "file": "photo-candidates/indonesia-jatiluwih-4.jpg",
+    "source": "commons",
+    "author": "Jorge Franganillo",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bali-_Jatiluwih_rice_terraces_-_50281829456.jpg",
+    "alt": "Jatiluwih (Bali, Indonesia)",
+    "title": "File:Bali- Jatiluwih rice terraces - 50281829456.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Banteay Srei, Siem Reap, Cambodia",
+  "prefix": "cambodia-banteay-srei",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/cambodia-banteay-srei-1.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Ismoon (talk) 11:05, 1 February 2021 (UTC)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=99470376",
+    "alt": "Raptor-headed guardian. Banteay Srei. National Museum of Cambodia",
+    "title": "Raptor-headed guardian. Banteay Srei. National Museum of Cambodia"
+   },
+   {
+    "file": "photo-candidates/cambodia-banteay-srei-2.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=29569600",
+    "alt": "Angkor SiemReap Cambodia Banteay Srei-Relief-01",
+    "title": "Angkor SiemReap Cambodia Banteay Srei-Relief-01"
+   },
+   {
+    "file": "photo-candidates/cambodia-banteay-srei-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Allie Caulfield",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=8697305",
+    "alt": "Banteay Srei (Sept 2009c)",
+    "title": "Banteay Srei (Sept 2009c)"
+   },
+   {
+    "file": "photo-candidates/cambodia-banteay-srei-4.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "LBM1948",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=87074610",
+    "alt": "Banteay Srei, Angkor 09",
+    "title": "Banteay Srei, Angkor 09"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Varanasi ghats, Ganges, India",
+  "prefix": "india-varanasi-ghats",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/india-varanasi-ghats-1.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Ken Wieland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=7711423",
+    "alt": "File:Ahilya Ghat by the Ganges, Varanasi.jpg",
+    "title": "File:Ahilya Ghat by the Ganges, Varanasi.jpg"
+   },
+   {
+    "file": "photo-candidates/india-varanasi-ghats-2.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Mckay Savage",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=17280320",
+    "alt": "Guli danda on Ganges Ghats in Varanasi",
+    "title": "Guli danda on Ganges Ghats in Varanasi"
+   },
+   {
+    "file": "photo-candidates/india-varanasi-ghats-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=106203633",
+    "alt": "Varanasi, India, Ghats, Cremation ceremony in progress",
+    "title": "Varanasi, India, Ghats, Cremation ceremony in progress"
+   },
+   {
+    "file": "photo-candidates/india-varanasi-ghats-4.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=106201604",
+    "alt": "Varanasi, India, Benares ghats",
+    "title": "Varanasi, India, Benares ghats"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Piata Mare, Sibiu, Romania",
+  "prefix": "romania-sibiu-piata-mare",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/romania-sibiu-piata-mare-1.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Cezar Suceveanu",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=16963874",
+    "alt": "Piata Mare din Sibiu3",
+    "title": "Piata Mare din Sibiu3"
+   },
+   {
+    "file": "photo-candidates/romania-sibiu-piata-mare-2.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Joe Mabel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=2298600",
+    "alt": "Sibiu - Piata Mare - 1989 memorial",
+    "title": "Sibiu - Piata Mare - 1989 memorial"
+   }
+  ],
+  "status": "done"
  }
 ]

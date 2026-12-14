@@ -1,0 +1,1207 @@
+{
+ "post": "2026--12--spain-all-inclusive-resorts",
+ "path": "/spain-all-inclusive-resorts.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0855,
+  "text": "about €1 = $1.0855 (ECB reference rate, 10 December 2026)",
+  "date": "2026-12-14"
+ },
+ "checked": "2026-12-14",
+ "items": {
+  "1": {
+   "kind": "u",
+   "text": "$222",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 222,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**All-inclusive resorts in Spain run from about $222 a room a night at Bahia Principe Explore Costa Adeje in Tenerife to about $850 a night on weeknights at Ikos Andalusia, while Marbella's famous luxury hotels (Marbella Club, Don Pepe Gran Meliá) are not all-inclusive and cost from $461 to about $875 a room before dinner.** This is a splurge pick for readers with a bonus to spend. For Spain on a ",
+   "section": ""
+  },
+  "2": {
+   "kind": "u",
+   "text": "$850",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 850,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**All-inclusive resorts in Spain run from about $222 a room a night at Bahia Principe Explore Costa Adeje in Tenerife to about $850 a night on weeknights at Ikos Andalusia, while Marbella's famous luxury hotels (Marbella Club, Don Pepe Gran Meliá) are not all-inclusive and cost from $461 to about $875 a room before dinner.** This is a splurge pick for readers with a bonus to spend. For Spain on a ",
+   "section": ""
+  },
+  "3": {
+   "kind": "u",
+   "text": "$461",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 461,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**All-inclusive resorts in Spain run from about $222 a room a night at Bahia Principe Explore Costa Adeje in Tenerife to about $850 a night on weeknights at Ikos Andalusia, while Marbella's famous luxury hotels (Marbella Club, Don Pepe Gran Meliá) are not all-inclusive and cost from $461 to about $875 a room before dinner.** This is a splurge pick for readers with a bonus to spend. For Spain on a ",
+   "section": ""
+  },
+  "4": {
+   "kind": "u",
+   "text": "$875",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 875,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**All-inclusive resorts in Spain run from about $222 a room a night at Bahia Principe Explore Costa Adeje in Tenerife to about $850 a night on weeknights at Ikos Andalusia, while Marbella's famous luxury hotels (Marbella Club, Don Pepe Gran Meliá) are not all-inclusive and cost from $461 to about $875 a room before dinner.** This is a splurge pick for readers with a bonus to spend. For Spain on a ",
+   "section": ""
+  },
+  "5": {
+   "kind": "u",
+   "text": "$222",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 222,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bahia Principe Explore Costa Adeje | Playa Paraíso, Adeje, Tenerife | All-inclusive | from $222, average $302 on weeknights (Kayak, October copy) | 8.5/10 (1,510 reviews, Kayak) | Families on a smaller splurge |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 2,
+    "col": 3,
+    "label": "Bahia Principe Explore Costa Adeje",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "6": {
+   "kind": "u",
+   "text": "$302",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 302,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bahia Principe Explore Costa Adeje | Playa Paraíso, Adeje, Tenerife | All-inclusive | from $222, average $302 on weeknights (Kayak, October copy) | 8.5/10 (1,510 reviews, Kayak) | Families on a smaller splurge |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 2,
+    "col": 3,
+    "label": "Bahia Principe Explore Costa Adeje",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "u",
+   "text": "$231",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 231,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bahia Principe Explore Fantasia | Golf del Sur, San Miguel de Abona, Tenerife | All-inclusive | from $231, average $347 on weeknights (Kayak) | 8.6/10 (1,552, Kayak) | Families who want a water park |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 3,
+    "col": 3,
+    "label": "Bahia Principe Explore Fantasia",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "u",
+   "text": "$347",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 347,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bahia Principe Explore Fantasia | Golf del Sur, San Miguel de Abona, Tenerife | All-inclusive | from $231, average $347 on weeknights (Kayak) | 8.6/10 (1,552, Kayak) | Families who want a water park |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 3,
+    "col": 3,
+    "label": "Bahia Principe Explore Fantasia",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "u",
+   "text": "$609",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 609,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Calimera Fido Gardens | Cala d'Or, Mallorca | All-inclusive option | 7 nights from $609 per person with flights (easyJet holidays) | 4.1/5 (1,251 Tripadvisor reviews) | Families with children aged 3–14 |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 4,
+    "col": 3,
+    "label": "Calimera Fido Gardens",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "u",
+   "text": "$334",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 334,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Iberostar Selection Playa de Muro Village | Playa de Muro, Mallorca | All-inclusive option | from $334 (Iberostar); average $616 on weeknights (Kayak, October copy) | 8.5/10 (382, Kayak) | Families on a long sandy beach |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 5,
+    "col": 3,
+    "label": "Iberostar Selection Playa de Muro Village",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "u",
+   "text": "$616",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 616,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Iberostar Selection Playa de Muro Village | Playa de Muro, Mallorca | All-inclusive option | from $334 (Iberostar); average $616 on weeknights (Kayak, October copy) | 8.5/10 (382, Kayak) | Families on a long sandy beach |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 5,
+    "col": 3,
+    "label": "Iberostar Selection Playa de Muro Village",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "u",
+   "text": "$214",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 214,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Zafiro Palace Palmanova | Palmanova, Mallorca | All-inclusive option | from $214 to $410; average $334 on weeknights (Kayak, October copy) | 8.7/10 (391, Kayak) | Suites near Palma |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 6,
+    "col": 3,
+    "label": "Zafiro Palace Palmanova",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "u",
+   "text": "$410",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 410,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Zafiro Palace Palmanova | Palmanova, Mallorca | All-inclusive option | from $214 to $410; average $334 on weeknights (Kayak, October copy) | 8.7/10 (391, Kayak) | Suites near Palma |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 6,
+    "col": 3,
+    "label": "Zafiro Palace Palmanova",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "u",
+   "text": "$334",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 334,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Zafiro Palace Palmanova | Palmanova, Mallorca | All-inclusive option | from $214 to $410; average $334 on weeknights (Kayak, October copy) | 8.7/10 (391, Kayak) | Suites near Palma |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 6,
+    "col": 3,
+    "label": "Zafiro Palace Palmanova",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "15": {
+   "kind": "u",
+   "text": "$525",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 525,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Ikos Andalusia | Estepona, Costa del Sol | All-inclusive | from $525, average $850 on weeknights (Kayak UK, October copy) | 9.3/10 (83, Kayak) | The best food and the highest score |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 7,
+    "col": 3,
+    "label": "Ikos Andalusia",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "16": {
+   "kind": "u",
+   "text": "$850",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 850,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Ikos Andalusia | Estepona, Costa del Sol | All-inclusive | from $525, average $850 on weeknights (Kayak UK, October copy) | 9.3/10 (83, Kayak) | The best food and the highest score |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 7,
+    "col": 3,
+    "label": "Ikos Andalusia",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "17": {
+   "kind": "u",
+   "text": "$461",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 461,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Don Pepe Gran Meliá | Marbella, Costa del Sol | Not all-inclusive | from $461 (Meliá); average $561 on weeknights (Kayak, October copy) | 8.7/10 (1,198, Kayak) | A beach hotel in walking distance of Marbella |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 8,
+    "col": 3,
+    "label": "Don Pepe Gran Meliá",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "18": {
+   "kind": "u",
+   "text": "$561",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 561,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Don Pepe Gran Meliá | Marbella, Costa del Sol | Not all-inclusive | from $461 (Meliá); average $561 on weeknights (Kayak, October copy) | 8.7/10 (1,198, Kayak) | A beach hotel in walking distance of Marbella |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 8,
+    "col": 3,
+    "label": "Don Pepe Gran Meliá",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "19": {
+   "kind": "u",
+   "text": "$480",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 480,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Marbella Club Hotel | Marbella, Costa del Sol | Not all-inclusive | from $480, average $875 on weeknights (Kayak) | 9.4/10 (603, Kayak) | Golf and an old-money splurge |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 9,
+    "col": 3,
+    "label": "Marbella Club Hotel",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "20": {
+   "kind": "u",
+   "text": "$875",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 875,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Marbella Club Hotel | Marbella, Costa del Sol | Not all-inclusive | from $480, average $875 on weeknights (Kayak) | 9.4/10 (603, Kayak) | Golf and an old-money splurge |",
+   "section": "All-inclusive resorts in Spain, compared",
+   "table": {
+    "t": 32,
+    "kind": "other",
+    "row": 9,
+    "col": 3,
+    "label": "Marbella Club Hotel",
+    "head": [
+     "Resort",
+     "Where",
+     "Meal plan",
+     "Price checked",
+     "Review score",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "21": {
+   "kind": "u",
+   "text": "$222",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 222,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The cheapest all-inclusive in this guide, on the cliffs above Playa Paraíso in south-west Tenerife; easyJet holidays sells it as \"an All Inclusive clifftop beauty\". Kayak scores it 8.5/10 (1,510 reviews), with rooms from $222 a night and a two-week average of $302 on weeknights and $290 at weekends (October 2026 copy). Over 12 months Kayak found June cheapest (average $268) and August dearest (ave",
+   "section": "Bahia Principe Explore Costa Adeje"
+  },
+  "22": {
+   "kind": "u",
+   "text": "$302",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 302,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The cheapest all-inclusive in this guide, on the cliffs above Playa Paraíso in south-west Tenerife; easyJet holidays sells it as \"an All Inclusive clifftop beauty\". Kayak scores it 8.5/10 (1,510 reviews), with rooms from $222 a night and a two-week average of $302 on weeknights and $290 at weekends (October 2026 copy). Over 12 months Kayak found June cheapest (average $268) and August dearest (ave",
+   "section": "Bahia Principe Explore Costa Adeje"
+  },
+  "23": {
+   "kind": "u",
+   "text": "$290",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 290,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The cheapest all-inclusive in this guide, on the cliffs above Playa Paraíso in south-west Tenerife; easyJet holidays sells it as \"an All Inclusive clifftop beauty\". Kayak scores it 8.5/10 (1,510 reviews), with rooms from $222 a night and a two-week average of $302 on weeknights and $290 at weekends (October 2026 copy). Over 12 months Kayak found June cheapest (average $268) and August dearest (ave",
+   "section": "Bahia Principe Explore Costa Adeje"
+  },
+  "24": {
+   "kind": "u",
+   "text": "$268",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 268,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The cheapest all-inclusive in this guide, on the cliffs above Playa Paraíso in south-west Tenerife; easyJet holidays sells it as \"an All Inclusive clifftop beauty\". Kayak scores it 8.5/10 (1,510 reviews), with rooms from $222 a night and a two-week average of $302 on weeknights and $290 at weekends (October 2026 copy). Over 12 months Kayak found June cheapest (average $268) and August dearest (ave",
+   "section": "Bahia Principe Explore Costa Adeje"
+  },
+  "25": {
+   "kind": "u",
+   "text": "$500",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 500,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The cheapest all-inclusive in this guide, on the cliffs above Playa Paraíso in south-west Tenerife; easyJet holidays sells it as \"an All Inclusive clifftop beauty\". Kayak scores it 8.5/10 (1,510 reviews), with rooms from $222 a night and a two-week average of $302 on weeknights and $290 at weekends (October 2026 copy). Over 12 months Kayak found June cheapest (average $268) and August dearest (ave",
+   "section": "Bahia Principe Explore Costa Adeje"
+  },
+  "26": {
+   "kind": "u",
+   "text": "$231",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 231,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The old guide's \"castle\" resort is now part of the Hyatt Inclusive Collection. Its own page says it runs on an all-inclusive format with five restaurants, four bars, seven pools and a children's water park, plus a kids' club, a teens' club and adults-only swim-up rooms. Expedia lists all buffet meals, snacks, basic alcoholic drinks and a non-alcoholic minibar as included, and counts 525 rooms. Kay",
+   "section": "Bahia Principe Explore Fantasia"
+  },
+  "27": {
+   "kind": "u",
+   "text": "$347",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 347,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The old guide's \"castle\" resort is now part of the Hyatt Inclusive Collection. Its own page says it runs on an all-inclusive format with five restaurants, four bars, seven pools and a children's water park, plus a kids' club, a teens' club and adults-only swim-up rooms. Expedia lists all buffet meals, snacks, basic alcoholic drinks and a non-alcoholic minibar as included, and counts 525 rooms. Kay",
+   "section": "Bahia Principe Explore Fantasia"
+  },
+  "28": {
+   "kind": "u",
+   "text": "$279",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 279,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The old guide's \"castle\" resort is now part of the Hyatt Inclusive Collection. Its own page says it runs on an all-inclusive format with five restaurants, four bars, seven pools and a children's water park, plus a kids' club, a teens' club and adults-only swim-up rooms. Expedia lists all buffet meals, snacks, basic alcoholic drinks and a non-alcoholic minibar as included, and counts 525 rooms. Kay",
+   "section": "Bahia Principe Explore Fantasia"
+  },
+  "29": {
+   "kind": "u",
+   "text": "$331",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 331,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The old guide's \"castle\" resort is now part of the Hyatt Inclusive Collection. Its own page says it runs on an all-inclusive format with five restaurants, four bars, seven pools and a children's water park, plus a kids' club, a teens' club and adults-only swim-up rooms. Expedia lists all buffet meals, snacks, basic alcoholic drinks and a non-alcoholic minibar as included, and counts 525 rooms. Kay",
+   "section": "Bahia Principe Explore Fantasia"
+  },
+  "30": {
+   "kind": "u",
+   "text": "$630",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 630,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The old guide's \"castle\" resort is now part of the Hyatt Inclusive Collection. Its own page says it runs on an all-inclusive format with five restaurants, four bars, seven pools and a children's water park, plus a kids' club, a teens' club and adults-only swim-up rooms. Expedia lists all buffet meals, snacks, basic alcoholic drinks and a non-alcoholic minibar as included, and counts 525 rooms. Kay",
+   "section": "Bahia Principe Explore Fantasia"
+  },
+  "31": {
+   "kind": "u",
+   "text": "$609",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 609,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The old guide's Hotel Cala d'Or Gardens, now under the Calimera name. Jet2holidays sells it half board, half board plus or all-inclusive, with buffet breakfast, lunch and dinner and local drinks for at least 12 hours a day. It has 296 rooms in 10 low blocks with no lifts, about 350 m from the beach. The children's club takes ages 3–14 (10.30am to 4.30pm), and a teens' club runs from 15 April to 31",
+   "section": "Calimera Fido Gardens"
+  },
+  "32": {
+   "kind": "u",
+   "text": "$334",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 334,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A family resort on Playa de Muro, in the north of Mallorca. Iberostar sells it from $334 a room a night with taxes, \"with an all-inclusive option\" of 3 restaurants and 4 bars, a water park with slides and the Star Camp kids' programme. Iberostar is offering up to 30% off for bookings made by 31 December 2026 for stays from 1 May to 31 October 2027. Kayak scores it 8.5/10 (382 reviews) and Tripadvi",
+   "section": "Iberostar Selection Playa de Muro Village"
+  },
+  "33": {
+   "kind": "u",
+   "text": "$616",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 616,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A family resort on Playa de Muro, in the north of Mallorca. Iberostar sells it from $334 a room a night with taxes, \"with an all-inclusive option\" of 3 restaurants and 4 bars, a water park with slides and the Star Camp kids' programme. Iberostar is offering up to 30% off for bookings made by 31 December 2026 for stays from 1 May to 31 October 2027. Kayak scores it 8.5/10 (382 reviews) and Tripadvi",
+   "section": "Iberostar Selection Playa de Muro Village"
+  },
+  "34": {
+   "kind": "u",
+   "text": "$708",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 708,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A family resort on Playa de Muro, in the north of Mallorca. Iberostar sells it from $334 a room a night with taxes, \"with an all-inclusive option\" of 3 restaurants and 4 bars, a water park with slides and the Star Camp kids' programme. Iberostar is offering up to 30% off for bookings made by 31 December 2026 for stays from 1 May to 31 October 2027. Kayak scores it 8.5/10 (382 reviews) and Tripadvi",
+   "section": "Iberostar Selection Playa de Muro Village"
+  },
+  "35": {
+   "kind": "u",
+   "text": "$410",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 410,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A 240-suite hotel in Palmanova, about 300 m from the beach (Logitravel), with bed and breakfast, half board and all-inclusive options and five restaurants. Kayak scores it 8.7/10 (391 reviews). Its prices disagree: the cheapest rate in the page body is $410 a night, while the page summary says \"from $214\"; the two-week average was $334 on weeknights and $586 at weekends (October 2026 copy). Octobe",
+   "section": "Zafiro Palace Palmanova"
+  },
+  "36": {
+   "kind": "u",
+   "text": "$214",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 214,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A 240-suite hotel in Palmanova, about 300 m from the beach (Logitravel), with bed and breakfast, half board and all-inclusive options and five restaurants. Kayak scores it 8.7/10 (391 reviews). Its prices disagree: the cheapest rate in the page body is $410 a night, while the page summary says \"from $214\"; the two-week average was $334 on weeknights and $586 at weekends (October 2026 copy). Octobe",
+   "section": "Zafiro Palace Palmanova"
+  },
+  "37": {
+   "kind": "u",
+   "text": "$334",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 334,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A 240-suite hotel in Palmanova, about 300 m from the beach (Logitravel), with bed and breakfast, half board and all-inclusive options and five restaurants. Kayak scores it 8.7/10 (391 reviews). Its prices disagree: the cheapest rate in the page body is $410 a night, while the page summary says \"from $214\"; the two-week average was $334 on weeknights and $586 at weekends (October 2026 copy). Octobe",
+   "section": "Zafiro Palace Palmanova"
+  },
+  "38": {
+   "kind": "u",
+   "text": "$586",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 586,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A 240-suite hotel in Palmanova, about 300 m from the beach (Logitravel), with bed and breakfast, half board and all-inclusive options and five restaurants. Kayak scores it 8.7/10 (391 reviews). Its prices disagree: the cheapest rate in the page body is $410 a night, while the page summary says \"from $214\"; the two-week average was $334 on weeknights and $586 at weekends (October 2026 copy). Octobe",
+   "section": "Zafiro Palace Palmanova"
+  },
+  "39": {
+   "kind": "u",
+   "text": "$525",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 525,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The only true all-inclusive on the Costa del Sol in this guide, and Time Out's best all-inclusive in Europe for 2026. Expedia says food and drink are included at its 9 restaurants and 8 bars, and counts 425 rooms on the beach west of Marbella. **It is closed from 8 November 2026 to 24 March 2027** (Expedia), so book it for spring to autumn. Kayak UK scores it 9.3/10 (83 reviews), with rooms from $",
+   "section": "Ikos Andalusia"
+  },
+  "40": {
+   "kind": "u",
+   "text": "$850",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 850,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The only true all-inclusive on the Costa del Sol in this guide, and Time Out's best all-inclusive in Europe for 2026. Expedia says food and drink are included at its 9 restaurants and 8 bars, and counts 425 rooms on the beach west of Marbella. **It is closed from 8 November 2026 to 24 March 2027** (Expedia), so book it for spring to autumn. Kayak UK scores it 9.3/10 (83 reviews), with rooms from $",
+   "section": "Ikos Andalusia"
+  },
+  "41": {
+   "kind": "u",
+   "text": "$917",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 917,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The only true all-inclusive on the Costa del Sol in this guide, and Time Out's best all-inclusive in Europe for 2026. Expedia says food and drink are included at its 9 restaurants and 8 bars, and counts 425 rooms on the beach west of Marbella. **It is closed from 8 November 2026 to 24 March 2027** (Expedia), so book it for spring to autumn. Kayak UK scores it 9.3/10 (83 reviews), with rooms from $",
+   "section": "Ikos Andalusia"
+  },
+  "42": {
+   "kind": "u",
+   "text": "$1,163",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1163,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "The only true all-inclusive on the Costa del Sol in this guide, and Time Out's best all-inclusive in Europe for 2026. Expedia says food and drink are included at its 9 restaurants and 8 bars, and counts 425 rooms on the beach west of Marbella. **It is closed from 8 November 2026 to 24 March 2027** (Expedia), so book it for spring to autumn. Kayak UK scores it 9.3/10 (83 reviews), with rooms from $",
+   "section": "Ikos Andalusia"
+  },
+  "43": {
+   "kind": "u",
+   "text": "$461",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 461,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A recently refurbished beach hotel on Marbella's Golden Mile, 3.4 km from the old town and 52 km from Málaga airport (Meliá). Meliá shows rooms from $461 a night and a 4.6/5 Google rating (2,721 reviews). Kayak scores it 8.7/10 (1,198 reviews), with averages of $561 on weeknights and $678 at weekends (October 2026 copy); February is cheapest and March dearest. No source lists an all-inclusive rate",
+   "section": "Don Pepe Gran Meliá"
+  },
+  "44": {
+   "kind": "u",
+   "text": "$561",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 561,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A recently refurbished beach hotel on Marbella's Golden Mile, 3.4 km from the old town and 52 km from Málaga airport (Meliá). Meliá shows rooms from $461 a night and a 4.6/5 Google rating (2,721 reviews). Kayak scores it 8.7/10 (1,198 reviews), with averages of $561 on weeknights and $678 at weekends (October 2026 copy); February is cheapest and March dearest. No source lists an all-inclusive rate",
+   "section": "Don Pepe Gran Meliá"
+  },
+  "45": {
+   "kind": "u",
+   "text": "$678",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 678,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A recently refurbished beach hotel on Marbella's Golden Mile, 3.4 km from the old town and 52 km from Málaga airport (Meliá). Meliá shows rooms from $461 a night and a 4.6/5 Google rating (2,721 reviews). Kayak scores it 8.7/10 (1,198 reviews), with averages of $561 on weeknights and $678 at weekends (October 2026 copy); February is cheapest and March dearest. No source lists an all-inclusive rate",
+   "section": "Don Pepe Gran Meliá"
+  },
+  "46": {
+   "kind": "u",
+   "text": "$480",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 480,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The old-money resort of the Golden Mile, about 2 miles from central Marbella, with golf, a beach club and a kids' club. Kayak scores it 9.4/10 (603 reviews). The cheapest night was $480, but the two-week average was $875 on weeknights and $1,787 at weekends. July is the dearest month (about $2,412 a night). Kayak disagrees with itself on the cheapest month: its table says December, its FAQ says Ja",
+   "section": "Marbella Club Hotel"
+  },
+  "47": {
+   "kind": "u",
+   "text": "$875",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 875,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The old-money resort of the Golden Mile, about 2 miles from central Marbella, with golf, a beach club and a kids' club. Kayak scores it 9.4/10 (603 reviews). The cheapest night was $480, but the two-week average was $875 on weeknights and $1,787 at weekends. July is the dearest month (about $2,412 a night). Kayak disagrees with itself on the cheapest month: its table says December, its FAQ says Ja",
+   "section": "Marbella Club Hotel"
+  },
+  "48": {
+   "kind": "u",
+   "text": "$1,787",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1787,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "The old-money resort of the Golden Mile, about 2 miles from central Marbella, with golf, a beach club and a kids' club. Kayak scores it 9.4/10 (603 reviews). The cheapest night was $480, but the two-week average was $875 on weeknights and $1,787 at weekends. July is the dearest month (about $2,412 a night). Kayak disagrees with itself on the cheapest month: its table says December, its FAQ says Ja",
+   "section": "Marbella Club Hotel"
+  },
+  "49": {
+   "kind": "u",
+   "text": "$2,412",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2412,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "The old-money resort of the Golden Mile, about 2 miles from central Marbella, with golf, a beach club and a kids' club. Kayak scores it 9.4/10 (603 reviews). The cheapest night was $480, but the two-week average was $875 on weeknights and $1,787 at weekends. July is the dearest month (about $2,412 a night). Kayak disagrees with itself on the cheapest month: its table says December, its FAQ says Ja",
+   "section": "Marbella Club Hotel"
+  },
+  "50": {
+   "kind": "u",
+   "text": "$577",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 577,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The old-money resort of the Golden Mile, about 2 miles from central Marbella, with golf, a beach club and a kids' club. Kayak scores it 9.4/10 (603 reviews). The cheapest night was $480, but the two-week average was $875 on weeknights and $1,787 at weekends. July is the dearest month (about $2,412 a night). Kayak disagrees with itself on the cheapest month: its table says December, its FAQ says Ja",
+   "section": "Marbella Club Hotel"
+  },
+  "51": {
+   "kind": "lu",
+   "text": "€5 ($5)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Masca**: a hamlet on a ridge in Tenerife's Teno mountains. Take bus 325 to Santiago del Teide and then minibus 355 to Masca; the bus from Los Gigantes costs about €5 ($5) (Wikivoyage). The gorge hike below needs a permit and booking.",
+   "section": "Places most visitors miss"
+  },
+  "52": {
+   "kind": "lu",
+   "text": "€43 ($47)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 43,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 47,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Mount Teide**: Spain's highest peak, in the middle of Tenerife. The cable car costs €43 ($47) return for adults and €21.50 ($23) for children aged 3 to 13; it runs 9am to 5pm until 31 December 2026, and the summit crater needs a separate permit (Volcano Teide). A [cable car tour](/go/t/mount-teide.html?s=spain-all-inclusive-resorts) adds transport from the coast.",
+   "section": "Places most visitors miss"
+  },
+  "53": {
+   "kind": "lu",
+   "text": "€21.50 ($23)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 21.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 23,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Mount Teide**: Spain's highest peak, in the middle of Tenerife. The cable car costs €43 ($47) return for adults and €21.50 ($23) for children aged 3 to 13; it runs 9am to 5pm until 31 December 2026, and the summit crater needs a separate permit (Volcano Teide). A [cable car tour](/go/t/mount-teide.html?s=spain-all-inclusive-resorts) adds transport from the coast.",
+   "section": "Places most visitors miss"
+  },
+  "54": {
+   "kind": "u",
+   "text": "$222",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 222,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**What is the cheapest all-inclusive resort in Spain?** Of the resorts we checked, Bahia Principe Explore Costa Adeje in Tenerife, from $222 a room a night and $302 on an average weeknight (Kayak, October 2026).",
+   "section": "Frequently asked questions"
+  },
+  "55": {
+   "kind": "u",
+   "text": "$302",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 302,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**What is the cheapest all-inclusive resort in Spain?** Of the resorts we checked, Bahia Principe Explore Costa Adeje in Tenerife, from $222 a room a night and $302 on an average weeknight (Kayak, October 2026).",
+   "section": "Frequently asked questions"
+  },
+  "56": {
+   "kind": "u",
+   "text": "$480",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 480,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Marbella Club all-inclusive?** No. No source we checked sells it all-inclusive. Its rooms cost from $480 a night, with a weeknight average of $875 (Kayak).",
+   "section": "Frequently asked questions"
+  },
+  "57": {
+   "kind": "u",
+   "text": "$875",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 875,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Marbella Club all-inclusive?** No. No source we checked sells it all-inclusive. Its rooms cost from $480 a night, with a weeknight average of $875 (Kayak).",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "14 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0855 (ECB reference rate, 10 December 2026)"
+  }
+ }
+}

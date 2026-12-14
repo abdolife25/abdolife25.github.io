@@ -241,7 +241,12 @@
       "plan": "Coverage tab, Italy: 'Splurge post'. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'all inclusive resorts italy' and 'italy all inclusive' 1K-10K (Medium). Ahrefs KD (US): all inclusive resorts italy 0.",
       "title": "All-Inclusive Resorts in Italy 2027: Splurge Picks Worth the Money",
       "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Link to /italy-trip-cost.html. Currency EUR.",
-      "status": "todo"
+      "status": "done",
+      "claimedAt": "2026-12-14T06:13:08.831Z",
+      "doneAt": "2026-12-14T06:20:29.761Z",
+      "prices": 53,
+      "photos": "needed",
+      "note": "7 resorts in two groups: 4 true all-inclusives (Grand Palladium Sicilia, Mangia's Selinunte, Mangia's Himera, Club Med Cefalu) taken from It's All Inclusive's 2026 ranking (reviewed Sep 2026; per-person prices, dates/room not stated), and 3 luxury non-all-inclusive picks kept from the old post (Verdura, Borgo Egnazia, Forte Village) with Kayak prices (stored copies Oct-Dec 2026) and Mr & Mrs Smith. Table ordered by price (no single site scores all 7). Dropped as not all-inclusive and not price-checked: Lefay, Baia di Chia, Tremezzo, Villa d'Este, San Domenico Palace, Hotel Caruso. Conflicts shown: Pickyourtrail prices for Verdura (EUR284) and Borgo Egnazia (EUR327) far below Kayak/Mr & Mrs Smith; Kayak US vs UK disagree on Grand Palladium cheapest month; Club Med kids' club (none per Thomas Cook/BA FAQ vs promo block). No all-inclusive price found for Forte Village (half board; full-board Easter 2026 package EUR620 pp/2 nights, Luxuo). No Club Med official price (date-gated). FX EUR 1.0855 (ECB 10 Dec via Pound Sterling Live); 39 USD-sourced prices marked native USD. Selinunte Tiqets entry added to tiqets.json. 5 credited Commons photos (Cefalu x2, Selinunte, Sciacca, Nora); still needed: Borgo Egnazia/Savelletri (Commons results were political summit photos), Campofelice di Roccella beach, Forte Village/Santa Margherita di Pula, Egnazia ruins (searches failed). tiqets-links.mjs again re-added Museum of the Future to the Dubai budget post; reverted. Italy trip-cost link updated."
     },
     {
       "id": 16,
@@ -253,7 +258,12 @@
       "plan": "Coverage tab, Spain: 'Splurge post'. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'all inclusive resorts spain' and 'spain all inclusive' 1K-10K (High). Ahrefs KD (US): all inclusive resorts spain 2.",
       "title": "All-Inclusive Resorts in Spain 2027: Splurge Picks Worth the Money",
       "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Keep the existing Tiqets links that fit. Link to /spain-trip-cost.html. Currency EUR.",
-      "status": "todo"
+      "status": "done",
+      "claimedAt": "2026-12-14T07:12:37.000Z",
+      "doneAt": "2026-12-14T07:24:07.000Z",
+      "prices": 57,
+      "photos": "needed",
+      "note": "8 properties: 5 all-inclusive or with an all-inclusive board (Bahia Principe Explore Costa Adeje and Explore Fantasia in Tenerife, Calimera Fido Gardens, Iberostar Selection Playa de Muro Village and Zafiro Palace Palmanova in Mallorca), Ikos Andalusia (added: Time Out best all-inclusive in Europe 2026; closed 8 Nov 2026-24 Mar 2027 per Expedia), and 2 Marbella hotels kept as clearly labelled not-all-inclusive (Marbella Club, Don Pepe Gran Melia). Renames found: Fantasia -> Explore Fantasia (Hyatt Inclusive Collection), Sunlight Costa Adeje -> Explore Costa Adeje, Hotel Cala d'Or Gardens -> Calimera Fido Gardens. Dropped: Sunlight Tenerife (now Escape Tenerife, adults-only, breakfast), Sunlight Coral Playa (now adults-only, no all-inclusive found), Explore San Felipe (meal plan unverified). Prices from Kayak (Fantasia, Marbella Club, live 12-14 Dec; Costa Adeje, Zafiro, Playa de Muro, Don Pepe, Ikos are stored copies Oct 2026), Iberostar, Melia, easyJet, Time Out. No single site scores all, so table is ordered by price. Conflicts shown: Zafiro from $214 vs $410 (Kayak meta vs body); Marbella Club cheapest month Dec vs Jan (Kayak). GBP prices (Kayak UK, Time Out, easyJet) converted at BoE 1.2932 and stored as native USD; FX EUR 1.0855 (ECB 10 Dec). Old Tiqets links kept that fit: Alhambra, Palma Cathedral, Loro Parque, Mount Teide (added manually; tiqets-links.mjs doesn't map 'ic' to this path). Spain trip-cost page now links here. 6 Commons photos (Palmanova hero, Cala d'Or, Playa de Muro, s'Albufera, Mondrago, Masca); still needed: Golf del Sur/Fantasia area, Playa Paraiso, Estepona, Marbella Golden Mile, Casares (searches failed or showed culverts/streets). tiqets-links.mjs again re-added Museum of the Future to the Dubai budget post; reverted."
     },
     {
       "id": 17,
@@ -265,7 +275,11 @@
       "plan": "Content Plan #105 (week 13, demand 5,919): 'Rebuild the old post; keep its URL working.' Keywords: 'best beaches in Italy' 50,000/mo. Ahrefs KD (US): best beaches in italy 0.",
       "title": "Best Beaches in Italy: Easy to Reach, Honest Costs",
       "must": "Beaches ranked, how to get there by public transport, costs (lido sunbeds vs free beach), best months, crowds, FAQ. Currency EUR.",
-      "status": "todo"
+      "status": "done",
+      "claimedAt": "2026-12-14T08:12:44.785Z",
+      "doneAt": "2026-12-14T08:27:31.171Z",
+      "prices": 64,
+      "note": "9 beaches. Ranks 1-3 from Tripadvisor's 2026 Travellers' Choice world list (La Pelosa 8th, Spiaggia dei Conigli 18th, La Cinta 24th; reviews Dec 2024-Dec 2025, via Il Fatto Quotidiano and greenMe). Ranks 4-9 are the old post's beaches, ordered by public-transport day-trip cost from the nearest city (Isola Bella, Positano, Polignano, Monterosso, San Vito Lo Capo, Cala Goloritze), because no single source rates them all; time needed is our estimate. Access fees and caps are the 2026 season's (SiViaggia Jul 2026, Euronews Jun 2026); 2027 rules not yet published, page says so. Lido costs from Altroconsumo's Aug 2026 survey (10 towns, weekly) and Federconsumatori's daily pass EUR37.35. Conflicts shown: Lampedusa ferry from EUR42 (Openferry) vs EUR47.88 (Ferryhopper). Not found: Olbia-San Teodoro bus fare, Lampedusa local bus fare, San Vito lido price; San Vito bus only in USD (Busbud, marked native USD). Cinque Terre single fares from cinqueterre-travel.com (third party; official FAQ page blocked). Positano SITA EUR2.40 rests on BlueKeys citing the May 2024 Unico Campania band. FX EUR 1.0855 (ECB 10 Dec, as item 15). 10 credited Commons photos (all 9 beaches + Cala Brandinchi). No Tiqets/Klook product fits beaches; Hostelworld + GetRentACar CTAs, Compensair tip. Italy trip-cost link updated. tiqets-links.mjs again re-added Museum of the Future to the Dubai budget post; reverted."
     },
     {
       "id": 18,
@@ -277,7 +291,11 @@
       "plan": "Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'cheapest places to travel', 'cheapest countries to visit', 'cheap travel destinations' 10K-100K each (Low competition). Ahrefs KD (US): cheapest places to travel 28, cheapest countries to visit 26.",
       "title": "Cheapest Places to Travel in 2027: Real Daily Costs from Our Guides",
       "must": "Rank only destinations we have a guide for; each with daily tight-budget and mid-range cost and a link. Currency USD.",
-      "status": "todo"
+      "status": "done",
+      "claimedAt": "2026-12-14T09:12:40.123Z",
+      "doneAt": "2026-12-14T09:17:53.635Z",
+      "prices": 119,
+      "note": "19 destinations, every one with a full guide. Ranked by each guide's tight-budget per-day figure (middle of the range where a range is given); mid-range and 7-day tight totals shown too. Figures copied from the guides' price databases (checked 17 Nov-14 Dec 2026); today's independent cross-check: Hostelworld cheapest-countries list (updated 5 Nov 2026: Nepal $25-30, India $20-30). HelloSafe 2026 ranking not used: its data is from March 2025, in CAD. Thailand and Bali guides give no 7-day total (shown as not given). Added USD as a currency in the price scripts (extract/lib/apply) for dollar-only pages; all items native USD. OWNER: this page's numbers are copies, so the monthly price run updates them separately from the guides and they can drift; a cross-post price reference would fix that. 7 credited Commons photos (Patan, Wat Chedi Luang, central Hanoi, Jatiluwih, Banteay Srei, Varanasi, Sibiu). No Tiqets/Klook product fits a roundup; Hostelworld + Ovago CTAs, Compensair tip. 7 internal links to the old URL updated."
     },
     {
       "id": 19,
@@ -287,7 +305,9 @@
       "plan": "",
       "title": "",
       "must": "SPARE SLOT: redo any item marked failed or left claimed; if none, mark done.",
-      "status": "todo"
+      "status": "done",
+      "claimedAt": "2026-12-14T10:12:50.000Z",
+      "reason": "Spare slot: checked 14 Dec 2026, no item was failed or left claimed (items 1-18 all done), so nothing to redo."
     },
     {
       "id": 20,
@@ -297,7 +317,10 @@
       "plan": "",
       "title": "",
       "must": "FINAL QA: clean build; every redirect line resolves; grep src for links to deleted old URLs and fix them; every new post has a src/data/prices JSON and node scripts/prices/apply.mjs runs clean; write docs/rewrite-report.md (one line per item: URL, plan row, prices in DB, photos). Also check photos site-wide: no image file used by two posts, and no near-identical pair (pip install imagehash; phash distance 8 or less), then replace any found with new free photos.",
-      "status": "todo"
+      "status": "done",
+      "claimedAt": "2026-12-14T11:12:49.000Z",
+      "doneAt": "2026-12-14T11:16:13.000Z",
+      "note": "Final QA, 14 Dec 2026. Clean build (182 pages). 64 redirects: all targets exist, no chains. No built links to deleted URLs. Fixed: /plans/nepal.pdf and /plans/romania.pdf were missing (404 on /plans.html) and are now generated; Romania price DB orphan #73 removed. apply.mjs clean (0 flagged). 18 pages, 1,365 prices. Photos: no file shared between posts, no near-identical pair (pHash <=8, closest 16), so nothing replaced. tiqets-links.mjs now skips closed venues (Museum of the Future issue resolved). Test merge into origin/main had no conflicts. Report: docs/rewrite-report.md."
     }
   ]
 }

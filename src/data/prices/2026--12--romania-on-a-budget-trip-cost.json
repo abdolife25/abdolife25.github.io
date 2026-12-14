@@ -1729,28 +1729,6 @@
    "context": "**Is Romania cheap to visit?** Yes, by European standards. Hostel beds start at about $11 in Bucharest and a cheap restaurant meal costs about 42 lei ($9).",
    "section": "Frequently asked questions"
   },
-  "73": {
-   "kind": "lu",
-   "text": "75 lei ($15)",
-   "tpl": "{0} lei (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 75,
-     "dec": 0,
-     "comma": false
-    },
-    {
-     "side": "usd",
-     "v": 15,
-     "dec": 0,
-     "comma": false
-    }
-   ],
-   "where": "body",
-   "context": "**How much is the train from Bucharest to Brașov?** About 75 lei ($15) on the InterRegio, including the seat reservation. The trip takes about 2 hours 30 minutes.",
-   "section": "Frequently asked questions"
-  },
   "74": {
    "kind": "lu",
    "text": "100 lei ($20)",

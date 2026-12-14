@@ -5,7 +5,7 @@ import { amountRegex, templateOf } from './lib.mjs';
 
 const POSTS = 'src/content/posts', DB = 'src/data/prices';
 const files = process.argv.slice(2);
-const CUR = [['€1', 'EUR'], ['pesos', 'MXN'], ['dirhams', 'AED'], ['EGP', 'EGP'], ['₹', 'INR'], ['¥', 'JPY'], ['rupiah', 'IDR'], ['lei', 'RON'], ['NPR', 'NPR'], ['riel', 'KHR'], ['baht', 'THB'], ['dong', 'VND'], ['£1', 'GBP'], ['CAD', 'CAD'], ['NOK', 'NOK']];
+const CUR = [['$1 = $1', 'USD'], ['€1', 'EUR'], ['pesos', 'MXN'], ['dirhams', 'AED'], ['EGP', 'EGP'], ['₹', 'INR'], ['¥', 'JPY'], ['rupiah', 'IDR'], ['lei', 'RON'], ['NPR', 'NPR'], ['riel', 'KHR'], ['baht', 'THB'], ['dong', 'VND'], ['£1', 'GBP'], ['CAD', 'CAD'], ['NOK', 'NOK']];
 
 for (const f of files) {
   const file = path.join(POSTS, f); let src = fs.readFileSync(file, 'utf8');
@@ -50,6 +50,8 @@ for (const f of files) {
       }
       // fees set in dollars (visas) do not move with the local currency
       if (kind === 'u' && /visa/i.test(text.slice(Math.max(0, a - 90), a))) it.native = 'USD';
+      // dollar-only pages (roundups built from our guides' dollar figures) never convert
+      if (cur === 'USD') it.native = 'USD';
       items[id] = it; out += text.slice(last, a) + `{{p:${id}}}`; last = b;
     }
     return out + text.slice(last);

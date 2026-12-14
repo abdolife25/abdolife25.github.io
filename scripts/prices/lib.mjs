@@ -19,6 +19,7 @@ export const LOCAL = {
   GBP: String.raw`£(?:${N})(?:–£?(?:${N}))?`,
   CAD: String.raw`CAD ?(?:${N})(?:–(?:${N}))?`,
   NOK: String.raw`NOK ?(?:${N})(?:–(?:${N}))?`,
+  USD: String.raw`(?!)`, // dollar-only pages: no local amounts
 };
 export const USD = String.raw`(?:US)?\$(?:${N})(?:–\$?(?:${N}))?`;
 const SOFT = String.raw`(?:about |around |roughly |approx\. |approximately |under |over |from )?`;

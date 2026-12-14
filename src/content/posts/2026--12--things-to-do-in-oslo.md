@@ -164,4 +164,4 @@ For more of Europe on a budget see our [Croatia trip cost](/croatia-trip-cost.ht
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
-For more low-cost trips, see our list of the [cheapest destinations](/2024/08/top-10-cheapest-destinations.html).
+For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).

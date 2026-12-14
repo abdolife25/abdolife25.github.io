@@ -1,0 +1,1811 @@
+{
+ "post": "2026--12--best-beaches-in-italy",
+ "path": "/best-beaches-in-italy.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0855,
+  "text": "about €1 = $1.0855 (ECB reference rate, 10 December 2026)",
+  "date": "2026-12-14"
+ },
+ "checked": "2026-12-14",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "€4 ($4.34)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.34,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best beaches in Italy cost little to reach by public transport: a train from Bari to Polignano a Mare is about €4 ($4.34), a bus from Sorrento to Positano €2.40 ($2.61), and La Pelosa's entry fee €3.50 ($3.80), while a lido (paid beach club) umbrella and two sunbeds averages €37.35 ($41) a day.** Free beaches cost nothing, so the lido is the biggest cost you choose.",
+   "section": ""
+  },
+  "2": {
+   "kind": "lu",
+   "text": "€2.40 ($2.61)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.61,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best beaches in Italy cost little to reach by public transport: a train from Bari to Polignano a Mare is about €4 ($4.34), a bus from Sorrento to Positano €2.40 ($2.61), and La Pelosa's entry fee €3.50 ($3.80), while a lido (paid beach club) umbrella and two sunbeds averages €37.35 ($41) a day.** Free beaches cost nothing, so the lido is the biggest cost you choose.",
+   "section": ""
+  },
+  "3": {
+   "kind": "lu",
+   "text": "€3.50 ($3.80)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.8,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best beaches in Italy cost little to reach by public transport: a train from Bari to Polignano a Mare is about €4 ($4.34), a bus from Sorrento to Positano €2.40 ($2.61), and La Pelosa's entry fee €3.50 ($3.80), while a lido (paid beach club) umbrella and two sunbeds averages €37.35 ($41) a day.** Free beaches cost nothing, so the lido is the biggest cost you choose.",
+   "section": ""
+  },
+  "4": {
+   "kind": "lu",
+   "text": "€37.35 ($41)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 37.35,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 41,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best beaches in Italy cost little to reach by public transport: a train from Bari to Polignano a Mare is about €4 ($4.34), a bus from Sorrento to Positano €2.40 ($2.61), and La Pelosa's entry fee €3.50 ($3.80), while a lido (paid beach club) umbrella and two sunbeds averages €37.35 ($41) a day.** Free beaches cost nothing, so the lido is the biggest cost you choose.",
+   "section": ""
+  },
+  "5": {
+   "kind": "lu",
+   "text": "€5 ($5.43)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.43,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | La Pelosa, Stintino (Sardinia) | 8th in the world, Tripadvisor 2026 | Bus from Alghero, from €5 ($5.43), 1 change | €3.50 ($3.80), book online | Full day |",
+   "section": "The best beaches in Italy, ranked",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 2,
+    "col": 3,
+    "label": "1",
+    "head": [
+     "Rank",
+     "Beach",
+     "Why",
+     "Getting there",
+     "Fees",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "6": {
+   "kind": "lu",
+   "text": "€3.50 ($3.80)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.8,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | La Pelosa, Stintino (Sardinia) | 8th in the world, Tripadvisor 2026 | Bus from Alghero, from €5 ($5.43), 1 change | €3.50 ($3.80), book online | Full day |",
+   "section": "The best beaches in Italy, ranked",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 2,
+    "col": 4,
+    "label": "1",
+    "head": [
+     "Rank",
+     "Beach",
+     "Why",
+     "Getting there",
+     "Fees",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "lu",
+   "text": "€42 ($46)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 42,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 46,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Spiaggia dei Conigli, Lampedusa (Sicily) | 18th in the world, Tripadvisor 2026 | Ferry from Porto Empedocle from €42 ($46), then 5 km by bus or scooter | Free, booking needed | Half day (one shift) |",
+   "section": "The best beaches in Italy, ranked",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 3,
+    "col": 3,
+    "label": "2",
+    "head": [
+     "Rank",
+     "Beach",
+     "Why",
+     "Getting there",
+     "Fees",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "lu",
+   "text": "€2 ($2.17)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.17,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Isola Bella, Taormina (Sicily) | Cheapest day out on this list | ASM bus from Taormina-Giardini station, €2 ($2.17) | Beach free; island reserve €6 ($6.51) | Half day |",
+   "section": "The best beaches in Italy, ranked",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 5,
+    "col": 3,
+    "label": "4",
+    "head": [
+     "Rank",
+     "Beach",
+     "Why",
+     "Getting there",
+     "Fees",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "lu",
+   "text": "€6 ($6.51)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6.51,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Isola Bella, Taormina (Sicily) | Cheapest day out on this list | ASM bus from Taormina-Giardini station, €2 ($2.17) | Beach free; island reserve €6 ($6.51) | Half day |",
+   "section": "The best beaches in Italy, ranked",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 5,
+    "col": 4,
+    "label": "4",
+    "head": [
+     "Rank",
+     "Beach",
+     "Why",
+     "Getting there",
+     "Fees",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "lu",
+   "text": "€2.40 ($2.61)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.61,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Spiaggia Grande, Positano (Amalfi Coast) | Cheap SITA bus | SITA bus from Sorrento, €2.40 ($2.61) | Free section; lido €20–35 ($22–38) | Half day |",
+   "section": "The best beaches in Italy, ranked",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 6,
+    "col": 3,
+    "label": "5",
+    "head": [
+     "Rank",
+     "Beach",
+     "Why",
+     "Getting there",
+     "Fees",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "lu",
+   "text": "€20–35 ($22–38)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Spiaggia Grande, Positano (Amalfi Coast) | Cheap SITA bus | SITA bus from Sorrento, €2.40 ($2.61) | Free section; lido €20–35 ($22–38) | Half day |",
+   "section": "The best beaches in Italy, ranked",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 6,
+    "col": 4,
+    "label": "5",
+    "head": [
+     "Rank",
+     "Beach",
+     "Why",
+     "Getting there",
+     "Fees",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "lu",
+   "text": "€3–4 ($3.26–4.34)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.26,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.34,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 6 | Lama Monachile, Polignano a Mare (Puglia) | Short, cheap train | Train from Bari, €3–4 ($3.26–4.34), 23–43 min | Free | Half day |",
+   "section": "The best beaches in Italy, ranked",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 7,
+    "col": 3,
+    "label": "6",
+    "head": [
+     "Rank",
+     "Beach",
+     "Why",
+     "Getting there",
+     "Fees",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "lu",
+   "text": "€5–10 ($5.43–11)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.43,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 7 | Monterosso al Mare (Cinque Terre) | Train along the coast | Train from La Spezia, single €5–10 ($5.43–11) | Free sections | Half day |",
+   "section": "The best beaches in Italy, ranked",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 8,
+    "col": 3,
+    "label": "7",
+    "head": [
+     "Rank",
+     "Beach",
+     "Why",
+     "Getting there",
+     "Fees",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "u",
+   "text": "$12",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 8 | San Vito Lo Capo (Sicily) | Long sandy bay near Palermo | Russo bus from Palermo, from $12, about 2 hours | Free sections | Full day |",
+   "section": "The best beaches in Italy, ranked",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 9,
+    "col": 3,
+    "label": "8",
+    "head": [
+     "Rank",
+     "Beach",
+     "Why",
+     "Getting there",
+     "Fees",
+     "Time"
+    ],
+    "total": false
+   },
+   "native": "USD"
+  },
+  "15": {
+   "kind": "lu",
+   "text": "€7 ($7.60)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 9 | Cala Goloritzè, Baunei (Sardinia) | Walk-in only cove | Car to the Golgo plateau, then about 2 hours' walk down | €7 ($7.60), 250 at once | Full day |",
+   "section": "The best beaches in Italy, ranked",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 10,
+    "col": 4,
+    "label": "9",
+    "head": [
+     "Rank",
+     "Beach",
+     "Why",
+     "Getting there",
+     "Fees",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€3.50 ($3.80)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.8,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. La Pelosa, Stintino.** Tripadvisor's 2026 list puts it 8th in the world, the highest Italian beach. In the 2026 season (15 May to 15 October) you had to book online and pay €3.50 ($3.80); children under 12 went free, and one booking covered up to 4 people, according to SiViaggia. The cap is 1,500 people a day. You must put a mat under your towel, and Euronews reported on-the-spot fines of up ",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€100 ($109)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 109,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. La Pelosa, Stintino.** Tripadvisor's 2026 list puts it 8th in the world, the highest Italian beach. In the 2026 season (15 May to 15 October) you had to book online and pay €3.50 ($3.80); children under 12 went free, and one booking covered up to 4 people, according to SiViaggia. The cap is 1,500 people a day. You must put a mat under your towel, and Euronews reported on-the-spot fines of up ",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€5 ($5.43)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.43,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. La Pelosa, Stintino.** Tripadvisor's 2026 list puts it 8th in the world, the highest Italian beach. In the 2026 season (15 May to 15 October) you had to book online and pay €3.50 ($3.80); children under 12 went free, and one booking covered up to 4 people, according to SiViaggia. The cap is 1,500 people a day. You must put a mat under your towel, and Euronews reported on-the-spot fines of up ",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€42 ($46)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 42,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 46,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Spiaggia dei Conigli, Lampedusa.** 18th in the world on the same list. Entry is free, but in summer you book a shift at prenotazionespiaggiaconigli.it: 08:30–13:30 or 14:30–19:30, with up to 550 people a shift (SiViaggia, Nomado). SiViaggia says the 2026 rules allowed one entry a week, for up to 2 people, and the gates closed at 09:30 and 15:30. The beach is about 5 km from Lampedusa town, th",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€47.88 ($52)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 47.88,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 52,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Spiaggia dei Conigli, Lampedusa.** 18th in the world on the same list. Entry is free, but in summer you book a shift at prenotazionespiaggiaconigli.it: 08:30–13:30 or 14:30–19:30, with up to 550 people a shift (SiViaggia, Nomado). SiViaggia says the 2026 rules allowed one entry a week, for up to 2 people, and the gates closed at 09:30 and 15:30. The beach is about 5 km from Lampedusa town, th",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€2 ($2.17)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.17,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. Isola Bella, Taormina.** The beach below Taormina is free. Trenitalia sells the ASM bus from Taormina-Giardini station to Isola Bella for €2 ($2.17). From Taormina town the cable car costs €8 ($8.68) single or €15 ($16) return since 1 August 2026, according to Spiagge.it. The island itself is a nature reserve: €6 ($6.51), free under 18, open 20 June to 31 August 2026 from 09:00 to 19:45 and c",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€8 ($8.68)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.68,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. Isola Bella, Taormina.** The beach below Taormina is free. Trenitalia sells the ASM bus from Taormina-Giardini station to Isola Bella for €2 ($2.17). From Taormina town the cable car costs €8 ($8.68) single or €15 ($16) return since 1 August 2026, according to Spiagge.it. The island itself is a nature reserve: €6 ($6.51), free under 18, open 20 June to 31 August 2026 from 09:00 to 19:45 and c",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€15 ($16)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. Isola Bella, Taormina.** The beach below Taormina is free. Trenitalia sells the ASM bus from Taormina-Giardini station to Isola Bella for €2 ($2.17). From Taormina town the cable car costs €8 ($8.68) single or €15 ($16) return since 1 August 2026, according to Spiagge.it. The island itself is a nature reserve: €6 ($6.51), free under 18, open 20 June to 31 August 2026 from 09:00 to 19:45 and c",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "€6 ($6.51)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6.51,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. Isola Bella, Taormina.** The beach below Taormina is free. Trenitalia sells the ASM bus from Taormina-Giardini station to Isola Bella for €2 ($2.17). From Taormina town the cable car costs €8 ($8.68) single or €15 ($16) return since 1 August 2026, according to Spiagge.it. The island itself is a nature reserve: €6 ($6.51), free under 18, open 20 June to 31 August 2026 from 09:00 to 19:45 and c",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€20–25 ($22–27)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. Isola Bella, Taormina.** The beach below Taormina is free. Trenitalia sells the ASM bus from Taormina-Giardini station to Isola Bella for €2 ($2.17). From Taormina town the cable car costs €8 ($8.68) single or €15 ($16) return since 1 August 2026, according to Spiagge.it. The island itself is a nature reserve: €6 ($6.51), free under 18, open 20 June to 31 August 2026 from 09:00 to 19:45 and c",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€20–35 ($22–38)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. Spiaggia Grande, Positano.** Part of the beach is free and part is lidos. BlueKeys (November 2026) gives €20–35 ($22–38) a person a day for a sunbed and umbrella, up to about €50 ($54) for the front row. The SITA bus from Sorrento costs €2.40 ($2.61) and takes about 40 minutes; a 24-hour COSTIERASITA pass is €10 ($11) (positano.com). From Naples airport, the Curreri coach to Sorrento is €13 (",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "€50 ($54)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 54,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. Spiaggia Grande, Positano.** Part of the beach is free and part is lidos. BlueKeys (November 2026) gives €20–35 ($22–38) a person a day for a sunbed and umbrella, up to about €50 ($54) for the front row. The SITA bus from Sorrento costs €2.40 ($2.61) and takes about 40 minutes; a 24-hour COSTIERASITA pass is €10 ($11) (positano.com). From Naples airport, the Curreri coach to Sorrento is €13 (",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "€2.40 ($2.61)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.61,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. Spiaggia Grande, Positano.** Part of the beach is free and part is lidos. BlueKeys (November 2026) gives €20–35 ($22–38) a person a day for a sunbed and umbrella, up to about €50 ($54) for the front row. The SITA bus from Sorrento costs €2.40 ($2.61) and takes about 40 minutes; a 24-hour COSTIERASITA pass is €10 ($11) (positano.com). From Naples airport, the Curreri coach to Sorrento is €13 (",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "29": {
+   "kind": "lu",
+   "text": "€10 ($11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. Spiaggia Grande, Positano.** Part of the beach is free and part is lidos. BlueKeys (November 2026) gives €20–35 ($22–38) a person a day for a sunbed and umbrella, up to about €50 ($54) for the front row. The SITA bus from Sorrento costs €2.40 ($2.61) and takes about 40 minutes; a 24-hour COSTIERASITA pass is €10 ($11) (positano.com). From Naples airport, the Curreri coach to Sorrento is €13 (",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "30": {
+   "kind": "lu",
+   "text": "€13 ($14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. Spiaggia Grande, Positano.** Part of the beach is free and part is lidos. BlueKeys (November 2026) gives €20–35 ($22–38) a person a day for a sunbed and umbrella, up to about €50 ($54) for the front row. The SITA bus from Sorrento costs €2.40 ($2.61) and takes about 40 minutes; a 24-hour COSTIERASITA pass is €10 ($11) (positano.com). From Naples airport, the Curreri coach to Sorrento is €13 (",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "31": {
+   "kind": "lu",
+   "text": "€3–4 ($3.26–4.34)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.26,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.34,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Lama Monachile, Polignano a Mare.** A small free cove under the old town. Regional trains from Bari cost €3–4 ($3.26–4.34) and take 23–43 minutes, about 30 a day (Omio, checked for 15 December 2026).",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "32": {
+   "kind": "lu",
+   "text": "€5 ($5.43)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.43,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Monterosso al Mare.** The northernmost Cinque Terre village, with free and paid stretches of beach. A single train ticket in 2026 cost €5 ($5.43) on weekdays in March, April, May and October, €8 ($8.68) in June and September, and €10 ($11) in July, August and on weekends (cinqueterre-travel.com). The Cinque Terre Card Treno costs €22–35 ($24–38) a day for adults, depending on the date (lecinq",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "33": {
+   "kind": "lu",
+   "text": "€8 ($8.68)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.68,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Monterosso al Mare.** The northernmost Cinque Terre village, with free and paid stretches of beach. A single train ticket in 2026 cost €5 ($5.43) on weekdays in March, April, May and October, €8 ($8.68) in June and September, and €10 ($11) in July, August and on weekends (cinqueterre-travel.com). The Cinque Terre Card Treno costs €22–35 ($24–38) a day for adults, depending on the date (lecinq",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "34": {
+   "kind": "lu",
+   "text": "€10 ($11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Monterosso al Mare.** The northernmost Cinque Terre village, with free and paid stretches of beach. A single train ticket in 2026 cost €5 ($5.43) on weekdays in March, April, May and October, €8 ($8.68) in June and September, and €10 ($11) in July, August and on weekends (cinqueterre-travel.com). The Cinque Terre Card Treno costs €22–35 ($24–38) a day for adults, depending on the date (lecinq",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "35": {
+   "kind": "lu",
+   "text": "€22–35 ($24–38)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Monterosso al Mare.** The northernmost Cinque Terre village, with free and paid stretches of beach. A single train ticket in 2026 cost €5 ($5.43) on weekdays in March, April, May and October, €8 ($8.68) in June and September, and €10 ($11) in July, August and on weekends (cinqueterre-travel.com). The Cinque Terre Card Treno costs €22–35 ($24–38) a day for adults, depending on the date (lecinq",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "36": {
+   "kind": "u",
+   "text": "$12",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. San Vito Lo Capo.** A long sandy bay in north-west Sicily. Russo runs about 16 buses a day from Palermo, from $12, in about 2 hours (Busbud, checked for 14 December 2026).",
+   "section": "The best beaches in Italy, ranked",
+   "native": "USD"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "€7 ($7.60)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Cala Goloritzè, Baunei.** A white-pebble cove you can only walk to: about 2 hours down from the Golgo plateau, with a steep last stretch, and boats may not land (idealista, June 2026). In 2026 it cost €7 ($7.60) for adults, with up to 250 people at once, booked online or in the Heart of Sardinia app (SiViaggia). There is no bus to the trailhead, so you need a car.",
+   "section": "The best beaches in Italy, ranked"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "€340 ($369)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 340,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 369,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Alassio (Liguria) | €340 ($369) |",
+   "section": "What a beach day costs: lido or free beach",
+   "table": {
+    "t": 77,
+    "kind": "other",
+    "row": 2,
+    "col": 1,
+    "label": "Alassio (Liguria)",
+    "head": [
+     "Town",
+     "Week, umbrella + 2 sunbeds"
+    ],
+    "total": false
+   }
+  },
+  "39": {
+   "kind": "lu",
+   "text": "€324 ($352)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 324,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 352,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Gallipoli (Puglia) | €324 ($352) |",
+   "section": "What a beach day costs: lido or free beach",
+   "table": {
+    "t": 77,
+    "kind": "other",
+    "row": 3,
+    "col": 1,
+    "label": "Gallipoli (Puglia)",
+    "head": [
+     "Town",
+     "Week, umbrella + 2 sunbeds"
+    ],
+    "total": false
+   }
+  },
+  "40": {
+   "kind": "lu",
+   "text": "€274 ($297)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 274,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 297,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Alghero (Sardinia) | €274 ($297) |",
+   "section": "What a beach day costs: lido or free beach",
+   "table": {
+    "t": 77,
+    "kind": "other",
+    "row": 4,
+    "col": 1,
+    "label": "Alghero (Sardinia)",
+    "head": [
+     "Town",
+     "Week, umbrella + 2 sunbeds"
+    ],
+    "total": false
+   }
+  },
+  "41": {
+   "kind": "lu",
+   "text": "€237 ($257)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 237,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 257,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Taormina–Giardini Naxos (Sicily) | €237 ($257) |",
+   "section": "What a beach day costs: lido or free beach",
+   "table": {
+    "t": 77,
+    "kind": "other",
+    "row": 5,
+    "col": 1,
+    "label": "Taormina–Giardini Naxos (Sicily)",
+    "head": [
+     "Town",
+     "Week, umbrella + 2 sunbeds"
+    ],
+    "total": false
+   }
+  },
+  "42": {
+   "kind": "lu",
+   "text": "€232 ($252)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 232,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 252,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Viareggio (Tuscany) | €232 ($252) |",
+   "section": "What a beach day costs: lido or free beach",
+   "table": {
+    "t": 77,
+    "kind": "other",
+    "row": 6,
+    "col": 1,
+    "label": "Viareggio (Tuscany)",
+    "head": [
+     "Town",
+     "Week, umbrella + 2 sunbeds"
+    ],
+    "total": false
+   }
+  },
+  "43": {
+   "kind": "lu",
+   "text": "€158 ($172)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 158,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 172,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Rimini (Emilia-Romagna) | €158 ($172) |",
+   "section": "What a beach day costs: lido or free beach",
+   "table": {
+    "t": 77,
+    "kind": "other",
+    "row": 7,
+    "col": 1,
+    "label": "Rimini (Emilia-Romagna)",
+    "head": [
+     "Town",
+     "Week, umbrella + 2 sunbeds"
+    ],
+    "total": false
+   }
+  },
+  "44": {
+   "kind": "lu",
+   "text": "€157 ($170)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 157,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 170,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Lignano (Friuli) | €157 ($170) |",
+   "section": "What a beach day costs: lido or free beach",
+   "table": {
+    "t": 77,
+    "kind": "other",
+    "row": 8,
+    "col": 1,
+    "label": "Lignano (Friuli)",
+    "head": [
+     "Town",
+     "Week, umbrella + 2 sunbeds"
+    ],
+    "total": false
+   }
+  },
+  "45": {
+   "kind": "lu",
+   "text": "€368 ($399)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 368,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 399,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The front row at Alassio was €368 ($399) a week. Prices rose 6% on 2025, and Taormina rose 16%. Federconsumatori puts the average day price at €37.35 ($41). Gambero Rosso says a morning or after-2pm slot can cost half the full day. Altroconsumo says 35% of Italians now choose free beaches.",
+   "section": "What a beach day costs: lido or free beach"
+  },
+  "46": {
+   "kind": "lu",
+   "text": "€37.35 ($41)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 37.35,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 41,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The front row at Alassio was €368 ($399) a week. Prices rose 6% on 2025, and Taormina rose 16%. Federconsumatori puts the average day price at €37.35 ($41). Gambero Rosso says a morning or after-2pm slot can cost half the full day. Altroconsumo says 35% of Italians now choose free beaches.",
+   "section": "What a beach day costs: lido or free beach"
+  },
+  "47": {
+   "kind": "lu",
+   "text": "€2 ($2.17)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.17,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Cala Brandinchi, San Teodoro (Sardinia).** Next to La Cinta. In 2026 it took up to 1,447 people a day from 1 June to 30 September, booked on the San Teodoro app or santeodorospiagge.it, for €2 ($2.17) (SiViaggia, Euronews). Same bus as La Cinta.",
+   "section": "Places most visitors miss"
+  },
+  "48": {
+   "kind": "lu",
+   "text": "€3 ($3.26)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.26,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Tuerredda, Teulada (Sardinia).** A south-coast bay with parking, a bar and rentals. In 2026: 1,100 a day from 2 June to 15 October, €3 ($3.26), booking from 08:00 the day before (SiViaggia). Best by car from Cagliari.",
+   "section": "Places most visitors miss"
+  },
+  "49": {
+   "kind": "lu",
+   "text": "€15–25 ($16–27)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Fornillo, Positano.** The next beach west of Spiaggia Grande, reached by a footpath, with part free beach and cheaper sunbeds: BlueKeys gives €15–25 ($16–27).",
+   "section": "Places most visitors miss"
+  },
+  "50": {
+   "kind": "lu",
+   "text": "€8 ($8.68)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.68,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "June and September are the best value: the sea is as warm as July, a Cinque Terre single ticket is €8 ($8.68) instead of €10 ($11), and lido prices peak in the first week of August, when Altroconsumo takes its survey. La Pelosa's booking season ran from 15 May to 15 October in 2026, so May and late October are outside the cap.",
+   "section": "Best months for Italy's beaches"
+  },
+  "51": {
+   "kind": "lu",
+   "text": "€10 ($11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "June and September are the best value: the sea is as warm as July, a Cinque Terre single ticket is €8 ($8.68) instead of €10 ($11), and lido prices peak in the first week of August, when Altroconsumo takes its survey. La Pelosa's booking season ran from 15 May to 15 October in 2026, so May and late October are outside the cap.",
+   "section": "Best months for Italy's beaches"
+  },
+  "52": {
+   "kind": "lu",
+   "text": "€2.40 ($2.61)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.61,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the 06:30 or a mid-morning SITA bus from Sorrento to Positano for €2.40 ($2.61), about 40 minutes. Swim at the free end of Spiaggia Grande, then walk to Fornillo for lunch on a free stretch. Take the bus back in the late afternoon for €2.40 ($2.61). With water and a picnic, the transport is about €4.80 ($5.21). Add a lido only if you want shade: €20–35 ($22–38) a person.",
+   "section": "A one-day route: Sorrento to Positano by bus"
+  },
+  "53": {
+   "kind": "lu",
+   "text": "€2.40 ($2.61)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.61,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the 06:30 or a mid-morning SITA bus from Sorrento to Positano for €2.40 ($2.61), about 40 minutes. Swim at the free end of Spiaggia Grande, then walk to Fornillo for lunch on a free stretch. Take the bus back in the late afternoon for €2.40 ($2.61). With water and a picnic, the transport is about €4.80 ($5.21). Add a lido only if you want shade: €20–35 ($22–38) a person.",
+   "section": "A one-day route: Sorrento to Positano by bus"
+  },
+  "54": {
+   "kind": "lu",
+   "text": "€4.80 ($5.21)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.21,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the 06:30 or a mid-morning SITA bus from Sorrento to Positano for €2.40 ($2.61), about 40 minutes. Swim at the free end of Spiaggia Grande, then walk to Fornillo for lunch on a free stretch. Take the bus back in the late afternoon for €2.40 ($2.61). With water and a picnic, the transport is about €4.80 ($5.21). Add a lido only if you want shade: €20–35 ($22–38) a person.",
+   "section": "A one-day route: Sorrento to Positano by bus"
+  },
+  "55": {
+   "kind": "lu",
+   "text": "€20–35 ($22–38)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Take the 06:30 or a mid-morning SITA bus from Sorrento to Positano for €2.40 ($2.61), about 40 minutes. Swim at the free end of Spiaggia Grande, then walk to Fornillo for lunch on a free stretch. Take the bus back in the late afternoon for €2.40 ($2.61). With water and a picnic, the transport is about €4.80 ($5.21). Add a lido only if you want shade: €20–35 ($22–38) a person.",
+   "section": "A one-day route: Sorrento to Positano by bus"
+  },
+  "56": {
+   "kind": "lu",
+   "text": "€100 ($109)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 109,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **No mat under your towel at La Pelosa.** It can cost up to €100 ($109).",
+   "section": "Common mistakes"
+  },
+  "57": {
+   "kind": "lu",
+   "text": "€3,000 ($3,257)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 3257,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "- **Taking sand, pebbles or shells in Sardinia.** Fines reach up to €3,000 ($3,257), according to idealista.",
+   "section": "Common mistakes"
+  },
+  "58": {
+   "kind": "lu",
+   "text": "€10–20 ($11–22)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Buying the Cinque Terre Card just for Monterosso.** Two single tickets cost €10–20 ($11–22); the 1-day card costs €22–35 ($24–38) and is only worth it if you visit several villages.",
+   "section": "Common mistakes"
+  },
+  "59": {
+   "kind": "lu",
+   "text": "€22–35 ($24–38)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Buying the Cinque Terre Card just for Monterosso.** Two single tickets cost €10–20 ($11–22); the 1-day card costs €22–35 ($24–38) and is only worth it if you visit several villages.",
+   "section": "Common mistakes"
+  },
+  "60": {
+   "kind": "lu",
+   "text": "€500 ($543)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 500,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 543,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Walking on Spiaggia Rosa (Budelli).** You can only see it from a boat; Euronews reported fines of €500 ($543) and more for stepping on the sand.",
+   "section": "Common mistakes"
+  },
+  "61": {
+   "kind": "lu",
+   "text": "€37.35 ($41)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 37.35,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 41,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do you have to pay to go on the beach in Italy?** No. Free beaches (spiaggia libera) cost nothing. You pay for a lido umbrella and sunbeds, about €37.35 ($41) a day on average in 2026, and a few protected beaches charge entry, such as La Pelosa at €3.50 ($3.80) and Cala Goloritzè at €7 ($7.60).",
+   "section": "Frequently asked questions"
+  },
+  "62": {
+   "kind": "lu",
+   "text": "€3.50 ($3.80)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.8,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do you have to pay to go on the beach in Italy?** No. Free beaches (spiaggia libera) cost nothing. You pay for a lido umbrella and sunbeds, about €37.35 ($41) a day on average in 2026, and a few protected beaches charge entry, such as La Pelosa at €3.50 ($3.80) and Cala Goloritzè at €7 ($7.60).",
+   "section": "Frequently asked questions"
+  },
+  "63": {
+   "kind": "lu",
+   "text": "€7 ($7.60)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do you have to pay to go on the beach in Italy?** No. Free beaches (spiaggia libera) cost nothing. You pay for a lido umbrella and sunbeds, about €37.35 ($41) a day on average in 2026, and a few protected beaches charge entry, such as La Pelosa at €3.50 ($3.80) and Cala Goloritzè at €7 ($7.60).",
+   "section": "Frequently asked questions"
+  },
+  "64": {
+   "kind": "lu",
+   "text": "€3.50 ($3.80)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.8,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How do I book La Pelosa?** Book online before you go; in 2026 it was €3.50 ($3.80) a person, under 12s free, up to 4 people a booking, from 15 May to 15 October.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "14 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0855 (ECB reference rate, 10 December 2026)"
+  }
+ }
+}
