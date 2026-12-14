@@ -25,11 +25,21 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
       - run: node scripts/make-thumbs.mjs
       - name: Commit photos
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
           git config user.name "voyagelo-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add public/images photo-candidates scripts/photo-requests.json
-          git diff --cached --quiet && exit 0
-          git commit -m "Add requested photos"
-          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0; sleep 5; done
+          for i in 1 2 3 4; do
+            git add public/images photo-candidates scripts/photo-requests.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Add requested photos"
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0
+            # Someone pushed in between and the request file clashed: start again from the branch as it is now.
+            # Requests that the other push already finished are marked done and are skipped, so nothing is fetched twice.
+            git rebase --abort 2>/dev/null || true
+            git reset -q --hard "origin/${GITHUB_REF_NAME}"
+            node scripts/fetch-photos.mjs && node scripts/make-thumbs.mjs
+            sleep $((i * 5))
+          done
           exit 1
