@@ -5334,60 +5334,291 @@
   "search": "Cefalu beach and old town, Sicily, Italy",
   "prefix": "italy-cefalu",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-cefalu-1.jpg",
+    "source": "commons",
+    "author": "l0da_ralta",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cefalu_beach_and_mountain,_Sicily,_Italy_(9449659111).jpg",
+    "alt": "A view from the beach of Cefalu to the old part of the town and its cathedral - Duomo di Cefalu and the castle of Cefalu, Sicily, Italy. Check out some of our latest travel tips at: www.xcellenttrip.c",
+    "title": "File:Cefalu beach and mountain, Sicily, Italy (9449659111).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-cefalu-2.jpg",
+    "source": "commons",
+    "author": "Miguel Virkkunen Carvalho from Lahti, Finland",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cefal%C3%B9_(4).jpg",
+    "alt": "Old town of Cefalù by night. Sicily, Italy. Jul 2010",
+    "title": "File:Cefalù (4).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-cefalu-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "l0da_ralta",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=27602392",
+    "alt": "Cefalu beach and mountain, Sicily, Italy (9449659111)",
+    "title": "Cefalu beach and mountain, Sicily, Italy (9449659111)"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "La Rocca Cefalu Temple of Diana, Sicily",
   "prefix": "italy-cefalu-rocca",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-cefalu-rocca-1.jpg",
+    "source": "commons",
+    "author": "l0da_ralta",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cefalu_sea_viewed,_Sicily,_Italy_(9449830531).jpg",
+    "alt": "Shot is made from the sea. This is a panoramic view of the old part of Cefalu, Sicily, Italy. You can see the Duomo di Cefalu, the mountains with the temple of Diana and the castle of Cefalu on the to",
+    "title": "File:Cefalu sea viewed, Sicily, Italy (9449830531).jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Campofelice di Roccella beach, Sicily",
   "prefix": "italy-campofelice-roccella",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Selinunte temple, Sicily, Italy",
   "prefix": "italy-selinunte",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-selinunte-1.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel, Mörfelden-Walldorf, Germany",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Selinunte_Sicily_Italy_04.jpg",
+    "alt": "Selinunte Trapani: view of temple G and temple F until temple E",
+    "title": "File:Selinunte Sicily Italy 04.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-selinunte-2.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel, Mörfelden-Walldorf, Germany",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Selinunte_Sicily_Italy_05.jpg",
+    "alt": "Selinunte, Sicily, Italy",
+    "title": "File:Selinunte Sicily Italy 05.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-selinunte-3.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel, Mörfelden-Walldorf, Germany",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Selinunte_Sicily_Italy_02.jpg",
+    "alt": "Selinunte, Sicily, Italy",
+    "title": "File:Selinunte Sicily Italy 02.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-selinunte-4.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel, Mörfelden-Walldorf, Germany",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Selinunte_Sicily_Italy_03.jpg",
+    "alt": "Selinunte, Sicily, Italy",
+    "title": "File:Selinunte Sicily Italy 03.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Borgo Egnazia Savelletri Puglia",
   "prefix": "italy-borgo-egnazia",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-borgo-egnazia-1.jpg",
+    "source": "commons",
+    "author": "The White House",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Joe_Biden_at_Working_Session_I,_Africa,_Climate_Change_and_Development_at_the_2024_G7_Summit,_June_13,_2024,_at_Borgo_Egnazia_in_Apulia,_Italy.jpg",
+    "alt": "President Joe Biden participates in Working Session I: Africa, Climate Change and Development at the 2024 G7 Summit, Thursday, June 13, 2024, at Borgo Egnazia in Apulia, Italy. (Official White House P",
+    "title": "File:President Joe Biden at Working Session I, Africa, Climate Change and Development at the 2024 G7 Summit, June 13, 2024, at Borgo Egnazia in Apulia, Italy.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-borgo-egnazia-2.jpg",
+    "source": "commons",
+    "author": "Number 10",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Rishi_Sunak_holds_a_bilateral_meeting_with_Ukrainian_President_Volodymyr_Zelenskyy_at_the_G7_Summit_in_Borgo_Egnazia_(Fasano)_in_Apulia,_Italy,_13_June_2024_(cropped).jpg",
+    "alt": "13/06/2024. Fasano, Italy. Prime Minister Rishi Sunak holds a bilateral meeting with Ukrainian President Volodymyr Zelenskyy at the G7 Summit in Borgo Egnazia (Fasano) in Apulia, Italy. Picture by Sim",
+    "title": "File:Prime Minister Rishi Sunak holds a bilateral meeting with Ukrainian President Volodymyr Zelenskyy at the G7 Summit in Borgo Egnazia (Fasano) in Apulia, Italy, 13 June 2024 (cropped).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-borgo-egnazia-3.jpg",
+    "source": "commons",
+    "author": "Number 10",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Rishi_Sunak_holds_a_bilateral_meeting_with_Ukrainian_President_Volodymyr_Zelenskyy_at_the_G7_Summit_in_Borgo_Egnazia_(Fasano)_in_Apulia,_Italy_on_13_June_2024_(cropped).jpg",
+    "alt": "13/06/2024. Fasano, Italy. Prime Minister Rishi Sunak holds a bilateral meeting with Ukrainian President Volodymyr Zelenskyy at the G7 Summit in Borgo Egnazia (Fasano) in Apulia, Italy. Picture by Sim",
+    "title": "File:Prime Minister Rishi Sunak holds a bilateral meeting with Ukrainian President Volodymyr Zelenskyy at the G7 Summit in Borgo Egnazia (Fasano) in Apulia, Italy on 13 June 2024 (cropped).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-borgo-egnazia-4.jpg",
+    "source": "commons",
+    "author": "The White House",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Joe_Biden_participates_in_a_bilateral_meeting_with_Italian_Prime_Minister_Georgia_Meloni,_Friday,_June_14,_2024,_during_the_2024_G7_Summit_at_Borgo_Egnazia_in_Apulia,_Italy.jpg",
+    "alt": "President Joe Biden participates in a bilateral meeting with Italian Prime Minister Georgia Meloni, Friday, June 14, 2024, during the 2024 G7 Summit at Borgo Egnazia in Apulia, Italy. (Official White ",
+    "title": "File:President Joe Biden participates in a bilateral meeting with Italian Prime Minister Georgia Meloni, Friday, June 14, 2024, during the 2024 G7 Summit at Borgo Egnazia in Apulia, Italy.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Egnazia archaeological park, Fasano, Puglia",
   "prefix": "italy-egnazia-ruins",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Sciacca, Sicily, Italy",
   "prefix": "italy-sciacca",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-sciacca-1.jpg",
+    "source": "commons",
+    "author": "Tiberio Frascari",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:318_Sciacca_(Ag)_-_Sicily.jpg",
+    "alt": "318 Sciacca (Ag) - Sicily",
+    "title": "File:318 Sciacca (Ag) - Sicily.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-sciacca-2.jpg",
+    "source": "commons",
+    "author": "Touring Club Italiano",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Map_of_Sciacca_2008_-_Touring_Club_Italiano_Sciacca.tif",
+    "alt": "Map of Sciacca. Scale 1:13 000. In Guida Rossa Sicilia Touring Club Italiano. ©2008 Touring Editore.",
+    "title": "File:Map of Sciacca 2008 - Touring Club Italiano Sciacca.tif"
+   },
+   {
+    "file": "photo-candidates/italy-sciacca-3.jpg",
+    "source": "commons",
+    "author": "Edward Lear",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Sciacca,_Sicily_MET_DP881597.jpg",
+    "alt": "",
+    "title": "File:View of Sciacca, Sicily MET DP881597.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-sciacca-4.jpg",
+    "source": "commons",
+    "author": "trolvag",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lungomare_Terme,_Sciacca,_Agrigento,_Sicily,_Italy_-_panoramio.jpg",
+    "alt": "Lungomare Terme, Sciacca, Agrigento, Sicily, Italy",
+    "title": "File:Lungomare Terme, Sciacca, Agrigento, Sicily, Italy - panoramio.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Forte Village Santa Margherita di Pula, Sardinia",
   "prefix": "italy-forte-village",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Nora archaeological site, Pula, Sardinia",
   "prefix": "italy-nora",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-nora-1.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Archaeological_site_Nora_-_Pula_-_Sardinia_-_Italy_-_26.jpg",
+    "alt": "Mosaics at the floor, archaeological site Nora, Pula, Sardinia, Italy.",
+    "title": "File:Archaeological site Nora - Pula - Sardinia - Italy - 26.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-nora-2.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Archaeological_site_Nora_-_Pula_-_Sardinia_-_Italy_-_15.jpg",
+    "alt": "Therme a mare (right), archaeological site Nora, Pula, Sardinia, Italy.",
+    "title": "File:Archaeological site Nora - Pula - Sardinia - Italy - 15.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-nora-3.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Archaeological_site_Nora_-_Pula_-_Sardinia_-_Italy_-_17.jpg",
+    "alt": "Therme a mare, archaeological site Nora, Pula, Sardinia, Italy.",
+    "title": "File:Archaeological site Nora - Pula - Sardinia - Italy - 17.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-nora-4.jpg",
+    "source": "commons",
+    "author": "Norbert Nagel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Archaeological_site_Nora_-_Pula_-_Sardinia_-_Italy_-_24.jpg",
+    "alt": "Archaeological site Nora, Pula, Sardinia, Italy.",
+    "title": "File:Archaeological site Nora - Pula - Sardinia - Italy - 24.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Himera archaeological site, Termini Imerese, Sicily",
   "prefix": "italy-himera",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  }
 ]
