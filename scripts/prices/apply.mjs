@@ -36,6 +36,7 @@ function fxText(cur, r, rdate, src) {
     case 'NOK': return `about NOK ${per.toFixed(2)} = $1 (${ref})`;
     case 'GBP': return `about £1 = $${r.toFixed(2)} (${ref} was ${r.toFixed(4)})`;
     case 'THB': return `about ${per.toFixed(1)} baht to $1 (${ref})`;
+    case 'USD': return `$1 = $1 (no conversion on this page, because each guide converted its local prices when it was checked)`;
     case 'AED': return `about 3.67 dirhams (AED) per dollar (the dirham is pegged to the dollar)`;
   }
 }

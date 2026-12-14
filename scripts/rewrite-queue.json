@@ -291,8 +291,11 @@
       "plan": "Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'cheapest places to travel', 'cheapest countries to visit', 'cheap travel destinations' 10K-100K each (Low competition). Ahrefs KD (US): cheapest places to travel 28, cheapest countries to visit 26.",
       "title": "Cheapest Places to Travel in 2027: Real Daily Costs from Our Guides",
       "must": "Rank only destinations we have a guide for; each with daily tight-budget and mid-range cost and a link. Currency USD.",
-      "status": "claimed",
-      "claimedAt": "2026-12-14T09:12:40.123Z"
+      "status": "done",
+      "claimedAt": "2026-12-14T09:12:40.123Z",
+      "doneAt": "2026-12-14T09:17:53.635Z",
+      "prices": 119,
+      "note": "19 destinations, every one with a full guide. Ranked by each guide's tight-budget per-day figure (middle of the range where a range is given); mid-range and 7-day tight totals shown too. Figures copied from the guides' price databases (checked 17 Nov-14 Dec 2026); today's independent cross-check: Hostelworld cheapest-countries list (updated 5 Nov 2026: Nepal $25-30, India $20-30). HelloSafe 2026 ranking not used: its data is from March 2025, in CAD. Thailand and Bali guides give no 7-day total (shown as not given). Added USD as a currency in the price scripts (extract/lib/apply) for dollar-only pages; all items native USD. OWNER: this page's numbers are copies, so the monthly price run updates them separately from the guides and they can drift; a cross-post price reference would fix that. 7 credited Commons photos (Patan, Wat Chedi Luang, central Hanoi, Jatiluwih, Banteay Srei, Varanasi, Sibiu). No Tiqets/Klook product fits a roundup; Hostelworld + Ovago CTAs, Compensair tip. 7 internal links to the old URL updated."
     },
     {
       "id": 19,
