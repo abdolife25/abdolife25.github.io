@@ -52,9 +52,9 @@ These are adult prices on recent price lists, converted at about {{p:31}} = {{p:
 | Sight | Price (lei) | About (USD) |
 |---|---|---|
 | Palace of Parliament, Bucharest (standard tour) | 85 | {{p:33}} |
-| Peleș Castle, Sinaia (ground and first floor) | 100 | {{p:34}} |
+| [Peleș Castle](/go/t/peles-castle.html?s=romania-trip-cost), Sinaia (ground and first floor) | 100 | {{p:34}} |
 | Pelișor Castle, Sinaia | 30 | {{p:35}} |
-| Bran Castle | 70–100 | {{p:36}} |
+| [Bran Castle](/go/t/bran-castle.html?s=romania-trip-cost) | 70–100 | {{p:36}} |
 | Black Church, Brașov | 30 | {{p:37}} |
 | Tâmpa cable car, Brașov (return) | 45 | {{p:38}} |
 | Clock Tower and History Museum, Sighișoara | 18–20 | {{p:39}} |

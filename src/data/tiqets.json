@@ -364,7 +364,8 @@
   "aliases": [
    "Museum of the Future"
   ],
-  "url": "https://www.tiqets.com/en/museum-of-the-future-tickets-l190273/?partner=voyagelo-192223"
+  "url": "https://www.tiqets.com/en/museum-of-the-future-tickets-l190273/?partner=voyagelo-192223",
+  "closed": "2026-09-01 to Q1 2027 (Gulf News)"
  },
  "teotihuacan": {
   "name": "Teotihuacán",
@@ -589,5 +590,52 @@
    "Selinunte Archaeological Park"
   ],
   "url": "https://www.tiqets.com/en/selinunte-archaeological-park-tickets-l194101/?partner=voyagelo-192223"
+ },
+ "roman-baths": {
+  "name": "Roman Baths",
+  "city": "Bath",
+  "country": "gb",
+  "aliases": [
+   "Roman Baths"
+  ],
+  "url": "https://www.tiqets.com/en/roman-bath-tickets-l246354/?partner=voyagelo-192223"
+ },
+ "york-minster": {
+  "name": "York Minster",
+  "city": "York",
+  "country": "gb",
+  "aliases": [
+   "York Minster"
+  ],
+  "url": "https://www.tiqets.com/en/york-minster-tickets-l147676/?partner=voyagelo-192223"
+ },
+ "giants-causeway": {
+  "name": "Giant's Causeway",
+  "city": "Belfast",
+  "country": "gb",
+  "aliases": [
+   "Giant's Causeway",
+   "Giant’s Causeway"
+  ],
+  "url": "https://www.tiqets.com/en/giant-s-causeway-l246390/?partner=voyagelo-192223"
+ },
+ "bran-castle": {
+  "name": "Bran Castle",
+  "city": "Bran",
+  "country": "ro",
+  "aliases": [
+   "Bran Castle"
+  ],
+  "url": "https://www.tiqets.com/en/bran-castle-tickets-l146578/?partner=voyagelo-192223"
+ },
+ "peles-castle": {
+  "name": "Peleș Castle",
+  "city": "Sinaia",
+  "country": "ro",
+  "aliases": [
+   "Peleș Castle",
+   "Peles Castle"
+  ],
+  "url": "https://www.tiqets.com/en/peles-castle-tickets-l156535/?partner=voyagelo-192223"
  }
 }

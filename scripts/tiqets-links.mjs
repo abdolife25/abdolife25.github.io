@@ -26,9 +26,12 @@ for (const f of fs.readdirSync(DIR)) {
   let added = 0; const done = [];
   for (const [slug, t] of Object.entries(DATA)) {
     if (added >= MAX) break;
-    if (!countries.includes(t.country) || body.includes(`/go/${dir}/${slug}.html`)) continue;
+    if (t.closed || !countries.includes(t.country) || body.includes(`/go/${dir}/${slug}.html`)) continue; // closed: venue shut, never link
     const lines = body.split('\n'); let hit = false;
-    for (let i = 0; i < lines.length && !hit; i++) {
+    // Table rows first (owner's feedback: sights in price tables should be clickable), then the text.
+    const order = [...lines.keys()].sort((a, b) => (lines[b].trim().startsWith('|') ? 1 : 0) - (lines[a].trim().startsWith('|') ? 1 : 0) || a - b);
+    for (const i of order) {
+      if (hit) break;
       const l = lines[i];
       if (/^(#|<|!\[|\|\s*-|\*?Prices checked)/.test(l.trim()) || /photo:/i.test(l) || /^\s*$/.test(l)) continue;
       for (const a of t.aliases) {
