@@ -305,7 +305,8 @@
       "plan": "",
       "title": "",
       "must": "SPARE SLOT: redo any item marked failed or left claimed; if none, mark done.",
-      "status": "todo"
+      "status": "claimed",
+      "claimedAt": "2026-12-14T10:12:50.000Z"
     },
     {
       "id": 20,
