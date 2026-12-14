@@ -5625,66 +5625,422 @@
   "search": "Golf del Sur, San Miguel de Abona, Tenerife",
   "prefix": "spain-golf-del-sur",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Playa Paraiso, Adeje, Tenerife",
   "prefix": "spain-playa-paraiso",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-playa-paraiso-1.jpg",
+    "source": "commons",
+    "author": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ESP_Tenerife,_Adeje,_Playa_Para%C3%ADso,_Avenida_Adeje_300_0006.jpg",
+    "alt": "In Adeje, Provinz Santa Cruz de Tenerife, Teneriffa, Kanarische Inseln, Spanien.",
+    "title": "File:ESP Tenerife, Adeje, Playa Paraíso, Avenida Adeje 300 0006.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-playa-paraiso-2.jpg",
+    "source": "commons",
+    "author": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ESP_Tenerife,_Adeje,_Playa_Para%C3%ADso,_Avenida_Adeje_300_0009.jpg",
+    "alt": "In Adeje, Provinz Santa Cruz de Tenerife, Teneriffa, Kanarische Inseln, Spanien.",
+    "title": "File:ESP Tenerife, Adeje, Playa Paraíso, Avenida Adeje 300 0009.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-playa-paraiso-3.jpg",
+    "source": "commons",
+    "author": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ESP_Tenerife,_Adeje,_Playa_Para%C3%ADso,_Avenida_Adeje_300_0008.jpg",
+    "alt": "In Adeje, Provinz Santa Cruz de Tenerife, Teneriffa, Kanarische Inseln, Spanien.",
+    "title": "File:ESP Tenerife, Adeje, Playa Paraíso, Avenida Adeje 300 0008.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-playa-paraiso-4.jpg",
+    "source": "commons",
+    "author": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ESP_Tenerife,_Adeje,_Playa_Para%C3%ADso,_Avenida_Adeje_300_0010.jpg",
+    "alt": "In Adeje, Provinz Santa Cruz de Tenerife, Teneriffa, Kanarische Inseln, Spanien.",
+    "title": "File:ESP Tenerife, Adeje, Playa Paraíso, Avenida Adeje 300 0010.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Palmanova beach, Calvia, Mallorca",
   "prefix": "spain-palmanova",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-palmanova-1.jpg",
+    "source": "commons",
+    "author": "Liilia Moroz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mallorca_Palmanova_2024.jpg",
+    "alt": "Mallorca, Palmanova. View of Palmanova beach from the Leonardo Royal Hotel.",
+    "title": "File:Mallorca Palmanova 2024.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-palmanova-2.jpg",
+    "source": "commons",
+    "author": "TrisHR",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caramelo_Calvi%C3%A1_Beach,_Palma_Nova.jpg",
+    "alt": "Caramelo Calviá Beach",
+    "title": "File:Caramelo Calviá Beach, Palma Nova.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-palmanova-3.jpg",
+    "source": "commons",
+    "author": "Liilia Moroz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palmanova_Mallorca_2010_3.jpg",
+    "alt": "Palmanova, Mallorca, 2010",
+    "title": "File:Palmanova Mallorca 2010 3.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-palmanova-4.jpg",
+    "source": "commons",
+    "author": "Liilia Moroz",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_Son_Matis_Palmanova_Mallorca_2.jpg",
+    "alt": "Playa Son Matis, Palmanova, Mallorca 2010",
+    "title": "File:Playa Son Matis Palmanova Mallorca 2.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Playa de Muro, Mallorca",
   "prefix": "spain-playa-de-muro",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-playa-de-muro-1.jpg",
+    "source": "commons",
+    "author": "Strubbl",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_vom_Playa_de_Muro_2021-10-14.jpg",
+    "alt": "Panorama vom Playa de Muro",
+    "title": "File:Panorama vom Playa de Muro 2021-10-14.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-playa-de-muro-2.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "iwib2009",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=53727876",
+    "alt": "Playa de Muro, Alcudia, Mallorca, Ca'n Picafort - panoramio",
+    "title": "Playa de Muro, Alcudia, Mallorca, Ca'n Picafort - panoramio"
+   },
+   {
+    "file": "photo-candidates/spain-playa-de-muro-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Lerato",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=24216218",
+    "alt": "File:IBEROSTAR Playa de Muro.JPG",
+    "title": "File:IBEROSTAR Playa de Muro.JPG"
+   },
+   {
+    "file": "photo-candidates/spain-playa-de-muro-4.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "vitsoft",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=54796467",
+    "alt": "Mallorca, Playa de Muro, bridge over the channel - panoramio",
+    "title": "Mallorca, Playa de Muro, bridge over the channel - panoramio"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Cala d'Or, Santanyi, Mallorca",
   "prefix": "spain-cala-dor",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-cala-dor-1.jpg",
+    "source": "commons",
+    "author": "dronepicr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_d%27Or_y_Porto_Petro,_en_Santa%C3%B1%C3%AD_(Baleares,_Espa%C3%B1a).jpg",
+    "alt": "Mallorca schönste Strände Cala D'Or; Portopetro (front); Cala d'Or (behind)",
+    "title": "File:Cala d'Or y Porto Petro, en Santañí (Baleares, España).jpg"
+   },
+   {
+    "file": "photo-candidates/spain-cala-dor-2.jpg",
+    "source": "commons",
+    "author": "Dronepicr",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mallorca_Sch%C3%B6nste_Str%C3%A4nde_Cala_D_Or_(181610303).jpeg",
+    "alt": "500px provided description: Mallorca Schönste Strände Cala D Or [#beach ,#travel ,#island ,#aerial ,#mallorca ,#party ,#holiday ,#phantom ,#es ,#strand ,#urlaub ,#spanien ,#insel ,#ferien ,#geotagged ",
+    "title": "File:Mallorca Schönste Strände Cala D Or (181610303).jpeg"
+   },
+   {
+    "file": "photo-candidates/spain-cala-dor-3.jpg",
+    "source": "commons",
+    "author": "dronepicr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mallorca_sch%C3%B6nste_Str%C3%A4nde_Cala_D%27or_(30777481446).jpg",
+    "alt": "Mallorca schönste Strände Cala D'Or; Portopetro (front); Cala d'Or (behind)",
+    "title": "File:Mallorca schönste Strände Cala D'or (30777481446).jpg"
+   },
+   {
+    "file": "photo-candidates/spain-cala-dor-4.jpg",
+    "source": "commons",
+    "author": "Xxlstier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plaza_Redona_(Cala_d%27Or)_02.jpg",
+    "alt": "Plaza Redona, Cala d'Or (village), Santanyí (Mallorca)",
+    "title": "File:Plaza Redona (Cala d'Or) 02.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Estepona beach, Malaga, Spain",
   "prefix": "spain-estepona",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-estepona-1.jpg",
+    "source": "commons",
+    "author": "Ekecdnkoewihdouuepiw",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rio_Monterroso_Estepona_Malaga.jpg",
+    "alt": "Outfall of a culvert discharging to the Estepona Playa central beach; the rio Monterroso embovedado at 3,805ft - 1,160 metres long, and possessing a 32 foot- 10 metre span. The culvert outfall outputt",
+    "title": "File:Rio Monterroso Estepona Malaga.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-estepona-2.jpg",
+    "source": "commons",
+    "author": "Ekecdnkoewihdouuepiw",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rio_Monterroso_Estepona_Malaga_3.jpg",
+    "alt": "Outfall of the largest culvert in the world, discharging to the Estepona Playa central beach; the rio Monterroso embovedado at 3,805ft - 1,160 metres long, and possessing a 32 foot- 10 metre span. Cop",
+    "title": "File:Rio Monterroso Estepona Malaga 3.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-estepona-3.jpg",
+    "source": "commons",
+    "author": "Ekecdnkoewihdouuepiw",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Underground_walkway_to_Playa_Central_Estepona,_Malaga.png",
+    "alt": "Now long closed walkway to the central beach of Estepona, Malaga. Located to the western side of the rio monterroso outfall. The walkway was shut and gate closed permanently in the late 1980s as it wa",
+    "title": "File:Underground walkway to Playa Central Estepona, Malaga.png"
+   },
+   {
+    "file": "photo-candidates/spain-estepona-4.jpg",
+    "source": "commons",
+    "author": "Ekecdnkoewihdouuepiw",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rio_Monterroso_Estepona_Malaga_2.png",
+    "alt": "Outfall of the largest culvert in the world, discharging to the Estepona Playa central beach; the rio Monterroso embovedado at 3,805ft - 1,160 metres long, and possessing a 32 foot- 10 metre span. Cop",
+    "title": "File:Rio Monterroso Estepona Malaga 2.png"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Marbella Golden Mile beach, Spain",
   "prefix": "spain-marbella",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "S'Albufera Natural Park, Mallorca",
   "prefix": "spain-albufera",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-albufera-1.jpg",
+    "source": "commons",
+    "author": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_natural_de_s%E2%80%99Albufera_de_Mallorca_10.jpg",
+    "alt": "Landschaft im Parc natural de s’Albufera de Mallorca, Mallorca, Spanien",
+    "title": "File:Parc natural de s’Albufera de Mallorca 10.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-albufera-2.jpg",
+    "source": "commons",
+    "author": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_natural_de_s%E2%80%99Albufera_de_Mallorca_08.jpg",
+    "alt": "Teich im Parc natural de s’Albufera de Mallorca, Mallorca, Spanien",
+    "title": "File:Parc natural de s’Albufera de Mallorca 08.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-albufera-3.jpg",
+    "source": "commons",
+    "author": "Unknown",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Badia_d%27Alc%C3%BAdia.jpg",
+    "alt": "",
+    "title": "File:Badia d'Alcúdia.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-albufera-4.jpg",
+    "source": "commons",
+    "author": "Steffen Mokosch",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Badia_d%27Alcudia_Can_Picafort_Platja_de_Muro_aerial_view.jpg",
+    "alt": "Oblique aerial view of the Bay of Alcúdia in northern Mallorca, looking northwest. Can Picafort is in the foreground, followed by the long sandy beaches of Platja de Muro and Platja d’Alcúdia along th",
+    "title": "File:Badia d'Alcudia Can Picafort Platja de Muro aerial view.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Cala Mondrago, Mallorca",
   "prefix": "spain-mondrago",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-mondrago-1.jpg",
+    "source": "commons",
+    "author": "Xxlstier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_Mondrag%C3%B3_07.jpg",
+    "alt": "Cala Mondragó, Bay, municipi de Santanyí (Mallorca), Spain",
+    "title": "File:Cala Mondragó 07.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-mondrago-2.jpg",
+    "source": "commons",
+    "author": "Xxlstier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_Mondrag%C3%B3_08.jpg",
+    "alt": "Cala Mondragó, Bay, municipi de Santanyí (Mallorca), Spain",
+    "title": "File:Cala Mondragó 08.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-mondrago-3.jpg",
+    "source": "commons",
+    "author": "Xxlstier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_Mondrag%C3%B3_11.jpg",
+    "alt": "Cala Mondragó, Bay, municipi de Santanyí (Mallorca), Spain",
+    "title": "File:Cala Mondragó 11.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-mondrago-4.jpg",
+    "source": "commons",
+    "author": "Xxlstier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_Mondrag%C3%B3_10.jpg",
+    "alt": "Cala Mondragó, Bay, municipi de Santanyí (Mallorca), Spain",
+    "title": "File:Cala Mondragó 10.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Masca village, Tenerife",
   "prefix": "spain-masca",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/spain-masca-1.jpg",
+    "source": "commons",
+    "author": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Masca_auf_Teneriffa_(Zuschnitt).jpg",
+    "alt": "Masca in Tenerife, Spain",
+    "title": "File:Masca auf Teneriffa (Zuschnitt).jpg"
+   },
+   {
+    "file": "photo-candidates/spain-masca-2.jpg",
+    "source": "commons",
+    "author": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tenerife_Masca_R01.jpg",
+    "alt": "Masca (municipality of Buenavista del Norte, Tenerife, Canary Islands, Spain): landscape around the village",
+    "title": "File:Tenerife Masca R01.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-masca-3.jpg",
+    "source": "commons",
+    "author": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tenerife_Masca_R02.jpg",
+    "alt": "Masca (municipality of Buenavista del Norte, Tenerife, Canary Islands, Spain): landscape around the village",
+    "title": "File:Tenerife Masca R02.jpg"
+   },
+   {
+    "file": "photo-candidates/spain-masca-4.jpg",
+    "source": "commons",
+    "author": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tenerife_Masca_R03.jpg",
+    "alt": "Masca (municipality of Buenavista del Norte, Tenerife, Canary Islands, Spain): landscape around the village",
+    "title": "File:Tenerife Masca R03.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Casares village, Malaga, Spain",
   "prefix": "spain-casares",
   "count": 4,
-  "source": "auto"
+  "source": "auto",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  }
 ]
