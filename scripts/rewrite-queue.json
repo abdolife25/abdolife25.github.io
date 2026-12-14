@@ -305,8 +305,9 @@
       "plan": "",
       "title": "",
       "must": "SPARE SLOT: redo any item marked failed or left claimed; if none, mark done.",
-      "status": "claimed",
-      "claimedAt": "2026-12-14T10:12:50.000Z"
+      "status": "done",
+      "claimedAt": "2026-12-14T10:12:50.000Z",
+      "reason": "Spare slot: checked 14 Dec 2026, no item was failed or left claimed (items 1-18 all done), so nothing to redo."
     },
     {
       "id": 20,
