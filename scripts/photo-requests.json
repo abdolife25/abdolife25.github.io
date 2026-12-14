@@ -5620,5 +5620,71 @@
   "results": [],
   "status": "failed",
   "reason": "no results"
+ },
+ {
+  "search": "Golf del Sur, San Miguel de Abona, Tenerife",
+  "prefix": "spain-golf-del-sur",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Playa Paraiso, Adeje, Tenerife",
+  "prefix": "spain-playa-paraiso",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Palmanova beach, Calvia, Mallorca",
+  "prefix": "spain-palmanova",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Playa de Muro, Mallorca",
+  "prefix": "spain-playa-de-muro",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Cala d'Or, Santanyi, Mallorca",
+  "prefix": "spain-cala-dor",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Estepona beach, Malaga, Spain",
+  "prefix": "spain-estepona",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Marbella Golden Mile beach, Spain",
+  "prefix": "spain-marbella",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "S'Albufera Natural Park, Mallorca",
+  "prefix": "spain-albufera",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Cala Mondrago, Mallorca",
+  "prefix": "spain-mondrago",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Masca village, Tenerife",
+  "prefix": "spain-masca",
+  "count": 4,
+  "source": "auto"
+ },
+ {
+  "search": "Casares village, Malaga, Spain",
+  "prefix": "spain-casares",
+  "count": 4,
+  "source": "auto"
  }
 ]
