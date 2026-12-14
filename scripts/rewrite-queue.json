@@ -291,7 +291,8 @@
       "plan": "Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'cheapest places to travel', 'cheapest countries to visit', 'cheap travel destinations' 10K-100K each (Low competition). Ahrefs KD (US): cheapest places to travel 28, cheapest countries to visit 26.",
       "title": "Cheapest Places to Travel in 2027: Real Daily Costs from Our Guides",
       "must": "Rank only destinations we have a guide for; each with daily tight-budget and mid-range cost and a link. Currency USD.",
-      "status": "todo"
+      "status": "claimed",
+      "claimedAt": "2026-12-14T09:12:40.123Z"
     },
     {
       "id": 19,
