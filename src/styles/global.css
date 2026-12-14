@@ -51,7 +51,7 @@ h1,h2,h3{font-family:var(--display);line-height:1.12;letter-spacing:-.02em;margi
 .site-head{transition:transform .25s ease}
 .site-head.hide{transform:translateY(-100%)}
 @media (prefers-reduced-motion:reduce){.site-head{transition:none}}
-.plan{padding:9px 16px;font-size:.95rem;margin-left:6px;white-space:nowrap}
+.btn.plan{padding:9px 16px;font-size:.95rem;margin-left:6px;white-space:nowrap}
 .nav .plan-m{display:none}
 .nav summary{white-space:nowrap;display:flex;align-items:center}
 .mega-panel li a{align-items:baseline;gap:10px}

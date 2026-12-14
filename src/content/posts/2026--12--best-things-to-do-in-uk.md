@@ -24,11 +24,11 @@ The sights come from two places: the most-visited attractions in the ALVA (Assoc
 | Rank | What | Cost (adult, booked online) | Time |
 |---|---|---|---|
 | 1 | Natural History Museum and British Museum, London | Free | Half a day each |
-| 2 | Giant's Causeway, Northern Ireland | {{p:5}} visitor centre | 2–3 hours |
+| 2 | [Giant's Causeway](/go/t/giants-causeway.html?s=best-things-to-do-in-uk), Northern Ireland | {{p:5}} visitor centre | 2–3 hours |
 | 3 | King's College Chapel, Cambridge | {{p:6}} on weekdays | 1 hour |
-| 4 | York Minster, York | {{p:7}} | 1.5–2 hours |
+| 4 | [York Minster](/go/t/york-minster.html?s=best-things-to-do-in-uk), York | {{p:7}} | 1.5–2 hours |
 | 5 | Edinburgh Castle, Edinburgh | {{p:8}} | 2–3 hours |
-| 6 | Roman Baths, Bath | {{p:9}} on weekdays | 2 hours |
+| 6 | [Roman Baths](/go/t/roman-baths.html?s=best-things-to-do-in-uk), Bath | {{p:9}} on weekdays | 2 hours |
 | 7 | Stonehenge, Wiltshire | {{p:10}} | Half a day from Salisbury |
 | 8 | [Westminster Abbey](/go/t/westminster-abbey.html?s=best-things-to-do-in-uk), London | {{p:11}} | 1.5–2 hours |
 | 9 | Windsor Castle, Windsor | {{p:12}} in 2027 | Half a day from London |
