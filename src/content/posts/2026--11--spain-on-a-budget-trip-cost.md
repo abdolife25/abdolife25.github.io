@@ -100,6 +100,8 @@ Outside July and August prices drop, and winter is the cheapest season for beds,
 
 For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Spanish and EU border pages before you book. Train fares move with demand, so confirm them on Renfe, Ouigo and Iryo before you go. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Spain guides](/tags/spain.html), or compare with [Portugal](/portugal-trip-cost.html).
 
+**Got a bonus to spend?** See our [Spain all-inclusive resort picks](/spain-all-inclusive-resorts.html) or browse all [splurge picks](/tags/splurge.html). They are separate from this budget guide.
+
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Spain?** About {{p:53}} for a tight budget with dorm beds and {{p:54}} at mid-range, excluding flights, based on the Barcelona, Madrid and Seville route above.

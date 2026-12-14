@@ -258,8 +258,12 @@
       "plan": "Coverage tab, Spain: 'Splurge post'. Keyword Planner, all locations, English, measured 11 Dec 2026 (Keywords tab rows 142-181): 'all inclusive resorts spain' and 'spain all inclusive' 1K-10K (High). Ahrefs KD (US): all inclusive resorts spain 2.",
       "title": "All-Inclusive Resorts in Spain 2027: Splurge Picks Worth the Money",
       "must": "SPLURGE post (owner's rule: all-inclusive and luxury posts stay separate, tagged as 'if you have a bonus' splurge picks, and are linked from the budget country page). Keep the label 'Splurge'. Check every resort or hotel still exists and still operates under that name, give checked nightly price ranges, who each suits, and link to the budget country page. Drop any property you cannot verify. Keep the existing Tiqets links that fit. Link to /spain-trip-cost.html. Currency EUR.",
-      "status": "claimed",
-      "claimedAt": "2026-12-14T07:12:37.000Z"
+      "status": "done",
+      "claimedAt": "2026-12-14T07:12:37.000Z",
+      "doneAt": "2026-12-14T07:24:07.000Z",
+      "prices": 57,
+      "photos": "needed",
+      "note": "8 properties: 5 all-inclusive or with an all-inclusive board (Bahia Principe Explore Costa Adeje and Explore Fantasia in Tenerife, Calimera Fido Gardens, Iberostar Selection Playa de Muro Village and Zafiro Palace Palmanova in Mallorca), Ikos Andalusia (added: Time Out best all-inclusive in Europe 2026; closed 8 Nov 2026-24 Mar 2027 per Expedia), and 2 Marbella hotels kept as clearly labelled not-all-inclusive (Marbella Club, Don Pepe Gran Melia). Renames found: Fantasia -> Explore Fantasia (Hyatt Inclusive Collection), Sunlight Costa Adeje -> Explore Costa Adeje, Hotel Cala d'Or Gardens -> Calimera Fido Gardens. Dropped: Sunlight Tenerife (now Escape Tenerife, adults-only, breakfast), Sunlight Coral Playa (now adults-only, no all-inclusive found), Explore San Felipe (meal plan unverified). Prices from Kayak (Fantasia, Marbella Club, live 12-14 Dec; Costa Adeje, Zafiro, Playa de Muro, Don Pepe, Ikos are stored copies Oct 2026), Iberostar, Melia, easyJet, Time Out. No single site scores all, so table is ordered by price. Conflicts shown: Zafiro from $214 vs $410 (Kayak meta vs body); Marbella Club cheapest month Dec vs Jan (Kayak). GBP prices (Kayak UK, Time Out, easyJet) converted at BoE 1.2932 and stored as native USD; FX EUR 1.0855 (ECB 10 Dec). Old Tiqets links kept that fit: Alhambra, Palma Cathedral, Loro Parque, Mount Teide (added manually; tiqets-links.mjs doesn't map 'ic' to this path). Spain trip-cost page now links here. 6 Commons photos (Palmanova hero, Cala d'Or, Playa de Muro, s'Albufera, Mondrago, Masca); still needed: Golf del Sur/Fantasia area, Playa Paraiso, Estepona, Marbella Golden Mile, Casares (searches failed or showed culverts/streets). tiqets-links.mjs again re-added Museum of the Future to the Dubai budget post; reverted."
     },
     {
       "id": 17,
