@@ -1,0 +1,12 @@
+---
+// One redirect page per Bahia Principe resort: /go/b/<slug>.html goes through the Bahia Principe CJ link
+// (so the click is still tracked, with the page tag as sid) and asks CJ to land on that resort's own page.
+// If the advertiser does not allow deep links, CJ falls back to Bahia Principe's home page.
+import BP from '../../../data/bahia.json';
+import { PARTNERS } from '../../../lib/affiliates';
+import GoRedirect from '../../../components/GoRedirect.astro';
+export function getStaticPaths() { return Object.entries(BP).map(([slug, r]) => ({ params: { slug }, props: { r } })); }
+const { r } = Astro.props;
+const url = `${PARTNERS.bahia.url}?url=${encodeURIComponent(r.url)}`;
+---
+<GoRedirect name={r.name} url={url} cj={true} />

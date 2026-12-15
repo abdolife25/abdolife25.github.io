@@ -11,7 +11,7 @@ heroImage: "/images/spain-palmanova.jpg"
 
 Ikos Andalusia, near Estepona, was named Time Out's best all-inclusive resort in Europe for 2026, and it is closed until 24 March 2027.
 
-**All-inclusive resorts in Spain run from about {{p:1}} a room a night at Bahia Principe Explore Costa Adeje in Tenerife to about {{p:2}} a night on weeknights at Ikos Andalusia, while Marbella's famous luxury hotels (Marbella Club, Don Pepe Gran Meliá) are not all-inclusive and cost from {{p:3}} to about {{p:4}} a room before dinner.** This is a splurge pick for readers with a bonus to spend. For Spain on a normal budget, read our [Spain trip cost guide](/spain-trip-cost.html) instead.
+**All-inclusive resorts in Spain run from about {{p:1}} a room a night at [Bahia Principe Explore Costa Adeje](/go/b/costa-adeje.html?s=spain-all-inclusive-resorts-intro) in Tenerife to about {{p:2}} a night on weeknights at Ikos Andalusia, while Marbella's famous luxury hotels (Marbella Club, Don Pepe Gran Meliá) are not all-inclusive and cost from {{p:3}} to about {{p:4}} a room before dinner.** This is a splurge pick for readers with a bonus to spend. For Spain on a normal budget, read our [Spain trip cost guide](/spain-trip-cost.html) instead.
 
 *Prices checked {{checked}} against Kayak (hotel pages, some stored copies from October 2026), Iberostar, Meliá, Expedia, Time Out, easyJet holidays, Jet2holidays, Logitravel, Volcano Teide and Wikivoyage. All prices are in US dollars, converted at {{fx}}; pound prices from Kayak UK, Time Out and easyJet were converted at £1 = $1.2932 (Bank of England, 10 December 2026).*
 
@@ -41,8 +41,8 @@ We kept the old guide's resorts that still trade and that we could check today, 
 
 | Resort | Where | Meal plan | Price checked | Review score | Best for |
 |---|---|---|---|---|---|
-| Bahia Principe Explore Costa Adeje | Playa Paraíso, Adeje, Tenerife | All-inclusive | from {{p:5}}, average {{p:6}} on weeknights (Kayak, October copy) | 8.5/10 (1,510 reviews, Kayak) | Families on a smaller splurge |
-| Bahia Principe Explore Fantasia | Golf del Sur, San Miguel de Abona, Tenerife | All-inclusive | from {{p:7}}, average {{p:8}} on weeknights (Kayak) | 8.6/10 (1,552, Kayak) | Families who want a water park |
+| [Bahia Principe Explore Costa Adeje](/go/b/costa-adeje.html?s=spain-all-inclusive-resorts-table) | Playa Paraíso, Adeje, Tenerife | All-inclusive | from {{p:5}}, average {{p:6}} on weeknights (Kayak, October copy) | 8.5/10 (1,510 reviews, Kayak) | Families on a smaller splurge |
+| [Bahia Principe Explore Fantasia](/go/b/fantasia.html?s=spain-all-inclusive-resorts-table) | Golf del Sur, San Miguel de Abona, Tenerife | All-inclusive | from {{p:7}}, average {{p:8}} on weeknights (Kayak) | 8.6/10 (1,552, Kayak) | Families who want a water park |
 | Calimera Fido Gardens | Cala d'Or, Mallorca | All-inclusive option | 7 nights from {{p:9}} per person with flights (easyJet holidays) | 4.1/5 (1,251 Tripadvisor reviews) | Families with children aged 3–14 |
 | Iberostar Selection Playa de Muro Village | Playa de Muro, Mallorca | All-inclusive option | from {{p:10}} (Iberostar); average {{p:11}} on weeknights (Kayak, October copy) | 8.5/10 (382, Kayak) | Families on a long sandy beach |
 | Zafiro Palace Palmanova | Palmanova, Mallorca | All-inclusive option | from {{p:12}} to {{p:13}}; average {{p:14}} on weeknights (Kayak, October copy) | 8.7/10 (391, Kayak) | Suites near Palma |
@@ -56,14 +56,16 @@ Kayak's "from" price is often one quiet night; plan with the average. Kayak's av
 
 ### Bahia Principe Explore Costa Adeje
 
-The cheapest all-inclusive in this guide, on the cliffs above Playa Paraíso in south-west Tenerife; easyJet holidays sells it as "an All Inclusive clifftop beauty". Kayak scores it 8.5/10 (1,510 reviews), with rooms from {{p:21}} a night and a two-week average of {{p:22}} on weeknights and {{p:23}} at weekends (October 2026 copy). Over 12 months Kayak found June cheapest (average {{p:24}}) and August dearest (average {{p:25}}). It has a kids' club, tennis courts and a sauna (Kayak). Pick it for the lowest all-inclusive price we found in Spain.
+The cheapest all-inclusive in this guide, on the cliffs above Playa Paraíso in south-west Tenerife; easyJet holidays sells it as "an All Inclusive clifftop beauty". Kayak scores it 8.5/10 (1,510 reviews), with rooms from {{p:21}} a night and a two-week average of {{p:22}} on weeknights and {{p:23}} at weekends (October 2026 copy). Over 12 months Kayak found June cheapest (average {{p:24}}) and August dearest (average {{p:25}}). It has a kids' club, tennis courts and a sauna (Kayak). Pick it for the lowest all-inclusive price we found in Spain, and check [Bahia Principe Explore Costa Adeje's own rates](/go/b/costa-adeje.html?s=spain-all-inclusive-resorts-section) for your dates.
 
 ![The hamlet of Masca on a ridge in the Teno mountains, Tenerife](/images/spain-masca.jpg)
 *Masca, Teno mountains, Tenerife, Spain, a day trip from the south-coast resorts · Photo: [Thomas Wolf, www.foto-tw.de](https://commons.wikimedia.org/wiki/File:Masca_auf_Teneriffa_(Zuschnitt).jpg), [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en), via Wikimedia Commons*
 
 ### Bahia Principe Explore Fantasia
 
-The old guide's "castle" resort is now part of the Hyatt Inclusive Collection. Its own page says it runs on an all-inclusive format with five restaurants, four bars, seven pools and a children's water park, plus a kids' club, a teens' club and adults-only swim-up rooms. Expedia lists all buffet meals, snacks, basic alcoholic drinks and a non-alcoholic minibar as included, and counts 525 rooms. Kayak scores it 8.6/10 (1,552 reviews), with rooms from {{p:26}} a night and averages of {{p:27}} on weeknights and {{p:28}} at weekends over the last two weeks. November is the cheapest month (average {{p:29}}) and August the dearest (average {{p:30}}). Kayak says booking about 12 weeks ahead saved about 20%. Pick it for a family week with a water park on site.
+The old guide's "castle" resort is now part of the Hyatt Inclusive Collection. Its own page says it runs on an all-inclusive format with five restaurants, four bars, seven pools and a children's water park, plus a kids' club, a teens' club and adults-only swim-up rooms. Expedia lists all buffet meals, snacks, basic alcoholic drinks and a non-alcoholic minibar as included, and counts 525 rooms. Kayak scores it 8.6/10 (1,552 reviews), with rooms from {{p:26}} a night and averages of {{p:27}} on weeknights and {{p:28}} at weekends over the last two weeks. November is the cheapest month (average {{p:29}}) and August the dearest (average {{p:30}}). Kayak says booking about 12 weeks ahead saved about 20%. Pick it for a family week with a water park on site, and check [Bahia Principe Explore Fantasia's own rates](/go/b/fantasia.html?s=spain-all-inclusive-resorts-section) for your dates.
+
+<div class="inline-cta"><div><strong>Both Tenerife picks are Bahia Principe resorts.</strong><span>Check Bahia Principe's own rates for your dates before you book.</span></div><a class="btn sun" href="/go/bahia.html?s=spain-all-inclusive-resorts-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">See Bahia Principe resorts</a></div>
 
 ## All-inclusive resorts in Mallorca
 
