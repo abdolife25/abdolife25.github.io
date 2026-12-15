@@ -1,4 +1,4 @@
-name: Monthly exchange rates for guide prices
+name: Monthly exchange rates and flight fares for guide prices
 on:
   schedule:
     - cron: '7 4 1 * *'    # 1st of every month, 06:07 Cairo
@@ -16,12 +16,16 @@ jobs:
         with: { node-version: 22 }
       - run: node scripts/prices/fetch-rates.mjs
       - run: node scripts/prices/apply.mjs --fx
+      - name: Flight fares for the Trip Cost Radar (into src/data/prices/_flights.json)
+        run: node scripts/prices/fetch-fares.mjs || echo "::warning::Flight fares not refreshed; the previous fares stay"
+        env:
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
       - name: Commit and redeploy (approved to go live without review)
         run: |
           git config user.name "voyagelo-bot"; git config user.email "bot@voyagelo.com"
           git add -A src/data/prices src/content/posts reports
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
-          git commit -m "Monthly exchange rates $(date -u +%Y-%m-%d)"
+          git commit -m "Monthly exchange rates and flight fares $(date -u +%Y-%m-%d)"
           git push
           gh workflow run deploy.yml
         env:

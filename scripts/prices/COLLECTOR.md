@@ -8,6 +8,14 @@ This is the instruction sheet for the monthly price run on voyagelo.com. Abdelra
   build replaces with the stored text. Never edit prices in the posts themselves.
 - Exchange rates are refreshed by the GitHub workflow `prices.yml` on the 1st (and the 15 Dec trial).
   Do not touch exchange rates here.
+- Flight fares for the Trip Cost Radar live in the same database, in `src/data/prices/_flights.json`
+  (section "flight fares": per departure city and destination, the cheapest cached round-trip fare with its
+  travel dates `depart`/`back`, the airline and the day it was `found`). Only trips leaving in the next 90 days
+  are kept. `node scripts/prices/fetch-fares.mjs` refreshes them from Aviasales cached data via Travelpayouts
+  (needs the `TRAVELPAYOUTS_TOKEN` secret) and adds a "Flight fares" section to the day's report. It runs in
+  `prices.yml` with the exchange rates (monthly) and in `fares.yml` (Monday and Thursday). The site serves the
+  file as `/data/fares.json`. Do not research fares by hand. Departure cities and destinations are in
+  `scripts/fares-config.json`.
 - `node scripts/prices/apply.mjs` applies research results, keeps table totals equal to their rows,
   makes repeated totals (title, intro, FAQ) follow them, updates "Prices checked" and writes a report.
 

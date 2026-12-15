@@ -1,4 +1,4 @@
-name: Refresh cached flight fares
+name: Refresh cached flight fares (price database)
 on:
   schedule:
     - cron: '17 3 * * 1,4'   # Monday and Thursday, 03:17 UTC
@@ -13,14 +13,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: node scripts/fetch-fares.mjs
+      - run: node scripts/prices/fetch-fares.mjs
         env:
           TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
       - name: Commit and redeploy if fares changed
         run: |
-          if git diff --quiet -- public/data/fares.json && [ -z "$(git ls-files --others --exclude-standard public/data)" ]; then echo "No change"; exit 0; fi
+          if git diff --quiet -- src/data/prices/_flights.json; then echo "No change"; exit 0; fi
           git config user.name "voyagelo-bot"; git config user.email "bot@voyagelo.com"
-          git add public/data/fares.json
+          git add src/data/prices/_flights.json reports/prices
           git commit -m "Refresh cached fares"
           git push
           gh workflow run deploy.yml
