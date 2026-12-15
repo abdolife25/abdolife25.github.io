@@ -38,9 +38,9 @@ We picked resorts with a 2026 award (Tripadvisor Travelers' Choice or the travel
 | Le Blanc Spa Resort | Cancún, Mexico | {{p:7}} | {{p:8}} | 9.3/10 (401 reviews) | Adults who want a spa |
 | Hyatt Zilara Cap Cana | Punta Cana, Dominican Republic | {{p:9}} | {{p:10}} | 9.3/10 (470 reviews) | Adults, food lovers |
 | Coconut Bay Beach Resort & Spa | Vieux Fort, Saint Lucia | {{p:11}} | {{p:12}} | 8.6/10 (200 reviews) | Families and couples on one site |
-| Bahia Principe Escape Ambar | Punta Cana, Dominican Republic | {{p:13}} | {{p:14}} | 8.6/10 (950 reviews) | Adults on a smaller splurge |
-| Bahia Principe Explore Legend | Punta Cana, Dominican Republic | {{p:15}} | {{p:16}} | 8.4/10 (1,079 reviews) | Families with young children |
-| Bahia Principe Explore Akumal | Akumal, Mexico | {{p:17}} | {{p:18}} | 8.1/10 (437 reviews) | Families who want snorkelling |
+| [Bahia Principe Escape Ambar](/go/b/ambar.html?s=caribbean-all-inclusive-resorts-table) | Punta Cana, Dominican Republic | {{p:13}} | {{p:14}} | 8.6/10 (950 reviews) | Adults on a smaller splurge |
+| [Bahia Principe Explore Legend](/go/b/legend.html?s=caribbean-all-inclusive-resorts-table) | Punta Cana, Dominican Republic | {{p:15}} | {{p:16}} | 8.4/10 (1,079 reviews) | Families with young children |
+| [Bahia Principe Explore Akumal](/go/b/akumal.html?s=caribbean-all-inclusive-resorts-table) | Akumal, Mexico | {{p:17}} | {{p:18}} | 8.1/10 (437 reviews) | Families who want snorkelling |
 
 Prices are per room per night for two people, with fees. Kayak's "from" price is often a single quiet night; plan with the average.
 
@@ -74,27 +74,27 @@ A resort at Vieux Fort, in the south of Saint Lucia, with a family wing (Splash)
 
 ### Bahia Principe Escape Ambar
 
-An adults-only Bahia Principe resort in Punta Cana (formerly Luxury Ambar). Kayak scores it 8.6/10 (950 reviews). The cheapest night was {{p:47}} and the two-week average {{p:48}} on weeknights and {{p:49}} at weekends. September is cheapest at about {{p:50}} and December dearest at about {{p:51}}. The best-value adults-only pick on this list.
+An adults-only Bahia Principe resort in Punta Cana (formerly Luxury Ambar). Kayak scores it 8.6/10 (950 reviews). The cheapest night was {{p:47}} and the two-week average {{p:48}} on weeknights and {{p:49}} at weekends. September is cheapest at about {{p:50}} and December dearest at about {{p:51}}. The best-value adults-only pick on this list; check [Bahia Principe Escape Ambar's own rates](/go/b/ambar.html?s=caribbean-all-inclusive-resorts-section) for your dates.
 
-If you want to pay even less, its neighbour **Bahia Principe Escape Aquamarine** (also adults only) scores 8.3/10 (608 reviews) on Kayak, from {{p:52}} a night and about {{p:53}} on average.
+If you want to pay even less, its neighbour **[Bahia Principe Escape Aquamarine](/go/b/aquamarine.html?s=caribbean-all-inclusive-resorts-section)** (also adults only) scores 8.3/10 (608 reviews) on Kayak, from {{p:52}} a night and about {{p:53}} on average.
 
 ![The long white beach at Bávaro, Punta Cana](/images/caribbean-bavaro-beach.jpg)
 *Bávaro beach, Punta Cana, Dominican Republic · Photo: [Federico Mata](https://commons.wikimedia.org/wiki/File:Bavaro_beach_-_panoramio.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons*
 
 ### Bahia Principe Explore Legend
 
-The former Fantasia Punta Cana (Hyatt), a family resort with a kids' club (Kayak). Kayak scores it 8.4/10 (1,079 reviews). The cheapest night was {{p:54}}, and the two-week average {{p:55}} on weeknights but {{p:56}} at weekends. September is cheapest at about {{p:57}} and December dearest at about {{p:58}}. Kayak says booking about 9 weeks ahead saved about 44%, the biggest saving we found. The best family choice on this list.
+The former Fantasia Punta Cana (Hyatt), a family resort with a kids' club (Kayak). Kayak scores it 8.4/10 (1,079 reviews). The cheapest night was {{p:54}}, and the two-week average {{p:55}} on weeknights but {{p:56}} at weekends. September is cheapest at about {{p:57}} and December dearest at about {{p:58}}. Kayak says booking about 9 weeks ahead saved about 44%, the biggest saving we found. The best family choice on this list; check [Bahia Principe Explore Legend's own rates](/go/b/legend.html?s=caribbean-all-inclusive-resorts-section) for your dates.
 
 ### Bahia Principe Explore Akumal
 
-A family resort in Akumal on Mexico's Caribbean coast, with a kids' club for ages 4–11 and a teens' club for 11–16. Its 232 rooms were to be remodelled in 2026 (Hotel Management, January 2026), so ask which rooms you are booking. Kayak Canada scores it 8.1/10 (437 reviews), from C{{p:59}} (about {{p:60}}) a night, with a two-week average of C{{p:61}} (about {{p:62}}). Kayak says booking about 10 weeks ahead saved about 19%. Pick it for a family beach holiday on the Mexican side.
+A family resort in Akumal on Mexico's Caribbean coast, with a kids' club for ages 4–11 and a teens' club for 11–16. Its 232 rooms were to be remodelled in 2026 (Hotel Management, January 2026), so ask which rooms you are booking. Kayak Canada scores it 8.1/10 (437 reviews), from C{{p:59}} (about {{p:60}}) a night, with a two-week average of C{{p:61}} (about {{p:62}}). Kayak says booking about 10 weeks ahead saved about 19%. Pick it for a family beach holiday on the Mexican side, and check [Bahia Principe Explore Akumal's own rates](/go/b/akumal.html?s=caribbean-all-inclusive-resorts-section) for your dates.
 
 ![Kayak and boats on the beach at Akumal, Mexico](/images/caribbean-akumal.jpg)
 *Akumal, Quintana Roo, Mexico · Photo: [Alfonzo Buscemi](https://commons.wikimedia.org/wiki/File:Akumal_Trail,_Yodzonot,_Akumal,_Q.R.,_Mexico_-_panoramio.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons*
 
 ### Jamaica: open again, prices not yet checked
 
-Both Bahia Principe resorts in Runaway Bay are open: **Escape Runaway Bay** (adults only, since April 2026) and **Explore Jamaica** (families, since 1 December 2026, with three pools, a water park and seven restaurants). Caribbean Journal reported launch discounts of up to 50%, but we found no current nightly price for either, so they are not in the table. Runaway Bay is about 70 km from Montego Bay airport (Travel Market Report).
+Both Bahia Principe resorts in Runaway Bay are open: **[Escape Runaway Bay](/go/b/runaway-bay.html?s=caribbean-all-inclusive-resorts-section)** (adults only, since April 2026) and **[Explore Jamaica](/go/b/jamaica.html?s=caribbean-all-inclusive-resorts-section)** (families, since 1 December 2026, with three pools, a water park and seven restaurants). Caribbean Journal reported launch discounts of up to 50%, but we found no current nightly price for either, so they are not in the table. Runaway Bay is about 70 km from Montego Bay airport (Travel Market Report).
 
 ## How to pay less for an all-inclusive in the Caribbean
 

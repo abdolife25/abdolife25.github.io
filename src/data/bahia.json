@@ -6,5 +6,29 @@
  "fantasia": {
   "name": "Bahia Principe Explore Fantasia",
   "url": "https://www.bahia-principe.com/en/spain/tenerife/resort-fantasia/"
+ },
+ "ambar": {
+  "name": "Bahia Principe Escape Ambar",
+  "url": "https://www.bahia-principe.com/en/dominican-republic/punta-cana/resort-ambar/"
+ },
+ "aquamarine": {
+  "name": "Bahia Principe Escape Aquamarine",
+  "url": "https://www.bahia-principe.com/en/dominican-republic/punta-cana/resort-aquamarine/"
+ },
+ "legend": {
+  "name": "Bahia Principe Explore Legend",
+  "url": "https://www.bahia-principe.com/en/dominican-republic/punta-cana/resort-legend/"
+ },
+ "akumal": {
+  "name": "Bahia Principe Explore Akumal",
+  "url": "https://www.bahia-principe.com/en/mexico/riviera-maya/resort-akumal/"
+ },
+ "runaway-bay": {
+  "name": "Bahia Principe Escape Runaway Bay",
+  "url": "https://www.bahia-principe.com/en/jamaica/runaway-bay/resort-runaway-bay/"
+ },
+ "jamaica": {
+  "name": "Bahia Principe Explore Jamaica",
+  "url": "https://www.bahia-principe.com/en/jamaica/runaway-bay/resort-jamaica/"
  }
 }
