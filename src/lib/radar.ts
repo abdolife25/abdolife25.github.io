@@ -66,7 +66,7 @@ export function parseDest(post: any, all: any[]): Dest | null {
 //   FARE_PENDING holds keys we know are waiting for an airport; the build also stops if one of them has since been
 //   added, so the list can't go stale.
 // - A guide that gives one estimate instead of a range is allowed (the Radar shows "about $X") but is logged.
-export const FARE_PENDING = ['nepal', 'romania'];
+export const FARE_PENDING: string[] = [];
 export function checkRadar(guides: any[], dests: (Dest | null)[], fareDests: Record<string, string>) {
   const errors: string[] = [];
   guides.forEach((g, i) => { if (!dests[i]) errors.push(`${g.data.path}: cost tables could not be read (needs a "| Cost (" table with Total, Beds and Food rows and a "Per day" row)`); });

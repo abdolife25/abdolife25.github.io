@@ -18,7 +18,8 @@
      "side": "usd",
      "v": 335,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1229.4499999999998
     }
    ],
    "where": "title",
@@ -40,7 +41,8 @@
      "side": "usd",
      "v": 335,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1229.4499999999998
     }
    ],
    "where": "seoTitle",
@@ -62,7 +64,8 @@
      "side": "usd",
      "v": 335,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1229.4499999999998
     }
    ],
    "where": "description",
@@ -84,13 +87,15 @@
      "side": "usd",
      "v": 48,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 176.16
     },
     {
      "side": "usd",
      "v": 85,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 311.95
     }
    ],
    "where": "body",
@@ -113,13 +118,15 @@
      "side": "usd",
      "v": 140,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 513.8
     },
     {
      "side": "usd",
      "v": 245,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 899.1499999999999
     }
    ],
    "where": "body",
@@ -142,13 +149,15 @@
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 73.39999999999999
     },
     {
      "side": "usd",
      "v": 40,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 146.79999999999998
     }
    ],
    "where": "body",
@@ -177,13 +186,15 @@
      "side": "usd",
      "v": 85,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 311.95
     },
     {
      "side": "usd",
      "v": 150,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 550.5
     }
    ],
    "where": "body",
@@ -212,13 +223,15 @@
      "side": "usd",
      "v": 15,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 55.05
     },
     {
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 91.74999999999999
     }
    ],
    "where": "body",
@@ -247,13 +260,15 @@
      "side": "usd",
      "v": 40,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 146.79999999999998
     },
     {
      "side": "usd",
      "v": 70,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 256.9
     }
    ],
    "where": "body",
@@ -282,13 +297,15 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 18.349999999999998
     },
     {
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 36.699999999999996
     }
    ],
    "where": "body",
@@ -306,7 +323,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "11": {
    "kind": "u",
@@ -317,13 +335,15 @@
      "side": "usd",
      "v": 11,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 40.37
     },
     {
      "side": "usd",
      "v": 19,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 69.72999999999999
     }
    ],
    "where": "body",
@@ -352,13 +372,15 @@
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 29.359999999999996
     },
     {
      "side": "usd",
      "v": 14,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 51.379999999999995
     }
    ],
    "where": "body",
@@ -387,13 +409,15 @@
      "side": "usd",
      "v": 17,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 62.38999999999999
     },
     {
      "side": "usd",
      "v": 29,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 106.42999999999999
     }
    ],
    "where": "body",
@@ -422,13 +446,15 @@
      "side": "usd",
      "v": 48,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 176.16
     },
     {
      "side": "usd",
      "v": 85,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 311.95
     }
    ],
    "where": "body",
@@ -457,13 +483,15 @@
      "side": "usd",
      "v": 140,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 513.8
     },
     {
      "side": "usd",
      "v": 245,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 899.1499999999999
     }
    ],
    "where": "body",
@@ -492,13 +520,15 @@
      "side": "usd",
      "v": 4,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 14.679999999999998
     },
     {
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 29.359999999999996
     }
    ],
    "where": "body",
@@ -514,13 +544,15 @@
      "side": "usd",
      "v": 9,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 33.029999999999994
     },
     {
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 47.709999999999994
     }
    ],
    "where": "body",
@@ -536,13 +568,15 @@
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 73.39999999999999
     },
     {
      "side": "usd",
      "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 128.45
     }
    ],
    "where": "body",
@@ -581,7 +615,8 @@
    ],
    "where": "body",
    "context": "Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room \"tourism dirham\" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says",
-   "section": "What Dubai costs per day (2027)"
+   "section": "What Dubai costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "20": {
    "kind": "lu",
@@ -603,7 +638,8 @@
    ],
    "where": "body",
    "context": "Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room \"tourism dirham\" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says",
-   "section": "What Dubai costs per day (2027)"
+   "section": "What Dubai costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "21": {
    "kind": "l",
@@ -625,7 +661,8 @@
    ],
    "where": "body",
    "context": "Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room \"tourism dirham\" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says",
-   "section": "What Dubai costs per day (2027)"
+   "section": "What Dubai costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "22": {
    "kind": "u",
@@ -636,13 +673,15 @@
      "side": "usd",
      "v": 140,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 513.8
     },
     {
      "side": "usd",
      "v": 250,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 917.4999999999999
     }
    ],
    "where": "body",
@@ -671,13 +710,15 @@
      "side": "usd",
      "v": 510,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1871.6999999999998
     },
     {
      "side": "usd",
      "v": 900,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3302.9999999999995
     }
    ],
    "where": "body",
@@ -706,13 +747,15 @@
      "side": "usd",
      "v": 105,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 385.34999999999997
     },
     {
      "side": "usd",
      "v": 175,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 642.2499999999999
     }
    ],
    "where": "body",
@@ -741,13 +784,15 @@
      "side": "usd",
      "v": 280,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1027.6
     },
     {
      "side": "usd",
      "v": 490,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1798.2999999999997
     }
    ],
    "where": "body",
@@ -776,13 +821,15 @@
      "side": "usd",
      "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 128.45
     },
     {
      "side": "usd",
      "v": 70,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 256.9
     }
    ],
    "where": "body",
@@ -800,7 +847,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "27": {
    "kind": "u",
@@ -811,13 +859,15 @@
      "side": "usd",
      "v": 75,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 275.25
     },
     {
      "side": "usd",
      "v": 135,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 495.44999999999993
     }
    ],
    "where": "body",
@@ -846,13 +896,15 @@
      "side": "usd",
      "v": 55,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 201.85
     },
     {
      "side": "usd",
      "v": 100,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 366.99999999999994
     }
    ],
    "where": "body",
@@ -881,13 +933,15 @@
      "side": "usd",
      "v": 120,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 440.4
     },
     {
      "side": "usd",
      "v": 200,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 733.9999999999999
     }
    ],
    "where": "body",
@@ -916,13 +970,15 @@
      "side": "usd",
      "v": 335,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1229.4499999999998
     },
     {
      "side": "usd",
      "v": 595,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2183.6499999999996
     }
    ],
    "where": "body",
@@ -951,13 +1007,15 @@
      "side": "usd",
      "v": 985,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3614.95
     },
     {
      "side": "usd",
      "v": 1725,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 6330.749999999999
     }
    ],
    "where": "body",
@@ -986,13 +1044,15 @@
      "side": "usd",
      "v": 480,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1761.6
     },
     {
      "side": "usd",
      "v": 700,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2568.9999999999995
     }
    ],
    "where": "body",
@@ -1013,39 +1073,47 @@
    ],
    "where": "body",
    "context": "Start in Deira and Bur Dubai, the cheapest parts of the city. Walk through the Al Fahidi Historic District (free), cross Dubai Creek on an *abra* for 1 AED, and browse the Gold and Spice Souks. Eat dinner at a Karama or Satwa cafeteria.",
-   "section": "Days 1–2: Old Dubai"
+   "section": "Days 1–2: Old Dubai",
+   "checked": "2026-12-15"
   },
   "34": {
    "kind": "l",
-   "text": "169 AED",
+   "text": "189 AED",
    "tpl": "{0} AED",
    "parts": [
     {
      "side": "local",
-     "v": 169,
+     "v": 189,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "The Burj Khalifa observation deck (At the Top) costs from about 169 AED off-peak (about $46) and 240+ AED (about $65+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm, and the Dubai Frame is about $14. The Museum of the Future is 169 AED (about $46).",
-   "section": "Days 3–4: Downtown and the big views"
+   "section": "Days 3–4: Downtown and the big views",
+   "source": "https://ticket.atthetop.ae/experiences/at-the-top-burj-khalifa/",
+   "checked": "2026-12-15",
+   "note": "Official At the Top (Levels 124 & 125, Silver) adult ticket now AED 189; Headout's Dec 2026 check also shows AED 189 non-prime"
   },
   "35": {
    "kind": "u",
-   "text": "$46",
+   "text": "$51",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 46,
+     "v": 51,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 187.17
     }
    ],
    "where": "body",
    "context": "The Burj Khalifa observation deck (At the Top) costs from about 169 AED off-peak (about $46) and 240+ AED (about $65+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm, and the Dubai Frame is about $14. The Museum of the Future is 169 AED (about $46).",
-   "section": "Days 3–4: Downtown and the big views"
+   "section": "Days 3–4: Downtown and the big views",
+   "source": "https://ticket.atthetop.ae/experiences/at-the-top-burj-khalifa/",
+   "checked": "2026-12-15",
+   "note": "AED 189 at 3.6725 AED/USD is about $51"
   },
   "36": {
    "kind": "u",
@@ -1056,7 +1124,8 @@
      "side": "usd",
      "v": 65,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 238.54999999999998
     }
    ],
    "where": "body",
@@ -1072,12 +1141,14 @@
      "side": "usd",
      "v": 14,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 51.379999999999995
     }
    ],
    "where": "body",
    "context": "The Burj Khalifa observation deck (At the Top) costs from about 169 AED off-peak (about $46) and 240+ AED (about $65+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm, and the Dubai Frame is about $14. The Museum of the Future is 169 AED (about $46).",
-   "section": "Days 3–4: Downtown and the big views"
+   "section": "Days 3–4: Downtown and the big views",
+   "checked": "2026-12-15"
   },
   "38": {
    "kind": "lu",
@@ -1132,13 +1203,15 @@
      "side": "usd",
      "v": 335,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1229.4499999999998
     },
     {
      "side": "usd",
      "v": 595,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2183.6499999999996
     }
    ],
    "where": "body",
@@ -1161,13 +1234,15 @@
      "side": "usd",
      "v": 985,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3614.95
     },
     {
      "side": "usd",
      "v": 1725,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 6330.749999999999
     }
    ],
    "where": "body",
@@ -1217,7 +1292,8 @@
    ],
    "where": "body",
    "context": "**Do I need a metro card?** Yes. A nol card costs 25 AED and includes 19 AED of credit, and metro fares are 3 AED for one zone and 5 AED for two.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "44": {
    "kind": "l",
@@ -1233,7 +1309,8 @@
    ],
    "where": "body",
    "context": "**Do I need a metro card?** Yes. A nol card costs 25 AED and includes 19 AED of credit, and metro fares are 3 AED for one zone and 5 AED for two.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "45": {
    "kind": "l",
@@ -1249,7 +1326,8 @@
    ],
    "where": "body",
    "context": "**Do I need a metro card?** Yes. A nol card costs 25 AED and includes 19 AED of credit, and metro fares are 3 AED for one zone and 5 AED for two.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "46": {
    "kind": "l",
@@ -1265,7 +1343,8 @@
    ],
    "where": "body",
    "context": "**Do I need a metro card?** Yes. A nol card costs 25 AED and includes 19 AED of credit, and metro fares are 3 AED for one zone and 5 AED for two.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "checked": {
    "kind": "checked",

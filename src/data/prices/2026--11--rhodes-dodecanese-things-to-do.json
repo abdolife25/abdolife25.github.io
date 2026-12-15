@@ -24,7 +24,17 @@
    ],
    "where": "body",
    "context": "**The best things to do in Rhodes are cheap: the medieval Old Town, the Street of the Knights, the moat walk and the Monte Smith sunset are all free, and the two paid headliners, the Palace of the Grand Master and the Acropolis of Lindos, cost about $9 and $13.** A day in Rhodes Town can cost as little as $14 and a Lindos day about $31–42. This guide ranks what is worth paying for, with prices in ",
-   "section": ""
+   "section": "",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      22
+     ],
+     "source": "derived from items 5, 8",
+     "note": "Palace EUR 20 at the ECB rate 1.0754"
+    }
+   ]
   },
   "2": {
    "kind": "u",
@@ -41,7 +51,17 @@
    ],
    "where": "body",
    "context": "**The best things to do in Rhodes are cheap: the medieval Old Town, the Street of the Knights, the moat walk and the Monte Smith sunset are all free, and the two paid headliners, the Palace of the Grand Master and the Acropolis of Lindos, cost about $9 and $13.** A day in Rhodes Town can cost as little as $14 and a Lindos day about $31–42. This guide ranks what is worth paying for, with prices in ",
-   "section": ""
+   "section": "",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      22
+     ],
+     "source": "derived from items 6, 9",
+     "note": "Lindos EUR 20 at the ECB rate 1.0754"
+    }
+   ]
   },
   "3": {
    "kind": "u",
@@ -58,7 +78,17 @@
    ],
    "where": "body",
    "context": "**The best things to do in Rhodes are cheap: the medieval Old Town, the Street of the Knights, the moat walk and the Monte Smith sunset are all free, and the two paid headliners, the Palace of the Grand Master and the Acropolis of Lindos, cost about $9 and $13.** A day in Rhodes Town can cost as little as $14 and a Lindos day about $31–42. This guide ranks what is worth paying for, with prices in ",
-   "section": ""
+   "section": "",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      27
+     ],
+     "source": "derived from items 20, 24",
+     "note": "Palace EUR 20 + souvlaki EUR 5 = EUR 25"
+    }
+   ]
   },
   "4": {
    "kind": "u",
@@ -82,7 +112,18 @@
    ],
    "where": "body",
    "context": "**The best things to do in Rhodes are cheap: the medieval Old Town, the Street of the Knights, the moat walk and the Monte Smith sunset are all free, and the two paid headliners, the Palace of the Grand Master and the Acropolis of Lindos, cost about $9 and $13.** A day in Rhodes Town can cost as little as $14 and a Lindos day about $31–42. This guide ranks what is worth paying for, with prices in ",
-   "section": ""
+   "section": "",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      39,
+      49
+     ],
+     "source": "derived from items 29, 31, 33",
+     "note": "Bus EUR 11 + acropolis EUR 20 + lunch EUR 5-15 = EUR 36-46"
+    }
+   ]
   },
   "5": {
    "kind": "lu",
@@ -118,7 +159,17 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      20
+     ],
+     "source": "https://www.hh.gr/en/?p=7312",
+     "note": "Palace of the Grand Master is EUR 20 full / EUR 10 reduced (Hellenic Heritage, the official ticket operator); the Ministry of Culture museum page also lists EUR 20 for both seasons"
+    }
+   ]
   },
   "6": {
    "kind": "lu",
@@ -154,7 +205,17 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      20
+     ],
+     "source": "https://www.hh.gr/en/?p=7267",
+     "note": "Acropolis of Lindos is EUR 20 full / EUR 10 reduced (Hellenic Heritage)"
+    }
+   ]
   },
   "7": {
    "kind": "lu",
@@ -190,7 +251,17 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      10
+     ],
+     "source": "https://www.hh.gr/en/?p=7362",
+     "note": "Archaeological Museum of Rhodes is EUR 10 full / EUR 5 reduced (Hellenic Heritage); the Ministry museum page also lists EUR 10"
+    }
+   ]
   },
   "8": {
    "kind": "lu",
@@ -212,7 +283,17 @@
    ],
    "where": "body",
    "context": "**3. The Palace of the Grand Master.** The knights' fortress is the main paid sight in Rhodes Town. The Rhodes tourism board listed it at €8 ($8.80) in 2024, open daily 08:00 to 20:00 in summer with last entry 20 minutes before closing. E-tickets are sold on hhticket.gr.",
-   "section": "The best things to do in Rhodes, ranked by value"
+   "section": "The best things to do in Rhodes, ranked by value",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      20
+     ],
+     "source": "https://www.hh.gr/en/?p=7312",
+     "note": "Palace of the Grand Master now EUR 20 (was 8). Sentence says 'listed at EUR 8 in 2024', which needs rewording"
+    }
+   ]
   },
   "9": {
    "kind": "lu",
@@ -234,7 +315,17 @@
    ],
    "where": "body",
    "context": "**4. The Acropolis of Lindos.** Lindos is the island's famous village, with a whitewashed old town below an ancient acropolis. The ticket is €12 ($13) in summer and about €6 ($6.60) from November to March, and the bus from Rhodes Town is about €5.50 ($6) each way, taking about 90 minutes. The village streets and the beach below are free, so the paid part is the climb to the top.",
-   "section": "The best things to do in Rhodes, ranked by value"
+   "section": "The best things to do in Rhodes, ranked by value",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      20
+     ],
+     "source": "https://www.hh.gr/en/?p=7267",
+     "note": "Lindos acropolis now EUR 20 (was 12)"
+    }
+   ]
   },
   "10": {
    "kind": "lu",
@@ -256,7 +347,17 @@
    ],
    "where": "body",
    "context": "**4. The Acropolis of Lindos.** Lindos is the island's famous village, with a whitewashed old town below an ancient acropolis. The ticket is €12 ($13) in summer and about €6 ($6.60) from November to March, and the bus from Rhodes Town is about €5.50 ($6) each way, taking about 90 minutes. The village streets and the beach below are free, so the paid part is the climb to the top.",
-   "section": "The best things to do in Rhodes, ranked by value"
+   "section": "The best things to do in Rhodes, ranked by value",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      20
+     ],
+     "source": "https://www.hh.gr/en/?p=7267",
+     "note": "No winter half price any more. Greece dropped seasonal pricing at state sites from 1 Apr 2025 (en.protothema.gr, 14 Apr 2025), so Lindos is EUR 20 from November to March too. The 'about EUR 6 from November to March' wording needs rewriting"
+    }
+   ]
   },
   "11": {
    "kind": "lu",
@@ -278,7 +379,8 @@
    ],
    "where": "body",
    "context": "**4. The Acropolis of Lindos.** Lindos is the island's famous village, with a whitewashed old town below an ancient acropolis. The ticket is €12 ($13) in summer and about €6 ($6.60) from November to March, and the bus from Rhodes Town is about €5.50 ($6) each way, taking about 90 minutes. The village streets and the beach below are free, so the paid part is the climb to the top.",
-   "section": "The best things to do in Rhodes, ranked by value"
+   "section": "The best things to do in Rhodes, ranked by value",
+   "checked": "2026-12-15"
   },
   "12": {
    "kind": "lu",
@@ -300,7 +402,17 @@
    ],
    "where": "body",
    "context": "**6. The Archaeological Museum.** €6 ($6.60) in 2024. State museums and sites are free on the first Sunday of the month from November to March, which is a good reason to visit in winter.",
-   "section": "The best things to do in Rhodes, ranked by value"
+   "section": "The best things to do in Rhodes, ranked by value",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      10
+     ],
+     "source": "https://www.hh.gr/en/?p=7362",
+     "note": "Archaeological Museum now EUR 10 (was 6). Sentence says 'in 2024', which needs rewording. Free Sundays from November to March are now the 1st and 3rd Sundays"
+    }
+   ]
   },
   "13": {
    "kind": "lu",
@@ -334,7 +446,8 @@
    ],
    "where": "body",
    "context": "- **Taxis to Lindos.** About €60–75 ($66–83) for the full trip, against about €5.50 ($6) on the bus.",
-   "section": "What to skip or pay for carefully"
+   "section": "What to skip or pay for carefully",
+   "checked": "2026-12-15"
   },
   "14": {
    "kind": "lu",
@@ -356,7 +469,8 @@
    ],
    "where": "body",
    "context": "- **Taxis to Lindos.** About €60–75 ($66–83) for the full trip, against about €5.50 ($6) on the bus.",
-   "section": "What to skip or pay for carefully"
+   "section": "What to skip or pay for carefully",
+   "checked": "2026-12-15"
   },
   "15": {
    "kind": "lu",
@@ -446,7 +560,8 @@
    ],
    "where": "body",
    "context": "- **Old Town squares.** A beer is €4–6 ($4.40–6.60) in town and more on the Old Town squares. Eat a block back from the main squares.",
-   "section": "What to skip or pay for carefully"
+   "section": "What to skip or pay for carefully",
+   "checked": "2026-12-15"
   },
   "18": {
    "kind": "u",
@@ -463,7 +578,17 @@
    ],
    "where": "body",
    "context": "**A Rhodes Town day, from about $14 to $45.** Walk the Old Town, the Street of the Knights and the moat (free), visit the Palace of the Grand Master (€8, $8.80), optionally the museum (€6, $6.60), eat a souvlaki at under €5 ($5.50), and finish at Monte Smith for sunset (free). That is about $14 with street food only (the Palace ticket plus a souvlaki). A taverna dinner of €15–22 ($17–24) and the m",
-   "section": "Two budget day plans"
+   "section": "Two budget day plans",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      27
+     ],
+     "source": "derived from items 20, 24",
+     "note": "Palace EUR 20 + souvlaki EUR 5 = EUR 25. Heading 'from about $14 to $45' also needs the new figures"
+    }
+   ]
   },
   "19": {
    "kind": "u",
@@ -480,7 +605,17 @@
    ],
    "where": "body",
    "context": "**A Rhodes Town day, from about $14 to $45.** Walk the Old Town, the Street of the Knights and the moat (free), visit the Palace of the Grand Master (€8, $8.80), optionally the museum (€6, $6.60), eat a souvlaki at under €5 ($5.50), and finish at Monte Smith for sunset (free). That is about $14 with street food only (the Palace ticket plus a souvlaki). A taverna dinner of €15–22 ($17–24) and the m",
-   "section": "Two budget day plans"
+   "section": "Two budget day plans",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      61
+     ],
+     "source": "derived from items 20, 22, 24, 26",
+     "note": "Palace 20 + museum 10 + souvlaki 5 + taverna 22 = EUR 57"
+    }
+   ]
   },
   "20": {
    "kind": "l",
@@ -496,7 +631,17 @@
    ],
    "where": "body",
    "context": "**A Rhodes Town day, from about $14 to $45.** Walk the Old Town, the Street of the Knights and the moat (free), visit the Palace of the Grand Master (€8, $8.80), optionally the museum (€6, $6.60), eat a souvlaki at under €5 ($5.50), and finish at Monte Smith for sunset (free). That is about $14 with street food only (the Palace ticket plus a souvlaki). A taverna dinner of €15–22 ($17–24) and the m",
-   "section": "Two budget day plans"
+   "section": "Two budget day plans",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      20
+     ],
+     "source": "https://www.hh.gr/en/?p=7312",
+     "note": "Palace of the Grand Master now EUR 20"
+    }
+   ]
   },
   "21": {
    "kind": "u",
@@ -513,7 +658,17 @@
    ],
    "where": "body",
    "context": "**A Rhodes Town day, from about $14 to $45.** Walk the Old Town, the Street of the Knights and the moat (free), visit the Palace of the Grand Master (€8, $8.80), optionally the museum (€6, $6.60), eat a souvlaki at under €5 ($5.50), and finish at Monte Smith for sunset (free). That is about $14 with street food only (the Palace ticket plus a souvlaki). A taverna dinner of €15–22 ($17–24) and the m",
-   "section": "Two budget day plans"
+   "section": "Two budget day plans",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      21.51
+     ],
+     "source": "derived from items 5, 8, 20",
+     "note": "Palace EUR 20 at the ECB rate 1.0754"
+    }
+   ]
   },
   "22": {
    "kind": "l",
@@ -529,7 +684,17 @@
    ],
    "where": "body",
    "context": "**A Rhodes Town day, from about $14 to $45.** Walk the Old Town, the Street of the Knights and the moat (free), visit the Palace of the Grand Master (€8, $8.80), optionally the museum (€6, $6.60), eat a souvlaki at under €5 ($5.50), and finish at Monte Smith for sunset (free). That is about $14 with street food only (the Palace ticket plus a souvlaki). A taverna dinner of €15–22 ($17–24) and the m",
-   "section": "Two budget day plans"
+   "section": "Two budget day plans",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      10
+     ],
+     "source": "https://www.hh.gr/en/?p=7362",
+     "note": "Archaeological Museum now EUR 10"
+    }
+   ]
   },
   "23": {
    "kind": "u",
@@ -546,7 +711,17 @@
    ],
    "where": "body",
    "context": "**A Rhodes Town day, from about $14 to $45.** Walk the Old Town, the Street of the Knights and the moat (free), visit the Palace of the Grand Master (€8, $8.80), optionally the museum (€6, $6.60), eat a souvlaki at under €5 ($5.50), and finish at Monte Smith for sunset (free). That is about $14 with street food only (the Palace ticket plus a souvlaki). A taverna dinner of €15–22 ($17–24) and the m",
-   "section": "Two budget day plans"
+   "section": "Two budget day plans",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      10.75
+     ],
+     "source": "derived from items 7, 12, 22",
+     "note": "Museum EUR 10 at the ECB rate 1.0754"
+    }
+   ]
   },
   "24": {
    "kind": "lu",
@@ -568,7 +743,8 @@
    ],
    "where": "body",
    "context": "**A Rhodes Town day, from about $14 to $45.** Walk the Old Town, the Street of the Knights and the moat (free), visit the Palace of the Grand Master (€8, $8.80), optionally the museum (€6, $6.60), eat a souvlaki at under €5 ($5.50), and finish at Monte Smith for sunset (free). That is about $14 with street food only (the Palace ticket plus a souvlaki). A taverna dinner of €15–22 ($17–24) and the m",
-   "section": "Two budget day plans"
+   "section": "Two budget day plans",
+   "checked": "2026-12-15"
   },
   "25": {
    "kind": "u",
@@ -585,7 +761,17 @@
    ],
    "where": "body",
    "context": "**A Rhodes Town day, from about $14 to $45.** Walk the Old Town, the Street of the Knights and the moat (free), visit the Palace of the Grand Master (€8, $8.80), optionally the museum (€6, $6.60), eat a souvlaki at under €5 ($5.50), and finish at Monte Smith for sunset (free). That is about $14 with street food only (the Palace ticket plus a souvlaki). A taverna dinner of €15–22 ($17–24) and the m",
-   "section": "Two budget day plans"
+   "section": "Two budget day plans",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      27
+     ],
+     "source": "derived from items 20, 24",
+     "note": "Palace EUR 20 + souvlaki EUR 5 = EUR 25"
+    }
+   ]
   },
   "26": {
    "kind": "lu",
@@ -643,7 +829,18 @@
    ],
    "where": "body",
    "context": "**A Rhodes Town day, from about $14 to $45.** Walk the Old Town, the Street of the Knights and the moat (free), visit the Palace of the Grand Master (€8, $8.80), optionally the museum (€6, $6.60), eat a souvlaki at under €5 ($5.50), and finish at Monte Smith for sunset (free). That is about $14 with street food only (the Palace ticket plus a souvlaki). A taverna dinner of €15–22 ($17–24) and the m",
-   "section": "Two budget day plans"
+   "section": "Two budget day plans",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      43,
+      61
+     ],
+     "source": "derived from items 20, 22, 24, 26",
+     "note": "Low: Palace 20 + souvlaki 5 + taverna 15 = EUR 40; high: + museum 10 and taverna 22 = EUR 57"
+    }
+   ]
   },
   "28": {
    "kind": "u",
@@ -667,7 +864,18 @@
    ],
    "where": "body",
    "context": "**A Lindos day, about $31–42.** Take the KTEL bus both ways (about €11, $12), climb the acropolis (€12, $13) and eat a simple lunch for €5–15 ($5.50–17). Swim at the beach below the village for free.",
-   "section": "Two budget day plans"
+   "section": "Two budget day plans",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      39,
+      49
+     ],
+     "source": "derived from items 29, 31, 33",
+     "note": "Bus EUR 11 + acropolis EUR 20 + lunch EUR 5-15 = EUR 36-46. Heading 'about $31-42' also needs the new figures"
+    }
+   ]
   },
   "29": {
    "kind": "l",
@@ -683,7 +891,8 @@
    ],
    "where": "body",
    "context": "**A Lindos day, about $31–42.** Take the KTEL bus both ways (about €11, $12), climb the acropolis (€12, $13) and eat a simple lunch for €5–15 ($5.50–17). Swim at the beach below the village for free.",
-   "section": "Two budget day plans"
+   "section": "Two budget day plans",
+   "checked": "2026-12-15"
   },
   "30": {
    "kind": "u",
@@ -700,7 +909,8 @@
    ],
    "where": "body",
    "context": "**A Lindos day, about $31–42.** Take the KTEL bus both ways (about €11, $12), climb the acropolis (€12, $13) and eat a simple lunch for €5–15 ($5.50–17). Swim at the beach below the village for free.",
-   "section": "Two budget day plans"
+   "section": "Two budget day plans",
+   "checked": "2026-12-15"
   },
   "31": {
    "kind": "l",
@@ -716,7 +926,17 @@
    ],
    "where": "body",
    "context": "**A Lindos day, about $31–42.** Take the KTEL bus both ways (about €11, $12), climb the acropolis (€12, $13) and eat a simple lunch for €5–15 ($5.50–17). Swim at the beach below the village for free.",
-   "section": "Two budget day plans"
+   "section": "Two budget day plans",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      20
+     ],
+     "source": "https://www.hh.gr/en/?p=7267",
+     "note": "Lindos acropolis now EUR 20"
+    }
+   ]
   },
   "32": {
    "kind": "u",
@@ -733,7 +953,17 @@
    ],
    "where": "body",
    "context": "**A Lindos day, about $31–42.** Take the KTEL bus both ways (about €11, $12), climb the acropolis (€12, $13) and eat a simple lunch for €5–15 ($5.50–17). Swim at the beach below the village for free.",
-   "section": "Two budget day plans"
+   "section": "Two budget day plans",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      22
+     ],
+     "source": "derived from items 6, 9, 31",
+     "note": "Lindos EUR 20 at the ECB rate 1.0754"
+    }
+   ]
   },
   "33": {
    "kind": "lu",
@@ -767,7 +997,8 @@
    ],
    "where": "body",
    "context": "**A Lindos day, about $31–42.** Take the KTEL bus both ways (about €11, $12), climb the acropolis (€12, $13) and eat a simple lunch for €5–15 ($5.50–17). Swim at the beach below the village for free.",
-   "section": "Two budget day plans"
+   "section": "Two budget day plans",
+   "checked": "2026-12-15"
   },
   "34": {
    "kind": "lu",
@@ -813,7 +1044,8 @@
      "Typical price"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "35": {
    "kind": "lu",
@@ -847,7 +1079,8 @@
      "Typical price"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "36": {
    "kind": "lu",
@@ -939,7 +1172,8 @@
      "Typical price"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "38": {
    "kind": "lu",
@@ -973,7 +1207,8 @@
      "Typical price"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "39": {
    "kind": "lu",
@@ -1007,7 +1242,8 @@
      "Typical price"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "40": {
    "kind": "lu",
@@ -1063,7 +1299,8 @@
    ],
    "where": "body",
    "context": "One guide puts a careful day at about €45–60 ($50–66), and another puts a budget day at about €65 ($72) and a mid-range day at about €215 ($237) in February. Add 10–15% for extras.",
-   "section": "How much Rhodes costs per day"
+   "section": "How much Rhodes costs per day",
+   "checked": "2026-12-15"
   },
   "42": {
    "kind": "lu",
@@ -1085,7 +1322,8 @@
    ],
    "where": "body",
    "context": "One guide puts a careful day at about €45–60 ($50–66), and another puts a budget day at about €65 ($72) and a mid-range day at about €215 ($237) in February. Add 10–15% for extras.",
-   "section": "How much Rhodes costs per day"
+   "section": "How much Rhodes costs per day",
+   "checked": "2026-12-15"
   },
   "43": {
    "kind": "lu",
@@ -1107,7 +1345,17 @@
    ],
    "where": "body",
    "context": "**How much is the Acropolis of Lindos?** About €12 ($13) in summer and about €6 ($6.60) from November to March, plus about €5.50 ($6) each way on the bus from Rhodes Town.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      20
+     ],
+     "source": "https://www.hh.gr/en/?p=7267",
+     "note": "Lindos acropolis now EUR 20"
+    }
+   ]
   },
   "44": {
    "kind": "lu",
@@ -1129,7 +1377,17 @@
    ],
    "where": "body",
    "context": "**How much is the Acropolis of Lindos?** About €12 ($13) in summer and about €6 ($6.60) from November to March, plus about €5.50 ($6) each way on the bus from Rhodes Town.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      20
+     ],
+     "source": "https://www.hh.gr/en/?p=7267",
+     "note": "No winter half price any more (seasonal pricing abolished 1 Apr 2025). FAQ wording about EUR 6 from November to March needs rewriting"
+    }
+   ]
   },
   "45": {
    "kind": "lu",
@@ -1151,7 +1409,8 @@
    ],
    "where": "body",
    "context": "**How much is the Acropolis of Lindos?** About €12 ($13) in summer and about €6 ($6.60) from November to March, plus about €5.50 ($6) each way on the bus from Rhodes Town.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "46": {
    "kind": "lu",
@@ -1173,7 +1432,17 @@
    ],
    "where": "body",
    "context": "**How much is the Palace of the Grand Master?** The Rhodes tourism board listed it at €8 ($8.80) in 2024, so confirm the current price on hhticket.gr.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      20
+     ],
+     "source": "https://www.hh.gr/en/?p=7312",
+     "note": "Palace of the Grand Master now EUR 20. FAQ sentence says 'listed at EUR 8 in 2024', which needs rewording"
+    }
+   ]
   },
   "47": {
    "kind": "lu",
@@ -1229,7 +1498,8 @@
    ],
    "where": "body",
    "context": "**How do I get from the airport to Rhodes Town?** The airport bus is about €2.60 ($2.85), and the airport is about 25 minutes from town by taxi.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "checked": {
    "kind": "checked",

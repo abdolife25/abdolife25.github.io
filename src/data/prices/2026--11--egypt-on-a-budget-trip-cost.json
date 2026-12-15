@@ -7,7 +7,7 @@
   "text": "about EGP 54 = $1 (the pound moved between about 53.7 and 55 to the dollar in recent weeks, so Egyptian-pound prices can shift in dollar terms)",
   "date": "2026-11-18"
  },
- "checked": "2026-11-18",
+ "checked": "2026-12-15",
  "items": {
   "1": {
    "kind": "u",
@@ -18,7 +18,8 @@
      "side": "usd",
      "v": 490,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 26460
     }
    ],
    "where": "title",
@@ -40,7 +41,8 @@
      "side": "usd",
      "v": 490,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 26460
     }
    ],
    "where": "seoTitle",
@@ -62,7 +64,8 @@
      "side": "usd",
      "v": 490,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 26460
     }
    ],
    "where": "description",
@@ -84,13 +87,15 @@
      "side": "usd",
      "v": 40,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2160
     },
     {
      "side": "usd",
      "v": 85,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4590
     }
    ],
    "where": "body",
@@ -113,13 +118,15 @@
      "side": "usd",
      "v": 95,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 5130
     },
     {
      "side": "usd",
      "v": 180,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 9720
     }
    ],
    "where": "body",
@@ -142,12 +149,14 @@
      "side": "usd",
      "v": 34,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1836
     }
    ],
    "where": "body",
    "context": "**Egypt costs roughly $40–85 a day on a tight budget and $95–180 a day at mid-range, flights and long-distance trains not included.** Food, beds and local transport are cheap. The big costs are foreigner ticket prices at the major sights and the overnight train to Luxor. The trick is to base yourself in a budget hotel, eat where locals eat, and choose which paid sights are worth it, because the Gr",
-   "section": ""
+   "section": "",
+   "checked": "2026-12-15"
   },
   "7": {
    "kind": "u",
@@ -158,13 +167,15 @@
      "side": "usd",
      "v": 15,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 810
     },
     {
      "side": "usd",
      "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1890
     }
    ],
    "where": "body",
@@ -182,7 +193,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "8": {
    "kind": "u",
@@ -193,13 +205,15 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1350
     },
     {
      "side": "usd",
      "v": 60,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3240
     }
    ],
    "where": "body",
@@ -217,7 +231,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "9": {
    "kind": "u",
@@ -228,13 +243,15 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 540
     },
     {
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1080
     }
    ],
    "where": "body",
@@ -252,7 +269,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "10": {
    "kind": "u",
@@ -263,13 +281,15 @@
      "side": "usd",
      "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1890
     },
     {
      "side": "usd",
      "v": 60,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3240
     }
    ],
    "where": "body",
@@ -287,7 +307,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "11": {
    "kind": "u",
@@ -298,13 +319,15 @@
      "side": "usd",
      "v": 3,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 162
     },
     {
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 432
     }
    ],
    "where": "body",
@@ -322,7 +345,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "12": {
    "kind": "u",
@@ -333,13 +357,15 @@
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 432
     },
     {
      "side": "usd",
      "v": 18,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 972
     }
    ],
    "where": "body",
@@ -357,7 +383,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "13": {
    "kind": "u",
@@ -368,13 +395,15 @@
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 702
     },
     {
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1080
     }
    ],
    "where": "body",
@@ -392,7 +421,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "14": {
    "kind": "u",
@@ -403,13 +433,15 @@
      "side": "usd",
      "v": 26,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1404
     },
     {
      "side": "usd",
      "v": 41,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2214
     }
    ],
    "where": "body",
@@ -427,7 +459,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "15": {
    "kind": "u",
@@ -438,13 +471,15 @@
      "side": "usd",
      "v": 40,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2160
     },
     {
      "side": "usd",
      "v": 85,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4590
     }
    ],
    "where": "body",
@@ -473,13 +508,15 @@
      "side": "usd",
      "v": 95,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 5130
     },
     {
      "side": "usd",
      "v": 180,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 9720
     }
    ],
    "where": "body",
@@ -508,12 +545,14 @@
      "side": "usd",
      "v": 1.7,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 91.8
     }
    ],
    "where": "body",
    "context": "These daily figures leave out the overnight train between Cairo and Luxor, which is priced separately below. Local food is where Egypt is cheapest: a *koshary* meal (rice, lentils and pasta) is about $1.70, street food and local restaurants run about $2–8 a serving, and a sit-down tourist restaurant main is about $15–35. A beer is about $3.80 and only in licensed venues. Many sit-down restaurants ",
-   "section": "What Egypt costs per day (2027)"
+   "section": "What Egypt costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "18": {
    "kind": "u",
@@ -524,13 +563,15 @@
      "side": "usd",
      "v": 2,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 108
     },
     {
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 432
     }
    ],
    "where": "body",
@@ -546,13 +587,15 @@
      "side": "usd",
      "v": 15,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 810
     },
     {
      "side": "usd",
      "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1890
     }
    ],
    "where": "body",
@@ -568,34 +611,41 @@
      "side": "usd",
      "v": 3.8,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 205.2
     }
    ],
    "where": "body",
    "context": "These daily figures leave out the overnight train between Cairo and Luxor, which is priced separately below. Local food is where Egypt is cheapest: a *koshary* meal (rice, lentils and pasta) is about $1.70, street food and local restaurants run about $2–8 a serving, and a sit-down tourist restaurant main is about $15–35. A beer is about $3.80 and only in licensed venues. Many sit-down restaurants ",
-   "section": "What Egypt costs per day (2027)"
+   "section": "What Egypt costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "21": {
    "kind": "u",
-   "text": "$0.16–0.42",
+   "text": "$0.18–0.37",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 0.16,
+     "v": 0.18,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 9.72
     },
     {
      "side": "usd",
-     "v": 0.42,
+     "v": 0.37,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 19.98
     }
    ],
    "where": "body",
    "context": "Getting around the cities is cheap too. A Cairo metro ticket is about $0.16–0.42, an Uber from downtown to Giza is about $5, and an airport transfer is about $12–15. In Luxor, the Nile ferry is EGP 10 (under $0.20), and a short taxi ride is about EGP 80–150 ($1.50–3), so agree the fare first.",
-   "section": "What Egypt costs per day (2027)"
+   "section": "What Egypt costs per day (2027)",
+   "source": "https://cairo.gov.eg/en/governorate-services/transportation-services/metro/metro-tickets/",
+   "checked": "2026-12-15",
+   "note": "Cairo Metro single tickets now EGP 10 (9 stations) to EGP 20 (39 stations) since 27 March 2026; at about EGP 54 = $1 that is $0.18-0.37"
   },
   "22": {
    "kind": "u",
@@ -606,12 +656,14 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 270
     }
    ],
    "where": "body",
    "context": "Getting around the cities is cheap too. A Cairo metro ticket is about $0.16–0.42, an Uber from downtown to Giza is about $5, and an airport transfer is about $12–15. In Luxor, the Nile ferry is EGP 10 (under $0.20), and a short taxi ride is about EGP 80–150 ($1.50–3), so agree the fare first.",
-   "section": "What Egypt costs per day (2027)"
+   "section": "What Egypt costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "23": {
    "kind": "u",
@@ -622,18 +674,21 @@
      "side": "usd",
      "v": 12,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 648
     },
     {
      "side": "usd",
      "v": 15,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 810
     }
    ],
    "where": "body",
    "context": "Getting around the cities is cheap too. A Cairo metro ticket is about $0.16–0.42, an Uber from downtown to Giza is about $5, and an airport transfer is about $12–15. In Luxor, the Nile ferry is EGP 10 (under $0.20), and a short taxi ride is about EGP 80–150 ($1.50–3), so agree the fare first.",
-   "section": "What Egypt costs per day (2027)"
+   "section": "What Egypt costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "24": {
    "kind": "lu",
@@ -655,7 +710,8 @@
    ],
    "where": "body",
    "context": "Getting around the cities is cheap too. A Cairo metro ticket is about $0.16–0.42, an Uber from downtown to Giza is about $5, and an airport transfer is about $12–15. In Luxor, the Nile ferry is EGP 10 (under $0.20), and a short taxi ride is about EGP 80–150 ($1.50–3), so agree the fare first.",
-   "section": "What Egypt costs per day (2027)"
+   "section": "What Egypt costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "25": {
    "kind": "lu",
@@ -689,7 +745,8 @@
    ],
    "where": "body",
    "context": "Getting around the cities is cheap too. A Cairo metro ticket is about $0.16–0.42, an Uber from downtown to Giza is about $5, and an airport transfer is about $12–15. In Luxor, the Nile ferry is EGP 10 (under $0.20), and a short taxi ride is about EGP 80–150 ($1.50–3), so agree the fare first.",
-   "section": "What Egypt costs per day (2027)"
+   "section": "What Egypt costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "26": {
    "kind": "lu",
@@ -717,24 +774,29 @@
    ],
    "where": "body",
    "context": "Small tips (*baksheesh*) are expected for small services, about EGP 40–50 (about $1) each. Many nationalities also need a visa, and an e-visa is about $25 booked in advance, so check your passport before you go.",
-   "section": "What Egypt costs per day (2027)"
+   "section": "What Egypt costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "27": {
    "kind": "u",
-   "text": "$25",
+   "text": "$30",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 25,
+     "v": 30,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1620
     }
    ],
    "where": "body",
    "context": "Small tips (*baksheesh*) are expected for small services, about EGP 40–50 (about $1) each. Many nationalities also need a visa, and an e-visa is about $25 booked in advance, so check your passport before you go.",
    "section": "What Egypt costs per day (2027)",
-   "native": "USD"
+   "native": "USD",
+   "source": "https://www.ivisa.com/news/2026-04-28-eg-egypt-increases-tourist-e-visa-fees",
+   "checked": "2026-12-15",
+   "note": "Single-entry tourist e-visa rose from $25 to $30 on 27 April 2026; a Cabinet decision raises the single-entry visa fee to $33 from 1 January 2027 (https://atta.travel/resource/egypt-to-raise-single-entry-visa-fee-to-33-from-january-2027.html), e-visa price for 2027 not yet published"
   },
   "28": {
    "kind": "u",
@@ -745,13 +807,15 @@
      "side": "usd",
      "v": 60,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3240
     },
     {
      "side": "usd",
      "v": 140,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 7560
     }
    ],
    "where": "body",
@@ -769,7 +833,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "29": {
    "kind": "u",
@@ -780,13 +845,15 @@
      "side": "usd",
      "v": 100,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 5400
     },
     {
      "side": "usd",
      "v": 240,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 12960
     }
    ],
    "where": "body",
@@ -804,7 +871,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "30": {
    "kind": "u",
@@ -815,13 +883,15 @@
      "side": "usd",
      "v": 70,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3780
     },
     {
      "side": "usd",
      "v": 140,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 7560
     }
    ],
    "where": "body",
@@ -839,7 +909,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "31": {
    "kind": "u",
@@ -850,13 +921,15 @@
      "side": "usd",
      "v": 245,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 13230
     },
     {
      "side": "usd",
      "v": 420,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 22680
     }
    ],
    "where": "body",
@@ -874,7 +947,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "32": {
    "kind": "u",
@@ -885,13 +959,15 @@
      "side": "usd",
      "v": 270,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 14580
     },
     {
      "side": "usd",
      "v": 305,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 16470
     }
    ],
    "where": "body",
@@ -909,7 +985,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "33": {
    "kind": "u",
@@ -920,13 +997,15 @@
      "side": "usd",
      "v": 340,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 18360
     },
     {
      "side": "usd",
      "v": 460,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 24840
     }
    ],
    "where": "body",
@@ -944,7 +1023,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "34": {
    "kind": "u",
@@ -955,13 +1035,15 @@
      "side": "usd",
      "v": 89,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4806
     },
     {
      "side": "usd",
      "v": 137,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 7398
     }
    ],
    "where": "body",
@@ -979,7 +1061,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "35": {
    "kind": "u",
@@ -990,13 +1073,15 @@
      "side": "usd",
      "v": 185,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 9990
     },
     {
      "side": "usd",
      "v": 285,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 15390
     }
    ],
    "where": "body",
@@ -1014,7 +1099,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "36": {
    "kind": "u",
@@ -1025,13 +1111,15 @@
      "side": "usd",
      "v": 490,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 26460
     },
     {
      "side": "usd",
      "v": 720,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 38880
     }
    ],
    "where": "body",
@@ -1060,13 +1148,15 @@
      "side": "usd",
      "v": 870,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 46980
     },
     {
      "side": "usd",
      "v": 1400,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 75600
     }
    ],
    "where": "body",
@@ -1095,12 +1185,14 @@
      "side": "usd",
      "v": 110,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 5940
     }
    ],
    "where": "body",
    "context": "The train line is the biggest single cost: a shared two-berth Standard sleeper is about $110 each way and an Elite sleeper about $125, and foreigners pay more than Egyptians. The low end uses Standard and cheap local transport, and the mid-range uses Elite plus private taxis. The sights line covers the six core tickets in the low case (Giza Plateau, the Grand Egyptian Museum, Karnak, Luxor Temple,",
-   "section": "What 7 days costs in Egypt"
+   "section": "What 7 days costs in Egypt",
+   "checked": "2026-12-15"
   },
   "39": {
    "kind": "u",
@@ -1111,12 +1203,14 @@
      "side": "usd",
      "v": 125,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 6750
     }
    ],
    "where": "body",
    "context": "The train line is the biggest single cost: a shared two-berth Standard sleeper is about $110 each way and an Elite sleeper about $125, and foreigners pay more than Egyptians. The low end uses Standard and cheap local transport, and the mid-range uses Elite plus private taxis. The sights line covers the six core tickets in the low case (Giza Plateau, the Grand Egyptian Museum, Karnak, Luxor Temple,",
-   "section": "What 7 days costs in Egypt"
+   "section": "What 7 days costs in Egypt",
+   "checked": "2026-12-15"
   },
   "40": {
    "kind": "l",
@@ -1132,7 +1226,8 @@
    ],
    "where": "body",
    "context": "These are the foreign adult prices on a recent price list, converted at EGP 54 = $1. Prices change, so confirm at the gate or on the official ticket site.",
-   "section": "Sight ticket prices for foreigners"
+   "section": "Sight ticket prices for foreigners",
+   "checked": "2026-12-15"
   },
   "41": {
    "kind": "u",
@@ -1143,12 +1238,14 @@
      "side": "usd",
      "v": 1,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 54
     }
    ],
    "where": "body",
    "context": "These are the foreign adult prices on a recent price list, converted at EGP 54 = $1. Prices change, so confirm at the gate or on the official ticket site.",
-   "section": "Sight ticket prices for foreigners"
+   "section": "Sight ticket prices for foreigners",
+   "checked": "2026-12-15"
   },
   "42": {
    "kind": "u",
@@ -1159,7 +1256,8 @@
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 702
     }
    ],
    "where": "body",
@@ -1177,7 +1275,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "43": {
    "kind": "u",
@@ -1188,7 +1287,8 @@
      "side": "usd",
      "v": 28,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1512
     }
    ],
    "where": "body",
@@ -1206,7 +1306,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "44": {
    "kind": "u",
@@ -1217,7 +1318,8 @@
      "side": "usd",
      "v": 34,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1836
     }
    ],
    "where": "body",
@@ -1235,7 +1337,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "45": {
    "kind": "u",
@@ -1246,7 +1349,8 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 540
     }
    ],
    "where": "body",
@@ -1264,7 +1368,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "46": {
    "kind": "u",
@@ -1275,7 +1380,8 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 540
     }
    ],
    "where": "body",
@@ -1293,7 +1399,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "47": {
    "kind": "u",
@@ -1304,7 +1411,8 @@
      "side": "usd",
      "v": 11,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 594
     }
    ],
    "where": "body",
@@ -1322,7 +1430,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "48": {
    "kind": "u",
@@ -1333,7 +1442,8 @@
      "side": "usd",
      "v": 9,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 486
     }
    ],
    "where": "body",
@@ -1351,7 +1461,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "49": {
    "kind": "u",
@@ -1362,7 +1473,8 @@
      "side": "usd",
      "v": 14,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 756
     }
    ],
    "where": "body",
@@ -1380,7 +1492,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "50": {
    "kind": "u",
@@ -1391,7 +1504,8 @@
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 432
     }
    ],
    "where": "body",
@@ -1409,7 +1523,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "51": {
    "kind": "l",
@@ -1425,7 +1540,8 @@
    ],
    "where": "body",
    "context": "The Grand Egyptian Museum raised its foreigner adult ticket to EGP 1,830 on 1 November 2026. Some sources still quote EGP 1,000 for the Great Pyramid interior, so check the counter. The Standard Luxor Pass is $130 and only pays off if you visit nearly every site on the list.",
-   "section": "Sight ticket prices for foreigners"
+   "section": "Sight ticket prices for foreigners",
+   "checked": "2026-12-15"
   },
   "52": {
    "kind": "l",
@@ -1452,12 +1568,14 @@
      "side": "usd",
      "v": 130,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 7020
     }
    ],
    "where": "body",
    "context": "The Grand Egyptian Museum raised its foreigner adult ticket to EGP 1,830 on 1 November 2026. Some sources still quote EGP 1,000 for the Great Pyramid interior, so check the counter. The Standard Luxor Pass is $130 and only pays off if you visit nearly every site on the list.",
-   "section": "Sight ticket prices for foreigners"
+   "section": "Sight ticket prices for foreigners",
+   "checked": "2026-12-15"
   },
   "54": {
    "kind": "u",
@@ -1468,12 +1586,14 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 540
     }
    ],
    "where": "body",
    "context": "Land in Cairo and spend the first day in Islamic Cairo: Khan el-Khalili bazaar is free to walk, and the Citadel is about $10. On day 2 take an Uber to the Giza Plateau (about $5 from downtown) and buy the $13 plateau ticket, with the Great Pyramid interior as an optional $28 extra. Go early in the day to avoid the heat and the crowds.",
-   "section": "Days 1–2: Cairo and Giza"
+   "section": "Days 1–2: Cairo and Giza",
+   "checked": "2026-12-15"
   },
   "55": {
    "kind": "u",
@@ -1484,12 +1604,14 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 270
     }
    ],
    "where": "body",
    "context": "Land in Cairo and spend the first day in Islamic Cairo: Khan el-Khalili bazaar is free to walk, and the Citadel is about $10. On day 2 take an Uber to the Giza Plateau (about $5 from downtown) and buy the $13 plateau ticket, with the Great Pyramid interior as an optional $28 extra. Go early in the day to avoid the heat and the crowds.",
-   "section": "Days 1–2: Cairo and Giza"
+   "section": "Days 1–2: Cairo and Giza",
+   "checked": "2026-12-15"
   },
   "56": {
    "kind": "u",
@@ -1500,12 +1622,14 @@
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 702
     }
    ],
    "where": "body",
    "context": "Land in Cairo and spend the first day in Islamic Cairo: Khan el-Khalili bazaar is free to walk, and the Citadel is about $10. On day 2 take an Uber to the Giza Plateau (about $5 from downtown) and buy the $13 plateau ticket, with the Great Pyramid interior as an optional $28 extra. Go early in the day to avoid the heat and the crowds.",
-   "section": "Days 1–2: Cairo and Giza"
+   "section": "Days 1–2: Cairo and Giza",
+   "checked": "2026-12-15"
   },
   "57": {
    "kind": "u",
@@ -1516,12 +1640,14 @@
      "side": "usd",
      "v": 28,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1512
     }
    ],
    "where": "body",
    "context": "Land in Cairo and spend the first day in Islamic Cairo: Khan el-Khalili bazaar is free to walk, and the Citadel is about $10. On day 2 take an Uber to the Giza Plateau (about $5 from downtown) and buy the $13 plateau ticket, with the Great Pyramid interior as an optional $28 extra. Go early in the day to avoid the heat and the crowds.",
-   "section": "Days 1–2: Cairo and Giza"
+   "section": "Days 1–2: Cairo and Giza",
+   "checked": "2026-12-15"
   },
   "58": {
    "kind": "u",
@@ -1532,12 +1658,14 @@
      "side": "usd",
      "v": 34,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1836
     }
    ],
    "where": "body",
    "context": "Spend the morning at the Grand Egyptian Museum, which is the priciest single ticket on this trip at about $34, and add the older Egyptian Museum in Tahrir for about $10 if you have time. In the evening, take the sleeper from Cairo to Luxor. Sleepers leave from a different station (Cairo Upper Egypt) than the day trains, so allow a taxi or Uber, and arrive 30 minutes early. Sleeper bookings open fo",
-   "section": "Day 3: Grand Egyptian Museum, then the night train"
+   "section": "Day 3: Grand Egyptian Museum, then the night train",
+   "checked": "2026-12-15"
   },
   "59": {
    "kind": "u",
@@ -1548,12 +1676,14 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 540
     }
    ],
    "where": "body",
    "context": "Spend the morning at the Grand Egyptian Museum, which is the priciest single ticket on this trip at about $34, and add the older Egyptian Museum in Tahrir for about $10 if you have time. In the evening, take the sleeper from Cairo to Luxor. Sleepers leave from a different station (Cairo Upper Egypt) than the day trains, so allow a taxi or Uber, and arrive 30 minutes early. Sleeper bookings open fo",
-   "section": "Day 3: Grand Egyptian Museum, then the night train"
+   "section": "Day 3: Grand Egyptian Museum, then the night train",
+   "checked": "2026-12-15"
   },
   "60": {
    "kind": "u",
@@ -1564,12 +1694,14 @@
      "side": "usd",
      "v": 11,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 594
     }
    ],
    "where": "body",
    "context": "Arrive in Luxor in the morning. Spend the east bank day at Karnak (about $11) and Luxor Temple (about $9), and the west bank day at the Valley of the Kings (about $14 for three tombs) and Hatshepsut's temple (about $8). Tutankhamun's tomb is an extra EGP 700 (about $13). A guesthouse on the west bank runs about $18 a night, and a Nile-view dinner is about $18.",
-   "section": "Days 4–5: Luxor"
+   "section": "Days 4–5: Luxor",
+   "checked": "2026-12-15"
   },
   "61": {
    "kind": "u",
@@ -1580,12 +1712,14 @@
      "side": "usd",
      "v": 9,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 486
     }
    ],
    "where": "body",
    "context": "Arrive in Luxor in the morning. Spend the east bank day at Karnak (about $11) and Luxor Temple (about $9), and the west bank day at the Valley of the Kings (about $14 for three tombs) and Hatshepsut's temple (about $8). Tutankhamun's tomb is an extra EGP 700 (about $13). A guesthouse on the west bank runs about $18 a night, and a Nile-view dinner is about $18.",
-   "section": "Days 4–5: Luxor"
+   "section": "Days 4–5: Luxor",
+   "checked": "2026-12-15"
   },
   "62": {
    "kind": "u",
@@ -1596,12 +1730,14 @@
      "side": "usd",
      "v": 14,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 756
     }
    ],
    "where": "body",
    "context": "Arrive in Luxor in the morning. Spend the east bank day at Karnak (about $11) and Luxor Temple (about $9), and the west bank day at the Valley of the Kings (about $14 for three tombs) and Hatshepsut's temple (about $8). Tutankhamun's tomb is an extra EGP 700 (about $13). A guesthouse on the west bank runs about $18 a night, and a Nile-view dinner is about $18.",
-   "section": "Days 4–5: Luxor"
+   "section": "Days 4–5: Luxor",
+   "checked": "2026-12-15"
   },
   "63": {
    "kind": "u",
@@ -1612,12 +1748,14 @@
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 432
     }
    ],
    "where": "body",
    "context": "Arrive in Luxor in the morning. Spend the east bank day at Karnak (about $11) and Luxor Temple (about $9), and the west bank day at the Valley of the Kings (about $14 for three tombs) and Hatshepsut's temple (about $8). Tutankhamun's tomb is an extra EGP 700 (about $13). A guesthouse on the west bank runs about $18 a night, and a Nile-view dinner is about $18.",
-   "section": "Days 4–5: Luxor"
+   "section": "Days 4–5: Luxor",
+   "checked": "2026-12-15"
   },
   "64": {
    "kind": "lu",
@@ -1639,7 +1777,8 @@
    ],
    "where": "body",
    "context": "Arrive in Luxor in the morning. Spend the east bank day at Karnak (about $11) and Luxor Temple (about $9), and the west bank day at the Valley of the Kings (about $14 for three tombs) and Hatshepsut's temple (about $8). Tutankhamun's tomb is an extra EGP 700 (about $13). A guesthouse on the west bank runs about $18 a night, and a Nile-view dinner is about $18.",
-   "section": "Days 4–5: Luxor"
+   "section": "Days 4–5: Luxor",
+   "checked": "2026-12-15"
   },
   "65": {
    "kind": "u",
@@ -1650,12 +1789,14 @@
      "side": "usd",
      "v": 18,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 972
     }
    ],
    "where": "body",
    "context": "Arrive in Luxor in the morning. Spend the east bank day at Karnak (about $11) and Luxor Temple (about $9), and the west bank day at the Valley of the Kings (about $14 for three tombs) and Hatshepsut's temple (about $8). Tutankhamun's tomb is an extra EGP 700 (about $13). A guesthouse on the west bank runs about $18 a night, and a Nile-view dinner is about $18.",
-   "section": "Days 4–5: Luxor"
+   "section": "Days 4–5: Luxor",
+   "checked": "2026-12-15"
   },
   "66": {
    "kind": "u",
@@ -1666,12 +1807,14 @@
      "side": "usd",
      "v": 18,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 972
     }
    ],
    "where": "body",
    "context": "Arrive in Luxor in the morning. Spend the east bank day at Karnak (about $11) and Luxor Temple (about $9), and the west bank day at the Valley of the Kings (about $14 for three tombs) and Hatshepsut's temple (about $8). Tutankhamun's tomb is an extra EGP 700 (about $13). A guesthouse on the west bank runs about $18 a night, and a Nile-view dinner is about $18.",
-   "section": "Days 4–5: Luxor"
+   "section": "Days 4–5: Luxor",
+   "checked": "2026-12-15"
   },
   "67": {
    "kind": "u",
@@ -1682,13 +1825,15 @@
      "side": "usd",
      "v": 490,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 26460
     },
     {
      "side": "usd",
      "v": 720,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 38880
     }
    ],
    "where": "body",
@@ -1711,13 +1856,15 @@
      "side": "usd",
      "v": 870,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 46980
     },
     {
      "side": "usd",
      "v": 1400,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 75600
     }
    ],
    "where": "body",
@@ -1740,12 +1887,14 @@
      "side": "usd",
      "v": 34,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1836
     }
    ],
    "where": "body",
    "context": "**Is Egypt cheap to visit?** Daily costs are low, especially food, local transport and beds. The sight tickets are high for foreigners, and the Grand Egyptian Museum is about $34 alone.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "70": {
    "kind": "u",
@@ -1756,12 +1905,14 @@
      "side": "usd",
      "v": 110,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 5940
     }
    ],
    "where": "body",
    "context": "**How much is the train from Cairo to Luxor?** The sleeper is about $110 each way for a shared Standard berth and about $125 for Elite. Book through Abela's own site or an agency such as Trainsegypt.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "71": {
    "kind": "u",
@@ -1772,16 +1923,18 @@
      "side": "usd",
      "v": 125,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 6750
     }
    ],
    "where": "body",
    "context": "**How much is the train from Cairo to Luxor?** The sleeper is about $110 each way for a shared Standard berth and about $125 for Elite. Book through Abela's own site or an agency such as Trainsegypt.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "checked": {
    "kind": "checked",
-   "text": "18 November 2026"
+   "text": "15 December 2026"
   },
   "fx": {
    "kind": "fx",

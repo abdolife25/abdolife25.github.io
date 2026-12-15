@@ -3,7 +3,7 @@ title: "Things to Do in Yogyakarta & Central Java: What Is Worth Your Money and 
 seoTitle: "Things to Do in Yogyakarta: What Is Worth Your Money"
 description: "Things to do in Yogyakarta in 2027 with real USD prices: Borobudur and Prambanan tickets, the Kraton, warung food, trains and a one-day temple route."
 pubDate: "2026-11-28T12:00:00Z"
-updatedDate: "2026-11-28T12:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Indonesia", "Asia"]
 path: "/things-to-do-in-yogyakarta-java.html"
 heroImage: "/images/indonesia-borobudur-misty-sunrise.jpg"

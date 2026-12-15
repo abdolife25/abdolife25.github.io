@@ -3,7 +3,7 @@ title: "Dubai Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Dubai Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "Dubai trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for hostels, hotels, food, metro fares, Burj Khalifa and the cheapest months."
 pubDate: "2026-11-17T20:00:00Z"
-updatedDate: "2026-11-17T20:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Dubai", "Middle East"]
 path: "/dubai-trip-cost.html"
 heroImage: "/images/dubai-burj-khalifa-sunset.jpg"

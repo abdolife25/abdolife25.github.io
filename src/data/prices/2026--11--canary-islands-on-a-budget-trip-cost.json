@@ -323,7 +323,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "11": {
    "kind": "u",
@@ -397,7 +398,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "13": {
    "kind": "u",
@@ -434,7 +436,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "14": {
    "kind": "u",
@@ -907,7 +910,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "29": {
    "kind": "u",
@@ -981,7 +985,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "31": {
    "kind": "u",
@@ -1018,7 +1023,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "32": {
    "kind": "u",
@@ -1224,7 +1230,8 @@
    ],
    "where": "body",
    "context": "From Tenerife South Airport a TITSA bus to Santa Cruz costs about €9.35 ($10.30) and to Los Cristianos about €3.20 ($3.50). A single bus ticket is from about €1.25 ($1.40), a day travelcard is about €10 ($11) and a seven-day card about €50 ($55), each plus a card fee of about €2 ($2.20). The capital's market bars and the historic centre of La Laguna are cheap and free to walk, and the Museo de Nat",
-   "section": "Days 1–2: Santa Cruz and La Laguna"
+   "section": "Days 1–2: Santa Cruz and La Laguna",
+   "checked": "2026-12-15"
   },
   "40": {
    "kind": "lu",
@@ -1246,7 +1253,8 @@
    ],
    "where": "body",
    "context": "From Tenerife South Airport a TITSA bus to Santa Cruz costs about €9.35 ($10.30) and to Los Cristianos about €3.20 ($3.50). A single bus ticket is from about €1.25 ($1.40), a day travelcard is about €10 ($11) and a seven-day card about €50 ($55), each plus a card fee of about €2 ($2.20). The capital's market bars and the historic centre of La Laguna are cheap and free to walk, and the Museo de Nat",
-   "section": "Days 1–2: Santa Cruz and La Laguna"
+   "section": "Days 1–2: Santa Cruz and La Laguna",
+   "checked": "2026-12-15"
   },
   "41": {
    "kind": "lu",
@@ -1268,7 +1276,8 @@
    ],
    "where": "body",
    "context": "From Tenerife South Airport a TITSA bus to Santa Cruz costs about €9.35 ($10.30) and to Los Cristianos about €3.20 ($3.50). A single bus ticket is from about €1.25 ($1.40), a day travelcard is about €10 ($11) and a seven-day card about €50 ($55), each plus a card fee of about €2 ($2.20). The capital's market bars and the historic centre of La Laguna are cheap and free to walk, and the Museo de Nat",
-   "section": "Days 1–2: Santa Cruz and La Laguna"
+   "section": "Days 1–2: Santa Cruz and La Laguna",
+   "checked": "2026-12-15"
   },
   "42": {
    "kind": "lu",
@@ -1290,7 +1299,8 @@
    ],
    "where": "body",
    "context": "Teide is the island's big day out. The cable car costs €43 ($47) return for a non-resident adult (€24 or $26 one way), and it does not include the permit for the final climb to the crater at 3,718 m, which is free through the National Park's website and has to be booked well ahead. Many budget travelers hike the free trails instead and skip the cable car, or take it one way. Check the cable car's ",
-   "section": "Day 3: Mount Teide"
+   "section": "Day 3: Mount Teide",
+   "checked": "2026-12-15"
   },
   "43": {
    "kind": "l",
@@ -1306,7 +1316,8 @@
    ],
    "where": "body",
    "context": "Teide is the island's big day out. The cable car costs €43 ($47) return for a non-resident adult (€24 or $26 one way), and it does not include the permit for the final climb to the crater at 3,718 m, which is free through the National Park's website and has to be booked well ahead. Many budget travelers hike the free trails instead and skip the cable car, or take it one way. Check the cable car's ",
-   "section": "Day 3: Mount Teide"
+   "section": "Day 3: Mount Teide",
+   "checked": "2026-12-15"
   },
   "44": {
    "kind": "u",
@@ -1323,7 +1334,8 @@
    ],
    "where": "body",
    "context": "Teide is the island's big day out. The cable car costs €43 ($47) return for a non-resident adult (€24 or $26 one way), and it does not include the permit for the final climb to the crater at 3,718 m, which is free through the National Park's website and has to be booked well ahead. Many budget travelers hike the free trails instead and skip the cable car, or take it one way. Check the cable car's ",
-   "section": "Day 3: Mount Teide"
+   "section": "Day 3: Mount Teide",
+   "checked": "2026-12-15"
   },
   "45": {
    "kind": "lu",
@@ -1345,7 +1357,8 @@
    ],
    "where": "body",
    "context": "Spend a day on the north coast, where the natural ocean pools are free and guachinches serve cheap local lunches, and a day in the south around Los Cristianos, which the airport bus reaches cheaply. If you want a big paid day, Siam Park is €44 ($48) for adults and €32 ($35) for children aged 3–11, and Loro Parque is €42 ($46) for adults and €30 ($33) for children up to eleven. Both are optional, a",
-   "section": "Days 4–5: the north coast and south beaches"
+   "section": "Days 4–5: the north coast and south beaches",
+   "checked": "2026-12-15"
   },
   "46": {
    "kind": "lu",
@@ -1367,51 +1380,58 @@
    ],
    "where": "body",
    "context": "Spend a day on the north coast, where the natural ocean pools are free and guachinches serve cheap local lunches, and a day in the south around Los Cristianos, which the airport bus reaches cheaply. If you want a big paid day, Siam Park is €44 ($48) for adults and €32 ($35) for children aged 3–11, and Loro Parque is €42 ($46) for adults and €30 ($33) for children up to eleven. Both are optional, a",
-   "section": "Days 4–5: the north coast and south beaches"
+   "section": "Days 4–5: the north coast and south beaches",
+   "checked": "2026-12-15"
   },
   "47": {
    "kind": "lu",
-   "text": "€42 ($45)",
+   "text": "€44 ($47)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 42,
+     "v": 44,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 45,
+     "v": 47,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "Spend a day on the north coast, where the natural ocean pools are free and guachinches serve cheap local lunches, and a day in the south around Los Cristianos, which the airport bus reaches cheaply. If you want a big paid day, Siam Park is €44 ($48) for adults and €32 ($35) for children aged 3–11, and Loro Parque is €42 ($46) for adults and €30 ($33) for children up to eleven. Both are optional, a",
-   "section": "Days 4–5: the north coast and south beaches"
+   "section": "Days 4–5: the north coast and south beaches",
+   "source": "https://www.taquilla.com/entradas/loro-parque",
+   "checked": "2026-12-15",
+   "note": "Loro Parque 2026 non-resident adult (12+) now €44 (also freizeitpark-welt.de 2026 price list)"
   },
   "48": {
    "kind": "lu",
-   "text": "€30 ($32)",
+   "text": "€32 ($34)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 30,
+     "v": 32,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 32,
+     "v": 34,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "Spend a day on the north coast, where the natural ocean pools are free and guachinches serve cheap local lunches, and a day in the south around Los Cristianos, which the airport bus reaches cheaply. If you want a big paid day, Siam Park is €44 ($48) for adults and €32 ($35) for children aged 3–11, and Loro Parque is €42 ($46) for adults and €30 ($33) for children up to eleven. Both are optional, a",
-   "section": "Days 4–5: the north coast and south beaches"
+   "section": "Days 4–5: the north coast and south beaches",
+   "source": "https://www.taquilla.com/entradas/loro-parque",
+   "checked": "2026-12-15",
+   "note": "Loro Parque 2026 non-resident child (3–11) now €32"
   },
   "49": {
    "kind": "l",
@@ -1517,7 +1537,8 @@
    ],
    "where": "body",
    "context": "**How much is the Teide cable car?** €43 ($47) return for a non-resident adult, or €24 ($26) one way. It does not include the free permit you need to climb to the crater, so book that early.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "53": {
    "kind": "lu",
@@ -1539,7 +1560,8 @@
    ],
    "where": "body",
    "context": "**How much is the Teide cable car?** €43 ($47) return for a non-resident adult, or €24 ($26) one way. It does not include the free permit you need to climb to the crater, so book that early.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "54": {
    "kind": "lu",
@@ -1561,7 +1583,8 @@
    ],
    "where": "body",
    "context": "**Do I need a car in Tenerife?** Not for the main towns, because TITSA buses cover the island and a seven-day card is about €50 ($55). A car at about €30 ($33) a day can be cheaper for two or three people sharing.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "55": {
    "kind": "lu",

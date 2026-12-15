@@ -11,12 +11,12 @@
  "items": {
   "1": {
    "kind": "u",
-   "text": "$278",
+   "text": "$284",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 278,
+     "v": 284,
      "dec": 0,
      "comma": false,
      "imp": 5550
@@ -34,12 +34,12 @@
   },
   "2": {
    "kind": "u",
-   "text": "$278",
+   "text": "$284",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 278,
+     "v": 284,
      "dec": 0,
      "comma": false,
      "imp": 5550
@@ -57,12 +57,12 @@
   },
   "3": {
    "kind": "u",
-   "text": "$278",
+   "text": "$284",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 278,
+     "v": 284,
      "dec": 0,
      "comma": false,
      "imp": 5550
@@ -80,19 +80,19 @@
   },
   "4": {
    "kind": "u",
-   "text": "$40–72",
+   "text": "$41–73",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 40,
+     "v": 41,
      "dec": 0,
      "comma": false,
      "imp": 832.5
     },
     {
      "side": "usd",
-     "v": 72,
+     "v": 73,
      "dec": 0,
      "comma": false,
      "imp": 1387.5
@@ -111,19 +111,19 @@
   },
   "5": {
    "kind": "u",
-   "text": "$79–155",
+   "text": "$82–158",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 79,
+     "v": 82,
      "dec": 0,
      "comma": false,
      "imp": 1480
     },
     {
      "side": "usd",
-     "v": 155,
+     "v": 158,
      "dec": 0,
      "comma": false,
      "imp": 2867.5
@@ -323,26 +323,37 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      12,
+      15
+     ],
+     "source": "derived from items 45, 61",
+     "note": ""
+    }
+   ]
   },
   "11": {
    "kind": "u",
-   "text": "$12–21",
+   "text": "$14–24",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 12,
+     "v": 14,
      "dec": 0,
      "comma": false,
-     "imp": 240.5
+     "imp": 279.0494
     },
     {
      "side": "usd",
-     "v": 21,
+     "v": 24,
      "dec": 0,
      "comma": false,
-     "imp": 425.5
+     "imp": 478.37039999999996
     }
    ],
    "where": "body",
@@ -360,26 +371,28 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "source": "derived from items 45, 61",
+   "checked": "2026-12-15"
   },
   "12": {
    "kind": "u",
-   "text": "$6–12",
+   "text": "$7–13",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 6,
+     "v": 7,
      "dec": 0,
      "comma": false,
-     "imp": 129.5
+     "imp": 139.5247
     },
     {
      "side": "usd",
-     "v": 12,
+     "v": 13,
      "dec": 0,
      "comma": false,
-     "imp": 240.5
+     "imp": 259.1173
     }
    ],
    "where": "body",
@@ -397,26 +410,28 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "source": "derived from items 46, 44",
+   "checked": "2026-12-15"
   },
   "13": {
    "kind": "u",
-   "text": "$13–27",
+   "text": "$14–27",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 13,
+     "v": 14,
      "dec": 0,
      "comma": false,
-     "imp": 259
+     "imp": 279.0494
     },
     {
      "side": "usd",
      "v": 27,
      "dec": 0,
      "comma": false,
-     "imp": 536.5
+     "imp": 538.1667
     }
    ],
    "where": "body",
@@ -434,23 +449,25 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "source": "derived from items 46, 44",
+   "checked": "2026-12-15"
   },
   "14": {
    "kind": "u",
-   "text": "$40–72",
+   "text": "$41–73",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 40,
+     "v": 41,
      "dec": 0,
      "comma": false,
      "imp": 832.5
     },
     {
      "side": "usd",
-     "v": 72,
+     "v": 73,
      "dec": 0,
      "comma": false,
      "imp": 1387.5
@@ -475,19 +492,19 @@
   },
   "15": {
    "kind": "u",
-   "text": "$79–155",
+   "text": "$82–158",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 79,
+     "v": 82,
      "dec": 0,
      "comma": false,
      "imp": 1480
     },
     {
      "side": "usd",
-     "v": 155,
+     "v": 158,
      "dec": 0,
      "comma": false,
      "imp": 2867.5
@@ -707,7 +724,8 @@
    ],
    "where": "body",
    "context": "Food is the best value. Street tacos in Mexico City cost about 15–20 pesos ($0.80–1.10) each and market meals about 80–120 pesos ($4.30–6.50). A *comida corrida* (a set lunch) is about $5–15, and in Oaxaca five tacos cost about $5, a tamal under $2.50 and a torta about $3. A mezcal pour at a bar is about $8 and a craft beer about $5. The Mexico City metro is 5 pesos ($0.27) a ride, one of the chea",
-   "section": "What Mexico costs per day (2027)"
+   "section": "What Mexico costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "25": {
    "kind": "u",
@@ -984,26 +1002,37 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      82,
+      105
+     ],
+     "source": "derived from items 45, 61",
+     "note": ""
+    }
+   ]
   },
   "35": {
    "kind": "u",
-   "text": "$84–149",
+   "text": "$101–166",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 84,
+     "v": 101,
      "dec": 0,
      "comma": false,
-     "imp": 1665
+     "imp": 2013.1420999999998
     },
     {
      "side": "usd",
-     "v": 149,
+     "v": 166,
      "dec": 0,
      "comma": false,
-     "imp": 2960
+     "imp": 3308.7286
     }
    ],
    "where": "body",
@@ -1021,26 +1050,28 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "source": "derived from items 45, 61",
+   "checked": "2026-12-15"
   },
   "36": {
    "kind": "u",
-   "text": "$46–84",
+   "text": "$52–90",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 46,
+     "v": 52,
      "dec": 0,
      "comma": false,
-     "imp": 925
+     "imp": 1036.4692
     },
     {
      "side": "usd",
-     "v": 84,
+     "v": 90,
      "dec": 0,
      "comma": false,
-     "imp": 1665
+     "imp": 1793.889
     }
    ],
    "where": "body",
@@ -1058,26 +1089,28 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "source": "derived from items 46, 44",
+   "checked": "2026-12-15"
   },
   "37": {
    "kind": "u",
-   "text": "$93–186",
+   "text": "$99–192",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 93,
+     "v": 99,
      "dec": 0,
      "comma": false,
-     "imp": 1850
+     "imp": 1973.2778999999998
     },
     {
      "side": "usd",
-     "v": 186,
+     "v": 192,
      "dec": 0,
      "comma": false,
-     "imp": 3700
+     "imp": 3826.9631999999997
     }
    ],
    "where": "body",
@@ -1095,23 +1128,25 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "source": "derived from items 46, 44",
+   "checked": "2026-12-15"
   },
   "38": {
    "kind": "u",
-   "text": "$278–479",
+   "text": "$284–485",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 278,
+     "v": 284,
      "dec": 0,
      "comma": false,
      "imp": 5550
     },
     {
      "side": "usd",
-     "v": 479,
+     "v": 485,
      "dec": 0,
      "comma": false,
      "imp": 9527.5
@@ -1136,19 +1171,19 @@
   },
   "39": {
    "kind": "u",
-   "text": "$530–1,021",
+   "text": "$553–1,044",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 530,
+     "v": 553,
      "dec": 0,
      "comma": false,
      "imp": 10545
     },
     {
      "side": "usd",
-     "v": 1021,
+     "v": 1044,
      "dec": 0,
      "comma": true,
      "imp": 20350
@@ -1243,7 +1278,8 @@
    ],
    "where": "body",
    "context": "Fly into Mexico City. In the centre you can walk or ride the metro for about 5 pesos. Spend two days on street food, markets and museums, and one day at Teotihuacán, where foreign visitors pay 210 pesos ($11.40) at the gate. Eat at market stalls and ask for the *comida corrida* at lunch.",
-   "section": "Days 1–3: Mexico City"
+   "section": "Days 1–3: Mexico City",
+   "checked": "2026-12-15"
   },
   "44": {
    "kind": "lu",
@@ -1265,7 +1301,8 @@
    ],
    "where": "body",
    "context": "Fly into Mexico City. In the centre you can walk or ride the metro for about 5 pesos. Spend two days on street food, markets and museums, and one day at Teotihuacán, where foreign visitors pay 210 pesos ($11.40) at the gate. Eat at market stalls and ask for the *comida corrida* at lunch.",
-   "section": "Days 1–3: Mexico City"
+   "section": "Days 1–3: Mexico City",
+   "checked": "2026-12-15"
   },
   "45": {
    "kind": "u",
@@ -1282,7 +1319,17 @@
    ],
    "where": "body",
    "context": "Take the first-class ADO bus (about 6 hours). One 2026 guide puts the fare as low as about $35, and prices vary by time and class, so compare operators, book ahead and check the current fare on the ADO site. It is the cheapest way to cross the country, and flying costs more once you add airport transfers.",
-   "section": "Day 4: bus to Oaxaca"
+   "section": "Day 4: bus to Oaxaca",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      49
+     ],
+     "source": "https://travelmexicosolo.com/ado-buses-mexico/",
+     "note": "ADO first class TAPO-Oaxaca regular fare 966 pesos (updated 13 Nov 2026); checkmybus lists cheapest ADO at $51, obilet ADO 1,110 pesos"
+    }
+   ]
   },
   "46": {
    "kind": "lu",
@@ -1304,7 +1351,17 @@
    ],
    "where": "body",
    "context": "Oaxaca's food is the draw: tlayudas, tamales, tacos and mezcal at prices well below the capital's restaurants. Monte Albán costs 94 pesos ($5.10) to enter, plus a round-trip shuttle of about $7. A full-day tour that adds Hierve el Agua and a mezcal stop is about $72, plus about $12–18 for entry fees and food, so go on your own if you want to save. Book early if you visit around Day of the Dead, wh",
-   "section": "Days 4–6: Oaxaca"
+   "section": "Days 4–6: Oaxaca",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      210
+     ],
+     "source": "https://lugares.inah.gob.mx/en/node/5803",
+     "note": "Monte Albán is INAH Category I in 2026: 105 pesos nationals, 210 pesos foreign visitors (also adn40, Sep 2026; Excelsior 2026 INAH tariff list)"
+    }
+   ]
   },
   "47": {
    "kind": "u",
@@ -1321,7 +1378,8 @@
    ],
    "where": "body",
    "context": "Oaxaca's food is the draw: tlayudas, tamales, tacos and mezcal at prices well below the capital's restaurants. Monte Albán costs 94 pesos ($5.10) to enter, plus a round-trip shuttle of about $7. A full-day tour that adds Hierve el Agua and a mezcal stop is about $72, plus about $12–18 for entry fees and food, so go on your own if you want to save. Book early if you visit around Day of the Dead, wh",
-   "section": "Days 4–6: Oaxaca"
+   "section": "Days 4–6: Oaxaca",
+   "checked": "2026-12-15"
   },
   "48": {
    "kind": "u",
@@ -1418,7 +1476,8 @@
    ],
    "where": "body",
    "context": "Cancún, Tulum and Playa del Carmen cost more than Mexico City and Oaxaca, and they add fees. Quintana Roo's Visitax is about 300 pesos ($16) for visitors to Cancún, Tulum and Playa del Carmen, and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. Entry to the ruins costs more too: Tulum is 210 pesos ($11.40) since the January 2026 increase, Uxmal 586 pesos ($31.70) and ",
-   "section": "Going to Cancún and the Riviera Maya instead"
+   "section": "Going to Cancún and the Riviera Maya instead",
+   "checked": "2026-12-15"
   },
   "53": {
    "kind": "lu",
@@ -1462,7 +1521,8 @@
    ],
    "where": "body",
    "context": "Cancún, Tulum and Playa del Carmen cost more than Mexico City and Oaxaca, and they add fees. Quintana Roo's Visitax is about 300 pesos ($16) for visitors to Cancún, Tulum and Playa del Carmen, and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. Entry to the ruins costs more too: Tulum is 210 pesos ($11.40) since the January 2026 increase, Uxmal 586 pesos ($31.70) and ",
-   "section": "Going to Cancún and the Riviera Maya instead"
+   "section": "Going to Cancún and the Riviera Maya instead",
+   "checked": "2026-12-15"
   },
   "55": {
    "kind": "lu",
@@ -1484,29 +1544,33 @@
    ],
    "where": "body",
    "context": "Cancún, Tulum and Playa del Carmen cost more than Mexico City and Oaxaca, and they add fees. Quintana Roo's Visitax is about 300 pesos ($16) for visitors to Cancún, Tulum and Playa del Carmen, and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. Entry to the ruins costs more too: Tulum is 210 pesos ($11.40) since the January 2026 increase, Uxmal 586 pesos ($31.70) and ",
-   "section": "Going to Cancún and the Riviera Maya instead"
+   "section": "Going to Cancún and the Riviera Maya instead",
+   "checked": "2026-12-15"
   },
   "56": {
    "kind": "lu",
-   "text": "697 pesos ($34.97)",
+   "text": "676 pesos ($33.92)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 697,
+     "v": 676,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 34.97,
+     "v": 33.92,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "Cancún, Tulum and Playa del Carmen cost more than Mexico City and Oaxaca, and they add fees. Quintana Roo's Visitax is about 300 pesos ($16) for visitors to Cancún, Tulum and Playa del Carmen, and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. Entry to the ruins costs more too: Tulum is 210 pesos ($11.40) since the January 2026 increase, Uxmal 586 pesos ($31.70) and ",
-   "section": "Going to Cancún and the Riviera Maya instead"
+   "section": "Going to Cancún and the Riviera Maya instead",
+   "source": "https://www.yucatan.com.mx/merida/2026/01/02/tarifas-en-zonas-arqueologicas-de-yucatan-en-2026-hasta-691-por-persona.html",
+   "checked": "2026-12-15",
+   "note": "Chichén Itzá foreigners 2026: 105 INAH + 571 state = 676 pesos (same in Por Esto, 2 Jan 2026)"
   },
   "57": {
    "kind": "lu",
@@ -1528,7 +1592,8 @@
    ],
    "where": "body",
    "context": "Cancún, Tulum and Playa del Carmen cost more than Mexico City and Oaxaca, and they add fees. Quintana Roo's Visitax is about 300 pesos ($16) for visitors to Cancún, Tulum and Playa del Carmen, and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. Entry to the ruins costs more too: Tulum is 210 pesos ($11.40) since the January 2026 increase, Uxmal 586 pesos ($31.70) and ",
-   "section": "Going to Cancún and the Riviera Maya instead"
+   "section": "Going to Cancún and the Riviera Maya instead",
+   "checked": "2026-12-15"
   },
   "58": {
    "kind": "u",
@@ -1549,19 +1614,19 @@
   },
   "59": {
    "kind": "u",
-   "text": "$278–479",
+   "text": "$284–485",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 278,
+     "v": 284,
      "dec": 0,
      "comma": false,
      "imp": 5550
     },
     {
      "side": "usd",
-     "v": 479,
+     "v": 485,
      "dec": 0,
      "comma": false,
      "imp": 9527.5
@@ -1580,19 +1645,19 @@
   },
   "60": {
    "kind": "u",
-   "text": "$530–1,021",
+   "text": "$553–1,044",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 530,
+     "v": 553,
      "dec": 0,
      "comma": false,
      "imp": 10545
     },
     {
      "side": "usd",
-     "v": 1021,
+     "v": 1044,
      "dec": 0,
      "comma": true,
      "imp": 20350
@@ -1624,29 +1689,42 @@
    ],
    "where": "body",
    "context": "**How much is the bus from Mexico City to Oaxaca?** As low as about $35 on a first-class ADO bus, taking about 6 hours. Confirm the current fare on the ADO site.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      49
+     ],
+     "source": "https://travelmexicosolo.com/ado-buses-mexico/",
+     "note": "ADO first class TAPO-Oaxaca regular fare 966 pesos (updated 13 Nov 2026); checkmybus lists cheapest ADO at $51"
+    }
+   ]
   },
   "62": {
    "kind": "lu",
-   "text": "697 pesos ($34.97)",
+   "text": "676 pesos ($33.92)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 697,
+     "v": 676,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 34.97,
+     "v": 33.92,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**How much does Chichén Itzá cost?** 697 pesos ($37.70) for foreign visitors on the single ticket (federal and state fees together), which is the highest of the Yucatán sites. Tulum and Teotihuacán are 210 pesos ($11.40) each.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "source": "https://www.yucatan.com.mx/merida/2026/01/02/tarifas-en-zonas-arqueologicas-de-yucatan-en-2026-hasta-691-por-persona.html",
+   "checked": "2026-12-15",
+   "note": "Chichén Itzá foreigners 2026: 105 INAH + 571 state = 676 pesos"
   },
   "63": {
    "kind": "lu",
@@ -1668,7 +1746,8 @@
    ],
    "where": "body",
    "context": "**How much does Chichén Itzá cost?** 697 pesos ($37.70) for foreign visitors on the single ticket (federal and state fees together), which is the highest of the Yucatán sites. Tulum and Teotihuacán are 210 pesos ($11.40) each.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "64": {
    "kind": "lu",
@@ -1690,7 +1769,8 @@
    ],
    "where": "body",
    "context": "**What are the extra fees in Cancún?** Quintana Roo's Visitax is about 300 pesos ($16), and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. The federal visitor fee of about 983 pesos ($53) is usually included in airfares.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "65": {
    "kind": "lu",
@@ -1734,7 +1814,8 @@
    ],
    "where": "body",
    "context": "**What are the extra fees in Cancún?** Quintana Roo's Visitax is about 300 pesos ($16), and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. The federal visitor fee of about 983 pesos ($53) is usually included in airfares.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "checked": {
    "kind": "checked",

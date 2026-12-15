@@ -323,7 +323,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "11": {
    "kind": "u",
@@ -360,7 +361,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "12": {
    "kind": "u",
@@ -397,7 +399,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "13": {
    "kind": "u",
@@ -434,7 +437,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "14": {
    "kind": "u",
@@ -824,7 +828,8 @@
    ],
    "where": "body",
    "context": "In most towns a night in a bed also carries a city tax: Lisbon charges €4 per person per night and Porto €3, both for the first 7 nights, and the Algarve towns charge about €1 in low season and €2 in high season (it varies by municipality). Ask whether it is already in the price.",
-   "section": "What Portugal costs per day (2027)"
+   "section": "What Portugal costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "29": {
    "kind": "l",
@@ -840,7 +845,8 @@
    ],
    "where": "body",
    "context": "In most towns a night in a bed also carries a city tax: Lisbon charges €4 per person per night and Porto €3, both for the first 7 nights, and the Algarve towns charge about €1 in low season and €2 in high season (it varies by municipality). Ask whether it is already in the price.",
-   "section": "What Portugal costs per day (2027)"
+   "section": "What Portugal costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "30": {
    "kind": "l",
@@ -856,7 +862,8 @@
    ],
    "where": "body",
    "context": "In most towns a night in a bed also carries a city tax: Lisbon charges €4 per person per night and Porto €3, both for the first 7 nights, and the Algarve towns charge about €1 in low season and €2 in high season (it varies by municipality). Ask whether it is already in the price.",
-   "section": "What Portugal costs per day (2027)"
+   "section": "What Portugal costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "31": {
    "kind": "l",
@@ -872,7 +879,8 @@
    ],
    "where": "body",
    "context": "In most towns a night in a bed also carries a city tax: Lisbon charges €4 per person per night and Porto €3, both for the first 7 nights, and the Algarve towns charge about €1 in low season and €2 in high season (it varies by municipality). Ask whether it is already in the price.",
-   "section": "What Portugal costs per day (2027)"
+   "section": "What Portugal costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "32": {
    "kind": "u",
@@ -1131,7 +1139,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "39": {
    "kind": "u",
@@ -1274,23 +1283,27 @@
    ],
    "where": "body",
    "context": "Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is €15.95 ($17.50), which is credited towards a book from the shop'",
-   "section": "Days 1–2: Porto"
+   "section": "Days 1–2: Porto",
+   "checked": "2026-12-15"
   },
   "44": {
    "kind": "l",
-   "text": "€7.50",
+   "text": "€7.75",
    "tpl": "€{0}",
    "parts": [
     {
      "side": "local",
-     "v": 7.5,
+     "v": 7.75,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is €15.95 ($17.50), which is credited towards a book from the shop'",
-   "section": "Days 1–2: Porto"
+   "section": "Days 1–2: Porto",
+   "source": "https://www.andante.pt/en/purchase/andante-tour",
+   "checked": "2026-12-15",
+   "note": "Andante Tour 1 (24h tourist pass, Porto) now €7.75 on andante.pt; the plain Andante 24 Z2 is €5.35 (andante.pt/en/comprar/andante-azul, valid from 1 Jan 2026)"
   },
   "45": {
    "kind": "l",
@@ -1306,7 +1319,8 @@
    ],
    "where": "body",
    "context": "Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is €15.95 ($17.50), which is credited towards a book from the shop'",
-   "section": "Days 1–2: Porto"
+   "section": "Days 1–2: Porto",
+   "checked": "2026-12-15"
   },
   "46": {
    "kind": "lu",
@@ -1328,7 +1342,8 @@
    ],
    "where": "body",
    "context": "Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is €15.95 ($17.50), which is credited towards a book from the shop'",
-   "section": "Days 1–2: Porto"
+   "section": "Days 1–2: Porto",
+   "checked": "2026-12-15"
   },
   "47": {
    "kind": "l",
@@ -1344,7 +1359,8 @@
    ],
    "where": "body",
    "context": "Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is €15.95 ($17.50), which is credited towards a book from the shop'",
-   "section": "Days 1–2: Porto"
+   "section": "Days 1–2: Porto",
+   "checked": "2026-12-15"
   },
   "48": {
    "kind": "l",
@@ -1360,7 +1376,8 @@
    ],
    "where": "body",
    "context": "Fly into Porto, the cheapest of the big three. Dorm beds start from about €14, a single metro ticket is about €1.40 and a 24-hour Andante transport pass is about €7.50. The airport metro line costs about €2.30. Walk the Ribeira riverfront and cross the Dom Luís I bridge for free, then pay for what you want: Livraria Lello bookshop is €15.95 ($17.50), which is credited towards a book from the shop'",
-   "section": "Days 1–2: Porto"
+   "section": "Days 1–2: Porto",
+   "checked": "2026-12-15"
   },
   "49": {
    "kind": "l",
@@ -1430,7 +1447,18 @@
    ],
    "where": "body",
    "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
-   "section": "Days 3–4: Lisbon and Sintra"
+   "section": "Days 3–4: Lisbon and Sintra",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      35.7,
+      49.9
+     ],
+     "source": "https://cp.pt/info/documents/d/cp/precos-alfa-pendular-lisboa-porto-braga",
+     "note": "CP official Alfa Pendular table valid from 1 Jan 2026: Lisboa SA/Oriente to Porto Campanhã full single fare €35.70 Turística, €49.90 Conforto (€64.50/€90.00 is the return fare). Over 25% change, hold for review"
+    }
+   ]
   },
   "53": {
    "kind": "l",
@@ -1446,7 +1474,8 @@
    ],
    "where": "body",
    "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
-   "section": "Days 3–4: Lisbon and Sintra"
+   "section": "Days 3–4: Lisbon and Sintra",
+   "checked": "2026-12-15"
   },
   "54": {
    "kind": "l",
@@ -1462,7 +1491,8 @@
    ],
    "where": "body",
    "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
-   "section": "Days 3–4: Lisbon and Sintra"
+   "section": "Days 3–4: Lisbon and Sintra",
+   "checked": "2026-12-15"
   },
   "55": {
    "kind": "l",
@@ -1478,7 +1508,8 @@
    ],
    "where": "body",
    "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
-   "section": "Days 3–4: Lisbon and Sintra"
+   "section": "Days 3–4: Lisbon and Sintra",
+   "checked": "2026-12-15"
   },
   "56": {
    "kind": "l",
@@ -1494,7 +1525,8 @@
    ],
    "where": "body",
    "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
-   "section": "Days 3–4: Lisbon and Sintra"
+   "section": "Days 3–4: Lisbon and Sintra",
+   "checked": "2026-12-15"
   },
   "57": {
    "kind": "l",
@@ -1510,7 +1542,8 @@
    ],
    "where": "body",
    "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
-   "section": "Days 3–4: Lisbon and Sintra"
+   "section": "Days 3–4: Lisbon and Sintra",
+   "checked": "2026-12-15"
   },
   "58": {
    "kind": "l",
@@ -1526,7 +1559,8 @@
    ],
    "where": "body",
    "context": "Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked ahead, fares start around €21 for early departures and €34 for mid-morning ones, while the full fare is about €56–71, so book early. In Lisbon, a single metro ride is about €1.90 and a 24-hour Carris and Metro pass is about €7.25. Belém is the big-ticket area: Jerónimos Monastery is €18 and Belém Tower €15 since Janua",
-   "section": "Days 3–4: Lisbon and Sintra"
+   "section": "Days 3–4: Lisbon and Sintra",
+   "checked": "2026-12-15"
   },
   "59": {
    "kind": "l",
@@ -1770,7 +1804,18 @@
    ],
    "where": "body",
    "context": "**How much is the train from Lisbon to Porto?** Booked ahead it starts around €21–34 ($23–37), and the full fare is about €56–71 ($62–78). The Alfa Pendular takes about 3 hours.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      35.7,
+      49.9
+     ],
+     "source": "https://cp.pt/info/documents/d/cp/precos-alfa-pendular-lisboa-porto-braga",
+     "note": "Same as item 52: CP 2026 full single fare Lisbon–Porto Alfa Pendular €35.70 (2nd) to €49.90 (1st). Over 25% change, hold for review"
+    }
+   ]
   },
   "69": {
    "kind": "l",

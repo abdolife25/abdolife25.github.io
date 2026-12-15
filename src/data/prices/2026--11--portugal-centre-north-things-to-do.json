@@ -149,7 +149,17 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      7
+     ],
+     "source": "derived from items 17, 18",
+     "note": "cathedral €3 plus funicular return now €4"
+    }
+   ]
   },
   "6": {
    "kind": "lu",
@@ -245,7 +255,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "8": {
    "kind": "lu",
@@ -303,7 +314,8 @@
    ],
    "where": "body",
    "context": "**1. Porto's Ribeira and the Dom Luís I bridge.** Walking the riverfront, crossing the upper deck of the bridge and wandering the old streets cost nothing, and they are the best of Porto. If you want to pay for something, Livraria Lello is €15.95 ($17.50), but the full price is credited towards a book from the shop's own Lello Editions imprint, so it only makes sense if you were going to buy one. ",
-   "section": "The best things to do in Portugal's centre and north, ranked by value"
+   "section": "The best things to do in Portugal's centre and north, ranked by value",
+   "checked": "2026-12-15"
   },
   "10": {
    "kind": "lu",
@@ -325,7 +337,8 @@
    ],
    "where": "body",
    "context": "**1. Porto's Ribeira and the Dom Luís I bridge.** Walking the riverfront, crossing the upper deck of the bridge and wandering the old streets cost nothing, and they are the best of Porto. If you want to pay for something, Livraria Lello is €15.95 ($17.50), but the full price is credited towards a book from the shop's own Lello Editions imprint, so it only makes sense if you were going to buy one. ",
-   "section": "The best things to do in Portugal's centre and north, ranked by value"
+   "section": "The best things to do in Portugal's centre and north, ranked by value",
+   "checked": "2026-12-15"
   },
   "11": {
    "kind": "lu",
@@ -347,7 +360,8 @@
    ],
    "where": "body",
    "context": "**1. Porto's Ribeira and the Dom Luís I bridge.** Walking the riverfront, crossing the upper deck of the bridge and wandering the old streets cost nothing, and they are the best of Porto. If you want to pay for something, Livraria Lello is €15.95 ($17.50), but the full price is credited towards a book from the shop's own Lello Editions imprint, so it only makes sense if you were going to buy one. ",
-   "section": "The best things to do in Portugal's centre and north, ranked by value"
+   "section": "The best things to do in Portugal's centre and north, ranked by value",
+   "checked": "2026-12-15"
   },
   "12": {
    "kind": "lu",
@@ -369,29 +383,33 @@
    ],
    "where": "body",
    "context": "**1. Porto's Ribeira and the Dom Luís I bridge.** Walking the riverfront, crossing the upper deck of the bridge and wandering the old streets cost nothing, and they are the best of Porto. If you want to pay for something, Livraria Lello is €15.95 ($17.50), but the full price is credited towards a book from the shop's own Lello Editions imprint, so it only makes sense if you were going to buy one. ",
-   "section": "The best things to do in Portugal's centre and north, ranked by value"
+   "section": "The best things to do in Portugal's centre and north, ranked by value",
+   "checked": "2026-12-15"
   },
   "13": {
    "kind": "lu",
-   "text": "€7.50 ($8.07)",
+   "text": "€7.75 ($8.33)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 7.5,
+     "v": 7.75,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 8.07,
+     "v": 8.33,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**1. Porto's Ribeira and the Dom Luís I bridge.** Walking the riverfront, crossing the upper deck of the bridge and wandering the old streets cost nothing, and they are the best of Porto. If you want to pay for something, Livraria Lello is €15.95 ($17.50), but the full price is credited towards a book from the shop's own Lello Editions imprint, so it only makes sense if you were going to buy one. ",
-   "section": "The best things to do in Portugal's centre and north, ranked by value"
+   "section": "The best things to do in Portugal's centre and north, ranked by value",
+   "source": "https://www.andante.pt/en/purchase/andante-tour",
+   "checked": "2026-12-15",
+   "note": "Andante Tour 1 (24 hours) now €7.75; Tour 3 is €16.55"
   },
   "14": {
    "kind": "lu",
@@ -513,7 +531,17 @@
    ],
    "where": "body",
    "context": "**3. Braga and Bom Jesus.** The train from Porto is about €3.50 ($3.85) and takes 55 minutes. The cathedral is about €3 ($3.30), the Bom Jesus funicular about €2 ($2.20) return, and the sanctuary grounds are free.",
-   "section": "The best things to do in Portugal's centre and north, ranked by value"
+   "section": "The best things to do in Portugal's centre and north, ranked by value",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      4
+     ],
+     "source": "https://bomjesus.pt/informacoes/",
+     "note": "Bom Jesus funicular now €4 return (€2.50 one way)"
+    }
+   ]
   },
   "19": {
    "kind": "lu",
@@ -651,7 +679,8 @@
    ],
    "where": "body",
    "context": "**5. Coimbra.** The oldest university in Portugal is worth a day. The full circuit (the Paço das Escolas, the Joanina Library and the São Miguel chapel) costs about €13.50 ($15) in one guide and €19 ($21) in another, so check the university's own ticket page. The Joanina Library is entered with a timed ticket and the visitor page says non-guided tickets are valid for two days from the date you cho",
-   "section": "The best things to do in Portugal's centre and north, ranked by value"
+   "section": "The best things to do in Portugal's centre and north, ranked by value",
+   "checked": "2026-12-15"
   },
   "26": {
    "kind": "lu",
@@ -1285,7 +1314,8 @@
    ],
    "where": "body",
    "context": "**How much does the University of Coimbra cost?** About €13.50–19 ($15–21) for the full circuit, depending on the circuit and source. Check the university's ticket page, and book the Joanina Library with a timed ticket.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "54": {
    "kind": "lu",
@@ -1307,7 +1337,8 @@
    ],
    "where": "body",
    "context": "**How much is Livraria Lello?** €15.95 ($17.50), credited towards a book from Lello Editions.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "55": {
    "kind": "lu",

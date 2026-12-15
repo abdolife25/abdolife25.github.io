@@ -7,7 +7,7 @@
   "text": "about ¥162 = $1 (the ECB reference rate on 14 December)",
   "date": "2026-12-14"
  },
- "checked": "2026-11-17",
+ "checked": "2026-12-15",
  "items": {
   "1": {
    "kind": "u",
@@ -154,7 +154,8 @@
    ],
    "where": "body",
    "context": "**Japan costs roughly $65–90 a day on a tight budget and $120–170 a day at mid-range, flights not included.** With the yen weak (about ¥159 to the US dollar in November 2026), Japan is cheaper for visitors than it has been in years, and hostels, convenience-store meals and cheap noodle shops keep daily costs lower than most people expect.",
-   "section": ""
+   "section": "",
+   "checked": "2026-12-15"
   },
   "7": {
    "kind": "ul",
@@ -188,7 +189,8 @@
    ],
    "where": "body",
    "context": "Not the way its reputation suggests. For many travelers the flight is the biggest single cost. On the ground, a bowl of ramen is about $3–6 (¥500–900), a convenience-store breakfast is under $4, and a dorm bed is $19–38 (¥3,000–6,000). What does add up is intercity trains and hotels in busy seasons, which is where this guide spends most of its time.",
-   "section": "Is Japan expensive?"
+   "section": "Is Japan expensive?",
+   "checked": "2026-12-15"
   },
   "8": {
    "kind": "u",
@@ -205,7 +207,8 @@
    ],
    "where": "body",
    "context": "Not the way its reputation suggests. For many travelers the flight is the biggest single cost. On the ground, a bowl of ramen is about $3–6 (¥500–900), a convenience-store breakfast is under $4, and a dorm bed is $19–38 (¥3,000–6,000). What does add up is intercity trains and hotels in busy seasons, which is where this guide spends most of its time.",
-   "section": "Is Japan expensive?"
+   "section": "Is Japan expensive?",
+   "checked": "2026-12-15"
   },
   "9": {
    "kind": "ul",
@@ -239,7 +242,8 @@
    ],
    "where": "body",
    "context": "Not the way its reputation suggests. For many travelers the flight is the biggest single cost. On the ground, a bowl of ramen is about $3–6 (¥500–900), a convenience-store breakfast is under $4, and a dorm bed is $19–38 (¥3,000–6,000). What does add up is intercity trains and hotels in busy seasons, which is where this guide spends most of its time.",
-   "section": "Is Japan expensive?"
+   "section": "Is Japan expensive?",
+   "checked": "2026-12-15"
   },
   "10": {
    "kind": "u",
@@ -276,7 +280,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "11": {
    "kind": "u",
@@ -313,7 +318,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "12": {
    "kind": "u",
@@ -350,7 +356,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "13": {
    "kind": "u",
@@ -387,7 +394,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "14": {
    "kind": "u",
@@ -424,7 +432,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "15": {
    "kind": "u",
@@ -461,7 +470,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "16": {
    "kind": "u",
@@ -498,7 +508,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "17": {
    "kind": "u",
@@ -535,7 +546,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "18": {
    "kind": "u",
@@ -633,7 +645,8 @@
    ],
    "where": "body",
    "context": "Business hotels in Tokyo and Osaka can run $50–125 a night depending on the week, so book early for cherry blossom season (late March to early April) and November leaves. These are estimates compiled from several travel-cost guides, which disagree by a few dollars either way, so treat the ranges as planning numbers, not quotes.",
-   "section": "What Japan costs per day (2027)"
+   "section": "What Japan costs per day (2027)",
+   "checked": "2026-12-15"
   },
   "21": {
    "kind": "u",
@@ -670,7 +683,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "22": {
    "kind": "u",
@@ -707,7 +721,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "23": {
    "kind": "u",
@@ -744,7 +759,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "24": {
    "kind": "u",
@@ -781,7 +797,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "25": {
    "kind": "u",
@@ -818,7 +835,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "26": {
    "kind": "u",
@@ -855,7 +873,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "27": {
    "kind": "u",
@@ -885,7 +904,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "28": {
    "kind": "u",
@@ -915,7 +935,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "29": {
    "kind": "u",
@@ -952,7 +973,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "30": {
    "kind": "u",
@@ -989,7 +1011,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "31": {
    "kind": "u",
@@ -1080,7 +1103,8 @@
    ],
    "where": "body",
    "context": "The Tokyo–Kyoto bullet train is about $85 for an unreserved seat and $91 reserved (¥13,500 and ¥14,500), and Kyoto to Osaka is a short, cheap rapid-train ride of a few hundred yen. Your biggest savings are the bed and the food: dorms and convenience stores or ramen and conveyor-belt sushi shops hold daily spending down without feeling like sacrifice.",
-   "section": "What 7 days costs: Tokyo, Kyoto and Osaka"
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "checked": "2026-12-15"
   },
   "34": {
    "kind": "u",
@@ -1097,7 +1121,8 @@
    ],
    "where": "body",
    "context": "The Tokyo–Kyoto bullet train is about $85 for an unreserved seat and $91 reserved (¥13,500 and ¥14,500), and Kyoto to Osaka is a short, cheap rapid-train ride of a few hundred yen. Your biggest savings are the bed and the food: dorms and convenience stores or ramen and conveyor-belt sushi shops hold daily spending down without feeling like sacrifice.",
-   "section": "What 7 days costs: Tokyo, Kyoto and Osaka"
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "checked": "2026-12-15"
   },
   "35": {
    "kind": "l",
@@ -1113,7 +1138,8 @@
    ],
    "where": "body",
    "context": "The Tokyo–Kyoto bullet train is about $85 for an unreserved seat and $91 reserved (¥13,500 and ¥14,500), and Kyoto to Osaka is a short, cheap rapid-train ride of a few hundred yen. Your biggest savings are the bed and the food: dorms and convenience stores or ramen and conveyor-belt sushi shops hold daily spending down without feeling like sacrifice.",
-   "section": "What 7 days costs: Tokyo, Kyoto and Osaka"
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "checked": "2026-12-15"
   },
   "36": {
    "kind": "l",
@@ -1129,7 +1155,8 @@
    ],
    "where": "body",
    "context": "The Tokyo–Kyoto bullet train is about $85 for an unreserved seat and $91 reserved (¥13,500 and ¥14,500), and Kyoto to Osaka is a short, cheap rapid-train ride of a few hundred yen. Your biggest savings are the bed and the food: dorms and convenience stores or ramen and conveyor-belt sushi shops hold daily spending down without feeling like sacrifice.",
-   "section": "What 7 days costs: Tokyo, Kyoto and Osaka"
+   "section": "What 7 days costs: Tokyo, Kyoto and Osaka",
+   "checked": "2026-12-15"
   },
   "37": {
    "kind": "u",
@@ -1146,7 +1173,8 @@
    ],
    "where": "body",
    "context": "Fushimi Inari (free), Kiyomizu-dera, Gion in the evening, and Arashiyama's bamboo grove. Paid temple entries are typically around $3 each.",
-   "section": "Days 4–5: Kyoto"
+   "section": "Days 4–5: Kyoto",
+   "checked": "2026-12-15"
   },
   "38": {
    "kind": "ul",
@@ -1168,7 +1196,8 @@
    ],
    "where": "body",
    "context": "The Japan Rail Pass (JR Pass) is a prepaid ticket sold to foreign visitors that gives unlimited rides on most JR trains for 7, 14 or 21 days, including most shinkansen (bullet trains) but not the fastest Nozomi and Mizuho services, which need an extra payment. You buy it before you travel (stations inside Japan stopped selling it in 2023), collect it with your passport at a major JR station, then ",
-   "section": "Do you need the JR Pass?"
+   "section": "Do you need the JR Pass?",
+   "checked": "2026-12-15"
   },
   "39": {
    "kind": "u",
@@ -1185,7 +1214,8 @@
    ],
    "where": "body",
    "context": "**Do you need it?** Probably not for this route. From 1 October 2026 the JR Pass costs about $333 for 7 days in Ordinary class, $528 for 14 days and $660 for 21 days (the 7-day Green Car pass is about $465). Tokyo to Kyoto plus Kyoto to Osaka costs about $95 in tickets, so the pass only pays off if you take several long shinkansen rides in one week, for example Tokyo to Hiroshima and back. Compare",
-   "section": "Do you need the JR Pass?"
+   "section": "Do you need the JR Pass?",
+   "checked": "2026-12-15"
   },
   "40": {
    "kind": "u",
@@ -1202,7 +1232,8 @@
    ],
    "where": "body",
    "context": "**Do you need it?** Probably not for this route. From 1 October 2026 the JR Pass costs about $333 for 7 days in Ordinary class, $528 for 14 days and $660 for 21 days (the 7-day Green Car pass is about $465). Tokyo to Kyoto plus Kyoto to Osaka costs about $95 in tickets, so the pass only pays off if you take several long shinkansen rides in one week, for example Tokyo to Hiroshima and back. Compare",
-   "section": "Do you need the JR Pass?"
+   "section": "Do you need the JR Pass?",
+   "checked": "2026-12-15"
   },
   "41": {
    "kind": "u",
@@ -1219,7 +1250,8 @@
    ],
    "where": "body",
    "context": "**Do you need it?** Probably not for this route. From 1 October 2026 the JR Pass costs about $333 for 7 days in Ordinary class, $528 for 14 days and $660 for 21 days (the 7-day Green Car pass is about $465). Tokyo to Kyoto plus Kyoto to Osaka costs about $95 in tickets, so the pass only pays off if you take several long shinkansen rides in one week, for example Tokyo to Hiroshima and back. Compare",
-   "section": "Do you need the JR Pass?"
+   "section": "Do you need the JR Pass?",
+   "checked": "2026-12-15"
   },
   "42": {
    "kind": "u",
@@ -1236,7 +1268,8 @@
    ],
    "where": "body",
    "context": "**Do you need it?** Probably not for this route. From 1 October 2026 the JR Pass costs about $333 for 7 days in Ordinary class, $528 for 14 days and $660 for 21 days (the 7-day Green Car pass is about $465). Tokyo to Kyoto plus Kyoto to Osaka costs about $95 in tickets, so the pass only pays off if you take several long shinkansen rides in one week, for example Tokyo to Hiroshima and back. Compare",
-   "section": "Do you need the JR Pass?"
+   "section": "Do you need the JR Pass?",
+   "checked": "2026-12-15"
   },
   "43": {
    "kind": "u",
@@ -1253,7 +1286,8 @@
    ],
    "where": "body",
    "context": "**Do you need it?** Probably not for this route. From 1 October 2026 the JR Pass costs about $333 for 7 days in Ordinary class, $528 for 14 days and $660 for 21 days (the 7-day Green Car pass is about $465). Tokyo to Kyoto plus Kyoto to Osaka costs about $95 in tickets, so the pass only pays off if you take several long shinkansen rides in one week, for example Tokyo to Hiroshima and back. Compare",
-   "section": "Do you need the JR Pass?"
+   "section": "Do you need the JR Pass?",
+   "checked": "2026-12-15"
   },
   "44": {
    "kind": "u",
@@ -1332,7 +1366,8 @@
    ],
    "where": "body",
    "context": "**Can I do Japan for under $50 a day?** Only if you stay in dorms, eat convenience-store and noodle-shop meals, and avoid long train rides. Add intercity trains and it moves toward $65.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "47": {
    "kind": "u",
@@ -1359,7 +1394,7 @@
   },
   "checked": {
    "kind": "checked",
-   "text": "17 November 2026"
+   "text": "15 December 2026"
   },
   "fx": {
    "kind": "fx",

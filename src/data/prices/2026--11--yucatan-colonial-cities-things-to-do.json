@@ -31,7 +31,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in the Yucatán cost far less than the tour brochures suggest: the ruins are about $30–36 each, most cenotes are $3–13, and the colonial towns of Mérida and Valladolid are free to wander.** The big paid day is Chichén Itzá at 697 pesos (about $36) for foreign visitors on its new single ticket. The money traps are bundled tours that start at about $69 for the same site, and a",
-   "section": ""
+   "section": "",
+   "checked": "2026-12-15"
   },
   "2": {
    "kind": "u",
@@ -77,7 +78,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in the Yucatán cost far less than the tour brochures suggest: the ruins are about $30–36 each, most cenotes are $3–13, and the colonial towns of Mérida and Valladolid are free to wander.** The big paid day is Chichén Itzá at 697 pesos (about $36) for foreign visitors on its new single ticket. The money traps are bundled tours that start at about $69 for the same site, and a",
-   "section": ""
+   "section": "",
+   "checked": "2026-12-15"
   },
   "4": {
    "kind": "u",
@@ -94,7 +96,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in the Yucatán cost far less than the tour brochures suggest: the ruins are about $30–36 each, most cenotes are $3–13, and the colonial towns of Mérida and Valladolid are free to wander.** The big paid day is Chichén Itzá at 697 pesos (about $36) for foreign visitors on its new single ticket. The money traps are bundled tours that start at about $69 for the same site, and a",
-   "section": ""
+   "section": "",
+   "checked": "2026-12-15"
   },
   "5": {
    "kind": "lu",
@@ -178,7 +181,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "7": {
    "kind": "lu",
@@ -214,7 +218,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "8": {
    "kind": "lu",
@@ -250,7 +255,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "9": {
    "kind": "l",
@@ -311,7 +317,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2026-12-15"
   },
   "11": {
    "kind": "u",
@@ -420,7 +427,17 @@
    ],
    "where": "body",
    "context": "**2. The cheap cenotes.** Cenote Zací, in the middle of Valladolid, is 60 pesos ($3). Xkeken (Dzitnup) and Samulá are 80 pesos ($4) each or 125 pesos ($6.40) for both, and one cenote guide says cash only. These are the best-value swims in the region and they are easy to combine in one afternoon. Life vests are a small extra at some of them.",
-   "section": "The best things to do in the Yucatán, ranked by value"
+   "section": "The best things to do in the Yucatán, ranked by value",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      150
+     ],
+     "source": "https://www.yucatan.com.mx/yucatan/2025/01/02/se-dispara-entrada-al-cenote-zaci-en-valladolid-este-es-el-precio-en-2025.html",
+     "note": "Cenote Zaci municipal rate is 150 pesos adults (75 children) since Jan 2025, up from 60; repeated by Diario de Yucatan Apr 2025 and a Nov 2026 Valladolid cenote guide (cancuntripinsider.com)"
+    }
+   ]
   },
   "15": {
    "kind": "lu",
@@ -486,7 +503,8 @@
    ],
    "where": "body",
    "context": "**3. Chichén Itzá.** Foreign adults pay 697 pesos (about $36) at the gate on the single ticket, which merges the federal INAH fee (105 pesos, $5.40) and the Yucatán state fee (592 pesos, $30). The site is open 08:00 to 16:00 and you enter through the visitor centre, so arrive early because it closes at 4 pm. Parking is 124 pesos ($6.40) for a car. The evening light show, Noches de Kukulkán, is a s",
-   "section": "The best things to do in the Yucatán, ranked by value"
+   "section": "The best things to do in the Yucatán, ranked by value",
+   "checked": "2026-12-15"
   },
   "18": {
    "kind": "l",
@@ -502,7 +520,8 @@
    ],
    "where": "body",
    "context": "**3. Chichén Itzá.** Foreign adults pay 697 pesos (about $36) at the gate on the single ticket, which merges the federal INAH fee (105 pesos, $5.40) and the Yucatán state fee (592 pesos, $30). The site is open 08:00 to 16:00 and you enter through the visitor centre, so arrive early because it closes at 4 pm. Parking is 124 pesos ($6.40) for a car. The evening light show, Noches de Kukulkán, is a s",
-   "section": "The best things to do in the Yucatán, ranked by value"
+   "section": "The best things to do in the Yucatán, ranked by value",
+   "checked": "2026-12-15"
   },
   "19": {
    "kind": "u",
@@ -519,7 +538,8 @@
    ],
    "where": "body",
    "context": "**3. Chichén Itzá.** Foreign adults pay 697 pesos (about $36) at the gate on the single ticket, which merges the federal INAH fee (105 pesos, $5.40) and the Yucatán state fee (592 pesos, $30). The site is open 08:00 to 16:00 and you enter through the visitor centre, so arrive early because it closes at 4 pm. Parking is 124 pesos ($6.40) for a car. The evening light show, Noches de Kukulkán, is a s",
-   "section": "The best things to do in the Yucatán, ranked by value"
+   "section": "The best things to do in the Yucatán, ranked by value",
+   "checked": "2026-12-15"
   },
   "20": {
    "kind": "l",
@@ -535,7 +555,8 @@
    ],
    "where": "body",
    "context": "**3. Chichén Itzá.** Foreign adults pay 697 pesos (about $36) at the gate on the single ticket, which merges the federal INAH fee (105 pesos, $5.40) and the Yucatán state fee (592 pesos, $30). The site is open 08:00 to 16:00 and you enter through the visitor centre, so arrive early because it closes at 4 pm. Parking is 124 pesos ($6.40) for a car. The evening light show, Noches de Kukulkán, is a s",
-   "section": "The best things to do in the Yucatán, ranked by value"
+   "section": "The best things to do in the Yucatán, ranked by value",
+   "checked": "2026-12-15"
   },
   "21": {
    "kind": "u",
@@ -552,7 +573,8 @@
    ],
    "where": "body",
    "context": "**3. Chichén Itzá.** Foreign adults pay 697 pesos (about $36) at the gate on the single ticket, which merges the federal INAH fee (105 pesos, $5.40) and the Yucatán state fee (592 pesos, $30). The site is open 08:00 to 16:00 and you enter through the visitor centre, so arrive early because it closes at 4 pm. Parking is 124 pesos ($6.40) for a car. The evening light show, Noches de Kukulkán, is a s",
-   "section": "The best things to do in the Yucatán, ranked by value"
+   "section": "The best things to do in the Yucatán, ranked by value",
+   "checked": "2026-12-15"
   },
   "22": {
    "kind": "lu",
@@ -574,7 +596,8 @@
    ],
    "where": "body",
    "context": "**3. Chichén Itzá.** Foreign adults pay 697 pesos (about $36) at the gate on the single ticket, which merges the federal INAH fee (105 pesos, $5.40) and the Yucatán state fee (592 pesos, $30). The site is open 08:00 to 16:00 and you enter through the visitor centre, so arrive early because it closes at 4 pm. Parking is 124 pesos ($6.40) for a car. The evening light show, Noches de Kukulkán, is a s",
-   "section": "The best things to do in the Yucatán, ranked by value"
+   "section": "The best things to do in the Yucatán, ranked by value",
+   "checked": "2026-12-15"
   },
   "23": {
    "kind": "lu",
@@ -618,7 +641,8 @@
    ],
    "where": "body",
    "context": "**4. Ek Balam.** At 691 pesos ($35) for foreigners it is almost as expensive as Chichén Itzá, but it is smaller and quieter than Chichén Itzá. It sits near Valladolid, so it pairs well with a cenote.",
-   "section": "The best things to do in the Yucatán, ranked by value"
+   "section": "The best things to do in the Yucatán, ranked by value",
+   "checked": "2026-12-15"
   },
   "25": {
    "kind": "lu",
@@ -640,7 +664,8 @@
    ],
    "where": "body",
    "context": "**5. Uxmal.** 586 pesos ($30) for foreigners, south of Mérida, and the better choice if Mérida is your base. I could not confirm a current bus fare to the site, so check at the Mérida terminal.",
-   "section": "The best things to do in the Yucatán, ranked by value"
+   "section": "The best things to do in the Yucatán, ranked by value",
+   "checked": "2026-12-15"
   },
   "26": {
    "kind": "lu",
@@ -662,7 +687,8 @@
    ],
    "where": "body",
    "context": "**6. Suytun and Ik Kil.** Suytun is the cenote with the stone platform that many people photograph. It is 250 pesos ($13). Ik Kil, the open round cenote near Chichén Itzá, is 200 pesos ($10) entry only, and a guide that includes the buffet lists about $24. San Lorenzo Oxman is cheaper at 80 pesos ($4) for the cenote or 150 pesos ($7.70) with the private pool area.",
-   "section": "The best things to do in the Yucatán, ranked by value"
+   "section": "The best things to do in the Yucatán, ranked by value",
+   "checked": "2026-12-15"
   },
   "27": {
    "kind": "lu",
@@ -745,7 +771,8 @@
    ],
    "where": "body",
    "context": "**6. Suytun and Ik Kil.** Suytun is the cenote with the stone platform that many people photograph. It is 250 pesos ($13). Ik Kil, the open round cenote near Chichén Itzá, is 200 pesos ($10) entry only, and a guide that includes the buffet lists about $24. San Lorenzo Oxman is cheaper at 80 pesos ($4) for the cenote or 150 pesos ($7.70) with the private pool area.",
-   "section": "The best things to do in the Yucatán, ranked by value"
+   "section": "The best things to do in the Yucatán, ranked by value",
+   "checked": "2026-12-15"
   },
   "31": {
    "kind": "u",
@@ -762,7 +789,8 @@
    ],
    "where": "body",
    "context": "- **All-in tours from Cancún.** A Chichén Itzá day tour with cenotes starts at about $69, while the ticket alone is $36. If you are based in Valladolid or Mérida, going by bus or colectivo and paying the gate price is cheaper.",
-   "section": "What to skip or pay for carefully"
+   "section": "What to skip or pay for carefully",
+   "checked": "2026-12-15"
   },
   "32": {
    "kind": "u",
@@ -779,7 +807,8 @@
    ],
    "where": "body",
    "context": "- **All-in tours from Cancún.** A Chichén Itzá day tour with cenotes starts at about $69, while the ticket alone is $36. If you are based in Valladolid or Mérida, going by bus or colectivo and paying the gate price is cheaper.",
-   "section": "What to skip or pay for carefully"
+   "section": "What to skip or pay for carefully",
+   "checked": "2026-12-15"
   },
   "33": {
    "kind": "lu",
@@ -881,24 +910,28 @@
    ],
    "where": "body",
    "context": "- **Premium buses for short trips.** ADO between Valladolid and Mérida is about 150–220 pesos ($7.70–11), takes 2 to 2.5 hours and runs several times a day. ADO GL, the wider-seat class, is 200–280 pesos ($10–14). A colectivo (shared van) is cheaper at 90–120 pesos ($4.60–6), but it leaves when full, so you may wait 20–45 minutes.",
-   "section": "What to skip or pay for carefully"
+   "section": "What to skip or pay for carefully",
+   "checked": "2026-12-15"
   },
   "36": {
    "kind": "u",
-   "text": "$64",
+   "text": "$69",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 64,
+     "v": 69,
      "dec": 0,
      "comma": false,
-     "imp": 1267.5
+     "imp": 1375.3148999999999
     }
    ],
    "where": "body",
    "context": "## A one-day route from Valladolid for about $65",
-   "section": "A one-day route from Valladolid for about "
+   "section": "A one-day route from Valladolid for about ",
+   "source": "derived from items 37, 41, 42, 44",
+   "checked": "2026-12-15",
+   "note": "Zaci up 90 pesos (about $4.50)"
   },
   "37": {
    "kind": "l",
@@ -914,7 +947,8 @@
    ],
    "where": "body",
    "context": "Morning: a taxi or colectivo to Ek Balam for opening (691 pesos, $35) or, for a cheaper day, Cenote Suytun (250 pesos, $13) first thing before the crowds. Midday: the market or a cheap lunch in town, about $6–10, then Cenote Zací (60 pesos, $3) to cool off. Afternoon: walk the plaza and the Casa de los Venados (about $5 donation). Evening: tacos and a walk through the lit-up square. With Ek Balam ",
-   "section": "A one-day route from Valladolid for about $65"
+   "section": "A one-day route from Valladolid for about $65",
+   "checked": "2026-12-15"
   },
   "38": {
    "kind": "u",
@@ -931,7 +965,8 @@
    ],
    "where": "body",
    "context": "Morning: a taxi or colectivo to Ek Balam for opening (691 pesos, $35) or, for a cheaper day, Cenote Suytun (250 pesos, $13) first thing before the crowds. Midday: the market or a cheap lunch in town, about $6–10, then Cenote Zací (60 pesos, $3) to cool off. Afternoon: walk the plaza and the Casa de los Venados (about $5 donation). Evening: tacos and a walk through the lit-up square. With Ek Balam ",
-   "section": "A one-day route from Valladolid for about $65"
+   "section": "A one-day route from Valladolid for about $65",
+   "checked": "2026-12-15"
   },
   "39": {
    "kind": "l",
@@ -947,7 +982,8 @@
    ],
    "where": "body",
    "context": "Morning: a taxi or colectivo to Ek Balam for opening (691 pesos, $35) or, for a cheaper day, Cenote Suytun (250 pesos, $13) first thing before the crowds. Midday: the market or a cheap lunch in town, about $6–10, then Cenote Zací (60 pesos, $3) to cool off. Afternoon: walk the plaza and the Casa de los Venados (about $5 donation). Evening: tacos and a walk through the lit-up square. With Ek Balam ",
-   "section": "A one-day route from Valladolid for about $65"
+   "section": "A one-day route from Valladolid for about $65",
+   "checked": "2026-12-15"
   },
   "40": {
    "kind": "u",
@@ -964,7 +1000,8 @@
    ],
    "where": "body",
    "context": "Morning: a taxi or colectivo to Ek Balam for opening (691 pesos, $35) or, for a cheaper day, Cenote Suytun (250 pesos, $13) first thing before the crowds. Midday: the market or a cheap lunch in town, about $6–10, then Cenote Zací (60 pesos, $3) to cool off. Afternoon: walk the plaza and the Casa de los Venados (about $5 donation). Evening: tacos and a walk through the lit-up square. With Ek Balam ",
-   "section": "A one-day route from Valladolid for about $65"
+   "section": "A one-day route from Valladolid for about $65",
+   "checked": "2026-12-15"
   },
   "41": {
    "kind": "u",
@@ -1004,7 +1041,17 @@
    ],
    "where": "body",
    "context": "Morning: a taxi or colectivo to Ek Balam for opening (691 pesos, $35) or, for a cheaper day, Cenote Suytun (250 pesos, $13) first thing before the crowds. Midday: the market or a cheap lunch in town, about $6–10, then Cenote Zací (60 pesos, $3) to cool off. Afternoon: walk the plaza and the Casa de los Venados (about $5 donation). Evening: tacos and a walk through the lit-up square. With Ek Balam ",
-   "section": "A one-day route from Valladolid for about $65"
+   "section": "A one-day route from Valladolid for about $65",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      150
+     ],
+     "source": "https://www.yucatan.com.mx/yucatan/2025/01/02/se-dispara-entrada-al-cenote-zaci-en-valladolid-este-es-el-precio-en-2025.html",
+     "note": "Cenote Zaci now 150 pesos adults"
+    }
+   ]
   },
   "43": {
    "kind": "u",
@@ -1021,7 +1068,17 @@
    ],
    "where": "body",
    "context": "Morning: a taxi or colectivo to Ek Balam for opening (691 pesos, $35) or, for a cheaper day, Cenote Suytun (250 pesos, $13) first thing before the crowds. Midday: the market or a cheap lunch in town, about $6–10, then Cenote Zací (60 pesos, $3) to cool off. Afternoon: walk the plaza and the Casa de los Venados (about $5 donation). Evening: tacos and a walk through the lit-up square. With Ek Balam ",
-   "section": "A one-day route from Valladolid for about $65"
+   "section": "A one-day route from Valladolid for about $65",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      7.5
+     ],
+     "source": "derived from item 42",
+     "note": "150 pesos at 19.9 per dollar"
+    }
+   ]
   },
   "44": {
    "kind": "u",
@@ -1042,51 +1099,57 @@
   },
   "45": {
    "kind": "u",
-   "text": "$54–64",
+   "text": "$59–69",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 54,
+     "v": 59,
      "dec": 0,
      "comma": false,
-     "imp": 1072.5
+     "imp": 1175.9939
     },
     {
      "side": "usd",
-     "v": 64,
+     "v": 69,
      "dec": 0,
      "comma": false,
-     "imp": 1267.5
+     "imp": 1375.3148999999999
     }
    ],
    "where": "body",
    "context": "Morning: a taxi or colectivo to Ek Balam for opening (691 pesos, $35) or, for a cheaper day, Cenote Suytun (250 pesos, $13) first thing before the crowds. Midday: the market or a cheap lunch in town, about $6–10, then Cenote Zací (60 pesos, $3) to cool off. Afternoon: walk the plaza and the Casa de los Venados (about $5 donation). Evening: tacos and a walk through the lit-up square. With Ek Balam ",
-   "section": "A one-day route from Valladolid for about $65"
+   "section": "A one-day route from Valladolid for about $65",
+   "source": "derived from items 37, 41, 42, 44",
+   "checked": "2026-12-15",
+   "note": "Zaci up 90 pesos (about $4.50)"
   },
   "46": {
    "kind": "u",
-   "text": "$29–34",
+   "text": "$34–39",
    "tpl": "${0}–{1}",
    "parts": [
-    {
-     "side": "usd",
-     "v": 29,
-     "dec": 0,
-     "comma": false,
-     "imp": 585
-    },
     {
      "side": "usd",
      "v": 34,
      "dec": 0,
      "comma": false,
-     "imp": 682.5
+     "imp": 677.6913999999999
+    },
+    {
+     "side": "usd",
+     "v": 39,
+     "dec": 0,
+     "comma": false,
+     "imp": 777.3519
     }
    ],
    "where": "body",
    "context": "Morning: a taxi or colectivo to Ek Balam for opening (691 pesos, $35) or, for a cheaper day, Cenote Suytun (250 pesos, $13) first thing before the crowds. Midday: the market or a cheap lunch in town, about $6–10, then Cenote Zací (60 pesos, $3) to cool off. Afternoon: walk the plaza and the Casa de los Venados (about $5 donation). Evening: tacos and a walk through the lit-up square. With Ek Balam ",
-   "section": "A one-day route from Valladolid for about $65"
+   "section": "A one-day route from Valladolid for about $65",
+   "source": "derived from items 39, 41, 42, 44",
+   "checked": "2026-12-15",
+   "note": "Zaci up 90 pesos (about $4.50)"
   },
   "47": {
    "kind": "lu",
@@ -1176,7 +1239,8 @@
    ],
    "where": "body",
    "context": "**How much does Chichén Itzá cost in 2027?** 697 pesos (about $36) for foreign adults on the single ticket. That is 105 pesos for the federal INAH fee and 592 pesos for the Yucatán state fee. Confirm the price before you go, because Mexican site fees change.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "50": {
    "kind": "l",
@@ -1192,7 +1256,8 @@
    ],
    "where": "body",
    "context": "**How much does Chichén Itzá cost in 2027?** 697 pesos (about $36) for foreign adults on the single ticket. That is 105 pesos for the federal INAH fee and 592 pesos for the Yucatán state fee. Confirm the price before you go, because Mexican site fees change.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "51": {
    "kind": "l",
@@ -1208,7 +1273,8 @@
    ],
    "where": "body",
    "context": "**How much does Chichén Itzá cost in 2027?** 697 pesos (about $36) for foreign adults on the single ticket. That is 105 pesos for the federal INAH fee and 592 pesos for the Yucatán state fee. Confirm the price before you go, because Mexican site fees change.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "52": {
    "kind": "lu",
@@ -1230,7 +1296,17 @@
    ],
    "where": "body",
    "context": "**How much are the cenotes near Valladolid?** Zací is 60 pesos ($3), Xkeken and Samulá are 80 pesos ($4) each or 125 pesos ($6.40) for both, Suytun is 250 pesos ($13) and Ik Kil is 200 pesos ($10).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "flags": [
+    {
+     "date": "2026-12-15",
+     "vals": [
+      150
+     ],
+     "source": "https://www.yucatan.com.mx/yucatan/2025/01/02/se-dispara-entrada-al-cenote-zaci-en-valladolid-este-es-el-precio-en-2025.html",
+     "note": "Cenote Zaci now 150 pesos adults"
+    }
+   ]
   },
   "53": {
    "kind": "lu",
@@ -1296,7 +1372,8 @@
    ],
    "where": "body",
    "context": "**How much are the cenotes near Valladolid?** Zací is 60 pesos ($3), Xkeken and Samulá are 80 pesos ($4) each or 125 pesos ($6.40) for both, Suytun is 250 pesos ($13) and Ik Kil is 200 pesos ($10).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "56": {
    "kind": "lu",
@@ -1386,7 +1463,8 @@
    ],
    "where": "body",
    "context": "**How much is the bus from Valladolid to Mérida?** About 150–220 pesos ($7.70–11) on ADO and 90–120 pesos ($4.60–6) by colectivo, taking about 2 to 2.5 hours.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2026-12-15"
   },
   "checked": {
    "kind": "checked",

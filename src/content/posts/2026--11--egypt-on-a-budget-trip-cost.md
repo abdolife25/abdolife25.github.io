@@ -3,7 +3,7 @@ title: "Egypt Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Egypt Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "Egypt trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for Cairo and Luxor, pyramid and museum tickets, the sleeper train and food."
 pubDate: "2026-11-18T12:00:00Z"
-updatedDate: "2026-11-18T12:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Egypt", "Middle East"]
 path: "/egypt-trip-cost.html"
 heroImage: "/images/egypt-giza-pyramids-sphinx.jpg"
