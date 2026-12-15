@@ -3,7 +3,7 @@ title: "Things to Do in Mykonos & the Cyclades: What Is Worth Your Money and Wha
 seoTitle: "Things to Do in Mykonos: What Is Worth Your Money"
 description: "Things to do in Mykonos in 2027 with real USD prices: free sights, Delos tickets and boats, beaches, buses and ferries, plus what to skip."
 pubDate: "2026-11-23T12:00:00Z"
-updatedDate: "2026-11-23T12:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Greece", "Europe"]
 path: "/things-to-do-in-mykonos-cyclades.html"
 heroImage: "/images/mykonos-little-venice-sunset.jpg"

@@ -3,28 +3,30 @@
  "path": "/things-to-do-in-yucatan-colonial-cities.html",
  "currency": "MXN",
  "fx": {
-  "usdPerLocal": 0.05128205128205128,
-  "text": "about 19.5 pesos to $1 (the ECB-based rate on 27 November), so they move with the peso",
-  "date": "2026-11-28"
+  "usdPerLocal": 0.05017032826445784,
+  "text": "about 19.9 pesos to $1 (the ECB reference rate on 14 December)",
+  "date": "2026-12-14"
  },
  "checked": "2026-11-28",
  "items": {
   "1": {
    "kind": "u",
-   "text": "$30–36",
+   "text": "$29–35",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 30,
+     "v": 29,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 585
     },
     {
      "side": "usd",
-     "v": 36,
+     "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 702
     }
    ],
    "where": "body",
@@ -40,13 +42,15 @@
      "side": "usd",
      "v": 3,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 58.5
     },
     {
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 253.5
     }
    ],
    "where": "body",
@@ -55,7 +59,7 @@
   },
   "3": {
    "kind": "lu",
-   "text": "697 pesos (about $36)",
+   "text": "697 pesos (about $35)",
    "tpl": "{0} pesos (about ${1})",
    "parts": [
     {
@@ -66,7 +70,7 @@
     },
     {
      "side": "usd",
-     "v": 36,
+     "v": 35,
      "dec": 0,
      "comma": false
     }
@@ -77,14 +81,15 @@
   },
   "4": {
    "kind": "u",
-   "text": "$69",
+   "text": "$68",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 69,
+     "v": 68,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1345.5
     }
    ],
    "where": "body",
@@ -93,7 +98,7 @@
   },
   "5": {
    "kind": "lu",
-   "text": "60–125 pesos ($3–6.40)",
+   "text": "60–125 pesos ($3–6.27)",
    "tpl": "{0}–{1} pesos (${2}–{3})",
    "parts": [
     {
@@ -116,7 +121,7 @@
     },
     {
      "side": "usd",
-     "v": 6.4,
+     "v": 6.27,
      "dec": 2,
      "comma": false
     }
@@ -141,7 +146,7 @@
   },
   "6": {
    "kind": "lu",
-   "text": "697 pesos ($36)",
+   "text": "697 pesos ($35)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
@@ -152,7 +157,7 @@
     },
     {
      "side": "usd",
-     "v": 36,
+     "v": 35,
      "dec": 0,
      "comma": false
     }
@@ -213,7 +218,7 @@
   },
   "8": {
    "kind": "lu",
-   "text": "586 pesos ($30)",
+   "text": "586 pesos ($29)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
@@ -224,7 +229,7 @@
     },
     {
      "side": "usd",
-     "v": 30,
+     "v": 29,
      "dec": 0,
      "comma": false
     }
@@ -286,7 +291,8 @@
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 253.5
     }
    ],
    "where": "body",
@@ -316,7 +322,8 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 195
     }
    ],
    "where": "body",
@@ -361,7 +368,7 @@
   },
   "13": {
    "kind": "lu",
-   "text": "50–80 pesos ($2.60–4)",
+   "text": "50–80 pesos ($2.51–4)",
    "tpl": "{0}–{1} pesos (${2}–{3})",
    "parts": [
     {
@@ -378,7 +385,7 @@
     },
     {
      "side": "usd",
-     "v": 2.6,
+     "v": 2.51,
      "dec": 2,
      "comma": false
     },
@@ -439,7 +446,7 @@
   },
   "16": {
    "kind": "lu",
-   "text": "125 pesos ($6.40)",
+   "text": "125 pesos ($6.27)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
@@ -450,7 +457,7 @@
     },
     {
      "side": "usd",
-     "v": 6.4,
+     "v": 6.27,
      "dec": 2,
      "comma": false
     }
@@ -461,7 +468,7 @@
   },
   "17": {
    "kind": "lu",
-   "text": "697 pesos (about $36)",
+   "text": "697 pesos (about $35)",
    "tpl": "{0} pesos (about ${1})",
    "parts": [
     {
@@ -472,7 +479,7 @@
     },
     {
      "side": "usd",
-     "v": 36,
+     "v": 35,
      "dec": 0,
      "comma": false
     }
@@ -499,14 +506,15 @@
   },
   "19": {
    "kind": "u",
-   "text": "$5.40",
+   "text": "$5.28",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 5.4,
+     "v": 5.28,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 105.30000000000001
     }
    ],
    "where": "body",
@@ -531,14 +539,15 @@
   },
   "21": {
    "kind": "u",
-   "text": "$30",
+   "text": "$29",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 30,
+     "v": 29,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 585
     }
    ],
    "where": "body",
@@ -547,7 +556,7 @@
   },
   "22": {
    "kind": "lu",
-   "text": "124 pesos ($6.40)",
+   "text": "124 pesos ($6.22)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
@@ -558,7 +567,7 @@
     },
     {
      "side": "usd",
-     "v": 6.4,
+     "v": 6.22,
      "dec": 2,
      "comma": false
     }
@@ -613,7 +622,7 @@
   },
   "25": {
    "kind": "lu",
-   "text": "586 pesos ($30)",
+   "text": "586 pesos ($29)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
@@ -624,7 +633,7 @@
     },
     {
      "side": "usd",
-     "v": 30,
+     "v": 29,
      "dec": 0,
      "comma": false
     }
@@ -679,14 +688,15 @@
   },
   "28": {
    "kind": "u",
-   "text": "$24",
+   "text": "$23",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 24,
+     "v": 23,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 468
     }
    ],
    "where": "body",
@@ -717,7 +727,7 @@
   },
   "30": {
    "kind": "lu",
-   "text": "150 pesos ($7.70)",
+   "text": "150 pesos ($7.53)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
@@ -728,7 +738,7 @@
     },
     {
      "side": "usd",
-     "v": 7.7,
+     "v": 7.53,
      "dec": 2,
      "comma": false
     }
@@ -739,14 +749,15 @@
   },
   "31": {
    "kind": "u",
-   "text": "$69",
+   "text": "$68",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 69,
+     "v": 68,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1345.5
     }
    ],
    "where": "body",
@@ -755,14 +766,15 @@
   },
   "32": {
    "kind": "u",
-   "text": "$36",
+   "text": "$35",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 36,
+     "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 702
     }
    ],
    "where": "body",
@@ -771,7 +783,7 @@
   },
   "33": {
    "kind": "lu",
-   "text": "150–220 pesos ($7.70–11)",
+   "text": "150–220 pesos ($7.53–11)",
    "tpl": "{0}–{1} pesos (${2}–{3})",
    "parts": [
     {
@@ -788,7 +800,7 @@
     },
     {
      "side": "usd",
-     "v": 7.7,
+     "v": 7.53,
      "dec": 2,
      "comma": false
     },
@@ -839,7 +851,7 @@
   },
   "35": {
    "kind": "lu",
-   "text": "90–120 pesos ($4.60–6)",
+   "text": "90–120 pesos ($4.52–6)",
    "tpl": "{0}–{1} pesos (${2}–{3})",
    "parts": [
     {
@@ -856,7 +868,7 @@
     },
     {
      "side": "usd",
-     "v": 4.6,
+     "v": 4.52,
      "dec": 2,
      "comma": false
     },
@@ -873,14 +885,15 @@
   },
   "36": {
    "kind": "u",
-   "text": "$65",
+   "text": "$64",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 65,
+     "v": 64,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1267.5
     }
    ],
    "where": "body",
@@ -905,14 +918,15 @@
   },
   "38": {
    "kind": "u",
-   "text": "$35",
+   "text": "$34",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 35,
+     "v": 34,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 682.5
     }
    ],
    "where": "body",
@@ -944,7 +958,8 @@
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 253.5
     }
    ],
    "where": "body",
@@ -960,13 +975,15 @@
      "side": "usd",
      "v": 6,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 117
     },
     {
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 195
     }
    ],
    "where": "body",
@@ -998,7 +1015,8 @@
      "side": "usd",
      "v": 3,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 58.5
     }
    ],
    "where": "body",
@@ -1014,7 +1032,8 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 97.5
     }
    ],
    "where": "body",
@@ -1023,20 +1042,22 @@
   },
   "45": {
    "kind": "u",
-   "text": "$55–65",
+   "text": "$54–64",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 55,
+     "v": 54,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1072.5
     },
     {
      "side": "usd",
-     "v": 65,
+     "v": 64,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1267.5
     }
    ],
    "where": "body",
@@ -1045,20 +1066,22 @@
   },
   "46": {
    "kind": "u",
-   "text": "$30–35",
+   "text": "$29–34",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 30,
+     "v": 29,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 585
     },
     {
      "side": "usd",
-     "v": 35,
+     "v": 34,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 682.5
     }
    ],
    "where": "body",
@@ -1067,7 +1090,7 @@
   },
   "47": {
    "kind": "lu",
-   "text": "900–1,200 pesos ($46–62)",
+   "text": "900–1,200 pesos ($45–60)",
    "tpl": "{0}–{1} pesos (${2}–{3})",
    "parts": [
     {
@@ -1084,13 +1107,13 @@
     },
     {
      "side": "usd",
-     "v": 46,
+     "v": 45,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 62,
+     "v": 60,
      "dec": 0,
      "comma": false
     }
@@ -1101,7 +1124,7 @@
   },
   "48": {
    "kind": "lu",
-   "text": "2,000–3,000 pesos ($103–154)",
+   "text": "2,000–3,000 pesos ($100–151)",
    "tpl": "{0}–{1} pesos (${2}–{3})",
    "parts": [
     {
@@ -1118,13 +1141,13 @@
     },
     {
      "side": "usd",
-     "v": 103,
+     "v": 100,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 154,
+     "v": 151,
      "dec": 0,
      "comma": false
     }
@@ -1135,7 +1158,7 @@
   },
   "49": {
    "kind": "lu",
-   "text": "697 pesos (about $36)",
+   "text": "697 pesos (about $35)",
    "tpl": "{0} pesos (about ${1})",
    "parts": [
     {
@@ -1146,7 +1169,7 @@
     },
     {
      "side": "usd",
-     "v": 36,
+     "v": 35,
      "dec": 0,
      "comma": false
     }
@@ -1233,7 +1256,7 @@
   },
   "54": {
    "kind": "lu",
-   "text": "125 pesos ($6.40)",
+   "text": "125 pesos ($6.27)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
@@ -1244,7 +1267,7 @@
     },
     {
      "side": "usd",
-     "v": 6.4,
+     "v": 6.27,
      "dec": 2,
      "comma": false
     }
@@ -1299,7 +1322,7 @@
   },
   "57": {
    "kind": "lu",
-   "text": "150–220 pesos ($7.70–11)",
+   "text": "150–220 pesos ($7.53–11)",
    "tpl": "{0}–{1} pesos (${2}–{3})",
    "parts": [
     {
@@ -1316,7 +1339,7 @@
     },
     {
      "side": "usd",
-     "v": 7.7,
+     "v": 7.53,
      "dec": 2,
      "comma": false
     },
@@ -1333,7 +1356,7 @@
   },
   "58": {
    "kind": "lu",
-   "text": "90–120 pesos ($4.60–6)",
+   "text": "90–120 pesos ($4.52–6)",
    "tpl": "{0}–{1} pesos (${2}–{3})",
    "parts": [
     {
@@ -1350,7 +1373,7 @@
     },
     {
      "side": "usd",
-     "v": 4.6,
+     "v": 4.52,
      "dec": 2,
      "comma": false
     },
@@ -1371,7 +1394,7 @@
   },
   "fx": {
    "kind": "fx",
-   "text": "about 19.5 pesos to $1 (the ECB-based rate on 27 November), so they move with the peso"
+   "text": "about 19.9 pesos to $1 (the ECB reference rate on 14 December)"
   }
  }
 }

@@ -3,22 +3,23 @@
  "path": "/balearic-islands-trip-cost.html",
  "currency": "EUR",
  "fx": {
-  "usdPerLocal": 1.1,
-  "text": "about €1 = $1.10 (the ECB reference rate on 27 November was 1.0957), and euro prices are shown where they matter",
-  "date": "2026-11-28"
+  "usdPerLocal": 1.07539601458237,
+  "text": "about €1 = $1.08 (the ECB reference rate on 14 December was 1.0754)",
+  "date": "2026-12-14"
  },
  "checked": "2026-11-28",
  "items": {
   "1": {
    "kind": "u",
-   "text": "$330",
+   "text": "$323",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 330,
+     "v": 323,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 300
     }
    ],
    "where": "title",
@@ -33,14 +34,15 @@
   },
   "2": {
    "kind": "u",
-   "text": "$330",
+   "text": "$323",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 330,
+     "v": 323,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 300
     }
    ],
    "where": "seoTitle",
@@ -55,14 +57,15 @@
   },
   "3": {
    "kind": "u",
-   "text": "$330",
+   "text": "$323",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 330,
+     "v": 323,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 300
     }
    ],
    "where": "description",
@@ -77,20 +80,22 @@
   },
   "4": {
    "kind": "u",
-   "text": "$50–94",
+   "text": "$50–92",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
      "v": 50,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 45.45454545454545
     },
     {
      "side": "usd",
-     "v": 94,
+     "v": 92,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 85.45454545454545
     }
    ],
    "where": "body",
@@ -106,20 +111,22 @@
   },
   "5": {
    "kind": "u",
-   "text": "$120–223",
+   "text": "$118–217",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 120,
+     "v": 118,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 109.09090909090908
     },
     {
      "side": "usd",
-     "v": 223,
+     "v": 217,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 202.72727272727272
     }
    ],
    "where": "body",
@@ -135,20 +142,22 @@
   },
   "6": {
    "kind": "u",
-   "text": "$17–33",
+   "text": "$17–32",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
      "v": 17,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 15.454545454545453
     },
     {
      "side": "usd",
-     "v": 33,
+     "v": 32,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 29.999999999999996
     }
    ],
    "where": "body",
@@ -170,20 +179,22 @@
   },
   "7": {
    "kind": "u",
-   "text": "$47–83",
+   "text": "$46–81",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 47,
+     "v": 46,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 42.72727272727273
     },
     {
      "side": "usd",
-     "v": 83,
+     "v": 81,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 75.45454545454545
     }
    ],
    "where": "body",
@@ -205,20 +216,22 @@
   },
   "8": {
    "kind": "u",
-   "text": "$22–35",
+   "text": "$22–34",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
      "v": 22,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 20
     },
     {
      "side": "usd",
-     "v": 35,
+     "v": 34,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 31.818181818181817
     }
    ],
    "where": "body",
@@ -240,20 +253,22 @@
   },
   "9": {
    "kind": "u",
-   "text": "$43–77",
+   "text": "$42–75",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 43,
+     "v": 42,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 39.090909090909086
     },
     {
      "side": "usd",
-     "v": 77,
+     "v": 75,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 70
     }
    ],
    "where": "body",
@@ -282,13 +297,15 @@
      "side": "usd",
      "v": 6,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 5.454545454545454
     },
     {
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 11.818181818181817
     }
    ],
    "where": "body",
@@ -310,20 +327,22 @@
   },
   "11": {
    "kind": "u",
-   "text": "$13–27",
+   "text": "$13–26",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 11.818181818181817
     },
     {
      "side": "usd",
-     "v": 27,
+     "v": 26,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 24.545454545454543
     }
    ],
    "where": "body",
@@ -352,13 +371,15 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4.545454545454545
     },
     {
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 11.818181818181817
     }
    ],
    "where": "body",
@@ -380,20 +401,22 @@
   },
   "13": {
    "kind": "u",
-   "text": "$17–36",
+   "text": "$17–35",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
      "v": 17,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 15.454545454545453
     },
     {
      "side": "usd",
-     "v": 36,
+     "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 32.72727272727273
     }
    ],
    "where": "body",
@@ -415,20 +438,22 @@
   },
   "14": {
    "kind": "u",
-   "text": "$50–94",
+   "text": "$50–92",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
      "v": 50,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 45.45454545454545
     },
     {
      "side": "usd",
-     "v": 94,
+     "v": 92,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 85.45454545454545
     }
    ],
    "where": "body",
@@ -450,20 +475,22 @@
   },
   "15": {
    "kind": "u",
-   "text": "$120–223",
+   "text": "$118–217",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 120,
+     "v": 118,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 109.09090909090908
     },
     {
      "side": "usd",
-     "v": 223,
+     "v": 217,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 202.72727272727272
     }
    ],
    "where": "body",
@@ -485,7 +512,7 @@
   },
   "16": {
    "kind": "lu",
-   "text": "€12–18 ($13–20)",
+   "text": "€12–18 ($13–19)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -508,7 +535,7 @@
     },
     {
      "side": "usd",
-     "v": 20,
+     "v": 19,
      "dec": 0,
      "comma": false
     }
@@ -519,7 +546,7 @@
   },
   "17": {
    "kind": "lu",
-   "text": "€18 ($20)",
+   "text": "€18 ($19)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -530,7 +557,7 @@
     },
     {
      "side": "usd",
-     "v": 20,
+     "v": 19,
      "dec": 0,
      "comma": false
     }
@@ -541,7 +568,7 @@
   },
   "18": {
    "kind": "lu",
-   "text": "€15–20 ($17–22)",
+   "text": "€15–20 ($16–22)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -558,7 +585,7 @@
     },
     {
      "side": "usd",
-     "v": 17,
+     "v": 16,
      "dec": 0,
      "comma": false
     },
@@ -575,7 +602,7 @@
   },
   "19": {
    "kind": "lu",
-   "text": "€2.50–3.50 ($2.75–3.85)",
+   "text": "€2.50–3.50 ($2.69–3.76)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -592,13 +619,13 @@
     },
     {
      "side": "usd",
-     "v": 2.75,
+     "v": 2.69,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 3.85,
+     "v": 3.76,
      "dec": 2,
      "comma": false
     }
@@ -609,7 +636,7 @@
   },
   "20": {
    "kind": "lu",
-   "text": "€3–4 ($3.30–4.40)",
+   "text": "€3–4 ($3.23–4.30)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -626,13 +653,13 @@
     },
     {
      "side": "usd",
-     "v": 3.3,
+     "v": 3.23,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 4.4,
+     "v": 4.3,
      "dec": 2,
      "comma": false
     }
@@ -643,7 +670,7 @@
   },
   "21": {
    "kind": "lu",
-   "text": "€30–50 ($33–55)",
+   "text": "€30–50 ($32–54)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -660,13 +687,13 @@
     },
     {
      "side": "usd",
-     "v": 33,
+     "v": 32,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 55,
+     "v": 54,
      "dec": 0,
      "comma": false
     }
@@ -677,7 +704,7 @@
   },
   "22": {
    "kind": "lu",
-   "text": "€2.50 ($2.75)",
+   "text": "€2.50 ($2.69)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -688,7 +715,7 @@
     },
     {
      "side": "usd",
-     "v": 2.75,
+     "v": 2.69,
      "dec": 2,
      "comma": false
     }
@@ -699,7 +726,7 @@
   },
   "23": {
    "kind": "lu",
-   "text": "€15 ($17)",
+   "text": "€15 ($16)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -710,7 +737,7 @@
     },
     {
      "side": "usd",
-     "v": 17,
+     "v": 16,
      "dec": 0,
      "comma": false
     }
@@ -721,7 +748,7 @@
   },
   "24": {
    "kind": "lu",
-   "text": "€26 ($29)",
+   "text": "€26 ($28)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -732,7 +759,7 @@
     },
     {
      "side": "usd",
-     "v": 29,
+     "v": 28,
      "dec": 0,
      "comma": false
     }
@@ -777,7 +804,7 @@
   },
   "26": {
    "kind": "lu",
-   "text": "€70–120 ($77–132)",
+   "text": "€70–120 ($75–129)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -794,13 +821,13 @@
     },
     {
      "side": "usd",
-     "v": 77,
+     "v": 75,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 132,
+     "v": 129,
      "dec": 0,
      "comma": false
     }
@@ -811,7 +838,7 @@
   },
   "27": {
    "kind": "lu",
-   "text": "€120–200 ($132–220)",
+   "text": "€120–200 ($129–215)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -828,13 +855,13 @@
     },
     {
      "side": "usd",
-     "v": 132,
+     "v": 129,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 220,
+     "v": 215,
      "dec": 0,
      "comma": false
     }
@@ -861,12 +888,12 @@
   },
   "29": {
    "kind": "ul",
-   "text": "$17 (€15)",
+   "text": "$16 (€15)",
    "tpl": "${0} (€{1})",
    "parts": [
     {
      "side": "usd",
-     "v": 17,
+     "v": 16,
      "dec": 0,
      "comma": false
     },
@@ -897,12 +924,12 @@
   },
   "30": {
    "kind": "ul",
-   "text": "$29 (€26)",
+   "text": "$28 (€26)",
    "tpl": "${0} (€{1})",
    "parts": [
     {
      "side": "usd",
-     "v": 29,
+     "v": 28,
      "dec": 0,
      "comma": false
     },
@@ -981,14 +1008,15 @@
   },
   "32": {
    "kind": "u",
-   "text": "$76",
+   "text": "$74",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 76,
+     "v": 74,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 69.09090909090908
     }
    ],
    "where": "body",
@@ -1011,14 +1039,15 @@
   },
   "33": {
    "kind": "u",
-   "text": "$88",
+   "text": "$86",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 88,
+     "v": 86,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 80
     }
    ],
    "where": "body",
@@ -1215,20 +1244,22 @@
   },
   "39": {
    "kind": "u",
-   "text": "$5.50–6.60",
+   "text": "$5.38–6.45",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 5.5,
+     "v": 5.38,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 5
     },
     {
      "side": "usd",
-     "v": 6.6,
+     "v": 6.45,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 5.999999999999999
     }
    ],
    "where": "body",
@@ -1251,20 +1282,22 @@
   },
   "40": {
    "kind": "u",
-   "text": "$100–200",
+   "text": "$98–196",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 100,
+     "v": 98,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 90.9090909090909
     },
     {
      "side": "usd",
-     "v": 200,
+     "v": 196,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 181.8181818181818
     }
    ],
    "where": "body",
@@ -1286,20 +1319,22 @@
   },
   "41": {
    "kind": "u",
-   "text": "$280–500",
+   "text": "$274–489",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 280,
+     "v": 274,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 254.54545454545453
     },
     {
      "side": "usd",
-     "v": 500,
+     "v": 489,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 454.5454545454545
     }
    ],
    "where": "body",
@@ -1321,20 +1356,22 @@
   },
   "42": {
    "kind": "u",
-   "text": "$150–245",
+   "text": "$147–240",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 150,
+     "v": 147,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 136.36363636363635
     },
     {
      "side": "usd",
-     "v": 245,
+     "v": 240,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 222.72727272727272
     }
    ],
    "where": "body",
@@ -1356,20 +1393,22 @@
   },
   "43": {
    "kind": "u",
-   "text": "$300–540",
+   "text": "$293–528",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 300,
+     "v": 293,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 272.7272727272727
     },
     {
      "side": "usd",
-     "v": 540,
+     "v": 528,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 490.9090909090909
     }
    ],
    "where": "body",
@@ -1391,20 +1430,22 @@
   },
   "44": {
    "kind": "u",
-   "text": "$45–90",
+   "text": "$44–88",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 45,
+     "v": 44,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 40.90909090909091
     },
     {
      "side": "usd",
-     "v": 90,
+     "v": 88,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 81.81818181818181
     }
    ],
    "where": "body",
@@ -1426,20 +1467,22 @@
   },
   "45": {
    "kind": "u",
-   "text": "$90–190",
+   "text": "$88–186",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 90,
+     "v": 88,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 81.81818181818181
     },
     {
      "side": "usd",
-     "v": 190,
+     "v": 186,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 172.72727272727272
     }
    ],
    "where": "body",
@@ -1461,20 +1504,22 @@
   },
   "46": {
    "kind": "u",
-   "text": "$35–90",
+   "text": "$34–88",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 35,
+     "v": 34,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 31.818181818181817
     },
     {
      "side": "usd",
-     "v": 90,
+     "v": 88,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 81.81818181818181
     }
    ],
    "where": "body",
@@ -1496,20 +1541,22 @@
   },
   "47": {
    "kind": "u",
-   "text": "$120–250",
+   "text": "$117–244",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 120,
+     "v": 117,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 109.09090909090908
     },
     {
      "side": "usd",
-     "v": 250,
+     "v": 244,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 227.27272727272725
     }
    ],
    "where": "body",
@@ -1531,20 +1578,22 @@
   },
   "48": {
    "kind": "u",
-   "text": "$330–625",
+   "text": "$323–612",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 330,
+     "v": 323,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 300
     },
     {
      "side": "usd",
-     "v": 625,
+     "v": 612,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 568.1818181818181
     }
    ],
    "where": "body",
@@ -1566,20 +1615,22 @@
   },
   "49": {
    "kind": "u",
-   "text": "$790–1,480",
+   "text": "$772–1,447",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 790,
+     "v": 772,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 718.1818181818181
     },
     {
      "side": "usd",
-     "v": 1480,
+     "v": 1447,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1345.4545454545453
     }
    ],
    "where": "body",
@@ -1623,7 +1674,7 @@
   },
   "51": {
    "kind": "lu",
-   "text": "€5 ($5.50)",
+   "text": "€5 ($5.38)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1634,7 +1685,7 @@
     },
     {
      "side": "usd",
-     "v": 5.5,
+     "v": 5.38,
      "dec": 2,
      "comma": false
     }
@@ -1699,7 +1750,7 @@
   },
   "55": {
    "kind": "lu",
-   "text": "€25 ($27.50)",
+   "text": "€25 ($26.88)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1710,7 +1761,7 @@
     },
     {
      "side": "usd",
-     "v": 27.5,
+     "v": 26.88,
      "dec": 2,
      "comma": false
     }
@@ -1721,7 +1772,7 @@
   },
   "56": {
    "kind": "lu",
-   "text": "€4 ($4.40)",
+   "text": "€4 ($4.30)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1732,7 +1783,7 @@
     },
     {
      "side": "usd",
-     "v": 4.4,
+     "v": 4.3,
      "dec": 2,
      "comma": false
     }
@@ -1743,7 +1794,7 @@
   },
   "57": {
    "kind": "lu",
-   "text": "€8 ($8.80)",
+   "text": "€8 ($8.60)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1754,7 +1805,7 @@
     },
     {
      "side": "usd",
-     "v": 8.8,
+     "v": 8.6,
      "dec": 2,
      "comma": false
     }
@@ -1799,7 +1850,7 @@
   },
   "59": {
    "kind": "lu",
-   "text": "€5–6 ($6)",
+   "text": "€5–6 ($5)",
    "tpl": "€{0}–{1} (${2})",
    "parts": [
     {
@@ -1816,7 +1867,7 @@
     },
     {
      "side": "usd",
-     "v": 6,
+     "v": 5,
      "dec": 0,
      "comma": false
     }
@@ -1827,7 +1878,7 @@
   },
   "60": {
    "kind": "lu",
-   "text": "€35 ($38.50)",
+   "text": "€35 ($37.64)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1838,7 +1889,7 @@
     },
     {
      "side": "usd",
-     "v": 38.5,
+     "v": 37.64,
      "dec": 2,
      "comma": false
     }
@@ -1849,7 +1900,7 @@
   },
   "61": {
    "kind": "lu",
-   "text": "€15–20 ($17–22)",
+   "text": "€15–20 ($16–22)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -1866,7 +1917,7 @@
     },
     {
      "side": "usd",
-     "v": 17,
+     "v": 16,
      "dec": 0,
      "comma": false
     },
@@ -1883,7 +1934,7 @@
   },
   "62": {
    "kind": "lu",
-   "text": "€42 ($46)",
+   "text": "€42 ($45)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1894,7 +1945,7 @@
     },
     {
      "side": "usd",
-     "v": 46,
+     "v": 45,
      "dec": 0,
      "comma": false
     }
@@ -1905,7 +1956,7 @@
   },
   "63": {
    "kind": "lu",
-   "text": "€25 ($28)",
+   "text": "€25 ($27)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1916,7 +1967,7 @@
     },
     {
      "side": "usd",
-     "v": 28,
+     "v": 27,
      "dec": 0,
      "comma": false
     }
@@ -1949,7 +2000,7 @@
   },
   "65": {
    "kind": "lu",
-   "text": "€90–110 ($100–120)",
+   "text": "€90–110 ($97–118)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -1966,13 +2017,13 @@
     },
     {
      "side": "usd",
-     "v": 100,
+     "v": 97,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 120,
+     "v": 118,
      "dec": 0,
      "comma": false
     }
@@ -1983,7 +2034,7 @@
   },
   "66": {
    "kind": "lu",
-   "text": "€10–15 ($11–17)",
+   "text": "€10–15 ($11–16)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -2006,7 +2057,7 @@
     },
     {
      "side": "usd",
-     "v": 17,
+     "v": 16,
      "dec": 0,
      "comma": false
     }
@@ -2017,7 +2068,7 @@
   },
   "67": {
    "kind": "lu",
-   "text": "€50–70 ($55–77)",
+   "text": "€50–70 ($54–75)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -2034,13 +2085,13 @@
     },
     {
      "side": "usd",
-     "v": 55,
+     "v": 54,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 77,
+     "v": 75,
      "dec": 0,
      "comma": false
     }
@@ -2051,20 +2102,22 @@
   },
   "68": {
    "kind": "u",
-   "text": "$330–625",
+   "text": "$323–612",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 330,
+     "v": 323,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 300
     },
     {
      "side": "usd",
-     "v": 625,
+     "v": 612,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 568.1818181818181
     }
    ],
    "where": "body",
@@ -2080,20 +2133,22 @@
   },
   "69": {
    "kind": "u",
-   "text": "$790–1,480",
+   "text": "$772–1,447",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 790,
+     "v": 772,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 718.1818181818181
     },
     {
      "side": "usd",
-     "v": 1480,
+     "v": 1447,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1345.4545454545453
     }
    ],
    "where": "body",
@@ -2109,14 +2164,15 @@
   },
   "70": {
    "kind": "u",
-   "text": "$76",
+   "text": "$74",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 76,
+     "v": 74,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 69.09090909090908
     }
    ],
    "where": "body",
@@ -2125,14 +2181,15 @@
   },
   "71": {
    "kind": "u",
-   "text": "$88",
+   "text": "$86",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 88,
+     "v": 86,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 80
     }
    ],
    "where": "body",
@@ -2141,7 +2198,7 @@
   },
   "72": {
    "kind": "lu",
-   "text": "€26 ($29)",
+   "text": "€26 ($28)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -2152,7 +2209,7 @@
     },
     {
      "side": "usd",
-     "v": 29,
+     "v": 28,
      "dec": 0,
      "comma": false
     }
@@ -2163,20 +2220,22 @@
   },
   "73": {
    "kind": "u",
-   "text": "$55–82",
+   "text": "$54–80",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 55,
+     "v": 54,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 49.99999999999999
     },
     {
      "side": "usd",
-     "v": 82,
+     "v": 80,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 74.54545454545453
     }
    ],
    "where": "body",
@@ -2185,7 +2244,7 @@
   },
   "74": {
    "kind": "lu",
-   "text": "€5 ($5.50)",
+   "text": "€5 ($5.38)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -2196,7 +2255,7 @@
     },
     {
      "side": "usd",
-     "v": 5.5,
+     "v": 5.38,
      "dec": 2,
      "comma": false
     }
@@ -2233,7 +2292,7 @@
   },
   "fx": {
    "kind": "fx",
-   "text": "about €1 = $1.10 (the ECB reference rate on 27 November was 1.0957), and euro prices are shown where they matter"
+   "text": "about €1 = $1.08 (the ECB reference rate on 14 December was 1.0754)"
   }
  }
 }

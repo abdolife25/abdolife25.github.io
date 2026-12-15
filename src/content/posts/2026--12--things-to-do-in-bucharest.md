@@ -3,7 +3,7 @@ title: "Things to Do in Bucharest 2027: What Is Worth Your Money and What Is Not
 seoTitle: "Things to Do in Bucharest 2027: What Is Worth Your Money"
 description: "Things to do in Bucharest in 2027 with real USD prices: Palace of Parliament tour, museums, Therme, free walks, metro fares and a one-day route."
 pubDate: "2024-12-13T20:40:00Z"
-updatedDate: "2026-12-12T12:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Romania", "Europe"]
 path: "/things-to-do-in-bucharest.html"
 heroImage: "/images/romania-bucharest-palace-of-parliament.jpg"

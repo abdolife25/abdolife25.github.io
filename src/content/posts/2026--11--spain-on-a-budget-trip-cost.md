@@ -3,7 +3,7 @@ title: "Spain Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excluded)"
 seoTitle: "Spain Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Spain trip cost 2027: 7 days in Barcelona, Madrid and Seville from about {{p:3}} (flights excluded). USD prices for dorms, set lunches, trains, tickets."
 pubDate: "2026-11-21T12:00:00Z"
-updatedDate: "2026-11-21T12:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/spain-trip-cost.html"
 heroImage: "/images/spain-seville-plaza-de-espana.jpg"

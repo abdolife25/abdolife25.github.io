@@ -3,7 +3,7 @@ title: "Balearic Islands Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excl
 seoTitle: "Balearic Islands Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Balearic Islands trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for dorms, buses, menú del día, sunbeds and the cheapest months."
 pubDate: "2026-11-28T12:00:00Z"
-updatedDate: "2026-11-28T12:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/balearic-islands-trip-cost.html"
 heroImage: "/images/balearics-mallorca-cove.jpg"

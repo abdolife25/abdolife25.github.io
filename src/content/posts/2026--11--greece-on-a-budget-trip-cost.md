@@ -3,7 +3,7 @@ title: "Greece Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excluded)"
 seoTitle: "Greece Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Greece trip cost 2027: 7 days in Athens and one Cyclades island from about {{p:3}} (flights excluded). USD prices for beds, ferries, Acropolis, climate fee."
 pubDate: "2026-11-23T12:00:00Z"
-updatedDate: "2026-11-23T12:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Greece", "Europe"]
 path: "/greece-trip-cost.html"
 heroImage: "/images/greece-athens-parthenon-sunset.jpg"

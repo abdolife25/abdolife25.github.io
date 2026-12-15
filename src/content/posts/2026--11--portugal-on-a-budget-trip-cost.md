@@ -3,7 +3,7 @@ title: "Portugal Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Portugal Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "What a Portugal trip really costs: 7 days from about {{p:3}} (flights excluded), with hostel and hotel prices, food, trains, Sintra and Algarve costs."
 pubDate: "2026-11-18T12:00:00Z"
-updatedDate: "2026-11-18T12:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Portugal", "Europe"]
 path: "/portugal-trip-cost.html"
 heroImage: "/images/portugal-pena-palace-sintra.jpg"

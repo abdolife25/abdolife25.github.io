@@ -3,7 +3,7 @@ title: "Canary Islands Trip Cost 2027: 7 Days From About {{p:1}} (Flights Exclud
 seoTitle: "Canary Islands Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Canary Islands trip cost 2027: 7 days in Tenerife from about {{p:3}} (flights excluded). USD prices for hostels, buses, car hire, Teide and Siam Park."
 pubDate: "2026-11-21T12:00:00Z"
-updatedDate: "2026-11-21T12:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/canary-islands-trip-cost.html"
 heroImage: "/images/canary-teide-above-clouds.jpg"

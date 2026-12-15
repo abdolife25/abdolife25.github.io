@@ -3,7 +3,7 @@ title: "Japan Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Japan Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "Japan trip cost 2027: 7 days from as little as {{p:3}} (flights excluded). USD prices for hostels, food, bullet trains and the new JR Pass."
 pubDate: "2026-11-17T12:00:00Z"
-updatedDate: "2026-11-17T12:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Japan", "Asia"]
 path: "/japan-trip-cost.html"
 oldPath: "/2024/11/budget-friendly-7-day-japan-itinerary.html"

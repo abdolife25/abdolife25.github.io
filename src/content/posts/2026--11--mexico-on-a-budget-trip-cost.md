@@ -3,7 +3,7 @@ title: "Mexico Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excluded)"
 seoTitle: "Mexico Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Mexico trip cost 2027: 7 days in Mexico City and Oaxaca from about {{p:3}} (flights excluded). USD prices for hostels, street food, buses and ruins tickets."
 pubDate: "2026-11-21T12:00:00Z"
-updatedDate: "2026-11-21T12:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/mexico-trip-cost.html"
 heroImage: "/images/mexico-city-bellas-artes.jpg"

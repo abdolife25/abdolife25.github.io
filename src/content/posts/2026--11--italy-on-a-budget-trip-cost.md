@@ -3,7 +3,7 @@ title: "Italy Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Italy Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "Italy trip cost 2027: 7 days in Rome, Florence and Venice from about {{p:3}} (flights excluded). USD prices for trains, tickets and the cheapest months."
 pubDate: "2026-11-17T18:00:00Z"
-updatedDate: "2026-11-17T18:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/italy-trip-cost.html"
 heroImage: "/images/italy-amalfi-coast-aerial.jpg"

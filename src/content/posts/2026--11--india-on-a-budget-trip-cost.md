@@ -3,7 +3,7 @@ title: "India Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "India Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "What an India trip really costs: 7 days from about {{p:3}} (flights excluded), with Delhi, Agra and Jaipur prices, Taj Mahal tickets, trains, food and visa."
 pubDate: "2026-11-19T12:00:00Z"
-updatedDate: "2026-11-19T12:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "India", "Asia"]
 path: "/india-trip-cost.html"
 heroImage: "/images/india-taj-mahal-agra.jpg"

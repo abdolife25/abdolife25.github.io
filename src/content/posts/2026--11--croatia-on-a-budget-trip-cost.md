@@ -3,7 +3,7 @@ title: "Croatia Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Croatia Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "Croatia trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for hostels, hotels, food, buses, Dubrovnik walls and Plitvice tickets."
 pubDate: "2026-11-18T12:00:00Z"
-updatedDate: "2026-12-12T12:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Croatia", "Europe"]
 path: "/croatia-trip-cost.html"
 heroImage: "/images/croatia-dubrovnik-old-town-aerial.jpg"

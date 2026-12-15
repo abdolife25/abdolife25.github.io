@@ -3,7 +3,7 @@ title: "Things to Do in Portugal's Centre & North: What Is Worth Your Money and 
 seoTitle: "Things to Do in Northern Portugal: Worth Your Money"
 description: "Things to do in northern Portugal in 2027 with real USD prices: Porto, Aveiro, Braga, Guimarães, Coimbra and the Douro, trains included. What to skip."
 pubDate: "2026-11-28T12:00:00Z"
-updatedDate: "2026-11-28T12:00:00Z"
+updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Portugal", "Europe"]
 path: "/things-to-do-in-portugal-centre-north.html"
 heroImage: "/images/portugal-porto-ribeira-dusk.jpg"
