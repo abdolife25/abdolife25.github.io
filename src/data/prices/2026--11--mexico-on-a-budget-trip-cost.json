@@ -1333,18 +1333,18 @@
   },
   "46": {
    "kind": "lu",
-   "text": "94 pesos ($4.72)",
+   "text": "210 pesos ($10.54)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 94,
+     "v": 210,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 4.72,
+     "v": 10.54,
      "dec": 2,
      "comma": false
     }
@@ -1352,16 +1352,9 @@
    "where": "body",
    "context": "Oaxaca's food is the draw: tlayudas, tamales, tacos and mezcal at prices well below the capital's restaurants. Monte Albán costs 94 pesos ($5.10) to enter, plus a round-trip shuttle of about $7. A full-day tour that adds Hierve el Agua and a mezcal stop is about $72, plus about $12–18 for entry fees and food, so go on your own if you want to save. Book early if you visit around Day of the Dead, wh",
    "section": "Days 4–6: Oaxaca",
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      210
-     ],
-     "source": "https://lugares.inah.gob.mx/en/node/5803",
-     "note": "Monte Albán is INAH Category I in 2026: 105 pesos nationals, 210 pesos foreign visitors (also adn40, Sep 2026; Excelsior 2026 INAH tariff list)"
-    }
-   ]
+   "source": "https://lugares.inah.gob.mx/en/node/5803",
+   "checked": "2026-12-15",
+   "note": "Monte Albán is INAH Category I in 2026: 105 pesos nationals, 210 pesos foreign visitors (also adn40, Sep 2026; Excelsior 2026 INAH tariff list)"
   },
   "47": {
    "kind": "u",

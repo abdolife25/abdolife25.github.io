@@ -54,7 +54,7 @@ The low end assumes Athens dorms at {{p:41}} and island dorms at {{p:42}} a nigh
 
 #### Days 1–3: Athens
 
-From Athens airport the metro is about {{p:47}} one way. A 90-minute ticket on all city transport is {{p:48}}, a 24-hour pass is {{p:49}} and a three-day tourist ticket is {{p:50}} and includes one round trip to the airport, which is the best value if you arrive and leave by metro. The Acropolis costs {{p:51}}, up from {{p:52}} since 1 April 2025. Most other historic sites are about {{p:53}} and most museums about {{p:54}}, so pick a few rather than a pass. Walking the old streets, the free viewpoints and the street food are the cheap parts of Athens.
+From Athens airport the metro is about {{p:47}} one way. A 90-minute ticket on all city transport is {{p:48}}, a 24-hour pass is {{p:49}} and a three-day tourist ticket is {{p:50}} and includes one round trip to the airport, which is the best value if you arrive and leave by metro. The Acropolis costs {{p:51}}, up from {{p:52}} since 1 April 2025. Most other historic sites are about {{p:53}}, and big museums such as the National Archaeological Museum are about {{p:54}}, so pick a few rather than a pass. Walking the old streets, the free viewpoints and the street food are the cheap parts of Athens.
 
 ![Monastiraki Square in Athens with the Acropolis rising behind it](/images/greece-athens-monastiraki-square.jpg)
 *Monastiraki Square, Athens, Greece · Photo: [Jeff Stapleton](https://www.pexels.com/photo/5792807/) on [Pexels](https://www.pexels.com)*
@@ -80,7 +80,7 @@ Fly home from the island, or take the ferry back and fly from Athens. Ferry time
 
 ## Cheapest time to go
 
-April, May, September and October are the best balance of weather and price. On Mykonos, prices from June to August can triple against spring and autumn, and in winter many businesses close. Some state sites charge about half price from November to March: for example the [Acropolis of Lindos](/go/t/acropolis-lindos.html?s=greece-trip-cost) on Rhodes is about {{p:62}} in winter against {{p:63}} in summer. Ferries run less often outside summer, so check the schedule before you plan an island week.
+April, May, September and October are the best balance of weather and price. On Mykonos, prices from June to August can triple against spring and autumn, and in winter many businesses close. State sites no longer charge less in winter: the [Acropolis of Lindos](/go/t/acropolis-lindos.html?s=greece-trip-cost) on Rhodes is {{p:63}} all year. Many are free on the first and third Sunday of each month from November to March. Ferries run less often outside summer, so check the schedule before you plan an island week.
 
 ## Planning Greece from your country
 

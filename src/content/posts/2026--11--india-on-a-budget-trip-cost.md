@@ -58,10 +58,10 @@ These are foreign adult prices on recent price lists, converted at {{p:42}} = {{
 | Red Fort, Delhi | 950 | {{p:46}} |
 | Qutub Minar, Delhi | 600 | {{p:47}} |
 | Humayun's Tomb, Delhi | 600 | {{p:48}} |
-| Amer (Amber) Fort, Jaipur | 500 | {{p:49}} |
+| Amer (Amber) Fort, Jaipur | 1,000 | {{p:49}} |
 | City Palace, Jaipur | 700 | {{p:50}} |
-| Hawa Mahal, Jaipur | 200 | {{p:51}} |
-| Jantar Mantar, Jaipur | 200 | {{p:52}} |
+| Hawa Mahal, Jaipur | 600 | {{p:51}} |
+| Jantar Mantar, Jaipur | 600 | {{p:52}} |
 
 The Taj Mahal is {{p:53}} for entry plus {{p:54}} for the main mausoleum chamber, and the price has stood at {{p:55}} since 2018. One tour site lists {{p:56}} for 2026, and a news report from earlier this year described a proposed increase, so check the official ASI site before you go. The Taj is closed every Friday, so plan your Agra days around that.
 

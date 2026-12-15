@@ -30,12 +30,12 @@ heroImage: "/images/rhodes-lindos-st-pauls-bay.jpg"
 
 **2. Monte Smith.** The hilltop acropolis with the Temple of Apollo is open and free, with a sunset view over the town and the sea.
 
-**3. The Palace of the Grand Master.** The knights' fortress is the main paid sight in Rhodes Town. The Rhodes tourism board listed it at {{p:8}} in 2024, open daily 08:00 to 20:00 in summer with last entry 20 minutes before closing. E-tickets are sold on hhticket.gr.
+**3. The Palace of the Grand Master.** The knights' fortress is the main paid sight in Rhodes Town. The official Hellenic Heritage site lists it at {{p:8}}, the same all year, and it is open daily 08:00 to 20:00 in summer with last entry 20 minutes before closing. E-tickets are sold on hhticket.gr.
 
 ![A medieval stone courtyard with pointed arches and marble statues in Rhodes Old Town](/images/rhodes-palace-courtyard.jpg)
 *Medieval courtyard, Old Town, Rhodes, Greece · Photo: [Esra Nurdoğan](https://www.pexels.com/photo/40559942/) on [Pexels](https://www.pexels.com)*
 
-**4. The Acropolis of Lindos.** Lindos is the island's famous village, with a whitewashed old town below an ancient acropolis. The ticket is {{p:9}} in summer and about {{p:10}} from November to March, and the bus from Rhodes Town is about {{p:11}} each way, taking about 90 minutes. The village streets and the beach below are free, so the paid part is the climb to the top.
+**4. The Acropolis of Lindos.** Lindos is the island's famous village, with a whitewashed old town below an ancient acropolis. The ticket is {{p:9}} all year, since Greece ended its cheaper winter tickets in April 2025, and the bus from Rhodes Town is about {{p:11}} each way, taking about 90 minutes. The village streets and the beach below are free, so the paid part is the climb to the top.
 
 ![The Lindos acropolis fortress above the whitewashed houses of Lindos village](/images/rhodes-lindos-acropolis-village.jpg)
 *Lindos acropolis above the village, Rhodes, Greece · Photo: [Pedro Vinicius Garrett](https://www.pexels.com/photo/37167151/) on [Pexels](https://www.pexels.com)*
@@ -45,7 +45,7 @@ heroImage: "/images/rhodes-lindos-st-pauls-bay.jpg"
 ![Bronze deer statues on stone columns at the entrance to Mandraki harbour](/images/rhodes-mandraki-deer-columns.jpg)
 *Deer columns at Mandraki Harbour, Rhodes, Greece · Photo: [Irina Nesterenko](https://www.pexels.com/photo/18898494/) on [Pexels](https://www.pexels.com)*
 
-**6. The Archaeological Museum.** {{p:12}} in 2024. State museums and sites are free on the first Sunday of the month from November to March, which is a good reason to visit in winter.
+**6. The Archaeological Museum.** {{p:12}}, the same all year. State museums and sites are free on the first and third Sunday of each month from November to March, which is a good reason to visit in winter.
 
 ## What to skip or pay for carefully
 
@@ -89,9 +89,9 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Frequently asked questions
 
-**How much is the Acropolis of Lindos?** About {{p:43}} in summer and about {{p:44}} from November to March, plus about {{p:45}} each way on the bus from Rhodes Town.
+**How much is the Acropolis of Lindos?** About {{p:43}} all year, plus about {{p:45}} each way on the bus from Rhodes Town.
 
-**How much is the Palace of the Grand Master?** The Rhodes tourism board listed it at {{p:46}} in 2024, so confirm the current price on hhticket.gr.
+**How much is the Palace of the Grand Master?** It is {{p:46}} on the official Hellenic Heritage site, the same all year. E-tickets are sold on hhticket.gr.
 
 **What is free in Rhodes?** The Old Town lanes, the Street of the Knights, the moat walk, Monte Smith, Mandraki harbour and Elli beach.
 

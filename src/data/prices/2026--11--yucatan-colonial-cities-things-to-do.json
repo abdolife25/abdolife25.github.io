@@ -7,7 +7,7 @@
   "text": "about 19.9 pesos to $1 (the ECB reference rate on 14 December)",
   "date": "2026-12-14"
  },
- "checked": "2026-11-28",
+ "checked": "2026-12-15",
  "items": {
   "1": {
    "kind": "u",
@@ -409,18 +409,18 @@
   },
   "14": {
    "kind": "lu",
-   "text": "60 pesos ($3)",
+   "text": "150 pesos ($8)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 60,
+     "v": 150,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 3,
+     "v": 8,
      "dec": 0,
      "comma": false
     }
@@ -428,16 +428,9 @@
    "where": "body",
    "context": "**2. The cheap cenotes.** Cenote Zací, in the middle of Valladolid, is 60 pesos ($3). Xkeken (Dzitnup) and Samulá are 80 pesos ($4) each or 125 pesos ($6.40) for both, and one cenote guide says cash only. These are the best-value swims in the region and they are easy to combine in one afternoon. Life vests are a small extra at some of them.",
    "section": "The best things to do in the Yucatán, ranked by value",
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      150
-     ],
-     "source": "https://www.yucatan.com.mx/yucatan/2025/01/02/se-dispara-entrada-al-cenote-zaci-en-valladolid-este-es-el-precio-en-2025.html",
-     "note": "Cenote Zaci municipal rate is 150 pesos adults (75 children) since Jan 2025, up from 60; repeated by Diario de Yucatan Apr 2025 and a Nov 2026 Valladolid cenote guide (cancuntripinsider.com)"
-    }
-   ]
+   "source": "https://www.yucatan.com.mx/yucatan/2025/01/02/se-dispara-entrada-al-cenote-zaci-en-valladolid-este-es-el-precio-en-2025.html",
+   "checked": "2026-12-15",
+   "note": "Cenote Zaci municipal rate is 150 pesos adults (75 children) since Jan 2025, up from 60; repeated by Diario de Yucatan Apr 2025 and a Nov 2026 Valladolid cenote guide (cancuntripinsider.com)"
   },
   "15": {
    "kind": "lu",
@@ -1029,12 +1022,12 @@
   },
   "42": {
    "kind": "l",
-   "text": "60 pesos",
+   "text": "150 pesos",
    "tpl": "{0} pesos",
    "parts": [
     {
      "side": "local",
-     "v": 60,
+     "v": 150,
      "dec": 0,
      "comma": false
     }
@@ -1042,43 +1035,29 @@
    "where": "body",
    "context": "Morning: a taxi or colectivo to Ek Balam for opening (691 pesos, $35) or, for a cheaper day, Cenote Suytun (250 pesos, $13) first thing before the crowds. Midday: the market or a cheap lunch in town, about $6–10, then Cenote Zací (60 pesos, $3) to cool off. Afternoon: walk the plaza and the Casa de los Venados (about $5 donation). Evening: tacos and a walk through the lit-up square. With Ek Balam ",
    "section": "A one-day route from Valladolid for about $65",
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      150
-     ],
-     "source": "https://www.yucatan.com.mx/yucatan/2025/01/02/se-dispara-entrada-al-cenote-zaci-en-valladolid-este-es-el-precio-en-2025.html",
-     "note": "Cenote Zaci now 150 pesos adults"
-    }
-   ]
+   "source": "https://www.yucatan.com.mx/yucatan/2025/01/02/se-dispara-entrada-al-cenote-zaci-en-valladolid-este-es-el-precio-en-2025.html",
+   "checked": "2026-12-15",
+   "note": "Cenote Zaci now 150 pesos adults"
   },
   "43": {
    "kind": "u",
-   "text": "$3",
+   "text": "$8",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 3,
+     "v": 8,
      "dec": 0,
      "comma": false,
-     "imp": 58.5
+     "imp": 149.49075
     }
    ],
    "where": "body",
    "context": "Morning: a taxi or colectivo to Ek Balam for opening (691 pesos, $35) or, for a cheaper day, Cenote Suytun (250 pesos, $13) first thing before the crowds. Midday: the market or a cheap lunch in town, about $6–10, then Cenote Zací (60 pesos, $3) to cool off. Afternoon: walk the plaza and the Casa de los Venados (about $5 donation). Evening: tacos and a walk through the lit-up square. With Ek Balam ",
    "section": "A one-day route from Valladolid for about $65",
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      7.5
-     ],
-     "source": "derived from item 42",
-     "note": "150 pesos at 19.9 per dollar"
-    }
-   ]
+   "source": "derived from item 42",
+   "checked": "2026-12-15",
+   "note": "150 pesos at 19.9 per dollar"
   },
   "44": {
    "kind": "u",
@@ -1278,18 +1257,18 @@
   },
   "52": {
    "kind": "lu",
-   "text": "60 pesos ($3)",
+   "text": "150 pesos ($8)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 60,
+     "v": 150,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 3,
+     "v": 8,
      "dec": 0,
      "comma": false
     }
@@ -1297,16 +1276,9 @@
    "where": "body",
    "context": "**How much are the cenotes near Valladolid?** Zací is 60 pesos ($3), Xkeken and Samulá are 80 pesos ($4) each or 125 pesos ($6.40) for both, Suytun is 250 pesos ($13) and Ik Kil is 200 pesos ($10).",
    "section": "Frequently asked questions",
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      150
-     ],
-     "source": "https://www.yucatan.com.mx/yucatan/2025/01/02/se-dispara-entrada-al-cenote-zaci-en-valladolid-este-es-el-precio-en-2025.html",
-     "note": "Cenote Zaci now 150 pesos adults"
-    }
-   ]
+   "source": "https://www.yucatan.com.mx/yucatan/2025/01/02/se-dispara-entrada-al-cenote-zaci-en-valladolid-este-es-el-precio-en-2025.html",
+   "checked": "2026-12-15",
+   "note": "Cenote Zaci now 150 pesos adults"
   },
   "53": {
    "kind": "lu",
@@ -1468,7 +1440,7 @@
   },
   "checked": {
    "kind": "checked",
-   "text": "28 November 2026"
+   "text": "15 December 2026"
   },
   "fx": {
    "kind": "fx",

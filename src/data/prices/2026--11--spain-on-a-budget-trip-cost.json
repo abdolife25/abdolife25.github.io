@@ -610,30 +610,30 @@
   },
   "19": {
    "kind": "lu",
-   "text": "€2.25–4 ($2.42–4.30)",
+   "text": "€6–7 ($6.45–7.53)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
      "side": "local",
-     "v": 2.25,
-     "dec": 2,
+     "v": 6,
+     "dec": 0,
      "comma": false
     },
     {
      "side": "local",
-     "v": 4,
+     "v": 7,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 2.42,
+     "v": 6.45,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 4.3,
+     "v": 7.53,
      "dec": 2,
      "comma": false
     }
@@ -641,17 +641,9 @@
    "where": "body",
    "context": "The *menú del día* is the budget trick: three courses, a drink and bread for about €12–18 ($13–20) on weekdays. Paid tapas run about €2–8 ($2.20–8.80) each in Madrid, Barcelona and Seville, while in Granada and a few other cities a tapa comes free with a drink of about €2.50 ($2.75). One thing to know: Catalonia (including Barcelona) adds a tourist tax of about €2.25–4 ($2.50–4.40) per person per ",
    "section": "What Spain costs per day (2027)",
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      6,
-      7
-     ],
-     "source": "https://www.catalannews.com/society-science/item/new-tourist-tax-comes-into-force-in-barcelona",
-     "note": "Tax doubled from 1 Apr 2026: Barcelona total per person per night is €6 for hostels and €7 for other establishments (4-star €8.40, 5-star €12). Base rates match the regional law (ACM note: hostels €1, other €2 in Barcelona). Rest of Catalonia is lower, so the sentence wording may need a look"
-    }
-   ]
+   "source": "https://www.catalannews.com/society-science/item/new-tourist-tax-comes-into-force-in-barcelona",
+   "checked": "2026-12-15",
+   "note": "Tax doubled from 1 Apr 2026: Barcelona total per person per night is €6 for hostels and €7 for other establishments (4-star €8.40, 5-star €12). Base rates match the regional law (ACM note: hostels €1, other €2 in Barcelona). Rest of Catalonia is lower, so the sentence wording may need a look"
   },
   "20": {
    "kind": "l",
@@ -1406,18 +1398,18 @@
   },
   "47": {
    "kind": "lu",
-   "text": "€12.20 ($13.12)",
+   "text": "€7.30 ($7.85)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 12.2,
+     "v": 7.3,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 13.12,
+     "v": 7.85,
      "dec": 2,
      "comma": false
     }
@@ -1425,16 +1417,9 @@
    "where": "body",
    "context": "Take the high-speed train to Madrid (about 2.5 to 3.5 hours). Booked ahead, one traveler paid just €19 ($21) on Ouigo, while AVE and same-day fares cost more, so compare Renfe, Ouigo, Iryo and Avlo. In Madrid a 10-trip metro card is about €12.20 ($13.40). The Prado costs €15 ($16.50) and is free in the last two hours daily (Monday to Saturday 6–8 pm, Sunday 5–7 pm), and the Reina Sofía is free aft",
    "section": "Days 3–4: Madrid",
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      7.3
-     ],
-     "source": "https://www.merca2.es/2026/09/10/madrid-crtm-bonificaciones-2451677/",
-     "note": "The subsidised 10-trip ticket costs €7.30 (list price €12.20); CRTM kept the discount for 2026 but it is set to run until Dec 2026, so check whether it is extended for 2027 before publishing"
-    }
-   ]
+   "source": "https://www.crtm.es/billetes-sencillos-diez-viajes?lang=es&zona=A",
+   "checked": "2026-12-15",
+   "note": "The subsidised 10-trip ticket costs €7.30 (list price €12.20); CRTM kept the discount for 2026 but it is set to run until Dec 2026, so check whether it is extended for 2027 before publishing"
   },
   "48": {
    "kind": "lu",

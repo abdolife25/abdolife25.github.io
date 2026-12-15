@@ -54,7 +54,7 @@ The low end assumes dorm beds, tacos and market lunches, public buses and travel
 ![White sand and turquoise water on a Cancún beach with hotels in the distance](/images/mexico-cancun-white-sand-beach.jpg)
 *Cancún beach, Quintana Roo, Mexico · Photo: [Luka Peternel](https://commons.wikimedia.org/wiki/File:Cancun-beach-Mexico-2016-Luka-Peternel.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
-Fly into Cancún. Skip the taxi: the R1 and R2 city buses between the Hotel Zone and downtown are {{p:37}}, while a taxi is about {{p:38}}. Stay downtown, eat at the market stalls and Parque de las Palapas, and spend a day on Isla Mujeres: the Xailing ferry is about {{p:39}} round trip. The public beaches in the Hotel Zone cost nothing.
+Fly into Cancún. Skip the taxi: the R1 bus between the Hotel Zone and downtown is {{p:37}}, paid by card or the Mobi app (no cash), while a taxi is about {{p:38}}. Stay downtown, eat at the market stalls and Parque de las Palapas, and spend a day on Isla Mujeres: the Xailing ferry is about {{p:39}} round trip. The public beaches in the Hotel Zone cost nothing.
 
 ![Sunset over the sea and a stone house on the shore of Isla Mujeres](/images/cancun-isla-mujeres-sunset.jpg)
 *Isla Mujeres, Quintana Roo, Mexico · Photo: [Sascha Weber](https://www.pexels.com/photo/13814002/) on [Pexels](https://www.pexels.com)*

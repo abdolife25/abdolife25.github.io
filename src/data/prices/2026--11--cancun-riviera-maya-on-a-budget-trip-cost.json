@@ -1178,18 +1178,18 @@
   },
   "37": {
    "kind": "lu",
-   "text": "12 pesos ($0.60)",
+   "text": "18 pesos ($0.90)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 12,
+     "v": 18,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 0.6,
+     "v": 0.9,
      "dec": 2,
      "comma": false
     }
@@ -1197,16 +1197,9 @@
    "where": "body",
    "context": "Fly into Cancún. Skip the taxi: the R1 and R2 city buses between the Hotel Zone and downtown are 12 pesos ($0.62), while a taxi is about $26. Stay downtown, eat at the market stalls and Parque de las Palapas, and spend a day on Isla Mujeres: the Xailing ferry is about $33 round trip. The public beaches in the Hotel Zone cost nothing.",
    "section": "Days 1–3: Cancún",
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      18
-     ],
-     "source": "https://ruptura360.mx/gobierno/ruta-la-rehoyada-zona-hotelera-mobi/",
-     "note": "Route 1 (Hotel Zone) became the Mobi route in Nov 2026: 18 pesos first trip general fare, 7.50 for a second trip within 3 hours; current R2 fare not confirmed. Mobi takes app, Mobi card or contactless card"
-    }
-   ]
+   "source": "https://ruptura360.mx/el-estado/ruta-mobi-la-rehoyada-pago/",
+   "checked": "2026-12-15",
+   "note": "Route 1 (Hotel Zone) became the Mobi route in Nov 2026: 18 pesos first trip general fare, 7.50 for a second trip within 3 hours; current R2 fare not confirmed. Mobi takes app, Mobi card or contactless card"
   },
   "38": {
    "kind": "u",

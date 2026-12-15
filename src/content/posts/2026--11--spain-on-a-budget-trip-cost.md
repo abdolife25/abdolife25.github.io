@@ -25,7 +25,7 @@ heroImage: "/images/spain-seville-plaza-de-espana.jpg"
 | Sights | {{p:12}} | {{p:13}} |
 | **Per day** | **about {{p:14}}** | **about {{p:15}}** |
 
-The *menú del día* is the budget trick: three courses, a drink and bread for about {{p:16}} on weekdays. Paid tapas run about {{p:17}} each in Madrid, Barcelona and Seville, while in Granada and a few other cities a tapa comes free with a drink of about {{p:18}}. One thing to know: Catalonia (including Barcelona) adds a tourist tax of about {{p:19}} per person per night, so ask whether it is already in your price.
+The *menú del día* is the budget trick: three courses, a drink and bread for about {{p:16}} on weekdays. Paid tapas run about {{p:17}} each in Madrid, Barcelona and Seville, while in Granada and a few other cities a tapa comes free with a drink of about {{p:18}}. One thing to know: Barcelona adds a tourist tax of about {{p:19}} per person per night in hostels and most hotels (less elsewhere in Catalonia, more in 4- and 5-star hotels), so ask whether it is already in your price.
 
 Dorm prices vary by city. One guide lists Madrid dorms at {{p:20}}, Barcelona {{p:21}}, Seville {{p:22}} and Granada {{p:23}}, while another puts a dorm bed at about {{p:24}}, so treat these as planning ranges, not quotes. Mid-range hotels are listed at about {{p:25}} in Madrid, {{p:26}} in Barcelona and {{p:27}} in Seville per room per night, which is why Seville and Granada are the cheap bases.
 

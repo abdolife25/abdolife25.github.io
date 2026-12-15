@@ -11,12 +11,12 @@
  "items": {
   "1": {
    "kind": "u",
-   "text": "$187",
+   "text": "$203",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 187,
+     "v": 203,
      "dec": 0,
      "comma": false,
      "imp": 17390
@@ -34,12 +34,12 @@
   },
   "2": {
    "kind": "u",
-   "text": "$187",
+   "text": "$203",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 187,
+     "v": 203,
      "dec": 0,
      "comma": false,
      "imp": 17390
@@ -57,12 +57,12 @@
   },
   "3": {
    "kind": "u",
-   "text": "$187",
+   "text": "$203",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 187,
+     "v": 203,
      "dec": 0,
      "comma": false,
      "imp": 17390
@@ -80,19 +80,19 @@
   },
   "4": {
    "kind": "u",
-   "text": "$25–55",
+   "text": "$30–59",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 25,
+     "v": 30,
      "dec": 0,
      "comma": false,
      "imp": 2350
     },
     {
      "side": "usd",
-     "v": 55,
+     "v": 59,
      "dec": 0,
      "comma": false,
      "imp": 5170
@@ -382,22 +382,22 @@
   },
   "13": {
    "kind": "u",
-   "text": "$6–9",
+   "text": "$9–11",
    "tpl": "${0}–{1}",
    "parts": [
-    {
-     "side": "usd",
-     "v": 6,
-     "dec": 0,
-     "comma": false,
-     "imp": 564
-    },
     {
      "side": "usd",
      "v": 9,
      "dec": 0,
      "comma": false,
-     "imp": 846
+     "imp": 829.7099999999999
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false,
+     "imp": 1014.0899999999999
     }
    ],
    "where": "body",
@@ -416,17 +416,9 @@
     ],
     "total": false
    },
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      9,
-      11
-     ],
-     "source": "derived from items 49, 51, 52",
-     "note": "item 38 divided by 7 days"
-    }
-   ]
+   "source": "derived from items 49, 51, 52",
+   "checked": "2026-12-15",
+   "note": "item 38 divided by 7 days"
   },
   "14": {
    "kind": "u",
@@ -470,19 +462,19 @@
   },
   "15": {
    "kind": "u",
-   "text": "$25–55",
+   "text": "$30–59",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 25,
+     "v": 30,
      "dec": 0,
      "comma": false,
      "imp": 2350
     },
     {
      "side": "usd",
-     "v": 55,
+     "v": 59,
      "dec": 0,
      "comma": false,
      "imp": 5170
@@ -1081,22 +1073,22 @@
   },
   "38": {
    "kind": "u",
-   "text": "$46–62",
+   "text": "$62–78",
    "tpl": "${0}–{1}",
    "parts": [
-    {
-     "side": "usd",
-     "v": 46,
-     "dec": 0,
-     "comma": false,
-     "imp": 4230
-    },
     {
      "side": "usd",
      "v": 62,
      "dec": 0,
      "comma": false,
-     "imp": 5734
+     "imp": 5715.78
+    },
+    {
+     "side": "usd",
+     "v": 78,
+     "dec": 0,
+     "comma": false,
+     "imp": 7190.82
     }
    ],
    "where": "body",
@@ -1115,17 +1107,9 @@
     ],
     "total": false
    },
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      60,
-      76
-     ],
-     "source": "derived from items 49, 51, 52",
-     "note": "Jaipur state sites up about $14 in total (Amer +$6, Hawa Mahal +$4, Jantar Mantar +$4); Delhi sight and City Palace prices left as they were"
-    }
-   ]
+   "source": "derived from items 49, 51, 52",
+   "checked": "2026-12-15",
+   "note": "Jaipur state sites up about $14 in total (Amer +$6, Hawa Mahal +$4, Jantar Mantar +$4); Delhi sight and City Palace prices left as they were"
   },
   "39": {
    "kind": "u",
@@ -1169,19 +1153,19 @@
   },
   "40": {
    "kind": "u",
-   "text": "$187–381",
+   "text": "$203–397",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 187,
+     "v": 203,
      "dec": 0,
      "comma": false,
      "imp": 17390
     },
     {
      "side": "usd",
-     "v": 381,
+     "v": 397,
      "dec": 0,
      "comma": false,
      "imp": 35250
@@ -1428,15 +1412,15 @@
   },
   "49": {
    "kind": "u",
-   "text": "$5",
+   "text": "$11",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 5,
+     "v": 11,
      "dec": 0,
      "comma": false,
-     "imp": 470
+     "imp": 1014.0899999999999
     }
    ],
    "where": "body",
@@ -1455,16 +1439,9 @@
     ],
     "total": false
    },
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      11
-     ],
-     "source": "https://www.pinkcitypost.com/visiting-jaipurs-heritage-sites-to-cost-more-from-jan-1-what-tourists-should-know/",
-     "note": "Amer Fort foreigner ticket raised to ₹1,000 from 1 Jan 2026 (also Zee News Hindi and rajasthantourtrip.com, updated 27 Nov 2026)"
-    }
-   ]
+   "source": "https://jaipur.visitinrajasthan.com/?p=9523",
+   "checked": "2026-12-15",
+   "note": "Amer Fort foreigner ticket raised to ₹1,000 from 1 Jan 2026 (also Zee News Hindi and rajasthantourtrip.com, updated 27 Nov 2026)"
   },
   "50": {
    "kind": "u",
@@ -1498,15 +1475,15 @@
   },
   "51": {
    "kind": "u",
-   "text": "$2",
+   "text": "$7",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 2,
+     "v": 7,
      "dec": 0,
      "comma": false,
-     "imp": 188
+     "imp": 645.3299999999999
     }
    ],
    "where": "body",
@@ -1525,28 +1502,21 @@
     ],
     "total": false
    },
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      6
-     ],
-     "source": "https://www.pinkcitypost.com/visiting-jaipurs-heritage-sites-to-cost-more-from-jan-1-what-tourists-should-know/",
-     "note": "Hawa Mahal foreigner ticket ₹600 from 1 Jan 2026"
-    }
-   ]
+   "source": "https://jaipur.visitinrajasthan.com/?p=9523",
+   "checked": "2026-12-15",
+   "note": "Hawa Mahal foreigner ticket ₹600 from 1 Jan 2026"
   },
   "52": {
    "kind": "u",
-   "text": "$2",
+   "text": "$7",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 2,
+     "v": 7,
      "dec": 0,
      "comma": false,
-     "imp": 188
+     "imp": 645.3299999999999
     }
    ],
    "where": "body",
@@ -1565,16 +1535,9 @@
     ],
     "total": false
    },
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      6
-     ],
-     "source": "https://www.pinkcitypost.com/visiting-jaipurs-heritage-sites-to-cost-more-from-jan-1-what-tourists-should-know/",
-     "note": "Jantar Mantar foreigner ticket ₹600 from 1 Jan 2026"
-    }
-   ]
+   "source": "https://jaipur.visitinrajasthan.com/?p=9523",
+   "checked": "2026-12-15",
+   "note": "Jantar Mantar foreigner ticket ₹600 from 1 Jan 2026"
   },
   "53": {
    "kind": "l",
@@ -1819,57 +1782,43 @@
   },
   "66": {
    "kind": "u",
-   "text": "$5",
+   "text": "$11",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 5,
+     "v": 11,
      "dec": 0,
      "comma": false,
-     "imp": 470
+     "imp": 1014.0899999999999
     }
    ],
    "where": "body",
    "context": "Take a train from Agra to Jaipur. Prices run about $5–21 depending on the train and class, and the fastest trains take about 3 hours 40 minutes. In Jaipur, spend one day at Amer Fort (about $5) and Hawa Mahal (about $2), and the next at the City Palace (about $7) and Jantar Mantar (about $2). The markets and street food are free to browse and cheap to eat from.",
    "section": "Days 5–6: Jaipur",
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      11
-     ],
-     "source": "https://www.pinkcitypost.com/visiting-jaipurs-heritage-sites-to-cost-more-from-jan-1-what-tourists-should-know/",
-     "note": "Amer Fort foreigner ticket ₹1,000 from 1 Jan 2026"
-    }
-   ]
+   "source": "https://jaipur.visitinrajasthan.com/?p=9523",
+   "checked": "2026-12-15",
+   "note": "Amer Fort foreigner ticket ₹1,000 from 1 Jan 2026"
   },
   "67": {
    "kind": "u",
-   "text": "$2",
+   "text": "$7",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 2,
+     "v": 7,
      "dec": 0,
      "comma": false,
-     "imp": 188
+     "imp": 645.3299999999999
     }
    ],
    "where": "body",
    "context": "Take a train from Agra to Jaipur. Prices run about $5–21 depending on the train and class, and the fastest trains take about 3 hours 40 minutes. In Jaipur, spend one day at Amer Fort (about $5) and Hawa Mahal (about $2), and the next at the City Palace (about $7) and Jantar Mantar (about $2). The markets and street food are free to browse and cheap to eat from.",
    "section": "Days 5–6: Jaipur",
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      6
-     ],
-     "source": "https://www.pinkcitypost.com/visiting-jaipurs-heritage-sites-to-cost-more-from-jan-1-what-tourists-should-know/",
-     "note": "Hawa Mahal foreigner ticket ₹600 from 1 Jan 2026"
-    }
-   ]
+   "source": "https://jaipur.visitinrajasthan.com/?p=9523",
+   "checked": "2026-12-15",
+   "note": "Hawa Mahal foreigner ticket ₹600 from 1 Jan 2026"
   },
   "68": {
    "kind": "u",
@@ -1890,30 +1839,23 @@
   },
   "69": {
    "kind": "u",
-   "text": "$2",
+   "text": "$7",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 2,
+     "v": 7,
      "dec": 0,
      "comma": false,
-     "imp": 188
+     "imp": 645.3299999999999
     }
    ],
    "where": "body",
    "context": "Take a train from Agra to Jaipur. Prices run about $5–21 depending on the train and class, and the fastest trains take about 3 hours 40 minutes. In Jaipur, spend one day at Amer Fort (about $5) and Hawa Mahal (about $2), and the next at the City Palace (about $7) and Jantar Mantar (about $2). The markets and street food are free to browse and cheap to eat from.",
    "section": "Days 5–6: Jaipur",
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      6
-     ],
-     "source": "https://www.pinkcitypost.com/visiting-jaipurs-heritage-sites-to-cost-more-from-jan-1-what-tourists-should-know/",
-     "note": "Jantar Mantar foreigner ticket ₹600 from 1 Jan 2026"
-    }
-   ]
+   "source": "https://jaipur.visitinrajasthan.com/?p=9523",
+   "checked": "2026-12-15",
+   "note": "Jantar Mantar foreigner ticket ₹600 from 1 Jan 2026"
   },
   "70": {
    "kind": "lu",
@@ -2005,19 +1947,19 @@
   },
   "74": {
    "kind": "u",
-   "text": "$187–381",
+   "text": "$203–397",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 187,
+     "v": 203,
      "dec": 0,
      "comma": false,
      "imp": 17390
     },
     {
      "side": "usd",
-     "v": 381,
+     "v": 397,
      "dec": 0,
      "comma": false,
      "imp": 35250

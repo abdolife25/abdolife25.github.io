@@ -1,6 +1,6 @@
 // Flight fares for the Trip Cost Radar, kept in the price database at src/data/prices/_flights.json
-// (the site serves it as /data/fares.json). Run by the monthly price update (prices.yml) and by the
-// Monday/Thursday fare refresh (fares.yml). Needs TRAVELPAYOUTS_TOKEN.
+// (the site serves it as /data/fares.json). Run by the Monday/Thursday fare
+// refresh (fares.yml). Needs TRAVELPAYOUTS_TOKEN.
 //
 // Source: the cheapest CACHED round-trip fare (Aviasales data via Travelpayouts) for each origin -> destination
 // pair. Cached fares are searches other travellers made in the last few days: a guide to what is cheap, not a live

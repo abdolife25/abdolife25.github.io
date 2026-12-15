@@ -117,18 +117,18 @@
   },
   "5": {
    "kind": "lu",
-   "text": "€5 ($5.38)",
+   "text": "€7 ($7.53)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 5,
+     "v": 7,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 5.38,
+     "v": 7.53,
      "dec": 2,
      "comma": false
     }
@@ -150,16 +150,9 @@
     ],
     "total": false
    },
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      7
-     ],
-     "source": "derived from items 17, 18",
-     "note": "cathedral €3 plus funicular return now €4"
-    }
-   ]
+   "source": "derived from items 17, 18",
+   "checked": "2026-12-15",
+   "note": "cathedral €3 plus funicular return now €4"
   },
   "6": {
    "kind": "lu",
@@ -513,18 +506,18 @@
   },
   "18": {
    "kind": "lu",
-   "text": "€2 ($2.15)",
+   "text": "€4 ($4.30)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 2,
+     "v": 4,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 2.15,
+     "v": 4.3,
      "dec": 2,
      "comma": false
     }
@@ -532,16 +525,9 @@
    "where": "body",
    "context": "**3. Braga and Bom Jesus.** The train from Porto is about €3.50 ($3.85) and takes 55 minutes. The cathedral is about €3 ($3.30), the Bom Jesus funicular about €2 ($2.20) return, and the sanctuary grounds are free.",
    "section": "The best things to do in Portugal's centre and north, ranked by value",
-   "flags": [
-    {
-     "date": "2026-12-15",
-     "vals": [
-      4
-     ],
-     "source": "https://bomjesus.pt/informacoes/",
-     "note": "Bom Jesus funicular now €4 return (€2.50 one way)"
-    }
-   ]
+   "source": "https://bomjesus.pt/informacoes/",
+   "checked": "2026-12-15",
+   "note": "Bom Jesus funicular now €4 return (€2.50 one way)"
   },
   "19": {
    "kind": "lu",
