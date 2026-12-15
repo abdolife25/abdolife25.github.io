@@ -59,7 +59,7 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
       <label>Nights<input id="rd-n" type="number" min="3" max="21" value="6" inputmode="numeric"></label>
       <label>Travelers<input id="rd-t" type="number" min="1" max="8" value="2" inputmode="numeric"></label>
       <label>Flying from<select id="rd-o"><option value="">Not sure yet</option>{origins.map(([c, n]) => <option value={c}>{n}</option>)}</select></label>
-      <label>Budget for the trip, USD <small>(optional, whole group, flights excluded)</small><input id="rd-b" type="number" min="0" step="50" placeholder="e.g. 1500" inputmode="numeric"></label>
+      <label>Budget for the trip, USD <small>(optional, whole group, flights included when we show a fare)</small><input id="rd-b" type="number" min="0" step="50" placeholder="e.g. 1500" inputmode="numeric"></label>
     </form>
     <p class="rd-note">Costs are per person for the ground trip: beds, food, local transport and sights. Pick where you fly from to add the cheapest recent flight fare; otherwise flights are left out. Prices in USD.</p>
 
@@ -103,7 +103,8 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
       var fr = fareOf(d), fare = fr ? fr.price : 0;
       return { lo: lo, hi: hi, parts: parts, fare: fare, fr: fr };
     }
-    function fit(c) { if (!S.b) return ''; var tot = S.t; if (c.hi * tot <= S.b) return 'in'; if (c.lo * tot <= S.b) return 'maybe'; return 'out'; }
+    // The budget is the whole trip: when a flight fare is shown, it counts against the budget too.
+    function fit(c) { if (!S.b) return ''; var tot = S.t; if ((c.hi + c.fare) * tot <= S.b) return 'in'; if ((c.lo + c.fare) * tot <= S.b) return 'maybe'; return 'out'; }
     function totals(c) { return [(c.lo + c.fare) * S.t, (c.hi + c.fare) * S.t]; }
     function renderRadar(rows) {
       var svg = document.getElementById('rd-svg'), C = 200, R = 168, n = D.length;
@@ -163,7 +164,7 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
       function rowsHtml(group, ranked) {
         var max = Math.max.apply(null, group.map(function (r) { return r.c.hi + r.c.fare; }));
         return group.map(function (r, i) {
-          var f = fit(r.c), badge = f === 'in' ? '<b class="ok">Fits your budget</b>' : f === 'maybe' ? '<b class="mb">Fits if you stay frugal</b>' : f === 'out' ? '<b class="no">Over budget</b>' : (ranked && i === 0 ? '<b class="ok">Cheapest right now</b>' : '');
+          var f = fit(r.c), gr = useF && !r.c.fare, badge = f === 'in' ? '<b class="ok">' + (gr ? 'Ground costs fit' : 'Fits your budget') + '</b>' : f === 'maybe' ? '<b class="mb">' + (gr ? 'Ground costs fit if frugal' : 'Fits if you stay frugal') + '</b>' : f === 'out' ? '<b class="no">Over budget</b>' : (ranked && i === 0 ? '<b class="ok">Cheapest right now</b>' : '');
           var w = ((r.c.lo + r.c.fare) / max * 100).toFixed(1), tt = totals(r.c), fl = r.c.fare ? ', flights from ' + esc(FARES.origins[S.o]) + ' included' : (useF ? ', flights not included' : ', flights excluded');
           return '<li><button type="button" class="rd-row' + (S.sel === r.d.key ? ' on' : '') + (f === 'out' ? ' dim' : '') + '" data-k="' + r.d.key + '">' +
             '<span class="rk' + (ranked && i < 3 ? ' top' : '') + '">' + (ranked ? i + 1 : '–') + '</span><span class="nm"><strong>' + esc(r.d.place) + '</strong><small>' + esc(r.d.region) + '</small></span>' +
