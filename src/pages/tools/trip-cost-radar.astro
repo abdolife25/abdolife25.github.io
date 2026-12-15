@@ -2,14 +2,17 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import EmailSignup from '../../components/EmailSignup.astro';
-import { parseDest } from '../../lib/radar';
+import { parseDest, checkRadar } from '../../lib/radar';
 import cfg from '../../../scripts/fares-config.json';
 import { PARTNERS, offersFor, goHref, CATEGORY } from '../../lib/affiliates';
 import TQ from '../../data/tiqets.json';
 import KL from '../../data/klook.json';
 
 const all = await getCollection('posts');
-const dests = all.filter((p) => /-trip-cost\.html$/.test(p.data.path)).map((p) => parseDest(p, all)).filter(Boolean);
+const guides = all.filter((p) => /-trip-cost\.html$/.test(p.data.path));
+const parsed = guides.map((p) => parseDest(p, all));
+checkRadar(guides, parsed, cfg.dests);
+const dests = parsed.filter(Boolean) as NonNullable<(typeof parsed)[number]>[];
 
 // One partner per job. Same order as everywhere else on the site (best commission first).
 const slim = (id: string | undefined, tag: string) => {
@@ -85,10 +88,17 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
     var root = document.querySelector('[data-radar]'), list = document.getElementById('rd-list'), kit = document.getElementById('rd-kit');
     var S = { style: 'tight', n: 6, t: 2, b: 0, sel: null, tab: 'overview', flight: 0, o: '' }, FARES = null;
     fetch('/data/fares.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { FARES = j; render(); }).catch(function () {});
-    function fareOf(d) { return S.o && FARES && FARES.fares[S.o] && FARES.fares[S.o][d.key] ? FARES.fares[S.o][d.key] : null; }
+    // Only fares for travel in the next 90 days count: a cheap seat a year away says little about a trip soon.
+    var DAY = 864e5, FARE_DAYS = 90;
+    function fareOk(fr) { if (!fr || !fr.depart) return false; var t = Date.parse(fr.depart + 'T00:00:00Z') - Date.now(); return t > -DAY && t <= FARE_DAYS * DAY; }
+    function fareOf(d) { var fr = S.o && FARES && FARES.fares[S.o] ? FARES.fares[S.o][d.key] : null; return fareOk(fr) ? fr : null; }
+    var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    function day(iso) { var p = String(iso).split('-'); return +p[2] + ' ' + MON[+p[1] - 1]; }
+    function when(fr) { return fr.back ? day(fr.depart) + ' to ' + day(fr.back) : 'leaving ' + day(fr.depart); }
     var CATS = [['stay', 'Beds'], ['food', 'Food'], ['move', 'Local transport'], ['intercity', 'Trains between cities'], ['sights', 'Sights and tours']];
     var money = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
-    var rng = function (r) { return r[0] === r[1] ? money(r[0]) : money(r[0]) + '–' + money(r[1]); };
+    // A guide that gives one estimate, not a range, shows as "about $X" instead of "$X–$X".
+    var rng = function (r) { return Math.round(r[0]) === Math.round(r[1]) ? 'about ' + money(r[0]) : money(r[0]) + '–' + money(r[1]); };
     var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
     // Guide tables cover 6 nights; scale per night, but train rides between cities do not scale.
     function cost(d) {
@@ -165,10 +175,10 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
         var max = Math.max.apply(null, group.map(function (r) { return r.c.hi + r.c.fare; }));
         return group.map(function (r, i) {
           var f = fit(r.c), gr = useF && !r.c.fare, badge = f === 'in' ? '<b class="ok">' + (gr ? 'Ground costs fit' : 'Fits your budget') + '</b>' : f === 'maybe' ? '<b class="mb">' + (gr ? 'Ground costs fit if frugal' : 'Fits if you stay frugal') + '</b>' : f === 'out' ? '<b class="no">Over budget</b>' : (ranked && i === 0 ? '<b class="ok">Cheapest right now</b>' : '');
-          var w = ((r.c.lo + r.c.fare) / max * 100).toFixed(1), tt = totals(r.c), fl = r.c.fare ? ', flights from ' + esc(FARES.origins[S.o]) + ' included' : (useF ? ', flights not included' : ', flights excluded');
+          var w = ((r.c.lo + r.c.fare) / max * 100).toFixed(1), tt = totals(r.c), fl = r.c.fare ? ', flights from ' + esc(FARES.origins[S.o]) + ' included (' + when(r.c.fr) + ')' : (useF ? ', flights not included' : ', flights excluded');
           return '<li><button type="button" class="rd-row' + (S.sel === r.d.key ? ' on' : '') + (f === 'out' ? ' dim' : '') + '" data-k="' + r.d.key + '">' +
             '<span class="rk' + (ranked && i < 3 ? ' top' : '') + '">' + (ranked ? i + 1 : '–') + '</span><span class="nm"><strong>' + esc(r.d.place) + '</strong><small>' + esc(r.d.region) + '</small></span>' +
-            '<span class="pr"><strong>' + money(tt[0]) + '–' + money(tt[1]) + '</strong><small>' + S.t + ' traveler' + (S.t > 1 ? 's' : '') + ', ' + S.n + ' nights' + fl + '</small></span>' +
+            '<span class="pr"><strong>' + rng(tt) + '</strong><small>' + S.t + ' traveler' + (S.t > 1 ? 's' : '') + ', ' + S.n + ' nights' + fl + '</small></span>' +
             '<span class="bar" aria-hidden="true"><i style="width:' + w + '%"></i></span>' + badge + '</button></li>';
         }).join('');
       }
@@ -212,17 +222,17 @@ const tripSrc = 'https://tpembd.com/content?trs=361290&shmarker=582286&lang=www&
             var r = x[2];
             return '<li><button type="button" class="rd-part" data-tab="' + TAB[x[0]] + '"><span><i class="sw c-' + x[0] + '"></i>' + x[1] + ' <em>' + Math.round(mid(r) / sum * 100) + '%</em></span><span class="bar"><i class="c-' + x[0] + '" style="width:' + Math.max(2, r[1] / max * 100).toFixed(1) + '%"></i></span><strong>' + rng([Math.round(r[0]), Math.round(r[1])]) + '</strong></button></li>';
           }).join('');
-          var fl = fp > 0 ? '<p class="rd-sum2">With flights at ' + money(fp) + ' each: <strong>' + money((c.lo + fp) * S.t) + '–' + money((c.hi + fp) * S.t) + '</strong> for the group.</p>' : '';
-          return '<div class="rd-total"><span>' + S.t + ' traveler' + (S.t > 1 ? 's' : '') + ', ' + S.n + ' nights, ' + (S.style === 'tight' ? 'tight budget' : 'mid-range') + ', flights excluded</span><strong>' + money(c.lo * S.t) + '–' + money(c.hi * S.t) + '</strong><small>' + money(c.lo) + '–' + money(c.hi) + ' per person</small></div>' + fl +
+          var fl = fp > 0 ? '<p class="rd-sum2">With flights at ' + money(fp) + ' each' + (S.flight > 0 || !c.fr ? '' : ' (' + when(c.fr) + ')') + ': <strong>' + rng([(c.lo + fp) * S.t, (c.hi + fp) * S.t]) + '</strong> for the group.</p>' : '';
+          return '<div class="rd-total"><span>' + S.t + ' traveler' + (S.t > 1 ? 's' : '') + ', ' + S.n + ' nights, ' + (S.style === 'tight' ? 'tight budget' : 'mid-range') + ', flights excluded</span><strong>' + rng([c.lo * S.t, c.hi * S.t]) + '</strong><small>' + rng([c.lo, c.hi]) + ' per person</small></div>' + fl +
             '<div class="rd-split-chart"><svg viewBox="0 0 180 180" role="img" aria-label="Where the money goes, per person"><g class="rd-donut">' + arcs + '</g><text x="90" y="86" text-anchor="middle" class="t1">Per person</text><text x="90" y="104" text-anchor="middle" class="t2">' + money(sum) + '</text></svg>' +
             '<ul class="rd-parts">' + rows + '</ul></div>' +
             (d.tips.length ? '<div class="rd-tip"><strong>Cheapest time to go</strong><p>' + esc(d.tips.join(' ')) + '</p></div>' : '') +
             '<p class="rd-more"><a class="rd-go" href="/tools/trip-budget-calculator.html?dest=' + encodeURIComponent(d.place) + '">Add flights and extras in the budget calculator</a></p>';
         case 'flights':
-          var fr = c.fr; var cached = fr ? '<div class="rd-tip"><strong>Cheapest recent fare from ' + esc(FARES.origins[S.o]) + ': ' + money(fr.price) + ' round trip</strong><p>Seen in searches ' + (FARES.updated ? 'as of ' + FARES.updated : 'recently') + (fr.depart ? ', for travel around ' + fr.depart : '') + '. It is a cached fare, a guide to what is cheap and not a live quote, so check the price for your dates below.</p></div>' : (S.o && FARES ? '<p class="rd-small">No recent fare found from ' + esc(FARES.origins[S.o]) + ' for this route.</p>' : '<p class="rd-small">Choose where you fly from at the top to see the cheapest recent fare.</p>');
+          var fr = c.fr; var cached = fr ? '<div class="rd-tip"><strong>Cheapest recent fare from ' + esc(FARES.origins[S.o]) + ': ' + money(fr.price) + ' round trip</strong><p>Seen in searches ' + (FARES.updated ? 'as of ' + FARES.updated : 'recently') + ', for travel ' + when(fr) + '. It is a cached fare, a guide to what is cheap and not a live quote, so check the price for your dates below.</p></div>' : (S.o && FARES ? '<p class="rd-small">No fare from ' + esc(FARES.origins[S.o]) + ' for travel in the next 90 days on this route yet.</p>' : '<p class="rd-small">Choose where you fly from at the top to see the cheapest recent fare.</p>');
           return cached + '<p>Search real fares for your dates, then type what you find to see the full trip total.</p>' +
             '<label class="rd-in">Your flight price, round trip per traveler, USD<input type="number" id="rd-f" min="0" step="10" inputmode="numeric" value="' + (S.flight || '') + '" placeholder="e.g. 650"></label>' +
-            (S.flight > 0 ? '<p class="rd-sum2">Whole trip for ' + S.t + ': <strong>' + money((c.lo + S.flight) * S.t) + '–' + money((c.hi + S.flight) * S.t) + '</strong></p>' : '') +
+            (S.flight > 0 ? '<p class="rd-sum2">Whole trip for ' + S.t + ': <strong>' + rng([(c.lo + S.flight) * S.t, (c.hi + S.flight) * S.t]) + '</strong></p>' : '') +
             cta(d.kit.flight) + '<p class="rd-small">Also worth a look, no commission to us: <a href="https://www.google.com/travel/flights" rel="nofollow noopener" target="_blank">Google Flights</a> for a price calendar.</p>';
         case 'stays':
           var stayTxt = '<p>Beds for ' + S.n + ' nights: ' + per('stay') + '. The guide figures include tourist tax where it applies.</p>';

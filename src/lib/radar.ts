@@ -59,3 +59,27 @@ export function parseDest(post: any, all: any[]): Dest | null {
     labelPlace: place, cats, total, day, tips, related,
   };
 }
+
+// Build guard. A trip-cost guide must never vanish from the Radar or ship without flight prices by accident.
+// - A guide whose cost tables can't be read stops the build (it would silently drop off the Radar).
+// - A Radar destination with no airport in scripts/fares-config.json stops the build (it would show no fare from anywhere).
+//   FARE_PENDING holds keys we know are waiting for an airport; the build also stops if one of them has since been
+//   added, so the list can't go stale.
+// - A guide that gives one estimate instead of a range is allowed (the Radar shows "about $X") but is logged.
+export const FARE_PENDING = ['nepal', 'romania'];
+export function checkRadar(guides: any[], dests: (Dest | null)[], fareDests: Record<string, string>) {
+  const errors: string[] = [];
+  guides.forEach((g, i) => { if (!dests[i]) errors.push(`${g.data.path}: cost tables could not be read (needs a "| Cost (" table with Total, Beds and Food rows and a "Per day" row)`); });
+  for (const d of dests) {
+    if (!d) continue;
+    for (const [s, r] of [['tight', d.total.tight], ['mid', d.total.mid]] as const) {
+      if (!(r[0] > 0) || !(r[1] >= r[0])) errors.push(`${d.guide}: ${s} total ${r[0]}–${r[1]} is not a valid range`);
+      else if (r[0] === r[1]) console.warn(`[radar] ${d.place}: ${s} total is one estimate ($${r[0]}), shown as "about"`);
+    }
+    const has = d.key in fareDests;
+    if (!has && !FARE_PENDING.includes(d.key)) errors.push(`${d.key}: no airport in scripts/fares-config.json "dests", so the Radar would show no flight price for it`);
+    if (has && FARE_PENDING.includes(d.key)) errors.push(`${d.key}: now has an airport in fares-config.json, remove it from FARE_PENDING in src/lib/radar.ts`);
+    if (!has) console.warn(`[radar] ${d.key}: waiting for an airport in fares-config.json (FARE_PENDING)`);
+  }
+  if (errors.length) throw new Error('[radar] ' + errors.join('\n[radar] '));
+}
