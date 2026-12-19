@@ -5885,7 +5885,8 @@
   "source": "auto",
   "results": [],
   "status": "failed",
-  "reason": "no results"
+  "reason": "no results (Openverse HTTP 429)",
+  "notes": "Openverse HTTP 429"
  },
  {
   "search": "S'Albufera Natural Park, Mallorca",
@@ -6041,7 +6042,8 @@
   "source": "auto",
   "results": [],
   "status": "failed",
-  "reason": "no results"
+  "reason": "no results (Openverse HTTP 429)",
+  "notes": "Openverse HTTP 429"
  },
  {
   "search": "La Pelosa beach, Stintino, Sardinia",
@@ -6838,6 +6840,9 @@
   "search": "Bran Castle Romania",
   "prefix": "romania-bran-castle-new",
   "count": 6,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  }
 ]
