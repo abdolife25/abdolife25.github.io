@@ -6844,5 +6844,11 @@
   "results": [],
   "status": "failed",
   "reason": "no results"
+ },
+ {
+  "search": "Bran Castle",
+  "prefix": "romania-bran-new",
+  "count": 6,
+  "source": "auto"
  }
 ]
