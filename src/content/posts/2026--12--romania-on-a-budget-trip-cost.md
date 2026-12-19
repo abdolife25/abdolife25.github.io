@@ -83,8 +83,8 @@ The InterRegio train from Bucharest Nord to Brașov takes about 2 hours 30 minut
 
 **Bran (day 4).** Buses to Bran leave Brașov many times a day and cost {{p:50}} each way on Bileteria's timetable. The ride takes under an hour. Bran Castle is sold as "Dracula's Castle", but its real story is the Romanian royal family. Queen Marie made it her home in the 1920s. On the way back, get off in Râșnov, where the bus passes below the hilltop fortress.
 
-![Bran Castle on its rocky hill above trees and a pond](/images/romania-bran-castle.jpg)
-*Bran Castle, Romania · Photo: [Swiss Atlas](https://www.pexels.com/photo/18703670/) on [Pexels](https://www.pexels.com)*
+![Bran Castle's towers and red roofs rising above the forest](/images/romania-bran-castle.jpg)
+*Bran Castle, Romania · Photo: [Todor Bozhinov](https://commons.wikimedia.org/wiki/File:Bran_Castle_TB1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
 **Sinaia (day 5).** FlixBus runs from Brașov to Sinaia from about {{p:51}}, in about 55 minutes, and trains run on the same line. Peleș Castle ({{p:52}}) was the summer palace of Romania's first king. Its carved wood and glass rooms are the finest interiors in the country. Pelișor ({{p:53}}) is a smaller castle a few minutes' walk away. Remember that both close on Mondays and Tuesdays.
 
