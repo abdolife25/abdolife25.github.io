@@ -4,7 +4,7 @@ seoTitle: "All-Inclusive Resorts in Spain 2027: Splurge Picks, Real Prices"
 description: "All-inclusive resorts in Spain for 2027 in Tenerife, Mallorca and the Costa del Sol: checked nightly prices, scores, who each suits, cheapest months."
 pubDate: "2024-06-26T10:43:00Z"
 updatedDate: "2026-12-14T09:00:00Z"
-labels: ["Spain", "Splurge", "Canary Islands", "Balearic Islands"]
+labels: ["Spain", "Splurge"]
 path: "/spain-all-inclusive-resorts.html"
 heroImage: "/images/spain-palmanova.jpg"
 ---
