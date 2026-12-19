@@ -27,7 +27,7 @@ async function saveUrl(url, dest) {
   const res = await fetch(url, { headers: { 'User-Agent': UA } });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const buf = Buffer.from(await res.arrayBuffer());
-  await sharp(buf).rotate().resize({ width: 1600, withoutEnlargement: true }).jpeg({ quality: 80, mozjpeg: true }).toFile(dest);
+  await sharp(buf).rotate().resize({ width: 1000, height: 1400, fit: "inside", withoutEnlargement: true }).jpeg({ quality: 75, mozjpeg: true }).toFile(dest);
 }
 async function commons(query, count) {
   const q = new URLSearchParams({ action: 'query', format: 'json', generator: 'search', gsrsearch: `${query} filetype:bitmap`, gsrnamespace: '6', gsrlimit: String(count * 3), prop: 'imageinfo', iiprop: 'url|extmetadata|size', iiurlwidth: '2000', origin: '*' });
@@ -63,7 +63,7 @@ async function save(id, dest) {
   const res = await fetch(url, { headers: { 'User-Agent': 'voyagelo-photo-bot' } });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const buf = Buffer.from(await res.arrayBuffer());
-  await sharp(buf).rotate().resize({ width: 1600, withoutEnlargement: true }).jpeg({ quality: 80, mozjpeg: true }).toFile(dest);
+  await sharp(buf).rotate().resize({ width: 1000, height: 1400, fit: "inside", withoutEnlargement: true }).jpeg({ quality: 75, mozjpeg: true }).toFile(dest);
 }
 let got = 0, failed = 0;
 await mkdir(path.join(root, 'photo-candidates'), { recursive: true });
