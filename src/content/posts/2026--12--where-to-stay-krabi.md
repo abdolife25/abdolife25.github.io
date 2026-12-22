@@ -42,8 +42,8 @@ Ao Nang is Krabi's main beach town, with the most hostels and the boats to Raila
 
 Krabi Town sits on the river, about 20–25 minutes by road from Ao Nang. It has the province's lowest prices: Leisure Hostel has dorms from {{p:21}} and private rooms from {{p:22}}, and Hogwortz Hostel dorms from {{p:23}}. Pak-Up Hostel, Krabi's original backpacker hostel, is in the centre with 7,436 reviews. Stay here to save money or to catch an early bus; go to Ao Nang for the beach.
 
-![Krabi Town on the river](/images/krabi-town.jpg)
-*Krabi Town, Thailand · Photo: credit added with the photo*
+![Longtail boats on the river at Krabi Town, with limestone peaks behind](/images/krabi-town.jpg)
+*Krabi River, Krabi Town, Thailand · Photo: [kallerna](https://commons.wikimedia.org/wiki/File:Krabi_town_1.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
 
 ## Koh Lanta: the quiet island
 

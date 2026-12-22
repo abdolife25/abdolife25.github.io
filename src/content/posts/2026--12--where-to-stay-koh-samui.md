@@ -42,6 +42,9 @@ Lamai is the beach town south of Chaweng on Samui's east coast. Kerton Hostel ha
 
 Chaweng is Samui's most popular beach. Beachfront hostels cost the most, but DK1 Hostel, about 500 m from the beach, has dorms from {{p:17}}, rated 9.8; P168 Hostel, 150 m from the beach, has dorms from {{p:18}} and private rooms from {{p:19}}. It suits nightlife and first-timers who want everything close.
 
+![Chaweng Beach on Koh Samui, with the headland behind](/images/samui-chaweng.jpg)
+*Chaweng Beach, Koh Samui, Thailand · Photo: [Jacques Herremans](https://commons.wikimedia.org/wiki/File:Chaweng-beach_koh_Samui.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
 ### Bangrak and Lipa Noi: next to the ferries
 
 - **Bangrak (north):** Samui Backpacker Hotel is a 2-minute walk from the pier for Koh Phangan, with dorms from {{p:20}} and private rooms from {{p:21}}, the cheapest beds in our Samui search.
