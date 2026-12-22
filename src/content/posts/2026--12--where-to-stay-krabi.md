@@ -26,8 +26,8 @@ Krabi province has dorm beds for under {{p:1}} a night, but the same money buys 
 | 4 | Koh Phi Phi | Dorm from {{p:11}} | Nightlife, snorkelling trips | Ferry from Krabi 430–515 baht ({{p:12}}) |
 | 5 | Railay and Tonsai | Dorm from {{p:13}} | Climbing, cliffs, no cars | Longtail boat 100 baht ({{p:14}}) |
 
-![Limestone cliffs above Railay beach with longtail boats](/images/krabi-railay.jpg)
-*Railay Beach, Krabi, Thailand · Photo: credit added with the photo*
+![Limestone towers rising from the sea at Railay](/images/krabi-railay.jpg)
+*Railay, Krabi, Thailand · Photo: [Vyacheslav Argenberg](https://commons.wikimedia.org/wiki/File:Railay,_Krabi,_Thailand.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons*
 
 ## Ao Nang: the best all-round base
 
@@ -37,6 +37,9 @@ Ao Nang is Krabi's main beach town, with the most hostels and the boats to Raila
 - **Best rated:** Nomads Ao Nang Beach, about 600 m from Ao Nang and Nopparat Thara beaches, dorms from {{p:18}}, rated 9.7 from 3,724 reviews.
 - **Quieter option:** Pop-in Hostel Aonang, dorms from {{p:19}} and private rooms from {{p:20}}.
 - **Who it suits:** first-time visitors, island-hoppers and anyone who wants a beach outside the door.
+
+![Longtail boats on Ao Nang beach with cliffs behind](/images/krabi-ao-nang.jpg)
+*Ao Nang Beach, Krabi, Thailand · Photo: [kallerna](https://commons.wikimedia.org/wiki/File:Ao_Nang_beach.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
 
 ## Krabi Town: cheapest beds, no beach
 
@@ -49,12 +52,12 @@ Krabi Town sits on the river, about 20–25 minutes by road from Ao Nang. It has
 
 Koh Lanta is a long island south of Krabi with wide beaches and a slower pace. Vans with the car ferry run from Ao Nang from about {{p:24}}. Hub of Joys, 300 m from Long Beach, has dorms from {{p:25}}, and Slacklines Hostel from {{p:26}}. It suits couples, families and anyone staying a week or more.
 
-![A wide sandy beach on Koh Lanta](/images/krabi-koh-lanta.jpg)
-*Koh Lanta, Krabi, Thailand · Photo: credit added with the photo*
-
 ## Koh Phi Phi: the party island
 
 Phi Phi Don's village is small, busy and loud at night, with the cheapest dorms in the area: Brightstar Hostel from {{p:27}}, a 3-minute walk from Loh Dalum Beach, and Sweed Dee from {{p:28}}, 2 minutes from the Loh Dalum party area. Ferries from Krabi cost 430–515 baht ({{p:29}}), plus a 20-baht ({{p:30}}) pier fee at Tonsai. Bring cash: Tonsai ATMs charge foreign cards 250–350 baht ({{p:31}}) a withdrawal, and the Maya Bay park fee is 400 baht ({{p:32}}).
+
+![Longtail boats in the turquoise water of Maya Bay](/images/krabi-maya-bay.jpg)
+*Maya Bay, Koh Phi Phi Leh, Thailand · Photo: [Diego Delso](https://commons.wikimedia.org/wiki/File:Playa_Maya,_Ko_Phi_Phi,_Tailandia,_2013-08-19,_DD_13.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
 
 ## Railay and Tonsai: cliffs, climbing, no road
 
