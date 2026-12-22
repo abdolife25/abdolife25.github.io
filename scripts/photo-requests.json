@@ -7269,5 +7269,35 @@
     "prefix": "balearics-menorca-cove",
     "count": 4,
     "source": "auto"
+  },
+  {
+    "search": "Ao Nang beach Krabi",
+    "prefix": "krabi-ao-nang",
+    "count": 4,
+    "source": "auto"
+  },
+  {
+    "search": "Railay beach",
+    "prefix": "krabi-railay",
+    "count": 4,
+    "source": "auto"
+  },
+  {
+    "search": "Krabi town river",
+    "prefix": "krabi-town",
+    "count": 4,
+    "source": "auto"
+  },
+  {
+    "search": "Koh Lanta beach",
+    "prefix": "krabi-koh-lanta",
+    "count": 4,
+    "source": "auto"
+  },
+  {
+    "search": "Phi Phi Don Tonsai village",
+    "prefix": "krabi-phi-phi-village",
+    "count": 4,
+    "source": "auto"
   }
 ]
