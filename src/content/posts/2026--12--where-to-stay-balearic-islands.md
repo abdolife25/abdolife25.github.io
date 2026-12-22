@@ -5,7 +5,7 @@ description: "Where to stay in Mallorca, Ibiza and Menorca on a budget: best are
 pubDate: "2026-12-22T15:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/where-to-stay-balearic-islands.html"
-heroImage: "/images/balearics-santa-catalina.jpg"
+heroImage: "/images/balearics-palma-old-town.jpg"
 ---
 
 Palma has 30 hostels on Hostelworld; Menorca has almost no dorm beds at all. Where you sleep decides your Balearic budget more than anything else you spend on.
@@ -27,8 +27,8 @@ Palma has 30 hostels on Hostelworld; Menorca has almost no dorm beds at all. Whe
 | 5 | Ibiza Town | Ibiza | Private room from {{p:10}} | Old town, ferries to Formentera |
 | 6 | Ciutadella | Menorca | Private room from {{p:11}} | Old town, calm coves, couples |
 
-![Colourful houses and cafés in the Santa Catalina neighbourhood](/images/balearics-santa-catalina.jpg)
-*Santa Catalina, Palma, Mallorca, Spain · Photo: credit added with the photo*
+![Tall ochre houses with green shutters in Palma's old town](/images/balearics-palma-old-town.jpg)
+*Old Town, Palma, Mallorca, Spain · Photo: [Tomasz Chralowicz](https://commons.wikimedia.org/wiki/File:Ochre_houses_with_balconies_and_green_shutters,_Palma_de_Mallorca_(IMG_2633).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
 ## Mallorca
 
@@ -52,8 +52,8 @@ About 11 km east of the centre, along a long sandy bay. This is where the cheape
 
 Sóller and the north coast are beautiful but have few budget beds, and rooms cost more than in Palma. Visit as day trips by TIB bus from Palma, or stay one night. Near Alcúdia and Muro, the cheapest private room we found was {{p:24}} at a small B&B.
 
-![The harbour of Port de Sóller with boats and mountains](/images/balearics-port-soller.jpg)
-*Port de Sóller, Mallorca, Spain · Photo: credit added with the photo*
+![Turquoise water and white sand at Cala Galdana, Menorca](/images/balearics-cala-galdana.jpg)
+*Cala Galdana, Menorca, Spain · Photo: [Marzan](https://commons.wikimedia.org/wiki/File:Es_Pas_Vermell.jpg), [CC BY-SA 3.0 ES](https://creativecommons.org/licenses/by-sa/3.0/es/deed.en), via Wikimedia Commons*
 
 ## Ibiza
 
@@ -65,8 +65,8 @@ Sant Antoni, on the west coast, has Ibiza's lowest room prices: Hostal Cisne by 
 
 Ibiza Town has Dalt Vila, the walled old town, and the port for Formentera (about {{p:27}}, {{p:28}}, fast or {{p:29}}, {{p:30}}, slow). The Línea 10 airport bus is about {{p:31}}. Budget guesthouses such as Giramundo Guesthouse start from {{p:32}} a room. It suits culture over clubbing, and day trips by sea.
 
-![Sunset over the bay of Sant Antoni de Portmany in Ibiza](/images/balearics-sant-antoni.jpg)
-*Sant Antoni de Portmany, Ibiza, Spain · Photo: credit added with the photo*
+![Sunset over the sea at Sant Antoni, Ibiza](/images/balearics-sant-antoni.jpg)
+*Sant Antoni (San Antonio), Ibiza, Spain · Photo: [Alex Kulikov](https://commons.wikimedia.org/wiki/File:Sunset_Ibiza_(46958172).jpeg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons*
 
 ## Menorca
 
@@ -74,8 +74,8 @@ Ibiza Town has Dalt Vila, the walled old town, and the port for Formentera (abou
 
 Menorca has almost no dorms: every budget bed we found was a private room. Ciutadella, the old capital on the west coast, has the most of them, such as Hotel Cala Bona-Mar Blava in the town centre from {{p:33}}. Island buses cost about {{p:34}} end to end, and the shuttle to Cala Macarelleta from Ciutadella is about {{p:35}}. It suits couples and slower trips.
 
-![Ciutadella's old harbour in Menorca](/images/balearics-ciutadella.jpg)
-*Ciutadella, Menorca, Spain · Photo: credit added with the photo*
+![Ciutadella's harbour with boats and the old town above](/images/balearics-ciutadella.jpg)
+*Ciutadella harbour, Menorca, Spain · Photo: [LANOEL](https://commons.wikimedia.org/wiki/File:Ciudadela,_en_Menorca_(Baleares,_Espa%C3%B1a).jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
 
 ## Three budget picks
 

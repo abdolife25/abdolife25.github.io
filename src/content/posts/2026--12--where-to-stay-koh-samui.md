@@ -5,7 +5,7 @@ description: "Where to stay on Koh Samui, Koh Phangan and Koh Tao on a budget: a
 pubDate: "2026-12-22T16:30:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/where-to-stay-koh-samui.html"
-heroImage: "/images/samui-chaweng.jpg"
+heroImage: "/images/samui-lamai.jpg"
 ---
 
 Koh Samui has the dearest hostels of the three Gulf islands, yet one of them charges {{p:1}} for a dorm bed and another {{p:2}}. The beach you pick changes the bill more than the island does.
@@ -27,8 +27,8 @@ Koh Samui has the dearest hostels of the three Gulf islands, yet one of them cha
 | 5 | Chaweng | Koh Samui | Dorm from {{p:13}} | Busiest beach, nightlife, shops |
 | 6 | Haad Rin | Koh Phangan | Dorm from {{p:14}} | Full Moon Party |
 
-![Chaweng beach on Koh Samui](/images/samui-chaweng.jpg)
-*Chaweng Beach, Koh Samui, Thailand · Photo: credit added with the photo*
+![Lamai Beach on Koh Samui with palm trees](/images/samui-lamai.jpg)
+*Lamai Beach, Koh Samui, Thailand · Photo: [Fabio Achilli](https://commons.wikimedia.org/wiki/File:Lamai_Beach,_Koh_Samui_(48107374183).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons*
 
 ## Koh Samui
 
@@ -57,8 +57,8 @@ Thong Sala is Phangan's port town, where ferries arrive; Baan Tai is the beach n
 
 Haad Rin, at the island's southern tip, hosts the monthly Full Moon Party. Hideout Hostel, a 5-minute walk from the party beach, has dorms from {{p:26}} on normal nights. Rates in Haad Rin roughly double on full-moon night, and many places ask for 3 or 4 nights minimum. The next parties are on 24 and 31 December 2026 and 22 January 2027.
 
-![Haad Rin beach on Koh Phangan](/images/samui-haad-rin.jpg)
-*Haad Rin, Koh Phangan, Thailand · Photo: credit added with the photo*
+![A busy street in Haad Rin, Koh Phangan](/images/samui-haad-rin.jpg)
+*Haad Rin, Koh Phangan, Thailand · Photo: [Fabio Achilli](https://commons.wikimedia.org/wiki/File:Koh_Phangan,_Haad_Rin_(6218552924).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons*
 
 ## Koh Tao
 
@@ -70,8 +70,8 @@ Mae Haad is the port. MoovInn Garden Guesthouse has dorms from {{p:27}} and priv
 
 Sairee is Koh Tao's main beach, with restaurants, bars and dive schools. Nomads Koh Tao Hostel is on Sairee Beach with dorms from {{p:30}}, rated 9.7 from 1,862 reviews. Learning to dive? Some dive hostels include free beds with a dive course, so ask before you book a room.
 
-![Sairee beach on Koh Tao](/images/samui-koh-tao-sairee.jpg)
-*Sairee Beach, Koh Tao, Thailand · Photo: credit added with the photo*
+![Sairee Beach on Koh Tao](/images/samui-koh-tao-sairee.jpg)
+*Sairee Beach, Koh Tao, Thailand · Photo: [Fabio Achilli](https://commons.wikimedia.org/wiki/File:Sairee_Beach,_Koh_Tao_(48114229343).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons*
 
 ## Getting between the islands
 
