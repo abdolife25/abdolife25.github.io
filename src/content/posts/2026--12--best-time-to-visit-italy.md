@@ -1,7 +1,7 @@
 ---
-title: "Best (and Cheapest) Time to Visit Italy: Month by Month"
-seoTitle: "Best Time to Visit Italy 2027: Month by Month, With Prices"
-description: "The best time to visit Italy in 2027, month by month: Rome hotel prices, flight costs, crowds, weather, Venice fee days and the cheapest months to go."
+title: "Best (and Cheapest) Time to Visit Italy: Month by Month, Region by Region"
+seoTitle: "Best Time to Visit Italy 2027: By Month, Region and Budget"
+description: "Best time to visit Italy in 2027 by month and region: Rome room prices, flights, crowds, beach and ski seasons, Venice fee days and the cheapest months."
 pubDate: "2024-06-10T09:00:00Z"
 updatedDate: "2026-12-22T10:00:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
@@ -13,7 +13,16 @@ Italy's hotels and campsites counted 85.2 million guest nights in August 2025 an
 
 **The best time to visit Italy is May or late September to October, when Rome is 22°C (72°F) and crowds are half of August's; the cheapest is January, when a low-end Rome room for two is about {{p:1}} a night and the cheapest flights from the US average {{p:2}} in February.** Avoid June for flights ({{p:3}} on average) and August for crowds.
 
-*Prices checked {{checked}} against Hotel Monitor (Rome nightly prices by check-in month, 22 December 2026), KAYAK (US to Italy fares by month), Istat (monthly guest nights, 2025), NOAA climate normals for Rome Ciampino (1991–2020), the City of Venice via Wanted in Milan and Keystone-SDA (2027 access fee), the official Venice Carnival dates, the Vatican Museums, positano.com, Ferryhopper and capri.com. All prices are in US dollars, converted at {{fx}}; Hotel Monitor's pound prices are converted at £1 = $1.28.*
+## Best month for your kind of trip
+
+- **Cities (Rome, Florence, Venice):** May or October. Rome averages 22°C (72°F) in both, and Venice 22°C in May and 18.5°C in October.
+- **Beaches (Amalfi Coast, Sicily):** June or September. The sea off Naples is 23.6°C in June and 24.9°C in September, with fewer crowds than July and August.
+- **Cheapest trip:** January for rooms, February for flights.
+- **Fewest crowds:** November, the quietest month of the year.
+- **Hiking in the Dolomites:** September. Mountain huts open from about mid-June to late September, and the first weeks of September are calmer than July and August.
+- **Skiing in the Dolomites:** January to March. The 2026–27 Dolomiti Superski season opened on 28 November 2026, and most areas close in early April 2027.
+
+*Prices checked {{checked}} against Hotel Monitor (Rome nightly prices by check-in month, 22 December 2026), KAYAK (US to Italy fares by month), Istat (monthly guest nights, 2025), NOAA climate normals for Rome Ciampino (1991–2020), climate normals for Venice, Naples and Palermo (1991–2020, via Wikipedia), Dolomiti Superski and Rifugio Averau (season dates), the City of Venice via Wanted in Milan and Keystone-SDA (2027 access fee), the official Venice Carnival dates, the Vatican Museums, positano.com, Ferryhopper and capri.com. All prices are in US dollars, converted at {{fx}}; Hotel Monitor's pound prices are converted at £1 = $1.28.*
 
 <div class="inline-cta"><div><strong>Cheap beds in Rome, Florence and Venice.</strong><span>Compare hostels and guesthouses for your month.</span></div><a class="btn sun" href="/go/hostelworld.html?s=best-time-to-visit-italy-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare hostels in Italy</a></div>
 
@@ -35,6 +44,24 @@ Hotel prices are Hotel Monitor's low-end nightly price for two adults in Rome (a
 | October | 22°C / 12°C (72°F / 54°F) | 7 | 32.6 million | {{p:13}} | Best balance of weather and crowds |
 | November | 17°C / 9°C (62°F / 47°F) | 9 | 17.3 million | {{p:14}} | Quietest month, rainiest |
 | December | 13°C / 5°C (55°F / 40°F) | 9 | 21.0 million | {{p:15}} | Cheap until Christmas week |
+
+## Best time to visit Italy by region
+
+Italy runs from the Alps almost to Africa, so the best month depends on where you go. Each cell is our verdict for that month, from the climate normals (1991–2020) and the season dates below.
+
+| Region | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Rome and Florence | Cheap | Cheap | Good | Best | Best | Good | Hot | Hot | Good | Best | Cheap | Good |
+| Venice | Cheap | Carnival | Good | Good | Best | Good | Hot | Hot | Best | Best | Cheap | Good |
+| Amalfi Coast and Naples | Closed | Closed | Closed | Good | Good | Best | Hot | Hot | Best | Good | Closed | Closed |
+| Sicily | Mild | Mild | Good | Good | Best | Best | Hot | Hot | Best | Best | Mild | Mild |
+| Dolomites | Ski | Ski | Ski | Shoulder | Shoulder | Hike | Hike | Hike | Best | Shoulder | Shoulder | Ski |
+
+- **Rome and Florence:** 22°C (72°F) highs in May and October; 31–32°C (88–89°F) in July and August.
+- **Venice:** highs of 22°C in May and 23.8°C in September; 7.5°C in January. Carnival fills the city from 23 January to 9 February 2027.
+- **Amalfi Coast and Naples:** the sea is warmest from June (23.6°C) to September (24.9°C). "Closed" means the coast ferries have stopped (they run from April to October) and many hotels shut; Naples itself works all year.
+- **Sicily:** the warmest winter in Italy, with Palermo highs of 15–16°C (59–61°F) from December to February, and under 2 rain days a month from June to August.
+- **Dolomites:** skiing from 28 November 2026 to early April 2027; summer lifts ran from 14 May to 8 November in 2026, and the Sellaronda lift circuit from 13 June to 27 September. "Shoulder" means many lifts and huts are shut.
 
 Two things the table shows. Rome rooms are not cheapest in August, even though Italians leave the cities: the low-end price is {{p:16}}, the same as March. And the quietest month, November, is also the rainiest, with 9 rain days in Rome.
 
@@ -101,6 +128,19 @@ These are better off-peak than the big names in peak season.
 
 The most expensive month is **June**, the dearest for both rooms and flights. December is the second dearest month for flights from the US ({{p:33}} on KAYAK), because of Christmas.
 
+## 2027 dates to plan around
+
+| Date | What happens |
+|---|---|
+| 23 January – 9 February | Venice Carnival: Venice full and dear |
+| 26 March – 15 August | Venice access fee for day-trippers on 72 days |
+| 28–29 March | Easter and Easter Monday: national holiday, Rome busy |
+| 25 April, 1 May, 2 June | National holidays: Italians travel, book early |
+| Mid-June – late September | Dolomites mountain huts open (check each hut) |
+| 15 August | Ferragosto: many city shops and restaurants close that week |
+| Early April / late November | Dolomites ski season ends / next season begins |
+| 8 December, 25–26 December | Holidays: museums close or change hours |
+
 ## Common mistakes
 
 - **Picking August to save money.** Rome's low-end rooms in August ({{p:34}}) cost the same as March, and August has the most visitors of the year.
@@ -115,7 +155,7 @@ For what a week in Rome, Florence and Venice costs, see our [Italy trip cost gui
 
 ## Frequently asked questions
 
-**What is the best month to visit Italy?** May or October. Rome averages 22°C (72°F) in both, with about half of August's crowds. September is best if you want the beach as well.
+**What is the best month to visit Italy?** May or October for cities; June or September for the coast. Rome averages 22°C (72°F) in both, with about half of August's crowds. September is best if you want the beach as well.
 
 **What is the cheapest month to go to Italy?** January for rooms (about {{p:37}} a night for two at the low end in Rome) and February for flights from the US ({{p:38}} on average on KAYAK).
 
