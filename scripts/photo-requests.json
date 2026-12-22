@@ -297,7 +297,7 @@
   "source": "auto",
   "results": [],
   "status": "failed",
-  "reason": "no results (Openverse HTTP 429)",
+  "reason": "no results",
   "notes": "Openverse HTTP 429"
  },
  {
@@ -405,7 +405,7 @@
   "source": "auto",
   "results": [],
   "status": "failed",
-  "reason": "no results (Openverse HTTP 429)",
+  "reason": "no results",
   "notes": "Openverse HTTP 429"
  },
  {
@@ -415,7 +415,7 @@
   "source": "auto",
   "results": [],
   "status": "failed",
-  "reason": "no results (Openverse HTTP 429)",
+  "reason": "no results",
   "notes": "Openverse HTTP 429"
  },
  {
@@ -1357,7 +1357,7 @@
   "source": "auto",
   "results": [],
   "status": "failed",
-  "reason": "no results (Openverse HTTP 429)",
+  "reason": "no results",
   "notes": "Openverse HTTP 429"
  },
  {
@@ -2413,7 +2413,7 @@
   "source": "auto",
   "results": [],
   "status": "failed",
-  "reason": "no results (Openverse HTTP 429)",
+  "reason": "no results",
   "notes": "Openverse HTTP 429"
  },
  {
@@ -5401,7 +5401,7 @@
   "source": "auto",
   "results": [],
   "status": "failed",
-  "reason": "no results (Openverse HTTP 429)",
+  "reason": "no results",
   "notes": "Openverse HTTP 429"
  },
  {
@@ -5509,7 +5509,7 @@
   "source": "auto",
   "results": [],
   "status": "failed",
-  "reason": "no results (Openverse HTTP 429)",
+  "reason": "no results",
   "notes": "Openverse HTTP 429"
  },
  {
@@ -5568,7 +5568,7 @@
   "source": "auto",
   "results": [],
   "status": "failed",
-  "reason": "no results (Openverse HTTP 429)",
+  "reason": "no results",
   "notes": "Openverse HTTP 429"
  },
  {
@@ -5627,7 +5627,7 @@
   "source": "auto",
   "results": [],
   "status": "failed",
-  "reason": "no results (Openverse HTTP 429)",
+  "reason": "no results",
   "notes": "Openverse HTTP 429"
  },
  {
@@ -5637,7 +5637,7 @@
   "source": "auto",
   "results": [],
   "status": "failed",
-  "reason": "no results (Openverse HTTP 429)",
+  "reason": "no results",
   "notes": "Openverse HTTP 429"
  },
  {
@@ -5895,7 +5895,7 @@
   "source": "auto",
   "results": [],
   "status": "failed",
-  "reason": "no results (Openverse HTTP 429)",
+  "reason": "no results",
   "notes": "Openverse HTTP 429"
  },
  {
@@ -6052,7 +6052,7 @@
   "source": "auto",
   "results": [],
   "status": "failed",
-  "reason": "no results (Openverse HTTP 429)",
+  "reason": "no results",
   "notes": "Openverse HTTP 429"
  },
  {
@@ -6984,5 +6984,301 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "search": "Venice Carnival masks Piazza San Marco",
+  "prefix": "italy-venice-carnival",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-venice-carnival-1.jpg",
+    "source": "commons",
+    "author": "MichalPL",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Carnival_masks_Venice_in_2011_(1).jpg",
+    "alt": "Carnival masks Venice in 2011",
+    "title": "File:Carnival masks Venice in 2011 (1).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-venice-carnival-2.jpg",
+    "source": "commons",
+    "author": "Naturpuur",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Karneval_in_Venedig_2019,_Markusplatz,_Vendedig,_Italien,_Europ%C3%A4ische_Union.jpg",
+    "alt": "Karneval in Venedig 2019, Markusplatz, Venedig, Italien, Europäische Union",
+    "title": "File:Karneval in Venedig 2019, Markusplatz, Vendedig, Italien, Europäische Union.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-venice-carnival-3.jpg",
+    "source": "commons",
+    "author": "Sol Manglano",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Carnaval_en_Venecia.jpg",
+    "alt": "Plaza de Santo Marco en Venecia",
+    "title": "File:Carnaval en Venecia.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-venice-carnival-4.jpg",
+    "source": "commons",
+    "author": "Anna Cardinelli",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Masks_(62031443).jpeg",
+    "alt": "500px provided description: A mask tells us more than a face. -Oscar Wilde [#red ,#mask ,#blue ,#venezia ,#gold ,#venice ,#carnival ,#february ,#rosso ,#san marco ,#festa ,#carnevale ,#piazza san marc",
+    "title": "File:Masks (62031443).jpeg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Orvieto Umbria Italy",
+  "prefix": "italy-orvieto",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-orvieto-1.jpg",
+    "source": "commons",
+    "author": "Ввласенко",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Badia_di_Orvieto_in_springtime._Italy.jpg",
+    "alt": "La Badia di Orvieto in springtime. Italy",
+    "title": "File:La Badia di Orvieto in springtime. Italy.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-orvieto-2.jpg",
+    "source": "commons",
+    "author": "The Cosmonaut",
+    "license": "CC BY-SA 2.5 ca",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Portali_del_Duomo_di_Orvieto.jpg",
+    "alt": "Portals of the Orvieto Cathedral.",
+    "title": "File:Portali del Duomo di Orvieto.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-orvieto-3.jpg",
+    "source": "commons",
+    "author": "trolvag",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:05018_Orvieto,_Province_of_Terni,_Italy_-_panoramio_(9).jpg",
+    "alt": "05018 Orvieto, Province of Terni, Italy",
+    "title": "File:05018 Orvieto, Province of Terni, Italy - panoramio (9).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-orvieto-4.jpg",
+    "source": "commons",
+    "author": "Pierangelo66",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Orvieto_-_Duomo_di_Orvieto_-_Facciata.JPG",
+    "alt": "duomo di Orvieto",
+    "title": "File:Orvieto - Duomo di Orvieto - Facciata.JPG"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Procida Marina Corricella",
+  "prefix": "italy-procida",
+  "count": 4,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/italy-procida-1.jpg",
+    "source": "commons",
+    "author": "Velvet",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Procida_Marina_Corricella.jpg",
+    "alt": "View of Marina Corricella, in Procida.",
+    "title": "File:Procida Marina Corricella.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-procida-2.jpg",
+    "source": "commons",
+    "author": "Paolo Monti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Procida,_1972)_-_BEIC_6362023.jpg",
+    "alt": "Procida (isola di). Architettura spontanea. Marina di Corricella. Porto. Veduta generale e particolari.",
+    "title": "File:Paolo Monti - Servizio fotografico (Procida, 1972) - BEIC 6362023.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-procida-3.jpg",
+    "source": "commons",
+    "author": "Paolo Monti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Procida,_1972)_-_BEIC_6339113.jpg",
+    "alt": "Procida (isola di). Architettura spontanea. Marina Corricella. Porto dei pescatori, vista verso la Chiesa della Madonna delle Grazie",
+    "title": "File:Paolo Monti - Servizio fotografico (Procida, 1972) - BEIC 6339113.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-procida-4.jpg",
+    "source": "commons",
+    "author": "Paolo Monti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Procida,_1972)_-_BEIC_6362017.jpg",
+    "alt": "Procida (isola di). Architettura spontanea. Panorami con Marina Corricella e Terra murata. Paesaggi.]",
+    "title": "File:Paolo Monti - Servizio fotografico (Procida, 1972) - BEIC 6362017.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Roman Forum Rome",
+  "prefix": "italy-roman-forum",
+  "count": 4,
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/italy-roman-forum-1.jpg",
+    "source": "commons",
+    "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg",
+    "alt": "View of the Roman Forum from the Capitoline Museums in Rome.",
+    "title": "File:Foro Romano Musei Capitolini Roma.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-roman-forum-2.jpg",
+    "source": "commons",
+    "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Foro_Romano_visto_dal_Vittoriano_Roma.jpg",
+    "alt": "View of the Roman Forum from the Vittoriano in Rome.",
+    "title": "File:Foro Romano visto dal Vittoriano Roma.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-roman-forum-3.jpg",
+    "source": "commons",
+    "author": "BeBo86",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Forum_romanum_6k_(5760x2097).jpg",
+    "alt": "The Forum Romanum in Rome. HDR panoramic view out of 9 pictures (3 exposures at 3 different angles). Picture taken from the Capitoline Museums.",
+    "title": "File:Forum romanum 6k (5760x2097).jpg"
+   },
+   {
+    "file": "photo-candidates/italy-roman-forum-4.jpg",
+    "source": "commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rome_(IT),_Forum_Romanum_--_2013_--_3398.jpg",
+    "alt": "Roman Forum near Colosseum, Rome, Italy",
+    "title": "File:Rome (IT), Forum Romanum -- 2013 -- 3398.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Val d'Orcia",
+  "prefix": "italy-val-dorcia",
+  "count": 4,
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/italy-val-dorcia-1.jpg",
+    "source": "commons",
+    "author": "JP Vets",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:In_Val_d%27Orcia.jpg",
+    "alt": "A bale of straw in the Crete dell'Orcia Nature Reserve, Tuscany, Italy (Q62075474)",
+    "title": "File:In Val d'Orcia.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-val-dorcia-2.jpg",
+    "source": "commons",
+    "author": "Stefanoacetelli",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Val_d%27orcia_-pienza.JPG",
+    "alt": "Hilly landscape in Val d'Orcia.",
+    "title": "File:Val d'orcia -pienza.JPG"
+   },
+   {
+    "file": "photo-candidates/italy-val-dorcia-3.jpg",
+    "source": "commons",
+    "author": "Anna.Massini",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wle_2023_-_val_d%27orcia_3_-_Rotoballe.jpg",
+    "alt": "Val d'Orcia - Round bales",
+    "title": "File:Wle 2023 - val d'orcia 3 - Rotoballe.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-val-dorcia-4.jpg",
+    "source": "commons",
+    "author": "Albarubescens",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Abandoned_farm,_Val_d%27Orcia,_Tuscany.jpg",
+    "alt": "Fattoria in abbandono in Val d'Orcia",
+    "title": "File:Abandoned farm, Val d'Orcia, Tuscany.jpg"
+   }
+  ],
+  "status": "done",
+  "reason": "no results"
+ },
+ {
+  "search": "Tre Cime di Lavaredo",
+  "prefix": "italy-dolomites",
+  "count": 4,
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/italy-dolomites-1.jpg",
+    "source": "commons",
+    "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Drei_Zinnen_Tre_Cime_di_Lavaredo_Dolomites.jpg",
+    "alt": "The Tre Cime di Lavaredo in the Dolomites - Aerial view from a helicopter of the Northern face - Dolomites UNESCO World Heritage Site.",
+    "title": "File:Drei Zinnen Tre Cime di Lavaredo Dolomites.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-dolomites-2.jpg",
+    "source": "commons",
+    "author": "Ximonic (Simo Räsänen)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Valle_della_Rienza_and_Tre_Cime_di_Lavaredo_from_Alpe_Specie,_Val_Pusteria,_Trentino-Alto_Adige,_Italy,_2025_October.jpg",
+    "alt": "A view to Valle della Rienza and Tre Cime di Lavaredo from Alpe Specie, Val Pusteria, Trentino-Alto Adige, Italy in 2025 October.",
+    "title": "File:Valle della Rienza and Tre Cime di Lavaredo from Alpe Specie, Val Pusteria, Trentino-Alto Adige, Italy, 2025 October.jpg"
+   },
+   {
+    "file": "photo-candidates/italy-dolomites-3.jpg",
+    "source": "commons",
+    "author": "Llorenzi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tre_Cime_di_Lavaredo_dal_lato.JPG",
+    "alt": "Tre Cime di Lavaredo, Dolomites, Italy",
+    "title": "File:Tre Cime di Lavaredo dal lato.JPG"
+   },
+   {
+    "file": "photo-candidates/italy-dolomites-4.jpg",
+    "source": "commons",
+    "author": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lago_di_Misurina_Tre_Cime_di_Lavaredo_1.jpg",
+    "alt": "Tre Cime di Lavaredo seen from Lake Misurina",
+    "title": "File:Lago di Misurina Tre Cime di Lavaredo 1.jpg"
+   }
+  ],
+  "status": "done",
+  "reason": "no results"
  }
 ]

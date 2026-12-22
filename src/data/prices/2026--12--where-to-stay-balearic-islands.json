@@ -1,0 +1,1087 @@
+{
+ "post": "2026--12--where-to-stay-balearic-islands",
+ "path": "/where-to-stay-balearic-islands.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0704,
+  "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)",
+  "date": "2026-12-22"
+ },
+ "checked": "2026-12-22",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "€10.80 ($11.56)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11.56,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "description",
+   "context": "Where to stay in Mallorca, Ibiza and Menorca on a budget: the cheapest areas ranked, real hostel and room prices from €10.80 ($11.56), bus links and the tourist tax.",
+   "section": ""
+  },
+  "2": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The cheapest place to stay in the Balearic Islands is Palma de Mallorca, where dorm beds start at €15 ($16.06) in Santa Catalina and the €5 ($5.35) airport bus drops you in town. In Ibiza, Sant Antoni has the cheapest private rooms (from €10.80, $11.56); in Menorca, base yourself in Ciutadella.**",
+   "section": ""
+  },
+  "3": {
+   "kind": "lu",
+   "text": "€5 ($5.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The cheapest place to stay in the Balearic Islands is Palma de Mallorca, where dorm beds start at €15 ($16.06) in Santa Catalina and the €5 ($5.35) airport bus drops you in town. In Ibiza, Sant Antoni has the cheapest private rooms (from €10.80, $11.56); in Menorca, base yourself in Ciutadella.**",
+   "section": ""
+  },
+  "4": {
+   "kind": "l",
+   "text": "€10.80",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10.8,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The cheapest place to stay in the Balearic Islands is Palma de Mallorca, where dorm beds start at €15 ($16.06) in Santa Catalina and the €5 ($5.35) airport bus drops you in town. In Ibiza, Sant Antoni has the cheapest private rooms (from €10.80, $11.56); in Menorca, base yourself in Ciutadella.**",
+   "section": ""
+  },
+  "5": {
+   "kind": "u",
+   "text": "$11.56",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 11.56,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The cheapest place to stay in the Balearic Islands is Palma de Mallorca, where dorm beds start at €15 ($16.06) in Santa Catalina and the €5 ($5.35) airport bus drops you in town. In Ibiza, Sant Antoni has the cheapest private rooms (from €10.80, $11.56); in Menorca, base yourself in Ciutadella.**",
+   "section": ""
+  },
+  "6": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | Palma Old Town and Santa Catalina | Mallorca | Dorm from €15 ($16.06) | First trip, food, buses everywhere |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 2,
+    "col": 3,
+    "label": "1",
+    "head": [
+     "Rank",
+     "Area",
+     "Island",
+     "Cheapest bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "lu",
+   "text": "€21 ($22.48)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22.48,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | El Terreno, Palma | Mallorca | Dorm from €21 ($22.48) | Seafront walks, quieter nights |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 3,
+    "col": 3,
+    "label": "2",
+    "head": [
+     "Rank",
+     "Area",
+     "Island",
+     "Cheapest bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "lu",
+   "text": "€10.80 ($11.56)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11.56,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Sant Antoni (San Antonio) | Ibiza | Private room from €10.80 ($11.56) | Sunsets, nightlife, cheapest rooms |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 4,
+    "col": 3,
+    "label": "3",
+    "head": [
+     "Rank",
+     "Area",
+     "Island",
+     "Cheapest bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "lu",
+   "text": "€14 ($14.99)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14.99,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Playa de Palma and El Arenal | Mallorca | Private room from €14 ($14.99) | Long sandy beach, cheap doubles |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 5,
+    "col": 3,
+    "label": "4",
+    "head": [
+     "Rank",
+     "Area",
+     "Island",
+     "Cheapest bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "lu",
+   "text": "€20.50 ($21.94)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21.94,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Ibiza Town | Ibiza | Private room from €20.50 ($21.94) | Old town, ferries to Formentera |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 6,
+    "col": 3,
+    "label": "5",
+    "head": [
+     "Rank",
+     "Area",
+     "Island",
+     "Cheapest bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "lu",
+   "text": "€22.50 ($24.08)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24.08,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 6 | Ciutadella | Menorca | Private room from €22.50 ($24.08) | Old town, calm coves, couples |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 7,
+    "col": 3,
+    "label": "6",
+    "head": [
+     "Rank",
+     "Area",
+     "Island",
+     "Cheapest bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "lu",
+   "text": "€5 ($5.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Palma is where the Balearic budget works best. Most of Mallorca's hostels are here, the EMT airport bus is about €5 ($5.35), and TIB buses leave Palma for almost every corner of the island (about €9–10, $10–11, cash across four zones, or €5–6, $5–6, with a contactless bank card).",
+   "section": "Palma Old Town and Santa Catalina: the best budget base"
+  },
+  "13": {
+   "kind": "l",
+   "text": "€9–10",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Palma is where the Balearic budget works best. Most of Mallorca's hostels are here, the EMT airport bus is about €5 ($5.35), and TIB buses leave Palma for almost every corner of the island (about €9–10, $10–11, cash across four zones, or €5–6, $5–6, with a contactless bank card).",
+   "section": "Palma Old Town and Santa Catalina: the best budget base"
+  },
+  "14": {
+   "kind": "u",
+   "text": "$10–11",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Palma is where the Balearic budget works best. Most of Mallorca's hostels are here, the EMT airport bus is about €5 ($5.35), and TIB buses leave Palma for almost every corner of the island (about €9–10, $10–11, cash across four zones, or €5–6, $5–6, with a contactless bank card).",
+   "section": "Palma Old Town and Santa Catalina: the best budget base"
+  },
+  "15": {
+   "kind": "l",
+   "text": "€5–6",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Palma is where the Balearic budget works best. Most of Mallorca's hostels are here, the EMT airport bus is about €5 ($5.35), and TIB buses leave Palma for almost every corner of the island (about €9–10, $10–11, cash across four zones, or €5–6, $5–6, with a contactless bank card).",
+   "section": "Palma Old Town and Santa Catalina: the best budget base"
+  },
+  "16": {
+   "kind": "u",
+   "text": "$5–6",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Palma is where the Balearic budget works best. Most of Mallorca's hostels are here, the EMT airport bus is about €5 ($5.35), and TIB buses leave Palma for almost every corner of the island (about €9–10, $10–11, cash across four zones, or €5–6, $5–6, with a contactless bank card).",
+   "section": "Palma Old Town and Santa Catalina: the best budget base"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€19.60 ($20.98)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 19.6,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20.98,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Old Town:** El Josemari Hostel sits on Plaza de Quadrado in a former convent, with dorms from €19.60 ($20.98) and a 9.3 rating from 876 reviews.",
+   "section": "Palma Old Town and Santa Catalina: the best budget base"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Santa Catalina:** west of the Old Town and one of Palma's most popular areas for food and nightlife. Urban Hostel Palma has dorms from €15 ($16.06) and private rooms from €27 ($28.90).",
+   "section": "Palma Old Town and Santa Catalina: the best budget base"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€27 ($28.90)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28.9,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Santa Catalina:** west of the Old Town and one of Palma's most popular areas for food and nightlife. Urban Hostel Palma has dorms from €15 ($16.06) and private rooms from €27 ($28.90).",
+   "section": "Palma Old Town and Santa Catalina: the best budget base"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€21 ($22.48)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22.48,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "El Terreno is a historic quarter close to the seafront, about 2.5 km from the centre, with plenty of places to eat. We Hostel Palma has dorms from €21 ($22.48) and private rooms from €35 ($37.46). It is quieter at night than the Old Town.",
+   "section": "El Terreno: cheaper and closer to the sea"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€35 ($37.46)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 37.46,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "El Terreno is a historic quarter close to the seafront, about 2.5 km from the centre, with plenty of places to eat. We Hostel Palma has dorms from €21 ($22.48) and private rooms from €35 ($37.46). It is quieter at night than the Old Town.",
+   "section": "El Terreno: cheaper and closer to the sea"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€14 ($14.99)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14.99,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "About 11 km east of the centre, along a long sandy bay. This is where the cheapest private doubles are: Hostal Atlanta from €14 ($14.99), a minute from the beach, and SB Arenal from €23.33 ($24.97). It suits beach days and groups; it gets very busy in summer.",
+   "section": "Playa de Palma and El Arenal: beach on a budget"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€23.33 ($24.97)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 23.33,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24.97,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "About 11 km east of the centre, along a long sandy bay. This is where the cheapest private doubles are: Hostal Atlanta from €14 ($14.99), a minute from the beach, and SB Arenal from €23.33 ($24.97). It suits beach days and groups; it gets very busy in summer.",
+   "section": "Playa de Palma and El Arenal: beach on a budget"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "€40 ($42.82)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 42.82,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Sóller and the north coast are beautiful but have few budget beds, and rooms cost more than in Palma. Visit as day trips by TIB bus from Palma, or stay one night. Near Alcúdia and Muro, the cheapest private room we found was €40 ($42.82) at a small B&B.",
+   "section": "Sóller and the north (Alcúdia)"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€10.80 ($11.56)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11.56,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Sant Antoni, on the west coast, has Ibiza's lowest room prices: Hostal Cisne by Nest from €10.80 ($11.56) for a private room in the town centre. Sant Antoni is known for its sunset bars and nightlife, so it suits nightlife over sleep. The cheapest Ibiza dorm we found was €25 ($26.76), at Hostal Flamingo by Nest.",
+   "section": "Sant Antoni (San Antonio): cheapest rooms on the island"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€25 ($26.76)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 26.76,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Sant Antoni, on the west coast, has Ibiza's lowest room prices: Hostal Cisne by Nest from €10.80 ($11.56) for a private room in the town centre. Sant Antoni is known for its sunset bars and nightlife, so it suits nightlife over sleep. The cheapest Ibiza dorm we found was €25 ($26.76), at Hostal Flamingo by Nest.",
+   "section": "Sant Antoni (San Antonio): cheapest rooms on the island"
+  },
+  "27": {
+   "kind": "l",
+   "text": "€42",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 42,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Ibiza Town has Dalt Vila, the walled old town, and the port for Formentera (about €42, $45, fast or €25, $27, slow). The Línea 10 airport bus is about €3.50 ($4). Budget guesthouses such as Giramundo Guesthouse start from €20.50 ($21.94) a room. It suits culture over clubbing, and day trips by sea.",
+   "section": "Ibiza Town: old town and the Formentera ferry"
+  },
+  "28": {
+   "kind": "u",
+   "text": "$45",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 45,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Ibiza Town has Dalt Vila, the walled old town, and the port for Formentera (about €42, $45, fast or €25, $27, slow). The Línea 10 airport bus is about €3.50 ($4). Budget guesthouses such as Giramundo Guesthouse start from €20.50 ($21.94) a room. It suits culture over clubbing, and day trips by sea.",
+   "section": "Ibiza Town: old town and the Formentera ferry"
+  },
+  "29": {
+   "kind": "l",
+   "text": "€25",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Ibiza Town has Dalt Vila, the walled old town, and the port for Formentera (about €42, $45, fast or €25, $27, slow). The Línea 10 airport bus is about €3.50 ($4). Budget guesthouses such as Giramundo Guesthouse start from €20.50 ($21.94) a room. It suits culture over clubbing, and day trips by sea.",
+   "section": "Ibiza Town: old town and the Formentera ferry"
+  },
+  "30": {
+   "kind": "u",
+   "text": "$27",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Ibiza Town has Dalt Vila, the walled old town, and the port for Formentera (about €42, $45, fast or €25, $27, slow). The Línea 10 airport bus is about €3.50 ($4). Budget guesthouses such as Giramundo Guesthouse start from €20.50 ($21.94) a room. It suits culture over clubbing, and day trips by sea.",
+   "section": "Ibiza Town: old town and the Formentera ferry"
+  },
+  "31": {
+   "kind": "lu",
+   "text": "€3.50 ($4)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Ibiza Town has Dalt Vila, the walled old town, and the port for Formentera (about €42, $45, fast or €25, $27, slow). The Línea 10 airport bus is about €3.50 ($4). Budget guesthouses such as Giramundo Guesthouse start from €20.50 ($21.94) a room. It suits culture over clubbing, and day trips by sea.",
+   "section": "Ibiza Town: old town and the Formentera ferry"
+  },
+  "32": {
+   "kind": "lu",
+   "text": "€20.50 ($21.94)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21.94,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Ibiza Town has Dalt Vila, the walled old town, and the port for Formentera (about €42, $45, fast or €25, $27, slow). The Línea 10 airport bus is about €3.50 ($4). Budget guesthouses such as Giramundo Guesthouse start from €20.50 ($21.94) a room. It suits culture over clubbing, and day trips by sea.",
+   "section": "Ibiza Town: old town and the Formentera ferry"
+  },
+  "33": {
+   "kind": "lu",
+   "text": "€22.50 ($24.08)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24.08,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Menorca has almost no dorms: every budget bed we found was a private room. Ciutadella, the old capital on the west coast, has the most of them, such as Hotel Cala Bona-Mar Blava in the town centre from €22.50 ($24.08). Island buses cost about €5–6 ($5–6) end to end, and the shuttle to Cala Macarelleta from Ciutadella is about €4.50 ($5). It suits couples and slower trips.",
+   "section": "Ciutadella: the budget base for Menorca's coves"
+  },
+  "34": {
+   "kind": "lu",
+   "text": "€5–6 ($5–6)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Menorca has almost no dorms: every budget bed we found was a private room. Ciutadella, the old capital on the west coast, has the most of them, such as Hotel Cala Bona-Mar Blava in the town centre from €22.50 ($24.08). Island buses cost about €5–6 ($5–6) end to end, and the shuttle to Cala Macarelleta from Ciutadella is about €4.50 ($5). It suits couples and slower trips.",
+   "section": "Ciutadella: the budget base for Menorca's coves"
+  },
+  "35": {
+   "kind": "lu",
+   "text": "€4.50 ($5)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Menorca has almost no dorms: every budget bed we found was a private room. Ciutadella, the old capital on the west coast, has the most of them, such as Hotel Cala Bona-Mar Blava in the town centre from €22.50 ($24.08). Island buses cost about €5–6 ($5–6) end to end, and the shuttle to Cala Macarelleta from Ciutadella is about €4.50 ($5). It suits couples and slower trips.",
+   "section": "Ciutadella: the budget base for Menorca's coves"
+  },
+  "36": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "1. **Urban Hostel Palma, Santa Catalina:** dorms from €15 ($16.06), the cheapest dorm in Palma's best food district.",
+   "section": "Three budget picks"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "€19.60 ($20.98)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 19.6,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20.98,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "2. **El Josemari Hostel, Palma Old Town:** dorms from €19.60 ($20.98), a converted convent with a 9.3 rating.",
+   "section": "Three budget picks"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "€10.80 ($11.56)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11.56,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "3. **Hostal Cisne by Nest, Sant Antoni:** private rooms from €10.80 ($11.56), the cheapest room in Ibiza in our search.",
+   "section": "Three budget picks"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "€1 ($1.07)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.07,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Every Balearic stay pays the sustainable tourism tax per person per night. At hostels, guesthouses and campsites it is €1 ($1.07) a night plus 10% VAT from 1 May to 31 October, and lower in the off-season; hotels pay more. It is added at check-out, not in the online price.",
+   "section": "The tourist tax"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Which Balearic island is cheapest to stay on?** Mallorca, based in Palma: dorms from €15 ($16.06) and a €5 ($5.35) airport bus. Ibiza has cheap private rooms in Sant Antoni, and Menorca has almost no dorms.",
+   "section": "Frequently asked questions"
+  },
+  "41": {
+   "kind": "lu",
+   "text": "€5 ($5.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Which Balearic island is cheapest to stay on?** Mallorca, based in Palma: dorms from €15 ($16.06) and a €5 ($5.35) airport bus. Ibiza has cheap private rooms in Sant Antoni, and Menorca has almost no dorms.",
+   "section": "Frequently asked questions"
+  },
+  "42": {
+   "kind": "l",
+   "text": "€10.80",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10.8,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is it cheaper to stay in Sant Antoni or Ibiza Town?** Sant Antoni had the cheapest room we found (€10.80, $11.56). Ibiza Town costs a little more but has the ferries to Formentera and the €3.50 ($4) airport bus.",
+   "section": "Frequently asked questions"
+  },
+  "43": {
+   "kind": "u",
+   "text": "$11.56",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 11.56,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is it cheaper to stay in Sant Antoni or Ibiza Town?** Sant Antoni had the cheapest room we found (€10.80, $11.56). Ibiza Town costs a little more but has the ferries to Formentera and the €3.50 ($4) airport bus.",
+   "section": "Frequently asked questions"
+  },
+  "44": {
+   "kind": "lu",
+   "text": "€3.50 ($4)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is it cheaper to stay in Sant Antoni or Ibiza Town?** Sant Antoni had the cheapest room we found (€10.80, $11.56). Ibiza Town costs a little more but has the ferries to Formentera and the €3.50 ($4) airport bus.",
+   "section": "Frequently asked questions"
+  },
+  "45": {
+   "kind": "lu",
+   "text": "€22.50 ($24.08)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24.08,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Are there hostels in Menorca?** Very few dorms. Most budget beds are small hotels and guesthouses with private rooms, from €22.50 ($24.08) in Ciutadella.",
+   "section": "Frequently asked questions"
+  },
+  "46": {
+   "kind": "lu",
+   "text": "€1 ($1.07)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.07,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the Balearic tourist tax for a hostel?** €1 ($1.07) per person per night plus 10% VAT in the high season (May to October), less in winter.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "22 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)"
+  }
+ }
+}
