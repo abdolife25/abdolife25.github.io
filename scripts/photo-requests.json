@@ -7518,16 +7518,6 @@
     "status": "done"
   },
   {
-    "search": "Chaweng beach Koh Samui",
-    "prefix": "samui-chaweng",
-    "count": 4,
-    "source": "auto",
-    "results": [],
-    "notes": "Openverse HTTP 429",
-    "status": "failed",
-    "reason": "no results (Openverse HTTP 429)"
-  },
-  {
     "search": "Lamai beach Koh Samui",
     "prefix": "samui-lamai",
     "count": 4,
@@ -7696,5 +7686,11 @@
     "prefix": "balearics-soller",
     "count": 4,
     "source": "pexels"
+  },
+  {
+    "search": "Chaweng",
+    "prefix": "samui-chaweng",
+    "count": 4,
+    "source": "commons"
   }
 ]
