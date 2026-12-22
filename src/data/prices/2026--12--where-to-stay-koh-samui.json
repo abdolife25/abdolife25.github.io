@@ -1,0 +1,997 @@
+{
+ "post": "2026--12--where-to-stay-koh-samui",
+ "path": "/where-to-stay-koh-samui.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0704,
+  "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026) and 33.95 baht = $1 (Trading Economics, 11 December 2026)",
+  "date": "2026-12-22"
+ },
+ "checked": "2026-12-22",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "€40 ($43)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 43,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Koh Samui has the dearest hostels of the three Gulf islands, yet one of them charges €40 ($43) for a dorm bed and another €7.75 ($8.30). The beach you pick changes the bill more than the island does.",
+   "section": ""
+  },
+  "2": {
+   "kind": "lu",
+   "text": "€7.75 ($8.30)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.75,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.3,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Koh Samui has the dearest hostels of the three Gulf islands, yet one of them charges €40 ($43) for a dorm bed and another €7.75 ($8.30). The beach you pick changes the bill more than the island does.",
+   "section": ""
+  },
+  "3": {
+   "kind": "l",
+   "text": "€7.75–8.03",
+   "tpl": "€{0}–{1}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.75,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 8.03,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**For a budget trip in the Gulf of Thailand, stay in Lamai or Bangrak on Koh Samui (dorms from €7.75–8.03, $8.30–8.60), around Thong Sala on Koh Phangan (from €4.43, $4.74), or in Mae Haad on Koh Tao (from €8.28, $8.86). Chaweng is Samui's busiest beach, and Haad Rin the Full Moon party town.**",
+   "section": ""
+  },
+  "4": {
+   "kind": "u",
+   "text": "$8.30–8.60",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 8.3,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**For a budget trip in the Gulf of Thailand, stay in Lamai or Bangrak on Koh Samui (dorms from €7.75–8.03, $8.30–8.60), around Thong Sala on Koh Phangan (from €4.43, $4.74), or in Mae Haad on Koh Tao (from €8.28, $8.86). Chaweng is Samui's busiest beach, and Haad Rin the Full Moon party town.**",
+   "section": ""
+  },
+  "5": {
+   "kind": "l",
+   "text": "€4.43",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.43,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**For a budget trip in the Gulf of Thailand, stay in Lamai or Bangrak on Koh Samui (dorms from €7.75–8.03, $8.30–8.60), around Thong Sala on Koh Phangan (from €4.43, $4.74), or in Mae Haad on Koh Tao (from €8.28, $8.86). Chaweng is Samui's busiest beach, and Haad Rin the Full Moon party town.**",
+   "section": ""
+  },
+  "6": {
+   "kind": "u",
+   "text": "$4.74",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 4.74,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**For a budget trip in the Gulf of Thailand, stay in Lamai or Bangrak on Koh Samui (dorms from €7.75–8.03, $8.30–8.60), around Thong Sala on Koh Phangan (from €4.43, $4.74), or in Mae Haad on Koh Tao (from €8.28, $8.86). Chaweng is Samui's busiest beach, and Haad Rin the Full Moon party town.**",
+   "section": ""
+  },
+  "7": {
+   "kind": "l",
+   "text": "€8.28",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.28,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**For a budget trip in the Gulf of Thailand, stay in Lamai or Bangrak on Koh Samui (dorms from €7.75–8.03, $8.30–8.60), around Thong Sala on Koh Phangan (from €4.43, $4.74), or in Mae Haad on Koh Tao (from €8.28, $8.86). Chaweng is Samui's busiest beach, and Haad Rin the Full Moon party town.**",
+   "section": ""
+  },
+  "8": {
+   "kind": "u",
+   "text": "$8.86",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 8.86,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**For a budget trip in the Gulf of Thailand, stay in Lamai or Bangrak on Koh Samui (dorms from €7.75–8.03, $8.30–8.60), around Thong Sala on Koh Phangan (from €4.43, $4.74), or in Mae Haad on Koh Tao (from €8.28, $8.86). Chaweng is Samui's busiest beach, and Haad Rin the Full Moon party town.**",
+   "section": ""
+  },
+  "9": {
+   "kind": "lu",
+   "text": "€4.43 ($4.74)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.43,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.74,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | Thong Sala and Baan Tai | Koh Phangan | Dorm from €4.43 ($4.74) | Cheapest beds, ferries, night market |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 2,
+    "col": 3,
+    "label": "1",
+    "head": [
+     "Rank",
+     "Area",
+     "Island",
+     "Cheapest bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "lu",
+   "text": "€8.03 ($8.60)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.03,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Lamai | Koh Samui | Dorm from €8.03 ($8.60) | Beach plus budget, Sunday night market |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 3,
+    "col": 3,
+    "label": "2",
+    "head": [
+     "Rank",
+     "Area",
+     "Island",
+     "Cheapest bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "lu",
+   "text": "€8.28 ($8.86)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.28,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.86,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Mae Haad | Koh Tao | Dorm from €8.28 ($8.86) | Ferry pier, diving trips |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 4,
+    "col": 3,
+    "label": "3",
+    "head": [
+     "Rank",
+     "Area",
+     "Island",
+     "Cheapest bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "lu",
+   "text": "€11.04 ($11.82)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 11.04,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11.82,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Sairee | Koh Tao | Dorm from €11.04 ($11.82) | Diving, sunsets, nightlife |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 5,
+    "col": 3,
+    "label": "4",
+    "head": [
+     "Rank",
+     "Area",
+     "Island",
+     "Cheapest bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "lu",
+   "text": "€9.69 ($10.37)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 9.69,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.37,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Chaweng | Koh Samui | Dorm from €9.69 ($10.37) | Busiest beach, nightlife, shops |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 6,
+    "col": 3,
+    "label": "5",
+    "head": [
+     "Rank",
+     "Area",
+     "Island",
+     "Cheapest bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "lu",
+   "text": "€6.92 ($7.41)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.92,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.41,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 6 | Haad Rin | Koh Phangan | Dorm from €6.92 ($7.41) | Full Moon Party |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 7,
+    "col": 3,
+    "label": "6",
+    "head": [
+     "Rank",
+     "Area",
+     "Island",
+     "Cheapest bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "15": {
+   "kind": "lu",
+   "text": "€39.88 ($42.69)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 39.88,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 42.69,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Samui has the most choice and the most expensive hostels in the Gulf: beachfront party hostels in Chaweng charge up to €39.88 ($42.69) for a dorm. Stay one street back, or on a quieter beach, and the price falls by three-quarters.",
+   "section": "Koh Samui"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€8.03 ($8.60)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.03,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Lamai is the beach town south of Chaweng on Samui's east coast. Kerton Hostel has dorms from €8.03 ($8.60), rated 9.9 from 466 reviews, near the Sunday Lamai Night Market and the Grandfather's and Grandmother's Rocks.",
+   "section": "Lamai: the best budget beach on Samui"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€9.69 ($10.37)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 9.69,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.37,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Chaweng is Samui's most popular beach. Beachfront hostels cost the most, but DK1 Hostel, about 500 m from the beach, has dorms from €9.69 ($10.37), rated 9.8; P168 Hostel, 150 m from the beach, has dorms from €11.07 ($11.85) and private rooms from €18.68 ($20.00). It suits nightlife and first-timers who want everything close.",
+   "section": "Chaweng: busiest beach, cheaper one street back"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€11.07 ($11.85)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 11.07,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11.85,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Chaweng is Samui's most popular beach. Beachfront hostels cost the most, but DK1 Hostel, about 500 m from the beach, has dorms from €9.69 ($10.37), rated 9.8; P168 Hostel, 150 m from the beach, has dorms from €11.07 ($11.85) and private rooms from €18.68 ($20.00). It suits nightlife and first-timers who want everything close.",
+   "section": "Chaweng: busiest beach, cheaper one street back"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€18.68 ($20.00)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18.68,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Chaweng is Samui's most popular beach. Beachfront hostels cost the most, but DK1 Hostel, about 500 m from the beach, has dorms from €9.69 ($10.37), rated 9.8; P168 Hostel, 150 m from the beach, has dorms from €11.07 ($11.85) and private rooms from €18.68 ($20.00). It suits nightlife and first-timers who want everything close.",
+   "section": "Chaweng: busiest beach, cheaper one street back"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€7.75 ($8.30)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.75,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.3,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Bangrak (north):** Samui Backpacker Hotel is a 2-minute walk from the pier for Koh Phangan, with dorms from €7.75 ($8.30) and private rooms from €10.38 ($11.11), the cheapest beds in our Samui search.",
+   "section": "Bangrak and Lipa Noi: next to the ferries"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€10.38 ($11.11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10.38,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11.11,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Bangrak (north):** Samui Backpacker Hotel is a 2-minute walk from the pier for Koh Phangan, with dorms from €7.75 ($8.30) and private rooms from €10.38 ($11.11), the cheapest beds in our Samui search.",
+   "section": "Bangrak and Lipa Noi: next to the ferries"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€8.43 ($9.02)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.43,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9.02,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Lipa Noi (west):** next to the Raja car-ferry pier. Chill Inn Lipa Noi has dorms from €8.43 ($9.02), rated 9.5.",
+   "section": "Bangrak and Lipa Noi: next to the ferries"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€4.43 ($4.74)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.43,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.74,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Thong Sala is Phangan's port town, where ferries arrive; Baan Tai is the beach next to it. This is where the cheapest beds in the Gulf are: The Nomad House from €4.43 ($4.74), rated 9.3 from 902 reviews, and Kohmunity Hostel from €5.54 ($5.93), rated 9.5. Tiki Beach, 100 m from Baan Tai Beach, has dorms from €9.69 ($10.37).",
+   "section": "Thong Sala and Baan Tai: the cheapest base"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "€5.54 ($5.93)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5.54,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.93,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Thong Sala is Phangan's port town, where ferries arrive; Baan Tai is the beach next to it. This is where the cheapest beds in the Gulf are: The Nomad House from €4.43 ($4.74), rated 9.3 from 902 reviews, and Kohmunity Hostel from €5.54 ($5.93), rated 9.5. Tiki Beach, 100 m from Baan Tai Beach, has dorms from €9.69 ($10.37).",
+   "section": "Thong Sala and Baan Tai: the cheapest base"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€9.69 ($10.37)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 9.69,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.37,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Thong Sala is Phangan's port town, where ferries arrive; Baan Tai is the beach next to it. This is where the cheapest beds in the Gulf are: The Nomad House from €4.43 ($4.74), rated 9.3 from 902 reviews, and Kohmunity Hostel from €5.54 ($5.93), rated 9.5. Tiki Beach, 100 m from Baan Tai Beach, has dorms from €9.69 ($10.37).",
+   "section": "Thong Sala and Baan Tai: the cheapest base"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€6.92 ($7.41)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.92,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.41,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Haad Rin, at the island's southern tip, hosts the monthly Full Moon Party. Hideout Hostel, a 5-minute walk from the party beach, has dorms from €6.92 ($7.41) on normal nights. Rates in Haad Rin roughly double on full-moon night, and many places ask for 3 or 4 nights minimum. The next parties are on 24 and 31 December 2026 and 22 January 2027.",
+   "section": "Haad Rin: only for the Full Moon"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "€8.28 ($8.86)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.28,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.86,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Mae Haad is the port. MoovInn Garden Guesthouse has dorms from €8.28 ($8.86) and private rooms from €6.23 ($6.67); Echo Koh Tao Hostel, 200 m from the pier and the beach, from €12.46 ($13.34). It suits early ferries and short stays.",
+   "section": "Mae Haad: cheapest, next to the pier"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "€6.23 ($6.67)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.23,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6.67,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Mae Haad is the port. MoovInn Garden Guesthouse has dorms from €8.28 ($8.86) and private rooms from €6.23 ($6.67); Echo Koh Tao Hostel, 200 m from the pier and the beach, from €12.46 ($13.34). It suits early ferries and short stays.",
+   "section": "Mae Haad: cheapest, next to the pier"
+  },
+  "29": {
+   "kind": "lu",
+   "text": "€12.46 ($13.34)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12.46,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13.34,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Mae Haad is the port. MoovInn Garden Guesthouse has dorms from €8.28 ($8.86) and private rooms from €6.23 ($6.67); Echo Koh Tao Hostel, 200 m from the pier and the beach, from €12.46 ($13.34). It suits early ferries and short stays.",
+   "section": "Mae Haad: cheapest, next to the pier"
+  },
+  "30": {
+   "kind": "lu",
+   "text": "€11.04 ($11.82)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 11.04,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11.82,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Sairee is Koh Tao's main beach, with restaurants, bars and dive schools. Nomads Koh Tao Hostel is on Sairee Beach with dorms from €11.04 ($11.82), rated 9.7 from 1,862 reviews. Learning to dive? Some dive hostels include free beds with a dive course, so ask before you book a room.",
+   "section": "Sairee: the diving and sunset beach"
+  },
+  "31": {
+   "kind": "u",
+   "text": "$4.42",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 4.42,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Samui to Koh Phangan:** the Raja car ferry from Lipa Noi is 150 baht ($4.42) and takes about 90 minutes; Lomprayah speedboats are 350 baht ($10.31), sometimes 300 baht ($8.84) on promotion, and take about 30 minutes.",
+   "section": "Getting between the islands"
+  },
+  "32": {
+   "kind": "u",
+   "text": "$10.31",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 10.31,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Samui to Koh Phangan:** the Raja car ferry from Lipa Noi is 150 baht ($4.42) and takes about 90 minutes; Lomprayah speedboats are 350 baht ($10.31), sometimes 300 baht ($8.84) on promotion, and take about 30 minutes.",
+   "section": "Getting between the islands"
+  },
+  "33": {
+   "kind": "u",
+   "text": "$8.84",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 8.84,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Samui to Koh Phangan:** the Raja car ferry from Lipa Noi is 150 baht ($4.42) and takes about 90 minutes; Lomprayah speedboats are 350 baht ($10.31), sometimes 300 baht ($8.84) on promotion, and take about 30 minutes.",
+   "section": "Getting between the islands"
+  },
+  "34": {
+   "kind": "u",
+   "text": "$9.43",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 9.43,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Mainland to Koh Phangan:** the Don Sak ferry rose from 300 to 320 baht ($9.43) on 8 April 2026.",
+   "section": "Getting between the islands"
+  },
+  "35": {
+   "kind": "u",
+   "text": "$12",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Samui to Koh Tao:** ferries from about $12; the fastest take about 1.5 hours.",
+   "section": "Getting between the islands"
+  },
+  "36": {
+   "kind": "lu",
+   "text": "€4.43 ($4.74)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.43,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.74,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "1. **The Nomad House, Koh Phangan:** dorms from €4.43 ($4.74), rated 9.3 from 902 reviews, near Thong Sala.",
+   "section": "Three budget picks"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "€8.03 ($8.60)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.03,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "2. **Kerton Hostel, Lamai, Koh Samui:** dorms from €8.03 ($8.60), rated 9.9 from 466 reviews.",
+   "section": "Three budget picks"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "€11.04 ($11.82)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 11.04,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11.82,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "3. **Nomads Koh Tao Hostel, Sairee:** dorms from €11.04 ($11.82), rated 9.7, on the island's main beach.",
+   "section": "Three budget picks"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "€4.43 ($4.74)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.43,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.74,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Which is cheapest: Koh Samui, Koh Phangan or Koh Tao?** Koh Phangan, with dorms from €4.43 ($4.74) around Thong Sala. Samui has cheap beds in Lamai and Bangrak but the most expensive beachfront hostels.",
+   "section": "Frequently asked questions"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "€8 ($8.30–8.60)",
+   "tpl": "€{0} (${1}–{2})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.3,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Where should I stay on Koh Samui on a budget?** Lamai or Bangrak, with dorms from about €8 ($8.30–8.60). Chaweng is busier and dearer on the beachfront.",
+   "section": "Frequently asked questions"
+  },
+  "41": {
+   "kind": "u",
+   "text": "$4.42",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 4.42,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the ferry from Koh Samui to Koh Phangan?** 150 baht ($4.42) on the slow Raja ferry, or 350 baht ($10.31) by Lomprayah speedboat.",
+   "section": "Frequently asked questions"
+  },
+  "42": {
+   "kind": "u",
+   "text": "$10.31",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 10.31,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the ferry from Koh Samui to Koh Phangan?** 150 baht ($4.42) on the slow Raja ferry, or 350 baht ($10.31) by Lomprayah speedboat.",
+   "section": "Frequently asked questions"
+  },
+  "43": {
+   "kind": "lu",
+   "text": "€8.28 ($8.86)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.28,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.86,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Koh Tao good for budget travellers?** Yes: dorms from €8.28 ($8.86) in Mae Haad, and some dive schools include a bed with the course.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "22 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026) and 33.95 baht = $1 (Trading Economics, 11 December 2026)"
+  }
+ }
+}
