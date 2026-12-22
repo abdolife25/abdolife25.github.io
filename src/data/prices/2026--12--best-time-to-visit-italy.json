@@ -1,0 +1,907 @@
+{
+ "post": "2026--12--best-time-to-visit-italy",
+ "path": "/best-time-to-visit-italy.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0704,
+  "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)",
+  "date": "2026-12-22"
+ },
+ "checked": "2026-12-22",
+ "items": {
+  "1": {
+   "kind": "u",
+   "text": "$100",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best time to visit Italy is May or late September to October, when Rome is 22°C (72°F) and crowds are half of August's; the cheapest is January, when a low-end Rome room for two is about $100 a night and the cheapest flights from the US average $668 in February.** Avoid June for flights ($1,187 on average) and August for crowds.",
+   "section": ""
+  },
+  "2": {
+   "kind": "u",
+   "text": "$668",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 668,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best time to visit Italy is May or late September to October, when Rome is 22°C (72°F) and crowds are half of August's; the cheapest is January, when a low-end Rome room for two is about $100 a night and the cheapest flights from the US average $668 in February.** Avoid June for flights ($1,187 on average) and August for crowds.",
+   "section": ""
+  },
+  "3": {
+   "kind": "u",
+   "text": "$1,187",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1187,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**The best time to visit Italy is May or late September to October, when Rome is 22°C (72°F) and crowds are half of August's; the cheapest is January, when a low-end Rome room for two is about $100 a night and the cheapest flights from the US average $668 in February.** Avoid June for flights ($1,187 on average) and August for crowds.",
+   "section": ""
+  },
+  "4": {
+   "kind": "u",
+   "text": "$100",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| January | 12°C / 3°C (54°F / 38°F) | 7 | 19.5 million | $100 | Cheapest month |",
+   "section": "The best time to visit Italy, month by month",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 2,
+    "col": 4,
+    "label": "January",
+    "head": [
+     "Month",
+     "Rome high / low",
+     "Rain days",
+     "Guest nights (Italy)",
+     "Rome room for two",
+     "Verdict"
+    ],
+    "total": false
+   }
+  },
+  "5": {
+   "kind": "u",
+   "text": "$104",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 104,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| February | 13°C / 3°C (55°F / 38°F) | 8 | 19.9 million | $104 | Cheapest flights; Venice busy at Carnival |",
+   "section": "The best time to visit Italy, month by month",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 3,
+    "col": 4,
+    "label": "February",
+    "head": [
+     "Month",
+     "Rome high / low",
+     "Rain days",
+     "Guest nights (Italy)",
+     "Rome room for two",
+     "Verdict"
+    ],
+    "total": false
+   }
+  },
+  "6": {
+   "kind": "u",
+   "text": "$127",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 127,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| March | 16°C / 6°C (60°F / 43°F) | 7 | 22.3 million | $127 | Good value, Easter 28 March |",
+   "section": "The best time to visit Italy, month by month",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 4,
+    "col": 4,
+    "label": "March",
+    "head": [
+     "Month",
+     "Rome high / low",
+     "Rain days",
+     "Guest nights (Italy)",
+     "Rome room for two",
+     "Verdict"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "u",
+   "text": "$138",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 138,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| April | 19°C / 9°C (66°F / 47°F) | 7 | 29.8 million | $138 | Mild, crowds rising |",
+   "section": "The best time to visit Italy, month by month",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 5,
+    "col": 4,
+    "label": "April",
+    "head": [
+     "Month",
+     "Rome high / low",
+     "Rain days",
+     "Guest nights (Italy)",
+     "Rome room for two",
+     "Verdict"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "u",
+   "text": "$147",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 147,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| May | 22°C / 13°C (72°F / 55°F) | 6 | 38.8 million | $147 | Best weather for cities |",
+   "section": "The best time to visit Italy, month by month",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 6,
+    "col": 4,
+    "label": "May",
+    "head": [
+     "Month",
+     "Rome high / low",
+     "Rain days",
+     "Guest nights (Italy)",
+     "Rome room for two",
+     "Verdict"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "u",
+   "text": "$152",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 152,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| June | 28°C / 17°C (83°F / 62°F) | 3 | 59.0 million | $152 | Dearest rooms and flights |",
+   "section": "The best time to visit Italy, month by month",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 7,
+    "col": 4,
+    "label": "June",
+    "head": [
+     "Month",
+     "Rome high / low",
+     "Rain days",
+     "Guest nights (Italy)",
+     "Rome room for two",
+     "Verdict"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "u",
+   "text": "$133",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 133,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| July | 31°C / 19°C (88°F / 67°F) | 2 | 79.1 million | $133 | Hot, very busy |",
+   "section": "The best time to visit Italy, month by month",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 8,
+    "col": 4,
+    "label": "July",
+    "head": [
+     "Month",
+     "Rome high / low",
+     "Rain days",
+     "Guest nights (Italy)",
+     "Rome room for two",
+     "Verdict"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "u",
+   "text": "$127",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 127,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| August | 32°C / 20°C (89°F / 68°F) | 2 | 85.2 million | $127 | Busiest month, cities half shut on 15 August |",
+   "section": "The best time to visit Italy, month by month",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 9,
+    "col": 4,
+    "label": "August",
+    "head": [
+     "Month",
+     "Rome high / low",
+     "Rain days",
+     "Guest nights (Italy)",
+     "Rome room for two",
+     "Verdict"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "u",
+   "text": "$146",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 146,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| September | 27°C / 16°C (80°F / 61°F) | 6 | 52.4 million | $146 | Best month for the coast |",
+   "section": "The best time to visit Italy, month by month",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 10,
+    "col": 4,
+    "label": "September",
+    "head": [
+     "Month",
+     "Rome high / low",
+     "Rain days",
+     "Guest nights (Italy)",
+     "Rome room for two",
+     "Verdict"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "u",
+   "text": "$143",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 143,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| October | 22°C / 12°C (72°F / 54°F) | 7 | 32.6 million | $143 | Best balance of weather and crowds |",
+   "section": "The best time to visit Italy, month by month",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 11,
+    "col": 4,
+    "label": "October",
+    "head": [
+     "Month",
+     "Rome high / low",
+     "Rain days",
+     "Guest nights (Italy)",
+     "Rome room for two",
+     "Verdict"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "u",
+   "text": "$115",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 115,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| November | 17°C / 9°C (62°F / 47°F) | 9 | 17.3 million | $115 | Quietest month, rainiest |",
+   "section": "The best time to visit Italy, month by month",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 12,
+    "col": 4,
+    "label": "November",
+    "head": [
+     "Month",
+     "Rome high / low",
+     "Rain days",
+     "Guest nights (Italy)",
+     "Rome room for two",
+     "Verdict"
+    ],
+    "total": false
+   }
+  },
+  "15": {
+   "kind": "u",
+   "text": "$128",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 128,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| December | 13°C / 5°C (55°F / 40°F) | 9 | 21.0 million | $128 | Cheap until Christmas week |",
+   "section": "The best time to visit Italy, month by month",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 13,
+    "col": 4,
+    "label": "December",
+    "head": [
+     "Month",
+     "Rome high / low",
+     "Rain days",
+     "Guest nights (Italy)",
+     "Rome room for two",
+     "Verdict"
+    ],
+    "total": false
+   }
+  },
+  "16": {
+   "kind": "u",
+   "text": "$127",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 127,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Two things the table shows. Rome rooms are not cheapest in August, even though Italians leave the cities: the low-end price is $127, the same as March. And the quietest month, November, is also the rainiest, with 9 rain days in Rome.",
+   "section": "The best time to visit Italy, month by month"
+  },
+  "17": {
+   "kind": "u",
+   "text": "$100",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "January is the cheapest month to sleep in Rome, about $100 a night for two at the low end, and February is the cheapest month to fly from the US, with KAYAK's round trips averaging $668. Winter has about 20 million guest nights a month across Italy, under a quarter of August's.",
+   "section": "Winter (December to February): the cheapest Italy"
+  },
+  "18": {
+   "kind": "u",
+   "text": "$668",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 668,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "January is the cheapest month to sleep in Rome, about $100 a night for two at the low end, and February is the cheapest month to fly from the US, with KAYAK's round trips averaging $668. Winter has about 20 million guest nights a month across Italy, under a quarter of August's.",
+   "section": "Winter (December to February): the cheapest Italy"
+  },
+  "19": {
+   "kind": "u",
+   "text": "$128",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 128,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Christmas week:** the low-end Rome price for December check-ins is $128 a night, but the week around New Year costs more than the rest of the month.",
+   "section": "Winter (December to February): the cheapest Italy"
+  },
+  "20": {
+   "kind": "u",
+   "text": "$147",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 147,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "May is the best month for Rome, Florence and Venice: 22°C (72°F) by day, 6 rain days, and 38.8 million guest nights, under half of August's. The catch is price: May's low-end Rome room is $147, the second dearest month after June.",
+   "section": "Spring (March to May): the best time for cities"
+  },
+  "21": {
+   "kind": "u",
+   "text": "$127",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 127,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "March and April are the value pick. Easter is on 28 March 2027 and Easter Monday on 29 March, so book that week early or avoid it; otherwise March rooms are about $127 for two.",
+   "section": "Spring (March to May): the best time for cities"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€5 ($5.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Venice access fee:** day-trippers pay on 72 days in 2027, from Good Friday, 26 March, to 15 August, between 8:30 and 16:30. It is €5 ($5.35) if paid by midnight on the tenth day before your visit and €10 ($10.70) after that. You do not pay if you sleep in Venice, but you still register. Check the official calendar before you book a day trip.",
+   "section": "Spring (March to May): the best time for cities"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Venice access fee:** day-trippers pay on 72 days in 2027, from Good Friday, 26 March, to 15 August, between 8:30 and 16:30. It is €5 ($5.35) if paid by midnight on the tenth day before your visit and €10 ($10.70) after that. You do not pay if you sleep in Venice, but you still register. Check the official calendar before you book a day trip.",
+   "section": "Spring (March to May): the best time for cities"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **The coast opens:** ferries from Positano to Amalfi start in April, from €10 ($10.70) one way (positano.com). Capri's landing fee rises from €2.50 ($2.68) to €5 ($5.35) on 1 April; it is already in your ferry ticket.",
+   "section": "Spring (March to May): the best time for cities"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€2.50 ($2.68)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.68,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **The coast opens:** ferries from Positano to Amalfi start in April, from €10 ($10.70) one way (positano.com). Capri's landing fee rises from €2.50 ($2.68) to €5 ($5.35) on 1 April; it is already in your ferry ticket.",
+   "section": "Spring (March to May): the best time for cities"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€5 ($5.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **The coast opens:** ferries from Positano to Amalfi start in April, from €10 ($10.70) one way (positano.com). Capri's landing fee rises from €2.50 ($2.68) to €5 ($5.35) on 1 April; it is already in your ferry ticket.",
+   "section": "Spring (March to May): the best time for cities"
+  },
+  "27": {
+   "kind": "u",
+   "text": "$152",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 152,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "June is the dearest month on both counts we checked: $152 a night for the low-end Rome room and $1,187 for the average US round trip on KAYAK. July and August are the busiest months, with 79.1 and 85.2 million guest nights, and Rome reaches 31–32°C (88–89°F).",
+   "section": "Summer (June to August): beach season, top prices"
+  },
+  "28": {
+   "kind": "u",
+   "text": "$1,187",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1187,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "June is the dearest month on both counts we checked: $152 a night for the low-end Rome room and $1,187 for the average US round trip on KAYAK. July and August are the busiest months, with 79.1 and 85.2 million guest nights, and Rome reaches 31–32°C (88–89°F).",
+   "section": "Summer (June to August): beach season, top prices"
+  },
+  "29": {
+   "kind": "u",
+   "text": "$143",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 143,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "September is the best month for the coast: Rome is 27°C (80°F), the sea is still warm and guest nights fall to 52.4 million. October is the best all-round month: 22°C (72°F), like May, with 32.6 million guest nights and a $143 low-end Rome room.",
+   "section": "Autumn (September to November): the best balance"
+  },
+  "30": {
+   "kind": "u",
+   "text": "$115",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 115,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "November is the quietest month of the year, 17.3 million guest nights, and the second cheapest for Rome rooms at $115. It is also the rainiest, with 9 rain days, and the coast ferries have stopped. It suits a museum-and-food trip to Rome, Florence or Bologna.",
+   "section": "Autumn (September to November): the best balance"
+  },
+  "31": {
+   "kind": "u",
+   "text": "$100",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**January** is the cheapest month to stay (about $100 a night for two in Rome) and **February** the cheapest to fly from the US ($668 average round trip), so mid-January to early February, outside the Venice Carnival dates, is the cheapest window of the year. **November** is the next best value, with the fewest crowds.",
+   "section": "Cheapest time to go"
+  },
+  "32": {
+   "kind": "u",
+   "text": "$668",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 668,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**January** is the cheapest month to stay (about $100 a night for two in Rome) and **February** the cheapest to fly from the US ($668 average round trip), so mid-January to early February, outside the Venice Carnival dates, is the cheapest window of the year. **November** is the next best value, with the fewest crowds.",
+   "section": "Cheapest time to go"
+  },
+  "33": {
+   "kind": "u",
+   "text": "$1,087",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1087,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "The most expensive month is **June**, the dearest for both rooms and flights. December is the second dearest month for flights from the US ($1,087 on KAYAK), because of Christmas.",
+   "section": "Cheapest time to go"
+  },
+  "34": {
+   "kind": "u",
+   "text": "$127",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 127,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Picking August to save money.** Rome's low-end rooms in August ($127) cost the same as March, and August has the most visitors of the year.",
+   "section": "Common mistakes"
+  },
+  "35": {
+   "kind": "lu",
+   "text": "€5 ($5.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day-tripping to Venice without registering.** On the 72 fee days in 2027 you need the QR code, and paying late doubles the fee from €5 ($5.35) to €10 ($10.70).",
+   "section": "Common mistakes"
+  },
+  "36": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day-tripping to Venice without registering.** On the 72 fee days in 2027 you need the QR code, and paying late doubles the fee from €5 ($5.35) to €10 ($10.70).",
+   "section": "Common mistakes"
+  },
+  "37": {
+   "kind": "u",
+   "text": "$100",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**What is the cheapest month to go to Italy?** January for rooms (about $100 a night for two at the low end in Rome) and February for flights from the US ($668 on average on KAYAK).",
+   "section": "Frequently asked questions"
+  },
+  "38": {
+   "kind": "u",
+   "text": "$668",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 668,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**What is the cheapest month to go to Italy?** January for rooms (about $100 a night for two at the low end in Rome) and February for flights from the US ($668 on average on KAYAK).",
+   "section": "Frequently asked questions"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "€5 ($5.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do I have to pay to enter Venice in 2027?** Only as a day-tripper on the 72 fee days from 26 March to 15 August, between 8:30 and 16:30: €5 ($5.35) if you pay by the tenth day before, €10 ($10.70) after. Overnight guests do not pay but must register.",
+   "section": "Frequently asked questions"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do I have to pay to enter Venice in 2027?** Only as a day-tripper on the 72 fee days from 26 March to 15 August, between 8:30 and 16:30: €5 ($5.35) if you pay by the tenth day before, €10 ($10.70) after. Overnight guests do not pay but must register.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "22 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)"
+  }
+ }
+}
