@@ -52,6 +52,9 @@ Krabi Town sits on the river, about 20–25 minutes by road from Ao Nang. It has
 
 Koh Lanta is a long island south of Krabi with wide beaches and a slower pace. Vans with the car ferry run from Ao Nang from about {{p:24}}. Hub of Joys, 300 m from Long Beach, has dorms from {{p:25}}, and Slacklines Hostel from {{p:26}}. It suits couples, families and anyone staying a week or more.
 
+![Klong Nin Beach on Koh Lanta](/images/krabi-koh-lanta.jpg)
+*Klong Nin Beach, Koh Lanta, Krabi, Thailand · Photo: [Fabio Achilli](https://commons.wikimedia.org/w/index.php?curid=145175908), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons*
+
 ## Koh Phi Phi: the party island
 
 Phi Phi Don's village is small, busy and loud at night, with the cheapest dorms in the area: Brightstar Hostel from {{p:27}}, a 3-minute walk from Loh Dalum Beach, and Sweed Dee from {{p:28}}, 2 minutes from the Loh Dalum party area. Ferries from Krabi cost 430–515 baht ({{p:29}}), plus a 20-baht ({{p:30}}) pier fee at Tonsai. Bring cash: Tonsai ATMs charge foreign cards 250–350 baht ({{p:31}}) a withdrawal, and the Maya Bay park fee is 400 baht ({{p:32}}).

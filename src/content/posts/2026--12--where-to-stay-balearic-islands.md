@@ -55,6 +55,9 @@ Sóller and the north coast are beautiful but have few budget beds, and rooms co
 ![Turquoise water and white sand at Cala Galdana, Menorca](/images/balearics-cala-galdana.jpg)
 *Cala Galdana, Menorca, Spain · Photo: [Marzan](https://commons.wikimedia.org/wiki/File:Es_Pas_Vermell.jpg), [CC BY-SA 3.0 ES](https://creativecommons.org/licenses/by-sa/3.0/es/deed.en), via Wikimedia Commons*
 
+![The bay of Sóller with mountains behind, northern Mallorca](/images/balearics-soller.jpg)
+*Bay of Sóller, Mallorca, Spain · Photo: [Barry Lewis](https://commons.wikimedia.org/wiki/File:Soller,_Mallorca,_1999.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons*
+
 ## Ibiza
 
 ### Sant Antoni (San Antonio): cheapest rooms on the island
