@@ -1,0 +1,1120 @@
+{
+ "post": "2026--12--where-to-stay-krabi",
+ "path": "/where-to-stay-krabi.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0704,
+  "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026) and 33.95 baht = $1 (Trading Economics, 11 December 2026)",
+  "date": "2026-12-22"
+ },
+ "checked": "2026-12-22",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "€7 ($7.49)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.49,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Krabi province has dorm beds for under €7 ($7.49) a night, but the same money buys very different trips: a market town, a busy beach strip, a cliff-ringed bay you can only reach by boat, or two islands.",
+   "section": ""
+  },
+  "2": {
+   "kind": "lu",
+   "text": "€8.30 ($8.88)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.3,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.88,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best budget base in Krabi is Ao Nang: hostels from €8.30 ($8.88), a beach, and 100-baht ($2.95) longtail boats to Railay. Krabi Town is cheapest (dorms from €6.37, $6.82) but has no beach; Koh Lanta is the quiet island pick, and Koh Phi Phi the party one.**",
+   "section": ""
+  },
+  "3": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best budget base in Krabi is Ao Nang: hostels from €8.30 ($8.88), a beach, and 100-baht ($2.95) longtail boats to Railay. Krabi Town is cheapest (dorms from €6.37, $6.82) but has no beach; Koh Lanta is the quiet island pick, and Koh Phi Phi the party one.**",
+   "section": ""
+  },
+  "4": {
+   "kind": "l",
+   "text": "€6.37",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.37,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best budget base in Krabi is Ao Nang: hostels from €8.30 ($8.88), a beach, and 100-baht ($2.95) longtail boats to Railay. Krabi Town is cheapest (dorms from €6.37, $6.82) but has no beach; Koh Lanta is the quiet island pick, and Koh Phi Phi the party one.**",
+   "section": ""
+  },
+  "5": {
+   "kind": "u",
+   "text": "$6.82",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6.82,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best budget base in Krabi is Ao Nang: hostels from €8.30 ($8.88), a beach, and 100-baht ($2.95) longtail boats to Railay. Krabi Town is cheapest (dorms from €6.37, $6.82) but has no beach; Koh Lanta is the quiet island pick, and Koh Phi Phi the party one.**",
+   "section": ""
+  },
+  "6": {
+   "kind": "lu",
+   "text": "€8.30 ($8.88)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.3,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.88,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | Ao Nang | Dorm from €8.30 ($8.88) | First trip, beach, boat trips | Airport shuttle bus about €8.50 ($9.10) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "1",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting there"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "lu",
+   "text": "€8.50 ($9.10)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9.1,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | Ao Nang | Dorm from €8.30 ($8.88) | First trip, beach, boat trips | Airport shuttle bus about €8.50 ($9.10) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 2,
+    "col": 4,
+    "label": "1",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting there"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "lu",
+   "text": "€6.37 ($6.82)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.37,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6.82,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Krabi Town | Dorm from €6.37 ($6.82) | Lowest prices, food market, bus hub | Taxi or bus from the airport |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "2",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting there"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "lu",
+   "text": "€6.64 ($7.11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.64,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.11,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Koh Lanta | Dorm from €6.64 ($7.11) | Quiet beaches, longer stays | Van and car ferry from about $8.45 |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "3",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting there"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "u",
+   "text": "$8.45",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 8.45,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Koh Lanta | Dorm from €6.64 ($7.11) | Quiet beaches, longer stays | Van and car ferry from about $8.45 |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 4,
+    "col": 4,
+    "label": "3",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting there"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "lu",
+   "text": "€3.46 ($3.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.46,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Koh Phi Phi | Dorm from €3.46 ($3.70) | Nightlife, snorkelling trips | Ferry from Krabi 430–515 baht ($13–15) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "4",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting there"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "u",
+   "text": "$13–15",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Koh Phi Phi | Dorm from €3.46 ($3.70) | Nightlife, snorkelling trips | Ferry from Krabi 430–515 baht ($13–15) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 5,
+    "col": 4,
+    "label": "4",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting there"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "lu",
+   "text": "€17.71 ($18.96)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17.71,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 18.96,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Railay and Tonsai | Dorm from €17.71 ($18.96) | Climbing, cliffs, no cars | Longtail boat 100 baht ($2.95) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 6,
+    "col": 2,
+    "label": "5",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting there"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Railay and Tonsai | Dorm from €17.71 ($18.96) | Climbing, cliffs, no cars | Longtail boat 100 baht ($2.95) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 6,
+    "col": 4,
+    "label": "5",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting there"
+    ],
+    "total": false
+   }
+  },
+  "15": {
+   "kind": "lu",
+   "text": "€8.50 ($9.10)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9.1,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Ao Nang is Krabi's main beach town, with the most hostels and the boats to Railay and the islands. The shuttle bus from Krabi airport is about €8.50 ($9.10); a taxi is about 600 baht ($17.67) for up to three or four people.",
+   "section": "Ao Nang: the best all-round base"
+  },
+  "16": {
+   "kind": "u",
+   "text": "$17.67",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 17.67,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Ao Nang is Krabi's main beach town, with the most hostels and the boats to Railay and the islands. The shuttle bus from Krabi airport is about €8.50 ($9.10); a taxi is about 600 baht ($17.67) for up to three or four people.",
+   "section": "Ao Nang: the best all-round base"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€8.30 ($8.88)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.3,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.88,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Cheapest:** KOKO Party Hostel, near Ao Nang Beach, dorms from €8.30 ($8.88), with free breakfast.",
+   "section": "Ao Nang: the best all-round base"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€9.69 ($10.37)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 9.69,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.37,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Best rated:** Nomads Ao Nang Beach, about 600 m from Ao Nang and Nopparat Thara beaches, dorms from €9.69 ($10.37), rated 9.7 from 3,724 reviews.",
+   "section": "Ao Nang: the best all-round base"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€12.10 ($12.95)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12.1,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Quieter option:** Pop-in Hostel Aonang, dorms from €12.10 ($12.95) and private rooms from €13.31 ($14.25).",
+   "section": "Ao Nang: the best all-round base"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€13.31 ($14.25)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 13.31,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14.25,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Quieter option:** Pop-in Hostel Aonang, dorms from €12.10 ($12.95) and private rooms from €13.31 ($14.25).",
+   "section": "Ao Nang: the best all-round base"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€6.37 ($6.82)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.37,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6.82,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Krabi Town sits on the river, about 20–25 minutes by road from Ao Nang. It has the province's lowest prices: Leisure Hostel has dorms from €6.37 ($6.82) and private rooms from €6.23 ($6.67), and Hogwortz Hostel dorms from €8.03 ($8.60). Pak-Up Hostel, Krabi's original backpacker hostel, is in the centre with 7,436 reviews. Stay here to save money or to catch an early bus; go to Ao Nang for the bea",
+   "section": "Krabi Town: cheapest beds, no beach"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€6.23 ($6.67)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.23,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6.67,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Krabi Town sits on the river, about 20–25 minutes by road from Ao Nang. It has the province's lowest prices: Leisure Hostel has dorms from €6.37 ($6.82) and private rooms from €6.23 ($6.67), and Hogwortz Hostel dorms from €8.03 ($8.60). Pak-Up Hostel, Krabi's original backpacker hostel, is in the centre with 7,436 reviews. Stay here to save money or to catch an early bus; go to Ao Nang for the bea",
+   "section": "Krabi Town: cheapest beds, no beach"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€8.03 ($8.60)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.03,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Krabi Town sits on the river, about 20–25 minutes by road from Ao Nang. It has the province's lowest prices: Leisure Hostel has dorms from €6.37 ($6.82) and private rooms from €6.23 ($6.67), and Hogwortz Hostel dorms from €8.03 ($8.60). Pak-Up Hostel, Krabi's original backpacker hostel, is in the centre with 7,436 reviews. Stay here to save money or to catch an early bus; go to Ao Nang for the bea",
+   "section": "Krabi Town: cheapest beds, no beach"
+  },
+  "24": {
+   "kind": "u",
+   "text": "$8.45",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 8.45,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Koh Lanta is a long island south of Krabi with wide beaches and a slower pace. Vans with the car ferry run from Ao Nang from about $8.45. Hub of Joys, 300 m from Long Beach, has dorms from €6.64 ($7.11), and Slacklines Hostel from €8.30 ($8.88). It suits couples, families and anyone staying a week or more.",
+   "section": "Koh Lanta: the quiet island"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€6.64 ($7.11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.64,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.11,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Koh Lanta is a long island south of Krabi with wide beaches and a slower pace. Vans with the car ferry run from Ao Nang from about $8.45. Hub of Joys, 300 m from Long Beach, has dorms from €6.64 ($7.11), and Slacklines Hostel from €8.30 ($8.88). It suits couples, families and anyone staying a week or more.",
+   "section": "Koh Lanta: the quiet island"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€8.30 ($8.88)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.3,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.88,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Koh Lanta is a long island south of Krabi with wide beaches and a slower pace. Vans with the car ferry run from Ao Nang from about $8.45. Hub of Joys, 300 m from Long Beach, has dorms from €6.64 ($7.11), and Slacklines Hostel from €8.30 ($8.88). It suits couples, families and anyone staying a week or more.",
+   "section": "Koh Lanta: the quiet island"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "€3.46 ($3.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.46,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Phi Phi Don's village is small, busy and loud at night, with the cheapest dorms in the area: Brightstar Hostel from €3.46 ($3.70), a 3-minute walk from Loh Dalum Beach, and Sweed Dee from €12.46 ($13.34), 2 minutes from the Loh Dalum party area. Ferries from Krabi cost 430–515 baht ($13–15), plus a 20-baht ($0.60) pier fee at Tonsai. Bring cash: Tonsai ATMs charge foreign cards 250–350 baht ($7–10",
+   "section": "Koh Phi Phi: the party island"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "€12.46 ($13.34)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12.46,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13.34,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Phi Phi Don's village is small, busy and loud at night, with the cheapest dorms in the area: Brightstar Hostel from €3.46 ($3.70), a 3-minute walk from Loh Dalum Beach, and Sweed Dee from €12.46 ($13.34), 2 minutes from the Loh Dalum party area. Ferries from Krabi cost 430–515 baht ($13–15), plus a 20-baht ($0.60) pier fee at Tonsai. Bring cash: Tonsai ATMs charge foreign cards 250–350 baht ($7–10",
+   "section": "Koh Phi Phi: the party island"
+  },
+  "29": {
+   "kind": "u",
+   "text": "$13–15",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Phi Phi Don's village is small, busy and loud at night, with the cheapest dorms in the area: Brightstar Hostel from €3.46 ($3.70), a 3-minute walk from Loh Dalum Beach, and Sweed Dee from €12.46 ($13.34), 2 minutes from the Loh Dalum party area. Ferries from Krabi cost 430–515 baht ($13–15), plus a 20-baht ($0.60) pier fee at Tonsai. Bring cash: Tonsai ATMs charge foreign cards 250–350 baht ($7–10",
+   "section": "Koh Phi Phi: the party island"
+  },
+  "30": {
+   "kind": "u",
+   "text": "$0.60",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 0.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Phi Phi Don's village is small, busy and loud at night, with the cheapest dorms in the area: Brightstar Hostel from €3.46 ($3.70), a 3-minute walk from Loh Dalum Beach, and Sweed Dee from €12.46 ($13.34), 2 minutes from the Loh Dalum party area. Ferries from Krabi cost 430–515 baht ($13–15), plus a 20-baht ($0.60) pier fee at Tonsai. Bring cash: Tonsai ATMs charge foreign cards 250–350 baht ($7–10",
+   "section": "Koh Phi Phi: the party island"
+  },
+  "31": {
+   "kind": "u",
+   "text": "$7–10",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Phi Phi Don's village is small, busy and loud at night, with the cheapest dorms in the area: Brightstar Hostel from €3.46 ($3.70), a 3-minute walk from Loh Dalum Beach, and Sweed Dee from €12.46 ($13.34), 2 minutes from the Loh Dalum party area. Ferries from Krabi cost 430–515 baht ($13–15), plus a 20-baht ($0.60) pier fee at Tonsai. Bring cash: Tonsai ATMs charge foreign cards 250–350 baht ($7–10",
+   "section": "Koh Phi Phi: the party island"
+  },
+  "32": {
+   "kind": "u",
+   "text": "$12",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Phi Phi Don's village is small, busy and loud at night, with the cheapest dorms in the area: Brightstar Hostel from €3.46 ($3.70), a 3-minute walk from Loh Dalum Beach, and Sweed Dee from €12.46 ($13.34), 2 minutes from the Loh Dalum party area. Ferries from Krabi cost 430–515 baht ($13–15), plus a 20-baht ($0.60) pier fee at Tonsai. Bring cash: Tonsai ATMs charge foreign cards 250–350 baht ($7–10",
+   "section": "Koh Phi Phi: the party island"
+  },
+  "33": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Railay is about 3 km from Ao Nang but has no road: you arrive by longtail boat, 100 baht ($2.95) each way, with 50 baht ($1.47) extra after 6 pm. Beds cost more than in Ao Nang. Blanco Hideout on Railay East is Railay's only hostel, with dorms from €17.71 ($18.96); next door at Tonsai, Chill Out Bar and Bungalows has private bungalows from €9 ($9.63). Stay a night or two for the sunsets and climbi",
+   "section": "Railay and Tonsai: cliffs, climbing, no road"
+  },
+  "34": {
+   "kind": "u",
+   "text": "$1.47",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1.47,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Railay is about 3 km from Ao Nang but has no road: you arrive by longtail boat, 100 baht ($2.95) each way, with 50 baht ($1.47) extra after 6 pm. Beds cost more than in Ao Nang. Blanco Hideout on Railay East is Railay's only hostel, with dorms from €17.71 ($18.96); next door at Tonsai, Chill Out Bar and Bungalows has private bungalows from €9 ($9.63). Stay a night or two for the sunsets and climbi",
+   "section": "Railay and Tonsai: cliffs, climbing, no road"
+  },
+  "35": {
+   "kind": "lu",
+   "text": "€17.71 ($18.96)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17.71,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 18.96,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Railay is about 3 km from Ao Nang but has no road: you arrive by longtail boat, 100 baht ($2.95) each way, with 50 baht ($1.47) extra after 6 pm. Beds cost more than in Ao Nang. Blanco Hideout on Railay East is Railay's only hostel, with dorms from €17.71 ($18.96); next door at Tonsai, Chill Out Bar and Bungalows has private bungalows from €9 ($9.63). Stay a night or two for the sunsets and climbi",
+   "section": "Railay and Tonsai: cliffs, climbing, no road"
+  },
+  "36": {
+   "kind": "lu",
+   "text": "€9 ($9.63)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9.63,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Railay is about 3 km from Ao Nang but has no road: you arrive by longtail boat, 100 baht ($2.95) each way, with 50 baht ($1.47) extra after 6 pm. Beds cost more than in Ao Nang. Blanco Hideout on Railay East is Railay's only hostel, with dorms from €17.71 ($18.96); next door at Tonsai, Chill Out Bar and Bungalows has private bungalows from €9 ($9.63). Stay a night or two for the sunsets and climbi",
+   "section": "Railay and Tonsai: cliffs, climbing, no road"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "€9.69 ($10.37)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 9.69,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.37,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "1. **Nomads Ao Nang Beach:** dorms from €9.69 ($10.37), rated 9.7 from 3,724 reviews, near two beaches.",
+   "section": "Three budget picks"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "€6.23 ($6.67)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.23,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6.67,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "2. **Leisure Hostel, Krabi Town:** private rooms from €6.23 ($6.67), the cheapest private room in our search.",
+   "section": "Three budget picks"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "€6.64 ($7.11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.64,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.11,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "3. **Hub of Joys, Koh Lanta:** dorms from €6.64 ($7.11), 300 m from Long Beach.",
+   "section": "Three budget picks"
+  },
+  "40": {
+   "kind": "u",
+   "text": "$23.56",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 23.56,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Use the shared longtail, not a private boat.** A private longtail is about 800 baht ($23.56) one way, against 100 baht ($2.95) shared.",
+   "section": "How to save on Krabi beds"
+  },
+  "41": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Use the shared longtail, not a private boat.** A private longtail is about 800 baht ($23.56) one way, against 100 baht ($2.95) shared.",
+   "section": "How to save on Krabi beds"
+  },
+  "42": {
+   "kind": "l",
+   "text": "€6.37",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.37,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is it better to stay in Ao Nang or Krabi Town?** Ao Nang for the beach and boats; Krabi Town for the lowest prices (dorms from €6.37, $6.82) and early buses.",
+   "section": "Frequently asked questions"
+  },
+  "43": {
+   "kind": "u",
+   "text": "$6.82",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 6.82,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is it better to stay in Ao Nang or Krabi Town?** Ao Nang for the beach and boats; Krabi Town for the lowest prices (dorms from €6.37, $6.82) and early buses.",
+   "section": "Frequently asked questions"
+  },
+  "44": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How do I get from Ao Nang to Railay?** By shared longtail boat, 100 baht ($2.95) each way, 50 baht more after 6 pm. There is no road.",
+   "section": "Frequently asked questions"
+  },
+  "45": {
+   "kind": "l",
+   "text": "€3.46",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.46,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Koh Phi Phi or Koh Lanta better on a budget?** Phi Phi has the cheapest dorms (from €3.46, $3.70) but ATM and park fees; Lanta has quieter, cheap beachside hostels from €6.64 ($7.11).",
+   "section": "Frequently asked questions"
+  },
+  "46": {
+   "kind": "u",
+   "text": "$3.70",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 3.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Koh Phi Phi or Koh Lanta better on a budget?** Phi Phi has the cheapest dorms (from €3.46, $3.70) but ATM and park fees; Lanta has quieter, cheap beachside hostels from €6.64 ($7.11).",
+   "section": "Frequently asked questions"
+  },
+  "47": {
+   "kind": "lu",
+   "text": "€6.64 ($7.11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.64,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.11,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Koh Phi Phi or Koh Lanta better on a budget?** Phi Phi has the cheapest dorms (from €3.46, $3.70) but ATM and park fees; Lanta has quieter, cheap beachside hostels from €6.64 ($7.11).",
+   "section": "Frequently asked questions"
+  },
+  "48": {
+   "kind": "lu",
+   "text": "€8.50 ($9.10)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9.1,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the bus from Krabi airport to Ao Nang?** The shuttle bus is about €8.50 ($9.10); a taxi is about 600 baht ($17.67) for the car.",
+   "section": "Frequently asked questions"
+  },
+  "49": {
+   "kind": "u",
+   "text": "$17.67",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 17.67,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the bus from Krabi airport to Ao Nang?** The shuttle bus is about €8.50 ($9.10); a taxi is about 600 baht ($17.67) for the car.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "22 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026) and 33.95 baht = $1 (Trading Economics, 11 December 2026)"
+  }
+ }
+}
