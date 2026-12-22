@@ -6,7 +6,7 @@ pubDate: "2024-06-10T09:00:00Z"
 updatedDate: "2026-12-22T10:00:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/best-time-to-visit-italy.html"
-heroImage: "/images/italy-val-dorcia.jpg"
+heroImage: "/images/italy-procida.jpg"
 ---
 
 Italy's hotels and campsites counted 85.2 million guest nights in August 2025 and only 17.3 million in November, so the same country holds five times more visitors in one month than in another.
@@ -38,8 +38,8 @@ Hotel prices are Hotel Monitor's low-end nightly price for two adults in Rome (a
 
 Two things the table shows. Rome rooms are not cheapest in August, even though Italians leave the cities: the low-end price is {{p:16}}, the same as March. And the quietest month, November, is also the rainiest, with 9 rain days in Rome.
 
-![Cypress trees and rolling green hills in the Val d'Orcia](/images/italy-val-dorcia.jpg)
-*Val d'Orcia, Tuscany, Italy · Photo: credit added with the photo*
+![Pastel houses and fishing boats at Marina Corricella](/images/italy-procida.jpg)
+*Marina Corricella, Procida, Italy · Photo: [Velvet](https://commons.wikimedia.org/wiki/File:Procida_Marina_Corricella.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
 ## Winter (December to February): the cheapest Italy
 
@@ -52,7 +52,7 @@ What you trade: short days, cold nights (3°C, 38°F, in Rome) and closed coasts
 - **Christmas week:** the low-end Rome price for December check-ins is {{p:19}} a night, but the week around New Year costs more than the rest of the month.
 
 ![Masked figures in costume at the Venice Carnival](/images/italy-venice-carnival.jpg)
-*Venice Carnival, Venice, Italy · Photo: credit added with the photo*
+*Carnival costumes in St Mark's Square, Venice, Italy · Photo: [Naturpuur](https://commons.wikimedia.org/wiki/File:Karneval_in_Venedig_2019,_Markusplatz,_Vendedig,_Italien,_Europ%C3%A4ische_Union.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons*
 
 ## Spring (March to May): the best time for cities
 
@@ -64,7 +64,7 @@ March and April are the value pick. Easter is on 28 March 2027 and Easter Monday
 - **The coast opens:** ferries from Positano to Amalfi start in April, from {{p:24}} one way (positano.com). Capri's landing fee rises from {{p:25}} to {{p:26}} on 1 April; it is already in your ferry ticket.
 
 ![The Roman Forum's columns and ruins in Rome](/images/italy-roman-forum.jpg)
-*Roman Forum, Rome, Italy · Photo: credit added with the photo*
+*Roman Forum, Rome, Italy · Photo: [BeBo86](https://commons.wikimedia.org/wiki/File:Forum_romanum_6k_(5760x2097).jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
 
 ## Summer (June to August): beach season, top prices
 
@@ -82,8 +82,8 @@ September is the best month for the coast: Rome is 27°C (80°F), the sea is sti
 
 November is the quietest month of the year, 17.3 million guest nights, and the second cheapest for Rome rooms at {{p:30}}. It is also the rainiest, with 9 rain days, and the coast ferries have stopped. It suits a museum-and-food trip to Rome, Florence or Bologna.
 
-![The hill town of Orvieto on its rock above the Umbrian countryside](/images/italy-orvieto.jpg)
-*Orvieto, Umbria, Italy · Photo: credit added with the photo*
+![Orvieto Cathedral's striped facade on its square](/images/italy-orvieto.jpg)
+*Orvieto Cathedral, Orvieto, Umbria, Italy · Photo: [trolvag](https://commons.wikimedia.org/wiki/File:05018_Orvieto,_Province_of_Terni,_Italy_-_panoramio_(9).jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
 
 ## Places most visitors miss
 
@@ -94,9 +94,6 @@ These are better off-peak than the big names in peak season.
 - **Bologna.** The food capital of Emilia-Romagna, with covered arcades for rainy November days. It is a fast train from Florence and cheaper to sleep in than Florence or Venice.
 - **Val d'Orcia, Tuscany.** The cypress roads and hill towns (Pienza, Montalcino) that appear on postcards. Best in May, June and October; you need a car or a tour.
 - **The Dolomites.** Italy's mountains have their own seasons: summer hiking from late June to September and skiing in winter, when the cities are empty.
-
-![The three peaks of the Tre Cime di Lavaredo in the Dolomites](/images/italy-dolomites.jpg)
-*Tre Cime di Lavaredo, Dolomites, Italy · Photo: credit added with the photo*
 
 ## Cheapest time to go
 
