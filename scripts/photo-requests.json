@@ -1,1 +1,94 @@
-[{"pexels_ids":[{"id":36687408,"photographer":"anmarinina"},{"id":39550233,"photographer":"pimonphotography"},{"id":34184047,"photographer":"Woramet Thomud"},{"id":36687407,"photographer":"anmarinina"},{"id":4679438,"photographer":"imagestudio"},{"id":11476544,"photographer":"gokudo"},{"id":16141092,"photographer":"Yurix Sardinelly"}],"prefix":"phuket-beach"}]
+[
+ {
+  "pexels_ids": [
+   {
+    "id": 36687408,
+    "photographer": "anmarinina"
+   },
+   {
+    "id": 39550233,
+    "photographer": "pimonphotography"
+   },
+   {
+    "id": 34184047,
+    "photographer": "Woramet Thomud"
+   },
+   {
+    "id": 36687407,
+    "photographer": "anmarinina"
+   },
+   {
+    "id": 4679438,
+    "photographer": "imagestudio"
+   },
+   {
+    "id": 11476544,
+    "photographer": "gokudo"
+   },
+   {
+    "id": 16141092,
+    "photographer": "Yurix Sardinelly"
+   }
+  ],
+  "prefix": "phuket-beach",
+  "results": [
+   {
+    "file": "photo-candidates/phuket-beach-1.jpg",
+    "source": "pexels",
+    "pexels": 36687408,
+    "photographer": "anmarinina",
+    "page": "https://www.pexels.com/photo/36687408/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/phuket-beach-2.jpg",
+    "source": "pexels",
+    "pexels": 39550233,
+    "photographer": "pimonphotography",
+    "page": "https://www.pexels.com/photo/39550233/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/phuket-beach-3.jpg",
+    "source": "pexels",
+    "pexels": 34184047,
+    "photographer": "Woramet Thomud",
+    "page": "https://www.pexels.com/photo/34184047/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/phuket-beach-4.jpg",
+    "source": "pexels",
+    "pexels": 36687407,
+    "photographer": "anmarinina",
+    "page": "https://www.pexels.com/photo/36687407/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/phuket-beach-5.jpg",
+    "source": "pexels",
+    "pexels": 4679438,
+    "photographer": "imagestudio",
+    "page": "https://www.pexels.com/photo/4679438/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/phuket-beach-6.jpg",
+    "source": "pexels",
+    "pexels": 11476544,
+    "photographer": "gokudo",
+    "page": "https://www.pexels.com/photo/11476544/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/phuket-beach-7.jpg",
+    "source": "pexels",
+    "pexels": 16141092,
+    "photographer": "Yurix Sardinelly",
+    "page": "https://www.pexels.com/photo/16141092/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
+ }
+]
