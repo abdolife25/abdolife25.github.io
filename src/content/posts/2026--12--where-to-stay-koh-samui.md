@@ -5,7 +5,7 @@ description: "Where to stay on Koh Samui, Koh Phangan and Koh Tao on a budget: a
 pubDate: "2026-12-22T16:30:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/where-to-stay-koh-samui.html"
-heroImage: "/images/samui-lamai.jpg"
+heroImage: "/images/samui-ang-thong.jpg"
 ---
 
 Koh Samui has the dearest hostels of the three Gulf islands, yet one of them charges {{p:1}} for a dorm bed and another {{p:2}}. The beach you pick changes the bill more than the island does.
@@ -27,8 +27,10 @@ Koh Samui has the dearest hostels of the three Gulf islands, yet one of them cha
 | 5 | Chaweng | Koh Samui | Dorm from {{p:13}} | Busiest beach, nightlife, shops |
 | 6 | Haad Rin | Koh Phangan | Dorm from {{p:14}} | Full Moon Party |
 
-![Lamai Beach on Koh Samui with palm trees](/images/samui-lamai.jpg)
-*Lamai Beach, Koh Samui, Thailand · Photo: [Fabio Achilli](https://commons.wikimedia.org/wiki/File:Lamai_Beach,_Koh_Samui_(48107374183).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons*
+![Forested islands of Ang Thong National Marine Park seen from a viewpoint](/images/samui-ang-thong.jpg)
+*Ang Thong National Marine Park, near Koh Samui, Thailand · Photo: [Arif Khan](https://www.pexels.com/photo/39910207/) on [Pexels](https://www.pexels.com)*
+
+Ang Thong National Marine Park, a group of 42 islands off Samui, is the classic day trip from any Gulf island base. **Go for the day:** the [Ang Thong speedboat tour from Koh Samui](/go/k/ang-thong-marine-park.html?s=where-to-stay-koh-samui) (Klook) includes snorkelling, kayaking and lunch.
 
 ## Koh Samui
 
@@ -37,6 +39,9 @@ Samui has the most choice and the most expensive hostels in the Gulf: beachfront
 ### Lamai: the best budget beach on Samui
 
 Lamai is the beach town south of Chaweng on Samui's east coast. Kerton Hostel has dorms from {{p:16}}, rated 9.9 from 466 reviews, near the Sunday Lamai Night Market and the Grandfather's and Grandmother's Rocks.
+
+![Lamai Beach on Koh Samui with palm trees](/images/samui-lamai.jpg)
+*Lamai Beach, Koh Samui, Thailand · Photo: [Fabio Achilli](https://commons.wikimedia.org/wiki/File:Lamai_Beach,_Koh_Samui_(48107374183).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons*
 
 ### Chaweng: busiest beach, cheaper one street back
 
@@ -75,6 +80,8 @@ Sairee is Koh Tao's main beach, with restaurants, bars and dive schools. Nomads 
 
 ![Sairee Beach on Koh Tao](/images/samui-koh-tao-sairee.jpg)
 *Sairee Beach, Koh Tao, Thailand · Photo: [Fabio Achilli](https://commons.wikimedia.org/wiki/File:Sairee_Beach,_Koh_Tao_(48114229343).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons*
+
+**The island next door:** Koh Nang Yuan is three islets joined by a sandbar off Koh Tao. The [Koh Tao and Koh Nang Yuan snorkelling tour](/go/k/koh-nang-yuan-snorkel.html?s=where-to-stay-koh-samui) (Klook) includes the climb to its viewpoint.
 
 ## Getting between the islands
 

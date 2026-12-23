@@ -1,12 +1,12 @@
 ---
-title: "Best (and Cheapest) Time to Visit Italy: Month by Month, Region by Region"
-seoTitle: "Best Time to Visit Italy 2027: By Month, Region and Budget"
-description: "Best time to visit Italy in 2027 by month and region: Rome room prices, flights, crowds, beach and ski seasons, Venice fee days and the cheapest months."
+title: "Best Time to Visit Italy in 2027: The Best Time of Year and the Cheapest Months"
+seoTitle: "Best Time to Visit Italy in 2027 (and the Cheapest Months)"
+description: "Best time to visit Italy in 2027: the best time of year for cities, coast and mountains, the cheapest months, Rome room prices, flights and Venice fees."
 pubDate: "2024-06-10T09:00:00Z"
 updatedDate: "2026-12-22T10:00:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/best-time-to-visit-italy.html"
-heroImage: "/images/italy-procida.jpg"
+heroImage: "/images/italy-positano.jpg"
 ---
 
 Italy's hotels and campsites counted 85.2 million guest nights in August 2025 and only 17.3 million in November, so the same country holds five times more visitors in one month than in another.
@@ -90,6 +90,11 @@ March and April are the value pick. Easter is on 28 March 2027 and Easter Monday
 - **Venice access fee:** day-trippers pay on 72 days in 2027, from Good Friday, 26 March, to 15 August, between 8:30 and 16:30. It is {{p:22}} if paid by midnight on the tenth day before your visit and {{p:23}} after that. You do not pay if you sleep in Venice, but you still register. Check the official calendar before you book a day trip.
 - **The coast opens:** ferries from Positano to Amalfi start in April, from {{p:24}} one way (positano.com). Capri's landing fee rises from {{p:25}} to {{p:26}} on 1 April; it is already in your ferry ticket.
 
+![Positano's pastel houses climbing the cliffs above its beach](/images/italy-positano.jpg)
+*Positano, Amalfi Coast, Italy · Photo: [K](https://www.pexels.com/photo/town-on-sea-shore-12464291/) on [Pexels](https://www.pexels.com)*
+
+**See it from the sea:** the [half-day boat and snorkelling tour from Amalfi to Positano](/go/t/amalfi-positano-boat.html?s=best-time-to-visit-italy) (Tiqets) passes the coast's caves and hidden beaches in four hours.
+
 ![The Roman Forum's columns and ruins in Rome](/images/italy-roman-forum.jpg)
 *Roman Forum, Rome, Italy · Photo: [BeBo86](https://commons.wikimedia.org/wiki/File:Forum_romanum_6k_(5760x2097).jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
 
@@ -103,9 +108,19 @@ Summer is worth it for the sea, not the cities. If you go:
 - 15 August (Ferragosto) is a national holiday; many city shops and restaurants close for the week around it. The Vatican Museums close on 14 and 15 August.
 - For beaches, see our [best beaches in Italy](/best-beaches-in-italy.html): several of the famous ones need a booking in summer.
 
+![Manarola's coloured houses on a cliff above the sea](/images/italy-manarola.jpg)
+*Manarola, Cinque Terre, Liguria, Italy · Photo: [Attila Pergel](https://www.pexels.com/photo/view-of-houses-on-a-cliff-in-manarola-cinque-terre-italy-11853878/) on [Pexels](https://www.pexels.com)*
+
+Like the rest of the coast, the Cinque Terre's five cliff villages are at their fullest from June to August. **Go in a day:** [Cinque Terre day trips from La Spezia](/go/t/cinque-terre-day-trips.html?s=best-time-to-visit-italy) (Tiqets) cover the villages by train or boat.
+
 ## Autumn (September to November): the best balance
 
 September is the best month for the coast: Rome is 27°C (80°F), the sea is still warm and guest nights fall to 52.4 million. October is the best all-round month: 22°C (72°F), like May, with 32.6 million guest nights and a {{p:29}} low-end Rome room.
+
+![The Tre Cime di Lavaredo above the Rienza valley in the Dolomites](/images/italy-dolomites-tre-cime.jpg)
+*Tre Cime di Lavaredo, Dolomites, Italy · Photo: [Ximonic (Simo Räsänen)](https://commons.wikimedia.org/wiki/File:Valle_della_Rienza_and_Tre_Cime_di_Lavaredo_from_Alpe_Specie,_Val_Pusteria,_Trentino-Alto_Adige,_Italy,_2025_October.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
+September is also the best hiking month in the Dolomites, before the mountain huts close in late September.
 
 November is the quietest month of the year, 17.3 million guest nights, and the second cheapest for Rome rooms at {{p:30}}. It is also the rainiest, with 9 rain days, and the coast ferries have stopped. It suits a museum-and-food trip to Rome, Florence or Bologna.
 

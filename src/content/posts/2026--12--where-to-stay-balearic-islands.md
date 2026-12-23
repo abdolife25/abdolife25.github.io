@@ -5,7 +5,7 @@ description: "Where to stay in Mallorca, Ibiza and Menorca on a budget: best are
 pubDate: "2026-12-22T15:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/where-to-stay-balearic-islands.html"
-heroImage: "/images/balearics-palma-old-town.jpg"
+heroImage: "/images/balearics-cala-macarella.jpg"
 ---
 
 Palma has 30 hostels on Hostelworld; Menorca has almost no dorm beds at all. Where you sleep decides your Balearic budget more than anything else you spend on.
@@ -40,6 +40,11 @@ Palma is where the Balearic budget works best. Most of Mallorca's hostels are he
 - **Santa Catalina:** west of the Old Town and one of Palma's most popular areas for food and nightlife. Urban Hostel Palma has dorms from {{p:18}} and private rooms from {{p:19}}.
 - **Who it suits:** first-time visitors, solo travellers and anyone without a car.
 
+![Palma Cathedral's Gothic front above the old sea wall](/images/balearics-palma-cathedral.jpg)
+*Palma Cathedral (La Seu), Palma, Mallorca, Spain · Photo: [Wolfgang Weiser](https://www.pexels.com/photo/palma-cathedral-in-mallorca-spain-19092969/) on [Pexels](https://www.pexels.com)*
+
+**In the Old Town:** [Palma Cathedral tickets](/go/t/palma-cathedral.html?s=where-to-stay-balearic-islands) (Tiqets). La Seu is the Gothic cathedral you see from the seafront.
+
 ### El Terreno: cheaper and closer to the sea
 
 El Terreno is a historic quarter close to the seafront, about 2.5 km from the centre, with plenty of places to eat. We Hostel Palma has dorms from {{p:20}} and private rooms from {{p:21}}. It is quieter at night than the Old Town.
@@ -52,11 +57,10 @@ About 11 km east of the centre, along a long sandy bay. This is where the cheape
 
 Sóller and the north coast are beautiful but have few budget beds, and rooms cost more than in Palma. Visit as day trips by TIB bus from Palma, or stay one night. Near Alcúdia and Muro, the cheapest private room we found was {{p:24}} at a small B&B.
 
-![Turquoise water and white sand at Cala Galdana, Menorca](/images/balearics-cala-galdana.jpg)
-*Cala Galdana, Menorca, Spain · Photo: [Marzan](https://commons.wikimedia.org/wiki/File:Es_Pas_Vermell.jpg), [CC BY-SA 3.0 ES](https://creativecommons.org/licenses/by-sa/3.0/es/deed.en), via Wikimedia Commons*
-
 ![The bay of Sóller with mountains behind, northern Mallorca](/images/balearics-soller.jpg)
 *Bay of Sóller, Mallorca, Spain · Photo: [Barry Lewis](https://commons.wikimedia.org/wiki/File:Soller,_Mallorca,_1999.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons*
+
+**The scenic way to Sóller:** the wooden [Sóller train](/go/t/tren-soller.html?s=where-to-stay-balearic-islands) (Tiqets) has run from Palma since 1912.
 
 ## Ibiza
 
@@ -76,6 +80,14 @@ Ibiza Town has Dalt Vila, the walled old town, and the port for Formentera (abou
 ### Ciutadella: the budget base for Menorca's coves
 
 Menorca has almost no dorms: every budget bed we found was a private room. Ciutadella, the old capital on the west coast, has the most of them, such as Hotel Cala Bona-Mar Blava in the town centre from {{p:33}}. Island buses cost about {{p:34}} end to end, and the shuttle to Cala Macarelleta from Ciutadella is about {{p:35}}. It suits couples and slower trips.
+
+![Turquoise water in the pine-fringed cove of Cala Macarella, Menorca](/images/balearics-cala-macarella.jpg)
+*Cala Macarella, Ciutadella, Menorca, Spain · Photo: [Annalise Tingler](https://www.pexels.com/photo/scenic-beach-at-ciutadella-de-menorca-spain-33667441/) on [Pexels](https://www.pexels.com)*
+
+Cala Macarella sits next to Cala Macarelleta, where the Ciutadella shuttle stops. **Reach the coves by sea:** [Menorca boat trips](/go/t/menorca-boat-trips.html?s=where-to-stay-balearic-islands) (Tiqets) cruise the island's coast.
+
+![Turquoise water and white sand at Cala Galdana, Menorca](/images/balearics-cala-galdana.jpg)
+*Cala Galdana, Menorca, Spain · Photo: [Marzan](https://commons.wikimedia.org/wiki/File:Es_Pas_Vermell.jpg), [CC BY-SA 3.0 ES](https://creativecommons.org/licenses/by-sa/3.0/es/deed.en), via Wikimedia Commons*
 
 ![Ciutadella's harbour with boats and the old town above](/images/balearics-ciutadella.jpg)
 *Ciutadella harbour, Menorca, Spain · Photo: [LANOEL](https://commons.wikimedia.org/wiki/File:Ciudadela,_en_Menorca_(Baleares,_Espa%C3%B1a).jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*

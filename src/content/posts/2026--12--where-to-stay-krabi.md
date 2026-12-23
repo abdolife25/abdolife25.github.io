@@ -5,7 +5,7 @@ description: "Where to stay in Krabi on a budget: Ao Nang, Krabi Town, Railay, K
 pubDate: "2026-12-22T16:00:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/where-to-stay-krabi.html"
-heroImage: "/images/krabi-railay.jpg"
+heroImage: "/images/krabi-limestone-cliff.jpg"
 ---
 
 Krabi province has dorm beds for under {{p:1}} a night, but the same money buys very different trips: a market town, a busy beach strip, a cliff-ringed bay you can only reach by boat, or two islands.
@@ -26,8 +26,8 @@ Krabi province has dorm beds for under {{p:1}} a night, but the same money buys 
 | 4 | Koh Phi Phi | Dorm from {{p:11}} | Nightlife, snorkelling trips | Ferry from Krabi 430–515 baht ({{p:12}}) |
 | 5 | Railay and Tonsai | Dorm from {{p:13}} | Climbing, cliffs, no cars | Longtail boat 100 baht ({{p:14}}) |
 
-![Limestone towers rising from the sea at Railay](/images/krabi-railay.jpg)
-*Railay, Krabi, Thailand · Photo: [Vyacheslav Argenberg](https://commons.wikimedia.org/wiki/File:Railay,_Krabi,_Thailand.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons*
+![A sheer limestone tower rising from turquoise water in Krabi](/images/krabi-limestone-cliff.jpg)
+*Limestone sea cliff, Krabi, Thailand · Photo: [mas](https://www.pexels.com/photo/33753316/) on [Pexels](https://www.pexels.com)*
 
 ## Ao Nang: the best all-round base
 
@@ -62,9 +62,16 @@ Phi Phi Don's village is small, busy and loud at night, with the cheapest dorms 
 ![Longtail boats in the turquoise water of Maya Bay](/images/krabi-maya-bay.jpg)
 *Maya Bay, Koh Phi Phi Leh, Thailand · Photo: [Diego Delso](https://commons.wikimedia.org/wiki/File:Playa_Maya,_Ko_Phi_Phi,_Tailandia,_2013-08-19,_DD_13.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
 
+**Maya Bay without moving hotels:** the [Phi Phi Islands and Maya Bay day tour from Krabi](/go/k/phi-phi-day-tour-krabi.html?s=where-to-stay-krabi) (Klook) does it as a day trip from the mainland.
+
 ## Railay and Tonsai: cliffs, climbing, no road
 
 Railay is about 3 km from Ao Nang but has no road: you arrive by longtail boat, 100 baht ({{p:33}}) each way, with 50 baht ({{p:34}}) extra after 6 pm. Beds cost more than in Ao Nang. Blanco Hideout on Railay East is Railay's only hostel, with dorms from {{p:35}}; next door at Tonsai, Chill Out Bar and Bungalows has private bungalows from {{p:36}}. Stay a night or two for the sunsets and climbing, not a week.
+
+![Limestone towers rising from the sea at Railay](/images/krabi-railay.jpg)
+*Railay, Krabi, Thailand · Photo: [Vyacheslav Argenberg](https://commons.wikimedia.org/wiki/File:Railay,_Krabi,_Thailand.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons*
+
+**See Railay from the water:** the [4 Islands day tour](/go/k/krabi-4-islands.html?s=where-to-stay-krabi) (Klook) stops at Phra Nang Cave Beach on the Railay peninsula, then Chicken Island, Poda and Tup.
 
 ## Three budget picks
 
