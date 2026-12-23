@@ -5,7 +5,7 @@ description: "Where to stay in Phuket on a budget: Phuket Old Town, Kata and Kar
 pubDate: "2026-12-23T14:00:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/where-to-stay-phuket.html"
-heroImage: "/images/phuket-big-buddha.jpg"
+heroImage: "/images/phuket-patong-beach-aerial.jpg"
 ---
 
 Phuket is Thailand's biggest island, and where you sleep decides your whole trip: a dorm near the beach at Kata costs {{p:1}}, the same bed in a Patong party hostel {{p:2}}.
@@ -54,6 +54,11 @@ The Smart Bus from the airport stops at Karon and Kata for 100 baht ({{p:28}}). 
 
 **Who it suits:** beach days, families on a budget and travellers who want to sleep at night.
 
+![Waves rolling onto Kata Noi Beach below a green headland](/images/phuket-kata-noi.jpg)
+*Kata Noi Beach, Phuket, Thailand · Photo: [Woramet Thomud](https://www.pexels.com/photo/34184047/) on [Pexels](https://www.pexels.com)*
+
+**Sleep near Kata and Karon:** [compare Kata and Karon hostels on Hostelworld](/go/hostelworld.html?s=where-to-stay-phuket-kata).
+
 ## Patong: cheap beds, loud nights
 
 Patong is Phuket's busiest beach town, home of Bangla Road. Its party hostels are not the cheapest, but there are bargains a few streets back:
@@ -66,8 +71,10 @@ From the airport, the Smart Bus to Patong is 100 baht ({{p:34}}); a taxi is 700�
 
 **Who it suits:** nightlife first, sleep second.
 
-![Turquoise water and rocks at the end of Patong Beach](/images/phuket-patong.jpg)
-*Patong Beach, Phuket, Thailand · Photo: [Wolfgang Holzem](https://commons.wikimedia.org/wiki/File:Patong_Beach_(1).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+![Aerial view of the long turquoise curve of Patong Beach and Patong town](/images/phuket-patong-beach-aerial.jpg)
+*Patong Beach, Phuket, Thailand · Photo: [pimonphotography](https://www.pexels.com/photo/39550233/) on [Pexels](https://www.pexels.com)*
+
+**Sleep by Patong Beach:** [compare Patong hostels and dorms on Hostelworld](/go/hostelworld.html?s=where-to-stay-phuket-patong).
 
 ## Rawai: quiet south, long stays
 
