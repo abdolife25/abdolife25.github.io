@@ -2,8 +2,10 @@
 // scripts/photo-requests.json holds a list of requests of two kinds:
 //  1. Known photo:  { "pexels": 8385841, "file": "india-humayuns-tomb-delhi.jpg" }
 //     -> public/images/<file>
+//  1b. Pexels candidates by id (no key): { "pexels_ids": [123, {"id":456,"photographer":"Name"}], "prefix": "italy-positano" }
+//      -> photo-candidates/<prefix>-<n>.jpg. Find ids by searching pexels.com (Claude: WebFetch https://www.pexels.com/search/<q>/).
 //  2. Search:       { "search": "Wat Pho Bangkok", "prefix": "thailand-wat-pho", "count": 4, "source": "auto" }
-//     source: "pexels" (needs the PEXELS_API_KEY secret), "commons" (Wikimedia Commons, no key;
+//     source: "pexels" (API if PEXELS_API_KEY is set, else the public search page; Pexels paused new keys Dec 2026), "commons" (Wikimedia Commons, no key;
 //     only CC0, public domain, CC BY and CC BY-SA files are kept) or "auto" (default: Pexels first,
 //     then Commons, then Openverse (Flickr and other CC images, commercial use and changes allowed),
 //     to fill up to <count>). "openverse" alone is also accepted. Downloads the top <count> landscape results
@@ -58,6 +60,18 @@ async function openverse(query, count) {
   }
   return out;
 }
+async function pexelsPage(query, count) {
+  const res = await fetch(`https://www.pexels.com/search/${encodeURIComponent(query)}/?orientation=landscape`, { headers: { 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36', 'Accept': 'text/html' } });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const html = await res.text(); const seen = new Set(); const out = [];
+  for (const m of html.matchAll(/\/photo\/([a-z0-9-]*?)-?(\d{5,})\/?/g)) {
+    const id = Number(m[2]); if (seen.has(id)) continue; seen.add(id);
+    out.push({ id, page: `https://www.pexels.com/photo/${m[1] ? m[1] + '-' : ''}${id}/`, photographer: '', alt: (m[1] || '').replace(/-/g, ' ') });
+    if (out.length >= count) break;
+  }
+  if (!out.length) throw new Error('no photos found on the page (it may be blocked)');
+  return out;
+}
 async function save(id, dest) {
   const url = `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=2000`;
   const res = await fetch(url, { headers: { 'User-Agent': 'voyagelo-photo-bot' } });
@@ -70,11 +84,24 @@ await mkdir(path.join(root, 'photo-candidates'), { recursive: true });
 for (const r of list) {
   if (r.status === 'done') continue;
   try {
-    if (r.search) {
+    if (Array.isArray(r.pexels_ids)) {
+      // Candidates by Pexels photo id: no API key needed. Each entry is an id or {id, photographer, page, alt}.
+      if (!slug.test(r.prefix || '')) throw new Error('bad prefix');
+      r.results = []; let n = 0;
+      for (const e of r.pexels_ids.slice(0, 10)) {
+        const o = typeof e === 'object' ? e : { id: e }; const id = Number(o.id);
+        if (!Number.isInteger(id)) continue;
+        const file = `${r.prefix}-${++n}.jpg`;
+        try { await save(id, path.join(root, 'photo-candidates', file)); } catch (err) { n--; continue; }
+        r.results.push({ file: `photo-candidates/${file}`, source: 'pexels', pexels: id, photographer: o.photographer || '', page: o.page || `https://www.pexels.com/photo/${id}/`, alt: o.alt || '' });
+        got++;
+      }
+      if (!r.results.length) throw new Error('no Pexels id could be downloaded');
+      r.status = 'done';
+    } else if (r.search) {
       if (!slug.test(r.prefix || '')) throw new Error('bad prefix');
       const count = Math.min(Math.max(Number(r.count) || 4, 1), 10);
-      // Pexels stopped issuing new API keys (Dec 2026) and this repo has none: a "pexels" search falls back to auto (Commons, then Openverse).
-      const src = (r.source === 'pexels' && !KEY) ? 'auto' : (r.source || 'auto');
+      const src = r.source || 'auto';
       r.results = []; const notes = [];
       let n = 0;
       if ((src === 'pexels' || src === 'auto') && KEY) {
@@ -87,6 +114,16 @@ for (const r of list) {
           r.results.push({ file: `photo-candidates/${file}`, source: 'pexels', pexels: p.id, photographer: p.photographer, photographer_url: p.photographer_url, page: p.url, alt: p.alt || '' });
           got++;
         }
+      } else if (src === 'pexels' || src === 'auto') {
+        // No API key (Pexels paused new keys in Dec 2026): read the public search page instead.
+        try {
+          for (const p of await pexelsPage(r.search, count)) {
+            const file = `${r.prefix}-${++n}.jpg`;
+            try { await save(p.id, path.join(root, 'photo-candidates', file)); } catch (e) { n--; continue; }
+            r.results.push({ file: `photo-candidates/${file}`, source: 'pexels', pexels: p.id, photographer: p.photographer, page: p.page, alt: p.alt });
+            got++;
+          }
+        } catch (e) { notes.push(`Pexels page: ${e.message || e}`); }
       }
       if ((src === 'commons' || src === 'auto') && r.results.length < count) {
         for (const c of await commons(r.search, count - r.results.length)) {
