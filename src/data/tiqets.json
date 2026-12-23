@@ -673,5 +673,19 @@
    "Cinque Terre day trip"
   ],
   "url": "https://www.tiqets.com/en/cinque-terre-day-trips-l215314/?partner=voyagelo-192223"
+ },
+ "pompeii": {
+  "name": "Pompeii",
+  "city": "Pompeii",
+  "country": "it",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/pompeii-tickets-l145740/?partner=voyagelo-192223"
+ },
+ "capri-boat-tour-sorrento": {
+  "name": "Capri island boat tour with return from Sorrento",
+  "city": "Sorrento",
+  "country": "it",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/capri-attractions-c105984/tickets-for-capri-island-boat-tour-roundtrip-from-sorrento-p1091515/?partner=voyagelo-192223"
  }
 }

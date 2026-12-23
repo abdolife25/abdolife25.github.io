@@ -1,0 +1,1282 @@
+{
+ "post": "2026--12--where-to-stay-phuket",
+ "path": "/where-to-stay-phuket.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0704,
+  "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026) and 33.95 baht = $1 (Trading Economics, 11 December 2026)",
+  "date": "2026-12-23"
+ },
+ "checked": "2026-12-23",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "€6.91 ($7.40)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.91,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Phuket is Thailand's biggest island, and where you sleep decides your whole trip: a dorm near the beach at Kata costs €6.91 ($7.40), the same bed in a Patong party hostel €30.03 ($32.14).",
+   "section": ""
+  },
+  "2": {
+   "kind": "lu",
+   "text": "€30.03 ($32.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 30.03,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 32.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Phuket is Thailand's biggest island, and where you sleep decides your whole trip: a dorm near the beach at Kata costs €6.91 ($7.40), the same bed in a Patong party hostel €30.03 ($32.14).",
+   "section": ""
+  },
+  "3": {
+   "kind": "lu",
+   "text": "€9.67 ($10.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 9.67,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**For a budget trip, stay in Phuket Old Town (dorms from €9.67 ($10.35), the cheapest private rooms, and the island's food) or at Kata and Karon (dorms from €6.91 ($7.40), quieter beaches). Choose Patong only for the nightlife: it has cheap hostels, but it is loud. Every west-coast beach is on the 100 baht ($2.95) airport bus.**",
+   "section": ""
+  },
+  "4": {
+   "kind": "lu",
+   "text": "€6.91 ($7.40)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.91,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**For a budget trip, stay in Phuket Old Town (dorms from €9.67 ($10.35), the cheapest private rooms, and the island's food) or at Kata and Karon (dorms from €6.91 ($7.40), quieter beaches). Choose Patong only for the nightlife: it has cheap hostels, but it is loud. Every west-coast beach is on the 100 baht ($2.95) airport bus.**",
+   "section": ""
+  },
+  "5": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**For a budget trip, stay in Phuket Old Town (dorms from €9.67 ($10.35), the cheapest private rooms, and the island's food) or at Kata and Karon (dorms from €6.91 ($7.40), quieter beaches). Choose Patong only for the nightlife: it has cheap hostels, but it is loud. Every west-coast beach is on the 100 baht ($2.95) airport bus.**",
+   "section": ""
+  },
+  "6": {
+   "kind": "lu",
+   "text": "€8.29 ($8.87)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.29,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.87,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | Phuket Old Town | Private room from €8.29 ($8.87) | Food, culture, lowest prices | Airport bus 100 baht ($2.95) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "1",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "From the airport"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | Phuket Old Town | Private room from €8.29 ($8.87) | Food, culture, lowest prices | Airport bus 100 baht ($2.95) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 2,
+    "col": 4,
+    "label": "1",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "From the airport"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "lu",
+   "text": "€6.91 ($7.40)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.91,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Kata and Karon | Dorm from €6.91 ($7.40) | Beaches, quiet nights | Smart Bus 100 baht ($2.95) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "2",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "From the airport"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Kata and Karon | Dorm from €6.91 ($7.40) | Beaches, quiet nights | Smart Bus 100 baht ($2.95) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 3,
+    "col": 4,
+    "label": "2",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "From the airport"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "lu",
+   "text": "€8.29 ($8.87)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.29,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.87,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Patong | Dorm from €8.29 ($8.87) | Nightlife, Bangla Road | Smart Bus 100 baht ($2.95) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "3",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "From the airport"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Patong | Dorm from €8.29 ($8.87) | Nightlife, Bangla Road | Smart Bus 100 baht ($2.95) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 4,
+    "col": 4,
+    "label": "3",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "From the airport"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "lu",
+   "text": "€8.29 ($8.87)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.29,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.87,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Rawai | Dorm from €8.29 ($8.87) | Quiet beaches, long stays | Smart Bus 100 baht ($2.95) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "4",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "From the airport"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Rawai | Dorm from €8.29 ($8.87) | Quiet beaches, long stays | Smart Bus 100 baht ($2.95) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 5,
+    "col": 4,
+    "label": "4",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "From the airport"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "lu",
+   "text": "€13.82 ($14.79)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 13.82,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14.79,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Near the airport | Dorm from €13.82 ($14.79) | Early flights | Walk or short taxi |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 6,
+    "col": 2,
+    "label": "5",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest bed we found",
+     "Best for",
+     "From the airport"
+    ],
+    "total": false
+   }
+  },
+  "15": {
+   "kind": "lu",
+   "text": "€8.29 ($8.87)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.29,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.87,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Lub Sbuy Hostel:** private rooms from €8.29 ($8.87), 640 m from the centre, rated 9.3 from 148 reviews.",
+   "section": "Phuket Old Town: the best budget base"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€9.67 ($10.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 9.67,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **The Arbern Hostel x Bistro:** dorms from €9.67 ($10.35), rated 9.5 from 140 reviews.",
+   "section": "Phuket Old Town: the best budget base"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€12.44 ($13.32)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12.44,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13.32,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **W168 Hostel:** dorms from €12.44 ($13.32) and private rooms from €16.58 ($17.75), rated 10 from 103 reviews.",
+   "section": "Phuket Old Town: the best budget base"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€16.58 ($17.75)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 16.58,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 17.75,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **W168 Hostel:** dorms from €12.44 ($13.32) and private rooms from €16.58 ($17.75), rated 10 from 103 reviews.",
+   "section": "Phuket Old Town: the best budget base"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€12.44 ($13.32)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12.44,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13.32,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Marco Polo Phuket Poshtel:** 210 m from the centre, dorms from €12.44 ($13.32), private rooms from €11.98 ($12.82).",
+   "section": "Phuket Old Town: the best budget base"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€11.98 ($12.82)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 11.98,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12.82,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Marco Polo Phuket Poshtel:** 210 m from the centre, dorms from €12.44 ($13.32), private rooms from €11.98 ($12.82).",
+   "section": "Phuket Old Town: the best budget base"
+  },
+  "21": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The airport bus to the Old Town is 100 baht ($2.95). From Phuket Town, the Smart Bus Route 2 runs to Patong for 50 baht ($1.47), blue songthaews go to Patong, Karon and Kata for 40–50 baht ($1.18–1.47), and the Dragon Line bus around the Old Town is free.",
+   "section": "Phuket Old Town: the best budget base"
+  },
+  "22": {
+   "kind": "u",
+   "text": "$1.47",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1.47,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The airport bus to the Old Town is 100 baht ($2.95). From Phuket Town, the Smart Bus Route 2 runs to Patong for 50 baht ($1.47), blue songthaews go to Patong, Karon and Kata for 40–50 baht ($1.18–1.47), and the Dragon Line bus around the Old Town is free.",
+   "section": "Phuket Old Town: the best budget base"
+  },
+  "23": {
+   "kind": "u",
+   "text": "$1.18–1.47",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1.18,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.47,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The airport bus to the Old Town is 100 baht ($2.95). From Phuket Town, the Smart Bus Route 2 runs to Patong for 50 baht ($1.47), blue songthaews go to Patong, Karon and Kata for 40–50 baht ($1.18–1.47), and the Dragon Line bus around the Old Town is free.",
+   "section": "Phuket Old Town: the best budget base"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "€6.91 ($7.40)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.91,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Sino Hostel @ Kata:** dorms from €6.91 ($7.40), rated 9.4 from 354 reviews.",
+   "section": "Kata and Karon: the best beach base on a budget"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€6.91 ($7.40)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.91,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Fishtail Hostel Phuket (Karon):** dorms from €6.91 ($7.40), 2.6 km from Kata Beach.",
+   "section": "Kata and Karon: the best beach base on a budget"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€12.38 ($13.25)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12.38,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13.25,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Mellow Poshtel Kata Beach:** 600 m from Kata Beach, dorms from €12.38 ($13.25) and private rooms from €16.44 ($17.60).",
+   "section": "Kata and Karon: the best beach base on a budget"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "€16.44 ($17.60)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 16.44,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 17.6,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Mellow Poshtel Kata Beach:** 600 m from Kata Beach, dorms from €12.38 ($13.25) and private rooms from €16.44 ($17.60).",
+   "section": "Kata and Karon: the best beach base on a budget"
+  },
+  "28": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The Smart Bus from the airport stops at Karon and Kata for 100 baht ($2.95). A metered taxi to Kata is about 900–1,000 baht ($27–29) with the airport fee.",
+   "section": "Kata and Karon: the best beach base on a budget"
+  },
+  "29": {
+   "kind": "u",
+   "text": "$27–29",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The Smart Bus from the airport stops at Karon and Kata for 100 baht ($2.95). A metered taxi to Kata is about 900–1,000 baht ($27–29) with the airport fee.",
+   "section": "Kata and Karon: the best beach base on a budget"
+  },
+  "30": {
+   "kind": "lu",
+   "text": "€8.84 ($9.46)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.84,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9.46,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Hip Hostel:** in the heart of Patong, dorms from €8.84 ($9.46) and private rooms from €14.73 ($15.77), rated 9.4 from 392 reviews.",
+   "section": "Patong: cheap beds, loud nights"
+  },
+  "31": {
+   "kind": "lu",
+   "text": "€14.73 ($15.77)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 14.73,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 15.77,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Hip Hostel:** in the heart of Patong, dorms from €8.84 ($9.46) and private rooms from €14.73 ($15.77), rated 9.4 from 392 reviews.",
+   "section": "Patong: cheap beds, loud nights"
+  },
+  "32": {
+   "kind": "lu",
+   "text": "€8.29 ($8.87)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.29,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.87,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Sweett Lemon Hostel:** 100 m from Patong Beach, dorms from €8.29 ($8.87).",
+   "section": "Patong: cheap beds, loud nights"
+  },
+  "33": {
+   "kind": "lu",
+   "text": "€30.03 ($32.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 30.03,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 32.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Mad Monkey Phuket Patong Beach:** the big social hostel, dorms from €30.03 ($32.14), rated 9.7 from 2,166 reviews.",
+   "section": "Patong: cheap beds, loud nights"
+  },
+  "34": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "From the airport, the Smart Bus to Patong is 100 baht ($2.95); a taxi is 700–800 baht ($21–24) including the 100 baht ($2.95) airport fee.",
+   "section": "Patong: cheap beds, loud nights"
+  },
+  "35": {
+   "kind": "u",
+   "text": "$21–24",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "From the airport, the Smart Bus to Patong is 100 baht ($2.95); a taxi is 700–800 baht ($21–24) including the 100 baht ($2.95) airport fee.",
+   "section": "Patong: cheap beds, loud nights"
+  },
+  "36": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "From the airport, the Smart Bus to Patong is 100 baht ($2.95); a taxi is 700–800 baht ($21–24) including the 100 baht ($2.95) airport fee.",
+   "section": "Patong: cheap beds, loud nights"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "€8.29 ($8.87)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.29,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.87,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Rawai is at the southern tip, near Promthep Cape, with quieter beaches and digital-nomad cafés. Banana Bunkhouse Hostel, steps from Rawai Beach, has dorms from €8.29 ($8.87); Selina Serenity Rawai has a pool and rooms from €37.05 ($39.66). The Smart Bus ends here, 100 baht ($2.95) from the airport.",
+   "section": "Rawai: quiet south, long stays"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "€37.05 ($39.66)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 37.05,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 39.66,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Rawai is at the southern tip, near Promthep Cape, with quieter beaches and digital-nomad cafés. Banana Bunkhouse Hostel, steps from Rawai Beach, has dorms from €8.29 ($8.87); Selina Serenity Rawai has a pool and rooms from €37.05 ($39.66). The Smart Bus ends here, 100 baht ($2.95) from the airport.",
+   "section": "Rawai: quiet south, long stays"
+  },
+  "39": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Rawai is at the southern tip, near Promthep Cape, with quieter beaches and digital-nomad cafés. Banana Bunkhouse Hostel, steps from Rawai Beach, has dorms from €8.29 ($8.87); Selina Serenity Rawai has a pool and rooms from €37.05 ($39.66). The Smart Bus ends here, 100 baht ($2.95) from the airport.",
+   "section": "Rawai: quiet south, long stays"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "€13.82 ($14.79)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 13.82,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14.79,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The airport is about 32 km north of Phuket Town. The Luna Hostel Phuket Airport, rated 9.8 from 2,179 reviews, has dorms and private rooms from €13.82 ($14.79); The Snug Airportel has dorms from €15.20 ($16.27). Stay one night here before a dawn flight, not for your holiday.",
+   "section": "Near the airport: for early flights"
+  },
+  "41": {
+   "kind": "lu",
+   "text": "€15.20 ($16.27)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The airport is about 32 km north of Phuket Town. The Luna Hostel Phuket Airport, rated 9.8 from 2,179 reviews, has dorms and private rooms from €13.82 ($14.79); The Snug Airportel has dorms from €15.20 ($16.27). Stay one night here before a dawn flight, not for your holiday.",
+   "section": "Near the airport: for early flights"
+  },
+  "42": {
+   "kind": "u",
+   "text": "$12–21",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A ferry from Phuket to Koh Phi Phi is 400–700 baht ($12–21) one way and a speedboat 580–800 baht ($17–24). Add the 400 baht ($12) Maya Bay park fee.",
+   "section": "Day trips everyone wants: Phi Phi and James Bond Island"
+  },
+  "43": {
+   "kind": "u",
+   "text": "$17–24",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A ferry from Phuket to Koh Phi Phi is 400–700 baht ($12–21) one way and a speedboat 580–800 baht ($17–24). Add the 400 baht ($12) Maya Bay park fee.",
+   "section": "Day trips everyone wants: Phi Phi and James Bond Island"
+  },
+  "44": {
+   "kind": "u",
+   "text": "$12",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A ferry from Phuket to Koh Phi Phi is 400–700 baht ($12–21) one way and a speedboat 580–800 baht ($17–24). Add the 400 baht ($12) Maya Bay park fee.",
+   "section": "Day trips everyone wants: Phi Phi and James Bond Island"
+  },
+  "45": {
+   "kind": "lu",
+   "text": "€6.91 ($7.40)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.91,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "1. **Sino Hostel @ Kata:** dorms from €6.91 ($7.40), rated 9.4 from 354 reviews, close to Kata Beach.",
+   "section": "Three budget picks"
+  },
+  "46": {
+   "kind": "lu",
+   "text": "€8.29 ($8.87)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.29,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.87,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "2. **Lub Sbuy Hostel, Phuket Town:** private rooms from €8.29 ($8.87), the cheapest private room in our search.",
+   "section": "Three budget picks"
+  },
+  "47": {
+   "kind": "lu",
+   "text": "€8.84 ($9.46)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.84,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9.46,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "3. **Hip Hostel, Patong:** dorms from €8.84 ($9.46) in the middle of the nightlife.",
+   "section": "Three budget picks"
+  },
+  "48": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Take the Smart Bus, not a taxi.** 100 baht ($2.95) against 700–800 baht ($21–24) to Patong.",
+   "section": "How to save on Phuket beds and transport"
+  },
+  "49": {
+   "kind": "u",
+   "text": "$21–24",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Take the Smart Bus, not a taxi.** 100 baht ($2.95) against 700–800 baht ($21–24) to Patong.",
+   "section": "How to save on Phuket beds and transport"
+  },
+  "50": {
+   "kind": "u",
+   "text": "$1.18–1.47",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1.18,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.47,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Base in the Old Town, day-trip the beaches.** Songthaews to Patong, Karon and Kata are 40–50 baht ($1.18–1.47).",
+   "section": "How to save on Phuket beds and transport"
+  },
+  "51": {
+   "kind": "lu",
+   "text": "€6.91 ($7.40)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.91,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is it better to stay in Patong or Kata?** Kata for beaches and quiet nights (dorms from €6.91 ($7.40)); Patong if nightlife is the point (dorms from €8.29 ($8.87)).",
+   "section": "Frequently asked questions"
+  },
+  "52": {
+   "kind": "lu",
+   "text": "€8.29 ($8.87)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.29,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.87,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is it better to stay in Patong or Kata?** Kata for beaches and quiet nights (dorms from €6.91 ($7.40)); Patong if nightlife is the point (dorms from €8.29 ($8.87)).",
+   "section": "Frequently asked questions"
+  },
+  "53": {
+   "kind": "u",
+   "text": "$2.95",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2.95,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the bus from Phuket airport to Patong?** The Phuket Smart Bus is 100 baht ($2.95) to any stop from the airport to Rawai. A taxi is about 700–800 baht ($21–24) with the airport fee.",
+   "section": "Frequently asked questions"
+  },
+  "54": {
+   "kind": "u",
+   "text": "$21–24",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the bus from Phuket airport to Patong?** The Phuket Smart Bus is 100 baht ($2.95) to any stop from the airport to Rawai. A taxi is about 700–800 baht ($21–24) with the airport fee.",
+   "section": "Frequently asked questions"
+  },
+  "55": {
+   "kind": "lu",
+   "text": "€6.91 ($7.40)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.91,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Are there cheap hostels in Phuket?** Yes. Hostelworld lists 156 hostels in Phuket, with dorms from €6.91 ($7.40) in Kata and Karon.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "23 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026) and 33.95 baht = $1 (Trading Economics, 11 December 2026)"
+  }
+ }
+}

@@ -111,5 +111,41 @@
   "klook": "https://www.klook.com/en-US/activity/22296-koh-tao-snorkeling-oxygen-koh-samui/",
   "reviews": 79,
   "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F22296-koh-tao-snorkeling-oxygen-koh-samui%2F"
+ },
+ "james-bond-island-phuket": {
+  "name": "James Bond Island, Phang Nga Bay and Hong Island tour from Phuket",
+  "city": "Phuket",
+  "country": "th",
+  "aliases": [],
+  "klook": "https://www.klook.com/en-US/activity/3089-james-bond-island-tour-phuket/",
+  "reviews": 8100,
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F3089-james-bond-island-tour-phuket%2F"
+ },
+ "phi-phi-from-phuket": {
+  "name": "Phi Phi, Maya Bay and Khai Island tour from Phuket",
+  "city": "Phuket",
+  "country": "th",
+  "aliases": [],
+  "klook": "https://www.klook.com/en-US/activity/161037-phi-phi-island-khai-island-day-tour-by-speedboat/",
+  "reviews": 624,
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F161037-phi-phi-island-khai-island-day-tour-by-speedboat%2F"
+ },
+ "ayutthaya-day-tour": {
+  "name": "Ayutthaya day tour from Bangkok with Bang Pa-In Summer Palace",
+  "city": "Bangkok",
+  "country": "th",
+  "aliases": [],
+  "klook": "https://www.klook.com/en-US/activity/391-ayutthaya-historical-park-day-tour-bang-pa-in-summer-palace-ayutthaya-temples-night-market/",
+  "reviews": 8800,
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F391-ayutthaya-historical-park-day-tour-bang-pa-in-summer-palace-ayutthaya-temples-night-market%2F"
+ },
+ "chiang-mai-elephant-care": {
+  "name": "New Elephant Home half-day elephant care, Chiang Mai",
+  "city": "Chiang Mai",
+  "country": "th",
+  "aliases": [],
+  "klook": "https://www.klook.com/en-US/activity/134719/",
+  "reviews": 5000,
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F134719%2F"
  }
 }

@@ -70,7 +70,7 @@ Fly into Palma. The EMT airport bus is about {{p:51}}, and Palma's cash single f
 
 #### Days 4–5: Sóller and the west coast
 
-A TIB intercity bus across four zones is about {{p:58}} in cash or about {{p:59}} with a contactless bank card. The combined Sóller train and tram ticket is about {{p:60}}, which is a splurge, so do it once. Beach sunbeds and a parasol are about {{p:61}} a day on public beaches, so bring a towel and sit on the free sand.
+A TIB intercity bus across four zones is about {{p:58}} in cash or about {{p:59}} with a contactless bank card. The combined [Sóller train](/go/t/tren-soller.html?s=balearic-islands-trip-cost) and tram ticket is about {{p:60}}, which is a splurge, so do it once. Beach sunbeds and a parasol are about {{p:61}} a day on public beaches, so bring a towel and sit on the free sand.
 
 ![Terraced hillsides and a village below the Serra de Tramuntana mountains](/images/balearics-tramuntana-mallorca.jpg)
 *Serra de Tramuntana, Mallorca, Spain · Photo: [Laura Meinhardt](https://www.pexels.com/photo/33189506/) on [Pexels](https://www.pexels.com)*

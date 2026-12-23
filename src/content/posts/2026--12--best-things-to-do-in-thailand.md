@@ -125,7 +125,7 @@ June to October is cheapest: Visit Thailand Today says beach rooms are 20–30% 
 
 ## Planning your trip
 
-Most visitors can enter without a visa, but the rules change, so check your country's rules with the Thai embassy before you book. Fill in the free Thailand Digital Arrival Card (TDAC) online within 72 hours before your flight, according to Wego. A tourist entry fee is planned but not yet charged: VnExpress reported in August 2026 that a {{p:68}} fee for air arrivals could start in early 2027 if the Cabinet approves it. Flights to Bangkok often connect in the Gulf or Asia, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-things-to-do-in-thailand) can check whether you are owed money.
+Most visitors can enter without a visa, but the rules change, so check your country's rules with the Thai embassy before you book. Fill in the free Thailand Digital Arrival Card (TDAC) online within 72 hours before your flight, according to Wego. A tourist entry fee is approved but not yet charged: Thailand's government approved a {{p:68}} fee on 15 December 2026, and Khaosod English reports that collection from air arrivals is not expected before June or July 2027. Flights to Bangkok often connect in the Gulf or Asia, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-things-to-do-in-thailand) can check whether you are owed money.
 
 For more of the region see our [Cambodia itinerary](/cambodia-itinerary.html) and all [Asia guides](/tags/asia.html).
 

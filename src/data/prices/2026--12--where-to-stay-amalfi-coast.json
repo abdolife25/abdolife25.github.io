@@ -1,0 +1,1202 @@
+{
+ "post": "2026--12--where-to-stay-amalfi-coast",
+ "path": "/where-to-stay-amalfi-coast.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0704,
+  "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)",
+  "date": "2026-12-23"
+ },
+ "checked": "2026-12-23",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "€90 ($96.34)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 96.34,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A dorm bed in Positano costs €90 ($96.34). In Sorrento, 50 minutes away by bus, the cheapest dorm is €7.92 ($8.48). On the Amalfi Coast, where you sleep is the whole budget.",
+   "section": ""
+  },
+  "2": {
+   "kind": "lu",
+   "text": "€7.92 ($8.48)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.92,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.48,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A dorm bed in Positano costs €90 ($96.34). In Sorrento, 50 minutes away by bus, the cheapest dorm is €7.92 ($8.48). On the Amalfi Coast, where you sleep is the whole budget.",
+   "section": ""
+  },
+  "3": {
+   "kind": "lu",
+   "text": "€2.40 ($2.57)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.57,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**On a budget, stay in Sorrento: it has the cheapest beds near the coast, the train to Naples and Pompeii, ferries to Capri, and a €2.40 ($2.57) bus to Positano. Naples is cheaper still for hostels (dorms from €14 ($14.99)) and better for food; Agerola is the hiker's base above the coast. Visit Positano and Capri for the day.**",
+   "section": ""
+  },
+  "4": {
+   "kind": "lu",
+   "text": "€14 ($14.99)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14.99,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**On a budget, stay in Sorrento: it has the cheapest beds near the coast, the train to Naples and Pompeii, ferries to Capri, and a €2.40 ($2.57) bus to Positano. Naples is cheaper still for hostels (dorms from €14 ($14.99)) and better for food; Agerola is the hiker's base above the coast. Visit Positano and Capri for the day.**",
+   "section": ""
+  },
+  "5": {
+   "kind": "lu",
+   "text": "€7.92 ($8.48)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.92,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.48,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | Sorrento | Dorm from €7.92 ($8.48) | Trains, Capri ferries, buses to the coast | Bus to Positano €2.40 ($2.57) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "1",
+    "head": [
+     "Rank",
+     "Base",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting around"
+    ],
+    "total": false
+   }
+  },
+  "6": {
+   "kind": "lu",
+   "text": "€2.40 ($2.57)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.57,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | Sorrento | Dorm from €7.92 ($8.48) | Trains, Capri ferries, buses to the coast | Bus to Positano €2.40 ($2.57) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 2,
+    "col": 4,
+    "label": "1",
+    "head": [
+     "Rank",
+     "Base",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting around"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "lu",
+   "text": "€14 ($14.99)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14.99,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Naples | Dorm from €14 ($14.99) | Lowest prices, pizza, Pompeii | Train to Sorrento about €4.90 ($5.24) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "2",
+    "head": [
+     "Rank",
+     "Base",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting around"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "lu",
+   "text": "€4.90 ($5.24)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.9,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.24,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Naples | Dorm from €14 ($14.99) | Lowest prices, pizza, Pompeii | Train to Sorrento about €4.90 ($5.24) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 3,
+    "col": 4,
+    "label": "2",
+    "head": [
+     "Rank",
+     "Base",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting around"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "lu",
+   "text": "€18 ($19.27)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Agerola | Dorm from €18 ($19.27) | Path of the Gods, quiet nights | Bus to Amalfi |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "3",
+    "head": [
+     "Rank",
+     "Base",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting around"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "lu",
+   "text": "€35 ($37.46)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 37.46,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Amalfi and Atrani | Dorm from €35 ($37.46) | Middle of the coast, buses both ways | Bus to Positano €2.40 ($2.57) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "4",
+    "head": [
+     "Rank",
+     "Base",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting around"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "lu",
+   "text": "€2.40 ($2.57)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.57,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Amalfi and Atrani | Dorm from €35 ($37.46) | Middle of the coast, buses both ways | Bus to Positano €2.40 ($2.57) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 5,
+    "col": 4,
+    "label": "4",
+    "head": [
+     "Rank",
+     "Base",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting around"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "lu",
+   "text": "€90 ($96.34)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 96.34,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Positano | Dorm from €90 ($96.34) | The famous view, one night | Ferry to Amalfi from €10 ($10.70) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 6,
+    "col": 2,
+    "label": "5",
+    "head": [
+     "Rank",
+     "Base",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting around"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Positano | Dorm from €90 ($96.34) | The famous view, one night | Ferry to Amalfi from €10 ($10.70) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 6,
+    "col": 4,
+    "label": "5",
+    "head": [
+     "Rank",
+     "Base",
+     "Cheapest bed we found",
+     "Best for",
+     "Getting around"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "lu",
+   "text": "€7.92 ($8.48)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.92,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.48,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Seven Hostel (Sant'Agnello, 2.3 km from the centre):** dorms from €7.92 ($8.48) and private rooms from €23.10 ($24.73), rated 7.5 from 5,113 reviews.",
+   "section": "Sorrento: the best budget base"
+  },
+  "15": {
+   "kind": "lu",
+   "text": "€23.10 ($24.73)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 23.1,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24.73,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Seven Hostel (Sant'Agnello, 2.3 km from the centre):** dorms from €7.92 ($8.48) and private rooms from €23.10 ($24.73), rated 7.5 from 5,113 reviews.",
+   "section": "Sorrento: the best budget base"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€22 ($23.55)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 23.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Ulisse Deluxe:** in the historic centre, 800 m from Piazza Tasso, dorms from €22 ($23.55) and private rooms from €28 ($29.97), rated 8.3 from 1,122 reviews.",
+   "section": "Sorrento: the best budget base"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€28 ($29.97)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29.97,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Ulisse Deluxe:** in the historic centre, 800 m from Piazza Tasso, dorms from €22 ($23.55) and private rooms from €28 ($29.97), rated 8.3 from 1,122 reviews.",
+   "section": "Sorrento: the best budget base"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€2.40 ($2.57)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.57,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A SITA single to Positano is €2.40 ($2.57) (about 50 minutes), Sorrento to Amalfi €3.40 ($3.64), and the 24-hour COSTIERASITA ticket €10 ($10.70) for unlimited rides. Buy tickets at a tobacconist or newsstand before you board.",
+   "section": "Sorrento: the best budget base"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€3.40 ($3.64)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.64,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A SITA single to Positano is €2.40 ($2.57) (about 50 minutes), Sorrento to Amalfi €3.40 ($3.64), and the 24-hour COSTIERASITA ticket €10 ($10.70) for unlimited rides. Buy tickets at a tobacconist or newsstand before you board.",
+   "section": "Sorrento: the best budget base"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "A SITA single to Positano is €2.40 ($2.57) (about 50 minutes), Sorrento to Amalfi €3.40 ($3.64), and the 24-hour COSTIERASITA ticket €10 ($10.70) for unlimited rides. Buy tickets at a tobacconist or newsstand before you board.",
+   "section": "Sorrento: the best budget base"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€22 ($23.55)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 23.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**From Sorrento to Capri:** the hydrofoil takes 20 minutes and costs about €22 ($23.55) one way; the slower Caremar ferry is €16–18 ($17.13–19.27). Capri's landing fee is already in the ticket. For a day that circles the island by boat, the [Capri island boat tour from Sorrento](/go/t/capri-boat-tour-sorrento.html?s=where-to-stay-amalfi-coast) (Tiqets) includes the return crossing.",
+   "section": "Sorrento: the best budget base"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€16–18 ($17.13–19.27)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 17.13,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**From Sorrento to Capri:** the hydrofoil takes 20 minutes and costs about €22 ($23.55) one way; the slower Caremar ferry is €16–18 ($17.13–19.27). Capri's landing fee is already in the ticket. For a day that circles the island by boat, the [Capri island boat tour from Sorrento](/go/t/capri-boat-tour-sorrento.html?s=where-to-stay-amalfi-coast) (Tiqets) includes the return crossing.",
+   "section": "Sorrento: the best budget base"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€14 ($14.99)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14.99,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **La Controra Hostel Naples:** dorms from €14 ($14.99) and private rooms from €22 ($23.55), rated 9.0 from 6,846 reviews.",
+   "section": "Naples: the cheapest beds, the best pizza"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "€22 ($23.55)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 23.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **La Controra Hostel Naples:** dorms from €14 ($14.99) and private rooms from €22 ($23.55), rated 9.0 from 6,846 reviews.",
+   "section": "Naples: the cheapest beds, the best pizza"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€17.85 ($19.11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17.85,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.11,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Hostel of the Sun:** dorms from €17.85 ($19.11), rated 9.2 from 10,553 reviews.",
+   "section": "Naples: the cheapest beds, the best pizza"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€18.08 ($19.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18.08,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **6 Small Rooms:** in the historic centre, dorms from €18.08 ($19.35), rated 9.3 from 4,606 reviews.",
+   "section": "Naples: the cheapest beds, the best pizza"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "€23.40 ($25.05)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 23.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 25.05,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Hostel Mancini:** right across from the trains to Pompeii and Sorrento, dorms from €23.40 ($25.05).",
+   "section": "Naples: the cheapest beds, the best pizza"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "€4.90 ($5.24)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.9,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.24,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The Circumvesuviana train to Sorrento takes about 1 hour 15 minutes and costs about €4.90 ($5.24) one way. The faster Campania Express has been suspended since 1 October 2026. Ferries also run from Naples to Capri and, in season, to the coast.",
+   "section": "Naples: the cheapest beds, the best pizza"
+  },
+  "29": {
+   "kind": "lu",
+   "text": "€18 ($19.27)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Agerola is a mountain town above Amalfi and the start of the Path of the Gods, which runs high above the coast from Bomerano to Nocelle above Positano. Beata Solitudo, in the stables of an old castle gatehouse, has dorms from €18 ($19.27) and is rated 9.7 from 421 reviews. Buses run down to Amalfi.",
+   "section": "Agerola: the hiker's base"
+  },
+  "30": {
+   "kind": "lu",
+   "text": "€2.40 ($2.57)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.57,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Amalfi is the coast's bus hub: SITA buses run west to Positano (€2.40 ($2.57)) and east to Salerno (€2.80 ($3.00)). Hostel A Scalinatella in Atrani, next door, has dorms from €35 ($37.46) and private rooms from €50 ($53.52), rated 9.2 from 2,361 reviews; B&B Il Sentiero, above the coast, has rooms from €20 ($21.41).",
+   "section": "Amalfi and Atrani: the middle of the coast"
+  },
+  "31": {
+   "kind": "lu",
+   "text": "€2.80 ($3.00)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Amalfi is the coast's bus hub: SITA buses run west to Positano (€2.40 ($2.57)) and east to Salerno (€2.80 ($3.00)). Hostel A Scalinatella in Atrani, next door, has dorms from €35 ($37.46) and private rooms from €50 ($53.52), rated 9.2 from 2,361 reviews; B&B Il Sentiero, above the coast, has rooms from €20 ($21.41).",
+   "section": "Amalfi and Atrani: the middle of the coast"
+  },
+  "32": {
+   "kind": "lu",
+   "text": "€35 ($37.46)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 37.46,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Amalfi is the coast's bus hub: SITA buses run west to Positano (€2.40 ($2.57)) and east to Salerno (€2.80 ($3.00)). Hostel A Scalinatella in Atrani, next door, has dorms from €35 ($37.46) and private rooms from €50 ($53.52), rated 9.2 from 2,361 reviews; B&B Il Sentiero, above the coast, has rooms from €20 ($21.41).",
+   "section": "Amalfi and Atrani: the middle of the coast"
+  },
+  "33": {
+   "kind": "lu",
+   "text": "€50 ($53.52)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 53.52,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Amalfi is the coast's bus hub: SITA buses run west to Positano (€2.40 ($2.57)) and east to Salerno (€2.80 ($3.00)). Hostel A Scalinatella in Atrani, next door, has dorms from €35 ($37.46) and private rooms from €50 ($53.52), rated 9.2 from 2,361 reviews; B&B Il Sentiero, above the coast, has rooms from €20 ($21.41).",
+   "section": "Amalfi and Atrani: the middle of the coast"
+  },
+  "34": {
+   "kind": "lu",
+   "text": "€20 ($21.41)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21.41,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Amalfi is the coast's bus hub: SITA buses run west to Positano (€2.40 ($2.57)) and east to Salerno (€2.80 ($3.00)). Hostel A Scalinatella in Atrani, next door, has dorms from €35 ($37.46) and private rooms from €50 ($53.52), rated 9.2 from 2,361 reviews; B&B Il Sentiero, above the coast, has rooms from €20 ($21.41).",
+   "section": "Amalfi and Atrani: the middle of the coast"
+  },
+  "35": {
+   "kind": "lu",
+   "text": "€90 ($96.34)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 96.34,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Positano has very few budget beds. Hostel Brikette, rated 8.8 from 2,796 reviews, has dorms from €90 ($96.34) and private rooms from €130 ($139.15). Sleep here once for the evening view, or come for the day: the ferry from Positano to Amalfi starts in April, from €10 ($10.70) one way.",
+   "section": "Positano: one night, or a day trip"
+  },
+  "36": {
+   "kind": "lu",
+   "text": "€130 ($139.15)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 130,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 139.15,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Positano has very few budget beds. Hostel Brikette, rated 8.8 from 2,796 reviews, has dorms from €90 ($96.34) and private rooms from €130 ($139.15). Sleep here once for the evening view, or come for the day: the ferry from Positano to Amalfi starts in April, from €10 ($10.70) one way.",
+   "section": "Positano: one night, or a day trip"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Positano has very few budget beds. Hostel Brikette, rated 8.8 from 2,796 reviews, has dorms from €90 ($96.34) and private rooms from €130 ($139.15). Sleep here once for the evening view, or come for the day: the ferry from Positano to Amalfi starts in April, from €10 ($10.70) one way.",
+   "section": "Positano: one night, or a day trip"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "€7.92 ($8.48)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.92,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.48,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "1. **Seven Hostel, Sorrento:** dorms from €7.92 ($8.48), the cheapest bed near the coast.",
+   "section": "Three budget picks"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "€14 ($14.99)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14.99,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "2. **La Controra Hostel, Naples:** dorms from €14 ($14.99), rated 9.0 from 6,846 reviews.",
+   "section": "Three budget picks"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "€18 ($19.27)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "3. **Beata Solitudo, Agerola:** dorms from €18 ($19.27) at the start of the Path of the Gods.",
+   "section": "Three budget picks"
+  },
+  "41": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Buy the 24-hour COSTIERASITA ticket** (€10 ($10.70)) on days with three or more bus rides.",
+   "section": "How to save on Amalfi Coast beds and transport"
+  },
+  "42": {
+   "kind": "lu",
+   "text": "€7.92 ($8.48)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.92,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.48,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Where is the best place to stay on the Amalfi Coast on a budget?** Sorrento: the cheapest beds near the coast (dorms from €7.92 ($8.48)), with buses to Positano and Amalfi and ferries to Capri.",
+   "section": "Frequently asked questions"
+  },
+  "43": {
+   "kind": "lu",
+   "text": "€35 ($37.46)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 37.46,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is it better to stay in Sorrento or Amalfi?** Sorrento for prices and transport; Amalfi if you want to be in the middle of the coast, with dorms from €35 ($37.46).",
+   "section": "Frequently asked questions"
+  },
+  "44": {
+   "kind": "lu",
+   "text": "€4.90 ($5.24)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.9,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.24,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Can you visit the Amalfi Coast from Naples?** Yes. Take the Circumvesuviana train to Sorrento (about €4.90 ($5.24)) and the SITA bus on to Positano, or a ferry in season.",
+   "section": "Frequently asked questions"
+  },
+  "45": {
+   "kind": "lu",
+   "text": "€22 ($23.55)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 23.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Where should I stay in Capri?** On a budget, don't: Capri is a 20-minute hydrofoil from Sorrento for about €22 ($23.55), so visit for the day.",
+   "section": "Frequently asked questions"
+  },
+  "46": {
+   "kind": "lu",
+   "text": "€2.40 ($2.57)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.57,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the bus from Sorrento to Positano?** A SITA single is €2.40 ($2.57); the 24-hour ticket is €10 ($10.70).",
+   "section": "Frequently asked questions"
+  },
+  "47": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the bus from Sorrento to Positano?** A SITA single is €2.40 ($2.57); the 24-hour ticket is €10 ($10.70).",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "23 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)"
+  }
+ }
+}

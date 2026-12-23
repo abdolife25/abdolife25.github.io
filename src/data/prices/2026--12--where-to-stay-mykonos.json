@@ -1,0 +1,1129 @@
+{
+ "post": "2026--12--where-to-stay-mykonos",
+ "path": "/where-to-stay-mykonos.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0704,
+  "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)",
+  "date": "2026-12-23"
+ },
+ "checked": "2026-12-23",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Mykonos is the most expensive island in the Cyclades, but a cheap bed still exists: a private room in Mykonos Town costs from €15 ($16.06) in the low season. In summer the same dorm beds run €50–100 ($54–107).",
+   "section": ""
+  },
+  "2": {
+   "kind": "lu",
+   "text": "€50–100 ($54–107)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 54,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 107,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Mykonos is the most expensive island in the Cyclades, but a cheap bed still exists: a private room in Mykonos Town costs from €15 ($16.06) in the low season. In summer the same dorm beds run €50–100 ($54–107).",
+   "section": ""
+  },
+  "3": {
+   "kind": "lu",
+   "text": "€36 ($38.53)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 36,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38.53,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**On a budget, stay in Mykonos Town (Chora): the cheapest rooms on the island are there, next to the bus stations, the windmills and Little Venice, so you need no car. In July and August, sleep on Paros or Naxos instead and visit Mykonos for a day: the ferry is from €36 ($38.53).**",
+   "section": ""
+  },
+  "4": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | Mykonos Town (Chora) | Private room from €15 ($16.06) | No car, nightlife, sunsets | Bus from the airport €2 ($2.14) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "1",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest room we found",
+     "Best for",
+     "Getting there"
+    ],
+    "total": false
+   }
+  },
+  "5": {
+   "kind": "lu",
+   "text": "€2 ($2.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | Mykonos Town (Chora) | Private room from €15 ($16.06) | No car, nightlife, sunsets | Bus from the airport €2 ($2.14) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 2,
+    "col": 4,
+    "label": "1",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest room we found",
+     "Best for",
+     "Getting there"
+    ],
+    "total": false
+   }
+  },
+  "6": {
+   "kind": "lu",
+   "text": "€23.33 ($24.97)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 23.33,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24.97,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Ornos | Room from €23.33 ($24.97) | A quiet beach close to town | Bus from Fabrika station |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "2",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest room we found",
+     "Best for",
+     "Getting there"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Paros (Parikia) | Private room from €10 ($10.70) | Cheapest Cyclades base | Ferry from €36 ($38.53) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "3",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest room we found",
+     "Best for",
+     "Getting there"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "lu",
+   "text": "€36 ($38.53)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 36,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38.53,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Paros (Parikia) | Private room from €10 ($10.70) | Cheapest Cyclades base | Ferry from €36 ($38.53) |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 4,
+    "col": 4,
+    "label": "3",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest room we found",
+     "Best for",
+     "Getting there"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "lu",
+   "text": "€11.25 ($12.04)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 11.25,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12.04,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Naxos (Naxos Town) | Room from €11.25 ($12.04) | Long beaches, food, families | Ferry, 35 min–1.5 h |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "4",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest room we found",
+     "Best for",
+     "Getting there"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Mycocoon Hostel Mykonos:** the island's hostel, 390 m from the centre, with private rooms from €15 ($16.06) and dorms from €27 ($28.90), rated 7.5 from 755 reviews.",
+   "section": "Mykonos Town (Chora): the best budget base"
+  },
+  "11": {
+   "kind": "lu",
+   "text": "€27 ($28.90)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28.9,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Mycocoon Hostel Mykonos:** the island's hostel, 390 m from the centre, with private rooms from €15 ($16.06) and dorms from €27 ($28.90), rated 7.5 from 755 reviews.",
+   "section": "Mykonos Town (Chora): the best budget base"
+  },
+  "12": {
+   "kind": "lu",
+   "text": "€18.33 ($19.62)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18.33,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.62,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Orpheas:** rooms next to the bus station, the windmills and Little Venice, from €18.33 ($19.62), rated 9.4 from 389 reviews.",
+   "section": "Mykonos Town (Chora): the best budget base"
+  },
+  "13": {
+   "kind": "lu",
+   "text": "€32.50 ($34.79)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 32.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 34.79,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Andriani's Guest-House:** in Mykonos Town, from €32.50 ($34.79), rated 10 from 342 reviews.",
+   "section": "Mykonos Town (Chora): the best budget base"
+  },
+  "14": {
+   "kind": "lu",
+   "text": "€2 ($2.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Buses leave from two stations in town: Fabrika for the airport and the south-coast beaches, and the Old Port for Agios Stefanos and the New Port. A ride is about €2 ($2.14), and €2.50 ($2.68) to Ano Mera or Elia. A taxi from the airport is about €25 ($26.76).",
+   "section": "Mykonos Town (Chora): the best budget base"
+  },
+  "15": {
+   "kind": "lu",
+   "text": "€2.50 ($2.68)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.68,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Buses leave from two stations in town: Fabrika for the airport and the south-coast beaches, and the Old Port for Agios Stefanos and the New Port. A ride is about €2 ($2.14), and €2.50 ($2.68) to Ano Mera or Elia. A taxi from the airport is about €25 ($26.76).",
+   "section": "Mykonos Town (Chora): the best budget base"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€25 ($26.76)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 26.76,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Buses leave from two stations in town: Fabrika for the airport and the south-coast beaches, and the Old Port for Agios Stefanos and the New Port. A ride is about €2 ($2.14), and €2.50 ($2.68) to Ano Mera or Elia. A taxi from the airport is about €25 ($26.76).",
+   "section": "Mykonos Town (Chora): the best budget base"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€23.33 ($24.97)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 23.33,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24.97,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Ornos is a sheltered bay on the south coast, a short bus ride from Fabrika. Hostelworld calls it family-friendly, with restaurants and water sports. Villa Vasilis Ornos has rooms with kitchens and views over the bay from €23.33 ($24.97), rated 9.6 from 92 reviews. It suits couples who want the beach in the day and Chora at night.",
+   "section": "Ornos: a quiet beach near town"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€12–20 ($13–21)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Paradise and Super Paradise are the famous party beaches, served by buses from Fabrika. Beds near them are scarce and dear in summer, and you will pay €12–20 ($13–21) for a cocktail. Sleep in town and take the bus.",
+   "section": "The party beaches: only if that is the plan"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€50–100 ($54–107)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 54,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 107,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "In July and August, Mykonos dorms cost €50–100 ($54–107) a night. The islands next door are cheaper and only a short ferry away:",
+   "section": "Paros and Naxos: the cheaper Cyclades bases"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€23.53 ($25.19)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 23.53,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 25.19,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Paros:** Hostel Paros Backpackers in Parikia has dorms from €23.53 ($25.19) and private rooms from €10 ($10.70), rated 7.3 from 2,319 reviews. The ferry to Mykonos takes about an hour, with tickets from €36 ($38.53).",
+   "section": "Paros and Naxos: the cheaper Cyclades bases"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Paros:** Hostel Paros Backpackers in Parikia has dorms from €23.53 ($25.19) and private rooms from €10 ($10.70), rated 7.3 from 2,319 reviews. The ferry to Mykonos takes about an hour, with tickets from €36 ($38.53).",
+   "section": "Paros and Naxos: the cheaper Cyclades bases"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€36 ($38.53)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 36,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38.53,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Paros:** Hostel Paros Backpackers in Parikia has dorms from €23.53 ($25.19) and private rooms from €10 ($10.70), rated 7.3 from 2,319 reviews. The ferry to Mykonos takes about an hour, with tickets from €36 ($38.53).",
+   "section": "Paros and Naxos: the cheaper Cyclades bases"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Naxos:** Hostel Soula Hotel has rooms from €15 ($16.06), rated 9.7 from 350 reviews, and Golden Beach Studios from €11.25 ($12.04). Ferries to Mykonos take 35 minutes to 1.5 hours.",
+   "section": "Paros and Naxos: the cheaper Cyclades bases"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "€11.25 ($12.04)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 11.25,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12.04,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Naxos:** Hostel Soula Hotel has rooms from €15 ($16.06), rated 9.7 from 350 reviews, and Golden Beach Studios from €11.25 ($12.04). Ferries to Mykonos take 35 minutes to 1.5 hours.",
+   "section": "Paros and Naxos: the cheaper Cyclades bases"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€43–90 ($46–96)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 43,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 46,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 96,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Most visitors arrive by ferry from Athens. Piraeus to Mykonos is about €43–90 ($46–96); Rafina, also near Athens, has the cheapest fares, from €38 ($40.68). Big ferries dock at the New Port in Tourlos, about 2 km north of town: the SeaBus to the Old Port is €2 ($2.14) and takes 8 minutes, and the bus is €2 ($2.14).",
+   "section": "Getting to Mykonos and between the ports"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€38 ($40.68)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 40.68,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Most visitors arrive by ferry from Athens. Piraeus to Mykonos is about €43–90 ($46–96); Rafina, also near Athens, has the cheapest fares, from €38 ($40.68). Big ferries dock at the New Port in Tourlos, about 2 km north of town: the SeaBus to the Old Port is €2 ($2.14) and takes 8 minutes, and the bus is €2 ($2.14).",
+   "section": "Getting to Mykonos and between the ports"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "€2 ($2.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Most visitors arrive by ferry from Athens. Piraeus to Mykonos is about €43–90 ($46–96); Rafina, also near Athens, has the cheapest fares, from €38 ($40.68). Big ferries dock at the New Port in Tourlos, about 2 km north of town: the SeaBus to the Old Port is €2 ($2.14) and takes 8 minutes, and the bus is €2 ($2.14).",
+   "section": "Getting to Mykonos and between the ports"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "€2 ($2.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Most visitors arrive by ferry from Athens. Piraeus to Mykonos is about €43–90 ($46–96); Rafina, also near Athens, has the cheapest fares, from €38 ($40.68). Big ferries dock at the New Port in Tourlos, about 2 km north of town: the SeaBus to the Old Port is €2 ($2.14) and takes 8 minutes, and the bus is €2 ($2.14).",
+   "section": "Getting to Mykonos and between the ports"
+  },
+  "29": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "1. **Mycocoon Hostel Mykonos:** private rooms from €15 ($16.06), the only hostel in Mykonos Town.",
+   "section": "Three budget picks"
+  },
+  "30": {
+   "kind": "lu",
+   "text": "€18.33 ($19.62)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18.33,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.62,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "2. **Orpheas, Mykonos Town:** rooms from €18.33 ($19.62) next to the bus station, rated 9.4.",
+   "section": "Three budget picks"
+  },
+  "31": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "3. **Hostel Paros Backpackers:** private rooms from €10 ($10.70) for a summer base off Mykonos.",
+   "section": "Three budget picks"
+  },
+  "32": {
+   "kind": "lu",
+   "text": "€50–100 ($54–107)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 54,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 107,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Go in May, June or September.** The same dorm bed is €50–100 ($54–107) in peak summer.",
+   "section": "How to save on Mykonos beds"
+  },
+  "33": {
+   "kind": "lu",
+   "text": "€2 ($2.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Use the SeaBus and the KTEL bus.** €2 ($2.14) a ride against about €25 ($26.76) for a taxi.",
+   "section": "How to save on Mykonos beds"
+  },
+  "34": {
+   "kind": "lu",
+   "text": "€25 ($26.76)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 26.76,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Use the SeaBus and the KTEL bus.** €2 ($2.14) a ride against about €25 ($26.76) for a taxi.",
+   "section": "How to save on Mykonos beds"
+  },
+  "35": {
+   "kind": "lu",
+   "text": "€27 ($28.90)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28.9,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is there a hostel in Mykonos?** Yes. Mycocoon Hostel Mykonos in Mykonos Town has dorms from €27 ($28.90) and private rooms from €15 ($16.06) in the low season.",
+   "section": "Frequently asked questions"
+  },
+  "36": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is there a hostel in Mykonos?** Yes. Mycocoon Hostel Mykonos in Mykonos Town has dorms from €27 ($28.90) and private rooms from €15 ($16.06) in the low season.",
+   "section": "Frequently asked questions"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "€50–100 ($54–107)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 54,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 107,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is a dorm bed in Mykonos in summer?** About €50–100 ($54–107) a night in peak season, against about €24 ($25.69) in winter.",
+   "section": "Frequently asked questions"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "€24 ($25.69)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 25.69,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is a dorm bed in Mykonos in summer?** About €50–100 ($54–107) a night in peak season, against about €24 ($25.69) in winter.",
+   "section": "Frequently asked questions"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "€23.53 ($25.19)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 23.53,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 25.19,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is it cheaper to stay on Paros or Naxos?** Yes. Paros has dorms from €23.53 ($25.19) and private rooms from €10 ($10.70), and the ferry to Mykonos is from €36 ($38.53).",
+   "section": "Frequently asked questions"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is it cheaper to stay on Paros or Naxos?** Yes. Paros has dorms from €23.53 ($25.19) and private rooms from €10 ($10.70), and the ferry to Mykonos is from €36 ($38.53).",
+   "section": "Frequently asked questions"
+  },
+  "41": {
+   "kind": "lu",
+   "text": "€36 ($38.53)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 36,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38.53,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is it cheaper to stay on Paros or Naxos?** Yes. Paros has dorms from €23.53 ($25.19) and private rooms from €10 ($10.70), and the ferry to Mykonos is from €36 ($38.53).",
+   "section": "Frequently asked questions"
+  },
+  "42": {
+   "kind": "lu",
+   "text": "€2 ($2.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How do I get from the Mykonos ferry port to town?** Take the SeaBus from the New Port to the Old Port for €2 ($2.14), or the bus for €2 ($2.14).",
+   "section": "Frequently asked questions"
+  },
+  "43": {
+   "kind": "lu",
+   "text": "€2 ($2.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How do I get from the Mykonos ferry port to town?** Take the SeaBus from the New Port to the Old Port for €2 ($2.14), or the bus for €2 ($2.14).",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "23 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)"
+  }
+ }
+}
