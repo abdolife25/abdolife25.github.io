@@ -73,7 +73,8 @@ for (const r of list) {
     if (r.search) {
       if (!slug.test(r.prefix || '')) throw new Error('bad prefix');
       const count = Math.min(Math.max(Number(r.count) || 4, 1), 10);
-      const src = r.source || 'auto';
+      // Pexels stopped issuing new API keys (Dec 2026) and this repo has none: a "pexels" search falls back to auto (Commons, then Openverse).
+      const src = (r.source === 'pexels' && !KEY) ? 'auto' : (r.source || 'auto');
       r.results = []; const notes = [];
       let n = 0;
       if ((src === 'pexels' || src === 'auto') && KEY) {
@@ -86,7 +87,7 @@ for (const r of list) {
           r.results.push({ file: `photo-candidates/${file}`, source: 'pexels', pexels: p.id, photographer: p.photographer, photographer_url: p.photographer_url, page: p.url, alt: p.alt || '' });
           got++;
         }
-      } else if (src === 'pexels') notes.push('PEXELS_API_KEY secret is not set');
+      }
       if ((src === 'commons' || src === 'auto') && r.results.length < count) {
         for (const c of await commons(r.search, count - r.results.length)) {
           const file = `${r.prefix}-${++n}.jpg`;
