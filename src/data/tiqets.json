@@ -637,5 +637,41 @@
    "Peles Castle"
   ],
   "url": "https://www.tiqets.com/en/peles-castle-tickets-l156535/?partner=voyagelo-192223"
+ },
+ "tren-soller": {
+  "name": "Tren de Sóller",
+  "city": "Palma de Mallorca",
+  "country": "es",
+  "aliases": [
+   "Sóller train"
+  ],
+  "url": "https://www.tiqets.com/en/tren-soller-tickets-l202772/?partner=voyagelo-192223"
+ },
+ "menorca-boat-trips": {
+  "name": "Menorca boat trips",
+  "city": "Ciutadella de Menorca",
+  "country": "es",
+  "aliases": [
+   "Menorca boat trip"
+  ],
+  "url": "https://www.tiqets.com/en/menorca-boat-trips-l215255/?partner=voyagelo-192223"
+ },
+ "amalfi-positano-boat": {
+  "name": "Half-day boat and snorkelling tour, Amalfi to Positano",
+  "city": "Amalfi",
+  "country": "it",
+  "aliases": [
+   "Amalfi Coast boat tour"
+  ],
+  "url": "https://www.tiqets.com/en/amalfi-attractions-c106240/tickets-for-cruise-snorkel-amalfi-coast-p1006525/?partner=voyagelo-192223"
+ },
+ "cinque-terre-day-trips": {
+  "name": "Cinque Terre day trips",
+  "city": "La Spezia",
+  "country": "it",
+  "aliases": [
+   "Cinque Terre day trip"
+  ],
+  "url": "https://www.tiqets.com/en/cinque-terre-day-trips-l215314/?partner=voyagelo-192223"
  }
 }

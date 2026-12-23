@@ -6,11 +6,11 @@
 import fs from 'node:fs'; import path from 'node:path';
 const TQ = JSON.parse(fs.readFileSync('src/data/tiqets.json', 'utf8'));
 const KL = JSON.parse(fs.readFileSync('src/data/klook.json', 'utf8'));
-const KLOOK_COUNTRIES = ['jp', 'id'];
+const KLOOK_COUNTRIES = ['jp', 'id', 'th'];
 const DIR = 'src/content/posts', MAX = 8;
 const COUNTRY = [['it', /italy|rome|florence|venice/], ['es', /spain|seville|barcelona|madrid|granada|balearic|mallorca|ibiza|menorca/], ['pt', /portugal|lisbon|porto|sintra/],
   ['gr', /greece|athens|mykonos|rhodes|cyclades|santorini/], ['eg', /egypt|cairo|luxor/], ['ae', /dubai|abu-dhabi/i], ['mx', /mexico|cancun|yucatan|riviera/],
-  ['jp', /japan|tokyo|kyoto/], ['hr', /croatia|dubrovnik|split/], ['ic', /canary|tenerife/], ['in', /india|delhi|jaipur|agra/], ['id', /yogyakarta|java|bali|indonesia/], ['ro', /romania|bucharest/], ['gb', /-in-uk|united-kingdom|britain|london|edinburgh|scotland/], ['ca', /canada|toronto|vancouver|niagara/], ['no', /norway|oslo/]];
+  ['jp', /japan|tokyo|kyoto/], ['hr', /croatia|dubrovnik|split/], ['ic', /canary|tenerife/], ['in', /india|delhi|jaipur|agra/], ['id', /yogyakarta|java|bali|indonesia/], ['ro', /romania|bucharest/], ['gb', /-in-uk|united-kingdom|britain|london|edinburgh|scotland/], ['ca', /canada|toronto|vancouver|niagara/], ['no', /norway|oslo/], ['th', /thailand|krabi|samui|phuket|bangkok|chiang-mai|koh-|andaman/]];
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const report = [];
 for (const f of fs.readdirSync(DIR)) {

@@ -67,5 +67,49 @@
   "reviews": 2000,
   "after": " A [guided day tour from Osaka]({u}) covers several of these in one day.",
   "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F3208-kyoto-temples-shrines-day-tour-osaka%2F"
+ },
+ "ang-thong-marine-park": {
+  "name": "Ang Thong Marine Park speedboat tour from Koh Samui",
+  "city": "Koh Samui",
+  "country": "th",
+  "aliases": [
+   "Ang Thong Marine Park"
+  ],
+  "klook": "https://www.klook.com/en-US/activity/319-angthong-national-park-koh-samui/",
+  "reviews": 334,
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F319-angthong-national-park-koh-samui%2F"
+ },
+ "phi-phi-day-tour-krabi": {
+  "name": "Phi Phi Islands and Maya Bay day tour from Krabi",
+  "city": "Krabi",
+  "country": "th",
+  "aliases": [
+   "Phi Phi day trip"
+  ],
+  "klook": "https://www.klook.com/en-US/activity/1439-krabi-to-phi-phi-day-tour-by-speedboat-krabi/",
+  "reviews": 3100,
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F1439-krabi-to-phi-phi-day-tour-by-speedboat-krabi%2F"
+ },
+ "krabi-4-islands": {
+  "name": "4 Islands day tour from Krabi (Phra Nang Cave Beach, Chicken Island, Poda, Tup)",
+  "city": "Krabi",
+  "country": "th",
+  "aliases": [
+   "4 Islands tour"
+  ],
+  "klook": "https://www.klook.com/en-US/activity/1433-4-islands-day-tour-krabi/",
+  "reviews": 3100,
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F1433-4-islands-day-tour-krabi%2F"
+ },
+ "koh-nang-yuan-snorkel": {
+  "name": "Koh Tao and Koh Nang Yuan snorkelling tour",
+  "city": "Koh Tao",
+  "country": "th",
+  "aliases": [
+   "Koh Nang Yuan"
+  ],
+  "klook": "https://www.klook.com/en-US/activity/22296-koh-tao-snorkeling-oxygen-koh-samui/",
+  "reviews": 79,
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F22296-koh-tao-snorkeling-oxygen-koh-samui%2F"
  }
 }
