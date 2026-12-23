@@ -1,0 +1,620 @@
+[
+ {
+  "id": "2026-12-24-italy-1",
+  "day": 24,
+  "slot": 1,
+  "dest": "Italy",
+  "board": "Italy Travel on a Budget",
+  "type": "static",
+  "photo": "rome-colosseum.jpg",
+  "pos": "center",
+  "kicker": "Real prices, checked",
+  "title": "Italy, 7 days:",
+  "number": "$529",
+  "sub": "Rome, Florence and Venice on a tight budget, trains included, flights excluded.",
+  "chips": [
+   [
+    "Per day",
+    "$65–99"
+   ],
+   [
+    "Mid-range",
+    "$151–226"
+   ]
+  ],
+  "cta": "See the full budget",
+  "page": "italy-trip-cost.html",
+  "ptitle": "Italy Trip Cost 2027: 7 Days From $529",
+  "desc": "A week in Rome, Florence and Venice costs about $529 on a tight budget, trains included and flights excluded. That is $65–99 a day, or $151–226 at mid-range. Italy travel on a budget, Italy vacation costs, Italy itinerary.",
+  "link": "https://www.voyagelo.com/italy-trip-cost.html?utm_source=pinterest&utm_medium=pin&utm_campaign=static&utm_content=2026-12-24-italy-1",
+  "partner": false
+ },
+ {
+  "id": "2026-12-24-london-2",
+  "day": 24,
+  "slot": 2,
+  "dest": "London",
+  "board": "London Travel on a Budget",
+  "type": "static",
+  "photo": "uk-natural-history-museum.jpg",
+  "pos": "center",
+  "kicker": "Free vs paid",
+  "title": "London museums:",
+  "number": "$0",
+  "sub": "The British Museum and Natural History Museum are free. The Tower of London is $48–49.",
+  "chips": [
+   [
+    "Westminster Abbey",
+    "$41"
+   ],
+   [
+    "Day on the Tube",
+    "$11 cap"
+   ]
+  ],
+  "cta": "See what's worth paying for",
+  "page": "best-things-to-do-in-uk.html",
+  "ptitle": "London on a Budget: The Best Museums Are Free",
+  "desc": "London's biggest museums, the British Museum and the Natural History Museum, cost nothing. The Tower of London is $48–49 and Westminster Abbey $41, so pick paid sights carefully. Things to do in London, London travel tips.",
+  "link": "https://www.voyagelo.com/best-things-to-do-in-uk.html?utm_source=pinterest&utm_medium=pin&utm_campaign=static&utm_content=2026-12-24-london-2",
+  "partner": false
+ },
+ {
+  "id": "2026-12-24-greece-m",
+  "day": 24,
+  "slot": 3,
+  "dest": "Greece",
+  "board": "Greece Travel on a Budget",
+  "type": "motion",
+  "photo": "greece-oia-santorini-blue-domes.jpg",
+  "pos": "center",
+  "kicker": "Real prices, checked",
+  "title": "Greece, 7 days:",
+  "number": "$489",
+  "sub": "Athens plus one Cyclades island, ferries included, flights excluded.",
+  "chips": [
+   [
+    "Per day",
+    "$69–113"
+   ],
+   [
+    "Ferry from",
+    "$46"
+   ]
+  ],
+  "cta": "See the full budget",
+  "page": "greece-trip-cost.html",
+  "ptitle": "Greece Trip Cost 2027: 7 Days From $489",
+  "desc": "Seven days in Athens and one Cyclades island cost about $489 on a tight budget, ferries included, flights excluded: $69–113 a day. Greece travel on a budget, Greece vacation, Greek islands.",
+  "link": "https://www.voyagelo.com/greece-trip-cost.html?utm_source=pinterest&utm_medium=pin&utm_campaign=motion&utm_content=2026-12-24-greece-m",
+  "partner": false
+ },
+ {
+  "id": "2026-12-25-mexico-1",
+  "day": 25,
+  "slot": 1,
+  "dest": "Mexico",
+  "board": "Mexico Travel on a Budget",
+  "type": "static",
+  "photo": "mexico-city-metropolitan-cathedral.jpg",
+  "pos": "center",
+  "kicker": "Real prices, checked",
+  "title": "Mexico, 7 days:",
+  "number": "$284",
+  "sub": "Mexico City and Oaxaca on a tight budget, flights excluded.",
+  "chips": [
+   [
+    "Per day",
+    "$41–73"
+   ],
+   [
+    "Street tacos",
+    "$0.75–1.00"
+   ]
+  ],
+  "cta": "See the full budget",
+  "page": "mexico-trip-cost.html",
+  "ptitle": "Mexico Trip Cost 2027: 7 Days From $284",
+  "desc": "A week in Mexico City and Oaxaca costs about $284 on a tight budget, flights excluded: $41–73 a day, with street tacos at $0.75–1.00 each. Mexico travel on a budget, Mexico vacation, Mexico itinerary.",
+  "link": "https://www.voyagelo.com/mexico-trip-cost.html?utm_source=pinterest&utm_medium=pin&utm_campaign=static&utm_content=2026-12-25-mexico-1",
+  "partner": false
+ },
+ {
+  "id": "2026-12-25-thailand-2",
+  "day": 25,
+  "slot": 2,
+  "dest": "Thailand",
+  "board": "Thailand Travel on a Budget",
+  "type": "static",
+  "photo": "thailand-grand-palace.jpg",
+  "pos": "center",
+  "kicker": "Real prices, checked",
+  "title": "Thailand, 7 days:",
+  "number": "$143",
+  "sub": "Bangkok and Chiang Mai on a tight budget, sleeper train included, flights excluded.",
+  "chips": [
+   [
+    "Per day",
+    "$27–44"
+   ],
+   [
+    "Mid-range week",
+    "$501"
+   ]
+  ],
+  "cta": "See the full budget",
+  "page": "thailand-trip-cost.html",
+  "ptitle": "Thailand Trip Cost 2027: 7 Days From $143",
+  "desc": "Seven days in Bangkok and Chiang Mai cost about $143 on a tight budget or $501 mid-range, sleeper train included, flights excluded. Thailand travel on a budget, Thailand vacation, Bangkok and Chiang Mai.",
+  "link": "https://www.voyagelo.com/thailand-trip-cost.html?utm_source=pinterest&utm_medium=pin&utm_campaign=static&utm_content=2026-12-25-thailand-2",
+  "partner": false
+ },
+ {
+  "id": "2026-12-25-spain-m",
+  "day": 25,
+  "slot": 3,
+  "dest": "Spain",
+  "board": "Spain Travel on a Budget",
+  "type": "motion",
+  "photo": "spain-barcelona-gothic-quarter-bridge.jpg",
+  "pos": "center",
+  "kicker": "Real prices, checked",
+  "title": "Spain, 7 days:",
+  "number": "$421",
+  "sub": "Barcelona, Madrid and Seville on a tight budget, flights excluded.",
+  "chips": [
+   [
+    "Per day",
+    "$51–93"
+   ],
+   [
+    "Menú del día",
+    "$13–19"
+   ]
+  ],
+  "cta": "See the full budget",
+  "page": "spain-trip-cost.html",
+  "ptitle": "Spain Trip Cost 2027: 7 Days From $421",
+  "desc": "Barcelona, Madrid and Seville in a week cost about $421 on a tight budget, flights excluded: $51–93 a day, with a three-course menú del día at $13–19. Spain travel on a budget, Barcelona, Spain vacation.",
+  "link": "https://www.voyagelo.com/spain-trip-cost.html?utm_source=pinterest&utm_medium=pin&utm_campaign=motion&utm_content=2026-12-25-spain-m",
+  "partner": false
+ },
+ {
+  "id": "2026-12-26-egypt-1",
+  "day": 26,
+  "slot": 1,
+  "dest": "Egypt",
+  "board": "Egypt Travel on a Budget",
+  "type": "static",
+  "photo": "egypt-giza-pyramids-sphinx.jpg",
+  "pos": "center",
+  "kicker": "Real prices, checked",
+  "title": "Egypt, 7 days:",
+  "number": "$490",
+  "sub": "Cairo and Luxor on a tight budget, flights excluded.",
+  "chips": [
+   [
+    "Per day",
+    "$40–85"
+   ],
+   [
+    "Grand Egyptian Museum",
+    "$34"
+   ]
+  ],
+  "cta": "See the full budget",
+  "page": "egypt-trip-cost.html",
+  "ptitle": "Egypt Trip Cost 2027: 7 Days From $490",
+  "desc": "A week in Cairo and Luxor costs about $490 on a tight budget, flights excluded: $40–85 a day. The Grand Egyptian Museum alone is about $34. Egypt travel on a budget, pyramids of Giza, Egypt vacation.",
+  "link": "https://www.voyagelo.com/egypt-trip-cost.html?utm_source=pinterest&utm_medium=pin&utm_campaign=static&utm_content=2026-12-26-egypt-1",
+  "partner": false
+ },
+ {
+  "id": "2026-12-26-dubai-2",
+  "day": 26,
+  "slot": 2,
+  "dest": "Dubai",
+  "board": "Dubai Travel on a Budget",
+  "type": "static",
+  "photo": "dubai-burj-khalifa-sunset.jpg",
+  "pos": "center",
+  "kicker": "Real prices, checked",
+  "title": "Dubai, 7 days:",
+  "number": "$335",
+  "sub": "Hostels, metro and cafeteria food on a tight budget, flights excluded.",
+  "chips": [
+   [
+    "Per day",
+    "$48–85"
+   ],
+   [
+    "Shawarma",
+    "$4–8"
+   ]
+  ],
+  "cta": "See the full budget",
+  "page": "dubai-trip-cost.html",
+  "ptitle": "Dubai Trip Cost 2027: 7 Days From $335",
+  "desc": "Dubai on a budget is real: about $335 for seven days, flights excluded, or $48–85 a day. Cafeteria plates and shawarma cost $4–8. Dubai travel on a budget, Dubai vacation, cheap Dubai.",
+  "link": "https://www.voyagelo.com/dubai-trip-cost.html?utm_source=pinterest&utm_medium=pin&utm_campaign=static&utm_content=2026-12-26-dubai-2",
+  "partner": false
+ },
+ {
+  "id": "2026-12-26-india-m",
+  "day": 26,
+  "slot": 3,
+  "dest": "India",
+  "board": "India Travel on a Budget",
+  "type": "motion",
+  "photo": "india-taj-mahal-agra.jpg",
+  "pos": "center",
+  "kicker": "Real prices, checked",
+  "title": "India, 7 days:",
+  "number": "$203",
+  "sub": "Delhi, Agra and Jaipur on a tight budget, flights excluded.",
+  "chips": [
+   [
+    "Per day",
+    "$30–59"
+   ],
+   [
+    "Mid-range",
+    "$75–138"
+   ]
+  ],
+  "cta": "See the full budget",
+  "page": "india-trip-cost.html",
+  "ptitle": "India Trip Cost 2027: 7 Days From $203",
+  "desc": "The Golden Triangle of Delhi, Agra and Jaipur costs about $203 for a week on a tight budget, flights excluded: $30–59 a day. India travel on a budget, Taj Mahal, India itinerary.",
+  "link": "https://www.voyagelo.com/india-trip-cost.html?utm_source=pinterest&utm_medium=pin&utm_campaign=motion&utm_content=2026-12-26-india-m",
+  "partner": false
+ },
+ {
+  "id": "2026-12-27-bali-1",
+  "day": 27,
+  "slot": 1,
+  "dest": "Bali",
+  "board": "Bali Travel on a Budget",
+  "type": "static",
+  "photo": "indonesia-tegallalang.jpg",
+  "pos": "center",
+  "kicker": "Real prices, checked",
+  "title": "Tegallalang rice terraces:",
+  "number": "$0.82–1.36",
+  "sub": "Bali on $25–40 a day: Uluwatu Temple is $3.26, Tanah Lot $4.08.",
+  "chips": [
+   [
+    "Uluwatu",
+    "$3.26"
+   ],
+   [
+    "Tanah Lot",
+    "$4.08"
+   ]
+  ],
+  "cta": "See every price",
+  "page": "best-things-to-do-in-indonesia.html",
+  "ptitle": "Bali on a Budget: Tegallalang for Under $1.36",
+  "desc": "Bali sights cost less than a coffee at home: Tegallalang rice terraces $0.82–1.36, Uluwatu Temple $3.26, Tanah Lot $4.08. A tight budget is $25–40 a day. Bali travel on a budget, things to do in Bali.",
+  "link": "https://www.voyagelo.com/best-things-to-do-in-indonesia.html?utm_source=pinterest&utm_medium=pin&utm_campaign=static&utm_content=2026-12-27-bali-1",
+  "partner": false
+ },
+ {
+  "id": "2026-12-27-norway-2",
+  "day": 27,
+  "slot": 2,
+  "dest": "Norway",
+  "board": "Norway Travel on a Budget",
+  "type": "static",
+  "photo": "norway-oslo-vigeland-park.jpg",
+  "pos": "center",
+  "kicker": "Free vs paid",
+  "title": "Oslo, the free start:",
+  "number": "$0",
+  "sub": "Vigeland Park, the Opera House roof and the Akershus Fortress grounds cost nothing.",
+  "chips": [
+   [
+    "Big museums",
+    "$18–22"
+   ],
+   [
+    "Dorm bed",
+    "$30–40"
+   ]
+  ],
+  "cta": "See what's worth paying for",
+  "page": "things-to-do-in-oslo.html",
+  "ptitle": "Oslo on a Budget: The Best Sights Are Free",
+  "desc": "The best things to do in Oslo start free: Vigeland Park, the Opera House roof and the Akershus Fortress grounds. The big museums are $18–22 each and a dorm bed $30–40. Norway travel on a budget, Oslo.",
+  "link": "https://www.voyagelo.com/things-to-do-in-oslo.html?utm_source=pinterest&utm_medium=pin&utm_campaign=static&utm_content=2026-12-27-norway-2",
+  "partner": false
+ },
+ {
+  "id": "2026-12-27-japan-m",
+  "day": 27,
+  "slot": 3,
+  "dest": "Japan",
+  "board": "Japan Travel on a Budget",
+  "type": "motion",
+  "photo": "japan-mount-fuji-chureito-pagoda.jpg",
+  "pos": "center",
+  "kicker": "Real prices, checked",
+  "title": "Japan, per day:",
+  "number": "$47",
+  "sub": "A tight day in Japan costs $47–80, trains included, flights excluded.",
+  "chips": [
+   [
+    "7 days from",
+    "$452"
+   ],
+   [
+    "Mid-range day",
+    "$114–164"
+   ]
+  ],
+  "cta": "See the full budget",
+  "page": "japan-trip-cost.html",
+  "ptitle": "Japan on a Budget: From $47 a Day, Trains Included",
+  "desc": "A tight budget day in Japan costs $47–80 including trains, flights excluded, and a full week from $452. Mid-range runs $114–164 a day. Japan travel on a budget, Japan itinerary, Japan trip cost.",
+  "link": "https://www.voyagelo.com/japan-trip-cost.html?utm_source=pinterest&utm_medium=pin&utm_campaign=motion&utm_content=2026-12-27-japan-m",
+  "partner": false
+ },
+ {
+  "id": "2026-12-28-italy-1",
+  "day": 28,
+  "slot": 1,
+  "dest": "Italy",
+  "board": "Italy Travel on a Budget",
+  "type": "static",
+  "photo": "italy-roman-forum.jpg",
+  "pos": "center",
+  "kicker": "Cheapest month",
+  "title": "Italy is cheapest in",
+  "number": "January",
+  "sub": "Rome rooms about $100 a night for two; February is cheapest to fly from the US.",
+  "chips": [
+   [
+    "Flights in Feb",
+    "$668"
+   ],
+   [
+    "June rooms",
+    "$152"
+   ]
+  ],
+  "cta": "See the best months",
+  "page": "best-time-to-visit-italy.html",
+  "ptitle": "Best Time to Visit Italy: January Is the Cheapest Month",
+  "desc": "January is the cheapest month for Italy: about $100 a night for two in a low-end Rome room. February has the cheapest US flights, $668 on average, while June rooms cost $152. Best time to visit Italy, Italy travel.",
+  "link": "https://www.voyagelo.com/best-time-to-visit-italy.html?utm_source=pinterest&utm_medium=pin&utm_campaign=static&utm_content=2026-12-28-italy-1",
+  "partner": false
+ },
+ {
+  "id": "2026-12-28-greece-2",
+  "day": 28,
+  "slot": 2,
+  "dest": "Greece",
+  "board": "Greece Travel on a Budget",
+  "type": "static",
+  "photo": "greece-gyro-wrap-alley.jpg",
+  "pos": "center",
+  "kicker": "Real prices, checked",
+  "title": "Greek gyro pita:",
+  "number": "$3.76",
+  "sub": "Food is kind to a budget in Greece: lunch specials are $11–13.",
+  "chips": [
+   [
+    "Lunch special",
+    "$11–13"
+   ],
+   [
+    "Per day",
+    "$69–113"
+   ]
+  ],
+  "cta": "See the full budget",
+  "page": "greece-trip-cost.html",
+  "ptitle": "Greece on a Budget: A Gyro Pita Is $3.76",
+  "desc": "Food is kind to a budget in Greece. A gyro or souvlaki pita is about $3.76 and a lunch special $11–13. A tight day costs $69–113. Greece travel on a budget, Greek food, Athens.",
+  "link": "https://www.voyagelo.com/greece-trip-cost.html?utm_source=pinterest&utm_medium=pin&utm_campaign=static&utm_content=2026-12-28-greece-2",
+  "partner": false
+ },
+ {
+  "id": "2026-12-28-cancun-m",
+  "day": 28,
+  "slot": 3,
+  "dest": "Cancun",
+  "board": "Mexico Travel on a Budget",
+  "type": "motion",
+  "photo": "cancun-tulum-beach.jpg",
+  "pos": "center",
+  "kicker": "Real prices, checked",
+  "title": "Cancún, 7 days:",
+  "number": "$293",
+  "sub": "Cancún and the Riviera Maya on a tight budget, flights excluded.",
+  "chips": [
+   [
+    "Per day",
+    "$46–71"
+   ],
+   [
+    "Street tacos",
+    "$0.75–1.51"
+   ]
+  ],
+  "cta": "See the full budget",
+  "page": "cancun-riviera-maya-trip-cost.html",
+  "ptitle": "Cancún Trip Cost 2027: 7 Days From $293",
+  "desc": "Seven days in Cancún and the Riviera Maya cost about $293 on a tight budget, flights excluded: $46–71 a day, with street tacos at $0.75–1.51. Cancun on a budget, Tulum, Riviera Maya.",
+  "link": "https://www.voyagelo.com/cancun-riviera-maya-trip-cost.html?utm_source=pinterest&utm_medium=pin&utm_campaign=motion&utm_content=2026-12-28-cancun-m",
+  "partner": false
+ },
+ {
+  "id": "2026-12-29-thailand-1",
+  "day": 29,
+  "slot": 1,
+  "dest": "Thailand",
+  "board": "Thailand Travel on a Budget",
+  "type": "static",
+  "photo": "thailand-ayutthaya-wat-mahathat.jpg",
+  "pos": "center",
+  "kicker": "Day trip from Bangkok",
+  "title": "Ayutthaya temples:",
+  "number": "$8.84",
+  "sub": "One combined ticket covers seven temples. Go by train, or book a guided day tour.",
+  "chips": [
+   [
+    "Train each way",
+    "$0.44–0.59"
+   ]
+  ],
+  "cta": "Book the day tour",
+  "page": "thailand-trip-cost.html",
+  "ptitle": "Ayutthaya Day Trip From Bangkok: 7 Temples for $8.84",
+  "desc": "Affiliate link. Ayutthaya, the old capital, is an easy day trip from Bangkok: one combined ticket covers seven temples for $8.84, and the train is $0.44–0.59 each way. This pin links to a guided Ayutthaya day tour. Thailand travel, Bangkok day trips.",
+  "link": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F391-ayutthaya-historical-park-day-tour-bang-pa-in-summer-palace-ayutthaya-temples-night-market%2F&sub_id=pin-2026-12-29-thailand-1",
+  "partner": true
+ },
+ {
+  "id": "2026-12-29-barcelona-2",
+  "day": 29,
+  "slot": 2,
+  "dest": "Barcelona",
+  "board": "Spain Travel on a Budget",
+  "type": "static",
+  "photo": "spain-barcelona-sagrada-familia-interior.jpg",
+  "pos": "center",
+  "kicker": "Book ahead",
+  "title": "Sagrada Família:",
+  "number": "$28",
+  "sub": "It sells out two to four weeks ahead. $39 with the tower.",
+  "chips": [
+   [
+    "With tower",
+    "$39"
+   ]
+  ],
+  "cta": "Get tickets",
+  "page": "spain-trip-cost.html",
+  "ptitle": "Sagrada Família Tickets: From $28, Book Weeks Ahead",
+  "desc": "Affiliate link. The Sagrada Família costs $28 with the audioguide app, or $39 with the tower, and it sells out two to four weeks ahead. Barcelona travel tips, Spain travel on a budget, things to do in Barcelona.",
+  "link": "https://www.tiqets.com/en/barcelona-attractions-c66342/tickets-for-sagrada-familia-entry-ticket-p1111400/?partner=voyagelo-192223",
+  "partner": true
+ },
+ {
+  "id": "2026-12-29-egypt-m",
+  "day": 29,
+  "slot": 3,
+  "dest": "Egypt",
+  "board": "Egypt Travel on a Budget",
+  "type": "motion",
+  "photo": "egypt-karnak-temple-columns.jpg",
+  "pos": "center",
+  "kicker": "Real prices, checked",
+  "title": "Egypt, per day:",
+  "number": "$40",
+  "sub": "A tight day in Cairo and Luxor costs $40–85, flights excluded.",
+  "chips": [
+   [
+    "7 days from",
+    "$490"
+   ],
+   [
+    "Mid-range day",
+    "$95–180"
+   ]
+  ],
+  "cta": "See the full budget",
+  "page": "egypt-trip-cost.html",
+  "ptitle": "Egypt on a Budget: From $40 a Day",
+  "desc": "A tight budget day in Egypt costs $40–85, flights excluded, and a week from $490. Mid-range is $95–180 a day. Egypt travel on a budget, Luxor, Cairo.",
+  "link": "https://www.voyagelo.com/egypt-trip-cost.html?utm_source=pinterest&utm_medium=pin&utm_campaign=motion&utm_content=2026-12-29-egypt-m",
+  "partner": false
+ },
+ {
+  "id": "2026-12-30-rome-1",
+  "day": 30,
+  "slot": 1,
+  "dest": "Rome",
+  "board": "Italy Travel on a Budget",
+  "type": "static",
+  "photo": "rome-colosseum.jpg",
+  "pos": "center",
+  "kicker": "One ticket, three sights",
+  "title": "Colosseum + Forum:",
+  "number": "$20",
+  "sub": "The Colosseum, Roman Forum and Palatine Hill share one ticket, valid 24 hours.",
+  "chips": [
+   [
+    "Vatican Museums",
+    "$24"
+   ]
+  ],
+  "cta": "Get tickets",
+  "page": "italy-trip-cost.html",
+  "ptitle": "Colosseum Tickets: Three Sights for $20",
+  "desc": "Affiliate link. The Colosseum, Roman Forum and Palatine Hill share one ticket for about $20, valid 24 hours. The Vatican Museums are about $24. Rome travel tips, Italy travel on a budget, things to do in Rome.",
+  "link": "https://www.tiqets.com/en/colosseum-tickets-l145769/?partner=voyagelo-192223",
+  "partner": true
+ },
+ {
+  "id": "2026-12-30-phuket-2",
+  "day": 30,
+  "slot": 2,
+  "dest": "Phuket",
+  "board": "Thailand Travel on a Budget",
+  "type": "static",
+  "photo": "phuket-big-buddha.jpg",
+  "pos": "center",
+  "kicker": "Where to stay",
+  "title": "Phuket dorms from",
+  "number": "$7.40",
+  "sub": "A dorm near Kata Beach costs $7.40; the same bed in a Patong party hostel is $32.14.",
+  "chips": [
+   [
+    "Airport bus",
+    "$2.95"
+   ],
+   [
+    "Patong dorms",
+    "$8.87"
+   ]
+  ],
+  "cta": "See the best areas",
+  "page": "where-to-stay-phuket.html",
+  "ptitle": "Where to Stay in Phuket: Dorms From $7.40",
+  "desc": "Where you sleep in Phuket decides your trip: a dorm near Kata Beach costs $7.40, a Patong party hostel $32.14. The airport Smart Bus is $2.95. Phuket on a budget, where to stay in Phuket, Thailand islands.",
+  "link": "https://www.voyagelo.com/where-to-stay-phuket.html?utm_source=pinterest&utm_medium=pin&utm_campaign=static&utm_content=2026-12-30-phuket-2",
+  "partner": false
+ },
+ {
+  "id": "2026-12-30-dubai-m",
+  "day": 30,
+  "slot": 3,
+  "dest": "Dubai",
+  "board": "Dubai Travel on a Budget",
+  "type": "motion",
+  "photo": "dubai-marina-skyline.jpg",
+  "pos": "center",
+  "kicker": "Real prices, checked",
+  "title": "Dubai, per day:",
+  "number": "$48",
+  "sub": "A tight day in Dubai costs $48–85, flights excluded.",
+  "chips": [
+   [
+    "7 days from",
+    "$335"
+   ],
+   [
+    "Mid-range day",
+    "$140–245"
+   ]
+  ],
+  "cta": "See the full budget",
+  "page": "dubai-trip-cost.html",
+  "ptitle": "Dubai on a Budget: From $48 a Day",
+  "desc": "A tight budget day in Dubai costs $48–85, flights excluded, and a week from $335. Mid-range is $140–245 a day. Dubai travel on a budget, cheap Dubai, Dubai vacation.",
+  "link": "https://www.voyagelo.com/dubai-trip-cost.html?utm_source=pinterest&utm_medium=pin&utm_campaign=motion&utm_content=2026-12-30-dubai-m",
+  "partner": false
+ }
+]

@@ -34,3 +34,10 @@ Source data: the **Pinterest** tab of the Voyagelo task sheet (Pinterest Trends,
 - No names or personal data in links.
 - Each day the run saves the pins as **Pinterest drafts** (title, description, link, board filled in) and reports them; they go public when Abdelrahman taps Publish or says "publish pins" in chat.
 - Log every pin in the Pinterest tab (Pin status) and the Daily Log.
+
+## Weekly bulk scheduling (from 23 Dec 2026, approved by Abdelrahman)
+- Once a week, plan 21 pins (7 days x 3: 2 static + 1 motion) in scripts/pins/weeks/<first-day>.json, render them, and check every image.
+- Host the files on the orphan branch `pins-media` (folder YYYY-MM/), public at https://raw.githubusercontent.com/abdolife25/abdolife25.github.io/pins-media/<YYYY-MM>/<id>.<jpg|mp4>. That branch is not the website.
+- Write the Pinterest bulk CSV (Title, Media URL, Pinterest board, Thumbnail "00:07" for video, Description, Link, Publish date in UTC, Keywords). Times: 13:00, 17:00, 21:00 UTC (15:00, 19:00, 23:00 Cairo). Boards are created automatically.
+- Upload once at Pinterest Settings > Bulk create Pins. Pins take about 2 hours to be created.
+- About 20% of pins link straight to a partner (Klook via tp.media with sub_id=pin-<id>, Tiqets direct partner link) with "Affiliate link." at the start of the description.
