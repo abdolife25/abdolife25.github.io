@@ -19,7 +19,13 @@ if (process.env.ALL) {
 } else {
   const { BEFORE, AFTER } = process.env;
   const range = BEFORE && !/^0+$/.test(BEFORE) ? `${BEFORE} ${AFTER || 'HEAD'}` : 'HEAD~1 HEAD';
-  files = execSync(`git diff --name-only --diff-filter=AM ${range}`).toString().split('\n').filter((f) => /^src\/content\/(posts|pages)\/.+\.md$/.test(f));
+  const changed = execSync(`git diff --name-only --diff-filter=AM ${range}`).toString().split('\n');
+  files = changed.filter((f) => /^src\/content\/(posts|pages)\/.+\.md$/.test(f));
+  // A price or exchange-rate update changes the page too: map src/data/prices/<post>.json back to its post.
+  for (const f of changed.filter((x) => /^src\/data\/prices\/.+\.json$/.test(x))) {
+    const post = `src/content/posts/${f.split('/').pop().replace(/\.json$/, '')}.md`;
+    try { readFileSync(post); files.push(post); } catch {}
+  }
 }
 const urls = [...new Set(files.map(pathOf).filter(Boolean))].map((p) => `https://${HOST}${p}`);
 if (!urls.length) { console.log('No changed pages to submit.'); process.exit(0); }

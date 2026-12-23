@@ -3,6 +3,7 @@ title: "Where to Stay in Krabi and the Andaman Islands on a Budget: Best Areas a
 seoTitle: "Where to Stay in Krabi on a Budget: Ao Nang, Railay, Phi Phi, Lanta"
 description: "Where to stay in Krabi on a budget: Ao Nang, Krabi Town, Railay, Koh Phi Phi and Koh Lanta ranked, with real hostel prices, boat fares and who each suits."
 pubDate: "2026-12-22T16:00:00Z"
+updatedDate: "2026-12-23T17:00:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/where-to-stay-krabi.html"
 heroImage: "/images/krabi-limestone-cliff.jpg"
@@ -89,6 +90,8 @@ Railay is about 3 km from Ao Nang but has no road: you arrive by longtail boat, 
 ## Planning your trip
 
 For daily costs, temples, Phi Phi boat fares and the best things to do, see our [best things to do in Thailand](/best-things-to-do-in-thailand.html).
+
+**Next island:** [where to stay in Phuket on a budget](/where-to-stay-phuket.html) compares Old Town, Kata, Patong and Rawai, and the [Thailand trip cost guide](/thailand-trip-cost.html) prices a full week.
 
 ## Frequently asked questions
 

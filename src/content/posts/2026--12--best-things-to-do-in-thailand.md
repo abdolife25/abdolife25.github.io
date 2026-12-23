@@ -3,7 +3,7 @@ title: "Best Things to Do in Thailand 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Thailand 2027: Budget List, Real Prices"
 description: "The best things to do in Thailand in 2027 with checked prices: Bangkok temples, Ayutthaya, Chiang Mai, the White Temple and Phi Phi, from street food up."
 pubDate: "2024-09-13T16:13:00Z"
-updatedDate: "2026-12-12T12:00:00Z"
+updatedDate: "2026-12-23T17:00:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/best-things-to-do-in-thailand.html"
 heroImage: "/images/thailand-grand-palace.jpg"
@@ -128,6 +128,8 @@ June to October is cheapest: Visit Thailand Today says beach rooms are 20–30% 
 Most visitors can enter without a visa, but the rules change, so check your country's rules with the Thai embassy before you book. Fill in the free Thailand Digital Arrival Card (TDAC) online within 72 hours before your flight, according to Wego. A tourist entry fee is approved but not yet charged: Thailand's government approved a {{p:68}} fee on 15 December 2026, and Khaosod English reports that collection from air arrivals is not expected before June or July 2027. Flights to Bangkok often connect in the Gulf or Asia, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-things-to-do-in-thailand) can check whether you are owed money.
 
 For more of the region see our [Cambodia itinerary](/cambodia-itinerary.html) and all [Asia guides](/tags/asia.html).
+
+**Costs and beds:** the [Thailand trip cost guide](/thailand-trip-cost.html) prices a full week, and [where to stay in Phuket on a budget](/where-to-stay-phuket.html) compares Old Town, Kata, Patong and Rawai.
 
 ## Frequently asked questions
 

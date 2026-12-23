@@ -137,6 +137,8 @@ Take the 06:30 or a mid-morning SITA bus from Sorrento to Positano for {{p:52}},
 
 For daily costs, trains and beds across Italy, see our [Italy trip cost guide](/italy-trip-cost.html). If you have a bonus to spend, our [all-inclusive resorts in Italy](/italy-all-inclusive-resorts.html) are splurge picks, mostly on Sicily's beaches. Flights to Olbia, Alghero, Palermo or Lampedusa often connect through Rome or Milan; if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-beaches-in-italy) can check whether you are owed money.
 
+**Staying on the coast:** [where to stay on the Amalfi Coast on a budget](/where-to-stay-amalfi-coast.html) compares Sorrento, Naples and Positano, and the [best time to visit Italy](/best-time-to-visit-italy.html) shows when the beaches are warm but cheaper.
+
 ## Frequently asked questions
 
 **What is the best beach in Italy?** On Tripadvisor's 2026 Travellers' Choice list, La Pelosa in Stintino, Sardinia, is the highest Italian beach, 8th in the world. Spiaggia dei Conigli on Lampedusa is 18th and La Cinta in San Teodoro is 24th.

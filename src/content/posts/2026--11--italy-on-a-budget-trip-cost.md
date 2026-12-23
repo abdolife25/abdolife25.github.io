@@ -93,6 +93,8 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=italy-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Italy flights</a></div>
 
+**When and where:** the [best time to visit Italy](/best-time-to-visit-italy.html) shows the cheapest months, and [where to stay on the Amalfi Coast on a budget](/where-to-stay-amalfi-coast.html) compares Sorrento, Naples and Positano.
+
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Italy?** About {{p:52}} for a tight budget and {{p:53}} at mid-range, excluding flights, based on the route above.

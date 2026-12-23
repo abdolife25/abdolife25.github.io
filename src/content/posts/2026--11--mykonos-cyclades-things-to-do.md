@@ -85,6 +85,8 @@ April, May, September and October are the cheapest and best months, with lower p
 
 For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Greek and EU border pages before you book. Prices change, so confirm Delos and museum tickets on the official Greek Ministry of Culture pages before you go. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Greece guides](/tags/greece.html), or read the full [Greece trip cost](/greece-trip-cost.html).
 
+**Where to sleep:** [where to stay in Mykonos on a budget](/where-to-stay-mykonos.html) has dorm and room prices by area, plus when Paros or Naxos is the smarter base.
+
 ## Frequently asked questions
 
 **How much is Delos?** {{p:42}} for the site and museum at full price, plus about {{p:43}} for the round-trip boat from Mykonos.

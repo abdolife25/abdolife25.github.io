@@ -86,6 +86,8 @@ April, May, September and October are the best balance of weather and price. On 
 
 For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Greek and EU border pages before you book. Ferry fares, ticket prices and the climate fee change, so confirm them on the operator and ticket sites before you go. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Greece guides](/tags/greece.html), or compare with [Italy](/italy-trip-cost.html) and [Croatia](/croatia-trip-cost.html).
 
+**Choosing an island base:** [where to stay in Mykonos on a budget](/where-to-stay-mykonos.html) compares Mykonos Town, the beaches, and cheaper Paros and Naxos.
+
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Greece?** About {{p:64}} for a tight budget with dorm beds and {{p:65}} at mid-range, excluding flights, based on three nights in Athens and three on one island.

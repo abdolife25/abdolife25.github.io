@@ -102,6 +102,8 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **Got a bonus to spend?** See our [Spain all-inclusive resort picks](/spain-all-inclusive-resorts.html) or browse all [splurge picks](/tags/splurge.html). They are separate from this budget guide.
 
+**Islands next:** [where to stay in the Balearic Islands on a budget](/where-to-stay-balearic-islands.html) picks the cheapest bases in Mallorca, Ibiza and Menorca.
+
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Spain?** About {{p:53}} for a tight budget with dorm beds and {{p:54}} at mid-range, excluding flights, based on the Barcelona, Madrid and Seville route above.

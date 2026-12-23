@@ -35,6 +35,8 @@ const body = String(entry.body || '');
 const checked = body.match(/(?:Prices checked|last checked) (\d{1,2} [A-Z][a-z]+ \d{4})/)?.[1] ?? '';
 // Freshness rule: prices not re-checked for 90 days say so (also re-tested in the browser, between builds)
 const checkedIso = checked ? new Date(checked + ' UTC').toISOString().slice(0, 10) : '';
+// Last real change: text edit (updatedDate) or price re-check, whichever is newer. Used for dateModified, the visible date and the sitemap.
+const modified = [d.pubDate, d.updatedDate, checkedIso ? new Date(checkedIso + 'T12:00:00Z') : undefined].filter(Boolean).reduce((a: Date, b: Date) => (b > a ? b : a));
 const checkedStale = /Prices being re-checked/.test(body);
 const faqSection = body.split(/^## Frequently asked questions\s*$/m)[1]?.split(/^## /m)[0] ?? '';
 const faqs = [...faqSection.matchAll(/^\*\*(.+?\?)\*\*\s+(.+)$/gm)].map((m) => ({ q: plain(m[1]), a: plain(m[2]) }));
@@ -43,7 +45,7 @@ const absImg = d.heroImage ? (d.heroImage.startsWith('http') ? d.heroImage : new
 const orgRef = { '@type': 'Organization', name: SITE.name, url: SITE.url, logo: { '@type': 'ImageObject', url: new URL('/images/brand/icon-512.png', SITE.url).href } };
 const crumbList = [['Home', SITE.url + '/'], ['Destinations', new URL('/destinations.html', SITE.url).href], ...(place ? [[place, new URL(`/tags/${slugify(place)}.html`, SITE.url).href]] : []), [d.title, pageUrl]];
 const ld: any[] = isPost ? [
-  { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description, mainEntityOfPage: pageUrl, url: pageUrl, datePublished: d.pubDate.toISOString(), dateModified: (d.updatedDate ?? d.pubDate).toISOString(), ...(absImg ? { image: [absImg] } : {}), author: { '@type': 'Organization', name: SITE.author, url: new URL('/p/about.html', SITE.url).href }, publisher: orgRef },
+  { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description, mainEntityOfPage: pageUrl, url: pageUrl, datePublished: d.pubDate.toISOString(), dateModified: modified.toISOString(), ...(absImg ? { image: [absImg] } : {}), author: { '@type': 'Organization', name: SITE.author, url: new URL('/p/about.html', SITE.url).href }, publisher: orgRef },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbList.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) },
   ...(faqs.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
 ] : [];
@@ -73,7 +75,7 @@ const shares = [
         <span>{readMins(entry.body)} min read</span>
         <span>By <a href="/p/about.html">{SITE.author}</a></span>
         <span>Published {fmt(d.pubDate)}</span>
-        <span>Last updated {fmt(d.updatedDate ?? d.pubDate)}</span>
+        <span>Last updated {fmt(modified)}</span>
         {checked && <span class={`price-check${checkedStale ? ' stale' : ''}`} data-checked={checkedIso} data-date={checked}>{checkedStale ? `Prices being re-checked (last checked ${checked})` : `Prices checked ${checked}`}</span>}
         <button type="button" class="linkbtn" data-copy-link>Copy link</button>
       </div>

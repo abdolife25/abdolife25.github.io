@@ -3,6 +3,7 @@ title: "Where to Stay in the Balearic Islands on a Budget: Best Areas and Real P
 seoTitle: "Where to Stay in Mallorca, Ibiza and Menorca on a Budget (2027)"
 description: "Where to stay in Mallorca, Ibiza and Menorca on a budget: best areas ranked, real room prices from {{p:1}}, buses and the tourist tax."
 pubDate: "2026-12-22T15:00:00Z"
+updatedDate: "2026-12-23T17:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/where-to-stay-balearic-islands.html"
 heroImage: "/images/balearics-cala-macarella.jpg"
