@@ -139,7 +139,7 @@ For more of the region see our [Cambodia itinerary](/cambodia-itinerary.html) an
 
 **Is Thailand still cheap in 2027?** Yes for food and transport. A street meal is {{p:73}} and a tight daily budget is about {{p:74}}. Island boats and tours are the big costs.
 
-**Is there a tourist entry fee for Thailand?** Not yet, as of December 2026. A {{p:75}} fee is planned for air arrivals, possibly from early 2027.
+**Is there a tourist entry fee for Thailand?** Not yet, as of December 2026. A {{p:75}} fee was approved on 15 December 2026, but collection from air arrivals is not expected before June or July 2027.
 
 ## Book it
 
