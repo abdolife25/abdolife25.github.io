@@ -1,1 +1,5 @@
-[{"id":"test-static-egypt","type":"static","photo":"egypt-karnak-temple-columns.jpg","kicker":"Real prices, checked","title":"Egypt, 7 days:","number":"$490","sub":"Pyramids, Karnak, the sleeper train and food, every price in USD.","cta":"See the full budget","color":"#b8860b"}]
+[
+ {"id":"2026-12-23-italy-total","type":"static","photo":"rome-colosseum.jpg","pos":"center","kicker":"Real prices, checked","title":"Italy, 7 days:","number":"$529","sub":"Rome, Florence and Venice on a tight budget, trains included, flights excluded.","chips":[["Per day","$65–99"],["Trains","$44–73"]],"cta":"See the full budget"},
+ {"id":"2026-12-23-london-free","type":"static","photo":"uk-natural-history-museum.jpg","pos":"center","kicker":"Free vs paid","title":"London museums:","number":"$0","sub":"The British Museum and Natural History Museum are free. The Tower of London is $48–49.","chips":[["Westminster Abbey","$41"],["Day on the Tube","$11 cap"]],"cta":"See what's worth paying for"},
+ {"id":"2026-12-23-greece-total-motion","type":"motion","photo":"greece-oia-santorini-blue-domes.jpg","pos":"center","kicker":"Real prices, checked","title":"Greece, 7 days:","number":"$489","sub":"Athens plus one Cyclades island, ferries included, flights excluded.","chips":[["Per day","$69–113"],["Ferry from","$46"]],"cta":"See the full budget"}
+]
