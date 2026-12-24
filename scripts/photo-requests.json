@@ -3,180 +3,400 @@
   "search": "intitle:Trenc Mallorca beach",
   "prefix": "bal-es-trenc",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Formentor Cala Pi beach Mallorca",
   "prefix": "bal-formentor",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Illetes Formentera beach",
   "prefix": "bal-ses-illetes",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Comte Ibiza beach",
   "prefix": "bal-cala-comte",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/bal-cala-comte-1.jpg",
+    "source": "commons",
+    "author": "AinaCE",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunset_Cala_Comte.JPG",
+    "alt": "Sunset on the beach of Cala Comte, Ibiza. Summer 2014.",
+    "title": "File:Sunset Cala Comte.JPG"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "intitle:Muro platja Mallorca Alcudia beach",
   "prefix": "bal-muro",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:\"Son Bou\" Menorca beach",
   "prefix": "bal-son-bou",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:\"Cala Salada\" Ibiza",
   "prefix": "bal-cala-salada",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Duomo Milan cathedral facade",
   "prefix": "mil-duomo",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Navigli Milano canal",
   "prefix": "mil-navigli",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Varenna Lake Como",
   "prefix": "mil-varenna",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Bellagio Lake Como",
   "prefix": "mil-bellagio",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/mil-bellagio-1.jpg",
+    "source": "commons",
+    "author": "Davide Taviani",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Como_Lake_from_Bellagio.jpg",
+    "alt": "Bellagio - 2019",
+    "title": "File:Como Lake from Bellagio.jpg"
+   },
+   {
+    "file": "photo-candidates/mil-bellagio-2.jpg",
+    "source": "commons",
+    "author": "Ray Swi-hymn from Sijhih-Taipei, Taiwan",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Town_of_Bellagio_(Lake_Como)_seen_from_the_lake_(36722979021).jpg",
+    "alt": "20170707_LakeComo_0014",
+    "title": "File:Town of Bellagio (Lake Como) seen from the lake (36722979021).jpg"
+   },
+   {
+    "file": "photo-candidates/mil-bellagio-3.jpg",
+    "source": "commons",
+    "author": "Daniel Case",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bellagio_panorama_from_Lake_Como_ferry.jpg",
+    "alt": "Panorama of Bellagio (left) and its point at the fork of Lake Como from the ferry up the southwest arm.",
+    "title": "File:Bellagio panorama from Lake Como ferry.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "intitle:Como lakefront city cathedral",
   "prefix": "mil-como",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Sirmione castle Garda",
   "prefix": "mil-sirmione",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Bergamo \"Città Alta\"",
   "prefix": "mil-bergamo",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Euphrasian Basilica Poreč",
   "prefix": "ist-porec",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/ist-porec-1.jpg",
+    "source": "commons",
+    "author": "Terragio67",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bell_tower_as_seen_from_the_museum_of_the_Euphrasian_Basilica_(Pore%C4%8D).jpg",
+    "alt": "Bell tower as seen from the Euphrasian Basilica museum",
+    "title": "File:Bell tower as seen from the museum of the Euphrasian Basilica (Poreč).jpg"
+   },
+   {
+    "file": "photo-candidates/ist-porec-2.jpg",
+    "source": "commons",
+    "author": "Viktar Palstsiuk",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Euphrasian_Basilica,_Pore%C4%8D.jpg",
+    "alt": "Euphrasian Basilica (church)",
+    "title": "File:Euphrasian Basilica, Poreč.jpg"
+   },
+   {
+    "file": "photo-candidates/ist-porec-3.jpg",
+    "source": "commons",
+    "author": "Rigorius",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pore%C4%8D_Euphrasian-Basilica_20250530_160412.jpg",
+    "alt": "Portal and entrance to the Euphrasian Basilica in Poreč",
+    "title": "File:Poreč Euphrasian-Basilica 20250530 160412.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "intitle:Brijuni Veliki Brijun",
   "prefix": "ist-brijuni",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/ist-brijuni-1.jpg",
+    "source": "commons",
+    "author": "Silverije",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brijuni_-_pla%C5%BEa_kod_luke_na_Velom_Brijunu.3.jpg",
+    "alt": "Beach at harbour on Veli Brijun, Brijuni Islands, Istria County, Croatia",
+    "title": "File:Brijuni - plaža kod luke na Velom Brijunu.3.jpg"
+   },
+   {
+    "file": "photo-candidates/ist-brijuni-2.jpg",
+    "source": "commons",
+    "author": "David Lukšić",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brijuni_20180401.jpg",
+    "alt": "The famous pine alea in national park Brijuni",
+    "title": "File:Brijuni 20180401.jpg"
+   },
+   {
+    "file": "photo-candidates/ist-brijuni-3.jpg",
+    "source": "commons",
+    "author": "Dguendel",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fa%C5%BEana,_Blick_zur_Insel_Brijuni.jpg",
+    "alt": "Fažana, view to the Brijuni island",
+    "title": "File:Fažana, Blick zur Insel Brijuni.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "intitle:Kamenjak Istria",
   "prefix": "ist-kamenjak",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Opatija Lungomare",
   "prefix": "ist-opatija",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Krk town Croatia",
   "prefix": "ist-krk",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Trsat castle Rijeka",
   "prefix": "ist-trsat",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/ist-trsat-1.jpg",
+    "source": "commons",
+    "author": "Zoran Kurelić Rabko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trsat_Castle,_Rijeka,_Hrvatskaijeka_-_panoramio.jpg",
+    "alt": "Trsat Castle, Rijeka, Hrvatskaijeka",
+    "title": "File:Trsat Castle, Rijeka, Hrvatskaijeka - panoramio.jpg"
+   },
+   {
+    "file": "photo-candidates/ist-trsat-2.jpg",
+    "source": "commons",
+    "author": "Zoran Kurelić Rabko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trsat_Castle,_Rijeka,_Hrvatska_-_panoramio_(1).jpg",
+    "alt": "Trsat Castle, Rijeka, Hrvatska",
+    "title": "File:Trsat Castle, Rijeka, Hrvatska - panoramio (1).jpg"
+   },
+   {
+    "file": "photo-candidates/ist-trsat-3.jpg",
+    "source": "commons",
+    "author": "Marino Linić",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rijeka_view_from_Trsat_at_night.jpg",
+    "alt": "View of Rijeka from the Trsat castle.",
+    "title": "File:Rijeka view from Trsat at night.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "intitle:Valencia \"Ciudad de las Artes\"",
   "prefix": "val-artes",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Oceanogràfic Valencia",
   "prefix": "val-oceano",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Lonja Seda Valencia interior",
   "prefix": "val-lonja",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Albufera Valencia boat sunset",
   "prefix": "val-albufera",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Alicante castle Santa Bárbara",
   "prefix": "val-alicante",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Guadalest castle",
   "prefix": "val-guadalest",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Benidorm Levante beach",
   "prefix": "val-benidorm",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Ifach Calpe",
   "prefix": "val-ifach",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Altea old town church",
   "prefix": "val-altea",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Elche Huerto Cura palm",
   "prefix": "val-elche",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  }
 ]
