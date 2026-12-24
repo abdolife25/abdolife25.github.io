@@ -3,7 +3,7 @@ title: "Egypt Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Egypt Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "Egypt trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for Cairo and Luxor, pyramid and museum tickets, the sleeper train and food."
 pubDate: "2026-11-18T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-24T09:00:00Z"
 labels: ["Budget Travel", "Egypt", "Middle East"]
 path: "/egypt-trip-cost.html"
 heroImage: "/images/egypt-giza-pyramids-sphinx.jpg"
@@ -111,6 +111,12 @@ For most visitors the flight is the biggest single cost, so check fares from you
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Egypt?** About {{p:67}} for a tight budget and {{p:68}} at mid-range, excluding flights and visa, based on the Cairo and Luxor route above. The sleeper train is the biggest single cost.
+
+**How much do 10 days or 2 weeks in Egypt cost?** For one person, 10 days cost about {{trip:n=9}} on a tight budget and {{trip:n=9;s=mid}} at mid-range. Two weeks cost about {{trip:n=13}} and {{trip:n=13;s=mid}}. Flights are not included. Staying 5 days, or 11? <a href="/tools/trip-cost-radar.html?d=egypt&n=9&t=1" data-astro-reload>Set your own days on the Trip Cost Radar</a> and watch the price move.
+
+**How much does a trip to Egypt cost for 2 people?** For 7 days, two people spend about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included. Bringing friends or the kids? <a href="/tools/trip-cost-radar.html?d=egypt&n=6&t=2" data-astro-reload>Price your own group in seconds</a>.
+
+**How much spending money do I need for a week in Egypt?** With your bed already paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. That covers food, local transport and sights; travel between cities is extra. Got a fixed budget? <a href="/tools/trip-cost-radar.html?d=egypt&n=6&t=1" data-astro-reload>See how far it takes you</a>.
 
 **Is Egypt cheap to visit?** Daily costs are low, especially food, local transport and beds. The sight tickets are high for foreigners, and the Grand Egyptian Museum is about {{p:69}} alone.
 

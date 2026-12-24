@@ -3,7 +3,7 @@ title: "Cancún & Riviera Maya Trip Cost 2027: 7 Days From About {{p:1}} (Flight
 seoTitle: "Cancún Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Cancún and Riviera Maya trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for hostels, ADO buses, cenotes and the Visitax fee."
 pubDate: "2026-11-28T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-24T09:00:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/cancun-riviera-maya-trip-cost.html"
 heroImage: "/images/mexico-cancun-white-sand-beach.jpg"
@@ -99,6 +99,12 @@ For most visitors the flight is the biggest single cost, so check fares from you
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Cancún and the Riviera Maya?** About {{p:56}} for a tight budget with dorm beds and {{p:57}} at mid-range, excluding flights. If you stay in beachfront 4-star hotels, plan on {{p:58}} or more.
+
+**How much do 10 days or 2 weeks in Cancún cost?** For one person, 10 days cost about {{trip:n=9}} on a tight budget and {{trip:n=9;s=mid}} at mid-range. Two weeks cost about {{trip:n=13}} and {{trip:n=13;s=mid}}. Flights are not included. Staying 5 days, or 11? <a href="/tools/trip-cost-radar.html?d=cancun-riviera-maya&n=9&t=1" data-astro-reload>Set your own days on the Trip Cost Radar</a> and watch the price move.
+
+**How much does a trip to Cancún cost for 2 people?** For 7 days, two people spend about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included. Bringing friends or the kids? <a href="/tools/trip-cost-radar.html?d=cancun-riviera-maya&n=6&t=2" data-astro-reload>Price your own group in seconds</a>.
+
+**How much spending money do I need for a week in Cancún?** With your bed already paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. That covers food, local transport and sights; travel between cities is extra. Got a fixed budget? <a href="/tools/trip-cost-radar.html?d=cancun-riviera-maya&n=6&t=1" data-astro-reload>See how far it takes you</a>.
 
 **Is Cancún expensive?** The Hotel Zone is. Downtown Cancún and Playa del Carmen are much cheaper, especially for food, buses and beds.
 

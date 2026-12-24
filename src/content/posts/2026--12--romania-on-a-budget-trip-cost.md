@@ -3,7 +3,7 @@ title: "Things to Do in Romania 2027: A 7-Day Itinerary with Real Costs"
 seoTitle: "Things to Do in Romania 2027: 7-Day Itinerary and Costs"
 description: "Things to do in Romania on a 7-day itinerary: Bucharest, Brașov, Peleș and Bran castles, Sighișoara, with checked prices from about {{p:1}} (flights extra)."
 pubDate: "2024-10-15T21:01:00Z"
-updatedDate: "2026-12-12T12:00:00Z"
+updatedDate: "2026-12-24T09:00:00Z"
 labels: ["Budget Travel", "Romania", "Europe"]
 path: "/romania-trip-cost.html"
 heroImage: "/images/romania-peles-castle-sinaia.jpg"
@@ -136,6 +136,12 @@ For Romania travel rules, start with this: Romania is in the Schengen Area, so t
 ## Frequently asked questions
 
 **How much does a trip to Romania cost?** For 7 days, the Romania trip cost is about {{p:69}} for a tight budget and {{p:70}} at mid-range, excluding flights, based on the Bucharest and Brașov route above.
+
+**How much do 10 days or 2 weeks in Romania cost?** For one person, 10 days cost about {{trip:n=9}} on a tight budget and {{trip:n=9;s=mid}} at mid-range. Two weeks cost about {{trip:n=13}} and {{trip:n=13;s=mid}}. Flights are not included. Staying 5 days, or 11? <a href="/tools/trip-cost-radar.html?d=romania&n=9&t=1" data-astro-reload>Set your own days on the Trip Cost Radar</a> and watch the price move.
+
+**How much does a trip to Romania cost for 2 people?** For 7 days, two people spend about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included. Bringing friends or the kids? <a href="/tools/trip-cost-radar.html?d=romania&n=6&t=2" data-astro-reload>Price your own group in seconds</a>.
+
+**How much spending money do I need for a week in Romania?** With your bed already paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. That covers food, local transport and sights; travel between cities is extra. Got a fixed budget? <a href="/tools/trip-cost-radar.html?d=romania&n=6&t=1" data-astro-reload>See how far it takes you</a>.
 
 **What are the best things to do in Romania for a first trip?** Bucharest's Palace of Parliament, Brașov's old town, Peleș Castle in Sinaia, Bran Castle and the walled town of Sighișoara. All five fit into the 7-day route above.
 

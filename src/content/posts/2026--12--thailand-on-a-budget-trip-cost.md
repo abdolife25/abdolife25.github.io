@@ -3,6 +3,7 @@ title: "Thailand Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excluded)"
 seoTitle: "Thailand Trip Cost 2027: 7 Days From About {{p:2}}"
 description: "Thailand trip cost 2027: 7 days in Bangkok and Chiang Mai from about {{p:3}} tight or {{p:4}} mid-range, with real hostel, food, train and temple prices."
 pubDate: "2026-12-23T17:00:00Z"
+updatedDate: "2026-12-24T09:00:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/thailand-trip-cost.html"
 heroImage: "/images/thailand-grand-palace.jpg"
@@ -101,6 +102,12 @@ June to October is cheapest: beach rooms are 20–30% cheaper, the rain mostly c
 ## Frequently asked questions
 
 **How much does a trip to Thailand cost for a week?** About {{p:61}} on a tight budget and about {{p:62}} mid-range for 7 days in Bangkok and Chiang Mai, flights not included.
+
+**How much do 10 days or 2 weeks in Thailand cost?** For one person, 10 days cost about {{trip:n=9}} on a tight budget and {{trip:n=9;s=mid}} at mid-range. Two weeks cost about {{trip:n=13}} and {{trip:n=13;s=mid}}. Flights are not included. Staying 5 days, or 11? <a href="/tools/trip-cost-radar.html?d=thailand&n=9&t=1" data-astro-reload>Set your own days on the Trip Cost Radar</a> and watch the price move.
+
+**How much does a trip to Thailand cost for 2 people?** For 7 days, two people spend about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included. Bringing friends or the kids? <a href="/tools/trip-cost-radar.html?d=thailand&n=6&t=2" data-astro-reload>Price your own group in seconds</a>.
+
+**How much spending money do I need for a week in Thailand?** With your bed already paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. That covers food, local transport and sights; travel between cities is extra. Got a fixed budget? <a href="/tools/trip-cost-radar.html?d=thailand&n=6&t=1" data-astro-reload>See how far it takes you</a>.
 
 **Is Thailand expensive?** No. A tight day is about {{p:63}}, a street meal {{p:64}} and a dorm bed from €6.91 ({{p:65}}). The flight is the biggest cost.
 

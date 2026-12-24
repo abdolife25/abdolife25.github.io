@@ -3,7 +3,7 @@ title: "Nepal Trip Cost 2027: 7 Days for About {{p:1}} (Flights Excluded)"
 seoTitle: "Nepal Trip Cost 2027: 7 Days for About {{p:2}}"
 description: "What Nepal really costs: 7 days from about {{p:3}} (flights excluded), with Kathmandu and Pokhara prices, heritage fees, buses, trek permits and visa."
 pubDate: "2024-10-18T19:20:00Z"
-updatedDate: "2026-12-09T12:00:00Z"
+updatedDate: "2026-12-24T09:00:00Z"
 labels: ["Budget Travel", "Nepal", "Asia"]
 path: "/nepal-trip-cost.html"
 heroImage: "/images/nepal-pokhara-phewa-lake.jpg"
@@ -125,6 +125,12 @@ For most visitors the flight to Kathmandu is the biggest single cost, so check f
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Nepal?** About {{p:59}} for a tight budget and {{p:60}} at mid-range, excluding flights and visa, based on the Kathmandu and Pokhara route above.
+
+**How much do 10 days or 2 weeks in Nepal cost?** For one person, 10 days cost about {{trip:n=9}} on a tight budget and {{trip:n=9;s=mid}} at mid-range. Two weeks cost about {{trip:n=13}} and {{trip:n=13;s=mid}}. Flights are not included. Staying 5 days, or 11? <a href="/tools/trip-cost-radar.html?d=nepal&n=9&t=1" data-astro-reload>Set your own days on the Trip Cost Radar</a> and watch the price move.
+
+**How much does a trip to Nepal cost for 2 people?** For 7 days, two people spend about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included. Bringing friends or the kids? <a href="/tools/trip-cost-radar.html?d=nepal&n=6&t=2" data-astro-reload>Price your own group in seconds</a>.
+
+**How much spending money do I need for a week in Nepal?** With your bed already paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. That covers food, local transport and sights; travel between cities is extra. Got a fixed budget? <a href="/tools/trip-cost-radar.html?d=nepal&n=6&t=1" data-astro-reload>See how far it takes you</a>.
 
 **Is Nepal cheap to visit?** Yes. Beds, food and buses are among the cheapest in Asia. Heritage fees in the Kathmandu Valley add up to about {{p:61}} for the six main sites.
 

@@ -3,7 +3,7 @@ title: "Japan Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Japan Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "Japan trip cost 2027: 7 days from as little as {{p:3}} (flights excluded). USD prices for hostels, food, bullet trains and the new JR Pass."
 pubDate: "2026-11-17T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-24T09:00:00Z"
 labels: ["Budget Travel", "Japan", "Asia"]
 path: "/japan-trip-cost.html"
 oldPath: "/2024/11/budget-friendly-7-day-japan-itinerary.html"
@@ -94,6 +94,12 @@ Most of your budget is the flight, so check fares from your own airport before a
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Japan?** About {{p:44}} for a tight budget and {{p:45}} at mid-range, excluding flights, based on the route above.
+
+**How much do 10 days or 2 weeks in Japan cost?** For one person, 10 days cost about {{trip:n=9}} on a tight budget and {{trip:n=9;s=mid}} at mid-range. Two weeks cost about {{trip:n=13}} and {{trip:n=13;s=mid}}. Flights are not included. Staying 5 days, or 11? <a href="/tools/trip-cost-radar.html?d=japan&n=9&t=1" data-astro-reload>Set your own days on the Trip Cost Radar</a> and watch the price move.
+
+**How much does a trip to Japan cost for 2 people?** For 7 days, two people spend about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included. Bringing friends or the kids? <a href="/tools/trip-cost-radar.html?d=japan&n=6&t=2" data-astro-reload>Price your own group in seconds</a>.
+
+**How much spending money do I need for a week in Japan?** With your bed already paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. That covers food, local transport and sights; travel between cities is extra. Got a fixed budget? <a href="/tools/trip-cost-radar.html?d=japan&n=6&t=1" data-astro-reload>See how far it takes you</a>.
 
 **Is Japan cheaper now than before?** For visitors paying in dollars, euros or pounds, yes: the yen is weak, so the same yen price costs fewer dollars than a few years ago. Prices inside Japan have risen slightly, so your savings come mostly from the exchange rate.
 

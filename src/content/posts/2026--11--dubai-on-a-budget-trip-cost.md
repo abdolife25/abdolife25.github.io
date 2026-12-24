@@ -3,7 +3,7 @@ title: "Dubai Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Dubai Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "Dubai trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for hostels, hotels, food, metro fares, Burj Khalifa and the cheapest months."
 pubDate: "2026-11-17T20:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-24T09:00:00Z"
 labels: ["Budget Travel", "Dubai", "Middle East"]
 path: "/dubai-trip-cost.html"
 heroImage: "/images/dubai-burj-khalifa-sunset.jpg"
@@ -92,6 +92,12 @@ For most visitors the flight is the biggest single cost, so check fares from you
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Dubai?** About {{p:40}} for a tight budget with dorm beds and {{p:41}} at mid-range, excluding flights, based on the route above.
+
+**How much do 10 days or 2 weeks in Dubai cost?** For one person, 10 days cost about {{trip:n=9}} on a tight budget and {{trip:n=9;s=mid}} at mid-range. Two weeks cost about {{trip:n=13}} and {{trip:n=13;s=mid}}. Flights are not included. Staying 5 days, or 11? <a href="/tools/trip-cost-radar.html?d=dubai&n=9&t=1" data-astro-reload>Set your own days on the Trip Cost Radar</a> and watch the price move.
+
+**How much does a trip to Dubai cost for 2 people?** For 7 days, two people spend about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included. Bringing friends or the kids? <a href="/tools/trip-cost-radar.html?d=dubai&n=6&t=2" data-astro-reload>Price your own group in seconds</a>.
+
+**How much spending money do I need for a week in Dubai?** With your bed already paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. That covers food, local transport and sights; travel between cities is extra. Got a fixed budget? <a href="/tools/trip-cost-radar.html?d=dubai&n=6&t=1" data-astro-reload>See how far it takes you</a>.
 
 **Is Dubai expensive?** It can be, but the expensive parts are hotels in peak season, alcohol (about {{p:42}} a drink) and big attractions. Food at local cafeterias, public transport and the free sights keep a day cheap.
 

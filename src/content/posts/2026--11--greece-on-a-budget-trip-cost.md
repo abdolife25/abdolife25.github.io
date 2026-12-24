@@ -3,7 +3,7 @@ title: "Greece Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excluded)"
 seoTitle: "Greece Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Greece trip cost 2027: 7 days in Athens and one Cyclades island from about {{p:3}} (flights excluded). USD prices for beds, ferries, Acropolis, climate fee."
 pubDate: "2026-11-23T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-24T09:00:00Z"
 labels: ["Budget Travel", "Greece", "Europe"]
 path: "/greece-trip-cost.html"
 heroImage: "/images/greece-athens-parthenon-sunset.jpg"
@@ -91,6 +91,12 @@ For most visitors the flight is the biggest single cost, so check fares from you
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Greece?** About {{p:64}} for a tight budget with dorm beds and {{p:65}} at mid-range, excluding flights, based on three nights in Athens and three on one island.
+
+**How much do 10 days or 2 weeks in Greece cost?** For one person, 10 days cost about {{trip:n=9}} on a tight budget and {{trip:n=9;s=mid}} at mid-range. Two weeks cost about {{trip:n=13}} and {{trip:n=13;s=mid}}. Flights are not included. Staying 5 days, or 11? <a href="/tools/trip-cost-radar.html?d=greece&n=9&t=1" data-astro-reload>Set your own days on the Trip Cost Radar</a> and watch the price move.
+
+**How much does a trip to Greece cost for 2 people?** For 7 days, two people spend about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included. Bringing friends or the kids? <a href="/tools/trip-cost-radar.html?d=greece&n=6&t=2" data-astro-reload>Price your own group in seconds</a>.
+
+**How much spending money do I need for a week in Greece?** With your bed already paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. That covers food, local transport and sights; travel between cities is extra. Got a fixed budget? <a href="/tools/trip-cost-radar.html?d=greece&n=6&t=1" data-astro-reload>See how far it takes you</a>.
 
 **Is Greece cheap?** Athens and the mainland are among Southern Europe's cheaper places, especially street food, lunch specials and dorms. Mykonos and Santorini in July and August are where costs climb.
 
