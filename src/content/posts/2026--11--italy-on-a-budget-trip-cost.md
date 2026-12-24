@@ -93,7 +93,7 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=italy-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Italy flights</a></div>
 
-**When and where:** the [best time to visit Italy](/best-time-to-visit-italy.html) shows the cheapest months, and [where to stay on the Amalfi Coast on a budget](/where-to-stay-amalfi-coast.html) compares Sorrento, Naples and Positano.
+**When and where:** the [best time to visit Italy](/best-time-to-visit-italy.html) shows the cheapest months, and [where to stay on the Amalfi Coast on a budget](/where-to-stay-amalfi-coast.html) compares Sorrento, Naples and Positano. Going north? See [where to stay in Milan and Lake Como](/where-to-stay-milan-lake-como.html).
 
 ## Frequently asked questions
 

@@ -102,7 +102,7 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **Got a bonus to spend?** See our [Spain all-inclusive resort picks](/spain-all-inclusive-resorts.html) or browse all [splurge picks](/tags/splurge.html). They are separate from this budget guide.
 
-**Islands next:** [where to stay in the Balearic Islands on a budget](/where-to-stay-balearic-islands.html) picks the cheapest bases in Mallorca, Ibiza and Menorca.
+**Islands next:** [where to stay in the Balearic Islands on a budget](/where-to-stay-balearic-islands.html) picks the cheapest bases in Mallorca, Ibiza and Menorca. On the coast, see the [things to do in Valencia and Alicante](/things-to-do-in-valencia-alicante.html) ranked by value.
 
 ## Frequently asked questions
 
