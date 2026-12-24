@@ -1,103 +1,73 @@
 [
  {
-  "search": "intitle:Trenc Mallorca beach",
+  "search": "Es Trenc beach",
   "prefix": "bal-es-trenc",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Formentor Cala Pi beach Mallorca",
+  "search": "Formentor beach Mallorca",
   "prefix": "bal-formentor",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Illetes Formentera beach",
+  "search": "Ses Illetes Formentera",
   "prefix": "bal-ses-illetes",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Comte Ibiza beach",
+  "search": "Cala Comte Ibiza",
   "prefix": "bal-cala-comte",
-  "count": 3,
-  "source": "commons",
-  "results": [
-   {
-    "file": "photo-candidates/bal-cala-comte-1.jpg",
-    "source": "commons",
-    "author": "AinaCE",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Sunset_Cala_Comte.JPG",
-    "alt": "Sunset on the beach of Cala Comte, Ibiza. Summer 2014.",
-    "title": "File:Sunset Cala Comte.JPG"
-   }
-  ],
-  "status": "done"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Muro platja Mallorca Alcudia beach",
+  "search": "Platja de Muro",
   "prefix": "bal-muro",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:\"Son Bou\" Menorca beach",
+  "search": "Son Bou beach",
   "prefix": "bal-son-bou",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:\"Cala Salada\" Ibiza",
+  "search": "Cala Salada",
   "prefix": "bal-cala-salada",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Duomo Milan cathedral facade",
+  "search": "Milan Cathedral facade",
   "prefix": "mil-duomo",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Navigli Milano canal",
+  "search": "Naviglio Grande Milan",
   "prefix": "mil-navigli",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Varenna Lake Como",
+  "search": "Varenna",
   "prefix": "mil-varenna",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
   "search": "intitle:Bellagio Lake Como",
@@ -139,31 +109,25 @@
   "status": "done"
  },
  {
-  "search": "intitle:Como lakefront city cathedral",
+  "search": "Como lakefront",
   "prefix": "mil-como",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Sirmione castle Garda",
+  "search": "Scaliger Castle Sirmione",
   "prefix": "mil-sirmione",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Bergamo \"Città Alta\"",
+  "search": "Bergamo Città Alta",
   "prefix": "mil-bergamo",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
   "search": "intitle:Euphrasian Basilica Poreč",
@@ -244,31 +208,25 @@
   "status": "done"
  },
  {
-  "search": "intitle:Kamenjak Istria",
+  "search": "Cape Kamenjak",
   "prefix": "ist-kamenjak",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Opatija Lungomare",
+  "search": "Opatija",
   "prefix": "ist-opatija",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Krk town Croatia",
+  "search": "Krk town",
   "prefix": "ist-krk",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
   "search": "intitle:Trsat castle Rijeka",
@@ -310,93 +268,73 @@
   "status": "done"
  },
  {
-  "search": "intitle:Valencia \"Ciudad de las Artes\"",
+  "search": "Ciudad de las Artes y las Ciencias",
   "prefix": "val-artes",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Oceanogràfic Valencia",
+  "search": "Oceanografic Valencia",
   "prefix": "val-oceano",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Lonja Seda Valencia interior",
+  "search": "Lonja de la Seda",
   "prefix": "val-lonja",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Albufera Valencia boat sunset",
+  "search": "Albufera Valencia",
   "prefix": "val-albufera",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Alicante castle Santa Bárbara",
+  "search": "Castillo de Santa Bárbara Alicante",
   "prefix": "val-alicante",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Guadalest castle",
+  "search": "Guadalest",
   "prefix": "val-guadalest",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Benidorm Levante beach",
+  "search": "Benidorm playa",
   "prefix": "val-benidorm",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Ifach Calpe",
+  "search": "Peñón de Ifach",
   "prefix": "val-ifach",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Altea old town church",
+  "search": "Altea",
   "prefix": "val-altea",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  },
  {
-  "search": "intitle:Elche Huerto Cura palm",
+  "search": "Huerto del Cura Elche",
   "prefix": "val-elche",
-  "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "count": 5,
+  "source": "auto",
+  "results": []
  }
 ]
