@@ -25,14 +25,21 @@ const slug = /^[a-z0-9-]+$/;
 const UA = 'voyagelo-photo-bot/1.0 (https://www.voyagelo.com; contact@voyagelo.com)';
 const OPEN = /^(cc0|public domain|pd|cc by(-sa)? \d(\.\d)?( [a-z]+)?|cc by(-sa)?)$/i;
 const strip = (h) => String(h || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function saveUrl(url, dest) {
-  const res = await fetch(url, { headers: { 'User-Agent': UA } });
+  // Wikimedia answers 429 when files are requested too fast: wait and try again.
+  await sleep(1500);
+  let res = await fetch(url, { headers: { 'User-Agent': UA } });
+  for (let i = 0; res.status === 429 && i < 3; i++) {
+    await sleep(Math.min(Number(res.headers.get('retry-after')) || 15 * (i + 1), 60) * 1000);
+    res = await fetch(url, { headers: { 'User-Agent': UA } });
+  }
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const buf = Buffer.from(await res.arrayBuffer());
   await sharp(buf).rotate().resize({ width: 1000, height: 1400, fit: "inside", withoutEnlargement: true }).jpeg({ quality: 75, mozjpeg: true }).toFile(dest);
 }
 async function commons(query, count) {
-  const q = new URLSearchParams({ action: 'query', format: 'json', generator: 'search', gsrsearch: `${query} filetype:bitmap`, gsrnamespace: '6', gsrlimit: String(count * 3), prop: 'imageinfo', iiprop: 'url|extmetadata|size', iiurlwidth: '2000', origin: '*' });
+  const q = new URLSearchParams({ action: 'query', format: 'json', generator: 'search', gsrsearch: `${query} filetype:bitmap`, gsrnamespace: '6', gsrlimit: String(count * 3), prop: 'imageinfo', iiprop: 'url|extmetadata|size', iiurlwidth: '1280', origin: '*' });
   const res = await fetch(`https://commons.wikimedia.org/w/api.php?${q}`, { headers: { 'User-Agent': UA } });
   if (!res.ok) throw new Error(`Commons HTTP ${res.status}`);
   const pages = Object.values((await res.json()).query?.pages || {}).sort((a, b) => a.index - b.index);
@@ -128,7 +135,7 @@ for (const r of list) {
       if ((src === 'commons' || src === 'auto') && r.results.length < count) {
         for (const c of await commons(r.search, count - r.results.length)) {
           const file = `${r.prefix}-${++n}.jpg`;
-          try { await saveUrl(c.url, path.join(root, 'photo-candidates', file)); } catch (e) { n--; continue; }
+          try { await saveUrl(c.url, path.join(root, 'photo-candidates', file)); } catch (e) { n--; notes.push(`${c.title}: ${e.message || e}`); continue; }
           r.results.push({ file: `photo-candidates/${file}`, source: 'commons', author: c.author, license: c.license, license_url: c.license_url, page: c.page, alt: c.alt, title: c.title });
           got++;
         }
@@ -137,7 +144,7 @@ for (const r of list) {
         try {
           for (const c of await openverse(r.search, count - r.results.length)) {
             const file = `${r.prefix}-${++n}.jpg`;
-            try { await saveUrl(c.url, path.join(root, 'photo-candidates', file)); } catch (e) { n--; continue; }
+            try { await saveUrl(c.url, path.join(root, 'photo-candidates', file)); } catch (e) { n--; notes.push(`${c.title}: ${e.message || e}`); continue; }
             r.results.push({ file: `photo-candidates/${file}`, source: 'openverse', provider: c.provider, author: c.author, license: c.license, license_url: c.license_url, page: c.page, alt: c.alt, title: c.title });
             got++;
           }

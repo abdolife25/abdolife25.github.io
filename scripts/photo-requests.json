@@ -179,75 +179,32 @@
   "status": "done"
  },
  {
-  "search": "Cala Comte Ibiza",
+  "search": "Platges de Comte",
   "prefix": "bal-cala-comte",
-  "count": 5,
-  "source": "auto",
-  "results": [
-   {
-    "file": "photo-candidates/bal-cala-comte-1.jpg",
-    "source": "commons",
-    "author": "Gottfried Hoffmann -…",
-    "license": "CC BY 3.0",
-    "license_url": "https://creativecommons.org/licenses/by/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Balearen,_Ibiza,_Wanderung_NW_Cala_Codolar_-_Cala_Comte_-_Punta_de_sa_Torre_-_panoramio_(10).jpg",
-    "alt": "Large rock shelter in a coastal outcrop on the western coast of Ibiza, near Sa Figuera Borda, between Cala Codolar and Platges de Comte (Sant Josep de sa Talaia, Balearic Islands, Spain). The whitish-",
-    "title": "File:Balearen, Ibiza, Wanderung NW Cala Codolar - Cala Comte - Punta de sa Torre - panoramio (10).jpg"
-   },
-   {
-    "file": "photo-candidates/bal-cala-comte-2.jpg",
-    "source": "commons",
-    "author": "Gottfried Hoffmann -…",
-    "license": "CC BY 3.0",
-    "license_url": "https://creativecommons.org/licenses/by/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Balearen,_Ibiza,_Wanderung_NW_Cala_Codolar_-_Cala_Comte_-_Punta_de_sa_Torre_-_panoramio.jpg",
-    "alt": "Balearen, Ibiza, Wanderung NW Cala Codolar - Cala Comte - Punta de sa Torre",
-    "title": "File:Balearen, Ibiza, Wanderung NW Cala Codolar - Cala Comte - Punta de sa Torre - panoramio.jpg"
-   }
-  ],
-  "notes": "Pexels page: HTTP 403",
-  "status": "done"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
   "search": "Platja de Muro",
   "prefix": "bal-muro",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
-  "search": "Son Bou beach",
+  "search": "Son Bou Menorca",
   "prefix": "bal-son-bou",
-  "count": 5,
-  "source": "auto",
-  "results": [
-   {
-    "file": "photo-candidates/bal-son-bou-1.jpg",
-    "source": "openverse",
-    "provider": "wikimedia",
-    "author": "Paul Stephenson from London",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0/",
-    "page": "https://commons.wikimedia.org/w/index.php?curid=57204784",
-    "alt": "Son Bou, Menorca (14106813549)",
-    "title": "Son Bou, Menorca (14106813549)"
-   }
-  ],
-  "notes": "Pexels page: HTTP 403",
-  "status": "done"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
   "search": "Cala Salada",
   "prefix": "bal-cala-salada",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
   "search": "Milan Cathedral facade",
@@ -280,24 +237,18 @@
   "status": "done"
  },
  {
-  "search": "Naviglio Grande Milan",
+  "search": "Naviglio Grande Milano",
   "prefix": "mil-navigli",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
   "search": "Varenna",
   "prefix": "mil-varenna",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
   "search": "intitle:Bellagio Lake Como",
@@ -339,34 +290,25 @@
   "status": "done"
  },
  {
-  "search": "Como lakefront",
+  "search": "Como city lake",
   "prefix": "mil-como",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
   "search": "Scaliger Castle Sirmione",
   "prefix": "mil-sirmione",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
   "search": "Bergamo Città Alta",
   "prefix": "mil-bergamo",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
   "search": "intitle:Euphrasian Basilica Poreč",
@@ -469,12 +411,9 @@
  {
   "search": "Opatija",
   "prefix": "ist-opatija",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
   "search": "Krk town",
@@ -566,94 +505,67 @@
   "status": "done"
  },
  {
-  "search": "Ciudad de las Artes y las Ciencias",
+  "search": "Hemisfèric Valencia",
   "prefix": "val-artes",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
-  "search": "Oceanografic Valencia",
+  "search": "Oceanogràfic Valencia",
   "prefix": "val-oceano",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
   "search": "Lonja de la Seda",
   "prefix": "val-lonja",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
   "search": "Albufera Valencia",
   "prefix": "val-albufera",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
   "search": "Castillo de Santa Bárbara Alicante",
   "prefix": "val-alicante",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
   "search": "Guadalest",
   "prefix": "val-guadalest",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
-  "search": "Benidorm playa",
+  "search": "Benidorm beach",
   "prefix": "val-benidorm",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
   "search": "Peñón de Ifach",
   "prefix": "val-ifach",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
-  "search": "Altea",
+  "search": "Altea church dome",
   "prefix": "val-altea",
-  "count": 5,
-  "source": "auto",
-  "results": [],
-  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
-  "status": "failed",
-  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
+  "count": 4,
+  "source": "commons",
+  "results": []
  },
  {
   "search": "Huerto del Cura Elche",
