@@ -1,0 +1,1511 @@
+{
+ "post": "2026--12--where-to-stay-milan-lake-como",
+ "path": "/where-to-stay-milan-lake-como.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0704,
+  "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)",
+  "date": "2026-12-24"
+ },
+ "checked": "2026-12-24",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "€20 ($21)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best budget area in Milan is Porta Romana and the Navigli, with well-rated dorms from €20 ($21). On Lake Como, stay in Como town, where dorms start at €7 ($7.49) and the train from Milan costs €5.40 ($5.78). Bellagio and Varenna are better as day trips: we found no hostel in either.**",
+   "section": ""
+  },
+  "2": {
+   "kind": "lu",
+   "text": "€7 ($7.49)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.49,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best budget area in Milan is Porta Romana and the Navigli, with well-rated dorms from €20 ($21). On Lake Como, stay in Como town, where dorms start at €7 ($7.49) and the train from Milan costs €5.40 ($5.78). Bellagio and Varenna are better as day trips: we found no hostel in either.**",
+   "section": ""
+  },
+  "3": {
+   "kind": "lu",
+   "text": "€5.40 ($5.78)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.78,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best budget area in Milan is Porta Romana and the Navigli, with well-rated dorms from €20 ($21). On Lake Como, stay in Como town, where dorms start at €7 ($7.49) and the train from Milan costs €5.40 ($5.78). Bellagio and Varenna are better as day trips: we found no hostel in either.**",
+   "section": ""
+  },
+  "4": {
+   "kind": "lu",
+   "text": "€20 ($21)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | Porta Romana and Navigli, Milan | Dorm from €20 ($21) | First trip, food, evenings out |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "1",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest well-rated bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "5": {
+   "kind": "lu",
+   "text": "€21.18 ($23)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 21.18,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 23,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Duomo and centre, Milan | Dorm from €21.18 ($23) | Walking everywhere, one-night stops |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "2",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest well-rated bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "6": {
+   "kind": "lu",
+   "text": "€20 ($21)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Centrale and Loreto, Milan | Dorm from €20 ($21) | Early trains to the lakes |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "3",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest well-rated bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "lu",
+   "text": "€27.39 ($29)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27.39,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Como town, Lake Como | Dorm from €27.39 ($29) (basic from €7 ($7.49)) | The lake without a car |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "4",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest well-rated bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "lu",
+   "text": "€7 ($7.49)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.49,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Como town, Lake Como | Dorm from €27.39 ($29) (basic from €7 ($7.49)) | The lake without a car |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "4",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest well-rated bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "lu",
+   "text": "€25 ($27)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Menaggio and Domaso, Lake Como | Dorm from €25 ($27) | Ferries, beaches, slower days |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 6,
+    "col": 2,
+    "label": "5",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest well-rated bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "lu",
+   "text": "€24 ($26)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 6 | Peschiera, Lake Garda | Dorm from €24 ($26) | Sirmione, Verona, theme parks |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 7,
+    "col": 2,
+    "label": "6",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest well-rated bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "lu",
+   "text": "€18.25 ($20)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18.25,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 7 | Bergamo | Private room from €18.25 ($20) | Early flights, old town |",
+   "section": "The best areas at a glance",
+   "table": {
+    "t": 12,
+    "kind": "other",
+    "row": 8,
+    "col": 2,
+    "label": "7",
+    "head": [
+     "Rank",
+     "Area",
+     "Cheapest well-rated bed we found",
+     "Best for"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "lu",
+   "text": "€22.46 ($24)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22.46,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Best rated:** YellowSquare Milan in Porta Romana, dorms from €22.46 ($24) and private rooms from €29.08 ($31), rated 9.3 from 3,125 reviews.",
+   "section": "Porta Romana and Navigli: the best budget base"
+  },
+  "13": {
+   "kind": "lu",
+   "text": "€29.08 ($31)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 29.08,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 31,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Best rated:** YellowSquare Milan in Porta Romana, dorms from €22.46 ($24) and private rooms from €29.08 ($31), rated 9.3 from 3,125 reviews.",
+   "section": "Porta Romana and Navigli: the best budget base"
+  },
+  "14": {
+   "kind": "lu",
+   "text": "€20 ($21)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Cheapest:** Combo Milano, in a traditional courtyard block on the Navigli canals, dorms from €20 ($21) and private rooms from €22 ($24), rated 9.2.",
+   "section": "Porta Romana and Navigli: the best budget base"
+  },
+  "15": {
+   "kind": "lu",
+   "text": "€22 ($24)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Cheapest:** Combo Milano, in a traditional courtyard block on the Navigli canals, dorms from €20 ($21) and private rooms from €22 ($24), rated 9.2.",
+   "section": "Porta Romana and Navigli: the best budget base"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€24.42 ($26)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 24.42,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Ostello Bello Milano Duomo:** 650 m from the centre point, dorms from €24.42 ($26), rated 9.4 from 7,318 reviews.",
+   "section": "Duomo and the centre: pay a little more, skip the metro"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€21.18 ($23)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 21.18,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 23,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **QUO Milano:** dorms from €21.18 ($23) and private rooms from €25.18 ($27), rated 8.5 from 6,063 reviews.",
+   "section": "Duomo and the centre: pay a little more, skip the metro"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€25.18 ($27)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25.18,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **QUO Milano:** dorms from €21.18 ($23) and private rooms from €25.18 ($27), rated 8.5 from 6,063 reviews.",
+   "section": "Duomo and the centre: pay a little more, skip the metro"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€26.40 ($28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Ostello Bello Milano Centrale:** dorms from €26.40 ($28), rated 9.1 from 11,427 reviews.",
+   "section": "Centrale and Loreto: best for the lakes"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€20 ($21)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Best Hostel Milano:** near Loreto metro and about 1 km from the station, dorms from €20 ($21), rated 8.4.",
+   "section": "Centrale and Loreto: best for the lakes"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€18.67 ($20)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18.67,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Cheaper still:** MEININGER Milano Lambrate has private rooms from €18.67 ($20) per person and a 9.3 rating, and Bovisa Urban Garden has dorms from €17.96 ($19). Both are 4–5 km out, so add metro or train tickets at €2.20 ($2.35) each. Below about €15 ($16) the ratings drop fast: read recent reviews first.",
+   "section": "Centrale and Loreto: best for the lakes"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€17.96 ($19)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17.96,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Cheaper still:** MEININGER Milano Lambrate has private rooms from €18.67 ($20) per person and a 9.3 rating, and Bovisa Urban Garden has dorms from €17.96 ($19). Both are 4–5 km out, so add metro or train tickets at €2.20 ($2.35) each. Below about €15 ($16) the ratings drop fast: read recent reviews first.",
+   "section": "Centrale and Loreto: best for the lakes"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€2.20 ($2.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Cheaper still:** MEININGER Milano Lambrate has private rooms from €18.67 ($20) per person and a 9.3 rating, and Bovisa Urban Garden has dorms from €17.96 ($19). Both are 4–5 km out, so add metro or train tickets at €2.20 ($2.35) each. Below about €15 ($16) the ratings drop fast: read recent reviews first.",
+   "section": "Centrale and Loreto: best for the lakes"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "€15 ($16)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Cheaper still:** MEININGER Milano Lambrate has private rooms from €18.67 ($20) per person and a 9.3 rating, and Bovisa Urban Garden has dorms from €17.96 ($19). Both are 4–5 km out, so add metro or train tickets at €2.20 ($2.35) each. Below about €15 ($16) the ratings drop fast: read recent reviews first.",
+   "section": "Centrale and Loreto: best for the lakes"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€5.40 ($5.78)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.78,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Como is the only lake town here with a hostel, frequent trains and year-round life. Trenord trains from Milano Centrale to Como San Giovanni take about 40 minutes and cost from €5.40 ($5.78).",
+   "section": "Como town: the lake for the price of Milan"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€27.39 ($29)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27.39,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Best rated:** Ostello Bello Lake Como, 660 m from the centre, dorms from €27.39 ($29), rated 9.4 from 1,966 reviews.",
+   "section": "Como town: the lake for the price of Milan"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "€7 ($7.49)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.49,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Cheapest:** New Generation Hostel Lake Como, dorms from €7 ($7.49) and private rooms from €29.50 ($32), rated 7.4.",
+   "section": "Como town: the lake for the price of Milan"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "€29.50 ($32)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 29.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 32,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Cheapest:** New Generation Hostel Lake Como, dorms from €7 ($7.49) and private rooms from €29.50 ($32), rated 7.4.",
+   "section": "Como town: the lake for the price of Milan"
+  },
+  "29": {
+   "kind": "lu",
+   "text": "€26 ($28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Lake Como Hostel La Primula in Menaggio is about 50 m from the lake, with dorms from about €26 ($28). Lake Como Beach Hostel in Domaso, at the quiet northern end, has dorms from €25 ($27) and a 9.4 rating. Both are slower to reach than Como, so stay at least two nights.",
+   "section": "Menaggio and Domaso: cheap beds on the water"
+  },
+  "30": {
+   "kind": "lu",
+   "text": "€25 ($27)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Lake Como Hostel La Primula in Menaggio is about 50 m from the lake, with dorms from about €26 ($28). Lake Como Beach Hostel in Domaso, at the quiet northern end, has dorms from €25 ($27) and a 9.4 rating. Both are slower to reach than Como, so stay at least two nights.",
+   "section": "Menaggio and Domaso: cheap beds on the water"
+  },
+  "31": {
+   "kind": "lu",
+   "text": "€7.40–7.70 ($7.92–8.24)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 7.7,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.92,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.24,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "These are the two villages in most photos of the lake, and both are priced for it. Take the direct train from Milano Centrale to Varenna (about 64 minutes, €7.40–7.70 ($7.92–8.24)), then the 15-minute ferry to Bellagio for €5.50 ($5.89). That is under €27 ($29) return from Milan, less than one extra night's bed in either village.",
+   "section": "Bellagio and Varenna: visit, don't sleep"
+  },
+  "32": {
+   "kind": "lu",
+   "text": "€5.50 ($5.89)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.89,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "These are the two villages in most photos of the lake, and both are priced for it. Take the direct train from Milano Centrale to Varenna (about 64 minutes, €7.40–7.70 ($7.92–8.24)), then the 15-minute ferry to Bellagio for €5.50 ($5.89). That is under €27 ($29) return from Milan, less than one extra night's bed in either village.",
+   "section": "Bellagio and Varenna: visit, don't sleep"
+  },
+  "33": {
+   "kind": "lu",
+   "text": "€27 ($29)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "These are the two villages in most photos of the lake, and both are priced for it. Take the direct train from Milano Centrale to Varenna (about 64 minutes, €7.40–7.70 ($7.92–8.24)), then the 15-minute ferry to Bellagio for €5.50 ($5.89). That is under €27 ($29) return from Milan, less than one extra night's bed in either village.",
+   "section": "Bellagio and Varenna: visit, don't sleep"
+  },
+  "34": {
+   "kind": "lu",
+   "text": "€24 ($26)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Garda is the biggest lake and the easiest to combine with Verona or Venice. Meet Gardalake Hostel in Peschiera has dorms from €24 ($26) and private rooms from €26.25 ($28), rated 7.8 from 2,080 reviews, and Verona is about 20 minutes away by train. Sirmione's castle village has no hostel in our search. Day-trip instead: the train from Milan to Desenzano is €10 ($11) (about 83 minutes), then bus LN",
+   "section": "Lake Garda"
+  },
+  "35": {
+   "kind": "lu",
+   "text": "€26.25 ($28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26.25,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Garda is the biggest lake and the easiest to combine with Verona or Venice. Meet Gardalake Hostel in Peschiera has dorms from €24 ($26) and private rooms from €26.25 ($28), rated 7.8 from 2,080 reviews, and Verona is about 20 minutes away by train. Sirmione's castle village has no hostel in our search. Day-trip instead: the train from Milan to Desenzano is €10 ($11) (about 83 minutes), then bus LN",
+   "section": "Lake Garda"
+  },
+  "36": {
+   "kind": "lu",
+   "text": "€10 ($11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Garda is the biggest lake and the easiest to combine with Verona or Venice. Meet Gardalake Hostel in Peschiera has dorms from €24 ($26) and private rooms from €26.25 ($28), rated 7.8 from 2,080 reviews, and Verona is about 20 minutes away by train. Sirmione's castle village has no hostel in our search. Day-trip instead: the train from Milan to Desenzano is €10 ($11) (about 83 minutes), then bus LN",
+   "section": "Lake Garda"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "€2.20 ($2.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Garda is the biggest lake and the easiest to combine with Verona or Venice. Meet Gardalake Hostel in Peschiera has dorms from €24 ($26) and private rooms from €26.25 ($28), rated 7.8 from 2,080 reviews, and Verona is about 20 minutes away by train. Sirmione's castle village has no hostel in our search. Day-trip instead: the train from Milan to Desenzano is €10 ($11) (about 83 minutes), then bus LN",
+   "section": "Lake Garda"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "€18.25 ($20)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18.25,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Many budget flights land at Bergamo, not Milan. Its walled upper town is worth a day by itself. Quarenghi16, in the San Leonardo area, has private rooms from €18.25 ($20) per person. Trains to Milano Centrale take about 50 minutes and cost about €6 ($6.42).",
+   "section": "Bergamo: the smart night before a flight"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "€6 ($6.42)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6.42,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Many budget flights land at Bergamo, not Milan. Its walled upper town is worth a day by itself. Quarenghi16, in the San Leonardo area, has private rooms from €18.25 ($20) per person. Trains to Milano Centrale take about 50 minutes and cost about €6 ($6.42).",
+   "section": "Bergamo: the smart night before a flight"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "€2.20 ($2.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Linate | Metro M4 | €2.20 ($2.35) | 12 min to San Babila |",
+   "section": "Getting in from the airports",
+   "table": {
+    "t": 98,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "Linate",
+    "head": [
+     "Airport",
+     "Cheapest way to central Milan",
+     "Fare",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "41": {
+   "kind": "lu",
+   "text": "€8–10 ($8.56–11)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.56,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Malpensa | Coach to Milano Centrale | €8–10 ($8.56–11) | About 1 hour |",
+   "section": "Getting in from the airports",
+   "table": {
+    "t": 98,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "Malpensa",
+    "head": [
+     "Airport",
+     "Cheapest way to central Milan",
+     "Fare",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "42": {
+   "kind": "lu",
+   "text": "€15 ($16)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Malpensa | Malpensa Express train | €15 ($16) | 38–51 min |",
+   "section": "Getting in from the airports",
+   "table": {
+    "t": 98,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "Malpensa",
+    "head": [
+     "Airport",
+     "Cheapest way to central Milan",
+     "Fare",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "43": {
+   "kind": "lu",
+   "text": "€10 ($11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bergamo | Coach to Milano Centrale | About €10 ($11) | 50–60 min |",
+   "section": "Getting in from the airports",
+   "table": {
+    "t": 98,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "Bergamo",
+    "head": [
+     "Airport",
+     "Cheapest way to central Milan",
+     "Fare",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "44": {
+   "kind": "lu",
+   "text": "€2.80 ($3.00)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "From 1 January 2027 Milan charges €2.80 ($3.00) per person per night in youth hostels (it was €3 ($3.21)), €4.80 ($5.14) in three-star hotels and B&Bs (it was €7 ($7.49)) and €5 ($5.35) in four- and five-star hotels. You usually pay it at the property, on top of the price you booked. The lake towns set their own rates, so check your booking.",
+   "section": "The tourist tax gets cheaper in 2027"
+  },
+  "45": {
+   "kind": "lu",
+   "text": "€3 ($3.21)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.21,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "From 1 January 2027 Milan charges €2.80 ($3.00) per person per night in youth hostels (it was €3 ($3.21)), €4.80 ($5.14) in three-star hotels and B&Bs (it was €7 ($7.49)) and €5 ($5.35) in four- and five-star hotels. You usually pay it at the property, on top of the price you booked. The lake towns set their own rates, so check your booking.",
+   "section": "The tourist tax gets cheaper in 2027"
+  },
+  "46": {
+   "kind": "lu",
+   "text": "€4.80 ($5.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "From 1 January 2027 Milan charges €2.80 ($3.00) per person per night in youth hostels (it was €3 ($3.21)), €4.80 ($5.14) in three-star hotels and B&Bs (it was €7 ($7.49)) and €5 ($5.35) in four- and five-star hotels. You usually pay it at the property, on top of the price you booked. The lake towns set their own rates, so check your booking.",
+   "section": "The tourist tax gets cheaper in 2027"
+  },
+  "47": {
+   "kind": "lu",
+   "text": "€7 ($7.49)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.49,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "From 1 January 2027 Milan charges €2.80 ($3.00) per person per night in youth hostels (it was €3 ($3.21)), €4.80 ($5.14) in three-star hotels and B&Bs (it was €7 ($7.49)) and €5 ($5.35) in four- and five-star hotels. You usually pay it at the property, on top of the price you booked. The lake towns set their own rates, so check your booking.",
+   "section": "The tourist tax gets cheaper in 2027"
+  },
+  "48": {
+   "kind": "lu",
+   "text": "€5 ($5.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "From 1 January 2027 Milan charges €2.80 ($3.00) per person per night in youth hostels (it was €3 ($3.21)), €4.80 ($5.14) in three-star hotels and B&Bs (it was €7 ($7.49)) and €5 ($5.35) in four- and five-star hotels. You usually pay it at the property, on top of the price you booked. The lake towns set their own rates, so check your booking.",
+   "section": "The tourist tax gets cheaper in 2027"
+  },
+  "49": {
+   "kind": "lu",
+   "text": "€22.46 ($24)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22.46,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "1. **YellowSquare Milan, Porta Romana:** dorms from €22.46 ($24), rated 9.3.",
+   "section": "Three budget picks"
+  },
+  "50": {
+   "kind": "lu",
+   "text": "€27.39 ($29)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27.39,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "2. **Ostello Bello Lake Como, Como:** dorms from €27.39 ($29), rated 9.4.",
+   "section": "Three budget picks"
+  },
+  "51": {
+   "kind": "lu",
+   "text": "€22 ($24)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "3. **Combo Milano, Navigli:** private rooms from €22 ($24) per person, rated 9.2.",
+   "section": "Three budget picks"
+  },
+  "52": {
+   "kind": "lu",
+   "text": "€7 ($7.49)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.49,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Compare the total, not the bed.** A €7 ($7.49) dorm with a €10.80 ($12) return train costs more than a good bed in Milan if you only want one day at the lake.",
+   "section": "How to save on Milan and lake beds"
+  },
+  "53": {
+   "kind": "lu",
+   "text": "€10.80 ($12)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Compare the total, not the bed.** A €7 ($7.49) dorm with a €10.80 ($12) return train costs more than a good bed in Milan if you only want one day at the lake.",
+   "section": "How to save on Milan and lake beds"
+  },
+  "54": {
+   "kind": "lu",
+   "text": "€20 ($21)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**What is the best area to stay in Milan on a budget?** Porta Romana or the Navigli: hostels rated above 9 with dorms from €20 ($21), near the centre. For early trains to the lakes, stay by Milano Centrale instead.",
+   "section": "Frequently asked questions"
+  },
+  "55": {
+   "kind": "lu",
+   "text": "€7 ($7.49)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.49,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Are there hostels on Lake Como?** Yes: in Como town, Menaggio and Domaso, from €7 ($7.49) to about €27 ($29) for a dorm bed. We found none in Bellagio or Varenna.",
+   "section": "Frequently asked questions"
+  },
+  "56": {
+   "kind": "lu",
+   "text": "€27 ($29)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Are there hostels on Lake Como?** Yes: in Como town, Menaggio and Domaso, from €7 ($7.49) to about €27 ($29) for a dorm bed. We found none in Bellagio or Varenna.",
+   "section": "Frequently asked questions"
+  },
+  "57": {
+   "kind": "lu",
+   "text": "€5.40 ($5.78)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.78,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Can you do Lake Como as a day trip from Milan?** Yes. Milan to Como is about 40 minutes and €5.40 ($5.78) each way; Milan to Varenna is about 64 minutes, and Bellagio is 15 minutes further by ferry.",
+   "section": "Frequently asked questions"
+  },
+  "58": {
+   "kind": "lu",
+   "text": "€2.80 ($3.00)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the tourist tax in Milan in 2027?** €2.80 ($3.00) per person per night in youth hostels and €4.80 ($5.14) in three-star hotels and B&Bs, from 1 January 2027.",
+   "section": "Frequently asked questions"
+  },
+  "59": {
+   "kind": "lu",
+   "text": "€4.80 ($5.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much is the tourist tax in Milan in 2027?** €2.80 ($3.00) per person per night in youth hostels and €4.80 ($5.14) in three-star hotels and B&Bs, from 1 January 2027.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "24 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)"
+  }
+ }
+}

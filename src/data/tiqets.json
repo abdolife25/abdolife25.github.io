@@ -687,5 +687,26 @@
   "country": "it",
   "aliases": [],
   "url": "https://www.tiqets.com/en/capri-attractions-c105984/tickets-for-capri-island-boat-tour-roundtrip-from-sorrento-p1091515/?partner=voyagelo-192223"
+ },
+ "duomo-milan": {
+  "name": "Milan Cathedral (Duomo)",
+  "city": "Milan",
+  "country": "it",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/duomo-di-milano-tickets-l145637/?partner=voyagelo-192223"
+ },
+ "valencia-city-of-arts": {
+  "name": "City of Arts and Sciences",
+  "city": "Valencia",
+  "country": "es",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/ciudad-de-las-artes-y-las-ciencias-tickets-l146904/?partner=voyagelo-192223"
+ },
+ "oceanografic-valencia": {
+  "name": "Oceanogràfic",
+  "city": "Valencia",
+  "country": "es",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/oceanografic-de-valencia-tickets-l147867/?partner=voyagelo-192223"
  }
 }

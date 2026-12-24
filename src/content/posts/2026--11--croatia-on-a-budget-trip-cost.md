@@ -127,6 +127,8 @@ The cheapest months are November to March, when park and wall tickets drop by ab
 
 For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Croatian and EU border pages before you book. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, you can browse more [Croatia guides](/tags/croatia.html), and if you are travelling with a tent or a camper, read the [camping section](#camping-in-croatia-on-a-budget) above.
 
+**Beyond Dubrovnik:** the [best things to do in Istria](/things-to-do-in-istria.html) ranks Pula, Rovinj, Opatija and the hill towns by value.
+
 **Got a bonus to spend?** See our [private villa guide](/croatia-villa-rental.html), or browse all [splurge picks](/tags/splurge.html). They are separate from this budget guide.
 
 ## Frequently asked questions

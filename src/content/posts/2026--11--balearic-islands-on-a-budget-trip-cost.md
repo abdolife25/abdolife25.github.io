@@ -98,7 +98,7 @@ May, June, September and October are the best value, with Palma hotels about 20%
 
 For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Spain's entry rules depend on your passport, so check the official page before you book. Use bank ATMs rather than airport exchange kiosks. Our [Spain trip cost guide](/spain-trip-cost.html) covers the mainland, and our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest. You can browse more [Spain guides](/tags/spain.html) or all [Europe guides](/tags/europe.html).
 
-**Choosing a base:** [where to stay in the Balearic Islands on a budget](/where-to-stay-balearic-islands.html) compares Palma, Sóller, Ibiza Town, San Antonio and Menorca by price and who each suits.
+**Choosing a base:** [where to stay in the Balearic Islands on a budget](/where-to-stay-balearic-islands.html) compares Palma, Sóller, Ibiza Town, San Antonio and Menorca by price and who each suits. For the sand, see the [best beaches in Mallorca, Ibiza and Menorca by bus](/best-beaches-mallorca-ibiza-menorca.html).
 
 ## Frequently asked questions
 

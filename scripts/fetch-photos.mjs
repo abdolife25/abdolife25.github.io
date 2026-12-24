@@ -25,17 +25,33 @@ const slug = /^[a-z0-9-]+$/;
 const UA = 'voyagelo-photo-bot/1.0 (https://www.voyagelo.com; contact@voyagelo.com)';
 const OPEN = /^(cc0|public domain|pd|cc by(-sa)? \d(\.\d)?( [a-z]+)?|cc by(-sa)?)$/i;
 const strip = (h) => String(h || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function saveUrl(url, dest) {
-  const res = await fetch(url, { headers: { 'User-Agent': UA } });
+  // Wikimedia answers 429 when files are requested too fast: wait and try again.
+  await sleep(1500);
+  let res = await fetch(url, { headers: { 'User-Agent': UA } });
+  for (let i = 0; res.status === 429 && i < 3; i++) {
+    await sleep(Math.min(Number(res.headers.get('retry-after')) || 15 * (i + 1), 60) * 1000);
+    res = await fetch(url, { headers: { 'User-Agent': UA } });
+  }
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const buf = Buffer.from(await res.arrayBuffer());
   await sharp(buf).rotate().resize({ width: 1000, height: 1400, fit: "inside", withoutEnlargement: true }).jpeg({ quality: 75, mozjpeg: true }).toFile(dest);
 }
 async function commons(query, count) {
-  const q = new URLSearchParams({ action: 'query', format: 'json', generator: 'search', gsrsearch: `${query} filetype:bitmap`, gsrnamespace: '6', gsrlimit: String(count * 3), prop: 'imageinfo', iiprop: 'url|extmetadata|size', iiurlwidth: '2000', origin: '*' });
-  const res = await fetch(`https://commons.wikimedia.org/w/api.php?${q}`, { headers: { 'User-Agent': UA } });
-  if (!res.ok) throw new Error(`Commons HTTP ${res.status}`);
-  const pages = Object.values((await res.json()).query?.pages || {}).sort((a, b) => a.index - b.index);
+  const q = new URLSearchParams({ action: 'query', format: 'json', generator: 'search', gsrsearch: `${query} filetype:bitmap`, gsrnamespace: '6', gsrlimit: String(count * 3), prop: 'imageinfo', iiprop: 'url|extmetadata|size', iiextmetadatafilter: 'LicenseShortName|LicenseUrl|Artist|ImageDescription', iiurlwidth: '1280', origin: '*' });
+  // The API can answer 200 with an error body (rate limit) or 429: wait and try again instead of reporting "no results".
+  let data; let why = '';
+  for (let i = 0; i < 4; i++) {
+    await sleep(i ? 20000 * i : 2000);
+    const res = await fetch(`https://commons.wikimedia.org/w/api.php?${q}`, { headers: { 'User-Agent': UA } });
+    if (!res.ok) { why = `HTTP ${res.status}`; continue; }
+    const j = await res.json();
+    if (j.error) { why = j.error.code; continue; }
+    data = j; break;
+  }
+  if (!data) throw new Error(`Commons ${why}`);
+  const pages = Object.values(data.query?.pages || {}).sort((a, b) => a.index - b.index);
   const out = [];
   for (const p of pages) {
     const ii = p.imageinfo?.[0]; const m = ii?.extmetadata || {};
@@ -44,6 +60,7 @@ async function commons(query, count) {
     out.push({ url: ii.thumburl || ii.url, page: ii.descriptionurl, author: strip(m.Artist?.value) || 'Unknown', license: lic, license_url: m.LicenseUrl?.value || '', alt: strip(m.ImageDescription?.value).slice(0, 200), title: p.title });
     if (out.length >= count) break;
   }
+  if (!out.length) throw new Error(`Commons: ${pages.length} files found, none usable (${pages.slice(0, 3).map((p) => `${p.imageinfo ? strip(p.imageinfo[0].extmetadata?.LicenseShortName?.value) : 'no info'} ${p.imageinfo?.[0]?.width}`).join('; ')})`);
   return out;
 }
 async function openverse(query, count) {
@@ -98,6 +115,20 @@ for (const r of list) {
       }
       if (!r.results.length) throw new Error('no Pexels id could be downloaded');
       r.status = 'done';
+    } else if (Array.isArray(r.urls)) {
+      // Known Commons files, with author and licence already looked up: { "prefix": "x", "urls": [{ url, page, author, license, license_url, title }] }
+      if (!slug.test(r.prefix || '')) throw new Error('bad prefix');
+      r.results = []; const bad = []; let n = 0;
+      for (const c of r.urls.slice(0, 10)) {
+        const { url, ...info } = c;
+        if (!/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(url) || !OPEN.test(info.license || '')) { bad.push(`${info.title}: host or licence not allowed`); continue; }
+        const file = `${r.prefix}-${++n}.jpg`;
+        try { await saveUrl(url, path.join(root, 'photo-candidates', file)); } catch (e) { n--; bad.push(`${info.title}: ${e.message || e}`); continue; }
+        r.results.push({ file: `photo-candidates/${file}`, source: 'commons', ...info }); got++;
+      }
+      if (bad.length) r.notes = bad.join('; ');
+      if (!r.results.length) throw new Error(bad.join('; ') || 'no urls');
+      r.status = 'done';
     } else if (r.search) {
       if (!slug.test(r.prefix || '')) throw new Error('bad prefix');
       const count = Math.min(Math.max(Number(r.count) || 4, 1), 10);
@@ -128,7 +159,7 @@ for (const r of list) {
       if ((src === 'commons' || src === 'auto') && r.results.length < count) {
         for (const c of await commons(r.search, count - r.results.length)) {
           const file = `${r.prefix}-${++n}.jpg`;
-          try { await saveUrl(c.url, path.join(root, 'photo-candidates', file)); } catch (e) { n--; continue; }
+          try { await saveUrl(c.url, path.join(root, 'photo-candidates', file)); } catch (e) { n--; notes.push(`${c.title}: ${e.message || e}`); continue; }
           r.results.push({ file: `photo-candidates/${file}`, source: 'commons', author: c.author, license: c.license, license_url: c.license_url, page: c.page, alt: c.alt, title: c.title });
           got++;
         }
@@ -137,7 +168,7 @@ for (const r of list) {
         try {
           for (const c of await openverse(r.search, count - r.results.length)) {
             const file = `${r.prefix}-${++n}.jpg`;
-            try { await saveUrl(c.url, path.join(root, 'photo-candidates', file)); } catch (e) { n--; continue; }
+            try { await saveUrl(c.url, path.join(root, 'photo-candidates', file)); } catch (e) { n--; notes.push(`${c.title}: ${e.message || e}`); continue; }
             r.results.push({ file: `photo-candidates/${file}`, source: 'openverse', provider: c.provider, author: c.author, license: c.license, license_url: c.license_url, page: c.page, alt: c.alt, title: c.title });
             got++;
           }

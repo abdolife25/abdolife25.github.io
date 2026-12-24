@@ -1,1 +1,1576 @@
-[]
+[
+ {
+  "search": "Es Trenc beach",
+  "prefix": "bal-es-trenc",
+  "count": 5,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/bal-es-trenc-1.jpg",
+    "source": "commons",
+    "author": "Yaroslav Syubayev",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Es_Trenc_Winter.jpg",
+    "alt": "Aerial view of the coast of Campos in southern Mallorca, photographed from the area of Platja des Marquès looking north. Platja des Marquès is visible in the foreground, followed by Es Peregons Petits",
+    "title": "File:Es Trenc Winter.jpg"
+   },
+   {
+    "file": "photo-candidates/bal-es-trenc-2.jpg",
+    "source": "commons",
+    "author": "JM92",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Es_Trenc.JPG",
+    "alt": "Es trenc beach, Campos (Mallorca)",
+    "title": "File:Es Trenc.JPG"
+   },
+   {
+    "file": "photo-candidates/bal-es-trenc-3.jpg",
+    "source": "commons",
+    "author": "Bogdan Giuşcă",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Es_Trenc,_Mallorca,_the_beach.jpg",
+    "alt": "",
+    "title": "File:Es Trenc, Mallorca, the beach.jpg"
+   },
+   {
+    "file": "photo-candidates/bal-es-trenc-4.jpg",
+    "source": "commons",
+    "author": "AlbertoDV",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Panoramica_playa_de_Es_Trencs.jpg",
+    "alt": "Foto panorámica al atardecer en la playa de Es Trencs",
+    "title": "File:Panoramica playa de Es Trencs.jpg"
+   },
+   {
+    "file": "photo-candidates/bal-es-trenc-5.jpg",
+    "source": "commons",
+    "author": "Krisztina.Konczos",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:First_steps_in_Es_Trenc_(18552647503).jpg",
+    "alt": "Mallorca",
+    "title": "File:First steps in Es Trenc (18552647503).jpg"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403",
+  "status": "done"
+ },
+ {
+  "search": "Formentor beach Mallorca",
+  "prefix": "bal-formentor",
+  "count": 5,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/bal-formentor-1.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Antonio De Lorenzo -> Kufoleto and Marina Ventayol",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=2441674",
+    "alt": "File:Platja formentor talaia.JPG",
+    "title": "File:Platja formentor talaia.JPG"
+   },
+   {
+    "file": "photo-candidates/bal-formentor-2.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Dronepicr",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=74217551",
+    "alt": "<div class='fn'> Cap Formentor Mallorca</div>",
+    "title": "<div class='fn'> Cap Formentor Mallorca</div>"
+   },
+   {
+    "file": "photo-candidates/bal-formentor-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Dronepicr",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=74217552",
+    "alt": "<div class='fn'> Strand Cap Formentor Mallorca</div>",
+    "title": "<div class='fn'> Strand Cap Formentor Mallorca</div>"
+   },
+   {
+    "file": "photo-candidates/bal-formentor-4.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Steffen Mokosch; geodata: ICGIB / GOIB and IGN / CNIG / SCNE",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=202121160",
+    "alt": "Comparison of coastal landforms of Mallorca",
+    "title": "Comparison of coastal landforms of Mallorca"
+   },
+   {
+    "file": "photo-candidates/bal-formentor-5.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Kufoleto",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=4562843",
+    "alt": "File:Cala figuera pollença.JPG",
+    "title": "File:Cala figuera pollença.JPG"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403",
+  "status": "done"
+ },
+ {
+  "search": "Ses Illetes Formentera",
+  "prefix": "bal-ses-illetes",
+  "count": 5,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/bal-ses-illetes-1.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "acediscovery",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=119784712",
+    "alt": "Platje-de-Ses-Illetes Formentera",
+    "title": "Platje-de-Ses-Illetes Formentera"
+   },
+   {
+    "file": "photo-candidates/bal-ses-illetes-2.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Ana Ulin",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=147948326",
+    "alt": "Fahrrad am Strand von Platja de ses Illetes, Formentera",
+    "title": "Fahrrad am Strand von Platja de ses Illetes, Formentera"
+   },
+   {
+    "file": "photo-candidates/bal-ses-illetes-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "MrPepanos",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=57281058",
+    "alt": "Formentera - Platja De Ses Illetes - panoramio (1)",
+    "title": "Formentera - Platja De Ses Illetes - panoramio (1)"
+   },
+   {
+    "file": "photo-candidates/bal-ses-illetes-4.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "MrPepanos",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=57280238",
+    "alt": "Formentera - Platja De Ses Illetes - panoramio",
+    "title": "Formentera - Platja De Ses Illetes - panoramio"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403",
+  "status": "done"
+ },
+ {
+  "prefix": "bal-muro",
+  "urls": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Playa_de_Muro%2C_Alcudia%2C_Mallorca_-_panoramio.jpg/1280px-Playa_de_Muro%2C_Alcudia%2C_Mallorca_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_de_Muro,_Alcudia,_Mallorca_-_panoramio.jpg",
+    "author": "iwib2009",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "File:Playa de Muro, Alcudia, Mallorca - panoramio.jpg",
+    "wh": "4000x2250"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Platja_de_Muro_R11.jpg/1280px-Platja_de_Muro_R11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Platja_de_Muro_R11.jpg",
+    "author": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Platja de Muro R11.jpg",
+    "wh": "4879x3253"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Platja_de_Muro_R15.jpg/1280px-Platja_de_Muro_R15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Platja_de_Muro_R15.jpg",
+    "author": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Platja de Muro R15.jpg",
+    "wh": "4824x3216"
+   }
+  ],
+  "results": [
+   {
+    "file": "photo-candidates/bal-muro-1.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_de_Muro,_Alcudia,_Mallorca_-_panoramio.jpg",
+    "author": "iwib2009",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "File:Playa de Muro, Alcudia, Mallorca - panoramio.jpg",
+    "wh": "4000x2250"
+   },
+   {
+    "file": "photo-candidates/bal-muro-2.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Platja_de_Muro_R11.jpg",
+    "author": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Platja de Muro R11.jpg",
+    "wh": "4879x3253"
+   },
+   {
+    "file": "photo-candidates/bal-muro-3.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Platja_de_Muro_R15.jpg",
+    "author": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Platja de Muro R15.jpg",
+    "wh": "4824x3216"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "prefix": "bal-son-bou",
+  "urls": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Playa_de_Son_Bou_%28Menorca%2C_25_de_julio_de_2014%29_01.JPG/1280px-Playa_de_Son_Bou_%28Menorca%2C_25_de_julio_de_2014%29_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_de_Son_Bou_(Menorca,_25_de_julio_de_2014)_01.JPG",
+    "author": "Menorquino",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Playa de Son Bou (Menorca, 25 de julio de 2014) 01.JPG",
+    "wh": "3888x2592"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Playa_de_Son_Bou_%28Menorca%2C_29_de_julio_de_2014%29_01.JPG/1280px-Playa_de_Son_Bou_%28Menorca%2C_29_de_julio_de_2014%29_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_de_Son_Bou_(Menorca,_29_de_julio_de_2014)_01.JPG",
+    "author": "Menorquino",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Playa de Son Bou (Menorca, 29 de julio de 2014) 01.JPG",
+    "wh": "3888x2592"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Son_Bou%2C_Menorca_%2814106813549%29.jpg/1280px-Son_Bou%2C_Menorca_%2814106813549%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Son_Bou,_Menorca_(14106813549).jpg",
+    "author": "Paul Stephenson from London",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "File:Son Bou, Menorca (14106813549).jpg",
+    "wh": "3216x1076"
+   }
+  ],
+  "results": [
+   {
+    "file": "photo-candidates/bal-son-bou-1.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_de_Son_Bou_(Menorca,_25_de_julio_de_2014)_01.JPG",
+    "author": "Menorquino",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Playa de Son Bou (Menorca, 25 de julio de 2014) 01.JPG",
+    "wh": "3888x2592"
+   },
+   {
+    "file": "photo-candidates/bal-son-bou-2.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_de_Son_Bou_(Menorca,_29_de_julio_de_2014)_01.JPG",
+    "author": "Menorquino",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Playa de Son Bou (Menorca, 29 de julio de 2014) 01.JPG",
+    "wh": "3888x2592"
+   },
+   {
+    "file": "photo-candidates/bal-son-bou-3.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Son_Bou,_Menorca_(14106813549).jpg",
+    "author": "Paul Stephenson from London",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "File:Son Bou, Menorca (14106813549).jpg",
+    "wh": "3216x1076"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "prefix": "bal-cala-salada",
+  "urls": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Eivissa_-_Cala_Salada.jpg/1280px-Eivissa_-_Cala_Salada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Eivissa_-_Cala_Salada.jpg",
+    "author": "Enrique Ayesta Perojo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Eivissa - Cala Salada.jpg",
+    "wh": "7697x2455"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Cala_salada.JPG/1280px-Cala_salada.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_salada.JPG",
+    "author": "Kelly.ibiza",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Cala salada.JPG",
+    "wh": "3648x2736"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Cala_Salada%2C_near_Sant_Antoni.jpg/1280px-Cala_Salada%2C_near_Sant_Antoni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_Salada,_near_Sant_Antoni.jpg",
+    "author": "Coniferous (talk) (Uploads)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "File:Cala Salada, near Sant Antoni.jpg",
+    "wh": "2160x1440"
+   }
+  ],
+  "results": [
+   {
+    "file": "photo-candidates/bal-cala-salada-1.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Eivissa_-_Cala_Salada.jpg",
+    "author": "Enrique Ayesta Perojo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Eivissa - Cala Salada.jpg",
+    "wh": "7697x2455"
+   },
+   {
+    "file": "photo-candidates/bal-cala-salada-2.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_salada.JPG",
+    "author": "Kelly.ibiza",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Cala salada.JPG",
+    "wh": "3648x2736"
+   },
+   {
+    "file": "photo-candidates/bal-cala-salada-3.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_Salada,_near_Sant_Antoni.jpg",
+    "author": "Coniferous (talk) (Uploads)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "File:Cala Salada, near Sant Antoni.jpg",
+    "wh": "2160x1440"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Milan Cathedral facade",
+  "prefix": "mil-duomo",
+  "count": 5,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/mil-duomo-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20110724_Milan_Cathedral_5266.jpg",
+    "alt": "Milan Cathedral",
+    "title": "File:20110724 Milan Cathedral 5266.jpg"
+   },
+   {
+    "file": "photo-candidates/mil-duomo-2.jpg",
+    "source": "commons",
+    "author": "Julian Lupyan",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral,_Fa%C3%A7ade,_2025.jpg",
+    "alt": "Façade of Milan Cathedral in 2025",
+    "title": "File:Milan Cathedral, Façade, 2025.jpg"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403",
+  "status": "done"
+ },
+ {
+  "prefix": "mil-navigli",
+  "urls": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Milano_Naviglio_Grande_am_Abend_3.jpg/1280px-Milano_Naviglio_Grande_am_Abend_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Naviglio_Grande_am_Abend_3.jpg",
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Milano Naviglio Grande am Abend 3.jpg",
+    "wh": "4478x2772"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Milano_Naviglio_Grande_am_Abend_4.jpg/1280px-Milano_Naviglio_Grande_am_Abend_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Naviglio_Grande_am_Abend_4.jpg",
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Milano Naviglio Grande am Abend 4.jpg",
+    "wh": "4504x3107"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Milano%2C_Naviglio_Grande_VL01.JPG/1280px-Milano%2C_Naviglio_Grande_VL01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_Naviglio_Grande_VL01.JPG",
+    "author": "Van Loon",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "File:Milano, Naviglio Grande VL01.JPG",
+    "wh": "3264x2448"
+   }
+  ],
+  "results": [
+   {
+    "file": "photo-candidates/mil-navigli-1.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Naviglio_Grande_am_Abend_3.jpg",
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Milano Naviglio Grande am Abend 3.jpg",
+    "wh": "4478x2772"
+   },
+   {
+    "file": "photo-candidates/mil-navigli-2.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Naviglio_Grande_am_Abend_4.jpg",
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Milano Naviglio Grande am Abend 4.jpg",
+    "wh": "4504x3107"
+   },
+   {
+    "file": "photo-candidates/mil-navigli-3.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_Naviglio_Grande_VL01.JPG",
+    "author": "Van Loon",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "File:Milano, Naviglio Grande VL01.JPG",
+    "wh": "3264x2448"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "prefix": "mil-varenna",
+  "urls": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Vista_de_Varenna%2C_lago_de_Como%2C_Italia%2C_2016-06-25%2C_DD_10.jpg/1280px-Vista_de_Varenna%2C_lago_de_Como%2C_Italia%2C_2016-06-25%2C_DD_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Varenna,_lago_de_Como,_Italia,_2016-06-25,_DD_10.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Vista de Varenna, lago de Como, Italia, 2016-06-25, DD 10.jpg",
+    "wh": "8677x4366"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Vecchio_Porto%2C_Varenna%2C_Italia.jpg/1280px-Vecchio_Porto%2C_Varenna%2C_Italia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Vecchio_Porto,_Varenna,_Italia.jpg",
+    "author": "AronMSzabo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Vecchio Porto, Varenna, Italia.jpg",
+    "wh": "6000x4000"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Varenna_dal_battello.jpg/1280px-Varenna_dal_battello.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Varenna_dal_battello.jpg",
+    "author": "Davide Facchetti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Varenna dal battello.jpg",
+    "wh": "5929x3427"
+   }
+  ],
+  "results": [
+   {
+    "file": "photo-candidates/mil-varenna-1.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Varenna,_lago_de_Como,_Italia,_2016-06-25,_DD_10.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Vista de Varenna, lago de Como, Italia, 2016-06-25, DD 10.jpg",
+    "wh": "8677x4366"
+   },
+   {
+    "file": "photo-candidates/mil-varenna-2.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Vecchio_Porto,_Varenna,_Italia.jpg",
+    "author": "AronMSzabo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Vecchio Porto, Varenna, Italia.jpg",
+    "wh": "6000x4000"
+   },
+   {
+    "file": "photo-candidates/mil-varenna-3.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Varenna_dal_battello.jpg",
+    "author": "Davide Facchetti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Varenna dal battello.jpg",
+    "wh": "5929x3427"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "intitle:Bellagio Lake Como",
+  "prefix": "mil-bellagio",
+  "count": 3,
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/mil-bellagio-1.jpg",
+    "source": "commons",
+    "author": "Davide Taviani",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Como_Lake_from_Bellagio.jpg",
+    "alt": "Bellagio - 2019",
+    "title": "File:Como Lake from Bellagio.jpg"
+   },
+   {
+    "file": "photo-candidates/mil-bellagio-2.jpg",
+    "source": "commons",
+    "author": "Ray Swi-hymn from Sijhih-Taipei, Taiwan",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Town_of_Bellagio_(Lake_Como)_seen_from_the_lake_(36722979021).jpg",
+    "alt": "20170707_LakeComo_0014",
+    "title": "File:Town of Bellagio (Lake Como) seen from the lake (36722979021).jpg"
+   },
+   {
+    "file": "photo-candidates/mil-bellagio-3.jpg",
+    "source": "commons",
+    "author": "Daniel Case",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bellagio_panorama_from_Lake_Como_ferry.jpg",
+    "alt": "Panorama of Bellagio (left) and its point at the fork of Lake Como from the ferry up the southwest arm.",
+    "title": "File:Bellagio panorama from Lake Como ferry.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "prefix": "mil-como",
+  "urls": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/DuomoComo2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:DuomoComo2.jpg",
+    "author": "Nicolago",
+    "license": "Public domain",
+    "license_url": "",
+    "title": "File:DuomoComo2.jpg",
+    "wh": "1005x630"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Comopiroscafo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Comopiroscafo.JPG",
+    "author": "Nicolago",
+    "license": "Public domain",
+    "license_url": "",
+    "title": "File:Comopiroscafo.JPG",
+    "wh": "1023x743"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Pliniocomo.JPG/1280px-Pliniocomo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Pliniocomo.JPG",
+    "author": "Nicolago",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Pliniocomo.JPG",
+    "wh": "2653x991"
+   }
+  ],
+  "results": [
+   {
+    "file": "photo-candidates/mil-como-1.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:DuomoComo2.jpg",
+    "author": "Nicolago",
+    "license": "Public domain",
+    "license_url": "",
+    "title": "File:DuomoComo2.jpg",
+    "wh": "1005x630"
+   },
+   {
+    "file": "photo-candidates/mil-como-2.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Comopiroscafo.JPG",
+    "author": "Nicolago",
+    "license": "Public domain",
+    "license_url": "",
+    "title": "File:Comopiroscafo.JPG",
+    "wh": "1023x743"
+   },
+   {
+    "file": "photo-candidates/mil-como-3.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Pliniocomo.JPG",
+    "author": "Nicolago",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Pliniocomo.JPG",
+    "wh": "2653x991"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "prefix": "mil-sirmione",
+  "urls": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Castello_Scaligero_lato_Sud_di_Sirmione.jpg/1280px-Castello_Scaligero_lato_Sud_di_Sirmione.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Castello_Scaligero_lato_Sud_di_Sirmione.jpg",
+    "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Castello Scaligero lato Sud di Sirmione.jpg",
+    "wh": "10000x6739"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Scaligero_Castle_of_Sirmione%2C_town_centre.jpg/1280px-Scaligero_Castle_of_Sirmione%2C_town_centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Scaligero_Castle_of_Sirmione,_town_centre.jpg",
+    "author": "Marco Ober",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Scaligero Castle of Sirmione, town centre.jpg",
+    "wh": "5456x3632"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Italy_-_Sirmione_-_Scaligero_Castle.jpg/1280px-Italy_-_Sirmione_-_Scaligero_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Italy_-_Sirmione_-_Scaligero_Castle.jpg",
+    "author": "Arne Müseler",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "title": "File:Italy - Sirmione - Scaligero Castle.jpg",
+    "wh": "3895x3065"
+   }
+  ],
+  "results": [
+   {
+    "file": "photo-candidates/mil-sirmione-1.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Castello_Scaligero_lato_Sud_di_Sirmione.jpg",
+    "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Castello Scaligero lato Sud di Sirmione.jpg",
+    "wh": "10000x6739"
+   },
+   {
+    "file": "photo-candidates/mil-sirmione-2.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Scaligero_Castle_of_Sirmione,_town_centre.jpg",
+    "author": "Marco Ober",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Scaligero Castle of Sirmione, town centre.jpg",
+    "wh": "5456x3632"
+   },
+   {
+    "file": "photo-candidates/mil-sirmione-3.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Italy_-_Sirmione_-_Scaligero_Castle.jpg",
+    "author": "Arne Müseler",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "title": "File:Italy - Sirmione - Scaligero Castle.jpg",
+    "wh": "3895x3065"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "prefix": "mil-bergamo",
+  "urls": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/View_of_Bergamo_Citt%C3%A0_Alta_from_Via_Sudorno%2C_Italy_%28November_2021%29.jpg/1280px-View_of_Bergamo_Citt%C3%A0_Alta_from_Via_Sudorno%2C_Italy_%28November_2021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Bergamo_Citt%C3%A0_Alta_from_Via_Sudorno,_Italy_(November_2021).jpg",
+    "author": "Leon Snyers",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:View of Bergamo Città Alta from Via Sudorno, Italy (November 2021).jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/The_Upper_City_of_Bergamo._View_from_Via_al_Castello._Italy.jpg/1280px-The_Upper_City_of_Bergamo._View_from_Via_al_Castello._Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Upper_City_of_Bergamo._View_from_Via_al_Castello._Italy.jpg",
+    "author": "Ввласенко",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:The Upper City of Bergamo. View from Via al Castello. Italy.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Citt%C3%A0_Alta%2C_Bergamo_BG%2C_Italy_-_panoramio.jpg/1280px-Citt%C3%A0_Alta%2C_Bergamo_BG%2C_Italy_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Citt%C3%A0_Alta,_Bergamo_BG,_Italy_-_panoramio.jpg",
+    "author": "Ben Bender",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Città Alta, Bergamo BG, Italy - panoramio.jpg"
+   }
+  ],
+  "results": [
+   {
+    "file": "photo-candidates/mil-bergamo-1.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Bergamo_Citt%C3%A0_Alta_from_Via_Sudorno,_Italy_(November_2021).jpg",
+    "author": "Leon Snyers",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:View of Bergamo Città Alta from Via Sudorno, Italy (November 2021).jpg"
+   },
+   {
+    "file": "photo-candidates/mil-bergamo-2.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Upper_City_of_Bergamo._View_from_Via_al_Castello._Italy.jpg",
+    "author": "Ввласенко",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:The Upper City of Bergamo. View from Via al Castello. Italy.jpg"
+   },
+   {
+    "file": "photo-candidates/mil-bergamo-3.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Citt%C3%A0_Alta,_Bergamo_BG,_Italy_-_panoramio.jpg",
+    "author": "Ben Bender",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Città Alta, Bergamo BG, Italy - panoramio.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "intitle:Euphrasian Basilica Poreč",
+  "prefix": "ist-porec",
+  "count": 3,
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/ist-porec-1.jpg",
+    "source": "commons",
+    "author": "Terragio67",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bell_tower_as_seen_from_the_museum_of_the_Euphrasian_Basilica_(Pore%C4%8D).jpg",
+    "alt": "Bell tower as seen from the Euphrasian Basilica museum",
+    "title": "File:Bell tower as seen from the museum of the Euphrasian Basilica (Poreč).jpg"
+   },
+   {
+    "file": "photo-candidates/ist-porec-2.jpg",
+    "source": "commons",
+    "author": "Viktar Palstsiuk",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Euphrasian_Basilica,_Pore%C4%8D.jpg",
+    "alt": "Euphrasian Basilica (church)",
+    "title": "File:Euphrasian Basilica, Poreč.jpg"
+   },
+   {
+    "file": "photo-candidates/ist-porec-3.jpg",
+    "source": "commons",
+    "author": "Rigorius",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pore%C4%8D_Euphrasian-Basilica_20250530_160412.jpg",
+    "alt": "Portal and entrance to the Euphrasian Basilica in Poreč",
+    "title": "File:Poreč Euphrasian-Basilica 20250530 160412.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "intitle:Brijuni Veliki Brijun",
+  "prefix": "ist-brijuni",
+  "count": 3,
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/ist-brijuni-1.jpg",
+    "source": "commons",
+    "author": "Silverije",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brijuni_-_pla%C5%BEa_kod_luke_na_Velom_Brijunu.3.jpg",
+    "alt": "Beach at harbour on Veli Brijun, Brijuni Islands, Istria County, Croatia",
+    "title": "File:Brijuni - plaža kod luke na Velom Brijunu.3.jpg"
+   },
+   {
+    "file": "photo-candidates/ist-brijuni-2.jpg",
+    "source": "commons",
+    "author": "David Lukšić",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brijuni_20180401.jpg",
+    "alt": "The famous pine alea in national park Brijuni",
+    "title": "File:Brijuni 20180401.jpg"
+   },
+   {
+    "file": "photo-candidates/ist-brijuni-3.jpg",
+    "source": "commons",
+    "author": "Dguendel",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fa%C5%BEana,_Blick_zur_Insel_Brijuni.jpg",
+    "alt": "Fažana, view to the Brijuni island",
+    "title": "File:Fažana, Blick zur Insel Brijuni.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Cape Kamenjak",
+  "prefix": "ist-kamenjak",
+  "count": 5,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/ist-kamenjak-1.jpg",
+    "source": "commons",
+    "author": "Christian Harrer",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cliff_At_Cape_Kamenjak_Croatia_(8259609).jpeg",
+    "alt": "500px provided description: Cliff At Cape Kamenjak Croatia [#sea ,#summer ,#croatia ,#adriatic sea ,#medulin ,#kamenjak ,#premantura]",
+    "title": "File:Cliff At Cape Kamenjak Croatia (8259609).jpeg"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "done"
+ },
+ {
+  "prefix": "ist-opatija",
+  "urls": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Opatija%2C_HR.jpg/1280px-Opatija%2C_HR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Opatija,_HR.jpg",
+    "author": "Irrmam",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Opatija, HR.jpg",
+    "wh": "4000x3000"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Opatija_view.jpg/1280px-Opatija_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Opatija_view.jpg",
+    "author": "Jimmy Harris",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "File:Opatija view.jpg",
+    "wh": "3072x2048"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/J32_291_Opatija.jpg/1280px-J32_291_Opatija.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:J32_291_Opatija.jpg",
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:J32 291 Opatija.jpg",
+    "wh": "5934x3956"
+   }
+  ],
+  "results": [
+   {
+    "file": "photo-candidates/ist-opatija-1.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Opatija,_HR.jpg",
+    "author": "Irrmam",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Opatija, HR.jpg",
+    "wh": "4000x3000"
+   },
+   {
+    "file": "photo-candidates/ist-opatija-2.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Opatija_view.jpg",
+    "author": "Jimmy Harris",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "File:Opatija view.jpg",
+    "wh": "3072x2048"
+   },
+   {
+    "file": "photo-candidates/ist-opatija-3.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:J32_291_Opatija.jpg",
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:J32 291 Opatija.jpg",
+    "wh": "5934x3956"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Krk town",
+  "prefix": "ist-krk",
+  "count": 5,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/ist-krk-1.jpg",
+    "source": "commons",
+    "author": "Olgierd Rudak",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_town_of_Krk,_Krk_island,_Croatia.jpg",
+    "alt": "The town of Krk seen from the seafront, Krk island, Croatia",
+    "title": "File:The town of Krk, Krk island, Croatia.jpg"
+   },
+   {
+    "file": "photo-candidates/ist-krk-2.jpg",
+    "source": "commons",
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:J32_185_Krk,_Wasserstelle.jpg",
+    "alt": "An der Šetalište Svetog Bernhardina westlich der Altstadt, ob das Becken eine Schöpfstelle oder ein Waschplatz war, ist nicht mehr erkennbar.",
+    "title": "File:J32 185 Krk, Wasserstelle.jpg"
+   },
+   {
+    "file": "photo-candidates/ist-krk-3.jpg",
+    "source": "commons",
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:J32_186_Krk,_Wasserentnahmestelle.jpg",
+    "alt": "An der Šetalište Svetog Bernhardina westlich der Altstadt, ob das Becken eine Schöpfstelle oder ein Waschplatz war, ist nicht mehr erkennbar.",
+    "title": "File:J32 186 Krk, Wasserentnahmestelle.jpg"
+   },
+   {
+    "file": "photo-candidates/ist-krk-4.jpg",
+    "source": "commons",
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:J32_175_Krk-Stadt.jpg",
+    "alt": "Altstadt von Südwest (am Busbahnhof), der Turm gehört zur Kathedrale.",
+    "title": "File:J32 175 Krk-Stadt.jpg"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "done"
+ },
+ {
+  "search": "intitle:Trsat castle Rijeka",
+  "prefix": "ist-trsat",
+  "count": 3,
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/ist-trsat-1.jpg",
+    "source": "commons",
+    "author": "Zoran Kurelić Rabko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trsat_Castle,_Rijeka,_Hrvatskaijeka_-_panoramio.jpg",
+    "alt": "Trsat Castle, Rijeka, Hrvatskaijeka",
+    "title": "File:Trsat Castle, Rijeka, Hrvatskaijeka - panoramio.jpg"
+   },
+   {
+    "file": "photo-candidates/ist-trsat-2.jpg",
+    "source": "commons",
+    "author": "Zoran Kurelić Rabko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trsat_Castle,_Rijeka,_Hrvatska_-_panoramio_(1).jpg",
+    "alt": "Trsat Castle, Rijeka, Hrvatska",
+    "title": "File:Trsat Castle, Rijeka, Hrvatska - panoramio (1).jpg"
+   },
+   {
+    "file": "photo-candidates/ist-trsat-3.jpg",
+    "source": "commons",
+    "author": "Marino Linić",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rijeka_view_from_Trsat_at_night.jpg",
+    "alt": "View of Rijeka from the Trsat castle.",
+    "title": "File:Rijeka view from Trsat at night.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "prefix": "val-artes",
+  "urls": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Hemisferic_y_Palacio_de_las_Artes_Reina_Sofia%2C_Valencia.jpg/1280px-Hemisferic_y_Palacio_de_las_Artes_Reina_Sofia%2C_Valencia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Hemisferic_y_Palacio_de_las_Artes_Reina_Sofia,_Valencia.jpg",
+    "author": "Javier Boadella",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Hemisferic y Palacio de las Artes Reina Sofia, Valencia.jpg",
+    "wh": "3264x2448"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Hemisferic_y_Museo_Principe_Felipe%2C_Valencia.jpg/1280px-Hemisferic_y_Museo_Principe_Felipe%2C_Valencia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Hemisferic_y_Museo_Principe_Felipe,_Valencia.jpg",
+    "author": "Javier Boadella",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Hemisferic y Museo Principe Felipe, Valencia.jpg",
+    "wh": "3264x2448"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Valencia-Quartre_Carreres%2C_l%27Hemisf%C3%A8ric_IMG_2973_2026-08-25_10.56.jpg/1280px-Valencia-Quartre_Carreres%2C_l%27Hemisf%C3%A8ric_IMG_2973_2026-08-25_10.56.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Valencia-Quartre_Carreres,_l%27Hemisf%C3%A8ric_IMG_2973_2026-08-25_10.56.jpg",
+    "author": "Michielverbeek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Valencia-Quartre Carreres, l'Hemisfèric IMG 2973 2026-08-25 10.56.jpg",
+    "wh": "4566x2936"
+   }
+  ],
+  "results": [
+   {
+    "file": "photo-candidates/val-artes-1.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Hemisferic_y_Palacio_de_las_Artes_Reina_Sofia,_Valencia.jpg",
+    "author": "Javier Boadella",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Hemisferic y Palacio de las Artes Reina Sofia, Valencia.jpg",
+    "wh": "3264x2448"
+   },
+   {
+    "file": "photo-candidates/val-artes-2.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Hemisferic_y_Museo_Principe_Felipe,_Valencia.jpg",
+    "author": "Javier Boadella",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Hemisferic y Museo Principe Felipe, Valencia.jpg",
+    "wh": "3264x2448"
+   },
+   {
+    "file": "photo-candidates/val-artes-3.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Valencia-Quartre_Carreres,_l%27Hemisf%C3%A8ric_IMG_2973_2026-08-25_10.56.jpg",
+    "author": "Michielverbeek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Valencia-Quartre Carreres, l'Hemisfèric IMG 2973 2026-08-25 10.56.jpg",
+    "wh": "4566x2936"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "prefix": "val-oceano",
+  "urls": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Oceanogr%C3%A0fic%2C_Valencia.jpg/1280px-Oceanogr%C3%A0fic%2C_Valencia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Oceanogr%C3%A0fic,_Valencia.jpg",
+    "author": "Coralma*",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Oceanogràfic, Valencia.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Valencia_Oceanogr%C3%A0fic_Phoenicopterus_roseus_2.jpg/1280px-Valencia_Oceanogr%C3%A0fic_Phoenicopterus_roseus_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Valencia_Oceanogr%C3%A0fic_Phoenicopterus_roseus_2.jpg",
+    "author": "Ymblanter",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Valencia Oceanogràfic Phoenicopterus roseus 2.jpg",
+    "wh": "5655x4008"
+   }
+  ],
+  "results": [
+   {
+    "file": "photo-candidates/val-oceano-1.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Oceanogr%C3%A0fic,_Valencia.jpg",
+    "author": "Coralma*",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Oceanogràfic, Valencia.jpg"
+   },
+   {
+    "file": "photo-candidates/val-oceano-2.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Valencia_Oceanogr%C3%A0fic_Phoenicopterus_roseus_2.jpg",
+    "author": "Ymblanter",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Valencia Oceanogràfic Phoenicopterus roseus 2.jpg",
+    "wh": "5655x4008"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "prefix": "val-lonja",
+  "urls": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lonja_de_la_Seda%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-29%2C_DD_23-25_HDR.JPG/1280px-Lonja_de_la_Seda%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-29%2C_DD_23-25_HDR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Lonja_de_la_Seda,_Valencia,_Espa%C3%B1a,_2014-06-29,_DD_23-25_HDR.JPG",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Lonja de la Seda, Valencia, España, 2014-06-29, DD 23-25 HDR.JPG",
+    "wh": "4357x2806"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Lonja_de_la_Seda%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-29%2C_DD_26.JPG/1280px-Lonja_de_la_Seda%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-29%2C_DD_26.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Lonja_de_la_Seda,_Valencia,_Espa%C3%B1a,_2014-06-29,_DD_26.JPG",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Lonja de la Seda, Valencia, España, 2014-06-29, DD 26.JPG",
+    "wh": "3900x2796"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Valencia_-_La_Lonja_de_la_Seda_2.jpg/1280px-Valencia_-_La_Lonja_de_la_Seda_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Valencia_-_La_Lonja_de_la_Seda_2.jpg",
+    "author": "Coralma*",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "title": "File:Valencia - La Lonja de la Seda 2.jpg",
+    "wh": "6192x4128"
+   }
+  ],
+  "results": [
+   {
+    "file": "photo-candidates/val-lonja-1.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Lonja_de_la_Seda,_Valencia,_Espa%C3%B1a,_2014-06-29,_DD_23-25_HDR.JPG",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Lonja de la Seda, Valencia, España, 2014-06-29, DD 23-25 HDR.JPG",
+    "wh": "4357x2806"
+   },
+   {
+    "file": "photo-candidates/val-lonja-2.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Lonja_de_la_Seda,_Valencia,_Espa%C3%B1a,_2014-06-29,_DD_26.JPG",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Lonja de la Seda, Valencia, España, 2014-06-29, DD 26.JPG",
+    "wh": "3900x2796"
+   },
+   {
+    "file": "photo-candidates/val-lonja-3.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Valencia_-_La_Lonja_de_la_Seda_2.jpg",
+    "author": "Coralma*",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "title": "File:Valencia - La Lonja de la Seda 2.jpg",
+    "wh": "6192x4128"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Albufera Valencia",
+  "prefix": "val-albufera",
+  "count": 4,
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/val-albufera-1.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Albuferenc,_parque_natural_de_la_Albufera,_Valencia,_Espa%C3%B1a,_2022-12-18,_DD_25-27_HDR.jpg",
+    "alt": "Albuferenc, La Albufera National Park, Valencia, Spain",
+    "title": "File:Albuferenc, parque natural de la Albufera, Valencia, España, 2022-12-18, DD 25-27 HDR.jpg"
+   },
+   {
+    "file": "photo-candidates/val-albufera-2.jpg",
+    "source": "commons",
+    "author": "Tobias Maschler (Plochingen, Germany)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:ES_Valencia_Albufera.jpg",
+    "alt": "The lake Albufera nearby Valencia (Spain).",
+    "title": "File:ES Valencia Albufera.jpg"
+   },
+   {
+    "file": "photo-candidates/val-albufera-3.jpg",
+    "source": "commons",
+    "author": "Irenemoya",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Albufera_-_Junio2021.jpg",
+    "alt": "Atardecer en la Albufera de Valencia, junio 2021",
+    "title": "File:Albufera - Junio2021.jpg"
+   },
+   {
+    "file": "photo-candidates/val-albufera-4.jpg",
+    "source": "commons",
+    "author": "Punteador",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Albufera_de_Valencia_01.jpg",
+    "alt": "Lake south of Valencia, very close to the sea",
+    "title": "File:Albufera de Valencia 01.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Castillo de Santa Bárbara Alicante",
+  "prefix": "val-alicante",
+  "count": 4,
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/val-alicante-1.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Santa_B%C3%A1rbara,_Alicante,_Espa%C3%B1a,_2014-07-04,_DD_31.JPG",
+    "alt": "Castle of Santa Barbara, Alicante, Spain",
+    "title": "File:Castillo de Santa Bárbara, Alicante, España, 2014-07-04, DD 31.JPG"
+   },
+   {
+    "file": "photo-candidates/val-alicante-2.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Santa_B%C3%A1rbara,_Alicante,_Espa%C3%B1a,_2014-07-04,_DD_79.JPG",
+    "alt": "Castle of Santa Barbara, Alicante, Spain",
+    "title": "File:Castillo de Santa Bárbara, Alicante, España, 2014-07-04, DD 79.JPG"
+   },
+   {
+    "file": "photo-candidates/val-alicante-3.jpg",
+    "source": "commons",
+    "author": "Michael Kranewitter",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alicante_-_Castillo_de_Santa_B%C3%A1rbara_22.11.2010_16.JPG",
+    "alt": "This image was uploaded as part of Wiki Loves Monuments 2012.",
+    "title": "File:Alicante - Castillo de Santa Bárbara 22.11.2010 16.JPG"
+   },
+   {
+    "file": "photo-candidates/val-alicante-4.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Santa_B%C3%A1rbara,_Alicante,_Espa%C3%B1a,_2014-07-04,_DD_54.JPG",
+    "alt": "Castle of Santa Barbara, Alicante, Spain",
+    "title": "File:Castillo de Santa Bárbara, Alicante, España, 2014-07-04, DD 54.JPG"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "prefix": "val-guadalest",
+  "urls": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Guadalest%2C_Alicante%2C_Espa%C3%B1a%2C_2023-01-21%2C_DD_11.jpg/1280px-Guadalest%2C_Alicante%2C_Espa%C3%B1a%2C_2023-01-21%2C_DD_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Guadalest,_Alicante,_Espa%C3%B1a,_2023-01-21,_DD_11.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Guadalest, Alicante, España, 2023-01-21, DD 11.jpg",
+    "wh": "8295x5530"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Castillo%2C_Guadalest%2C_Alicante%2C_Espa%C3%B1a%2C_2023-01-21%2C_DD_27.jpg/1280px-Castillo%2C_Guadalest%2C_Alicante%2C_Espa%C3%B1a%2C_2023-01-21%2C_DD_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo,_Guadalest,_Alicante,_Espa%C3%B1a,_2023-01-21,_DD_27.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Castillo, Guadalest, Alicante, España, 2023-01-21, DD 27.jpg",
+    "wh": "7562x3799"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Guadalest_%286927770388%29.jpg/1280px-Guadalest_%286927770388%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Guadalest_(6927770388).jpg",
+    "author": "Felipe Gabaldón",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "File:Guadalest (6927770388).jpg",
+    "wh": "3839x2559"
+   }
+  ],
+  "results": [
+   {
+    "file": "photo-candidates/val-guadalest-1.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Guadalest,_Alicante,_Espa%C3%B1a,_2023-01-21,_DD_11.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Guadalest, Alicante, España, 2023-01-21, DD 11.jpg",
+    "wh": "8295x5530"
+   },
+   {
+    "file": "photo-candidates/val-guadalest-2.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo,_Guadalest,_Alicante,_Espa%C3%B1a,_2023-01-21,_DD_27.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Castillo, Guadalest, Alicante, España, 2023-01-21, DD 27.jpg",
+    "wh": "7562x3799"
+   },
+   {
+    "file": "photo-candidates/val-guadalest-3.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Guadalest_(6927770388).jpg",
+    "author": "Felipe Gabaldón",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "File:Guadalest (6927770388).jpg",
+    "wh": "3839x2559"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Benidorm beach",
+  "prefix": "val-benidorm",
+  "count": 4,
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/val-benidorm-1.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_de_Poniente,_Benidorm,_Espa%C3%B1a,_2014-07-02,_DD_08.JPG",
+    "alt": "Platja de Ponent (Poniente Beach) in Benidorm — on the Costa Blanca in Valencia, Spain.",
+    "title": "File:Playa de Poniente, Benidorm, España, 2014-07-02, DD 08.JPG"
+   },
+   {
+    "file": "photo-candidates/val-benidorm-2.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_T%C3%ADo_Ximo,_Benidorm,_Espa%C3%B1a,_2014-07-02,_DD_69.JPG",
+    "alt": "View of the Tio Ximo (\"Uncle Ximo\") beach in Benidorm, province of Alicante, Spain. The beach is isolated from the crowded beaches in Benidorm and is 70 metres (230 ft) long and 6 metres (20 ft) wide.",
+    "title": "File:Cala Tío Ximo, Benidorm, España, 2014-07-02, DD 69.JPG"
+   },
+   {
+    "file": "photo-candidates/val-benidorm-3.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_de_Poniente,_Benidorm,_Espa%C3%B1a,_2014-07-02,_DD_26.JPG",
+    "alt": "Poniente beach, Benidorm, Spain",
+    "title": "File:Playa de Poniente, Benidorm, España, 2014-07-02, DD 26.JPG"
+   },
+   {
+    "file": "photo-candidates/val-benidorm-4.jpg",
+    "source": "commons",
+    "author": "Don209",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Benidorm_Beach,_Alicante,_Spain.jpg",
+    "alt": "Beach",
+    "title": "File:Benidorm Beach, Alicante, Spain.jpg"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Peñón de Ifach",
+  "prefix": "val-ifach",
+  "count": 4,
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/val-ifach-1.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1%C3%B3n_de_Ifach,_Calpe,_Espa%C3%B1a,_2014-07-01,_DD_14.JPG",
+    "alt": "Rock of Ifach, Calpe, Spain",
+    "title": "File:Peñón de Ifach, Calpe, España, 2014-07-01, DD 14.JPG"
+   },
+   {
+    "file": "photo-candidates/val-ifach-2.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1%C3%B3n_de_Ifach,_Calpe,_Espa%C3%B1a,_2014-07-01,_DD_08.JPG",
+    "alt": "Rock of Ifach, Calpe, Spain",
+    "title": "File:Peñón de Ifach, Calpe, España, 2014-07-01, DD 08.JPG"
+   },
+   {
+    "file": "photo-candidates/val-ifach-3.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1%C3%B3n_de_Ifach,_Calpe,_Espa%C3%B1a,_2014-07-01,_DD_16.JPG",
+    "alt": "Rock of Ifach, Calpe, Spain",
+    "title": "File:Peñón de Ifach, Calpe, España, 2014-07-01, DD 16.JPG"
+   },
+   {
+    "file": "photo-candidates/val-ifach-4.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1%C3%B3n_de_Ifach,_Calpe,_Espa%C3%B1a,_2014-07-01,_DD_15.JPG",
+    "alt": "Rock of Ifach, Calpe, Spain",
+    "title": "File:Peñón de Ifach, Calpe, España, 2014-07-01, DD 15.JPG"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "prefix": "val-altea",
+  "urls": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Iglesia_de_Nuestra_Se%C3%B1ora_del_Consuelo%2C_Altea%2C_Alicante%2C_Espa%C3%B1a%2C_2023-01-21%2C_DD_31-33_HDR.jpg/1280px-Iglesia_de_Nuestra_Se%C3%B1ora_del_Consuelo%2C_Altea%2C_Alicante%2C_Espa%C3%B1a%2C_2023-01-21%2C_DD_31-33_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_del_Consuelo,_Altea,_Alicante,_Espa%C3%B1a,_2023-01-21,_DD_31-33_HDR.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Iglesia de Nuestra Señora del Consuelo, Altea, Alicante, España, 2023-01-21, DD 31-33 HDR.jpg",
+    "wh": "7321x5375"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Iglesia_de_Nuestra_Se%C3%B1ora_del_Consuelo_de_Altea_01.jpg/1280px-Iglesia_de_Nuestra_Se%C3%B1ora_del_Consuelo_de_Altea_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_del_Consuelo_de_Altea_01.jpg",
+    "author": "19Tarrestnom65",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Iglesia de Nuestra Señora del Consuelo de Altea 01.jpg",
+    "wh": "4608x3456"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Iglesia_Nuestra_Se%C3%B1ora_del_Consuelo%2C_Altea%2C_Alicante%2C_Espa%C3%B1a.jpg/1280px-Iglesia_Nuestra_Se%C3%B1ora_del_Consuelo%2C_Altea%2C_Alicante%2C_Espa%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_Nuestra_Se%C3%B1ora_del_Consuelo,_Altea,_Alicante,_Espa%C3%B1a.jpg",
+    "author": "Cristobalfdez",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Iglesia Nuestra Señora del Consuelo, Altea, Alicante, España.jpg",
+    "wh": "3920x2204"
+   }
+  ],
+  "results": [
+   {
+    "file": "photo-candidates/val-altea-1.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_del_Consuelo,_Altea,_Alicante,_Espa%C3%B1a,_2023-01-21,_DD_31-33_HDR.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Iglesia de Nuestra Señora del Consuelo, Altea, Alicante, España, 2023-01-21, DD 31-33 HDR.jpg",
+    "wh": "7321x5375"
+   },
+   {
+    "file": "photo-candidates/val-altea-2.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_del_Consuelo_de_Altea_01.jpg",
+    "author": "19Tarrestnom65",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Iglesia de Nuestra Señora del Consuelo de Altea 01.jpg",
+    "wh": "4608x3456"
+   },
+   {
+    "file": "photo-candidates/val-altea-3.jpg",
+    "source": "commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_Nuestra_Se%C3%B1ora_del_Consuelo,_Altea,_Alicante,_Espa%C3%B1a.jpg",
+    "author": "Cristobalfdez",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Iglesia Nuestra Señora del Consuelo, Altea, Alicante, España.jpg",
+    "wh": "3920x2204"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "search": "Huerto del Cura Elche",
+  "prefix": "val-elche",
+  "count": 5,
+  "source": "auto",
+  "results": [
+   {
+    "file": "photo-candidates/val-elche-1.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huerto_del_Cura,_Elche,_Espa%C3%B1a,_2014-07-05,_DD_35.JPG",
+    "alt": "Huerto del Cura (Priest's vegetable garden), Elche, Spain .mw-parser-output .bic-box{background-color:#F2E8CC;border:1px solid #A9782B;color:#202122}.mw-parser-output .bic-box a{color:#6B5FB5}@media s",
+    "title": "File:Huerto del Cura, Elche, España, 2014-07-05, DD 35.JPG"
+   },
+   {
+    "file": "photo-candidates/val-elche-2.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huerto_del_Cura,_Elche,_Espa%C3%B1a,_2014-07-05,_DD_31.JPG",
+    "alt": "Huerto del Cura (Priest's vegetable garden), Elche, Spain .mw-parser-output .bic-box{background-color:#F2E8CC;border:1px solid #A9782B;color:#202122}.mw-parser-output .bic-box a{color:#6B5FB5}@media s",
+    "title": "File:Huerto del Cura, Elche, España, 2014-07-05, DD 31.JPG"
+   },
+   {
+    "file": "photo-candidates/val-elche-3.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huerto_del_Cura,_Elche,_Espa%C3%B1a,_2014-07-05,_DD_24.JPG",
+    "alt": "Huerto del Cura (Priest's vegetable garden), Elche, Spain .mw-parser-output .bic-box{background-color:#F2E8CC;border:1px solid #A9782B;color:#202122}.mw-parser-output .bic-box a{color:#6B5FB5}@media s",
+    "title": "File:Huerto del Cura, Elche, España, 2014-07-05, DD 24.JPG"
+   },
+   {
+    "file": "photo-candidates/val-elche-4.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huerto_del_Cura,_Elche,_Espa%C3%B1a,_2014-07-05,_DD_29.JPG",
+    "alt": "Huerto del Cura (Priest's vegetable garden), Elche, Spain Français : Vue du Huerto del Cura (« jardin de curé ») de la palmeraie d'Elche, dans la province d'Alicante (Espagne). .mw-parser-output .bic-",
+    "title": "File:Huerto del Cura, Elche, España, 2014-07-05, DD 29.JPG"
+   },
+   {
+    "file": "photo-candidates/val-elche-5.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huerto_del_Cura,_Elche,_Espa%C3%B1a,_2014-07-05,_DD_26.JPG",
+    "alt": "Huerto del Cura (Priest's vegetable garden), Elche, Spain .mw-parser-output .bic-box{background-color:#F2E8CC;border:1px solid #A9782B;color:#202122}.mw-parser-output .bic-box a{color:#6B5FB5}@media s",
+    "title": "File:Huerto del Cura, Elche, España, 2014-07-05, DD 26.JPG"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403",
+  "status": "done"
+ }
+]
