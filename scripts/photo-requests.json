@@ -4,70 +4,300 @@
   "prefix": "bal-es-trenc",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [
+   {
+    "file": "photo-candidates/bal-es-trenc-1.jpg",
+    "source": "commons",
+    "author": "Yaroslav Syubayev",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Es_Trenc_Winter.jpg",
+    "alt": "Aerial view of the coast of Campos in southern Mallorca, photographed from the area of Platja des Marquès looking north. Platja des Marquès is visible in the foreground, followed by Es Peregons Petits",
+    "title": "File:Es Trenc Winter.jpg"
+   },
+   {
+    "file": "photo-candidates/bal-es-trenc-2.jpg",
+    "source": "commons",
+    "author": "JM92",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Es_Trenc.JPG",
+    "alt": "Es trenc beach, Campos (Mallorca)",
+    "title": "File:Es Trenc.JPG"
+   },
+   {
+    "file": "photo-candidates/bal-es-trenc-3.jpg",
+    "source": "commons",
+    "author": "Bogdan Giuşcă",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Es_Trenc,_Mallorca,_the_beach.jpg",
+    "alt": "",
+    "title": "File:Es Trenc, Mallorca, the beach.jpg"
+   },
+   {
+    "file": "photo-candidates/bal-es-trenc-4.jpg",
+    "source": "commons",
+    "author": "AlbertoDV",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Panoramica_playa_de_Es_Trencs.jpg",
+    "alt": "Foto panorámica al atardecer en la playa de Es Trencs",
+    "title": "File:Panoramica playa de Es Trencs.jpg"
+   },
+   {
+    "file": "photo-candidates/bal-es-trenc-5.jpg",
+    "source": "commons",
+    "author": "Krisztina.Konczos",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:First_steps_in_Es_Trenc_(18552647503).jpg",
+    "alt": "Mallorca",
+    "title": "File:First steps in Es Trenc (18552647503).jpg"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403",
+  "status": "done"
  },
  {
   "search": "Formentor beach Mallorca",
   "prefix": "bal-formentor",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [
+   {
+    "file": "photo-candidates/bal-formentor-1.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Antonio De Lorenzo -> Kufoleto and Marina Ventayol",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=2441674",
+    "alt": "File:Platja formentor talaia.JPG",
+    "title": "File:Platja formentor talaia.JPG"
+   },
+   {
+    "file": "photo-candidates/bal-formentor-2.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Dronepicr",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=74217551",
+    "alt": "<div class='fn'> Cap Formentor Mallorca</div>",
+    "title": "<div class='fn'> Cap Formentor Mallorca</div>"
+   },
+   {
+    "file": "photo-candidates/bal-formentor-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Dronepicr",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=74217552",
+    "alt": "<div class='fn'> Strand Cap Formentor Mallorca</div>",
+    "title": "<div class='fn'> Strand Cap Formentor Mallorca</div>"
+   },
+   {
+    "file": "photo-candidates/bal-formentor-4.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Steffen Mokosch; geodata: ICGIB / GOIB and IGN / CNIG / SCNE",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=202121160",
+    "alt": "Comparison of coastal landforms of Mallorca",
+    "title": "Comparison of coastal landforms of Mallorca"
+   },
+   {
+    "file": "photo-candidates/bal-formentor-5.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Kufoleto",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=4562843",
+    "alt": "File:Cala figuera pollença.JPG",
+    "title": "File:Cala figuera pollença.JPG"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403",
+  "status": "done"
  },
  {
   "search": "Ses Illetes Formentera",
   "prefix": "bal-ses-illetes",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [
+   {
+    "file": "photo-candidates/bal-ses-illetes-1.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "acediscovery",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=119784712",
+    "alt": "Platje-de-Ses-Illetes Formentera",
+    "title": "Platje-de-Ses-Illetes Formentera"
+   },
+   {
+    "file": "photo-candidates/bal-ses-illetes-2.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Ana Ulin",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=147948326",
+    "alt": "Fahrrad am Strand von Platja de ses Illetes, Formentera",
+    "title": "Fahrrad am Strand von Platja de ses Illetes, Formentera"
+   },
+   {
+    "file": "photo-candidates/bal-ses-illetes-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "MrPepanos",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=57281058",
+    "alt": "Formentera - Platja De Ses Illetes - panoramio (1)",
+    "title": "Formentera - Platja De Ses Illetes - panoramio (1)"
+   },
+   {
+    "file": "photo-candidates/bal-ses-illetes-4.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "MrPepanos",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=57280238",
+    "alt": "Formentera - Platja De Ses Illetes - panoramio",
+    "title": "Formentera - Platja De Ses Illetes - panoramio"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403",
+  "status": "done"
  },
  {
   "search": "Cala Comte Ibiza",
   "prefix": "bal-cala-comte",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [
+   {
+    "file": "photo-candidates/bal-cala-comte-1.jpg",
+    "source": "commons",
+    "author": "Gottfried Hoffmann -…",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Balearen,_Ibiza,_Wanderung_NW_Cala_Codolar_-_Cala_Comte_-_Punta_de_sa_Torre_-_panoramio_(10).jpg",
+    "alt": "Large rock shelter in a coastal outcrop on the western coast of Ibiza, near Sa Figuera Borda, between Cala Codolar and Platges de Comte (Sant Josep de sa Talaia, Balearic Islands, Spain). The whitish-",
+    "title": "File:Balearen, Ibiza, Wanderung NW Cala Codolar - Cala Comte - Punta de sa Torre - panoramio (10).jpg"
+   },
+   {
+    "file": "photo-candidates/bal-cala-comte-2.jpg",
+    "source": "commons",
+    "author": "Gottfried Hoffmann -…",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Balearen,_Ibiza,_Wanderung_NW_Cala_Codolar_-_Cala_Comte_-_Punta_de_sa_Torre_-_panoramio.jpg",
+    "alt": "Balearen, Ibiza, Wanderung NW Cala Codolar - Cala Comte - Punta de sa Torre",
+    "title": "File:Balearen, Ibiza, Wanderung NW Cala Codolar - Cala Comte - Punta de sa Torre - panoramio.jpg"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403",
+  "status": "done"
  },
  {
   "search": "Platja de Muro",
   "prefix": "bal-muro",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403)"
  },
  {
   "search": "Son Bou beach",
   "prefix": "bal-son-bou",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [
+   {
+    "file": "photo-candidates/bal-son-bou-1.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Paul Stephenson from London",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=57204784",
+    "alt": "Son Bou, Menorca (14106813549)",
+    "title": "Son Bou, Menorca (14106813549)"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403",
+  "status": "done"
  },
  {
   "search": "Cala Salada",
   "prefix": "bal-cala-salada",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403)"
  },
  {
   "search": "Milan Cathedral facade",
   "prefix": "mil-duomo",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [
+   {
+    "file": "photo-candidates/mil-duomo-1.jpg",
+    "source": "commons",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20110724_Milan_Cathedral_5266.jpg",
+    "alt": "Milan Cathedral",
+    "title": "File:20110724 Milan Cathedral 5266.jpg"
+   },
+   {
+    "file": "photo-candidates/mil-duomo-2.jpg",
+    "source": "commons",
+    "author": "Julian Lupyan",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral,_Fa%C3%A7ade,_2025.jpg",
+    "alt": "Façade of Milan Cathedral in 2025",
+    "title": "File:Milan Cathedral, Façade, 2025.jpg"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403",
+  "status": "done"
  },
  {
   "search": "Naviglio Grande Milan",
   "prefix": "mil-navigli",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403)"
  },
  {
   "search": "Varenna",
   "prefix": "mil-varenna",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403)"
  },
  {
   "search": "intitle:Bellagio Lake Como",
@@ -113,21 +343,30 @@
   "prefix": "mil-como",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403)"
  },
  {
   "search": "Scaliger Castle Sirmione",
   "prefix": "mil-sirmione",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
  },
  {
   "search": "Bergamo Città Alta",
   "prefix": "mil-bergamo",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
  },
  {
   "search": "intitle:Euphrasian Basilica Poreč",
@@ -212,21 +451,80 @@
   "prefix": "ist-kamenjak",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [
+   {
+    "file": "photo-candidates/ist-kamenjak-1.jpg",
+    "source": "commons",
+    "author": "Christian Harrer",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cliff_At_Cape_Kamenjak_Croatia_(8259609).jpeg",
+    "alt": "500px provided description: Cliff At Cape Kamenjak Croatia [#sea ,#summer ,#croatia ,#adriatic sea ,#medulin ,#kamenjak ,#premantura]",
+    "title": "File:Cliff At Cape Kamenjak Croatia (8259609).jpeg"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "done"
  },
  {
   "search": "Opatija",
   "prefix": "ist-opatija",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
  },
  {
   "search": "Krk town",
   "prefix": "ist-krk",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [
+   {
+    "file": "photo-candidates/ist-krk-1.jpg",
+    "source": "commons",
+    "author": "Olgierd Rudak",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_town_of_Krk,_Krk_island,_Croatia.jpg",
+    "alt": "The town of Krk seen from the seafront, Krk island, Croatia",
+    "title": "File:The town of Krk, Krk island, Croatia.jpg"
+   },
+   {
+    "file": "photo-candidates/ist-krk-2.jpg",
+    "source": "commons",
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:J32_185_Krk,_Wasserstelle.jpg",
+    "alt": "An der Šetalište Svetog Bernhardina westlich der Altstadt, ob das Becken eine Schöpfstelle oder ein Waschplatz war, ist nicht mehr erkennbar.",
+    "title": "File:J32 185 Krk, Wasserstelle.jpg"
+   },
+   {
+    "file": "photo-candidates/ist-krk-3.jpg",
+    "source": "commons",
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:J32_186_Krk,_Wasserentnahmestelle.jpg",
+    "alt": "An der Šetalište Svetog Bernhardina westlich der Altstadt, ob das Becken eine Schöpfstelle oder ein Waschplatz war, ist nicht mehr erkennbar.",
+    "title": "File:J32 186 Krk, Wasserentnahmestelle.jpg"
+   },
+   {
+    "file": "photo-candidates/ist-krk-4.jpg",
+    "source": "commons",
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:J32_175_Krk-Stadt.jpg",
+    "alt": "Altstadt von Südwest (am Busbahnhof), der Turm gehört zur Kathedrale.",
+    "title": "File:J32 175 Krk-Stadt.jpg"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "done"
  },
  {
   "search": "intitle:Trsat castle Rijeka",
@@ -272,69 +570,149 @@
   "prefix": "val-artes",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
  },
  {
   "search": "Oceanografic Valencia",
   "prefix": "val-oceano",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
  },
  {
   "search": "Lonja de la Seda",
   "prefix": "val-lonja",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
  },
  {
   "search": "Albufera Valencia",
   "prefix": "val-albufera",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
  },
  {
   "search": "Castillo de Santa Bárbara Alicante",
   "prefix": "val-alicante",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
  },
  {
   "search": "Guadalest",
   "prefix": "val-guadalest",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
  },
  {
   "search": "Benidorm playa",
   "prefix": "val-benidorm",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
  },
  {
   "search": "Peñón de Ifach",
   "prefix": "val-ifach",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
  },
  {
   "search": "Altea",
   "prefix": "val-altea",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [],
+  "notes": "Pexels page: HTTP 403; Openverse HTTP 429",
+  "status": "failed",
+  "reason": "no results (Pexels page: HTTP 403; Openverse HTTP 429)"
  },
  {
   "search": "Huerto del Cura Elche",
   "prefix": "val-elche",
   "count": 5,
   "source": "auto",
-  "results": []
+  "results": [
+   {
+    "file": "photo-candidates/val-elche-1.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huerto_del_Cura,_Elche,_Espa%C3%B1a,_2014-07-05,_DD_35.JPG",
+    "alt": "Huerto del Cura (Priest's vegetable garden), Elche, Spain .mw-parser-output .bic-box{background-color:#F2E8CC;border:1px solid #A9782B;color:#202122}.mw-parser-output .bic-box a{color:#6B5FB5}@media s",
+    "title": "File:Huerto del Cura, Elche, España, 2014-07-05, DD 35.JPG"
+   },
+   {
+    "file": "photo-candidates/val-elche-2.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huerto_del_Cura,_Elche,_Espa%C3%B1a,_2014-07-05,_DD_31.JPG",
+    "alt": "Huerto del Cura (Priest's vegetable garden), Elche, Spain .mw-parser-output .bic-box{background-color:#F2E8CC;border:1px solid #A9782B;color:#202122}.mw-parser-output .bic-box a{color:#6B5FB5}@media s",
+    "title": "File:Huerto del Cura, Elche, España, 2014-07-05, DD 31.JPG"
+   },
+   {
+    "file": "photo-candidates/val-elche-3.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huerto_del_Cura,_Elche,_Espa%C3%B1a,_2014-07-05,_DD_24.JPG",
+    "alt": "Huerto del Cura (Priest's vegetable garden), Elche, Spain .mw-parser-output .bic-box{background-color:#F2E8CC;border:1px solid #A9782B;color:#202122}.mw-parser-output .bic-box a{color:#6B5FB5}@media s",
+    "title": "File:Huerto del Cura, Elche, España, 2014-07-05, DD 24.JPG"
+   },
+   {
+    "file": "photo-candidates/val-elche-4.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huerto_del_Cura,_Elche,_Espa%C3%B1a,_2014-07-05,_DD_29.JPG",
+    "alt": "Huerto del Cura (Priest's vegetable garden), Elche, Spain Français : Vue du Huerto del Cura (« jardin de curé ») de la palmeraie d'Elche, dans la province d'Alicante (Espagne). .mw-parser-output .bic-",
+    "title": "File:Huerto del Cura, Elche, España, 2014-07-05, DD 29.JPG"
+   },
+   {
+    "file": "photo-candidates/val-elche-5.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huerto_del_Cura,_Elche,_Espa%C3%B1a,_2014-07-05,_DD_26.JPG",
+    "alt": "Huerto del Cura (Priest's vegetable garden), Elche, Spain .mw-parser-output .bic-box{background-color:#F2E8CC;border:1px solid #A9782B;color:#202122}.mw-parser-output .bic-box a{color:#6B5FB5}@media s",
+    "title": "File:Huerto del Cura, Elche, España, 2014-07-05, DD 26.JPG"
+   }
+  ],
+  "notes": "Pexels page: HTTP 403",
+  "status": "done"
  }
 ]
