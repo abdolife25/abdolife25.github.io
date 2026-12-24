@@ -115,6 +115,20 @@ for (const r of list) {
       }
       if (!r.results.length) throw new Error('no Pexels id could be downloaded');
       r.status = 'done';
+    } else if (Array.isArray(r.urls)) {
+      // Known Commons files, with author and licence already looked up: { "prefix": "x", "urls": [{ url, page, author, license, license_url, title }] }
+      if (!slug.test(r.prefix || '')) throw new Error('bad prefix');
+      r.results = []; const bad = []; let n = 0;
+      for (const c of r.urls.slice(0, 10)) {
+        const { url, ...info } = c;
+        if (!/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(url) || !OPEN.test(info.license || '')) { bad.push(`${info.title}: host or licence not allowed`); continue; }
+        const file = `${r.prefix}-${++n}.jpg`;
+        try { await saveUrl(url, path.join(root, 'photo-candidates', file)); } catch (e) { n--; bad.push(`${info.title}: ${e.message || e}`); continue; }
+        r.results.push({ file: `photo-candidates/${file}`, source: 'commons', ...info }); got++;
+      }
+      if (bad.length) r.notes = bad.join('; ');
+      if (!r.results.length) throw new Error(bad.join('; ') || 'no urls');
+      r.status = 'done';
     } else if (r.search) {
       if (!slug.test(r.prefix || '')) throw new Error('bad prefix');
       const count = Math.min(Math.max(Number(r.count) || 4, 1), 10);
