@@ -179,40 +179,32 @@
   "status": "done"
  },
  {
-  "search": "Platges de Comte",
+  "search": "Cala Comte",
   "prefix": "bal-cala-comte",
   "count": 4,
   "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "results": []
  },
  {
-  "search": "Platja de Muro",
+  "search": "Playa de Muro Mallorca",
   "prefix": "bal-muro",
   "count": 4,
   "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "results": []
  },
  {
-  "search": "Son Bou Menorca",
+  "search": "Son Bou",
   "prefix": "bal-son-bou",
   "count": 4,
   "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "results": []
  },
  {
   "search": "Cala Salada",
   "prefix": "bal-cala-salada",
   "count": 4,
   "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "results": []
  },
  {
   "search": "Milan Cathedral facade",
@@ -249,18 +241,14 @@
   "prefix": "mil-navigli",
   "count": 4,
   "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "results": []
  },
  {
   "search": "Varenna",
   "prefix": "mil-varenna",
   "count": 4,
   "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "results": []
  },
  {
   "search": "intitle:Bellagio Lake Como",
@@ -302,31 +290,25 @@
   "status": "done"
  },
  {
-  "search": "Como city lake",
+  "search": "Como lungolago",
   "prefix": "mil-como",
   "count": 4,
   "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "results": []
  },
  {
   "search": "Scaliger Castle Sirmione",
   "prefix": "mil-sirmione",
   "count": 4,
   "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "results": []
  },
  {
   "search": "Bergamo Città Alta",
   "prefix": "mil-bergamo",
   "count": 4,
   "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "results": []
  },
  {
   "search": "intitle:Euphrasian Basilica Poreč",
@@ -431,9 +413,7 @@
   "prefix": "ist-opatija",
   "count": 4,
   "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "results": []
  },
  {
   "search": "Krk town",
@@ -525,31 +505,25 @@
   "status": "done"
  },
  {
-  "search": "Hemisfèric Valencia",
+  "search": "Ciudad Artes Ciencias Valencia Hemisfèric",
   "prefix": "val-artes",
   "count": 4,
   "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "results": []
  },
  {
   "search": "Oceanogràfic Valencia",
   "prefix": "val-oceano",
   "count": 4,
   "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "results": []
  },
  {
   "search": "Lonja de la Seda",
   "prefix": "val-lonja",
   "count": 4,
   "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "results": []
  },
  {
   "search": "Albufera Valencia",
@@ -654,9 +628,7 @@
   "prefix": "val-guadalest",
   "count": 4,
   "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "results": []
  },
  {
   "search": "Benidorm beach",
@@ -761,9 +733,7 @@
   "prefix": "val-altea",
   "count": 4,
   "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "no results"
+  "results": []
  },
  {
   "search": "Huerto del Cura Elche",

@@ -39,10 +39,19 @@ async function saveUrl(url, dest) {
   await sharp(buf).rotate().resize({ width: 1000, height: 1400, fit: "inside", withoutEnlargement: true }).jpeg({ quality: 75, mozjpeg: true }).toFile(dest);
 }
 async function commons(query, count) {
-  const q = new URLSearchParams({ action: 'query', format: 'json', generator: 'search', gsrsearch: `${query} filetype:bitmap`, gsrnamespace: '6', gsrlimit: String(count * 3), prop: 'imageinfo', iiprop: 'url|extmetadata|size', iiurlwidth: '1280', origin: '*' });
-  const res = await fetch(`https://commons.wikimedia.org/w/api.php?${q}`, { headers: { 'User-Agent': UA } });
-  if (!res.ok) throw new Error(`Commons HTTP ${res.status}`);
-  const pages = Object.values((await res.json()).query?.pages || {}).sort((a, b) => a.index - b.index);
+  const q = new URLSearchParams({ action: 'query', format: 'json', generator: 'search', gsrsearch: `${query} filetype:bitmap`, gsrnamespace: '6', gsrlimit: String(count * 3), prop: 'imageinfo', iiprop: 'url|extmetadata|size', iiextmetadatafilter: 'LicenseShortName|LicenseUrl|Artist|ImageDescription', iiurlwidth: '1280', origin: '*' });
+  // The API can answer 200 with an error body (rate limit) or 429: wait and try again instead of reporting "no results".
+  let data; let why = '';
+  for (let i = 0; i < 4; i++) {
+    await sleep(i ? 20000 * i : 2000);
+    const res = await fetch(`https://commons.wikimedia.org/w/api.php?${q}`, { headers: { 'User-Agent': UA } });
+    if (!res.ok) { why = `HTTP ${res.status}`; continue; }
+    const j = await res.json();
+    if (j.error) { why = j.error.code; continue; }
+    data = j; break;
+  }
+  if (!data) throw new Error(`Commons ${why}`);
+  const pages = Object.values(data.query?.pages || {}).sort((a, b) => a.index - b.index);
   const out = [];
   for (const p of pages) {
     const ii = p.imageinfo?.[0]; const m = ii?.extmetadata || {};
@@ -51,6 +60,7 @@ async function commons(query, count) {
     out.push({ url: ii.thumburl || ii.url, page: ii.descriptionurl, author: strip(m.Artist?.value) || 'Unknown', license: lic, license_url: m.LicenseUrl?.value || '', alt: strip(m.ImageDescription?.value).slice(0, 200), title: p.title });
     if (out.length >= count) break;
   }
+  if (!out.length) throw new Error(`Commons: ${pages.length} files found, none usable (${pages.slice(0, 3).map((p) => `${p.imageinfo ? strip(p.imageinfo[0].extmetadata?.LicenseShortName?.value) : 'no info'} ${p.imageinfo?.[0]?.width}`).join('; ')})`);
   return out;
 }
 async function openverse(query, count) {
