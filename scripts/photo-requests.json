@@ -183,28 +183,36 @@
   "prefix": "bal-cala-comte",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Platja de Muro",
   "prefix": "bal-muro",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Son Bou Menorca",
   "prefix": "bal-son-bou",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Cala Salada",
   "prefix": "bal-cala-salada",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Milan Cathedral facade",
@@ -241,14 +249,18 @@
   "prefix": "mil-navigli",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Varenna",
   "prefix": "mil-varenna",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Bellagio Lake Como",
@@ -294,21 +306,27 @@
   "prefix": "mil-como",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Scaliger Castle Sirmione",
   "prefix": "mil-sirmione",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Bergamo Città Alta",
   "prefix": "mil-bergamo",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "intitle:Euphrasian Basilica Poreč",
@@ -413,7 +431,9 @@
   "prefix": "ist-opatija",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Krk town",
@@ -509,63 +529,241 @@
   "prefix": "val-artes",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Oceanogràfic Valencia",
   "prefix": "val-oceano",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Lonja de la Seda",
   "prefix": "val-lonja",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Albufera Valencia",
   "prefix": "val-albufera",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [
+   {
+    "file": "photo-candidates/val-albufera-1.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Albuferenc,_parque_natural_de_la_Albufera,_Valencia,_Espa%C3%B1a,_2022-12-18,_DD_25-27_HDR.jpg",
+    "alt": "Albuferenc, La Albufera National Park, Valencia, Spain",
+    "title": "File:Albuferenc, parque natural de la Albufera, Valencia, España, 2022-12-18, DD 25-27 HDR.jpg"
+   },
+   {
+    "file": "photo-candidates/val-albufera-2.jpg",
+    "source": "commons",
+    "author": "Tobias Maschler (Plochingen, Germany)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:ES_Valencia_Albufera.jpg",
+    "alt": "The lake Albufera nearby Valencia (Spain).",
+    "title": "File:ES Valencia Albufera.jpg"
+   },
+   {
+    "file": "photo-candidates/val-albufera-3.jpg",
+    "source": "commons",
+    "author": "Irenemoya",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Albufera_-_Junio2021.jpg",
+    "alt": "Atardecer en la Albufera de Valencia, junio 2021",
+    "title": "File:Albufera - Junio2021.jpg"
+   },
+   {
+    "file": "photo-candidates/val-albufera-4.jpg",
+    "source": "commons",
+    "author": "Punteador",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Albufera_de_Valencia_01.jpg",
+    "alt": "Lake south of Valencia, very close to the sea",
+    "title": "File:Albufera de Valencia 01.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Castillo de Santa Bárbara Alicante",
   "prefix": "val-alicante",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [
+   {
+    "file": "photo-candidates/val-alicante-1.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Santa_B%C3%A1rbara,_Alicante,_Espa%C3%B1a,_2014-07-04,_DD_31.JPG",
+    "alt": "Castle of Santa Barbara, Alicante, Spain",
+    "title": "File:Castillo de Santa Bárbara, Alicante, España, 2014-07-04, DD 31.JPG"
+   },
+   {
+    "file": "photo-candidates/val-alicante-2.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Santa_B%C3%A1rbara,_Alicante,_Espa%C3%B1a,_2014-07-04,_DD_79.JPG",
+    "alt": "Castle of Santa Barbara, Alicante, Spain",
+    "title": "File:Castillo de Santa Bárbara, Alicante, España, 2014-07-04, DD 79.JPG"
+   },
+   {
+    "file": "photo-candidates/val-alicante-3.jpg",
+    "source": "commons",
+    "author": "Michael Kranewitter",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alicante_-_Castillo_de_Santa_B%C3%A1rbara_22.11.2010_16.JPG",
+    "alt": "This image was uploaded as part of Wiki Loves Monuments 2012.",
+    "title": "File:Alicante - Castillo de Santa Bárbara 22.11.2010 16.JPG"
+   },
+   {
+    "file": "photo-candidates/val-alicante-4.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Santa_B%C3%A1rbara,_Alicante,_Espa%C3%B1a,_2014-07-04,_DD_54.JPG",
+    "alt": "Castle of Santa Barbara, Alicante, Spain",
+    "title": "File:Castillo de Santa Bárbara, Alicante, España, 2014-07-04, DD 54.JPG"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Guadalest",
   "prefix": "val-guadalest",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Benidorm beach",
   "prefix": "val-benidorm",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [
+   {
+    "file": "photo-candidates/val-benidorm-1.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_de_Poniente,_Benidorm,_Espa%C3%B1a,_2014-07-02,_DD_08.JPG",
+    "alt": "Platja de Ponent (Poniente Beach) in Benidorm — on the Costa Blanca in Valencia, Spain.",
+    "title": "File:Playa de Poniente, Benidorm, España, 2014-07-02, DD 08.JPG"
+   },
+   {
+    "file": "photo-candidates/val-benidorm-2.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cala_T%C3%ADo_Ximo,_Benidorm,_Espa%C3%B1a,_2014-07-02,_DD_69.JPG",
+    "alt": "View of the Tio Ximo (\"Uncle Ximo\") beach in Benidorm, province of Alicante, Spain. The beach is isolated from the crowded beaches in Benidorm and is 70 metres (230 ft) long and 6 metres (20 ft) wide.",
+    "title": "File:Cala Tío Ximo, Benidorm, España, 2014-07-02, DD 69.JPG"
+   },
+   {
+    "file": "photo-candidates/val-benidorm-3.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_de_Poniente,_Benidorm,_Espa%C3%B1a,_2014-07-02,_DD_26.JPG",
+    "alt": "Poniente beach, Benidorm, Spain",
+    "title": "File:Playa de Poniente, Benidorm, España, 2014-07-02, DD 26.JPG"
+   },
+   {
+    "file": "photo-candidates/val-benidorm-4.jpg",
+    "source": "commons",
+    "author": "Don209",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Benidorm_Beach,_Alicante,_Spain.jpg",
+    "alt": "Beach",
+    "title": "File:Benidorm Beach, Alicante, Spain.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Peñón de Ifach",
   "prefix": "val-ifach",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [
+   {
+    "file": "photo-candidates/val-ifach-1.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1%C3%B3n_de_Ifach,_Calpe,_Espa%C3%B1a,_2014-07-01,_DD_14.JPG",
+    "alt": "Rock of Ifach, Calpe, Spain",
+    "title": "File:Peñón de Ifach, Calpe, España, 2014-07-01, DD 14.JPG"
+   },
+   {
+    "file": "photo-candidates/val-ifach-2.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1%C3%B3n_de_Ifach,_Calpe,_Espa%C3%B1a,_2014-07-01,_DD_08.JPG",
+    "alt": "Rock of Ifach, Calpe, Spain",
+    "title": "File:Peñón de Ifach, Calpe, España, 2014-07-01, DD 08.JPG"
+   },
+   {
+    "file": "photo-candidates/val-ifach-3.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1%C3%B3n_de_Ifach,_Calpe,_Espa%C3%B1a,_2014-07-01,_DD_16.JPG",
+    "alt": "Rock of Ifach, Calpe, Spain",
+    "title": "File:Peñón de Ifach, Calpe, España, 2014-07-01, DD 16.JPG"
+   },
+   {
+    "file": "photo-candidates/val-ifach-4.jpg",
+    "source": "commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1%C3%B3n_de_Ifach,_Calpe,_Espa%C3%B1a,_2014-07-01,_DD_15.JPG",
+    "alt": "Rock of Ifach, Calpe, Spain",
+    "title": "File:Peñón de Ifach, Calpe, España, 2014-07-01, DD 15.JPG"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Altea church dome",
   "prefix": "val-altea",
   "count": 4,
   "source": "commons",
-  "results": []
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Huerto del Cura Elche",
