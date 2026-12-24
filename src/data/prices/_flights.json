@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-24",
  "currency": "usd",
  "window": {
-  "from": "2026-12-22",
-  "to": "2027-03-21",
+  "from": "2026-12-25",
+  "to": "2027-03-24",
   "days": 90
  },
  "source": "Aviasales cached round-trip fares via Travelpayouts (searches made in the last few days, not live quotes)",
@@ -41,44 +41,44 @@
  "fares": {
   "AMS": {
    "india": {
-    "price": 639,
+    "price": 673,
     "depart": "2027-02-21",
     "back": "2027-03-03",
     "airline": "PC",
     "nights": 10,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "mexico": {
-    "price": 915,
-    "depart": "2027-02-15",
-    "back": "2027-02-22",
-    "airline": "AM",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 865,
+    "depart": "2027-01-16",
+    "back": "2027-01-24",
+    "airline": "HV",
+    "nights": 8,
+    "found": "2026-12-24"
    },
    "dubai": {
-    "price": 282,
-    "depart": "2027-01-16",
-    "back": "2027-01-23",
+    "price": 330,
+    "depart": "2027-02-05",
+    "back": "2027-02-11",
     "airline": "VF",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "canary-islands": {
-    "price": 240,
-    "depart": "2027-03-04",
-    "back": "2027-03-10",
-    "airline": "HV",
-    "nights": 6,
-    "found": "2026-12-21"
+    "price": 206,
+    "depart": "2027-03-15",
+    "back": "2027-03-22",
+    "airline": "VY",
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "portugal": {
-    "price": 113,
-    "depart": "2027-01-23",
-    "back": "2027-01-30",
-    "airline": "FR",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 171,
+    "depart": "2027-01-30",
+    "back": "2027-02-04",
+    "airline": "TP",
+    "nights": 5,
+    "found": "2026-12-24"
    },
    "spain": {
     "price": 134,
@@ -86,55 +86,79 @@
     "back": "2027-03-03",
     "airline": "FR",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 771,
+    "price": 761,
     "depart": "2027-02-26",
     "back": "2027-03-07",
     "airline": "CZ",
     "nights": 9,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "egypt": {
-    "price": 272,
+    "price": 227,
     "depart": "2027-01-08",
     "back": "2027-01-14",
-    "airline": "PC",
+    "airline": "VF",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "greece": {
-    "price": 195,
-    "depart": "2027-01-10",
-    "back": "2027-01-16",
-    "airline": "HV",
+    "price": 160,
+    "depart": "2027-01-18",
+    "back": "2027-01-24",
+    "airline": "FR",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 189,
-    "depart": "2027-02-22",
-    "back": "2027-02-28",
-    "airline": "FR",
-    "nights": 6,
-    "found": "2026-12-21"
-   },
-   "cancun-riviera-maya": {
-    "price": 1082,
-    "depart": "2027-01-09",
-    "back": "2027-01-16",
+    "price": 147,
+    "depart": "2027-01-23",
+    "back": "2027-01-30",
     "airline": "FR",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "cancun-riviera-maya": {
+    "price": 1749,
+    "depart": "2026-12-26",
+    "back": "2027-01-02",
+    "airline": "AA",
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "balearic-islands": {
-    "price": 147,
-    "depart": "2027-02-18",
-    "back": "2027-02-23",
+    "price": 117,
+    "depart": "2027-01-21",
+    "back": "2027-01-28",
+    "airline": "HV",
+    "nights": 7,
+    "found": "2026-12-24"
+   },
+   "nepal": {
+    "price": 849,
+    "depart": "2027-01-10",
+    "back": "2027-01-19",
+    "airline": "PC",
+    "nights": 9,
+    "found": "2026-12-24"
+   },
+   "romania": {
+    "price": 208,
+    "depart": "2027-01-10",
+    "back": "2027-01-15",
     "airline": "HV",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 637,
+    "depart": "2027-02-28",
+    "back": "2027-03-05",
+    "airline": "MU",
+    "nights": 5,
+    "found": "2026-12-24"
    }
   },
   "BJS": {
@@ -144,31 +168,31 @@
     "back": "2027-03-13",
     "airline": "VJ",
     "nights": 8,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "mexico": {
-    "price": 1045,
-    "depart": "2027-02-02",
-    "back": "2027-02-09",
+    "price": 1134,
+    "depart": "2027-02-03",
+    "back": "2027-02-08",
     "airline": "AC",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 5,
+    "found": "2026-12-24"
    },
    "dubai": {
-    "price": 578,
-    "depart": "2027-03-19",
-    "back": "2027-03-27",
+    "price": 545,
+    "depart": "2027-03-05",
+    "back": "2027-03-11",
     "airline": "RJ",
-    "nights": 8,
-    "found": "2026-12-21"
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "canary-islands": {
-    "price": 1187,
+    "price": 1162,
     "depart": "2027-02-01",
     "back": "2027-02-15",
-    "airline": "CX",
+    "airline": "HU",
     "nights": 14,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "portugal": {
     "price": 639,
@@ -176,15 +200,15 @@
     "back": "2027-01-20",
     "airline": "EK",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "spain": {
-    "price": 1008,
-    "depart": "2027-01-09",
-    "back": "2027-01-16",
-    "airline": "HU",
+    "price": 609,
+    "depart": "2027-01-11",
+    "back": "2027-01-18",
+    "airline": "EY",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
     "price": 299,
@@ -192,31 +216,23 @@
     "back": "2027-01-07",
     "airline": "IJ",
     "nights": 10,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "egypt": {
-    "price": 701,
-    "depart": "2027-01-02",
-    "back": "2027-01-10",
-    "airline": "MU",
-    "nights": 8,
-    "found": "2026-12-21"
-   },
-   "greece": {
-    "price": 635,
-    "depart": "2027-03-06",
-    "back": "2027-03-16",
+    "price": 660,
+    "depart": "2027-01-05",
+    "back": "2027-01-12",
     "airline": "EY",
-    "nights": 10,
-    "found": "2026-12-21"
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 606,
-    "depart": "2027-02-19",
-    "back": "2027-02-26",
-    "airline": "AT",
+    "price": 590,
+    "depart": "2027-03-04",
+    "back": "2027-03-11",
+    "airline": "EK",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
     "price": 1161,
@@ -224,15 +240,15 @@
     "back": "2027-02-13",
     "airline": "AC",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "nepal": {
-    "price": 463,
-    "depart": "2027-03-05",
-    "back": "2027-03-14",
-    "airline": "CA",
-    "nights": 9,
-    "found": "2026-12-21"
+    "price": 465,
+    "depart": "2027-01-18",
+    "back": "2027-01-23",
+    "airline": "CX",
+    "nights": 5,
+    "found": "2026-12-24"
    },
    "romania": {
     "price": 770,
@@ -240,25 +256,33 @@
     "back": "2027-01-29",
     "airline": "TK",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 222,
+    "depart": "2027-02-19",
+    "back": "2027-02-28",
+    "airline": "CZ",
+    "nights": 9,
+    "found": "2026-12-24"
    }
   },
   "BOG": {
    "mexico": {
-    "price": 360,
-    "depart": "2026-12-23",
-    "back": "2027-01-01",
+    "price": 349,
+    "depart": "2027-01-22",
+    "back": "2027-02-05",
     "airline": "Y4",
-    "nights": 9,
-    "found": "2026-12-21"
+    "nights": 14,
+    "found": "2026-12-24"
    },
    "dubai": {
-    "price": 1369,
+    "price": 1390,
     "depart": "2027-02-22",
     "back": "2027-03-08",
     "airline": "AV",
     "nights": 14,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "spain": {
     "price": 896,
@@ -266,23 +290,23 @@
     "back": "2027-02-16",
     "airline": "AC",
     "nights": 9,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 1176,
+    "price": 1170,
     "depart": "2027-02-03",
     "back": "2027-02-17",
     "airline": "AC",
     "nights": 14,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
-    "price": 331,
-    "depart": "2027-02-08",
-    "back": "2027-02-15",
+    "price": 366,
+    "depart": "2027-03-06",
+    "back": "2027-03-12",
     "airline": "VB",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "balearic-islands": {
     "price": 1014,
@@ -290,17 +314,17 @@
     "back": "2027-02-28",
     "airline": "UX",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    }
   },
   "BUE": {
    "mexico": {
-    "price": 682,
-    "depart": "2026-12-25",
-    "back": "2027-01-03",
+    "price": 827,
+    "depart": "2027-03-09",
+    "back": "2027-03-23",
     "airline": "DM",
-    "nights": 9,
-    "found": "2026-12-21"
+    "nights": 14,
+    "found": "2026-12-24"
    },
    "dubai": {
     "price": 1471,
@@ -308,7 +332,7 @@
     "back": "2027-02-22",
     "airline": "ET",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "portugal": {
     "price": 865,
@@ -316,15 +340,15 @@
     "back": "2027-03-22",
     "airline": "LA",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "spain": {
-    "price": 893,
-    "depart": "2027-03-16",
+    "price": 1007,
+    "depart": "2027-03-17",
     "back": "2027-03-24",
-    "airline": "JA",
-    "nights": 8,
-    "found": "2026-12-21"
+    "airline": "LA",
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "japan": {
     "price": 1867,
@@ -332,7 +356,15 @@
     "back": "2027-01-26",
     "airline": "LA",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "egypt": {
+    "price": 1646,
+    "depart": "2027-03-15",
+    "back": "2027-03-21",
+    "airline": "EK",
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "italy": {
     "price": 1133,
@@ -340,7 +372,7 @@
     "back": "2027-01-01",
     "airline": "KL",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
     "price": 744,
@@ -348,7 +380,15 @@
     "back": "2027-03-07",
     "airline": "AV",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 1980,
+    "depart": "2027-02-03",
+    "back": "2027-02-10",
+    "airline": "ET",
+    "nights": 7,
+    "found": "2026-12-24"
    }
   },
   "CAI": {
@@ -358,15 +398,15 @@
     "back": "2027-03-23",
     "airline": "KU",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "mexico": {
-    "price": 1095,
-    "depart": "2027-01-30",
-    "back": "2027-02-05",
+    "price": 1041,
+    "depart": "2027-02-01",
+    "back": "2027-02-14",
     "airline": "BA",
-    "nights": 6,
-    "found": "2026-12-21"
+    "nights": 13,
+    "found": "2026-12-24"
    },
    "dubai": {
     "price": 274,
@@ -374,7 +414,7 @@
     "back": "2027-02-18",
     "airline": "KU",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "canary-islands": {
     "price": 481,
@@ -382,15 +422,23 @@
     "back": "2027-01-22",
     "airline": "VF",
     "nights": 11,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "portugal": {
+    "price": 392,
+    "depart": "2027-03-23",
+    "back": "2027-03-29",
+    "airline": "VY",
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "spain": {
-    "price": 282,
-    "depart": "2027-01-25",
-    "back": "2027-01-29",
-    "airline": "LO",
-    "nights": 4,
-    "found": "2026-12-21"
+    "price": 225,
+    "depart": "2027-01-15",
+    "back": "2027-01-22",
+    "airline": "PC",
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "japan": {
     "price": 895,
@@ -398,7 +446,7 @@
     "back": "2027-02-02",
     "airline": "LH",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "greece": {
     "price": 158,
@@ -406,7 +454,7 @@
     "back": "2027-01-01",
     "airline": "SM",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
     "price": 108,
@@ -414,7 +462,7 @@
     "back": "2027-02-09",
     "airline": "W4",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
     "price": 1144,
@@ -422,33 +470,41 @@
     "back": "2027-03-28",
     "airline": "LX",
     "nights": 13,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
-   "nepal": {
-    "price": 639,
-    "depart": "2027-03-15",
-    "back": "2027-03-21",
-    "airline": "QR",
-    "nights": 6,
-    "found": "2026-12-21"
+   "balearic-islands": {
+    "price": 485,
+    "depart": "2027-01-05",
+    "back": "2027-01-10",
+    "airline": "MS",
+    "nights": 5,
+    "found": "2026-12-24"
+   },
+   "romania": {
+    "price": 342,
+    "depart": "2026-12-25",
+    "back": "2027-01-05",
+    "airline": "NE",
+    "nights": 11,
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 377,
+    "depart": "2027-02-15",
+    "back": "2027-02-20",
+    "airline": "KU",
+    "nights": 5,
+    "found": "2026-12-24"
    }
   },
   "DEL": {
-   "mexico": {
-    "price": 1756,
-    "depart": "2026-12-22",
-    "back": "2027-01-01",
-    "airline": "AA",
-    "nights": 10,
-    "found": "2026-12-21"
-   },
    "dubai": {
     "price": 252,
     "depart": "2027-02-03",
     "back": "2027-02-10",
     "airline": "IX",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "portugal": {
     "price": 746,
@@ -456,7 +512,7 @@
     "back": "2027-02-05",
     "airline": "EK",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
     "price": 614,
@@ -464,7 +520,15 @@
     "back": "2027-02-04",
     "airline": "CX",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "egypt": {
+    "price": 697,
+    "depart": "2026-12-26",
+    "back": "2026-12-31",
+    "airline": "J2",
+    "nights": 5,
+    "found": "2026-12-24"
    },
    "italy": {
     "price": 600,
@@ -472,33 +536,41 @@
     "back": "2027-01-04",
     "airline": "J2",
     "nights": 4,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "nepal": {
-    "price": 181,
-    "depart": "2027-01-09",
+    "price": 179,
+    "depart": "2027-01-11",
     "back": "2027-01-18",
-    "airline": "RA",
-    "nights": 9,
-    "found": "2026-12-21"
+    "airline": "6E",
+    "nights": 7,
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 294,
+    "depart": "2027-01-14",
+    "back": "2027-01-24",
+    "airline": "XJ",
+    "nights": 10,
+    "found": "2026-12-24"
    }
   },
   "DXB": {
    "india": {
-    "price": 320,
-    "depart": "2027-02-14",
-    "back": "2027-02-20",
-    "airline": "IX",
+    "price": 312,
+    "depart": "2027-01-18",
+    "back": "2027-01-24",
+    "airline": "AI",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "mexico": {
-    "price": 1103,
-    "depart": "2027-01-19",
-    "back": "2027-01-26",
+    "price": 1100,
+    "depart": "2027-03-12",
+    "back": "2027-03-22",
     "airline": "BA",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 10,
+    "found": "2026-12-24"
    },
    "canary-islands": {
     "price": 613,
@@ -506,15 +578,15 @@
     "back": "2027-01-19",
     "airline": "PC",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "portugal": {
-    "price": 489,
-    "depart": "2027-02-20",
-    "back": "2027-02-27",
-    "airline": "VF",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 375,
+    "depart": "2026-12-31",
+    "back": "2027-01-08",
+    "airline": "PC",
+    "nights": 8,
+    "found": "2026-12-24"
    },
    "croatia": {
     "price": 485,
@@ -522,39 +594,39 @@
     "back": "2027-01-09",
     "airline": "PC",
     "nights": 9,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "spain": {
-    "price": 403,
-    "depart": "2027-02-27",
-    "back": "2027-03-06",
+    "price": 414,
+    "depart": "2027-01-24",
+    "back": "2027-02-02",
     "airline": "RJ",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 9,
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 651,
-    "depart": "2027-01-28",
-    "back": "2027-02-05",
+    "price": 662,
+    "depart": "2027-03-03",
+    "back": "2027-03-08",
     "airline": "AI",
-    "nights": 8,
-    "found": "2026-12-21"
+    "nights": 5,
+    "found": "2026-12-24"
    },
    "egypt": {
-    "price": 276,
-    "depart": "2027-02-07",
-    "back": "2027-02-12",
+    "price": 260,
+    "depart": "2027-02-18",
+    "back": "2027-02-25",
     "airline": "KU",
-    "nights": 5,
-    "found": "2026-12-21"
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "greece": {
-    "price": 444,
-    "depart": "2027-01-20",
-    "back": "2027-01-26",
-    "airline": "PC",
+    "price": 423,
+    "depart": "2027-01-17",
+    "back": "2027-01-23",
+    "airline": "VF",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
     "price": 341,
@@ -562,15 +634,15 @@
     "back": "2027-01-26",
     "airline": "TK",
     "nights": 10,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
-    "price": 1032,
-    "depart": "2027-01-13",
+    "price": 1030,
+    "depart": "2027-01-18",
     "back": "2027-01-23",
     "airline": "BA",
-    "nights": 10,
-    "found": "2026-12-21"
+    "nights": 5,
+    "found": "2026-12-24"
    },
    "balearic-islands": {
     "price": 474,
@@ -578,7 +650,7 @@
     "back": "2027-03-13",
     "airline": "AT",
     "nights": 8,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "nepal": {
     "price": 358,
@@ -586,15 +658,23 @@
     "back": "2027-01-26",
     "airline": "IX",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "romania": {
-    "price": 420,
-    "depart": "2027-01-07",
-    "back": "2027-01-20",
-    "airline": "PC",
-    "nights": 13,
-    "found": "2026-12-21"
+    "price": 411,
+    "depart": "2026-12-29",
+    "back": "2027-01-04",
+    "airline": "VF",
+    "nights": 6,
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 335,
+    "depart": "2027-01-21",
+    "back": "2027-01-28",
+    "airline": "IX",
+    "nights": 7,
+    "found": "2026-12-24"
    }
   },
   "FRA": {
@@ -604,23 +684,23 @@
     "back": "2027-03-08",
     "airline": "G9",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "mexico": {
-    "price": 958,
-    "depart": "2027-01-16",
-    "back": "2027-01-24",
-    "airline": "SN",
+    "price": 824,
+    "depart": "2027-03-06",
+    "back": "2027-03-14",
+    "airline": "IB",
     "nights": 8,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "dubai": {
-    "price": 341,
-    "depart": "2027-01-12",
-    "back": "2027-01-19",
+    "price": 334,
+    "depart": "2027-01-21",
+    "back": "2027-01-27",
     "airline": "PC",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "canary-islands": {
     "price": 213,
@@ -628,23 +708,23 @@
     "back": "2027-03-20",
     "airline": "AL",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "portugal": {
-    "price": 116,
-    "depart": "2027-02-01",
-    "back": "2027-02-06",
-    "airline": "FR",
-    "nights": 5,
-    "found": "2026-12-21"
+    "price": 150,
+    "depart": "2027-02-13",
+    "back": "2027-02-21",
+    "airline": "MW",
+    "nights": 8,
+    "found": "2026-12-24"
    },
    "croatia": {
-    "price": 231,
-    "depart": "2026-12-29",
-    "back": "2027-01-03",
+    "price": 182,
+    "depart": "2027-03-22",
+    "back": "2027-03-29",
     "airline": "OU",
-    "nights": 5,
-    "found": "2026-12-21"
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "spain": {
     "price": 178,
@@ -652,23 +732,23 @@
     "back": "2027-02-13",
     "airline": "LH",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 733,
-    "depart": "2027-02-19",
-    "back": "2027-02-28",
-    "airline": "CA",
-    "nights": 9,
-    "found": "2026-12-21"
+    "price": 728,
+    "depart": "2027-01-15",
+    "back": "2027-01-21",
+    "airline": "CZ",
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "egypt": {
-    "price": 288,
-    "depart": "2027-03-15",
-    "back": "2027-03-22",
+    "price": 265,
+    "depart": "2027-01-31",
+    "back": "2027-02-07",
     "airline": "PC",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "greece": {
     "price": 141,
@@ -676,7 +756,7 @@
     "back": "2027-01-21",
     "airline": "MW",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
     "price": 64,
@@ -684,31 +764,39 @@
     "back": "2027-01-17",
     "airline": "FR",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
-    "price": 772,
-    "depart": "2027-02-27",
-    "back": "2027-03-08",
-    "airline": "LH",
+    "price": 710,
+    "depart": "2027-03-05",
+    "back": "2027-03-14",
+    "airline": "BA",
     "nights": 9,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "balearic-islands": {
-    "price": 72,
+    "price": 78,
     "depart": "2027-01-24",
     "back": "2027-01-31",
     "airline": "FR",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "romania": {
-    "price": 66,
+    "price": 56,
     "depart": "2027-03-09",
     "back": "2027-03-16",
     "airline": "W4",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 570,
+    "depart": "2027-01-12",
+    "back": "2027-01-20",
+    "airline": "G9",
+    "nights": 8,
+    "found": "2026-12-24"
    }
   },
   "IST": {
@@ -718,31 +806,31 @@
     "back": "2027-03-30",
     "airline": "KU",
     "nights": 10,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "mexico": {
-    "price": 987,
-    "depart": "2027-02-18",
-    "back": "2027-02-28",
-    "airline": "UX",
-    "nights": 10,
-    "found": "2026-12-21"
+    "price": 971,
+    "depart": "2027-01-18",
+    "back": "2027-01-24",
+    "airline": "BA",
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "dubai": {
-    "price": 245,
-    "depart": "2027-02-15",
-    "back": "2027-02-22",
-    "airline": "VF",
-    "nights": 7,
-    "found": "2026-12-21"
-   },
-   "canary-islands": {
-    "price": 270,
-    "depart": "2027-02-28",
-    "back": "2027-03-08",
+    "price": 255,
+    "depart": "2027-01-08",
+    "back": "2027-01-16",
     "airline": "PC",
     "nights": 8,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "canary-islands": {
+    "price": 260,
+    "depart": "2027-02-01",
+    "back": "2027-02-06",
+    "airline": "VF",
+    "nights": 5,
+    "found": "2026-12-24"
    },
    "portugal": {
     "price": 192,
@@ -750,31 +838,31 @@
     "back": "2027-02-14",
     "airline": "W6",
     "nights": 9,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "croatia": {
-    "price": 178,
+    "price": 156,
     "depart": "2027-01-02",
     "back": "2027-01-07",
     "airline": "PC",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "spain": {
-    "price": 167,
-    "depart": "2027-02-25",
-    "back": "2027-03-07",
+    "price": 139,
+    "depart": "2027-02-09",
+    "back": "2027-02-18",
     "airline": "PC",
-    "nights": 10,
-    "found": "2026-12-21"
+    "nights": 9,
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 691,
-    "depart": "2027-01-10",
+    "price": 708,
+    "depart": "2027-01-06",
     "back": "2027-01-15",
-    "airline": "KC",
-    "nights": 5,
-    "found": "2026-12-21"
+    "airline": "KE",
+    "nights": 9,
+    "found": "2026-12-24"
    },
    "egypt": {
     "price": 150,
@@ -782,115 +870,131 @@
     "back": "2027-01-15",
     "airline": "PC",
     "nights": 10,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "greece": {
-    "price": 91,
-    "depart": "2027-01-12",
-    "back": "2027-01-17",
+    "price": 92,
+    "depart": "2027-03-22",
+    "back": "2027-03-27",
     "airline": "A3",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 125,
-    "depart": "2027-01-16",
-    "back": "2027-01-23",
-    "airline": "W6",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 130,
+    "depart": "2026-12-29",
+    "back": "2027-01-06",
+    "airline": "VF",
+    "nights": 8,
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
-    "price": 909,
-    "depart": "2027-03-03",
-    "back": "2027-03-09",
-    "airline": "UX",
-    "nights": 6,
-    "found": "2026-12-21"
-   },
-   "balearic-islands": {
-    "price": 260,
-    "depart": "2027-01-10",
-    "back": "2027-01-17",
-    "airline": "TK",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 865,
+    "depart": "2027-02-08",
+    "back": "2027-02-16",
+    "airline": "VF",
+    "nights": 8,
+    "found": "2026-12-24"
    },
    "nepal": {
-    "price": 574,
-    "depart": "2027-01-14",
-    "back": "2027-01-22",
-    "airline": "PC",
-    "nights": 8,
-    "found": "2026-12-21"
+    "price": 570,
+    "depart": "2027-02-08",
+    "back": "2027-02-17",
+    "airline": "6E",
+    "nights": 9,
+    "found": "2026-12-24"
    },
    "romania": {
-    "price": 73,
-    "depart": "2027-01-01",
-    "back": "2027-01-08",
+    "price": 80,
+    "depart": "2027-01-18",
+    "back": "2027-01-28",
     "airline": "PC",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 10,
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 485,
+    "depart": "2027-02-27",
+    "back": "2027-03-04",
+    "airline": "KU",
+    "nights": 5,
+    "found": "2026-12-24"
    }
   },
   "JKT": {
    "dubai": {
-    "price": 719,
-    "depart": "2027-01-06",
-    "back": "2027-01-15",
-    "airline": "UL",
-    "nights": 9,
-    "found": "2026-12-21"
+    "price": 660,
+    "depart": "2027-01-17",
+    "back": "2027-01-24",
+    "airline": "6E",
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 406,
-    "depart": "2027-01-08",
-    "back": "2027-01-15",
-    "airline": "BR",
+    "price": 473,
+    "depart": "2027-02-19",
+    "back": "2027-02-28",
+    "airline": "MU",
+    "nights": 9,
+    "found": "2026-12-24"
+   },
+   "italy": {
+    "price": 593,
+    "depart": "2027-01-28",
+    "back": "2027-02-02",
+    "airline": "EK",
+    "nights": 5,
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 230,
+    "depart": "2027-02-21",
+    "back": "2027-02-28",
+    "airline": "TR",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    }
   },
   "LON": {
    "india": {
-    "price": 592,
+    "price": 603,
     "depart": "2027-02-17",
     "back": "2027-02-25",
-    "airline": "U2",
+    "airline": "PC",
     "nights": 8,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "mexico": {
-    "price": 744,
-    "depart": "2027-02-02",
-    "back": "2027-02-09",
-    "airline": "FR",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 949,
+    "depart": "2027-03-14",
+    "back": "2027-03-20",
+    "airline": "LH",
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "dubai": {
-    "price": 338,
-    "depart": "2027-02-10",
-    "back": "2027-02-17",
+    "price": 301,
+    "depart": "2027-01-09",
+    "back": "2027-01-15",
     "airline": "W9",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "canary-islands": {
-    "price": 154,
-    "depart": "2027-01-13",
-    "back": "2027-01-18",
+    "price": 142,
+    "depart": "2027-01-09",
+    "back": "2027-01-15",
     "airline": "W4",
-    "nights": 5,
-    "found": "2026-12-21"
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "portugal": {
-    "price": 72,
-    "depart": "2027-03-10",
-    "back": "2027-03-17",
-    "airline": "U2",
+    "price": 43,
+    "depart": "2027-01-23",
+    "back": "2027-01-30",
+    "airline": "FR",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "croatia": {
     "price": 77,
@@ -898,31 +1002,31 @@
     "back": "2027-01-08",
     "airline": "FR",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "spain": {
     "price": 36,
-    "depart": "2027-01-06",
-    "back": "2027-01-13",
+    "depart": "2027-02-02",
+    "back": "2027-02-09",
     "airline": "FR",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 649,
-    "depart": "2027-03-02",
-    "back": "2027-03-07",
-    "airline": "CZ",
-    "nights": 5,
-    "found": "2026-12-21"
+    "price": 608,
+    "depart": "2027-02-26",
+    "back": "2027-03-06",
+    "airline": "MF",
+    "nights": 8,
+    "found": "2026-12-24"
    },
    "egypt": {
-    "price": 194,
-    "depart": "2027-01-19",
-    "back": "2027-01-25",
-    "airline": "W4",
+    "price": 189,
+    "depart": "2027-03-10",
+    "back": "2027-03-16",
+    "airline": "U2",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "greece": {
     "price": 94,
@@ -930,73 +1034,73 @@
     "back": "2027-02-04",
     "airline": "RK",
     "nights": 9,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 46,
-    "depart": "2027-01-27",
-    "back": "2027-02-01",
+    "price": 44,
+    "depart": "2027-01-17",
+    "back": "2027-01-23",
     "airline": "FR",
-    "nights": 5,
-    "found": "2026-12-21"
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
-    "price": 672,
-    "depart": "2027-01-07",
-    "back": "2027-01-14",
+    "price": 654,
+    "depart": "2027-01-26",
+    "back": "2027-02-05",
     "airline": "LX",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 10,
+    "found": "2026-12-24"
    },
    "balearic-islands": {
-    "price": 83,
-    "depart": "2027-01-09",
-    "back": "2027-01-16",
+    "price": 47,
+    "depart": "2027-01-20",
+    "back": "2027-01-29",
     "airline": "FR",
-    "nights": 7,
-    "found": "2026-12-21"
-   },
-   "nepal": {
-    "price": 782,
-    "depart": "2027-01-10",
-    "back": "2027-01-23",
-    "airline": "W9",
-    "nights": 13,
-    "found": "2026-12-21"
+    "nights": 9,
+    "found": "2026-12-24"
    },
    "romania": {
-    "price": 364,
-    "depart": "2026-12-26",
-    "back": "2027-01-03",
-    "airline": "W4",
-    "nights": 8,
-    "found": "2026-12-21"
+    "price": 75,
+    "depart": "2027-01-15",
+    "back": "2027-01-22",
+    "airline": "FR",
+    "nights": 7,
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 554,
+    "depart": "2027-02-18",
+    "back": "2027-02-25",
+    "airline": "CA",
+    "nights": 7,
+    "found": "2026-12-24"
    }
   },
   "LAX": {
    "mexico": {
-    "price": 278,
+    "price": 299,
     "depart": "2027-02-03",
     "back": "2027-02-08",
-    "airline": "F9",
+    "airline": "Y4",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "dubai": {
-    "price": 859,
-    "depart": "2027-01-18",
-    "back": "2027-01-26",
-    "airline": "TK",
-    "nights": 8,
-    "found": "2026-12-21"
+    "price": 862,
+    "depart": "2027-03-16",
+    "back": "2027-03-23",
+    "airline": "QR",
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "portugal": {
-    "price": 765,
-    "depart": "2027-01-26",
-    "back": "2027-02-02",
+    "price": 749,
+    "depart": "2027-01-19",
+    "back": "2027-01-26",
     "airline": "AC",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "spain": {
     "price": 547,
@@ -1004,47 +1108,47 @@
     "back": "2027-03-10",
     "airline": "AC",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 660,
-    "depart": "2027-01-31",
-    "back": "2027-02-08",
-    "airline": "ZG",
-    "nights": 8,
-    "found": "2026-12-21"
+    "price": 661,
+    "depart": "2027-01-14",
+    "back": "2027-01-21",
+    "airline": "SQ",
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "egypt": {
-    "price": 603,
-    "depart": "2027-02-02",
-    "back": "2027-02-11",
+    "price": 607,
+    "depart": "2027-01-26",
+    "back": "2027-02-04",
     "airline": "AT",
     "nights": 9,
-    "found": "2026-12-21"
-   },
-   "greece": {
-    "price": 813,
-    "depart": "2027-02-24",
-    "back": "2027-03-03",
-    "airline": "SK",
-    "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 609,
+    "price": 574,
     "depart": "2027-02-02",
     "back": "2027-02-11",
-    "airline": "AT",
+    "airline": "TP",
     "nights": 9,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
-    "price": 340,
-    "depart": "2027-01-25",
-    "back": "2027-01-30",
-    "airline": "VB",
-    "nights": 5,
-    "found": "2026-12-21"
+    "price": 345,
+    "depart": "2027-01-18",
+    "back": "2027-01-25",
+    "airline": "Y4",
+    "nights": 7,
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 672,
+    "depart": "2027-03-03",
+    "back": "2027-03-09",
+    "airline": "PR",
+    "nights": 6,
+    "found": "2026-12-24"
    }
   },
   "MAD": {
@@ -1054,23 +1158,23 @@
     "back": "2027-02-16",
     "airline": "PC",
     "nights": 10,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "mexico": {
-    "price": 643,
-    "depart": "2027-01-25",
-    "back": "2027-01-31",
-    "airline": "LH",
-    "nights": 6,
-    "found": "2026-12-21"
+    "price": 661,
+    "depart": "2027-01-21",
+    "back": "2027-01-28",
+    "airline": "AF",
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "dubai": {
-    "price": 324,
+    "price": 321,
     "depart": "2027-03-12",
-    "back": "2027-03-17",
+    "back": "2027-03-19",
     "airline": "PC",
-    "nights": 5,
-    "found": "2026-12-21"
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "canary-islands": {
     "price": 57,
@@ -1078,15 +1182,15 @@
     "back": "2027-01-19",
     "airline": "I2",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "portugal": {
-    "price": 64,
-    "depart": "2027-02-21",
-    "back": "2027-02-28",
-    "airline": "U2",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 58,
+    "depart": "2027-03-15",
+    "back": "2027-03-21",
+    "airline": "FR",
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "japan": {
     "price": 737,
@@ -1094,31 +1198,31 @@
     "back": "2027-02-26",
     "airline": "CA",
     "nights": 9,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "egypt": {
-    "price": 138,
-    "depart": "2027-02-17",
-    "back": "2027-02-24",
+    "price": 178,
+    "depart": "2027-02-16",
+    "back": "2027-02-21",
     "airline": "PC",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 5,
+    "found": "2026-12-24"
    },
    "greece": {
-    "price": 117,
-    "depart": "2027-01-16",
-    "back": "2027-01-23",
-    "airline": "W6",
+    "price": 182,
+    "depart": "2027-02-11",
+    "back": "2027-02-18",
+    "airline": "KL",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 43,
-    "depart": "2027-03-03",
-    "back": "2027-03-10",
+    "price": 46,
+    "depart": "2027-01-13",
+    "back": "2027-01-23",
     "airline": "W4",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 10,
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
     "price": 745,
@@ -1126,15 +1230,15 @@
     "back": "2027-02-22",
     "airline": "2W",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "balearic-islands": {
-    "price": 39,
-    "depart": "2027-02-01",
-    "back": "2027-02-06",
-    "airline": "W4",
+    "price": 35,
+    "depart": "2027-01-19",
+    "back": "2027-01-24",
+    "airline": "FR",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "nepal": {
     "price": 963,
@@ -1142,7 +1246,7 @@
     "back": "2027-01-01",
     "airline": "VF",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "romania": {
     "price": 114,
@@ -1150,41 +1254,49 @@
     "back": "2027-01-25",
     "airline": "W4",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 610,
+    "depart": "2027-02-19",
+    "back": "2027-02-26",
+    "airline": "CA",
+    "nights": 7,
+    "found": "2026-12-24"
    }
   },
   "MEX": {
+   "india": {
+    "price": 2141,
+    "depart": "2026-12-28",
+    "back": "2027-01-11",
+    "airline": "LH",
+    "nights": 14,
+    "found": "2026-12-24"
+   },
    "dubai": {
-    "price": 2300,
-    "depart": "2026-12-30",
-    "back": "2027-01-08",
-    "airline": "TK",
-    "nights": 9,
-    "found": "2026-12-21"
+    "price": 1353,
+    "depart": "2027-03-01",
+    "back": "2027-03-07",
+    "airline": "VB",
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "spain": {
-    "price": 794,
+    "price": 777,
     "depart": "2027-01-30",
     "back": "2027-02-08",
     "airline": "AM",
     "nights": 9,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 1050,
+    "price": 972,
     "depart": "2027-01-19",
     "back": "2027-01-26",
     "airline": "F8",
     "nights": 7,
-    "found": "2026-12-21"
-   },
-   "italy": {
-    "price": 956,
-    "depart": "2027-02-15",
-    "back": "2027-02-20",
-    "airline": "AM",
-    "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
     "price": 76,
@@ -1192,41 +1304,49 @@
     "back": "2027-02-18",
     "airline": "Y4",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 2131,
+    "depart": "2026-12-28",
+    "back": "2027-01-04",
+    "airline": "AA",
+    "nights": 7,
+    "found": "2026-12-24"
    }
   },
   "NYC": {
    "india": {
-    "price": 875,
-    "depart": "2027-02-15",
-    "back": "2027-02-21",
+    "price": 810,
+    "depart": "2027-02-28",
+    "back": "2027-03-07",
     "airline": "AI",
-    "nights": 6,
-    "found": "2026-12-21"
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "mexico": {
-    "price": 402,
-    "depart": "2027-03-02",
-    "back": "2027-03-09",
+    "price": 370,
+    "depart": "2027-01-19",
+    "back": "2027-01-26",
     "airline": "F9",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "dubai": {
-    "price": 495,
-    "depart": "2027-02-03",
-    "back": "2027-02-11",
+    "price": 493,
+    "depart": "2027-03-15",
+    "back": "2027-03-23",
     "airline": "SV",
     "nights": 8,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "portugal": {
-    "price": 554,
-    "depart": "2027-01-15",
-    "back": "2027-01-22",
+    "price": 511,
+    "depart": "2027-02-05",
+    "back": "2027-02-12",
     "airline": "AT",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "croatia": {
     "price": 846,
@@ -1234,31 +1354,31 @@
     "back": "2027-01-15",
     "airline": "BF",
     "nights": 4,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "spain": {
-    "price": 484,
-    "depart": "2027-02-10",
-    "back": "2027-02-17",
-    "airline": "BA",
+    "price": 432,
+    "depart": "2027-01-18",
+    "back": "2027-01-25",
+    "airline": "TP",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 781,
-    "depart": "2027-01-26",
-    "back": "2027-01-31",
-    "airline": "PR",
-    "nights": 5,
-    "found": "2026-12-21"
+    "price": 799,
+    "depart": "2027-03-10",
+    "back": "2027-03-17",
+    "airline": "AA",
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "egypt": {
-    "price": 578,
+    "price": 647,
     "depart": "2027-02-25",
     "back": "2027-03-04",
     "airline": "AT",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "greece": {
     "price": 696,
@@ -1266,23 +1386,31 @@
     "back": "2027-02-08",
     "airline": "AZ",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 522,
-    "depart": "2027-01-19",
-    "back": "2027-01-26",
+    "price": 516,
+    "depart": "2027-03-10",
+    "back": "2027-03-17",
     "airline": "AT",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
-    "price": 334,
-    "depart": "2027-02-06",
-    "back": "2027-02-13",
+    "price": 337,
+    "depart": "2027-01-22",
+    "back": "2027-01-29",
     "airline": "AM",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "balearic-islands": {
+    "price": 505,
+    "depart": "2027-03-09",
+    "back": "2027-03-16",
+    "airline": "TP",
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "nepal": {
     "price": 1122,
@@ -1290,7 +1418,23 @@
     "back": "2027-01-27",
     "airline": "TK",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "romania": {
+    "price": 689,
+    "depart": "2027-01-17",
+    "back": "2027-01-24",
+    "airline": "TP",
+    "nights": 7,
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 756,
+    "depart": "2027-03-08",
+    "back": "2027-03-15",
+    "airline": "NH",
+    "nights": 7,
+    "found": "2026-12-24"
    }
   },
   "PAR": {
@@ -1300,47 +1444,47 @@
     "back": "2027-02-19",
     "airline": "WY",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "mexico": {
-    "price": 891,
-    "depart": "2027-01-17",
-    "back": "2027-01-27",
-    "airline": "WS",
-    "nights": 10,
-    "found": "2026-12-21"
+    "price": 820,
+    "depart": "2027-01-16",
+    "back": "2027-01-24",
+    "airline": "TO",
+    "nights": 8,
+    "found": "2026-12-24"
    },
    "dubai": {
-    "price": 313,
-    "depart": "2027-02-05",
-    "back": "2027-02-10",
+    "price": 290,
+    "depart": "2027-02-01",
+    "back": "2027-02-06",
     "airline": "VF",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "canary-islands": {
-    "price": 156,
-    "depart": "2027-02-09",
-    "back": "2027-02-16",
+    "price": 164,
+    "depart": "2027-01-28",
+    "back": "2027-02-02",
     "airline": "VY",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 5,
+    "found": "2026-12-24"
    },
    "portugal": {
-    "price": 73,
-    "depart": "2027-01-07",
-    "back": "2027-01-14",
-    "airline": "MW",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 45,
+    "depart": "2027-01-28",
+    "back": "2027-02-03",
+    "airline": "FR",
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "croatia": {
-    "price": 43,
+    "price": 41,
     "depart": "2027-01-11",
     "back": "2027-01-18",
     "airline": "FR",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "spain": {
     "price": 73,
@@ -1348,90 +1492,98 @@
     "back": "2027-03-05",
     "airline": "FR",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 817,
-    "depart": "2027-02-10",
-    "back": "2027-02-17",
+    "price": 767,
+    "depart": "2027-02-15",
+    "back": "2027-02-22",
     "airline": "KE",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "egypt": {
-    "price": 206,
-    "depart": "2027-02-03",
-    "back": "2027-02-10",
-    "airline": "TO",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 220,
+    "depart": "2027-03-04",
+    "back": "2027-03-09",
+    "airline": "PC",
+    "nights": 5,
+    "found": "2026-12-24"
    },
    "greece": {
-    "price": 182,
-    "depart": "2027-01-20",
-    "back": "2027-01-25",
-    "airline": "W6",
+    "price": 115,
+    "depart": "2027-01-24",
+    "back": "2027-01-29",
+    "airline": "AL",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 40,
+    "price": 39,
     "depart": "2027-02-03",
     "back": "2027-02-10",
     "airline": "FR",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
-    "price": 760,
-    "depart": "2027-01-24",
-    "back": "2027-01-31",
-    "airline": "AC",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 762,
+    "depart": "2027-01-20",
+    "back": "2027-01-30",
+    "airline": "LX",
+    "nights": 10,
+    "found": "2026-12-24"
    },
    "balearic-islands": {
-    "price": 63,
+    "price": 68,
     "depart": "2027-01-02",
     "back": "2027-01-07",
     "airline": "VY",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "nepal": {
-    "price": 772,
-    "depart": "2027-01-21",
-    "back": "2027-01-30",
-    "airline": "AI",
-    "nights": 9,
-    "found": "2026-12-21"
+    "price": 797,
+    "depart": "2027-02-05",
+    "back": "2027-02-13",
+    "airline": "TO",
+    "nights": 8,
+    "found": "2026-12-24"
    },
    "romania": {
-    "price": 293,
-    "depart": "2026-12-28",
-    "back": "2027-01-03",
+    "price": 54,
+    "depart": "2027-01-22",
+    "back": "2027-01-30",
     "airline": "FR",
-    "nights": 6,
-    "found": "2026-12-21"
+    "nights": 8,
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 625,
+    "depart": "2027-03-07",
+    "back": "2027-03-16",
+    "airline": "MU",
+    "nights": 9,
+    "found": "2026-12-24"
    }
   },
   "RUH": {},
   "ROM": {
    "india": {
-    "price": 590,
-    "depart": "2027-02-01",
-    "back": "2027-02-07",
-    "airline": "WY",
-    "nights": 6,
-    "found": "2026-12-21"
+    "price": 573,
+    "depart": "2027-02-16",
+    "back": "2027-02-25",
+    "airline": "G9",
+    "nights": 9,
+    "found": "2026-12-24"
    },
    "mexico": {
-    "price": 924,
-    "depart": "2027-01-16",
+    "price": 779,
+    "depart": "2027-01-15",
     "back": "2027-01-24",
-    "airline": "IB",
-    "nights": 8,
-    "found": "2026-12-21"
+    "airline": "FR",
+    "nights": 9,
+    "found": "2026-12-24"
    },
    "dubai": {
     "price": 311,
@@ -1439,7 +1591,7 @@
     "back": "2027-01-19",
     "airline": "W4",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "canary-islands": {
     "price": 124,
@@ -1447,7 +1599,7 @@
     "back": "2027-03-08",
     "airline": "FR",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "portugal": {
     "price": 71,
@@ -1455,15 +1607,15 @@
     "back": "2027-01-29",
     "airline": "MW",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "croatia": {
-    "price": 65,
-    "depart": "2027-01-25",
-    "back": "2027-02-06",
+    "price": 222,
+    "depart": "2026-12-26",
+    "back": "2026-12-30",
     "airline": "FR",
-    "nights": 12,
-    "found": "2026-12-21"
+    "nights": 4,
+    "found": "2026-12-24"
    },
    "spain": {
     "price": 63,
@@ -1471,7 +1623,7 @@
     "back": "2027-02-13",
     "airline": "FR",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
     "price": 738,
@@ -1479,23 +1631,23 @@
     "back": "2027-01-20",
     "airline": "KE",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "egypt": {
-    "price": 110,
-    "depart": "2027-02-11",
-    "back": "2027-02-18",
+    "price": 145,
+    "depart": "2027-01-14",
+    "back": "2027-01-21",
     "airline": "W4",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "greece": {
-    "price": 103,
-    "depart": "2027-02-23",
-    "back": "2027-03-02",
-    "airline": "FR",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 114,
+    "depart": "2027-01-31",
+    "back": "2027-02-10",
+    "airline": "MW",
+    "nights": 10,
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
     "price": 855,
@@ -1503,41 +1655,41 @@
     "back": "2027-01-23",
     "airline": "MW",
     "nights": 5,
-    "found": "2026-12-21"
-   },
-   "balearic-islands": {
-    "price": 197,
-    "depart": "2026-12-26",
-    "back": "2027-01-04",
-    "airline": "W4",
-    "nights": 9,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "romania": {
-    "price": 161,
-    "depart": "2026-12-25",
-    "back": "2027-01-01",
-    "airline": "W6",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 66,
+    "depart": "2027-01-13",
+    "back": "2027-01-27",
+    "airline": "W4",
+    "nights": 14,
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 532,
+    "depart": "2027-02-25",
+    "back": "2027-03-07",
+    "airline": "CA",
+    "nights": 10,
+    "found": "2026-12-24"
    }
   },
   "SEL": {
    "india": {
-    "price": 601,
+    "price": 595,
     "depart": "2027-02-11",
     "back": "2027-02-16",
-    "airline": "7C",
+    "airline": "VJ",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "mexico": {
-    "price": 1165,
-    "depart": "2027-01-19",
-    "back": "2027-01-26",
-    "airline": "AA",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 1197,
+    "depart": "2027-02-04",
+    "back": "2027-02-09",
+    "airline": "TW",
+    "nights": 5,
+    "found": "2026-12-24"
    },
    "dubai": {
     "price": 589,
@@ -1545,23 +1697,7 @@
     "back": "2027-03-28",
     "airline": "AI",
     "nights": 7,
-    "found": "2026-12-21"
-   },
-   "portugal": {
-    "price": 664,
-    "depart": "2027-02-23",
-    "back": "2027-03-07",
-    "airline": "EY",
-    "nights": 12,
-    "found": "2026-12-21"
-   },
-   "croatia": {
-    "price": 841,
-    "depart": "2027-01-11",
-    "back": "2027-01-18",
-    "airline": "EK",
-    "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "spain": {
     "price": 736,
@@ -1569,23 +1705,23 @@
     "back": "2027-01-28",
     "airline": "MU",
     "nights": 14,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 197,
-    "depart": "2026-12-26",
-    "back": "2027-01-01",
-    "airline": "RS",
-    "nights": 6,
-    "found": "2026-12-21"
+    "price": 206,
+    "depart": "2026-12-27",
+    "back": "2027-01-04",
+    "airline": "ET",
+    "nights": 8,
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 677,
-    "depart": "2027-02-10",
-    "back": "2027-02-20",
-    "airline": "TK",
-    "nights": 10,
-    "found": "2026-12-21"
+    "price": 670,
+    "depart": "2027-01-19",
+    "back": "2027-01-30",
+    "airline": "EY",
+    "nights": 11,
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
     "price": 1172,
@@ -1593,49 +1729,81 @@
     "back": "2027-02-09",
     "airline": "TW",
     "nights": 10,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "nepal": {
-    "price": 574,
-    "depart": "2027-02-08",
-    "back": "2027-02-13",
-    "airline": "CA",
-    "nights": 5,
-    "found": "2026-12-21"
+    "price": 544,
+    "depart": "2027-02-20",
+    "back": "2027-02-28",
+    "airline": "CZ",
+    "nights": 8,
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 283,
+    "depart": "2027-02-02",
+    "back": "2027-02-10",
+    "airline": "TW",
+    "nights": 8,
+    "found": "2026-12-24"
    }
   },
   "SIN": {
    "india": {
-    "price": 327,
-    "depart": "2027-02-05",
-    "back": "2027-02-10",
+    "price": 294,
+    "depart": "2027-02-24",
+    "back": "2027-03-03",
     "airline": "6E",
-    "nights": 5,
-    "found": "2026-12-21"
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "dubai": {
-    "price": 462,
-    "depart": "2026-12-29",
-    "back": "2027-01-05",
-    "airline": "GF",
+    "price": 467,
+    "depart": "2027-01-27",
+    "back": "2027-02-03",
+    "airline": "AI",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "portugal": {
+    "price": 771,
+    "depart": "2026-12-29",
+    "back": "2027-01-04",
+    "airline": "EY",
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 420,
-    "depart": "2027-02-25",
-    "back": "2027-03-06",
-    "airline": "CA",
-    "nights": 9,
-    "found": "2026-12-21"
+    "price": 385,
+    "depart": "2027-01-28",
+    "back": "2027-02-02",
+    "airline": "ZG",
+    "nights": 5,
+    "found": "2026-12-24"
+   },
+   "egypt": {
+    "price": 726,
+    "depart": "2027-03-19",
+    "back": "2027-03-23",
+    "airline": "GF",
+    "nights": 4,
+    "found": "2026-12-24"
+   },
+   "italy": {
+    "price": 609,
+    "depart": "2027-01-25",
+    "back": "2027-01-30",
+    "airline": "TK",
+    "nights": 5,
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
-    "price": 2096,
+    "price": 1934,
     "depart": "2027-01-01",
     "back": "2027-01-08",
-    "airline": "AK",
+    "airline": "FM",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "romania": {
     "price": 687,
@@ -1643,17 +1811,25 @@
     "back": "2027-03-01",
     "airline": "TK",
     "nights": 14,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 148,
+    "depart": "2027-02-09",
+    "back": "2027-02-16",
+    "airline": "TR",
+    "nights": 7,
+    "found": "2026-12-24"
    }
   },
   "STO": {
    "india": {
-    "price": 520,
-    "depart": "2027-02-10",
-    "back": "2027-02-18",
+    "price": 570,
+    "depart": "2027-02-26",
+    "back": "2027-03-08",
     "airline": "PC",
-    "nights": 8,
-    "found": "2026-12-21"
+    "nights": 10,
+    "found": "2026-12-24"
    },
    "mexico": {
     "price": 1038,
@@ -1661,15 +1837,15 @@
     "back": "2027-03-28",
     "airline": "IB",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "dubai": {
-    "price": 292,
+    "price": 314,
     "depart": "2027-02-05",
-    "back": "2027-02-12",
+    "back": "2027-02-15",
     "airline": "VF",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 10,
+    "found": "2026-12-24"
    },
    "canary-islands": {
     "price": 150,
@@ -1677,7 +1853,7 @@
     "back": "2027-02-18",
     "airline": "FR",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "portugal": {
     "price": 103,
@@ -1685,31 +1861,31 @@
     "back": "2027-02-19",
     "airline": "FR",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "spain": {
     "price": 87,
-    "depart": "2027-01-22",
-    "back": "2027-01-31",
+    "depart": "2027-01-30",
+    "back": "2027-02-06",
     "airline": "FR",
-    "nights": 9,
-    "found": "2026-12-21"
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 587,
+    "price": 586,
     "depart": "2027-03-09",
     "back": "2027-03-15",
     "airline": "CA",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "egypt": {
-    "price": 161,
-    "depart": "2027-01-12",
-    "back": "2027-01-19",
+    "price": 166,
+    "depart": "2027-03-12",
+    "back": "2027-03-19",
     "airline": "PC",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "greece": {
     "price": 103,
@@ -1717,31 +1893,31 @@
     "back": "2027-01-28",
     "airline": "FR",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 49,
+    "price": 56,
     "depart": "2027-01-31",
-    "back": "2027-02-10",
+    "back": "2027-02-07",
     "airline": "FR",
-    "nights": 10,
-    "found": "2026-12-21"
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
-    "price": 826,
-    "depart": "2027-02-08",
-    "back": "2027-02-15",
+    "price": 701,
+    "depart": "2027-01-10",
+    "back": "2027-01-18",
     "airline": "D8",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 8,
+    "found": "2026-12-24"
    },
    "balearic-islands": {
-    "price": 56,
+    "price": 41,
     "depart": "2027-02-08",
-    "back": "2027-02-15",
+    "back": "2027-02-13",
     "airline": "FR",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 5,
+    "found": "2026-12-24"
    },
    "romania": {
     "price": 76,
@@ -1749,33 +1925,41 @@
     "back": "2027-01-18",
     "airline": "FR",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 560,
+    "depart": "2027-03-13",
+    "back": "2027-03-21",
+    "airline": "MU",
+    "nights": 8,
+    "found": "2026-12-24"
    }
   },
   "SYD": {
    "india": {
-    "price": 1250,
-    "depart": "2026-12-26",
-    "back": "2027-01-04",
-    "airline": "QF",
-    "nights": 9,
-    "found": "2026-12-21"
+    "price": 729,
+    "depart": "2027-02-02",
+    "back": "2027-02-09",
+    "airline": "TR",
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "dubai": {
-    "price": 753,
-    "depart": "2027-02-13",
-    "back": "2027-02-20",
+    "price": 763,
+    "depart": "2027-03-01",
+    "back": "2027-03-08",
     "airline": "AI",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 518,
-    "depart": "2027-03-10",
-    "back": "2027-03-17",
-    "airline": "MF",
+    "price": 568,
+    "depart": "2027-03-18",
+    "back": "2027-03-25",
+    "airline": "CZ",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "egypt": {
     "price": 797,
@@ -1783,23 +1967,31 @@
     "back": "2027-03-12",
     "airline": "MU",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 811,
-    "depart": "2027-02-17",
-    "back": "2027-02-24",
-    "airline": "CA",
+    "price": 1541,
+    "depart": "2027-01-16",
+    "back": "2027-01-23",
+    "airline": "AC",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
-   "romania": {
-    "price": 1547,
-    "depart": "2027-01-17",
-    "back": "2027-01-24",
-    "airline": "CZ",
-    "nights": 7,
-    "found": "2026-12-21"
+   "nepal": {
+    "price": 1081,
+    "depart": "2027-01-18",
+    "back": "2027-01-27",
+    "airline": "CX",
+    "nights": 9,
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 428,
+    "depart": "2027-02-21",
+    "back": "2027-03-03",
+    "airline": "TR",
+    "nights": 10,
+    "found": "2026-12-24"
    }
   },
   "SAO": {
@@ -1809,7 +2001,7 @@
     "back": "2027-03-04",
     "airline": "DM",
     "nights": 8,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "dubai": {
     "price": 970,
@@ -1817,23 +2009,23 @@
     "back": "2027-03-12",
     "airline": "BA",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "portugal": {
-    "price": 680,
-    "depart": "2027-02-18",
-    "back": "2027-02-25",
-    "airline": "AT",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 711,
+    "depart": "2027-03-01",
+    "back": "2027-03-09",
+    "airline": "DT",
+    "nights": 8,
+    "found": "2026-12-24"
    },
    "spain": {
-    "price": 685,
-    "depart": "2027-03-08",
-    "back": "2027-03-18",
+    "price": 682,
+    "depart": "2027-03-01",
+    "back": "2027-03-10",
     "airline": "AV",
-    "nights": 10,
-    "found": "2026-12-21"
+    "nights": 9,
+    "found": "2026-12-24"
    },
    "japan": {
     "price": 1268,
@@ -1841,147 +2033,107 @@
     "back": "2027-03-09",
     "airline": "DM",
     "nights": 14,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "egypt": {
-    "price": 1202,
+    "price": 1233,
     "depart": "2027-02-02",
     "back": "2027-02-10",
     "airline": "TP",
     "nights": 8,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "greece": {
-    "price": 961,
-    "depart": "2027-03-16",
-    "back": "2027-03-30",
-    "airline": "KL",
-    "nights": 14,
-    "found": "2026-12-21"
+    "price": 940,
+    "depart": "2027-02-18",
+    "back": "2027-03-03",
+    "airline": "AD",
+    "nights": 13,
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 824,
-    "depart": "2027-01-30",
-    "back": "2027-02-06",
-    "airline": "AZ",
+    "price": 744,
+    "depart": "2027-02-15",
+    "back": "2027-02-22",
+    "airline": "TP",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
-    "price": 451,
-    "depart": "2027-03-16",
-    "back": "2027-03-23",
+    "price": 412,
+    "depart": "2027-02-24",
+    "back": "2027-03-03",
     "airline": "DM",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 2090,
+    "depart": "2026-12-27",
+    "back": "2027-01-04",
+    "airline": "AA",
+    "nights": 8,
+    "found": "2026-12-24"
    }
   },
   "TPE": {
-   "india": {
-    "price": 426,
-    "depart": "2027-03-02",
-    "back": "2027-03-08",
-    "airline": "VN",
-    "nights": 6,
-    "found": "2026-12-21"
-   },
    "dubai": {
-    "price": 492,
-    "depart": "2027-03-02",
-    "back": "2027-03-08",
+    "price": 710,
+    "depart": "2027-01-18",
+    "back": "2027-01-24",
     "airline": "5J",
     "nights": 6,
-    "found": "2026-12-21"
-   },
-   "portugal": {
-    "price": 774,
-    "depart": "2027-03-02",
-    "back": "2027-03-08",
-    "airline": "VU",
-    "nights": 6,
-    "found": "2026-12-21"
-   },
-   "spain": {
-    "price": 780,
-    "depart": "2027-03-02",
-    "back": "2027-03-08",
-    "airline": "EY",
-    "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 253,
+    "price": 236,
+    "depart": "2026-12-29",
+    "back": "2027-01-05",
+    "airline": "MM",
+    "nights": 7,
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 215,
     "depart": "2027-03-15",
     "back": "2027-03-22",
-    "airline": "TR",
+    "airline": "SL",
     "nights": 7,
-    "found": "2026-12-21"
-   },
-   "egypt": {
-    "price": 761,
-    "depart": "2027-03-02",
-    "back": "2027-03-08",
-    "airline": "MU",
-    "nights": 6,
-    "found": "2026-12-21"
-   },
-   "greece": {
-    "price": 747,
-    "depart": "2027-03-02",
-    "back": "2027-03-08",
-    "airline": "CZ",
-    "nights": 6,
-    "found": "2026-12-21"
-   },
-   "italy": {
-    "price": 792,
-    "depart": "2027-03-02",
-    "back": "2027-03-08",
-    "airline": "EY",
-    "nights": 6,
-    "found": "2026-12-21"
-   },
-   "nepal": {
-    "price": 549,
-    "depart": "2027-03-02",
-    "back": "2027-03-08",
-    "airline": "CA",
-    "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    }
   },
   "TLV": {
    "india": {
-    "price": 630,
-    "depart": "2027-02-10",
-    "back": "2027-02-17",
-    "airline": "AI",
-    "nights": 7,
-    "found": "2026-12-21"
-   },
-   "mexico": {
-    "price": 1117,
-    "depart": "2027-02-15",
-    "back": "2027-03-01",
-    "airline": "LH",
-    "nights": 14,
-    "found": "2026-12-21"
-   },
-   "dubai": {
-    "price": 287,
-    "depart": "2027-03-15",
-    "back": "2027-03-23",
+    "price": 627,
+    "depart": "2027-02-04",
+    "back": "2027-02-12",
     "airline": "6H",
     "nights": 8,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "mexico": {
+    "price": 1082,
+    "depart": "2027-03-07",
+    "back": "2027-03-16",
+    "airline": "IB",
+    "nights": 9,
+    "found": "2026-12-24"
+   },
+   "dubai": {
+    "price": 284,
+    "depart": "2027-02-16",
+    "back": "2027-02-23",
+    "airline": "6H",
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "canary-islands": {
-    "price": 346,
-    "depart": "2027-02-03",
-    "back": "2027-02-10",
+    "price": 287,
+    "depart": "2027-02-15",
+    "back": "2027-02-25",
     "airline": "W4",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 10,
+    "found": "2026-12-24"
    },
    "portugal": {
     "price": 191,
@@ -1989,47 +2141,55 @@
     "back": "2027-03-09",
     "airline": "W4",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "croatia": {
+    "price": 184,
+    "depart": "2027-02-01",
+    "back": "2027-02-15",
+    "airline": "LY",
+    "nights": 14,
+    "found": "2026-12-24"
    },
    "spain": {
     "price": 155,
-    "depart": "2027-02-02",
-    "back": "2027-02-07",
+    "depart": "2027-02-25",
+    "back": "2027-03-02",
     "airline": "W4",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 755,
-    "depart": "2027-01-17",
-    "back": "2027-01-23",
+    "price": 775,
+    "depart": "2027-01-22",
+    "back": "2027-01-29",
     "airline": "A3",
-    "nights": 6,
-    "found": "2026-12-21"
+    "nights": 7,
+    "found": "2026-12-24"
    },
    "egypt": {
-    "price": 274,
-    "depart": "2027-01-21",
-    "back": "2027-01-30",
+    "price": 249,
+    "depart": "2027-01-18",
+    "back": "2027-01-28",
     "airline": "W4",
-    "nights": 9,
-    "found": "2026-12-21"
+    "nights": 10,
+    "found": "2026-12-24"
    },
    "greece": {
-    "price": 116,
-    "depart": "2027-01-27",
-    "back": "2027-02-03",
+    "price": 97,
+    "depart": "2027-01-19",
+    "back": "2027-01-26",
     "airline": "W4",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 108,
-    "depart": "2027-01-13",
-    "back": "2027-01-20",
+    "price": 101,
+    "depart": "2027-01-10",
+    "back": "2027-01-16",
     "airline": "W4",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
     "price": 966,
@@ -2037,7 +2197,7 @@
     "back": "2027-01-25",
     "airline": "W9",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "balearic-islands": {
     "price": 364,
@@ -2045,7 +2205,7 @@
     "back": "2027-03-23",
     "airline": "W4",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "nepal": {
     "price": 871,
@@ -2053,41 +2213,41 @@
     "back": "2027-01-25",
     "airline": "EK",
     "nights": 14,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "romania": {
     "price": 117,
-    "depart": "2027-02-08",
-    "back": "2027-02-13",
+    "depart": "2027-01-19",
+    "back": "2027-01-26",
     "airline": "W4",
-    "nights": 5,
-    "found": "2026-12-21"
+    "nights": 7,
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 743,
+    "depart": "2027-03-13",
+    "back": "2027-03-23",
+    "airline": "A3",
+    "nights": 10,
+    "found": "2026-12-24"
    }
   },
   "TYO": {
-   "india": {
-    "price": 519,
-    "depart": "2027-02-09",
-    "back": "2027-02-16",
-    "airline": "AI",
-    "nights": 7,
-    "found": "2026-12-21"
+   "mexico": {
+    "price": 1745,
+    "depart": "2026-12-26",
+    "back": "2027-01-03",
+    "airline": "ZG",
+    "nights": 8,
+    "found": "2026-12-24"
    },
    "dubai": {
-    "price": 760,
-    "depart": "2027-03-09",
-    "back": "2027-03-16",
-    "airline": "CA",
-    "nights": 7,
-    "found": "2026-12-21"
-   },
-   "canary-islands": {
-    "price": 1512,
-    "depart": "2026-12-22",
-    "back": "2026-12-30",
-    "airline": "VJ",
-    "nights": 8,
-    "found": "2026-12-21"
+    "price": 780,
+    "depart": "2027-02-28",
+    "back": "2027-03-05",
+    "airline": "5J",
+    "nights": 5,
+    "found": "2026-12-24"
    },
    "egypt": {
     "price": 1041,
@@ -2095,41 +2255,49 @@
     "back": "2027-03-23",
     "airline": "MU",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 926,
-    "depart": "2027-03-01",
-    "back": "2027-03-08",
-    "airline": "UO",
+    "price": 895,
+    "depart": "2027-01-15",
+    "back": "2027-01-22",
+    "airline": "EY",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "nepal": {
-    "price": 715,
-    "depart": "2027-02-12",
-    "back": "2027-02-21",
+    "price": 714,
+    "depart": "2027-01-22",
+    "back": "2027-01-28",
     "airline": "AI",
-    "nights": 9,
-    "found": "2026-12-21"
+    "nights": 6,
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 369,
+    "depart": "2027-01-14",
+    "back": "2027-01-22",
+    "airline": "XJ",
+    "nights": 8,
+    "found": "2026-12-24"
    }
   },
   "YTO": {
    "india": {
-    "price": 938,
-    "depart": "2027-02-09",
-    "back": "2027-02-16",
+    "price": 981,
+    "depart": "2027-02-10",
+    "back": "2027-02-20",
     "airline": "AA",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 10,
+    "found": "2026-12-24"
    },
    "mexico": {
-    "price": 320,
+    "price": 332,
     "depart": "2027-01-14",
     "back": "2027-01-24",
     "airline": "F8",
     "nights": 10,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "dubai": {
     "price": 694,
@@ -2137,7 +2305,7 @@
     "back": "2027-03-03",
     "airline": "SV",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "canary-islands": {
     "price": 643,
@@ -2145,15 +2313,15 @@
     "back": "2027-01-27",
     "airline": "AC",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "portugal": {
-    "price": 439,
-    "depart": "2027-01-25",
-    "back": "2027-01-30",
-    "airline": "TS",
-    "nights": 5,
-    "found": "2026-12-21"
+    "price": 471,
+    "depart": "2027-01-10",
+    "back": "2027-01-19",
+    "airline": "AC",
+    "nights": 9,
+    "found": "2026-12-24"
    },
    "spain": {
     "price": 517,
@@ -2161,15 +2329,15 @@
     "back": "2027-03-09",
     "airline": "AC",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
-    "price": 821,
-    "depart": "2027-03-04",
-    "back": "2027-03-11",
-    "airline": "ZG",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 841,
+    "depart": "2027-02-01",
+    "back": "2027-02-10",
+    "airline": "WS",
+    "nights": 9,
+    "found": "2026-12-24"
    },
    "egypt": {
     "price": 1268,
@@ -2177,65 +2345,57 @@
     "back": "2027-01-09",
     "airline": "AF",
     "nights": 10,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "greece": {
-    "price": 1727,
-    "depart": "2026-12-26",
-    "back": "2027-01-02",
-    "airline": "MS",
+    "price": 1129,
+    "depart": "2026-12-29",
+    "back": "2027-01-05",
+    "airline": "KL",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 575,
-    "depart": "2027-03-20",
-    "back": "2027-03-30",
-    "airline": "QK",
-    "nights": 10,
-    "found": "2026-12-21"
+    "price": 534,
+    "depart": "2027-02-23",
+    "back": "2027-03-04",
+    "airline": "FI",
+    "nights": 9,
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
-    "price": 255,
-    "depart": "2027-01-20",
-    "back": "2027-01-27",
+    "price": 244,
+    "depart": "2027-01-22",
+    "back": "2027-01-30",
     "airline": "F8",
-    "nights": 7,
-    "found": "2026-12-21"
-   },
-   "nepal": {
-    "price": 1949,
-    "depart": "2027-01-01",
-    "back": "2027-01-09",
-    "airline": "AA",
     "nights": 8,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
-   "romania": {
-    "price": 826,
-    "depart": "2027-01-05",
-    "back": "2027-01-18",
-    "airline": "AC",
-    "nights": 13,
-    "found": "2026-12-21"
+   "thailand": {
+    "price": 823,
+    "depart": "2026-12-29",
+    "back": "2027-01-05",
+    "airline": "CZ",
+    "nights": 7,
+    "found": "2026-12-24"
    }
   },
   "WAW": {
    "india": {
-    "price": 506,
+    "price": 508,
     "depart": "2027-03-01",
     "back": "2027-03-08",
     "airline": "EY",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "mexico": {
-    "price": 934,
+    "price": 917,
     "depart": "2027-02-11",
     "back": "2027-02-20",
-    "airline": "W6",
+    "airline": "FR",
     "nights": 9,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "dubai": {
     "price": 352,
@@ -2243,7 +2403,7 @@
     "back": "2027-01-16",
     "airline": "W4",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "canary-islands": {
     "price": 133,
@@ -2251,7 +2411,7 @@
     "back": "2027-03-09",
     "airline": "W6",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "portugal": {
     "price": 83,
@@ -2259,15 +2419,15 @@
     "back": "2027-01-23",
     "airline": "FR",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "croatia": {
-    "price": 41,
-    "depart": "2027-01-23",
-    "back": "2027-01-30",
+    "price": 62,
+    "depart": "2026-12-26",
+    "back": "2027-01-04",
     "airline": "FR",
-    "nights": 7,
-    "found": "2026-12-21"
+    "nights": 9,
+    "found": "2026-12-24"
    },
    "spain": {
     "price": 52,
@@ -2275,7 +2435,7 @@
     "back": "2027-03-26",
     "airline": "FR",
     "nights": 9,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
     "price": 784,
@@ -2283,73 +2443,89 @@
     "back": "2027-03-14",
     "airline": "CA",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "egypt": {
-    "price": 218,
-    "depart": "2027-02-06",
-    "back": "2027-02-11",
-    "airline": "W4",
-    "nights": 5,
-    "found": "2026-12-21"
+    "price": 226,
+    "depart": "2027-01-08",
+    "back": "2027-01-14",
+    "airline": "W6",
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "greece": {
-    "price": 48,
+    "price": 52,
     "depart": "2027-01-11",
     "back": "2027-01-16",
     "airline": "W6",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "italy": {
-    "price": 41,
-    "depart": "2027-01-14",
-    "back": "2027-01-19",
-    "airline": "FR",
-    "nights": 5,
-    "found": "2026-12-21"
+    "price": 42,
+    "depart": "2027-01-22",
+    "back": "2027-01-31",
+    "airline": "W4",
+    "nights": 9,
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
-    "price": 937,
-    "depart": "2027-03-01",
-    "back": "2027-03-08",
-    "airline": "FR",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 921,
+    "depart": "2027-03-05",
+    "back": "2027-03-14",
+    "airline": "LO",
+    "nights": 9,
+    "found": "2026-12-24"
    },
    "balearic-islands": {
-    "price": 80,
-    "depart": "2027-03-06",
-    "back": "2027-03-16",
+    "price": 72,
+    "depart": "2027-03-21",
+    "back": "2027-03-27",
     "airline": "FR",
-    "nights": 10,
-    "found": "2026-12-21"
+    "nights": 6,
+    "found": "2026-12-24"
    },
    "nepal": {
-    "price": 840,
-    "depart": "2027-01-23",
-    "back": "2027-01-27",
-    "airline": "GQ",
-    "nights": 4,
-    "found": "2026-12-21"
+    "price": 887,
+    "depart": "2027-03-15",
+    "back": "2027-03-28",
+    "airline": "W6",
+    "nights": 13,
+    "found": "2026-12-24"
    },
    "romania": {
-    "price": 50,
-    "depart": "2027-01-20",
-    "back": "2027-01-25",
+    "price": 48,
+    "depart": "2027-01-22",
+    "back": "2027-01-27",
     "airline": "W6",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 661,
+    "depart": "2027-01-21",
+    "back": "2027-01-31",
+    "airline": "FR",
+    "nights": 10,
+    "found": "2026-12-24"
    }
   },
   "ZRH": {
    "india": {
-    "price": 564,
-    "depart": "2027-02-01",
-    "back": "2027-02-08",
-    "airline": "EC",
-    "nights": 7,
-    "found": "2026-12-21"
+    "price": 633,
+    "depart": "2027-02-13",
+    "back": "2027-02-23",
+    "airline": "PC",
+    "nights": 10,
+    "found": "2026-12-24"
+   },
+   "mexico": {
+    "price": 839,
+    "depart": "2027-01-16",
+    "back": "2027-01-24",
+    "airline": "IB",
+    "nights": 8,
+    "found": "2026-12-24"
    },
    "dubai": {
     "price": 360,
@@ -2357,15 +2533,15 @@
     "back": "2027-01-17",
     "airline": "PC",
     "nights": 9,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "canary-islands": {
-    "price": 182,
-    "depart": "2027-02-04",
-    "back": "2027-02-11",
+    "price": 200,
+    "depart": "2027-03-06",
+    "back": "2027-03-13",
     "airline": "VY",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "portugal": {
     "price": 153,
@@ -2373,7 +2549,7 @@
     "back": "2027-01-30",
     "airline": "TP",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "croatia": {
     "price": 275,
@@ -2381,7 +2557,7 @@
     "back": "2027-01-04",
     "airline": "JU",
     "nights": 9,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "spain": {
     "price": 191,
@@ -2389,7 +2565,7 @@
     "back": "2027-02-13",
     "airline": "UX",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "japan": {
     "price": 1004,
@@ -2397,23 +2573,23 @@
     "back": "2027-02-24",
     "airline": "IB",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "egypt": {
-    "price": 232,
-    "depart": "2027-02-01",
-    "back": "2027-02-08",
+    "price": 198,
+    "depart": "2027-01-16",
+    "back": "2027-01-23",
     "airline": "PC",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "greece": {
-    "price": 180,
-    "depart": "2027-01-14",
-    "back": "2027-01-24",
-    "airline": "JU",
-    "nights": 10,
-    "found": "2026-12-21"
+    "price": 162,
+    "depart": "2027-02-26",
+    "back": "2027-03-06",
+    "airline": "LX",
+    "nights": 8,
+    "found": "2026-12-24"
    },
    "italy": {
     "price": 61,
@@ -2421,23 +2597,23 @@
     "back": "2027-03-04",
     "airline": "U2",
     "nights": 7,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "cancun-riviera-maya": {
-    "price": 1213,
-    "depart": "2026-12-22",
-    "back": "2027-01-01",
-    "airline": "AA",
-    "nights": 10,
-    "found": "2026-12-21"
+    "price": 743,
+    "depart": "2027-03-03",
+    "back": "2027-03-14",
+    "airline": "UX",
+    "nights": 11,
+    "found": "2026-12-24"
    },
    "balearic-islands": {
-    "price": 165,
-    "depart": "2027-01-12",
-    "back": "2027-01-18",
+    "price": 253,
+    "depart": "2027-01-04",
+    "back": "2027-01-10",
     "airline": "VY",
     "nights": 6,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
    },
    "nepal": {
     "price": 737,
@@ -2445,7 +2621,15 @@
     "back": "2027-03-08",
     "airline": "PC",
     "nights": 5,
-    "found": "2026-12-21"
+    "found": "2026-12-24"
+   },
+   "thailand": {
+    "price": 589,
+    "depart": "2027-01-21",
+    "back": "2027-01-30",
+    "airline": "EY",
+    "nights": 9,
+    "found": "2026-12-24"
    }
   }
  }
