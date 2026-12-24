@@ -2,8 +2,8 @@
 title: "Best Beaches in Mallorca, Ibiza and Menorca: Easy to Reach, Honest Costs"
 seoTitle: "Best Beaches in Mallorca, Ibiza & Menorca by Bus (2027)"
 description: "The best beaches in Mallorca, Ibiza, Menorca and Formentera you can reach without a car: bus lines, real fares, sunbed prices and the best months."
-pubDate: "2026-12-24T14:00:00Z"
-updatedDate: "2026-12-24T14:00:00Z"
+pubDate: "2026-12-24T12:00:00Z"
+updatedDate: "2026-12-24T12:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/best-beaches-mallorca-ibiza-menorca.html"
 heroImage: "/images/balearics-formentor-beach.jpg"
