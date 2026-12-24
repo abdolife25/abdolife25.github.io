@@ -1,1 +1,182 @@
-[]
+[
+ {
+  "search": "intitle:Trenc Mallorca beach",
+  "prefix": "bal-es-trenc",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Formentor Cala Pi beach Mallorca",
+  "prefix": "bal-formentor",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Illetes Formentera beach",
+  "prefix": "bal-ses-illetes",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Comte Ibiza beach",
+  "prefix": "bal-cala-comte",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Muro platja Mallorca Alcudia beach",
+  "prefix": "bal-muro",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:\"Son Bou\" Menorca beach",
+  "prefix": "bal-son-bou",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:\"Cala Salada\" Ibiza",
+  "prefix": "bal-cala-salada",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Duomo Milan cathedral facade",
+  "prefix": "mil-duomo",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Navigli Milano canal",
+  "prefix": "mil-navigli",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Varenna Lake Como",
+  "prefix": "mil-varenna",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Bellagio Lake Como",
+  "prefix": "mil-bellagio",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Como lakefront city cathedral",
+  "prefix": "mil-como",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Sirmione castle Garda",
+  "prefix": "mil-sirmione",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Bergamo \"Città Alta\"",
+  "prefix": "mil-bergamo",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Euphrasian Basilica Poreč",
+  "prefix": "ist-porec",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Brijuni Veliki Brijun",
+  "prefix": "ist-brijuni",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Kamenjak Istria",
+  "prefix": "ist-kamenjak",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Opatija Lungomare",
+  "prefix": "ist-opatija",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Krk town Croatia",
+  "prefix": "ist-krk",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Trsat castle Rijeka",
+  "prefix": "ist-trsat",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Valencia \"Ciudad de las Artes\"",
+  "prefix": "val-artes",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Oceanogràfic Valencia",
+  "prefix": "val-oceano",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Lonja Seda Valencia interior",
+  "prefix": "val-lonja",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Albufera Valencia boat sunset",
+  "prefix": "val-albufera",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Alicante castle Santa Bárbara",
+  "prefix": "val-alicante",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Guadalest castle",
+  "prefix": "val-guadalest",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Benidorm Levante beach",
+  "prefix": "val-benidorm",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Ifach Calpe",
+  "prefix": "val-ifach",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Altea old town church",
+  "prefix": "val-altea",
+  "count": 3,
+  "source": "commons"
+ },
+ {
+  "search": "intitle:Elche Huerto Cura palm",
+  "prefix": "val-elche",
+  "count": 3,
+  "source": "commons"
+ }
+]
