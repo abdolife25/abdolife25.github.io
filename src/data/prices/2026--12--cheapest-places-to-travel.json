@@ -3692,6 +3692,23 @@
   "fx": {
    "kind": "fx",
    "text": "$1 = $1 (no conversion on this page, because each guide converted its local prices when it was checked)"
+  },
+  "139": {
+   "kind": "u",
+   "text": "$143",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 143,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "What is the cheapest country to visit from the US? Week in Thailand, tight budget, from our Thailand guide",
+   "section": "Frequently asked questions",
+   "native": "USD"
   }
  }
 }
