@@ -1,78 +1,121 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { SITE } from '../../lib/site';
 import { goHref } from '../../lib/affiliates';
+import { parseDest } from '../../lib/radar';
 import HotelSearch from '../../components/HotelSearch.astro';
-const aff = [
-  { id: 'hostelworld', label: 'Compare hostels' }, { id: 'ovago', label: 'Check flights' }, { id: 'yesim', label: 'Get an eSIM' },
-  { id: 'getrentacar', label: 'Compare car rental' }, { id: 'travelex', label: 'Compare insurance' },
+import cfg from '../../../scripts/fares-config.json';
+
+// Prices come from our own trip-cost guides (same parser as the Radar), so the calculator, the Radar and the guides agree.
+const all = await getCollection('posts');
+const NAMES: Record<string, string> = { 'cancun-riviera-maya': 'Cancún and Riviera Maya', mexico: 'Mexico (Mexico City and Oaxaca)', 'canary-islands': 'Canary Islands (Tenerife)' };
+const dests = all.filter((p) => /-trip-cost\.html$/.test(p.data.path)).map((p) => parseDest(p, all)).filter((d) => d !== null)
+  .map((d) => ({ key: d.key, name: NAMES[d.key] ?? d.place, place: d.place, label: d.labelPlace, guide: d.guide, cats: d.cats, total: d.total }));
+const byName = [...dests].sort((a, b) => a.name.localeCompare(b.name));
+const mid = (r: number[]) => (r[0] + r[1]) / 2;
+const ranked = [...dests].sort((a, b) => mid(a.total.tight) - mid(b.total.tight));
+const usd = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
+const rng = (r: number[]) => (r[0] === r[1] ? 'about ' + usd(r[0]) : `${usd(r[0])}–${r[1].toLocaleString('en-US')}`);
+const origins = (Object.entries(cfg.origins) as [string, string][]).sort((a, b) => a[1].localeCompare(b[1]));
+
+// one partner per job, right where the decision is made
+const lines = [
+  { id: 'flight', name: 'Flights', unit: 'round trip, per traveler', link: ['ovago', 'Check flights for your dates'] },
+  { id: 'stay', name: 'Beds', unit: 'per night, whole group', link: ['hostelworld', 'Compare hostels'] },
+  { id: 'food', name: 'Food', unit: 'per day, per traveler' },
+  { id: 'move', name: 'Getting around', unit: 'per day, per traveler' },
+  { id: 'inter', name: 'Trains between cities', unit: 'whole trip, per traveler' },
+  { id: 'fun', name: 'Sights and tours', unit: 'per day, per traveler' },
 ];
-const money = [
-  ['flight', 'Flights', 'Round trip, per traveler'], ['insurance', 'Travel insurance', 'Per traveler'],
-  ['esim', 'eSIM or data', 'Total for the trip'], ['other1', 'Visas, fees, gear', 'Total for the trip'],
+const extras = [
+  { id: 'insurance', name: 'Travel insurance', unit: 'per traveler', link: ['travelex', 'Compare insurance'] },
+  { id: 'esim', name: 'eSIM or data', unit: 'whole trip', link: ['yesim', 'Get an eSIM'] },
+  { id: 'other1', name: 'Visas, fees, gear', unit: 'whole trip' },
 ];
-const daily = [
-  ['stay', 'Lodging per night', 'Room or apartment, whole group'], ['food', 'Food per day', 'Per traveler'],
-  ['move', 'Local transport per day', 'Per traveler'], ['fun', 'Activities per day', 'Per traveler'],
+const low = ranked[0], high = ranked[ranked.length - 1];
+const faqs = [
+  ['How do I calculate a travel budget?', 'Add your flights first. Then multiply the bed price by your nights, and food, transport and sights by your days and travelers. Add insurance, data and visas, and put 10% on top for surprises. The calculator above does each step as you change it.'],
+  ['How much should I budget for a 7-day trip?', `On a tight budget, a week on the ground costs ${rng(low.total.tight)} per person in ${low.name} and ${rng(high.total.tight)} in ${high.name}, the cheapest and most expensive of the ${dests.length} places we price here. Flights are extra.`],
+  ['Does the calculator include flights?', `Yes. Choose where you fly from and it adds the cheapest recent round trip we have seen for the next 90 days. It is a guide, not a live quote, and some routes have no fare yet. You can always type your own.`],
+  ['Where do the prices come from?', 'From our own trip-cost guides. Each price was checked against named sources, listed in the guide with the date. We review them every month.'],
+  ['Can I use my own prices?', 'Yes, on any line. Type a number and that line uses it, while the other lines keep our price. You can switch back at any time.'],
+];
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Travel budget calculator', url: 'https://voyagelo.com/tools/trip-budget-calculator.html', applicationCategory: 'TravelApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
 ];
 ---
-<Base title="Trip budget calculator" description="Plan a trip budget in a minute: flights, stays, food, transport and activities, with a safety buffer. Share the result with a link.">
-  <div class="wrap page-head calc-head">
-    <div>
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools.html">Trip tools</a></nav>
-      <h1>Trip budget calculator</h1>
-      <p>Enter what you expect to spend. The total updates as you type. Every field starts at zero, so the numbers are yours, not guesses.</p>
-    </div>
-    <aside class="plan calc-radar">
-      <h3>Not sure what to enter?</h3>
-      <p>The Trip Cost Radar fills in real, checked costs for a week in each destination, with flights from your city.</p>
-      <a class="btn sun" href="/tools/trip-cost-radar.html" data-astro-reload>Open the Trip Cost Radar</a>
-    </aside>
+<Base title="Travel budget calculator" seoTitle="Travel Budget Calculator & Trip Planner With Real Prices" description={`Free travel budget calculator with real prices for ${dests.length} destinations. Keep our cost for flights, beds and food, or type your own, and see the trip total.`}>
+  <div class="wrap page-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/tools.html">Trip tools</a></nav>
+    <h1>Travel budget calculator</h1>
+    <p>Pick a destination and see what the trip really costs. Keep our checked price on each line, or type your own. The total updates as you go.</p>
   </div>
   <div class="wrap calc" data-calc>
     <div class="calc-grid">
-      <form onsubmit="return false" aria-label="Trip inputs">
-        <fieldset><legend>Trip</legend>
-          <div class="top">
-            <div><label for="dest">Destination</label><input id="dest" type="text" placeholder="e.g. Lisbon"></div>
-            <div><label for="days">Nights</label><input id="days" type="number" min="1" max="365" value="7" inputmode="numeric"></div>
+      <form onsubmit="return false" aria-label="Trip budget">
+        <fieldset><legend>Your trip</legend>
+          <div class="calc-trip">
+            <div class="wide"><label for="dest">Destination</label>
+              <select id="dest">
+                {byName.map((d) => <option value={d.key}>{d.name}</option>)}
+                <option value="other">Somewhere else (my own prices)</option>
+              </select></div>
+            <div class="wide" data-other hidden><label for="place">Name of the place</label><input id="place" type="text" maxlength="60" placeholder="e.g. Peru"></div>
+            <div class="wide"><label for="from">Flying from</label>
+              <select id="from"><option value="">Choose your city</option>{origins.map(([c, n]) => <option value={c}>{n}</option>)}</select></div>
+            <div><label for="days">Nights</label><input id="days" type="number" min="1" max="60" value="6" inputmode="numeric"></div>
             <div><label for="ppl">Travelers</label><input id="ppl" type="number" min="1" max="20" value="2" inputmode="numeric"></div>
+            <div class="wide" data-style-row><span class="lab" id="style-l">Travel style</span>
+              <div class="seg" role="group" aria-labelledby="style-l"><button type="button" data-style="tight" aria-pressed="true">Tight budget</button><button type="button" data-style="mid" aria-pressed="false">Mid-range</button></div></div>
           </div>
-          <div class="row" style="margin-top:12px"><label for="cur">Currency</label>
-            <select id="cur"><option>USD</option><option>EUR</option><option>CAD</option><option>GBP</option></select></div>
         </fieldset>
-        <fieldset><legend>One-time costs</legend>
-          {money.map(([id, l, s]) => <div class="row"><label for={id}>{l}<small>{s}</small></label><input id={id} type="number" min="0" step="any" value="0" inputmode="decimal"></div>)}
+        <fieldset><legend>Costs</legend>
+          <p class="calc-help" data-help></p>
+          {lines.map((l) => (
+            <div class="cl" data-line={l.id}>
+              <div class="cl-h"><strong>{l.name}</strong>{l.link && <a href={goHref(l.link[0], 'calculator')} target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">{l.link[1]}</a>}</div>
+              <div class="cl-c">
+                <button type="button" class="ours" data-ours aria-pressed="false"><small>Our price</small><b data-our-val></b><span data-our-note></span></button>
+                <div class="mine"><label for={l.id}><small>My price, {l.unit}</small></label><span class="usd"><input id={l.id} type="number" min="0" step="any" inputmode="decimal" placeholder="Type yours"></span></div>
+              </div>
+            </div>
+          ))}
         </fieldset>
-        <fieldset><legend>Daily costs</legend>
-          {daily.map(([id, l, s]) => <div class="row"><label for={id}>{l}<small>{s}</small></label><input id={id} type="number" min="0" step="any" value="0" inputmode="decimal"></div>)}
+        <fieldset><legend>Extras (optional)</legend>
+          {extras.map((l) => <div class="row"><label for={l.id}>{l.name}<small>USD, {l.unit}{l.link && <Fragment>. <a href={goHref(l.link[0], 'calculator')} target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">{l.link[1]}</a></Fragment>}</small></label><input id={l.id} type="number" min="0" step="any" inputmode="decimal" placeholder="0"></div>)}
+          <div class="row"><label for="buf">Safety buffer, percent<small>For price changes and surprises</small></label><input id="buf" type="number" min="0" max="100" step="1" value="10" inputmode="numeric"></div>
         </fieldset>
-        <fieldset><legend>Safety buffer</legend>
-          <div class="row"><label for="buf">Extra on top, in percent<small>Covers price changes and surprises</small></label><input id="buf" type="number" min="0" max="100" step="1" value="10" inputmode="numeric"></div>
-        </fieldset>
+        <a class="calc-bar" href="#calc-total"><span>Trip total</span><b data-bar-total></b></a>
       </form>
-      <aside class="out" aria-live="polite">
+      <aside class="out" id="calc-total">
         <div class="sub" data-title>Your trip</div>
-        <div class="total" data-total>0</div>
+        <div class="total" data-total aria-live="polite">$0</div>
         <div class="sub" data-persub></div>
-        <div class="bar" data-bar role="img" aria-label="Cost split"></div>
+        <p class="warn" data-warn role="status"></p>
+        <div class="bar" data-bar role="img" aria-label="Where the money goes"></div>
         <table data-table></table>
-        <p class="note" data-warn role="status"></p>
         <div class="btns">
           <button class="btn sun" type="button" data-copy>Copy share link</button>
-          <button class="btn" type="button" data-calc-reset>Reset</button>
+          <button class="btn" type="button" data-calc-reset>Use our prices again</button>
         </div>
-        {aff.length > 0 && (
-          <div class="btns">
-            {aff.map((a) => <a class="btn" href={goHref(a.id, 'calculator')} target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">{a.label}</a>)}
-          </div>
-        )}
-        {aff.length > 0 && <p class="note">These are affiliate links: Voyagelo may earn a commission if you book through them, at no extra cost to you.</p>}
-        <p class="note">Estimates only. Prices change, so check current rates before you book.</p>
+        <p class="calc-guide" data-guide></p>
+        <p class="note">Our prices are estimates in USD from our checked guides, scaled to your nights. Some links here are affiliate links: we may earn a commission at no extra cost to you.</p>
       </aside>
     </div>
   </div>
-  <div class="wrap">
-    <HotelSearch intro="Not sure what to enter under Lodging per night? Check real prices for your dates on Trip.com, then type the nightly price above." />
+  <script type="application/json" id="calc-data" set:html={JSON.stringify(dests).replace(/</g, '\\u003c')} />
+  <div class="wrap"><HotelSearch intro="Want a hotel instead of a hostel? Check real prices for your dates on Trip.com, then type the nightly price on the Beds line." /></div>
+  <div class="wrap prose calc-info">
+    <h2>What a week costs in each destination</h2>
+    <p>Seven days and six nights for one person, flights not included, cheapest first.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Destination</th><th>Tight budget</th><th>Mid-range</th></tr></thead>
+      <tbody>{ranked.map((d) => <tr><td><a href={d.guide}>{d.name}</a></td><td>{rng(d.total.tight)}</td><td>{rng(d.total.mid)}</td></tr>)}</tbody>
+    </table></div>
+    <p>Not sure where to go yet? The <a href="/tools/trip-cost-radar.html" data-astro-reload>Trip Cost Radar</a> ranks every destination by your budget, and our <a href="/cheapest-places-to-travel.html">cheapest places to travel</a> guide explains the best picks.</p>
+    <h2>Frequently asked questions</h2>
+    {faqs.map(([q, a]) => <Fragment><h3>{q}</h3><p>{a}</p></Fragment>)}
   </div>
+  {ld.map((x) => <script type="application/ld+json" set:html={JSON.stringify(x)} />)}
 </Base>

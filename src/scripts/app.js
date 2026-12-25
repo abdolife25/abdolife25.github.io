@@ -201,65 +201,98 @@ function initPost() {
 
 /* trip budget calculator */
 function initCalc() {
-  const root = $('[data-calc]');
-  if (!root) return;
-  const ids = ['dest', 'days', 'ppl', 'cur', 'flight', 'insurance', 'esim', 'other1', 'stay', 'food', 'move', 'fun', 'buf'];
-  const defaults = { days: 7, ppl: 2, cur: 'USD', buf: 10, dest: '' };
-  const el = (i) => root.querySelector('#' + i);
-  const colors = ['#5ccdc0', '#ffc83d', '#ff8a6a', '#9fb4ff', '#c7a6ff', '#b9c4cc', '#7f8d99'];
+  const root = $('[data-calc]'), src = document.getElementById('calc-data');
+  if (!root || !src) return;
+  const D = JSON.parse(src.textContent), el = (i) => root.querySelector('#' + i);
+  // line id -> guide category; a line uses our price until the reader types one
+  const LINES = { flight: null, stay: 'stay', food: 'food', move: 'move', inter: 'intercity', fun: 'sights' };
+  const LABEL = { flight: 'Flights', stay: 'Beds', food: 'Food', move: 'Getting around', inter: 'Trains between cities', fun: 'Sights and tours' };
+  const COLOR = { flight: '#5ccdc0', stay: '#ffc83d', food: '#ff8a6a', move: '#9fb4ff', inter: '#c7a6ff', fun: '#7fd08a', extra: '#b9c4cc', buf: '#7f8d99' };
+  const EXTRA = ['insurance', 'esim', 'other1'], sig = { signal: pageSignal() };
+  const S = { style: 'tight', mine: new Set(), fares: null };
+  const has = (i) => el(i).value.trim() !== '';
   const num = (i) => { const v = parseFloat(el(i).value); return isFinite(v) && v >= 0 ? v : 0; };
-  const fmt = (n) => {
-    try { return new Intl.NumberFormat(undefined, { style: 'currency', currency: el('cur').value, maximumFractionDigits: 0 }).format(n); }
-    catch { return Math.round(n) + ' ' + el('cur').value; }
+  const int = (i, lo, hi, d) => { const v = Math.round(parseFloat(el(i).value)); return isFinite(v) ? Math.min(hi, Math.max(lo, v)) : d; };
+  const usd = (n) => '$' + Math.round(n).toLocaleString('en-US');
+  const rng = (r) => Math.round(r[0]) === Math.round(r[1]) ? usd(r[0]) : `${usd(r[0])}–${Math.round(r[1]).toLocaleString('en-US')}`;
+  const day = (iso) => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+  const dest = () => D.find((d) => d.key === el('dest').value);
+  const fare = (d) => {
+    const fr = d && S.fares?.fares?.[el('from').value]?.[d.key];
+    if (!fr?.depart) return null;
+    const t = Date.parse(fr.depart + 'T00:00:00Z') - Date.now();
+    return t > -864e5 && t <= 90 * 864e5 ? fr : null; // same 90-day rule as the Radar
   };
   const calc = () => {
-    const nights = Math.max(1, Math.round(num('days'))), ppl = Math.max(1, Math.round(num('ppl')));
-    const parts = [
-      ['Flights', num('flight') * ppl],
-      ['Lodging', num('stay') * nights],
-      ['Food', num('food') * ppl * (nights + 1)],
-      ['Local transport', num('move') * ppl * (nights + 1)],
-      ['Activities', num('fun') * ppl * (nights + 1)],
-      ['Insurance, eSIM, fees', num('insurance') * ppl + num('esim') + num('other1')],
-    ];
-    const sub = parts.reduce((a, p) => a + p[1], 0);
-    const bufAmt = sub * Math.min(100, num('buf')) / 100, total = sub + bufAmt;
-    $('[data-warn]', root).textContent = sub === 0 ? 'Enter your expected costs to see a total.' : '';
-    $('[data-title]', root).textContent = `${el('dest').value.trim() || 'Your trip'}: ${nights} nights, ${ppl} traveler${ppl > 1 ? 's' : ''}`;
-    $('[data-total]', root).textContent = fmt(total);
-    $('[data-persub]', root).textContent = `${fmt(total / ppl)} per person, ${fmt(total / (nights + 1))} per day for the group`;
-    const rows = parts.concat([['Safety buffer', bufAmt]]);
-    const bar = $('[data-bar]', root), tbl = $('[data-table]', root);
-    bar.textContent = ''; tbl.textContent = '';
-    rows.forEach((r, i) => {
-      const seg = document.createElement('span');
-      seg.style.width = (total > 0 ? r[1] / total * 100 : 0) + '%';
-      seg.style.background = colors[i % colors.length];
-      seg.title = r[0];
-      bar.append(seg);
-      const tr = tbl.insertRow(), a = tr.insertCell(), b = tr.insertCell(), dot = document.createElement('span');
-      dot.className = 'dot'; dot.style.background = colors[i % colors.length];
-      a.append(dot, r[0]); b.textContent = fmt(r[1]);
+    const d = dest(), n = int('days', 1, 60, 6), p = int('ppl', 1, 20, 2), fr = fare(d), from = el('from');
+    const own = { flight: () => num('flight') * p, stay: () => num('stay') * n, food: () => num('food') * p * (n + 1), move: () => num('move') * p * (n + 1), inter: () => num('inter') * p, fun: () => num('fun') * p * (n + 1) };
+    const parts = []; let noFlight = false;
+    for (const [id, cat] of Object.entries(LINES)) {
+      const box = root.querySelector(`[data-line="${id}"]`), btn = $('[data-ours]', box), c = cat && d?.cats[cat];
+      const ours = id === 'flight' ? (fr ? [fr.price * p, fr.price * p] : null) : c ? c[S.style].map((v) => v * p * (cat === 'intercity' ? 1 : n / 6)) : null;
+      box.hidden = id === 'inter' && !c && !(S.mine.has(id) && !d);
+      const mine = S.mine.has(id) && has(id), use = mine ? 'mine' : ours ? 'ours' : '';
+      btn.hidden = !d; btn.disabled = !ours; btn.setAttribute('aria-pressed', use === 'ours');
+      box.classList.toggle('is-mine', use === 'mine');
+      $('[data-our-val]', btn).textContent = ours ? rng(ours) : from.value ? 'No fare yet' : 'Choose your city';
+      $('[data-our-note]', btn).textContent = !ours ? (from.value ? 'Type what you find' : 'under “Flying from”')
+        : id === 'flight' ? `${usd(fr.price)} each, ${day(fr.depart)}${fr.back ? ' to ' + day(fr.back) : ''}` : `${p} traveler${p > 1 ? 's' : ''}, ${n} night${n > 1 ? 's' : ''}`;
+      const v = use === 'mine' ? [own[id](), own[id]()] : ours || [0, 0];
+      if (id === 'flight' && !use) noFlight = true;
+      if (!box.hidden) parts.push([id, LABEL[id], v]);
+    }
+    const ex = num('insurance') * p + num('esim') + num('other1');
+    if (ex) parts.push(['extra', 'Extras', [ex, ex]]);
+    const sub = [0, 1].map((i) => parts.reduce((a, x) => a + x[2][i], 0)), b = Math.min(100, num('buf')) / 100;
+    if (b) parts.push(['buf', `${Math.round(b * 100)}% safety buffer`, sub.map((v) => v * b)]);
+    const tot = sub.map((v) => v * (1 + b)), mid = (r) => (r[0] + r[1]) / 2;
+    const name = d ? d.name : el('place').value.trim() || 'Your trip';
+    $('[data-other]', root).hidden = !!d; $('[data-style-row]', root).hidden = !d;
+    $('[data-help]', root).textContent = d ? `Our price is selected on each line, in USD for your whole group. Type your own to replace it.` : 'Type your own prices in USD. We have no checked prices for this place yet.';
+    $('[data-title]', root).textContent = `${name}: ${n} night${n > 1 ? 's' : ''}, ${p} traveler${p > 1 ? 's' : ''}`;
+    $('[data-total]', root).textContent = $('[data-bar-total]', root).textContent = rng(tot);
+    $('[data-persub]', root).textContent = `${rng(tot.map((v) => v / p))} per person`;
+    $('[data-warn]', root).textContent = !tot[1] ? 'Type your prices to see a total.' : noFlight ? 'Flights are not in this total yet.' : '';
+    const bar = $('[data-bar]', root), tbl = $('[data-table]', root); bar.textContent = ''; tbl.textContent = '';
+    parts.forEach(([id, l, v]) => {
+      if (!v[1] && id !== 'flight') return;
+      const s = document.createElement('span'); s.style.width = (tot[1] ? mid(v) / mid(tot) * 100 : 0) + '%'; s.style.background = COLOR[id]; s.title = l; bar.append(s);
+      const tr = tbl.insertRow(), a = tr.insertCell(), c = tr.insertCell(), dot = document.createElement('span');
+      dot.className = 'dot'; dot.style.background = COLOR[id]; a.append(dot, l + (S.mine.has(id) && has(id) ? ' (yours)' : '')); c.textContent = id === 'flight' && noFlight ? 'not added' : rng(v);
     });
-    const s = {}; ids.forEach((i) => { s[i] = el(i).value; });
-    keepState(location.pathname + '?' + new URLSearchParams(s));
+    const g = $('[data-guide]', root); g.textContent = '';
+    if (d) { const a = document.createElement('a'); a.href = d.guide; a.textContent = `See how we priced ${d.name}`; g.append(a); }
+    const q = new URLSearchParams({ d: d ? d.key : 'other', days: n, ppl: p, s: S.style });
+    if (!d && el('place').value) q.set('dest', el('place').value.trim());
+    if (from.value) q.set('from', from.value);
+    Object.keys(LINES).forEach((i) => { if (S.mine.has(i) && has(i)) q.set(i, el(i).value); });
+    EXTRA.forEach((i) => { if (num(i)) q.set(i, el(i).value); });
+    if (el('buf').value !== '10') q.set('buf', el('buf').value);
+    keepState(location.pathname + '?' + q);
   };
-  const p = new URLSearchParams(location.search);
-  ids.forEach((i) => {
-    if (p.has(i)) el(i).value = p.get(i);
-    el(i).addEventListener('input', calc);
-    el(i).addEventListener('change', calc);
-  });
-  $('[data-copy]', root).addEventListener('click', async (e) => {
-    const b = e.currentTarget;
-    try { await navigator.clipboard.writeText(location.href); b.textContent = 'Link copied'; }
-    catch { b.textContent = 'Copy the address bar link'; }
-    setTimeout(() => { b.textContent = 'Copy share link'; }, 2000);
-  });
-  $('[data-calc-reset]', root).addEventListener('click', () => {
-    ids.forEach((i) => { el(i).value = Object.hasOwn(defaults, i) ? defaults[i] : 0; });
-    calc();
-  });
+  // links: ?d=<key> from this page and the guides; ?dest=<name> from older links, which also carry typed prices
+  const q = new URLSearchParams(location.search), low = (x) => (x || '').trim().toLowerCase(), want = low(q.get('dest'));
+  const hit = D.find((d) => d.key === q.get('d')) || (want && !q.has('d') && (D.find((d) => low(d.place) === want || low(d.name) === want) || D.find((d) => low(d.label) === want)));
+  const cheapest = [...D].sort((a, b) => a.total.tight[0] + a.total.tight[1] - b.total.tight[0] - b.total.tight[1])[0];
+  el('dest').value = hit ? hit.key : want || q.get('d') === 'other' ? 'other' : cheapest.key;
+  if (!hit && want) el('place').value = q.get('dest');
+  ['days', 'ppl', 'from', 'buf', ...EXTRA].forEach((i) => { if (q.has(i)) el(i).value = q.get(i); });
+  if (el('from').selectedIndex < 0) el('from').value = '';
+  Object.keys(LINES).forEach((i) => { if (parseFloat(q.get(i)) > 0 || (q.has('d') && q.has(i))) { el(i).value = q.get(i); S.mine.add(i); } });
+  const setStyle = (s) => { S.style = s; $$('[data-style]', root).forEach((b) => b.setAttribute('aria-pressed', b.dataset.style === s)); };
+  setStyle(q.get('s') === 'mid' ? 'mid' : 'tight');
+  root.addEventListener('input', (e) => { if (e.target.id in LINES) S.mine[has(e.target.id) ? 'add' : 'delete'](e.target.id); calc(); }, sig);
+  root.addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.style) { setStyle(b.dataset.style); calc(); }
+    else if ('ours' in b.dataset) { const i = b.closest('[data-line]').dataset.line; S.mine.delete(i); el(i).value = ''; calc(); }
+    else if ('calcReset' in b.dataset) { Object.keys(LINES).forEach((i) => { el(i).value = ''; }); S.mine.clear(); calc(); }
+    else if ('copy' in b.dataset) {
+      navigator.clipboard.writeText(location.href).then(() => { b.textContent = 'Link copied'; }, () => { b.textContent = 'Copy the address bar link'; });
+      setTimeout(() => { b.textContent = 'Copy share link'; }, 2000);
+    }
+  }, sig);
+  fetch('/data/fares.json').then((r) => (r.ok ? r.json() : null)).then((j) => { S.fares = j; if (root.isConnected) calc(); }).catch(() => {});
   calc();
 }
 
