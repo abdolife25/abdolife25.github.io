@@ -164,6 +164,18 @@ If a long-haul flight with a connection is delayed or cancelled, you may be owed
 
 **Is Dubai cheap to visit?** Not cheap, but cheaper than you may think on a tight budget: {{p:118}} a day with the metro, a hostel in Deira or Bur Dubai and cafeteria food. Mid-range is {{p:119}} a day because of hotel prices.
 
+**Where can I travel for under $1,000, flights included?** From New York, a week for one person on a tight budget fits under {{p:120}} in Cancún, Mexico, Dubai, the Balearic Islands, Spain, Portugal and Thailand, at the low end of our ranges and using the cheapest recent fares we found (24 December 2026). From London the list is much longer. <a href="/tools/trip-cost-radar.html?n=6&t=1&b=1000&o=NYC" data-astro-reload>Enter your city and {{p:121}} on the Radar</a> to see your own list.
+
+**Where can I go for 7 to 10 days for under $5,000?** Almost anywhere on this page. Even Italy, last in our tight-budget ranking, costs one person {{p:122}} for 10 days at mid-range before flights, and two people {{p:123}}. The cheaper the daily cost, the more you can spend on the flight. <a href="/tools/trip-cost-radar.html?n=9&t=2&s=mid&b=5000" data-astro-reload>Set {{p:124}} and let the Radar rank them</a>.
+
+**How much money do I need for 10 days or 2 weeks in Europe?** Per person on a tight budget, before flights: Romania about {{p:125}} for 10 days and {{p:126}} for 2 weeks, Spain {{p:127}} and {{p:128}}, Italy {{p:129}} and {{p:130}}. So {{p:131}} covers 2 weeks in Romania, and can cover Spain or Portugal if you stay at the low end. <a href="/tools/trip-cost-radar.html?n=13&t=1" data-astro-reload>Compare every country for your dates</a>.
+
+**What is the cheapest country to visit from the US?** On the ground it is Nepal, but the flight changes the answer. With the cheapest recent fares (24 December 2026), Cancún is cheapest for a week from New York, at about {{p:132}} with the flight, followed by Mexico City and Oaxaca at about {{p:133}}. <a href="/tools/trip-cost-radar.html?n=6&t=1&o=NYC" data-astro-reload>Pick your own city on the Radar</a>; it covers 29 departure cities.
+
+**What is a good cheap destination for a family of four?** Thailand. A mid-range week costs about {{p:134}} for four at full adult prices, flights not included. In Europe, Romania is the cheapest we cover, at about {{p:135}}. Children often pay less, so treat these as the upper end. <a href="/tools/trip-cost-radar.html?d=thailand&n=6&t=4&s=mid" data-astro-reload>Price it for your family</a>.
+
+**Mexico, Portugal or Vietnam: which is cheapest for 2 weeks in February?** Vietnam on the ground: about {{p:136}} per person on a tight budget, against {{p:137}} in Mexico and {{p:138}} in Portugal, flights not included. From the US, Mexico's cheaper flight often wins. In February, check Vietnam's Tet holiday dates, when city prices can double.
+
 ## Book it
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -104,6 +104,8 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **Which is cheaper, Lisbon or Porto?** Porto. Guides put a Porto dorm bed from about {{p:69}} and a daily budget of about {{p:70}}, against about {{p:71}} a day in Lisbon.
 
+**How much does a Portugal and Spain trip cost?** Seven days in each cost about {{p:72}} per person on a tight budget and {{p:73}} at mid-range, before flights and the journey between the two. Two shorter routes cost less: <a href="/tools/trip-cost-radar.html?d=portugal&n=4&t=2" data-astro-reload>cut Portugal to 5 days on the Radar</a>, then do the same for Spain.
+
 ## Book it
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

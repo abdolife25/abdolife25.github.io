@@ -142,6 +142,8 @@ Five of the eight resorts are near Punta Cana (PUJ) or Cancún (CUN) airports; c
 
 **What is the cheapest month for an all-inclusive in the Caribbean?** August and September have the lowest averages on Kayak, but they are in the peak of hurricane season. Outside hurricane season (December to May), avoid December and February, the dearest months at most resorts we checked.
 
+**Is airfare included in Caribbean all-inclusive prices, and what does a week cost with flights?** Usually not: the resort prices here cover the room, meals and drinks only. A week for two at Bahia Principe Explore Akumal averages about {{p:76}} for 7 nights. Two round trips from New York to Cancún add about {{p:77}} at the cheapest recent fare we found (24 December 2026), so plan on about {{p:78}}.
+
 ## Book it
 
 Compare resort prices for your dates, check flights and grab an eSIM before you land. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

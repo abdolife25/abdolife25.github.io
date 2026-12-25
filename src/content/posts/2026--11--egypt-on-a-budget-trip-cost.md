@@ -120,6 +120,8 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **When is the cheapest time to visit Egypt?** June to August is cheapest but very hot. November, March and October balance weather and price.
 
+**How much does a 5-day trip to Egypt cost for a couple?** About {{trip:n=4;t=2}} together on a tight budget and {{trip:n=4;t=2;s=mid}} at mid-range, flights and visas not included. That includes the sleeper train to Luxor; staying in Cairo only is cheaper. <a href="/tools/trip-cost-radar.html?d=egypt&n=4&t=2" data-astro-reload>Change the days and see the difference</a>.
+
 ## Book it
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -1785,6 +1785,50 @@
    "context": "**Which is better, Peleș or Bran Castle?** Peleș, for its rooms. Bran is famous for the Dracula story but is smaller and busier. Peleș costs 100 lei ($20) and Bran 70–100 lei ($14–20).",
    "section": "Frequently asked questions"
   },
+  "76": {
+   "kind": "lu",
+   "text": "93 lei ($19)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 93,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Constanța worth visiting?** Yes, in summer, as a two- or three-day beach stop after Bucharest. The train takes about 2 hours 15 minutes to 2 hours 30 minutes and costs about 93 lei ($19), and the restored seafront Casino is 50 lei ($10). From October to May most beach bars are closed, so skip it then.",
+   "section": "Frequently asked questions"
+  },
+  "77": {
+   "kind": "lu",
+   "text": "50 lei ($10)",
+   "tpl": "{0} lei (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Constanța worth visiting?** Yes, in summer, as a two- or three-day beach stop after Bucharest. The train takes about 2 hours 15 minutes to 2 hours 30 minutes and costs about 93 lei ($19), and the restored seafront Casino is 50 lei ($10). From October to May most beach bars are closed, so skip it then.",
+   "section": "Frequently asked questions"
+  },
   "checked": {
    "kind": "checked",
    "text": "12 December 2026"

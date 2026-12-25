@@ -100,6 +100,10 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **When is Greece cheapest?** April, May, September and October for weather and price, and winter for the lowest prices, though many island businesses close.
 
+**How much does a trip to Greece cost for 2 people?** For 7 days, about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included, with three nights in Athens and three on one island. <a href="/tools/trip-cost-radar.html?d=greece&n=6&t=2" data-astro-reload>Try more islands and more nights</a>.
+
+**How much should I budget for food in Greece?** For 7 days, about {{p:69}} per person on a tight budget and {{p:70}} at mid-range. A gyro is about {{p:71}}, a lunch special {{p:72}} and a sit-down dinner with wine about {{p:73}} in Athens or {{p:74}} on Santorini. Set souvenir money aside separately.
+
 ## Book it
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

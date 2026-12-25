@@ -1346,6 +1346,23 @@
    "section": "Frequently asked questions",
    "checked": "2026-12-15"
   },
+  "47": {
+   "kind": "u",
+   "text": "$1,075",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1075,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Is 1,000 euros enough for 10 days in Dubai?** Yes, on a tight budget. Ten days cost about {{trip:n=9}} per person including a dorm bed, and 1,000 euros is about $1,075. It is not enough for mid-range hotels. If your hotel is already paid, plan about {{trip:n=9;only=spend}} for food, transport and sights, or {{trip:n=9;only=spend;s=mid}} in more comfort.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
   "checked": {
    "kind": "checked",
    "text": "17 November 2026"

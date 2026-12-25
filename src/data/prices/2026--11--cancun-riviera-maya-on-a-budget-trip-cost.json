@@ -1818,6 +1818,79 @@
    "checked": "2026-12-15",
    "note": "Same as item 24: 85.40 pesos per room per night in 2026"
   },
+  "63": {
+   "kind": "lu",
+   "text": "40–50 pesos ($2–2.51)",
+   "tpl": "{0}–{1} pesos (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.51,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much should I tip at an all-inclusive in Cancún?** First ask if tips are included, because some resorts do that. If not, Frommer's suggests 40–50 pesos ($2–2.51) each for porters and room cleaners, and 20 pesos ($1) a drink at the bar. The Cancun Sun goes higher for housekeeping, at about $5 a day. Bring small peso notes.",
+   "section": "Frequently asked questions"
+  },
+  "64": {
+   "kind": "lu",
+   "text": "20 pesos ($1)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much should I tip at an all-inclusive in Cancún?** First ask if tips are included, because some resorts do that. If not, Frommer's suggests 40–50 pesos ($2–2.51) each for porters and room cleaners, and 20 pesos ($1) a drink at the bar. The Cancun Sun goes higher for housekeeping, at about $5 a day. Bring small peso notes.",
+   "section": "Frequently asked questions"
+  },
+  "65": {
+   "kind": "u",
+   "text": "$5",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much should I tip at an all-inclusive in Cancún?** First ask if tips are included, because some resorts do that. If not, Frommer's suggests 40–50 pesos ($2–2.51) each for porters and room cleaners, and 20 pesos ($1) a drink at the bar. The Cancun Sun goes higher for housekeeping, at about $5 a day. Bring small peso notes.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
   "checked": {
    "kind": "checked",
    "text": "15 December 2026"

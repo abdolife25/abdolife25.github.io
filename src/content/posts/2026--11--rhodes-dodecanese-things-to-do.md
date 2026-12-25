@@ -99,6 +99,8 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **How do I get from the airport to Rhodes Town?** The airport bus is about {{p:48}}, and the airport is about 25 minutes from town by taxi.
 
+**Is Rhodes expensive?** Not for a Greek island. A day in Rhodes Town costs about {{p:49}} plus your bed, with the Palace ticket and street food, because the Old Town, the moat walk and Elli beach are free. A dorm bed is {{p:50}}. The two big tickets, the Palace and Lindos, are about {{p:51}} each.
+
 ## Book it
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

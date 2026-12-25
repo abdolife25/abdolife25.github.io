@@ -143,6 +143,8 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **Can I get from Split to Dubrovnik cheaply?** Yes. FlixBus runs at least seven trips a day, takes about 3 hours 45 minutes and starts from about {{p:58}} when booked early.
 
+**How much spending money do I need for a week in Croatia?** With your bed and long-distance buses paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range, for food, local transport and sights. In July and August take the higher figure: the Dubrovnik walls and Plitvice are {{p:80}} each. <a href="/tools/trip-cost-radar.html?d=croatia&n=6&t=2" data-astro-reload>See the full week for two</a>.
+
 ## Book it
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

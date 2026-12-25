@@ -1067,6 +1067,40 @@
    "context": "**How much are sunbeds in Mallorca?** Palma's council rate is €10 ($11) for one sunbed or parasol a day. At Cala Major a set of two sunbeds and a parasol is €35 ($37). Your own towel is free everywhere.",
    "section": "Frequently asked questions"
   },
+  "36": {
+   "kind": "u",
+   "text": "$74",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 74,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Which is better, Ibiza or Mallorca?** Mallorca for most budget trips: more beaches by bus and a lower daily cost, about $74 against $86 for Ibiza. Choose Ibiza for sunsets and nightlife, and go in May, June or September to avoid the peak prices. <a href=\"/tools/trip-cost-radar.html?d=balearic-islands&n=6&t=2\" data-astro-reload>See what a Mallorca week costs</a>.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "37": {
+   "kind": "u",
+   "text": "$86",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 86,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Which is better, Ibiza or Mallorca?** Mallorca for most budget trips: more beaches by bus and a lower daily cost, about $74 against $86 for Ibiza. Choose Ibiza for sunsets and nightlife, and go in May, June or September to avoid the peak prices. <a href=\"/tools/trip-cost-radar.html?d=balearic-islands&n=6&t=2\" data-astro-reload>See what a Mallorca week costs</a>.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
   "checked": {
    "kind": "checked",
    "text": "24 December 2026"

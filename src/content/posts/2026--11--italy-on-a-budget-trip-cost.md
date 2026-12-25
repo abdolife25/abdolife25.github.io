@@ -105,6 +105,16 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **Can I do Italy for under {{p:54}} a day?** Yes, if you stay in dorms, buy lunch at bakeries and counters, walk between sights and use regional trains. Add high-speed trains and mid-priced sights and it moves toward {{p:55}}.
 
+**How much do 5, 10 or 14 days in Italy cost?** Per person on a tight budget, 5 days cost about {{trip:n=4}}, 10 days {{trip:n=9}} and 2 weeks {{trip:n=13}}. At mid-range it is {{trip:n=4;s=mid}}, {{trip:n=9;s=mid}} and {{trip:n=13;s=mid}}. Flights are not included. Somewhere in between? <a href="/tools/trip-cost-radar.html?d=italy&n=9&t=2" data-astro-reload>Slide to your exact number of nights on the Trip Cost Radar</a>.
+
+**How much does a trip to Italy cost for 2 people?** For 7 days, two people spend about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included. Three weeks for two cost about {{trip:n=20;t=2}} and {{trip:n=20;t=2;s=mid}}. Travelling with friends or kids? <a href="/tools/trip-cost-radar.html?d=italy&n=6&t=4" data-astro-reload>Price your own group</a>.
+
+**How much spending money do I need per week in Italy?** With your bed and trains already paid, about {{trip:n=6;only=spend}} per person for food, city transport and sights on a tight budget, or {{trip:n=6;only=spend;s=mid}} at mid-range. Coffee at the counter and bakery lunches keep you at the low end.
+
+**How much does a solo trip to Italy cost?** About {{trip:n=6}} for 7 days, flights not included. Every total in this guide is already per person, and the tight budget assumes a dorm bed, which is what keeps a solo trip cheap. Want your own room? Use the mid-range figure of {{trip:n=6;s=mid}} as your guide.
+
+**Is $14,000 too much for 2 weeks in Italy?** For a budget or mid-range trip, yes. Two people spend about {{trip:n=13;t=2;s=mid}} together on 2 weeks at mid-range, before flights. Ask what the quote adds: business-class flights, 5-star hotels and private tours are usually where the rest goes. <a href="/tools/trip-cost-radar.html?d=italy&n=13&t=2" data-astro-reload>Check the quote against real prices</a> before you pay.
+
 ## Book it
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

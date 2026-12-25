@@ -1883,14 +1883,6 @@
    "context": "**Do I need to pay to enter Thailand?** Not yet. A 450 baht ($13) entry fee was approved on 15 December 2026, but collection is not expected to start before mid-2027. Most visitors can enter without a visa; check the rules for your passport and fill in the free Thailand Digital Arrival Card before you fly.",
    "section": "Frequently asked questions"
   },
-  "checked": {
-   "kind": "checked",
-   "text": "23 December 2026"
-  },
-  "fx": {
-   "kind": "fx",
-   "text": "33.95 baht = $1 (Trading Economics, 11 December 2026)"
-  },
   "69": {
    "kind": "u",
    "text": "$20",
@@ -2082,6 +2074,14 @@
    ],
    "where": "body",
    "context": "per-day table (USD first for the Trip Cost Radar)"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "23 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "33.95 baht = $1 (Trading Economics, 11 December 2026)"
   }
  }
 }

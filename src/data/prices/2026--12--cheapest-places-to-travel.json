@@ -3302,6 +3302,389 @@
    "section": "Frequently asked questions",
    "native": "USD"
   },
+  "120": {
+   "kind": "u",
+   "text": "$1,000",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Where can I travel for under $1,000, flights included?** From New York, a week for one person on a tight budget fits under $1,000 in Cancún, Mexico, Dubai, the Balearic Islands, Spain, Portugal and Thailand, at the low end of our ranges and using the cheapest recent fares we found (24 December 2026). From London the list is much longer. <a href=\"/tools/trip-cost-radar.html?n=6&t=1&b=1000&o=NYC\" ",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "121": {
+   "kind": "u",
+   "text": "$1,000",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Where can I travel for under $1,000, flights included?** From New York, a week for one person on a tight budget fits under $1,000 in Cancún, Mexico, Dubai, the Balearic Islands, Spain, Portugal and Thailand, at the low end of our ranges and using the cheapest recent fares we found (24 December 2026). From London the list is much longer. <a href=\"/tools/trip-cost-radar.html?n=6&t=1&b=1000&o=NYC\" ",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "122": {
+   "kind": "u",
+   "text": "$1,570–2,330",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1570,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 2330,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Where can I go for 7 to 10 days for under $5,000?** Almost anywhere on this page. Even Italy, last in our tight-budget ranking, costs one person $1,570–2,330 for 10 days at mid-range before flights, and two people $3,140–4,660. The cheaper the daily cost, the more you can spend on the flight. <a href=\"/tools/trip-cost-radar.html?n=9&t=2&s=mid&b=5000\" data-astro-reload>Set $5,000 and let the Rada",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "123": {
+   "kind": "u",
+   "text": "$3,140–4,660",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 3140,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 4660,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Where can I go for 7 to 10 days for under $5,000?** Almost anywhere on this page. Even Italy, last in our tight-budget ranking, costs one person $1,570–2,330 for 10 days at mid-range before flights, and two people $3,140–4,660. The cheaper the daily cost, the more you can spend on the flight. <a href=\"/tools/trip-cost-radar.html?n=9&t=2&s=mid&b=5000\" data-astro-reload>Set $5,000 and let the Rada",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "124": {
+   "kind": "u",
+   "text": "$5,000",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Where can I go for 7 to 10 days for under $5,000?** Almost anywhere on this page. Even Italy, last in our tight-budget ranking, costs one person $1,570–2,330 for 10 days at mid-range before flights, and two people $3,140–4,660. The cheaper the daily cost, the more you can spend on the flight. <a href=\"/tools/trip-cost-radar.html?n=9&t=2&s=mid&b=5000\" data-astro-reload>Set $5,000 and let the Rada",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "125": {
+   "kind": "u",
+   "text": "$494",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 494,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 10 days or 2 weeks in Europe?** Per person on a tight budget, before flights: Romania about $494 for 10 days and $713 for 2 weeks, Spain $632–1,005 and $912–1,452, Italy $772–1,170 and $1,095–1,657. So $1,000 covers 2 weeks in Romania, and can cover Spain or Portugal if you stay at the low end. <a href=\"/tools/trip-cost-radar.html?n=13&t=1\" data-astro-reload>Compare ",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "126": {
+   "kind": "u",
+   "text": "$713",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 713,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 10 days or 2 weeks in Europe?** Per person on a tight budget, before flights: Romania about $494 for 10 days and $713 for 2 weeks, Spain $632–1,005 and $912–1,452, Italy $772–1,170 and $1,095–1,657. So $1,000 covers 2 weeks in Romania, and can cover Spain or Portugal if you stay at the low end. <a href=\"/tools/trip-cost-radar.html?n=13&t=1\" data-astro-reload>Compare ",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "127": {
+   "kind": "u",
+   "text": "$632–1,005",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 632,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1005,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 10 days or 2 weeks in Europe?** Per person on a tight budget, before flights: Romania about $494 for 10 days and $713 for 2 weeks, Spain $632–1,005 and $912–1,452, Italy $772–1,170 and $1,095–1,657. So $1,000 covers 2 weeks in Romania, and can cover Spain or Portugal if you stay at the low end. <a href=\"/tools/trip-cost-radar.html?n=13&t=1\" data-astro-reload>Compare ",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "128": {
+   "kind": "u",
+   "text": "$912–1,452",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 912,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1452,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 10 days or 2 weeks in Europe?** Per person on a tight budget, before flights: Romania about $494 for 10 days and $713 for 2 weeks, Spain $632–1,005 and $912–1,452, Italy $772–1,170 and $1,095–1,657. So $1,000 covers 2 weeks in Romania, and can cover Spain or Portugal if you stay at the low end. <a href=\"/tools/trip-cost-radar.html?n=13&t=1\" data-astro-reload>Compare ",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "129": {
+   "kind": "u",
+   "text": "$772–1,170",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 772,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1170,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 10 days or 2 weeks in Europe?** Per person on a tight budget, before flights: Romania about $494 for 10 days and $713 for 2 weeks, Spain $632–1,005 and $912–1,452, Italy $772–1,170 and $1,095–1,657. So $1,000 covers 2 weeks in Romania, and can cover Spain or Portugal if you stay at the low end. <a href=\"/tools/trip-cost-radar.html?n=13&t=1\" data-astro-reload>Compare ",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "130": {
+   "kind": "u",
+   "text": "$1,095–1,657",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1095,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1657,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 10 days or 2 weeks in Europe?** Per person on a tight budget, before flights: Romania about $494 for 10 days and $713 for 2 weeks, Spain $632–1,005 and $912–1,452, Italy $772–1,170 and $1,095–1,657. So $1,000 covers 2 weeks in Romania, and can cover Spain or Portugal if you stay at the low end. <a href=\"/tools/trip-cost-radar.html?n=13&t=1\" data-astro-reload>Compare ",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "131": {
+   "kind": "u",
+   "text": "$1,000",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1000,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 10 days or 2 weeks in Europe?** Per person on a tight budget, before flights: Romania about $494 for 10 days and $713 for 2 weeks, Spain $632–1,005 and $912–1,452, Italy $772–1,170 and $1,095–1,657. So $1,000 covers 2 weeks in Romania, and can cover Spain or Portugal if you stay at the low end. <a href=\"/tools/trip-cost-radar.html?n=13&t=1\" data-astro-reload>Compare ",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "132": {
+   "kind": "u",
+   "text": "$634–808",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 634,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 808,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**What is the cheapest country to visit from the US?** On the ground it is Nepal, but the flight changes the answer. With the cheapest recent fares (24 December 2026), Cancún is cheapest for a week from New York, at about $634–808 with the flight, followed by Mexico City and Oaxaca at about $654–855. <a href=\"/tools/trip-cost-radar.html?n=6&t=1&o=NYC\" data-astro-reload>Pick your own city on the Ra",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "133": {
+   "kind": "u",
+   "text": "$654–855",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 654,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 855,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**What is the cheapest country to visit from the US?** On the ground it is Nepal, but the flight changes the answer. With the cheapest recent fares (24 December 2026), Cancún is cheapest for a week from New York, at about $634–808 with the flight, followed by Mexico City and Oaxaca at about $654–855. <a href=\"/tools/trip-cost-radar.html?n=6&t=1&o=NYC\" data-astro-reload>Pick your own city on the Ra",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "134": {
+   "kind": "u",
+   "text": "$2,004",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2004,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**What is a good cheap destination for a family of four?** Thailand. A mid-range week costs about $2,004 for four at full adult prices, flights not included. In Europe, Romania is the cheapest we cover, at about $2,460. Children often pay less, so treat these as the upper end. <a href=\"/tools/trip-cost-radar.html?d=thailand&n=6&t=4&s=mid\" data-astro-reload>Price it for your family</a>.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "135": {
+   "kind": "u",
+   "text": "$2,460",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2460,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**What is a good cheap destination for a family of four?** Thailand. A mid-range week costs about $2,004 for four at full adult prices, flights not included. In Europe, Romania is the cheapest we cover, at about $2,460. Children often pay less, so treat these as the upper end. <a href=\"/tools/trip-cost-radar.html?d=thailand&n=6&t=4&s=mid\" data-astro-reload>Price it for your family</a>.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "136": {
+   "kind": "u",
+   "text": "$449",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 449,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Mexico, Portugal or Vietnam: which is cheapest for 2 weeks in February?** Vietnam on the ground: about $449 per person on a tight budget, against $615–1,051 in Mexico and $826–1,473 in Portugal, flights not included. From the US, Mexico's cheaper flight often wins. In February, check Vietnam's Tet holiday dates, when city prices can double.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "137": {
+   "kind": "u",
+   "text": "$615–1,051",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 615,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1051,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Mexico, Portugal or Vietnam: which is cheapest for 2 weeks in February?** Vietnam on the ground: about $449 per person on a tight budget, against $615–1,051 in Mexico and $826–1,473 in Portugal, flights not included. From the US, Mexico's cheaper flight often wins. In February, check Vietnam's Tet holiday dates, when city prices can double.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "138": {
+   "kind": "u",
+   "text": "$826–1,473",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 826,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1473,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Mexico, Portugal or Vietnam: which is cheapest for 2 weeks in February?** Vietnam on the ground: about $449 per person on a tight budget, against $615–1,051 in Mexico and $826–1,473 in Portugal, flights not included. From the US, Mexico's cheaper flight often wins. In February, check Vietnam's Tet holiday dates, when city prices can double.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
   "checked": {
    "kind": "checked",
    "text": "14 December 2026"

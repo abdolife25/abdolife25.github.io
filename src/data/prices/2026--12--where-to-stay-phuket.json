@@ -1270,6 +1270,80 @@
    "context": "**Are there cheap hostels in Phuket?** Yes. Hostelworld lists 156 hostels in Phuket, with dorms from €6.91 ($7.40) in Kata and Karon.",
    "section": "Frequently asked questions"
   },
+  "56": {
+   "kind": "u",
+   "text": "$96",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 96,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 2 weeks in Phuket, and should I bring cash?** Beds for 13 nights start at about $96 in a dorm. Our Thailand guide puts food, local transport and sights at about $191 for 2 weeks on a tight budget and $498 at mid-range; tours and taxis are extra, and an airport taxi alone is $21–24. Carry baht in cash for songthaews and markets, and a card for hotels. <a href=\"/tools/",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "57": {
+   "kind": "u",
+   "text": "$191",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 191,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 2 weeks in Phuket, and should I bring cash?** Beds for 13 nights start at about $96 in a dorm. Our Thailand guide puts food, local transport and sights at about $191 for 2 weeks on a tight budget and $498 at mid-range; tours and taxis are extra, and an airport taxi alone is $21–24. Carry baht in cash for songthaews and markets, and a card for hotels. <a href=\"/tools/",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "58": {
+   "kind": "u",
+   "text": "$498",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 498,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 2 weeks in Phuket, and should I bring cash?** Beds for 13 nights start at about $96 in a dorm. Our Thailand guide puts food, local transport and sights at about $191 for 2 weeks on a tight budget and $498 at mid-range; tours and taxis are extra, and an airport taxi alone is $21–24. Carry baht in cash for songthaews and markets, and a card for hotels. <a href=\"/tools/",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "59": {
+   "kind": "u",
+   "text": "$21–24",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much money do I need for 2 weeks in Phuket, and should I bring cash?** Beds for 13 nights start at about $96 in a dorm. Our Thailand guide puts food, local transport and sights at about $191 for 2 weeks on a tight budget and $498 at mid-range; tours and taxis are extra, and an airport taxi alone is $21–24. Carry baht in cash for songthaews and markets, and a card for hotels. <a href=\"/tools/",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
   "checked": {
    "kind": "checked",
    "text": "23 December 2026"

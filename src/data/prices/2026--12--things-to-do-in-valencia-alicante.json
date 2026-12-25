@@ -1265,6 +1265,116 @@
    "context": "**What is free in Valencia on Sundays?** The Silk Exchange and the Serranos Towers, normally €2 ($2.14) each.",
    "section": "Frequently asked questions"
   },
+  "46": {
+   "kind": "lu",
+   "text": "€2 ($2.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Valencia worth it after Barcelona?** Yes, because it is a different trip, not a smaller Barcelona. You get the City of Arts and Sciences, a sunset boat on a rice lagoon and a UNESCO-listed trading hall for €2 ($2.14).",
+   "section": "Frequently asked questions"
+  },
+  "47": {
+   "kind": "lu",
+   "text": "€45 ($48)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 45,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 48,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much spending money do I need in Benidorm?** About €45 ($48) a day covers two simple restaurant meals at about €15.60 ($17) each, two large beers at about €3.10 ($3.32) each and a return tram trip. That is about €315 ($337) for a week. The beach is free. Meal and beer prices are averages reported to Numbeo, June 2026.",
+   "section": "Frequently asked questions"
+  },
+  "48": {
+   "kind": "lu",
+   "text": "€15.60 ($17)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15.6,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much spending money do I need in Benidorm?** About €45 ($48) a day covers two simple restaurant meals at about €15.60 ($17) each, two large beers at about €3.10 ($3.32) each and a return tram trip. That is about €315 ($337) for a week. The beach is free. Meal and beer prices are averages reported to Numbeo, June 2026.",
+   "section": "Frequently asked questions"
+  },
+  "49": {
+   "kind": "lu",
+   "text": "€3.10 ($3.32)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.1,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.32,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much spending money do I need in Benidorm?** About €45 ($48) a day covers two simple restaurant meals at about €15.60 ($17) each, two large beers at about €3.10 ($3.32) each and a return tram trip. That is about €315 ($337) for a week. The beach is free. Meal and beer prices are averages reported to Numbeo, June 2026.",
+   "section": "Frequently asked questions"
+  },
+  "50": {
+   "kind": "lu",
+   "text": "€315 ($337)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 315,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 337,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much spending money do I need in Benidorm?** About €45 ($48) a day covers two simple restaurant meals at about €15.60 ($17) each, two large beers at about €3.10 ($3.32) each and a return tram trip. That is about €315 ($337) for a week. The beach is free. Meal and beer prices are averages reported to Numbeo, June 2026.",
+   "section": "Frequently asked questions"
+  },
   "checked": {
    "kind": "checked",
    "text": "24 December 2026"

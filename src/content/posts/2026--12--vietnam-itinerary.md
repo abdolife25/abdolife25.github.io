@@ -140,6 +140,10 @@ Most visitors need an e-visa. MyVietnamVisa, a private agency, gives the governm
 
 **What is the cheapest month to visit Vietnam?** March, April, September and October, according to Vietnam Tourism. Avoid Tet, when prices in the big cities can double.
 
+**How much do 2 or 3 weeks in Vietnam cost?** Per person, about {{trip:n=13}} for 2 weeks and {{trip:n=20}} for 3 weeks on a tight budget, or {{trip:n=13;s=mid}} and {{trip:n=20;s=mid}} at mid-range, flights and visa not included. Slow down and it gets cheaper, because the Ha Long Bay tour and the overnight bus are one-time costs.
+
+**How much does a trip to Vietnam cost for 2 people?** For 7 days, about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights and visa not included, on the Hanoi to Hoi An route.
+
 ## Book it
 
 Compare hostels and guesthouses, book the Ha Long day tour and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

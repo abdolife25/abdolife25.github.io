@@ -1664,6 +1664,91 @@
    "section": "Frequently asked questions",
    "checked": "2026-12-15"
   },
+  "57": {
+   "kind": "lu",
+   "text": "€18–28 ($19–30)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Spain expensive to visit?** No, not by Western European standards. Seville and Granada are the cheapest of the big names, with Seville dorms at about €18–28 ($19–30) and a set lunch at €12–18 ($13–19). Barcelona and the islands in July and August are where costs climb.",
+   "section": "Frequently asked questions"
+  },
+  "58": {
+   "kind": "lu",
+   "text": "€12–18 ($13–19)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Spain expensive to visit?** No, not by Western European standards. Seville and Granada are the cheapest of the big names, with Seville dorms at about €18–28 ($19–30) and a set lunch at €12–18 ($13–19). Barcelona and the islands in July and August are where costs climb.",
+   "section": "Frequently asked questions"
+  },
+  "59": {
+   "kind": "u",
+   "text": "$860",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 860,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much spending money do I need for a week in Spain? Is 800 euros enough?** With your bed and trains paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. So 800 euros (about $860) is plenty for food, transport and sights on a tight budget, and enough for a careful mid-range week. <a href=\"/tools/trip-cost-radar.html?d=spain&n=6&t=1\" d",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
   "checked": {
    "kind": "checked",
    "text": "20 November 2026"

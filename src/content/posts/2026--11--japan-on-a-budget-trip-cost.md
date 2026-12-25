@@ -97,9 +97,19 @@ Most of your budget is the flight, so check fares from your own airport before a
 
 **Is Japan cheaper now than before?** For visitors paying in dollars, euros or pounds, yes: the yen is weak, so the same yen price costs fewer dollars than a few years ago. Prices inside Japan have risen slightly, so your savings come mostly from the exchange rate.
 
-**Is cash still needed?** Many places accept cards and IC cards, but small restaurants, shrines and some hostels still prefer cash, so carry a few thousand yen.
+**How much cash do I need for 10 days in Japan?** Plan on 5,000–10,000 yen ({{p:48}}) per person per day in cash, as Fun Japan suggests, so 50,000–100,000 yen ({{p:49}}) covers 10 days at most. Do not bring it all: withdraw as you go from ATMs in 7-Eleven stores and pay hotels and trains by card.
 
 **Can I do Japan for under {{p:46}} a day?** Only if you stay in dorms, eat convenience-store and noodle-shop meals, and avoid long train rides. Add intercity trains and it moves toward {{p:47}}.
+
+**How much do 10 days or 2 weeks in Japan cost?** For one person, 10 days cost about {{trip:n=9}} on a tight budget and {{trip:n=9;s=mid}} at mid-range. Two weeks cost about {{trip:n=13}} and {{trip:n=13;s=mid}}. Flights are not included. Adding Hiroshima or Hokkaido? <a href="/tools/trip-cost-radar.html?d=japan&n=13&t=1" data-astro-reload>Add the extra nights on the Radar</a> and watch the total.
+
+**How much does a trip to Japan cost for 2 people?** For 7 days, about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range. For 2 weeks, about {{trip:n=13;t=2}} and {{trip:n=13;t=2;s=mid}}. Flights are not included. <a href="/tools/trip-cost-radar.html?d=japan&n=13&t=2" data-astro-reload>See where that money goes, line by line</a>.
+
+**When is the cheapest time to visit Japan?** Mid-January to early March, after New Year and before the cherry blossom. Late May to June and September to mid-October are also good value, with more rain. Avoid late March to early April, Golden Week, November in Kyoto and New Year.
+
+**When are cherry blossom season and Golden Week in Japan in 2027?** The first official forecast expects Tokyo's cherry blossoms to open around 19 March and peak around 27 March 2027, earlier than usual. Golden Week falls on 29 April and 3–5 May. Both are the most expensive weeks of spring, so book beds and trains early, or go in early March and pay less.
+
+**How much should I save for a trip to Japan?** For 7 days, save about {{trip:n=6}} on a tight budget or {{trip:n=6;s=mid}} at mid-range, plus your flight. The cheapest recent round trips we found were about {{p:50}} from Los Angeles and {{p:51}} from New York (24 December 2026). <a href="/tools/trip-cost-radar.html?d=japan&n=6&t=1" data-astro-reload>Add the fare from your own city</a> on the Radar.
 
 ## Book it
 

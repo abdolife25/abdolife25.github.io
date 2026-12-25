@@ -110,6 +110,10 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **What are the extra fees in Cancún?** Quintana Roo's Visitax is about {{p:64}}, and the Cancún hotel environmental tax is about {{p:65}} per room per night. The federal visitor fee of about {{p:66}} is usually included in airfares.
 
+**How much spending money do I need for a week in Mexico?** With your bed and long-distance buses paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range, for food, local transport and sights. Beach resorts such as Cancún and Los Cabos cost more. <a href="/tools/trip-cost-radar.html?d=mexico&n=6&t=1" data-astro-reload>Set your own budget on the Radar</a>.
+
+**How much does a trip to Mexico cost for 2 people?** For 7 days, about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included, on the Mexico City and Oaxaca route. <a href="/tools/trip-cost-radar.html?d=mexico&n=6&t=2" data-astro-reload>Add flights from your city</a>.
+
 ## Book it
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

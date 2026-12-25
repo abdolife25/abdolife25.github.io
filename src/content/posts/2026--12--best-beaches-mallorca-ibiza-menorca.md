@@ -139,6 +139,10 @@ Start with our [Balearic Islands trip cost guide](/balearic-islands-trip-cost.ht
 
 **When is the sea warm enough to swim in the Balearics?** From June to October, when it averages 22°C or more in Palma. Travelling outside those months? <a href="/tools/trip-cost-radar.html?d=balearic-islands&n=9&t=2" data-astro-reload>Try your own dates and budget on the Radar</a> and see how much further your money goes.
 
+**Which Balearic island is best without a car?** Mallorca. Palma's city buses and the TIB network reach beaches all over the island, and some run all year. Menorca works in summer from Ciutadella and Maó, Ibiza from Sant Antoni, and Formentera by ferry and bus.
+
+**Which is better, Ibiza or Mallorca?** Mallorca for most budget trips: more beaches by bus and a lower daily cost, about {{p:36}} against {{p:37}} for Ibiza. Choose Ibiza for sunsets and nightlife, and go in May, June or September to avoid the peak prices. <a href="/tools/trip-cost-radar.html?d=balearic-islands&n=6&t=2" data-astro-reload>See what a Mallorca week costs</a>.
+
 ## Book it
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

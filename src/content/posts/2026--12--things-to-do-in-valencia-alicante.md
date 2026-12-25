@@ -136,6 +136,16 @@ Our [Spain trip cost guide](/spain-trip-cost.html) prices food, trains and beds 
 
 **Do you need a car on the Costa Blanca?** Not for Alicante, Benidorm, Altea or Elche. A car helps for Guadalest and the mountain villages. Building a longer route? <a href="/tools/trip-cost-radar.html?d=spain&n=9&t=2" data-astro-reload>Set your days, people and budget on the Radar</a> and get the total in seconds.
 
+**How many days do you need in Alicante?** Two. Spend one on Santa Bárbara Castle, the old town and the city beach, and one on a trip to Elche, or to Benidorm and Altea by tram. Add a third if you want to climb the Peñón de Ifach.
+
+**Is there enough to do in Valencia for 7 days?** In the city alone, three days cover the main sights. Seven days work well if you add the Albufera, a beach day and two nights in Alicante for Benidorm, Altea and Elche. <a href="/tools/trip-cost-radar.html?d=spain&n=6&t=2" data-astro-reload>See what 7 days cost</a>.
+
+**What can you see on a day trip from Valencia to Alicante?** Santa Bárbara Castle, the old town below it and the beach in front, all on foot. The direct train takes about 2 hours 15 to 2 hours 40 minutes each way, so leave early. Do not try to add Benidorm or Elche on the same day.
+
+**Is Valencia worth it after Barcelona?** Yes, because it is a different trip, not a smaller Barcelona. You get the City of Arts and Sciences, a sunset boat on a rice lagoon and a UNESCO-listed trading hall for {{p:46}}.
+
+**How much spending money do I need in Benidorm?** About {{p:47}} a day covers two simple restaurant meals at about {{p:48}} each, two large beers at about {{p:49}} each and a return tram trip. That is about {{p:50}} for a week. The beach is free. Meal and beer prices are averages reported to Numbeo, June 2026.
+
 ## Book it
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

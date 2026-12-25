@@ -145,6 +145,8 @@ For Romania travel rules, start with this: Romania is in the Schengen Area, so t
 
 **Which is better, Peleș or Bran Castle?** Peleș, for its rooms. Bran is famous for the Dracula story but is smaller and busier. Peleș costs {{p:74}} and Bran {{p:75}}.
 
+**Is Constanța worth visiting?** Yes, in summer, as a two- or three-day beach stop after Bucharest. The train takes about 2 hours 15 minutes to 2 hours 30 minutes and costs about {{p:76}}, and the restored seafront Casino is {{p:77}}. From October to May most beach bars are closed, so skip it then.
+
 ## Book it
 
 Compare hostels and guesthouses, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

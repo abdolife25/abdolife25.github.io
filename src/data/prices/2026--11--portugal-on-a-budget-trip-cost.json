@@ -1871,6 +1871,52 @@
    "context": "**Which is cheaper, Lisbon or Porto?** Porto. Guides put a Porto dorm bed from about €14 and a daily budget of about €45, against about €65–75 a day in Lisbon.",
    "section": "Frequently asked questions"
   },
+  "72": {
+   "kind": "u",
+   "text": "$802–1,350",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 802,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1350,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much does a Portugal and Spain trip cost?** Seven days in each cost about $802–1,350 per person on a tight budget and $1,789–3,143 at mid-range, before flights and the journey between the two. Two shorter routes cost less: <a href=\"/tools/trip-cost-radar.html?d=portugal&n=4&t=2\" data-astro-reload>cut Portugal to 5 days on the Radar</a>, then do the same for Spain.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "73": {
+   "kind": "u",
+   "text": "$1,789–3,143",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1789,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 3143,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much does a Portugal and Spain trip cost?** Seven days in each cost about $802–1,350 per person on a tight budget and $1,789–3,143 at mid-range, before flights and the journey between the two. Two shorter routes cost less: <a href=\"/tools/trip-cost-radar.html?d=portugal&n=4&t=2\" data-astro-reload>cut Portugal to 5 days on the Radar</a>, then do the same for Spain.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
   "checked": {
    "kind": "checked",
    "text": "18 November 2026"

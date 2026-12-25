@@ -112,6 +112,8 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **How much is the bus from Palma airport?** About {{p:74}} on the EMT airport line, and the Ibiza Línea 10 airport bus is about {{p:75}}.
 
+**How much spending money do I need for a week in Mallorca?** With your bed paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range, for food, buses and sights. Beaches are free if you bring your own towel. <a href="/tools/trip-cost-radar.html?d=balearic-islands&n=6&t=2" data-astro-reload>See the full week for two</a>.
+
 ## Book it
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

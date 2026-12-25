@@ -1988,6 +1988,152 @@
    "section": "Frequently asked questions",
    "checked": "2026-12-15"
   },
+  "69": {
+   "kind": "u",
+   "text": "$166–264",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 166,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 264,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much should I budget for food in Greece?** For 7 days, about $166–264 per person on a tight budget and $303–415 at mid-range. A gyro is about €3.50 ($3.76), a lunch special €10–12 ($11–13) and a sit-down dinner with wine about €20 ($22) in Athens or €35 ($38) on Santorini. Set souvenir money aside separately.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "70": {
+   "kind": "u",
+   "text": "$303–415",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 303,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 415,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much should I budget for food in Greece?** For 7 days, about $166–264 per person on a tight budget and $303–415 at mid-range. A gyro is about €3.50 ($3.76), a lunch special €10–12 ($11–13) and a sit-down dinner with wine about €20 ($22) in Athens or €35 ($38) on Santorini. Set souvenir money aside separately.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "71": {
+   "kind": "lu",
+   "text": "€3.50 ($3.76)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.76,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much should I budget for food in Greece?** For 7 days, about $166–264 per person on a tight budget and $303–415 at mid-range. A gyro is about €3.50 ($3.76), a lunch special €10–12 ($11–13) and a sit-down dinner with wine about €20 ($22) in Athens or €35 ($38) on Santorini. Set souvenir money aside separately.",
+   "section": "Frequently asked questions"
+  },
+  "72": {
+   "kind": "lu",
+   "text": "€10–12 ($11–13)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much should I budget for food in Greece?** For 7 days, about $166–264 per person on a tight budget and $303–415 at mid-range. A gyro is about €3.50 ($3.76), a lunch special €10–12 ($11–13) and a sit-down dinner with wine about €20 ($22) in Athens or €35 ($38) on Santorini. Set souvenir money aside separately.",
+   "section": "Frequently asked questions"
+  },
+  "73": {
+   "kind": "lu",
+   "text": "€20 ($22)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much should I budget for food in Greece?** For 7 days, about $166–264 per person on a tight budget and $303–415 at mid-range. A gyro is about €3.50 ($3.76), a lunch special €10–12 ($11–13) and a sit-down dinner with wine about €20 ($22) in Athens or €35 ($38) on Santorini. Set souvenir money aside separately.",
+   "section": "Frequently asked questions"
+  },
+  "74": {
+   "kind": "lu",
+   "text": "€35 ($38)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much should I budget for food in Greece?** For 7 days, about $166–264 per person on a tight budget and $303–415 at mid-range. A gyro is about €3.50 ($3.76), a lunch special €10–12 ($11–13) and a sit-down dinner with wine about €20 ($22) in Athens or €35 ($38) on Santorini. Set souvenir money aside separately.",
+   "section": "Frequently asked questions"
+  },
   "checked": {
    "kind": "checked",
    "text": "23 November 2026"

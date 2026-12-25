@@ -1540,6 +1540,57 @@
    "section": "Frequently asked questions",
    "native": "USD"
   },
+  "76": {
+   "kind": "u",
+   "text": "$2,289",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2289,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Is airfare included in Caribbean all-inclusive prices, and what does a week cost with flights?** Usually not: the resort prices here cover the room, meals and drinks only. A week for two at Bahia Principe Explore Akumal averages about $2,289 for 7 nights. Two round trips from New York to Cancún add about $674 at the cheapest recent fare we found (24 December 2026), so plan on about $2,963.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "77": {
+   "kind": "u",
+   "text": "$674",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 674,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is airfare included in Caribbean all-inclusive prices, and what does a week cost with flights?** Usually not: the resort prices here cover the room, meals and drinks only. A week for two at Bahia Principe Explore Akumal averages about $2,289 for 7 nights. Two round trips from New York to Cancún add about $674 at the cheapest recent fare we found (24 December 2026), so plan on about $2,963.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "78": {
+   "kind": "u",
+   "text": "$2,963",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 2963,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Is airfare included in Caribbean all-inclusive prices, and what does a week cost with flights?** Usually not: the resort prices here cover the room, meals and drinks only. A week for two at Bahia Principe Explore Akumal averages about $2,289 for 7 nights. Two round trips from New York to Cancún add about $674 at the cheapest recent fare we found (24 December 2026), so plan on about $2,963.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
   "checked": {
    "kind": "checked",
    "text": "13 December 2026"

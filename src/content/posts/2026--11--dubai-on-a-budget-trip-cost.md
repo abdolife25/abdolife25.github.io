@@ -99,6 +99,12 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **Do I need a metro card?** Yes. A nol card costs {{p:43}} and includes {{p:44}} of credit, and metro fares are {{p:45}} for one zone and {{p:46}} for two.
 
+**How much does a 10-day trip to Dubai cost?** About {{trip:n=9}} per person on a tight budget and {{trip:n=9;s=mid}} at mid-range, flights not included. Hotels set the price, so May to September is far cheaper if you can take the heat. <a href="/tools/trip-cost-radar.html?d=dubai&n=9&t=2" data-astro-reload>Price 10 days for two</a>.
+
+**How much does a trip to Dubai cost for 2 people?** For 7 days, about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included. <a href="/tools/trip-cost-radar.html?d=dubai&n=6&t=2" data-astro-reload>See the split between hotel, food and sights</a>.
+
+**Is 1,000 euros enough for 10 days in Dubai?** Yes, on a tight budget. Ten days cost about {{trip:n=9}} per person including a dorm bed, and 1,000 euros is about {{p:47}}. It is not enough for mid-range hotels. If your hotel is already paid, plan about {{trip:n=9;only=spend}} for food, transport and sights, or {{trip:n=9;only=spend;s=mid}} in more comfort.
+
 ## Book it
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

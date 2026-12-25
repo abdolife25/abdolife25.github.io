@@ -1214,6 +1214,50 @@
    "context": "**Is Istria cheaper than Dubrovnik?** Its big sights are: the Pula Arena is €10 ($11). Beds and food depend on your month. <a href=\"/tools/trip-cost-radar.html?d=croatia&n=6&t=2\" data-astro-reload>Check what a week in Croatia costs for your group</a>.",
    "section": "Frequently asked questions"
   },
+  "47": {
+   "kind": "lu",
+   "text": "€10 ($11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Istria cheaper than Dubrovnik?** For the main sights, yes. The Pula Arena is €10 ($11) and Rovinj's old town is free, while Dubrovnik's city walls are €40 ($43) in summer. Dubrovnik is also Croatia's most expensive city for a dorm bed. <a href=\"/tools/trip-cost-radar.html?d=croatia&n=6&t=2\" data-astro-reload>See what a week in Croatia costs for two</a>.",
+   "section": "Frequently asked questions"
+  },
+  "48": {
+   "kind": "lu",
+   "text": "€40 ($43)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 43,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Istria cheaper than Dubrovnik?** For the main sights, yes. The Pula Arena is €10 ($11) and Rovinj's old town is free, while Dubrovnik's city walls are €40 ($43) in summer. Dubrovnik is also Croatia's most expensive city for a dorm bed. <a href=\"/tools/trip-cost-radar.html?d=croatia&n=6&t=2\" data-astro-reload>See what a week in Croatia costs for two</a>.",
+   "section": "Frequently asked questions"
+  },
   "checked": {
    "kind": "checked",
    "text": "24 December 2026"

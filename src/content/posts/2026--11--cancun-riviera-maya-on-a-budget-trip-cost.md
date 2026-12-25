@@ -108,6 +108,10 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **What is the cheapest month for Cancún?** September and October, about 25–40% below peak, but it is hurricane season. May, June and November are better value for the weather.
 
+**How much spending money do I need for a week in Cancún?** With your bed paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range, for food, buses and sights. Eating downtown instead of in the Hotel Zone is the biggest saving. <a href="/tools/trip-cost-radar.html?d=cancun-riviera-maya&n=6&t=2" data-astro-reload>See the full week for two</a>.
+
+**How much should I tip at an all-inclusive in Cancún?** First ask if tips are included, because some resorts do that. If not, Frommer's suggests {{p:63}} each for porters and room cleaners, and {{p:64}} a drink at the bar. The Cancun Sun goes higher for housekeeping, at about {{p:65}} a day. Bring small peso notes.
+
 ## Book it
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

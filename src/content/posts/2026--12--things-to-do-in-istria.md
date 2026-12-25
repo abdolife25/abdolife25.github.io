@@ -130,7 +130,7 @@ Our [Croatia trip cost guide](/croatia-trip-cost.html) covers daily budgets, foo
 
 **Can you visit Istria without a car?** Yes for Pula, Rovinj, Poreč and Opatija, which buses link. You need a car, or a tour, for Motovun and the other hill towns.
 
-**Is Istria cheaper than Dubrovnik?** Its big sights are: the Pula Arena is {{p:46}}. Beds and food depend on your month. <a href="/tools/trip-cost-radar.html?d=croatia&n=6&t=2" data-astro-reload>Check what a week in Croatia costs for your group</a>.
+**Is Istria cheaper than Dubrovnik?** For the main sights, yes. The Pula Arena is {{p:47}} and Rovinj's old town is free, while Dubrovnik's city walls are {{p:48}} in summer. Dubrovnik is also Croatia's most expensive city for a dorm bed. <a href="/tools/trip-cost-radar.html?d=croatia&n=6&t=2" data-astro-reload>See what a week in Croatia costs for two</a>.
 
 ## Book it
 

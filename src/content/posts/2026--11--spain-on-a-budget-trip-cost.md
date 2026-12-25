@@ -108,13 +108,17 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **How much money do I need for 7 days in Spain?** About {{p:53}} for a tight budget with dorm beds and {{p:54}} at mid-range, excluding flights, based on the Barcelona, Madrid and Seville route above.
 
-**Is Spain cheap?** It is one of Western Europe's cheaper countries, especially Seville, Granada, the set lunch and the trains if you book ahead. Barcelona and the islands in July and August are where costs climb.
+**Is Spain expensive to visit?** No, not by Western European standards. Seville and Granada are the cheapest of the big names, with Seville dorms at about {{p:57}} and a set lunch at {{p:58}}. Barcelona and the islands in July and August are where costs climb.
 
 **How much is the train from Madrid to Seville?** Booked in advance it starts from about {{p:55}}, and buying on the day can cost about {{p:56}}. It takes about 2 hours 30 minutes.
 
 **Do I need to book the Sagrada Família in advance?** Yes. The official site opens slots about 60 days ahead and peak-season dates sell out two to four weeks before, so book as soon as you know your dates.
 
 **What is free in Madrid and Barcelona?** The Prado is free in its last two hours daily, the Reina Sofía is free on most evenings after 7 pm, and Park Güell's wooded areas are free with no booking.
+
+**How much do 10 days or 2 weeks in Spain cost?** For one person, 10 days cost about {{trip:n=9}} on a tight budget and {{trip:n=9;s=mid}} at mid-range. Two weeks cost about {{trip:n=13}} and {{trip:n=13;s=mid}}. Flights are not included. Adding a beach week? <a href="/tools/trip-cost-radar.html?d=spain&n=13&t=2" data-astro-reload>Try the longer trip on the Radar</a> first.
+
+**How much spending money do I need for a week in Spain? Is 800 euros enough?** With your bed and trains paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. So 800 euros (about {{p:59}}) is plenty for food, transport and sights on a tight budget, and enough for a careful mid-range week. <a href="/tools/trip-cost-radar.html?d=spain&n=6&t=1" data-astro-reload>Check your own budget</a>.
 
 ## Book it
 

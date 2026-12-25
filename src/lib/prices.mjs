@@ -2,6 +2,7 @@
 // {{p:ID}} tags. This file swaps the tags for the stored text when the site is built.
 import fs from 'node:fs'; import path from 'node:path';
 import { slug as slugify } from 'github-slugger';
+import { fillTrips } from './tripcost.mjs';
 
 const DIR = path.resolve('src/data/prices');
 export const STALE_DAYS = 90;
@@ -53,9 +54,10 @@ export function withPrices(loader) {
           if (prop === 'set') return (entry) => {
             const db = dbFor(entry.id, entry.data);
             if (db) {
-              entry = { ...entry, body: resolvePrices(entry.body, db) };
+              const priced = resolvePrices(entry.body, db);
+              entry = { ...entry, body: fillTrips(priced, priced, entry.id) };
               if (entry.rendered) {
-                let html = resolvePrices(entry.rendered.html, db, { html: true });
+                let html = fillTrips(resolvePrices(entry.rendered.html, db, { html: true }), priced, entry.id);
                 // headings with a price: fix their text and their anchor (the anchor was made from the tag)
                 const headings = (entry.rendered.metadata?.headings || []).map((h) => {
                   const raw = String(h.text).replace(/\$\{\$\{p:(\d+)\}\}/g, '{{p:$1}}');

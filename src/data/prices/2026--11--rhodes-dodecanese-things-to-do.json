@@ -1273,6 +1273,74 @@
    "section": "Frequently asked questions",
    "checked": "2026-12-15"
   },
+  "49": {
+   "kind": "u",
+   "text": "$27",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Rhodes expensive?** Not for a Greek island. A day in Rhodes Town costs about $27 plus your bed, with the Palace ticket and street food, because the Old Town, the moat walk and Elli beach are free. A dorm bed is €18–35 ($19–38). The two big tickets, the Palace and Lindos, are about $22 each.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
+  "50": {
+   "kind": "lu",
+   "text": "€18–35 ($19–38)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Rhodes expensive?** Not for a Greek island. A day in Rhodes Town costs about $27 plus your bed, with the Palace ticket and street food, because the Old Town, the moat walk and Elli beach are free. A dorm bed is €18–35 ($19–38). The two big tickets, the Palace and Lindos, are about $22 each.",
+   "section": "Frequently asked questions"
+  },
+  "51": {
+   "kind": "u",
+   "text": "$22",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Rhodes expensive?** Not for a Greek island. A day in Rhodes Town costs about $27 plus your bed, with the Palace ticket and street food, because the Old Town, the moat walk and Elli beach are free. A dorm bed is €18–35 ($19–38). The two big tickets, the Palace and Lindos, are about $22 each.",
+   "section": "Frequently asked questions",
+   "native": "USD"
+  },
   "checked": {
    "kind": "checked",
    "text": "15 December 2026"

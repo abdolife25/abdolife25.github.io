@@ -2096,6 +2096,28 @@
    "checked": "2026-12-12",
    "source": "Lokrum Reserve 2026 price list (lokrum.hr), visit-croatia.co.uk 2026 ferry prices, myislandbrac.com, Jadrolinija 2026 price list"
   },
+  "80": {
+   "kind": "lu",
+   "text": "€40 ($43)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 43,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much spending money do I need for a week in Croatia?** With your bed and long-distance buses paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range, for food, local transport and sights. In July and August take the higher figure: the Dubrovnik walls and Plitvice are €40 ($43) each. <a href=\"/tools/trip-cost-radar.html?d=croatia&n=6&t=2",
+   "section": "Frequently asked questions"
+  },
   "checked": {
    "kind": "checked",
    "text": "18 November 2026"

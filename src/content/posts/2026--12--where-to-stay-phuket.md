@@ -127,6 +127,8 @@ For daily costs, temples and the best things to do across the country, see our [
 
 **Are there cheap hostels in Phuket?** Yes. Hostelworld lists 156 hostels in Phuket, with dorms from {{p:55}} in Kata and Karon.
 
+**How much money do I need for 2 weeks in Phuket, and should I bring cash?** Beds for 13 nights start at about {{p:56}} in a dorm. Our Thailand guide puts food, local transport and sights at about {{p:57}} for 2 weeks on a tight budget and {{p:58}} at mid-range; tours and taxis are extra, and an airport taxi alone is {{p:59}}. Carry baht in cash for songthaews and markets, and a card for hotels. <a href="/tools/trip-cost-radar.html?d=thailand&n=13&t=2" data-astro-reload>Price your 2 weeks on the Radar</a>.
+
 ## Book it
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

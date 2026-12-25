@@ -92,7 +92,7 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **How much money do I need for 7 days in the Canary Islands?** About {{p:50}} for a tight budget with dorm beds and {{p:51}} at mid-range, excluding flights, based on a week in Tenerife.
 
-**Is Tenerife cheap?** It is cheaper than most of Western Europe for food and local transport, and the free beaches, ocean pools and hikes keep sights cheap. The southern resorts, Carnaval and the winter peak are where costs climb.
+**Are the Canary Islands expensive to visit?** No, not by Western European standards. In Tenerife, the island this guide prices, a week costs about {{trip:n=6}} on a tight budget and {{trip:n=6;s=mid}} at mid-range, flights not included. Beaches, ocean pools and hikes are free. Southern resorts, Carnaval and the winter peak cost more.
 
 **How much is the Teide cable car?** {{p:52}} return for a non-resident adult, or {{p:53}} one way. It does not include the free permit you need to climb to the crater, so book that early.
 

@@ -110,6 +110,10 @@ June to October is cheapest: beach rooms are 20–30% cheaper, the rain mostly c
 
 **What is the cheapest month to visit Thailand?** June to October, the green season, when beach rooms cost less.
 
+**How much does 2 weeks in Thailand cost?** About {{trip:n=13}} per person on a tight budget and {{trip:n=13;s=mid}} at mid-range, flights not included, based on Bangkok and Chiang Mai. Beach islands cost more. Going for three weeks? <a href="/tools/trip-cost-radar.html?d=thailand&n=20&t=1" data-astro-reload>Stretch the trip on the Radar</a>.
+
+**How much spending money do I need for Thailand?** With your bed paid, about {{trip:n=6;only=spend}} per person a week on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. For 10 days that is about {{trip:n=9;only=spend}} or {{trip:n=9;only=spend;s=mid}}, and for 3 weeks {{trip:n=20;only=spend}} or {{trip:n=20;only=spend;s=mid}}. Island tours are extra.
+
 ## Book it
 
 Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
