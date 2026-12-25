@@ -43,9 +43,13 @@ Buses leave from two stations in town: Fabrika for the airport and the south-coa
 ![The windmills of Mykonos on the ridge above the water, seen from the sea](/images/mykonos-windmills-from-sea.jpg)
 *The windmills of Kato Mili, Mykonos, Greece · Photo: [Viktoria Salas](https://www.pexels.com/photo/12177514/) on [Pexels](https://www.pexels.com)*
 
+**Hotels and private rooms in Mykonos Town:** [compare prices on Booking.com](/go/h/mykonos.html?s=where-to-stay-mykonos).
+
 ## Ornos: a quiet beach near town
 
 Ornos is a sheltered bay on the south coast, a short bus ride from Fabrika. Hostelworld calls it family-friendly, with restaurants and water sports. Villa Vasilis Ornos has rooms with kitchens and views over the bay from {{p:17}}, rated 9.6 from 92 reviews. It suits couples who want the beach in the day and Chora at night.
+
+**Hotels and private rooms in Ornos:** [compare prices on Booking.com](/go/h/ornos.html?s=where-to-stay-mykonos).
 
 ## The party beaches: only if that is the plan
 
@@ -62,6 +66,8 @@ Ferries between the islands run daily from March to November. Base yourself on P
 
 ![A blue and white Golden Star ferry arriving at a pier on the island of Paros](/images/greece-paros-ferry.jpg)
 *Port of Paros, Cyclades, Greece · Photo: [Oliver LOK](https://www.pexels.com/photo/13650588/) on [Pexels](https://www.pexels.com)*
+
+**Hotels and private rooms:** compare [Paros](/go/h/paros.html?s=where-to-stay-mykonos) and [Naxos](/go/h/naxos.html?s=where-to-stay-mykonos) on Booking.com.
 
 ## Getting to Mykonos and between the ports
 

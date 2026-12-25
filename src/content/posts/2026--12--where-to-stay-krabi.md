@@ -42,6 +42,8 @@ Ao Nang is Krabi's main beach town, with the most hostels and the boats to Raila
 ![Longtail boats on Ao Nang beach with cliffs behind](/images/krabi-ao-nang.jpg)
 *Ao Nang Beach, Krabi, Thailand · Photo: [kallerna](https://commons.wikimedia.org/wiki/File:Ao_Nang_beach.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
 
+**Hotels and private rooms in Ao Nang:** [compare prices on Booking.com](/go/h/ao-nang.html?s=where-to-stay-krabi).
+
 ## Krabi Town: cheapest beds, no beach
 
 Krabi Town sits on the river, about 20–25 minutes by road from Ao Nang. It has the province's lowest prices: Leisure Hostel has dorms from {{p:21}} and private rooms from {{p:22}}, and Hogwortz Hostel dorms from {{p:23}}. Pak-Up Hostel, Krabi's original backpacker hostel, is in the centre with 7,436 reviews. Stay here to save money or to catch an early bus; go to Ao Nang for the beach.
@@ -49,12 +51,16 @@ Krabi Town sits on the river, about 20–25 minutes by road from Ao Nang. It has
 ![Longtail boats on the river at Krabi Town, with limestone peaks behind](/images/krabi-town.jpg)
 *Krabi River, Krabi Town, Thailand · Photo: [kallerna](https://commons.wikimedia.org/wiki/File:Krabi_town_1.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
 
+**Hotels and private rooms in Krabi Town:** [compare prices on Booking.com](/go/h/krabi-town.html?s=where-to-stay-krabi).
+
 ## Koh Lanta: the quiet island
 
 Koh Lanta is a long island south of Krabi with wide beaches and a slower pace. Vans with the car ferry run from Ao Nang from about {{p:24}}. Hub of Joys, 300 m from Long Beach, has dorms from {{p:25}}, and Slacklines Hostel from {{p:26}}. It suits couples, families and anyone staying a week or more.
 
 ![Klong Nin Beach on Koh Lanta](/images/krabi-koh-lanta.jpg)
 *Klong Nin Beach, Koh Lanta, Krabi, Thailand · Photo: [Fabio Achilli](https://commons.wikimedia.org/w/index.php?curid=145175908), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons*
+
+**Hotels and private rooms on Koh Lanta:** [compare prices on Booking.com](/go/h/koh-lanta.html?s=where-to-stay-krabi).
 
 ## Koh Phi Phi: the party island
 
@@ -64,6 +70,8 @@ Phi Phi Don's village is small, busy and loud at night, with the cheapest dorms 
 *Maya Bay, Koh Phi Phi Leh, Thailand · Photo: [Diego Delso](https://commons.wikimedia.org/wiki/File:Playa_Maya,_Ko_Phi_Phi,_Tailandia,_2013-08-19,_DD_13.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
 
 **Maya Bay without moving hotels:** the [Phi Phi Islands and Maya Bay day tour from Krabi](/go/k/phi-phi-day-tour-krabi.html?s=where-to-stay-krabi) (Klook) does it as a day trip from the mainland.
+
+**Hotels and private rooms on Koh Phi Phi:** [compare prices on Booking.com](/go/h/koh-phi-phi.html?s=where-to-stay-krabi).
 
 ## Railay and Tonsai: cliffs, climbing, no road
 

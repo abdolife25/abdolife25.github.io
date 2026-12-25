@@ -41,10 +41,10 @@ export function typeOf(title: string) {
   if (/resort|villa|luxur/i.test(title)) return 'Splurge';
   if (/\b\d+[- ]day\b|itinerary|week in/i.test(title)) return 'Itinerary';
   if (/beach|shore/i.test(title)) return 'Beaches';
-  if (/cheapest|under \$|budget|cheap/i.test(title)) return 'Budget picks';
+  if (/cheapest|under \$|budget|cheap/i.test(title)) return 'On a budget';
   return 'Guide';
 }
-export const TYPES = ['Itinerary', 'Budget picks', 'Guide', 'Beaches', 'Splurge'];
+export const TYPES = ['Itinerary', 'On a budget', 'Guide', 'Beaches', 'Splurge'];
 export const readMins = (body = '') => Math.max(1, Math.round(body.split(/\s+/).length / 220));
 // Small card image: local images get a pre-made thumbnail, remote ones are used as they are.
 export const thumb = (src = '') => (src.startsWith('/images/') ? src.replace('/images/', '/images/t/') : src);

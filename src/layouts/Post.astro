@@ -6,6 +6,7 @@ import EmailSignup from '../components/EmailSignup.astro';
 import HotelSearch from '../components/HotelSearch.astro';
 import { getCollection } from 'astro:content';
 import { offersFor, usedInText, goHref, freeOf } from '../lib/affiliates';
+import { rankList, keyOf } from '../lib/ranking.mjs';
 import { SITE, slugify, placeOf, regionOf, readMins, cardData } from '../lib/site';
 interface Props { entry: any; kind: 'post' | 'page'; rendered: any }
 const { entry, kind, rendered } = Astro.props;
@@ -26,6 +27,7 @@ if (kind === 'post') {
   related = [...same, ...near, ...all.filter((p) => !same.includes(p) && !near.includes(p))].slice(0, 3).map(cardData);
 }
 const isPost = kind === 'post';
+const rk = isPost ? rankList().find((r) => r.key === keyOf(d.path)) : undefined;
 // Sidebar: ONE featured partner, the top-priority one not already linked in the text. The end box skips it, so nothing repeats.
 const usedLinks = usedInText(String(entry.body || ''));
 const featured = isPost ? freeOf(offersFor(place, region), usedLinks)[0] : undefined;
@@ -84,6 +86,7 @@ const shares = [
   <div class={isPost ? 'wrap post-grid' : 'wrap'} style={isPost ? undefined : 'max-width:760px'}>
     <article class="prose" data-prose>
       {isPost && <p class="disclosure">This guide contains affiliate links. If you book through them, Voyagelo may earn a commission at no extra cost to you. <a href="/p/affiliate-disclosure.html">How this works</a>.</p>}
+      {rk && <p class="rank-line"><strong>Number {rk.pos} of {rankList().length}</strong> on our list of the <a href="/cheapest-places-to-travel.html">cheapest places to travel</a>{rk.pos === 1 ? ', by the cost of a week on the ground.' : '. See what costs less for a week.'}</p>}
       {isPost && toc.length > 2 && (
         <details class="toc toc-mobile" data-toc>
           <summary>On this page</summary>

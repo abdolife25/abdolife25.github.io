@@ -47,6 +47,8 @@ South of the centre, close enough to walk to the Duomo and cheaper to eat in.
 - **Cheapest:** Combo Milano, in a traditional courtyard block on the Navigli canals, dorms from {{p:14}} and private rooms from {{p:15}}, rated 9.2.
 - **Who it suits:** solo travellers and friends who want dinner and drinks on the doorstep. Canal-side rooms can be noisy at night.
 
+**Hotels and private rooms in Milan:** [compare prices on Booking.com](/go/h/milan.html?s=where-to-stay-milan-lake-como).
+
 ### Duomo and the centre: pay a little more, skip the metro
 
 - **Ostello Bello Milano Duomo:** 650 m from the centre point, dorms from {{p:16}}, rated 9.4 from 7,318 reviews.
@@ -75,6 +77,8 @@ Como is the only lake town here with a hostel, frequent trains and year-round li
 - **Best rated:** Ostello Bello Lake Como, 660 m from the centre, dorms from {{p:26}}, rated 9.4 from 1,966 reviews.
 - **Cheapest:** New Generation Hostel Lake Como, dorms from {{p:27}} and private rooms from {{p:28}}, rated 7.4.
 
+**Hotels and private rooms in Como:** [compare prices on Booking.com](/go/h/como.html?s=where-to-stay-milan-lake-como).
+
 ### Menaggio and Domaso: cheap beds on the water
 
 Lake Como Hostel La Primula in Menaggio is about 50 m from the lake, with dorms from about {{p:29}}. Lake Como Beach Hostel in Domaso, at the quiet northern end, has dorms from {{p:30}} and a 9.4 rating. Both are slower to reach than Como, so stay at least two nights.
@@ -96,12 +100,16 @@ These are the two villages in most photos of the lake, and both are priced for i
 
 Garda is the biggest lake and the easiest to combine with Verona or Venice. Meet Gardalake Hostel in Peschiera has dorms from {{p:34}} and private rooms from {{p:35}}, rated 7.8 from 2,080 reviews, and Verona is about 20 minutes away by train. Sirmione's castle village has no hostel in our search. Day-trip instead: the train from Milan to Desenzano is {{p:36}} (about 83 minutes), then bus LN026 is {{p:37}}.
 
+**Hotels and private rooms in Peschiera del Garda:** [compare prices on Booking.com](/go/h/peschiera.html?s=where-to-stay-milan-lake-como).
+
 ## Bergamo: the smart night before a flight
 
 ![The towers and rooftops of Bergamo's upper town seen from Via al Castello](/images/bergamo-citta-alta.jpg)
 *Città Alta, Bergamo, Italy · Photo: [Ввласенко](https://commons.wikimedia.org/wiki/File:The_Upper_City_of_Bergamo._View_from_Via_al_Castello._Italy.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
 
 Many budget flights land at Bergamo, not Milan. Its walled upper town is worth a day by itself. Quarenghi16, in the San Leonardo area, has private rooms from {{p:38}} per person. Trains to Milano Centrale take about 50 minutes and cost about {{p:39}}.
+
+**Hotels and private rooms in Bergamo:** [compare prices on Booking.com](/go/h/bergamo.html?s=where-to-stay-milan-lake-como).
 
 ## Getting in from the airports
 

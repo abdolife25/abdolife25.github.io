@@ -3,12 +3,14 @@ import EmailSignup from '../components/EmailSignup.astro';
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import GuideCard from '../components/GuideCard.astro';
-import { SITE, REGIONS, TYPES, cardData, slugify } from '../lib/site';
+import { rankList, money } from '../lib/ranking.mjs';
+import { SITE, REGIONS, TYPES, cardData, slugify, thumb } from '../lib/site';
 const posts = (await getCollection('posts')).sort((a, b) => +b.data.pubDate - +a.data.pubDate);
 const cards = posts.map(cardData);
 const regionNames = [...Object.keys(REGIONS), 'Worldwide'].filter((r) => cards.some((c) => c.region === r));
 const types = TYPES.filter((t) => cards.some((c) => c.type === t));
 const n = (k: 'region' | 'type', v: string) => cards.filter((c) => c[k] === v).length;
+const top5 = rankList().slice(0, 5);
 const placeCount = (p: string) => cards.filter((c) => c.place === p).length;
 ---
 <Base title={SITE.name} description="Find a budget travel guide by country or trip type, then turn your own prices into a trip budget with free planning tools.">
@@ -17,7 +19,7 @@ const placeCount = (p: string) => cards.filter((c) => c.place === p).length;
     <img class="hero-img" src="/images/hero/home-1400.webp" srcset="/images/hero/home-800.webp 800w, /images/hero/home-1400.webp 1400w" sizes="100vw" width="1400" height="737" alt="" fetchpriority="high" decoding="async">
     <section class="wrap hero">
       <h1>Where can your <mark>budget</mark> take you?</h1>
-      <p class="lede">Pick a region or a kind of trip and the guides below update as you choose. Then price the trip with the budget calculator.</p>
+      <p class="lede">Start with the cheapest places right now, or pick a region or a kind of trip. Then price it with the budget calculator.</p>
       <div class="finder-box">
         <label class="searchfield">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -32,6 +34,27 @@ const placeCount = (p: string) => cards.filter((c) => c.place === p).length;
       </div>
     </section>
     </div>
+    <section class="wrap cheap" data-cheapest aria-labelledby="cheap-h">
+      <div class="block-head"><div><h2 id="cheap-h">The 5 cheapest places to travel right now</h2><p>What 7 days cost one person on the ground, flights not included. The order updates when our prices do.</p></div><a href="/cheapest-places-to-travel.html">See all {rankList().length} ranked</a></div>
+      <ol class="cheap-list">
+        {top5.map((d) => (
+          <li>
+            <a class="cheap-img" href={d.guide} tabindex="-1" aria-hidden="true"><img src={thumb(d.image)} alt="" loading="lazy" decoding="async" width="400" height="260"><span>{d.pos}</span></a>
+            <h3><a href={d.guide}>{d.name}</a></h3>
+            <p class="cheap-price"><strong>{money(d.week)}</strong> for 7 days, tight budget</p>
+            <dl>
+              <div><dt>Mid-range week</dt><dd>{money(d.weekMid)}</dd></div>
+              <div><dt>Per day, tight</dt><dd>{money(d.day)}</dd></div>
+              <div><dt>Bed, per night</dt><dd>{money(d.bed)}</dd></div>
+              <div><dt>Food, per day</dt><dd>{money(d.food)}</dd></div>
+              {d.months && <div class="wide"><dt>Best-value months</dt><dd>{d.months}</dd></div>}
+            </dl>
+            <div class="cheap-go"><a class="btn sun" href={`/tools/trip-budget-calculator.html?d=${d.key}`}>Price my trip</a><a href={d.guide}>See the guide</a></div>
+          </li>
+        ))}
+      </ol>
+      <p class="cheap-note">Flying from far away? <a href="/tools/trip-cost-radar.html" data-astro-reload>Add flights from your city on the Trip Cost Radar</a>, because the flight can change the order.</p>
+    </section>
     <section class="wrap" id="guides" aria-live="polite">
       <div class="finder-meta">
         <h2 data-count>{cards.length} guides</h2>

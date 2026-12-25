@@ -123,7 +123,8 @@ function initFinder() {
   const empty = $('[data-empty]', root), more = $('[data-more]', root), moreRow = $('[data-more-row]', root);
   const LIMIT = Number(root.dataset.limit || 9);
   const p = new URLSearchParams(location.search);
-  const state = { q: p.get('q') || '', region: p.get('region') || '', type: p.get('type') || '', all: false };
+  const state = { q: p.get('q') || '', region: p.get('region') || '', type: (p.get('type') || '').replace('Budget picks', 'On a budget'), all: false };
+  const cheap = $('[data-cheapest]', root);
   q.value = state.q;
   const apply = () => {
     const terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
@@ -134,6 +135,7 @@ function initFinder() {
       if (ok) n++;
       c.hidden = !ok || (!filtering && !state.all && Number(c.dataset.i) >= LIMIT);
     });
+    if (cheap) cheap.hidden = filtering; // a search shows its results right under the search box
     count.textContent = filtering ? `${n} of ${cards.length} guides match` : `${cards.length} guides`;
     empty.hidden = n > 0;
     moreRow.hidden = filtering || state.all || cards.length <= LIMIT;
@@ -260,6 +262,9 @@ function initCalc() {
       const tr = tbl.insertRow(), a = tr.insertCell(), c = tr.insertCell(), dot = document.createElement('span');
       dot.className = 'dot'; dot.style.background = COLOR[id]; a.append(dot, l + (S.mine.has(id) && has(id) ? ' (yours)' : '')); c.textContent = id === 'flight' && noFlight ? 'not added' : rng(v);
     });
+    // dorms on a tight budget, hotels and private rooms at mid-range
+    const bl = $('[data-link="stay"]', root), hotel = d?.hotel && S.style === 'mid';
+    bl.href = hotel ? `/go/h/${d.key}.html?s=calculator` : '/go/hostelworld.html?s=calculator'; bl.textContent = hotel ? 'Compare hotels' : 'Compare hostels';
     const g = $('[data-guide]', root); g.textContent = '';
     if (d) { const a = document.createElement('a'); a.href = d.guide; a.textContent = `See how we priced ${d.name}`; g.append(a); }
     const q = new URLSearchParams({ d: d ? d.key : 'other', days: n, ppl: p, s: S.style });

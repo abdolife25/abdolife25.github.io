@@ -25,7 +25,7 @@ posts.filter((p) => /-trip-cost\.html$/.test(p.data.path)).forEach((p) => {
   if (d && pl) fromDay.set(pl, Math.min(fromDay.get(pl) ?? Infinity, Math.round(d.day.tight[0])));
 });
 const newest = [...posts].sort((a, b) => +b.data.pubDate - +a.data.pubDate).slice(0, 4).map((p) => { const c = cardData(p); return { href: c.href, place: c.place, title: c.title.split(':')[0] }; });
-const links = [{ href: '/?type=Budget%20picks', label: 'Budget picks' }];
+const links = [{ href: '/cheapest-places-to-travel.html', label: 'Cheapest places' }];
 const tools = [
   { href: '/tools/trip-cost-radar.html', title: 'Trip Cost Radar', desc: 'Compare what a week costs in each destination', k: 'cost radar compare cheapest trip price', icon: 'M12 3v2m0 14v2M3 12h2m14 0h2M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z' },
   { href: '/tools/trip-budget-calculator.html', title: 'Travel Budget Calculator', desc: 'Real prices for your trip, or type your own', k: 'budget calculator total buffer flights', icon: 'M6 3h12v18H6zM9 7h6M9 12h1m4 0h1M9 16h1m4 0h1' },
@@ -139,6 +139,7 @@ const prices = Object.fromEntries(fromDay);
           <h3>Explore</h3>
           <ul>
             <li><a href="/destinations.html">Destinations</a></li>
+            <li><a href="/cheapest-places-to-travel.html">Cheapest places to travel</a></li>
             <li><a href="/?type=Itinerary">Itineraries</a></li>
             <li><a href="/tags/budget-travel.html">Budget travel</a></li>
           </ul>

@@ -3,14 +3,15 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { goHref } from '../../lib/affiliates';
 import { parseDest } from '../../lib/radar';
-import HotelSearch from '../../components/HotelSearch.astro';
+import { RANKED, keyOf } from '../../lib/ranking.mjs';
+import BK from '../../data/booking.json';
 import cfg from '../../../scripts/fares-config.json';
 
 // Prices come from our own trip-cost guides (same parser as the Radar), so the calculator, the Radar and the guides agree.
 const all = await getCollection('posts');
 const NAMES: Record<string, string> = { 'cancun-riviera-maya': 'Cancún and Riviera Maya', mexico: 'Mexico (Mexico City and Oaxaca)', 'canary-islands': 'Canary Islands (Tenerife)' };
-const dests = all.filter((p) => /-trip-cost\.html$/.test(p.data.path)).map((p) => parseDest(p, all)).filter((d) => d !== null)
-  .map((d) => ({ key: d.key, name: NAMES[d.key] ?? d.place, place: d.place, label: d.labelPlace, guide: d.guide, cats: d.cats, total: d.total }));
+const dests = all.filter((p) => RANKED.test(p.data.path)).map((p) => parseDest(p, all)).filter((d) => d !== null)
+  .map((d) => ({ ...d, key: keyOf(d.guide) })).map((d) => ({ key: d.key, name: NAMES[d.key] ?? (d.guide.endsWith('-itinerary.html') ? d.labelPlace : d.place), place: d.guide.endsWith('-itinerary.html') ? d.labelPlace : d.place, hotel: d.key in BK, label: d.labelPlace, guide: d.guide, cats: d.cats, total: d.total }));
 const byName = [...dests].sort((a, b) => a.name.localeCompare(b.name));
 const mid = (r: number[]) => (r[0] + r[1]) / 2;
 const ranked = [...dests].sort((a, b) => mid(a.total.tight) - mid(b.total.tight));
@@ -74,7 +75,7 @@ const ld = [
           <p class="calc-help" data-help></p>
           {lines.map((l) => (
             <div class="cl" data-line={l.id}>
-              <div class="cl-h"><strong>{l.name}</strong>{l.link && <a href={goHref(l.link[0], 'calculator')} target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">{l.link[1]}</a>}</div>
+              <div class="cl-h"><strong>{l.name}</strong>{l.link && <a data-link={l.id} href={goHref(l.link[0], 'calculator')} target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">{l.link[1]}</a>}</div>
               <div class="cl-c">
                 <button type="button" class="ours" data-ours aria-pressed="false"><small>Our price</small><b data-our-val></b><span data-our-note></span></button>
                 <div class="mine"><label for={l.id}><small>My price, {l.unit}</small></label><span class="usd"><input id={l.id} type="number" min="0" step="any" inputmode="decimal" placeholder="Type yours"></span></div>
@@ -105,7 +106,6 @@ const ld = [
     </div>
   </div>
   <script type="application/json" id="calc-data" set:html={JSON.stringify(dests).replace(/</g, '\\u003c')} />
-  <div class="wrap"><HotelSearch intro="Want a hotel instead of a hostel? Check real prices for your dates on Trip.com, then type the nightly price on the Beds line." /></div>
   <div class="wrap prose calc-info">
     <h2>What a week costs in each destination</h2>
     <p>Seven days and six nights for one person, flights not included, cheapest first.</p>

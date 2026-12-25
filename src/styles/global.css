@@ -337,3 +337,27 @@ dialog.search .searchfield{border:0;border-bottom:1px solid var(--line);border-r
 .hotel-search-box{min-height:240px}
 .price-check.stale{color:#b45309;font-weight:600}
 .prose .hero-photo{margin:0 0 22px}.prose .hero-photo img{width:100%;border-radius:14px}
+
+/* cheapest places: homepage top 5 and the line in each cost guide */
+.cheap{margin-top:36px}
+.cheap-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.cheap-list li{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;padding-bottom:16px}
+.cheap-list li>*:not(.cheap-img){margin-left:14px;margin-right:14px}
+.cheap-img{position:relative;display:block}
+.cheap-img img{display:block;width:100%;height:auto;aspect-ratio:20/13;object-fit:cover}
+.cheap-img span{position:absolute;left:10px;top:10px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--sun);color:var(--sun-ink);font:800 1.05rem/1 var(--display)}
+.cheap-list h3{margin-top:12px;margin-bottom:0;font-size:1.2rem}
+.cheap-list h3 a{color:inherit;text-decoration:none}
+.cheap-price{margin-top:6px;margin-bottom:10px;color:var(--mute);font-size:.88rem;line-height:1.4}
+.cheap-price strong{display:block;color:var(--ink);font:800 1.45rem/1.15 var(--display)}
+.cheap-list dl{margin-top:0;margin-bottom:14px;font-size:.88rem;flex:1}
+.cheap-list dl div{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-top:1px solid var(--line)}
+.cheap-list dl .wide{display:block}
+.cheap-list dt{color:var(--mute)}
+.cheap-list dd{margin:0;font-weight:650;font-variant-numeric:tabular-nums;text-align:right}
+.cheap-list .wide dd{text-align:left}
+.cheap-go{display:grid;gap:8px;text-align:center;font-size:.9rem}
+.cheap-note{margin:14px 0 0;color:var(--mute)}
+.rank-line{background:var(--mist);border-radius:10px;padding:10px 14px;font-size:.95rem}
+@media (max-width:1100px){.cheap-list{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}}
+@media (max-width:600px){.cheap-list{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.cheap-list li{scroll-snap-align:start}.cheap-img img{aspect-ratio:2/1}}

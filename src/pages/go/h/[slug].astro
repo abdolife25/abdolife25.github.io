@@ -1,0 +1,11 @@
+---
+// One redirect page per Booking.com area: /go/h/<slug>.html goes through our Booking.com UK link on CJ (evergreen link
+// 15734754, page tag as sid) and lands on that area's own hotel list. Every address was opened and checked on 25 Dec 2026.
+import BK from '../../../data/booking.json';
+import { PARTNERS } from '../../../lib/affiliates';
+import GoRedirect from '../../../components/GoRedirect.astro';
+export function getStaticPaths() { return Object.entries(BK).map(([slug, r]) => ({ params: { slug }, props: { r } })); }
+const { r } = Astro.props;
+const url = `${PARTNERS.booking.url}?url=${encodeURIComponent(`https://www.booking.com/${r[1]}.html`)}`;
+---
+<GoRedirect name={`Booking.com: ${r[0]}`} url={url} cj={true} />

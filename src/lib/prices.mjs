@@ -3,6 +3,7 @@
 import fs from 'node:fs'; import path from 'node:path';
 import { slug as slugify } from 'github-slugger';
 import { fillTrips } from './tripcost.mjs';
+import { fillRanks } from './ranking.mjs';
 
 const DIR = path.resolve('src/data/prices');
 export const STALE_DAYS = 90;
@@ -46,7 +47,7 @@ export function withPrices(loader) {
     load: async (ctx) => {
       const { byPath, byPost } = loadPriceDb();
       const dbFor = (id, data) => (data?.path && byPath.get(data.path)) || byPost.get(id);
-      const deep = (v, db) => typeof v === 'string' ? resolvePrices(v, db) : Array.isArray(v) ? v.map((x) => deep(x, db)) : v && typeof v === 'object' && !(v instanceof Date) ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, deep(x, db)])) : v;
+      const deep = (v, db) => typeof v === 'string' ? fillRanks(resolvePrices(v, db)) : Array.isArray(v) ? v.map((x) => deep(x, db)) : v && typeof v === 'object' && !(v instanceof Date) ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, deep(x, db)])) : v;
       const store = new Proxy(ctx.store, {
         get(t, prop) {
           // always re-read entries so a price change shows even when the post file did not change
@@ -55,9 +56,9 @@ export function withPrices(loader) {
             const db = dbFor(entry.id, entry.data);
             if (db) {
               const priced = resolvePrices(entry.body, db);
-              entry = { ...entry, body: fillTrips(priced, priced, entry.id) };
+              entry = { ...entry, body: fillRanks(fillTrips(priced, priced, entry.id), entry.id) };
               if (entry.rendered) {
-                let html = fillTrips(resolvePrices(entry.rendered.html, db, { html: true }), priced, entry.id);
+                let html = fillRanks(fillTrips(resolvePrices(entry.rendered.html, db, { html: true }), priced, entry.id), entry.id);
                 // headings with a price: fix their text and their anchor (the anchor was made from the tag)
                 const headings = (entry.rendered.metadata?.headings || []).map((h) => {
                   const raw = String(h.text).replace(/\$\{\$\{p:(\d+)\}\}/g, '{{p:$1}}');

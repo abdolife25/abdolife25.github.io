@@ -44,12 +44,16 @@ Lamai is the beach town south of Chaweng on Samui's east coast. Kerton Hostel ha
 ![Lamai Beach on Koh Samui with palm trees](/images/samui-lamai.jpg)
 *Lamai Beach, Koh Samui, Thailand · Photo: [Fabio Achilli](https://commons.wikimedia.org/wiki/File:Lamai_Beach,_Koh_Samui_(48107374183).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons*
 
+**Hotels and private rooms in Lamai:** [compare prices on Booking.com](/go/h/lamai.html?s=where-to-stay-koh-samui).
+
 ### Chaweng: busiest beach, cheaper one street back
 
 Chaweng is Samui's most popular beach. Beachfront hostels cost the most, but DK1 Hostel, about 500 m from the beach, has dorms from {{p:17}}, rated 9.8; P168 Hostel, 150 m from the beach, has dorms from {{p:18}} and private rooms from {{p:19}}. It suits nightlife and first-timers who want everything close.
 
 ![Chaweng Beach on Koh Samui, with the headland behind](/images/samui-chaweng.jpg)
 *Chaweng Beach, Koh Samui, Thailand · Photo: [Jacques Herremans](https://commons.wikimedia.org/wiki/File:Chaweng-beach_koh_Samui.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
+
+**Hotels and private rooms in Chaweng:** [compare prices on Booking.com](/go/h/chaweng.html?s=where-to-stay-koh-samui).
 
 ### Bangrak and Lipa Noi: next to the ferries
 
@@ -61,6 +65,8 @@ Chaweng is Samui's most popular beach. Beachfront hostels cost the most, but DK1
 ### Thong Sala and Baan Tai: the cheapest base
 
 Thong Sala is Phangan's port town, where ferries arrive; Baan Tai is the beach next to it. This is where the cheapest beds in the Gulf are: The Nomad House from {{p:23}}, rated 9.3 from 902 reviews, and Kohmunity Hostel from {{p:24}}, rated 9.5. Tiki Beach, 100 m from Baan Tai Beach, has dorms from {{p:25}}.
+
+**Hotels and private rooms on Koh Phangan:** [compare prices on Booking.com](/go/h/koh-phangan.html?s=where-to-stay-koh-samui).
 
 ### Haad Rin: only for the Full Moon
 
@@ -74,6 +80,8 @@ Haad Rin, at the island's southern tip, hosts the monthly Full Moon Party. Hideo
 ### Mae Haad: cheapest, next to the pier
 
 Mae Haad is the port. MoovInn Garden Guesthouse has dorms from {{p:27}} and private rooms from {{p:28}}; Echo Koh Tao Hostel, 200 m from the pier and the beach, from {{p:29}}. It suits early ferries and short stays.
+
+**Hotels and private rooms on Koh Tao:** [compare prices on Booking.com](/go/h/koh-tao.html?s=where-to-stay-koh-samui).
 
 ### Sairee: the diving and sunset beach
 

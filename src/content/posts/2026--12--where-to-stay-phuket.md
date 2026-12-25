@@ -42,6 +42,8 @@ The airport bus to the Old Town is 100 baht ({{p:21}}). From Phuket Town, the Sm
 
 **Who it suits:** food lovers, slow travellers and anyone spending more on trips than on a sea view.
 
+**Hotels and private rooms in Phuket:** [compare prices on Booking.com](/go/h/phuket.html?s=where-to-stay-phuket).
+
 ## Kata and Karon: the best beach base on a budget
 
 Kata and Karon sit next to each other on the southwest coast. Hostelworld calls them chilled beaches with surf-friendly waves, and they have the cheapest dorms on the island:
@@ -59,6 +61,8 @@ The Smart Bus from the airport stops at Karon and Kata for 100 baht ({{p:28}}). 
 
 **Sleep near Kata and Karon:** [compare Kata and Karon hostels on Hostelworld](/go/hostelworld.html?s=where-to-stay-phuket-kata).
 
+**Hotels and private rooms in Kata:** [compare prices on Booking.com](/go/h/kata.html?s=where-to-stay-phuket).
+
 ## Patong: cheap beds, loud nights
 
 Patong is Phuket's busiest beach town, home of Bangla Road. Its party hostels are not the cheapest, but there are bargains a few streets back:
@@ -75,6 +79,8 @@ From the airport, the Smart Bus to Patong is 100 baht ({{p:34}}); a taxi is 700â
 *Patong Beach, Phuket, Thailand Â· Photo: [pimonphotography](https://www.pexels.com/photo/39550233/) on [Pexels](https://www.pexels.com)*
 
 **Sleep by Patong Beach:** [compare Patong hostels and dorms on Hostelworld](/go/hostelworld.html?s=where-to-stay-phuket-patong).
+
+**Hotels and private rooms in Patong:** [compare prices on Booking.com](/go/h/patong.html?s=where-to-stay-phuket).
 
 ## Rawai: quiet south, long stays
 

@@ -46,6 +46,8 @@ Palma is where the Balearic budget works best. Most of Mallorca's hostels are he
 
 **In the Old Town:** [Palma Cathedral tickets](/go/t/palma-cathedral.html?s=where-to-stay-balearic-islands) (Tiqets). La Seu is the Gothic cathedral you see from the seafront.
 
+**Hotels and private rooms in Palma:** [compare prices on Booking.com](/go/h/palma.html?s=where-to-stay-balearic-islands).
+
 ### El Terreno: cheaper and closer to the sea
 
 El Terreno is a historic quarter close to the seafront, about 2.5 km from the centre, with plenty of places to eat. We Hostel Palma has dorms from {{p:20}} and private rooms from {{p:21}}. It is quieter at night than the Old Town.
@@ -69,12 +71,16 @@ Sóller and the north coast are beautiful but have few budget beds, and rooms co
 
 Sant Antoni, on the west coast, has Ibiza's lowest room prices: Hostal Cisne by Nest from {{p:25}} for a private room in the town centre. Sant Antoni is known for its sunset bars and nightlife, so it suits nightlife over sleep. The cheapest Ibiza dorm we found was {{p:26}}, at Hostal Flamingo by Nest.
 
+**Hotels and private rooms in Sant Antoni:** [compare prices on Booking.com](/go/h/sant-antoni.html?s=where-to-stay-balearic-islands).
+
 ### Ibiza Town: old town and the Formentera ferry
 
 Ibiza Town has Dalt Vila, the walled old town, and the port for Formentera (about {{p:27}}, {{p:28}}, fast or {{p:29}}, {{p:30}}, slow). The Línea 10 airport bus is about {{p:31}}. Budget guesthouses such as Giramundo Guesthouse start from {{p:32}} a room. It suits culture over clubbing, and day trips by sea.
 
 ![Sunset over the sea at Sant Antoni, Ibiza](/images/balearics-sant-antoni.jpg)
 *Sant Antoni (San Antonio), Ibiza, Spain · Photo: [Alex Kulikov](https://commons.wikimedia.org/wiki/File:Sunset_Ibiza_(46958172).jpeg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons*
+
+**Hotels and private rooms in Ibiza Town:** [compare prices on Booking.com](/go/h/ibiza-town.html?s=where-to-stay-balearic-islands).
 
 ## Menorca
 
@@ -92,6 +98,8 @@ Cala Macarella sits next to Cala Macarelleta, where the Ciutadella shuttle stops
 
 ![Ciutadella's harbour with boats and the old town above](/images/balearics-ciutadella.jpg)
 *Ciutadella harbour, Menorca, Spain · Photo: [LANOEL](https://commons.wikimedia.org/wiki/File:Ciudadela,_en_Menorca_(Baleares,_Espa%C3%B1a).jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
+
+**Hotels and private rooms in Ciutadella:** [compare prices on Booking.com](/go/h/ciutadella.html?s=where-to-stay-balearic-islands).
 
 ## Three budget picks
 

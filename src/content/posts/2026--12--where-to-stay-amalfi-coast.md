@@ -48,6 +48,8 @@ A SITA single to Positano is {{p:18}} (about 50 minutes), Sorrento to Amalfi {{p
 ![The Faraglioni rocks off Capri with boats in the sea](/images/capri-faraglioni.jpg)
 *Faraglioni, Capri, Italy · Photo: [Littleballofwiki](https://commons.wikimedia.org/wiki/File:Photo_of_the_Faraglioni_Rocks,_Capri,_Italy.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons*
 
+**Hotels and private rooms in Sorrento:** [compare prices on Booking.com](/go/h/sorrento.html?s=where-to-stay-amalfi-coast).
+
 ## Naples: the cheapest beds, the best pizza
 
 Naples has the biggest choice of hostels in the region, and the best-reviewed ones cost less than any bed on the coast:
@@ -66,11 +68,15 @@ The Circumvesuviana train to Sorrento takes about 1 hour 15 minutes and costs ab
 
 **Pompeii on the way:** the Circumvesuviana stops at Pompei Scavi between Naples and Sorrento. Skip the ticket queue with [Pompeii tickets](/go/t/pompeii.html?s=where-to-stay-amalfi-coast) (Tiqets).
 
+**Hotels and private rooms in Naples:** [compare prices on Booking.com](/go/h/naples.html?s=where-to-stay-amalfi-coast).
+
 ## Agerola: the hiker's base
 
 Agerola is a mountain town above Amalfi and the start of the Path of the Gods, which runs high above the coast from Bomerano to Nocelle above Positano. Beata Solitudo, in the stables of an old castle gatehouse, has dorms from {{p:29}} and is rated 9.7 from 421 reviews. Buses run down to Amalfi.
 
 **Who it suits:** hikers and anyone who prefers quiet nights to sea views.
+
+**Hotels and private rooms in Agerola:** [compare prices on Booking.com](/go/h/agerola.html?s=where-to-stay-amalfi-coast).
 
 ## Amalfi and Atrani: the middle of the coast
 
@@ -78,11 +84,15 @@ Amalfi is the coast's bus hub: SITA buses run west to Positano ({{p:30}}) and ea
 
 **Who it suits:** travellers who want to wake up on the coast without Positano's prices.
 
+**Hotels and private rooms in Amalfi:** [compare prices on Booking.com](/go/h/amalfi.html?s=where-to-stay-amalfi-coast).
+
 ## Positano: one night, or a day trip
 
 Positano has very few budget beds. Hostel Brikette, rated 8.8 from 2,796 reviews, has dorms from {{p:35}} and private rooms from {{p:36}}. Sleep here once for the evening view, or come for the day: the ferry from Positano to Amalfi starts in April, from {{p:37}} one way.
 
 **See the coast from the water:** the [half-day boat and snorkelling tour from Amalfi to Positano](/go/t/amalfi-positano-boat.html?s=where-to-stay-amalfi-coast) (Tiqets) passes the caves and hidden beaches.
+
+**Hotels and private rooms in Positano:** [compare prices on Booking.com](/go/h/positano.html?s=where-to-stay-amalfi-coast).
 
 ## Three budget picks
 
