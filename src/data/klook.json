@@ -147,5 +147,61 @@
   "klook": "https://www.klook.com/en-US/activity/134719/",
   "reviews": 5000,
   "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F134719%2F"
+ },
+ "grand-palace-tour": {
+  "name": "Grand Palace and Emerald Buddha half-day guided tour",
+  "city": "Bangkok",
+  "country": "th",
+  "aliases": [],
+  "klook": "https://www.klook.com/en-US/activity/22759-bangkok-grand-palace-emerald-buddha-tour/",
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F22759-bangkok-grand-palace-emerald-buddha-tour%2F"
+ },
+ "wat-pho-wat-arun-tour": {
+  "name": "Wat Pho and Wat Arun half-day guided walk",
+  "city": "Bangkok",
+  "country": "th",
+  "aliases": [],
+  "klook": "https://www.klook.com/en-US/activity/127367-wat-pho-and-wat-arun-half-day-walking-tour/",
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F127367-wat-pho-and-wat-arun-half-day-walking-tour%2F"
+ },
+ "white-temple-tour": {
+  "name": "Chiang Rai temples day tour from Chiang Mai",
+  "city": "Chiang Rai",
+  "country": "th",
+  "aliases": [],
+  "klook": "https://www.klook.com/en-US/activity/66954-chiangrai-white-blue-temple-blackhouse-daytour/",
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F66954-chiangrai-white-blue-temple-blackhouse-daytour%2F"
+ },
+ "ha-long-day-cruise": {
+  "name": "Ha Long Bay day cruise",
+  "city": "Ha Long",
+  "country": "vn",
+  "aliases": [],
+  "klook": "https://www.klook.com/en-US/activity/29803-jewels-the-sea-halong-bay-cruise/",
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F29803-jewels-the-sea-halong-bay-cruise%2F"
+ },
+ "trang-an-day-tour": {
+  "name": "Ninh Binh day tour from Hanoi with Trang An",
+  "city": "Ninh Binh",
+  "country": "vn",
+  "aliases": [],
+  "klook": "https://www.klook.com/en-US/activity/221960-ninh-binh-day-tour-from-hanoi-hoa-lu-trang-an-mua-cave/",
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F221960-ninh-binh-day-tour-from-hanoi-hoa-lu-trang-an-mua-cave%2F"
+ },
+ "angkor-sunrise-tour": {
+  "name": "Angkor temples sunrise tour",
+  "city": "Siem Reap",
+  "country": "kh",
+  "aliases": [],
+  "klook": "https://www.klook.com/en-US/activity/6455-angkor-temples-sunrise-tour-siem-reap/",
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F6455-angkor-temples-sunrise-tour-siem-reap%2F"
+ },
+ "mount-batur-trek": {
+  "name": "Mount Batur sunrise trek",
+  "city": "Bali",
+  "country": "id",
+  "aliases": [],
+  "klook": "https://www.klook.com/en-US/activity/18701-mount-batur-sunrise-trek-bali/",
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F18701-mount-batur-sunrise-trek-bali%2F"
  }
 }

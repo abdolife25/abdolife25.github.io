@@ -9,7 +9,7 @@ path: "/things-to-do-in-yogyakarta-java.html"
 heroImage: "/images/indonesia-borobudur-misty-sunrise.jpg"
 ---
 
-**The best things to do in Yogyakarta are cheap by any standard: a warung meal is about {{p:1}}, a dorm bed under {{p:2}} and the Kraton palace about {{p:3}}, so the big costs are two temple tickets of about {{p:4}} each.** [Borobudur](/go/k/borobudur.html?s=things-to-do-in-yogyakarta-java) and [Prambanan](/go/k/prambanan.html?s=things-to-do-in-yogyakarta-java) are worth paying for. The money traps are sunrise packages, bundled tours and any ticket bought from a street seller. This guide ranks what is worth paying for, with prices in US dollars.
+**The best things to do in Yogyakarta are cheap by any standard: a warung meal is about {{p:1}}, a dorm bed under {{p:2}} and the Kraton palace about {{p:3}}, so the big costs are two temple tickets of about {{p:4}} each.** Borobudur and Prambanan are worth paying for. The money traps are sunrise packages, bundled tours and any ticket bought from a street seller. This guide ranks what is worth paying for, with prices in US dollars.
 
 *Prices checked {{checked}} against 2026 ticket guides, the official InJourney ticket promotions and travel-cost averages. All prices are in US dollars, converted at {{fx}}. Temple prices differ between sources, so ranges are shown and you should confirm the final price on the official ticket site before you pay.*
 
@@ -20,8 +20,8 @@ heroImage: "/images/indonesia-borobudur-misty-sunrise.jpg"
 | Rank | What | Cost | Time |
 |---|---|---|---|
 | 1 | Street food and warung meals in the old city | {{p:5}} a meal | All day |
-| 2 | Prambanan temples | About IDR 400,000 ({{p:6}}) | 2 hours |
-| 3 | Borobudur, grounds only | About IDR 385,000 ({{p:7}}) | 2 hours |
+| 2 | [Prambanan](/go/k/prambanan.html?s=things-to-do-in-yogyakarta-java) temples | About IDR 400,000 ({{p:6}}) | 2 hours |
+| 3 | [Borobudur](/go/k/borobudur.html?s=things-to-do-in-yogyakarta-java), grounds only | About IDR 385,000 ({{p:7}}) | 2 hours |
 | 4 | Borobudur, climb to the terraces | About IDR 455,000–500,000 ({{p:8}}) | 3 hours |
 | 5 | The Kraton (Sultan's Palace) | About {{p:9}} | 1–2 hours |
 | 6 | Taman Sari water castle ([guided tour with the Kraton](/go/k/kraton-taman-sari.html?s=things-to-do-in-yogyakarta-java)) | Small entry fee | 1 hour |

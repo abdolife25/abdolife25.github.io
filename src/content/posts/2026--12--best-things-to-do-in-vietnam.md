@@ -32,8 +32,8 @@ The order is by price, from free to expensive. No single rating site covers all 
 | 7 | Cu Chi Tunnels, near Ho Chi Minh City | {{p:10}} with guide | Half a day |
 | 8 | Imperial City, Hue | {{p:11}} | Half a day |
 | 9 | Phong Nha Cave | {{p:12}} with the boat | 2–3 hours |
-| 10 | Trang An boat trip, Ninh Binh | {{p:13}} | 2.5–3.5 hours |
-| 11 | Ha Long Bay | {{p:14}} park fee, plus the boat | A full day or more |
+| 10 | Trang An boat trip, Ninh Binh ([day tour from Hanoi](/go/k/trang-an-day-tour.html?s=best-things-to-do-in-vietnam)) | {{p:13}} | 2.5–3.5 hours |
+| 11 | Ha Long Bay ([day cruise](/go/k/ha-long-day-cruise.html?s=best-things-to-do-in-vietnam)) | {{p:14}} park fee, plus the boat | A full day or more |
 
 **1. Ho Chi Minh Mausoleum.** Entry is free, according to VietnamSpot. It opens only in the morning: 7:30–10:30 from April to October and 8:00–11:00 from November to March. It is closed on Mondays and Fridays, and it closed for maintenance from 4 September to 2 November 2026, so check before you go. Cover shoulders and knees.
 

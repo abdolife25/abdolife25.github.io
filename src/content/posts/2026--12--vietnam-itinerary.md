@@ -55,8 +55,8 @@ Foreign adult prices, converted at about {{p:34}} = {{p:35}}. Most sights take c
 |---|---|---|
 | Temple of Literature, Hanoi | 70,000 | {{p:36}} |
 | Hoa Lo Prison, Hanoi | 50,000 | {{p:37}} |
-| Ha Long Bay park fee (routes 1, 2 and 5) | 250,000 | {{p:38}} |
-| Trang An boat, Ninh Binh | 250,000 | {{p:39}} |
+| Ha Long Bay park fee (routes 1, 2 and 5) ([day cruise](/go/k/ha-long-day-cruise.html?s=vietnam-itinerary)) | 250,000 | {{p:38}} |
+| Trang An boat, Ninh Binh ([day tour from Hanoi](/go/k/trang-an-day-tour.html?s=vietnam-itinerary)) | 250,000 | {{p:39}} |
 | Mua Cave viewpoint, Ninh Binh | 100,000 | {{p:40}} |
 | Imperial City, Hue | 200,000 | {{p:41}} |
 | A major royal tomb, Hue | 150,000 | {{p:42}} |

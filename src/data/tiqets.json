@@ -708,5 +708,15 @@
   "country": "es",
   "aliases": [],
   "url": "https://www.tiqets.com/en/oceanografic-de-valencia-tickets-l147867/?partner=voyagelo-192223"
+ },
+ "palace-of-parliament": {
+  "name": "Palace of the Parliament",
+  "city": "Bucharest",
+  "country": "ro",
+  "aliases": [
+   "Palace of the Parliament",
+   "Palace of Parliament"
+  ],
+  "url": "https://www.tiqets.com/en/palace-of-the-parliament-tickets-l147020/?partner=voyagelo-192223"
  }
 }

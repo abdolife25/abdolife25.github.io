@@ -9,7 +9,7 @@ path: "/things-to-do-in-portugal-centre-north.html"
 heroImage: "/images/portugal-porto-ribeira-dusk.jpg"
 ---
 
-**The best things to do in northern and central Portugal cost very little: Porto's riverfront is free, Aveiro and Braga are under {{p:1}} each by train from Porto, and the one big paid day is the [Douro Valley](/go/t/douro-valley.html?s=things-to-do-in-portugal-centre-north) or the University of Coimbra.** The traps are the short queue-and-pay stops in Porto and tours that charge {{p:2}} for what a {{p:3}} train ride does on its own. This guide ranks what is worth paying for, with prices in US dollars.
+**The best things to do in northern and central Portugal cost very little: Porto's riverfront is free, Aveiro and Braga are under {{p:1}} each by train from Porto, and the one big paid day is the Douro Valley or the University of Coimbra.** The traps are the short queue-and-pay stops in Porto and tours that charge {{p:2}} for what a {{p:3}} train ride does on its own. This guide ranks what is worth paying for, with prices in US dollars.
 
 *Prices checked {{checked}} against CP train fares, the University of Coimbra's visitor page, Livraria Lello's ticket page and current day-trip guides. All prices are in US dollars, converted at {{fx}}.*
 
@@ -24,7 +24,7 @@ heroImage: "/images/portugal-porto-ribeira-dusk.jpg"
 | 3 | Braga and Bom Jesus do Monte | About {{p:5}} plus train | A day |
 | 4 | Guimarães castle and old town | {{p:6}} | Half a day |
 | 5 | University of Coimbra and the Joanina Library | About {{p:7}} | 2–3 hours |
-| 6 | The Douro Valley by train | About {{p:8}} each way | A day |
+| 6 | The [Douro Valley](/go/t/douro-valley.html?s=things-to-do-in-portugal-centre-north) by train | About {{p:8}} each way | A day |
 
 ![Traditional rabelo boats on the Douro in front of the Ribeira waterfront in Porto](/images/portugal-porto-ribeira-rabelo-boats.jpg)
 *Ribeira, Porto, Portugal · Photo: [Jakub Hałun](https://commons.wikimedia.org/wiki/File:Rabelo_boats_and_Ribeira_seen_from_Cais_de_Gaia,_20250605_1623_9879.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons*

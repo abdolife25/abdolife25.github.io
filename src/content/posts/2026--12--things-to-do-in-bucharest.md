@@ -22,7 +22,7 @@ Bucharest has one of the largest government buildings in the world, wide bouleva
 | Rank | What | Cost | Time |
 |---|---|---|---|
 | 1 | Walk the Old Town, Stavropoleos and Calea Victoriei | Free | Half a day |
-| 2 | Palace of the Parliament, standard tour | {{p:3}} | 1–2 hours |
+| 2 | [Palace of the Parliament](/go/t/palace-of-parliament.html?s=things-to-do-in-bucharest), standard tour | {{p:3}} | 1–2 hours |
 | 3 | National Village Museum (open-air) | {{p:4}} | 2 hours |
 | 4 | Cișmigiu Gardens and King Michael I Park | Free | 1–2 hours |
 | 5 | National Museum of Art of Romania | {{p:5}} | 2 hours |
