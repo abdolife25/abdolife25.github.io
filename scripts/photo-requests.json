@@ -7,7 +7,50 @@
    16364818,
    19407407
   ],
-  "prefix": "sp7-sagrada"
+  "prefix": "sp7-sagrada",
+  "results": [
+   {
+    "file": "photo-candidates/sp7-sagrada-1.jpg",
+    "source": "pexels",
+    "pexels": 37226293,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37226293/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/sp7-sagrada-2.jpg",
+    "source": "pexels",
+    "pexels": 21352835,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/21352835/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/sp7-sagrada-3.jpg",
+    "source": "pexels",
+    "pexels": 10801099,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/10801099/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/sp7-sagrada-4.jpg",
+    "source": "pexels",
+    "pexels": 16364818,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/16364818/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/sp7-sagrada-5.jpg",
+    "source": "pexels",
+    "pexels": 19407407,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/19407407/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -24,12 +67,74 @@
     "page": "https://www.pexels.com/photo/back-view-of-a-man-in-a-hat-looking-at-the-monte-alban-oaxaca-mexico-17002196/"
    }
   ],
-  "prefix": "mx7-montealban"
+  "prefix": "mx7-montealban",
+  "results": [
+   {
+    "file": "photo-candidates/mx7-montealban-1.jpg",
+    "source": "pexels",
+    "pexels": 35784848,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/ancient-ruins-of-monte-alban-in-oaxaca-mexico-35784848/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/mx7-montealban-2.jpg",
+    "source": "pexels",
+    "pexels": 17002196,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/back-view-of-a-man-in-a-hat-looking-at-the-monte-alban-oaxaca-mexico-17002196/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Monte Alban archaeological site",
   "prefix": "mx8-montealban",
   "count": 4,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/mx8-montealban-1.jpg",
+    "source": "commons",
+    "author": "Adam Jones from Kelowna, BC, Canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:North_Platform_-_Monte_Alban_Archaeological_Site_-_Oaxaca_City_-_Oaxaca_-_Mexico_(6505586183).jpg",
+    "alt": "North Platform - Monte Alban Archaeological Site - Oaxaca City - Oaxaca - Mexico",
+    "title": "File:North Platform - Monte Alban Archaeological Site - Oaxaca City - Oaxaca - Mexico (6505586183).jpg"
+   },
+   {
+    "file": "photo-candidates/mx8-montealban-2.jpg",
+    "source": "commons",
+    "author": "Adam Jones from Kelowna, BC, Canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_over_Monte_Alban_Archaeological_Site_-_Oaxaca_City_-_Oaxaca_-_Mexico_(6505629501).jpg",
+    "alt": "View over Monte Alban Archaeological Site - Oaxaca City - Oaxaca - Mexico",
+    "title": "File:View over Monte Alban Archaeological Site - Oaxaca City - Oaxaca - Mexico (6505629501).jpg"
+   },
+   {
+    "file": "photo-candidates/mx8-montealban-3.jpg",
+    "source": "commons",
+    "author": "Adam Jones from Kelowna, BC, Canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Platform_and_Sky_-_Monte_Alban_Archaeological_Site_-_Oaxaca_City_-_Oaxaca_-_Mexico_(6505618129).jpg",
+    "alt": "Platform and Sky - Monte Alban Archaeological Site - Oaxaca City - Oaxaca - Mexico",
+    "title": "File:Platform and Sky - Monte Alban Archaeological Site - Oaxaca City - Oaxaca - Mexico (6505618129).jpg"
+   },
+   {
+    "file": "photo-candidates/mx8-montealban-4.jpg",
+    "source": "commons",
+    "author": "Adam Jones from Kelowna, BC, Canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cactus_Flower_-_Monte_Alban_Archaeological_Site_-_Oaxaca_City_-_Oaxaca_-_Mexico_(6505651345).jpg",
+    "alt": "Cactus Flower - Monte Alban Archaeological Site - Oaxaca City - Oaxaca - Mexico",
+    "title": "File:Cactus Flower - Monte Alban Archaeological Site - Oaxaca City - Oaxaca - Mexico (6505651345).jpg"
+   }
+  ],
+  "status": "done"
  }
 ]
