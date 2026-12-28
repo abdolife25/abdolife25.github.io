@@ -3,60 +3,480 @@
   "search": "Sagrada Família Barcelona 2025",
   "prefix": "sp5-sagrada",
   "count": 4,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/sp5-sagrada-1.jpg",
+    "source": "commons",
+    "author": "Reda Kerbush",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pla%C3%A7a_Sagrada_Fam%C3%ADlia,_house_1_to_7_Barcelona,_Spain_1.jpg",
+    "alt": "Plaça Sagrada Família, house 1 to 7 Barcelona, Spain",
+    "title": "File:Plaça Sagrada Família, house 1 to 7 Barcelona, Spain 1.jpg"
+   },
+   {
+    "file": "photo-candidates/sp5-sagrada-2.jpg",
+    "source": "commons",
+    "author": "Reda Kerbush",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Crucifix_on_the_top_of_La_Sagrada_Fam%C3%ADlia_Barcelona.jpg",
+    "alt": "Crucifix on the top of La Sagrada Família Barcelona, Spain.",
+    "title": "File:Crucifix on the top of La Sagrada Família Barcelona.jpg"
+   },
+   {
+    "file": "photo-candidates/sp5-sagrada-3.jpg",
+    "source": "commons",
+    "author": "Reda Kerbush",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Sagrada_Fam%C3%ADlia.jpg",
+    "alt": "Exterior of the Sagrada Família, Barcelona, Spain",
+    "title": "File:Exterior of the Sagrada Família.jpg"
+   },
+   {
+    "file": "photo-candidates/sp5-sagrada-4.jpg",
+    "source": "commons",
+    "author": "Reda Kerbush",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stairs_down_the_Passion_tower_in_Barcelona%27s_Sagrada_Familia.jpg",
+    "alt": "Stairs down the Passion tower in Barcelona's Sagrada Familia, Spain",
+    "title": "File:Stairs down the Passion tower in Barcelona's Sagrada Familia.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Teide Tenerife volcano",
   "prefix": "sp5-teide",
   "count": 4,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/sp5-teide-1.jpg",
+    "source": "commons",
+    "author": "Ingo Mehling",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Teide_Canadas.jpg",
+    "alt": "Pico del Teide and Cañadas del Teide from Caldera Rim / Tenerife, Spain",
+    "title": "File:Teide Canadas.jpg"
+   },
+   {
+    "file": "photo-candidates/sp5-teide-2.jpg",
+    "source": "commons",
+    "author": "Quartl",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Teide_qtl1.jpg",
+    "alt": "Northeast side of Teide, Tenerife, Spain, as seen from the crater boundary near the visitor center. Panorama from 20 single images",
+    "title": "File:Teide qtl1.jpg"
+   },
+   {
+    "file": "photo-candidates/sp5-teide-3.jpg",
+    "source": "commons",
+    "author": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Teide_von_Nordosten_(Zuschnitt_1).jpg",
+    "alt": "Teide on Tenerife from northeast",
+    "title": "File:Teide von Nordosten (Zuschnitt 1).jpg"
+   },
+   {
+    "file": "photo-candidates/sp5-teide-4.jpg",
+    "source": "commons",
+    "author": "Flocci Nivis",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20250708_Teide_03.jpg",
+    "alt": "View from small viewpoint at the Ruta Mirador de Pico Viejo on the Teide in Tenerife, Spain, across the Atlantic Ocean to the island La Gomera and in the distance the island El Hierro. In the foregrou",
+    "title": "File:20250708 Teide 03.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Plaza de España Sevilla",
   "prefix": "an5-plaza",
   "count": 4,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/an5-plaza-1.jpg",
+    "source": "commons",
+    "author": "Carlos Delgado",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_(Sevilla)_-_01.jpg",
+    "alt": "Plaza de España (Spain Square), Seville, Andalusia, Spain.",
+    "title": "File:Plaza de España (Sevilla) - 01.jpg"
+   },
+   {
+    "file": "photo-candidates/an5-plaza-2.jpg",
+    "source": "commons",
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pergola_-_Plaza_de_Espa%C3%B1a_-_Tazacorte_03.jpg",
+    "alt": "Pergola on the Plaza de España, Tazacorte, La Palma, Canary Islands, Spain.",
+    "title": "File:Pergola - Plaza de España - Tazacorte 03.jpg"
+   },
+   {
+    "file": "photo-candidates/an5-plaza-3.jpg",
+    "source": "commons",
+    "author": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sevilla_-_Plaza_de_Espa%C3%B1a_-_3.jpg",
+    "alt": "Seville (Andalusia, Spain) - Plaza de España - Main building in late afternoon",
+    "title": "File:Sevilla - Plaza de España - 3.jpg"
+   },
+   {
+    "file": "photo-candidates/an5-plaza-4.jpg",
+    "source": "commons",
+    "author": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spain_Andalusia_Seville_BW_2015-10-23_15-37-42.jpg",
+    "alt": "Spain, Seville, Plaza de España",
+    "title": "File:Spain Andalusia Seville BW 2015-10-23 15-37-42.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Ronda Puente Nuevo",
   "prefix": "an5-ronda",
   "count": 4,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/an5-ronda-1.jpg",
+    "source": "commons",
+    "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Puente_Nuevo_bridge_in_Ronda_Spain.jpg",
+    "alt": "View of the \"Ponte Nuevo\" bridge in Ronda",
+    "title": "File:View of Puente Nuevo bridge in Ronda Spain.jpg"
+   },
+   {
+    "file": "photo-candidates/an5-ronda-2.jpg",
+    "source": "commons",
+    "author": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ronda_-_View_from_Puente_Nuevo_-_5.jpg",
+    "alt": "Ronda (Andalusia, Spain) - View of Puente Nuevo and Parador",
+    "title": "File:Ronda - View from Puente Nuevo - 5.jpg"
+   },
+   {
+    "file": "photo-candidates/an5-ronda-3.jpg",
+    "source": "commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ronda_Spain_Puente-Nuevo-de-Ronda-01.jpg",
+    "alt": "Ronda, Andalucía, Spain: Puente Nuevo de Ronda",
+    "title": "File:Ronda Spain Puente-Nuevo-de-Ronda-01.jpg"
+   },
+   {
+    "file": "photo-candidates/an5-ronda-4.jpg",
+    "source": "commons",
+    "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_from_Puente_Nuevo_bridge_in_Ronda_Spain.jpg",
+    "alt": "View from the \"Ponte Nuevo\" bridge in Ronda",
+    "title": "File:View from Puente Nuevo bridge in Ronda Spain.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "El Castillo Chichén Itzá",
   "prefix": "mx5-chichen",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/mx5-chichen-1.jpg",
+    "source": "commons",
+    "author": "Daniel Schwen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+    "alt": "El Castillo (pyramid of Kukulcán) in Chichén Itzá",
+    "title": "File:Chichen Itza 3.jpg"
+   },
+   {
+    "file": "photo-candidates/mx5-chichen-2.jpg",
+    "source": "commons",
+    "author": "Daniel Schwen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_2.jpg",
+    "alt": "El Castillo (pyramidd of Kukulcán) in Chichén Itzá",
+    "title": "File:Chichen Itza 2.jpg"
+   },
+   {
+    "file": "photo-candidates/mx5-chichen-3.jpg",
+    "source": "commons",
+    "author": "Fcb981",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:El_Castillo_Stitch_2008_Edit_2.jpg",
+    "alt": "Mesoamerican step-pyramid nicknamed El Castello at Chichen Itza.",
+    "title": "File:El Castillo Stitch 2008 Edit 2.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Xochimilco trajineras",
   "prefix": "mx5-xochimilco",
   "count": 4,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/mx5-xochimilco-1.jpg",
+    "source": "commons",
+    "author": "Juan Carlos Fonseca Mata",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trajinera_de_Xochimilco_-_Ciudad_de_M%C3%A9xico.jpg",
+    "alt": "Trajinera de Xochimilco. CDMX, México.",
+    "title": "File:Trajinera de Xochimilco - Ciudad de México.jpg"
+   },
+   {
+    "file": "photo-candidates/mx5-xochimilco-2.jpg",
+    "source": "commons",
+    "author": "Luis Alvaz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Construyendo_una_trajinera_en_Xochimilco_02.jpg",
+    "alt": "Construyendo una trajinera en Xochimilco",
+    "title": "File:Construyendo una trajinera en Xochimilco 02.jpg"
+   },
+   {
+    "file": "photo-candidates/mx5-xochimilco-3.jpg",
+    "source": "commons",
+    "author": "Luis Alvaz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Construyendo_una_trajinera_en_Xochimilco_01.jpg",
+    "alt": "Construyendo una trajinera en Xochimilco",
+    "title": "File:Construyendo una trajinera en Xochimilco 01.jpg"
+   },
+   {
+    "file": "photo-candidates/mx5-xochimilco-4.jpg",
+    "source": "commons",
+    "author": "Wotancito",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trajineras_en_Xochimilco,_CDMX.jpg",
+    "alt": "Trajineras en Xochimilco",
+    "title": "File:Trajineras en Xochimilco, CDMX.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Zócalo Mexico City Catedral",
   "prefix": "mx5-zocalo",
   "count": 4,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/mx5-zocalo-1.jpg",
+    "source": "commons",
+    "author": "ProtoplasmaKid",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitana_Mexico_City_-_Zocalo_square_-_1.jpg",
+    "alt": "Hombre durmiendo en el Zócalo de la Ciudad de México.",
+    "title": "File:Catedral Metropolitana Mexico City - Zocalo square - 1.jpg"
+   },
+   {
+    "file": "photo-candidates/mx5-zocalo-2.jpg",
+    "source": "commons",
+    "author": "Salvador alc",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Obras_remodelaci%C3%B3n_Z%C3%B3calo_Ciudad_de_M%C3%A9xico_2017.jpg",
+    "alt": "Three stages of 2017 Zocalo's works of remodeling. The first stage (at left) shows the new cover that Zocalo will have; the second (middle) the ground without the old cover; and the third (right side)",
+    "title": "File:Obras remodelación Zócalo Ciudad de México 2017.jpg"
+   },
+   {
+    "file": "photo-candidates/mx5-zocalo-3.jpg",
+    "source": "commons",
+    "author": "Theunreal13",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%B3calo_y_Catedral_Metropolitana.jpg",
+    "alt": "This photo has been taken in the country: Mexico",
+    "title": "File:Zócalo y Catedral Metropolitana.jpg"
+   },
+   {
+    "file": "photo-candidates/mx5-zocalo-4.jpg",
+    "source": "commons",
+    "author": "Gobierno CDMX",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:007305_Z%C3%93CALO,_CATEDRAL_1938_(34147347985).jpg",
+    "alt": "Fotografía antigua de la Ciudad de México resguardadas por el Museo Archivo de la Fotografía (MAF) de la Ciudad de México.",
+    "title": "File:007305 ZÓCALO, CATEDRAL 1938 (34147347985).jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Izamal Yucatán",
   "prefix": "mx5-izamal",
   "count": 4,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/mx5-izamal-1.jpg",
+    "source": "commons",
+    "author": "David Cabrera",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plazuela_-_Izamal,_Yucat%C3%A1n_2009.jpg",
+    "alt": "Izamal, Yucatán",
+    "title": "File:Plazuela - Izamal, Yucatán 2009.jpg"
+   },
+   {
+    "file": "photo-candidates/mx5-izamal-2.jpg",
+    "source": "commons",
+    "author": "David Cabrera",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Escuela_-_Izamal,_Yucat%C3%A1n_2009.jpg",
+    "alt": "Izamal, Yucatán",
+    "title": "File:Escuela - Izamal, Yucatán 2009.jpg"
+   },
+   {
+    "file": "photo-candidates/mx5-izamal-3.jpg",
+    "source": "commons",
+    "author": "David Cabrera",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Procesi%C3%B3n_-_Izamal,_Yucat%C3%A1n_2009.jpg",
+    "alt": "Izamal, Yucatán",
+    "title": "File:Procesión - Izamal, Yucatán 2009.jpg"
+   },
+   {
+    "file": "photo-candidates/mx5-izamal-4.jpg",
+    "source": "commons",
+    "author": "Inri",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Izamal,_Yucat%C3%A1n_(72).jpg",
+    "alt": "Parque Itzamná en Izamal, Yucatán",
+    "title": "File:Izamal, Yucatán (72).jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Isla Mujeres playa",
   "prefix": "mx5-isla",
   "count": 4,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/mx5-isla-1.jpg",
+    "source": "commons",
+    "author": "Bernard DUPONT",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_Norte,_Isla_Mujeres_QR_2020_01.jpg",
+    "alt": "Isla Mujeres, Quintana Roo, MEXICO",
+    "title": "File:Playa Norte, Isla Mujeres QR 2020 01.jpg"
+   },
+   {
+    "file": "photo-candidates/mx5-isla-2.jpg",
+    "source": "commons",
+    "author": "Bernard DUPONT",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_Norte,_Isla_Mujeres_QR_2020_02.jpg",
+    "alt": "Isla Mujeres, Quintana Roo, MEXICO - Pretty gal in the water",
+    "title": "File:Playa Norte, Isla Mujeres QR 2020 02.jpg"
+   },
+   {
+    "file": "photo-candidates/mx5-isla-3.jpg",
+    "source": "commons",
+    "author": "Kirt Edblom from Albany, Oregon, United States",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_del_Norte_Isla_Mujeres_(8951162573).jpg",
+    "alt": "Fishing boats",
+    "title": "File:Playa del Norte Isla Mujeres (8951162573).jpg"
+   },
+   {
+    "file": "photo-candidates/mx5-isla-4.jpg",
+    "source": "commons",
+    "author": "Kirt Edblom from Albany, Oregon, United States",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_del_Norte_Isla_Mujeres_(8951159667).jpg",
+    "alt": "Fishing boats",
+    "title": "File:Playa del Norte Isla Mujeres (8951159667).jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Patio de las Doncellas Alcázar Sevilla",
   "prefix": "an5-alcazar",
   "count": 4,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/an5-alcazar-1.jpg",
+    "source": "commons",
+    "author": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sevilla_-_Real_Alc%C3%A1zar_-_Patio_de_las_Doncellas_-_Capital.jpg",
+    "alt": "Seville (Andalusia, Spain) - Royal palace (Real Alcázar) - Patio de las Doncellas (Maidens Courtyard) - Capital",
+    "title": "File:Sevilla - Real Alcázar - Patio de las Doncellas - Capital.jpg"
+   },
+   {
+    "file": "photo-candidates/an5-alcazar-2.jpg",
+    "source": "commons",
+    "author": "Jose Luis Filpo Cabana",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Patio_de_las_Doncellas_(Alc%C3%A1zar_de_Sevilla)._Portada.jpg",
+    "alt": "La principal muestra del mudéjar civil",
+    "title": "File:Patio de las Doncellas (Alcázar de Sevilla). Portada.jpg"
+   },
+   {
+    "file": "photo-candidates/an5-alcazar-3.jpg",
+    "source": "commons",
+    "author": "Jl FilpoC",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Patio_de_las_Doncellas_(Alc%C3%A1zar_de_Sevilla).jpg",
+    "alt": "Patio principal del Palacio de Pedro I en Sevilla, reformado por Luis de Vega para la celebración de la boda de Carlos I.",
+    "title": "File:Patio de las Doncellas (Alcázar de Sevilla).jpg"
+   },
+   {
+    "file": "photo-candidates/an5-alcazar-4.jpg",
+    "source": "commons",
+    "author": "Photoglob Co., publisher",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Sevilla._Alc%C3%A1zar._Patio_de_las_Doncellas_LCCN2017660794.jpg",
+    "alt": "Title: Sevilla. Alcázar. Patio de las Doncellas Abstract/medium: 1 print : color photochrom ; sheet 17 x 23 cm.",
+    "title": "File:Sevilla. Alcázar. Patio de las Doncellas LCCN2017660794.jpg"
+   }
+  ],
+  "status": "done"
  }
 ]
