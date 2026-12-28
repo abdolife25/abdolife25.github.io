@@ -51,7 +51,7 @@ Angkor tickets are called the Angkor Pass. They are priced and sold in US dollar
 
 | Ticket | Price (USD) | About (riel) |
 |---|---|---|
-| Angkor Pass, 1 day | {{p:34}} | {{p:35}} |
+| Angkor Pass, 1 day ([guided sunrise tour](/go/k/angkor-sunrise-tour.html?s=cambodia-itinerary)) | {{p:34}} | {{p:35}} |
 | Angkor Pass, 3 days | {{p:36}} | {{p:37}} |
 | Angkor Pass, 7 days | {{p:38}} | {{p:39}} |
 | Koh Ker (not on the Angkor Pass) | {{p:40}} | {{p:41}} |

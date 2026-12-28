@@ -27,11 +27,11 @@ The order is by price, from free to expensive. No single rating site covers all 
 | 2 | Wat Phra That Doi Suthep, Chiang Mai | {{p:5}} | Half a day |
 | 3 | Ayutthaya ruins | {{p:6}} a temple, {{p:7}} for seven | A full day |
 | 4 | Golden Mount (Wat Saket), Bangkok | {{p:8}} | 1 hour |
-| 5 | White Temple (Wat Rong Khun), Chiang Rai | {{p:9}} | 1–2 hours |
+| 5 | White Temple (Wat Rong Khun), Chiang Rai ([day tour](/go/k/white-temple-tour.html?s=best-things-to-do-in-thailand)) | {{p:9}} | 1–2 hours |
 | 6 | Wat Arun, Bangkok | {{p:10}} | 1 hour |
-| 7 | Wat Pho, Bangkok | {{p:11}} | 1–2 hours |
+| 7 | Wat Pho, Bangkok ([guided walk with Wat Arun](/go/k/wat-pho-wat-arun-tour.html?s=best-things-to-do-in-thailand)) | {{p:11}} | 1–2 hours |
 | 8 | Koh Phi Phi and Maya Bay | {{p:12}} park fee, plus the boat | 2 days or more |
-| 9 | Grand Palace and Wat Phra Kaew, Bangkok | {{p:13}} | 2–3 hours |
+| 9 | Grand Palace and Wat Phra Kaew, Bangkok ([guided tour](/go/k/grand-palace-tour.html?s=best-things-to-do-in-thailand)) | {{p:13}} | 2–3 hours |
 
 **1. Street food and night markets.** A street meal costs {{p:14}} and a pad thai {{p:15}}. A meal in a local restaurant is {{p:16}}. Walking a night market costs nothing, so this is the best value in the country.
 

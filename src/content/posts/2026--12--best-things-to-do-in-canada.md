@@ -11,7 +11,7 @@ heroImage: "/images/canada-moraine-lake.jpg"
 
 Canada has more lakes than any other country, and many of its best views cost nothing to see.
 
-**The best things to do in Canada start free in Vancouver's Stanley Park and go up to {{p:1}} for the [Capilano Suspension Bridge](/go/t/capilano-suspension-bridge-park.html?s=best-things-to-do-in-canada), and a day in Banff National Park costs {{p:2}} for an adult.** Most big sights cost {{p:3}} for an adult, and many quote prices before tax, so add 13% in Ontario. This list puts the main sights in order of what they cost, cheapest first, with time needed and how to book.
+**The best things to do in Canada start free in Vancouver's Stanley Park and go up to {{p:1}} for the Capilano Suspension Bridge, and a day in Banff National Park costs {{p:2}} for an adult.** Most big sights cost {{p:3}} for an adult, and many quote prices before tax, so add 13% in Ontario. This list puts the main sights in order of what they cost, cheapest first, with time needed and how to book.
 
 *Prices checked {{checked}} against Parks Canada, the CN Tower, Niagara Parks, Notre-Dame Basilica, La Citadelle de Québec, The Butchart Gardens, Capilano Suspension Bridge Park, the TTC, Daily Hive, Government of Canada, Budget Your Trip, Canada Spirit, Hostelz, TorontoTourism.org and the TonyBet ranking reported by Yahoo. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*
 
@@ -19,7 +19,7 @@ Canada has more lakes than any other country, and many of its best views cost no
 
 ## The best things to do in Canada, ranked by cost
 
-The sights come from two places: a ranking of Canada's 30 highest-rated attractions that TonyBet built from review data (reported by Yahoo in August 2024), and the places our old Canada guide covered. That ranking puts Stanley Park first, the [CN Tower](/go/t/cn-tower.html?s=best-things-to-do-in-canada) second, Old Quebec third and the Butchart Gardens fourth. Banff is Canada's most-visited national park, with 4,230,156 visits in 2024/25 (Parks Canada figures, via Made in CA), and Niagara Falls gets "around 14 million visitors annually" (Yahoo). The order below is by adult price, from cheapest to most expensive, so it is not a quality score. Times are our planning estimates, not official figures.
+The sights come from two places: a ranking of Canada's 30 highest-rated attractions that TonyBet built from review data (reported by Yahoo in August 2024), and the places our old Canada guide covered. That ranking puts Stanley Park first, the CN Tower second, Old Quebec third and the Butchart Gardens fourth. Banff is Canada's most-visited national park, with 4,230,156 visits in 2024/25 (Parks Canada figures, via Made in CA), and Niagara Falls gets "around 14 million visitors annually" (Yahoo). The order below is by adult price, from cheapest to most expensive, so it is not a quality score. Times are our planning estimates, not official figures.
 
 | Rank | What | Cost (adult) | Time |
 |---|---|---|---|
@@ -29,8 +29,8 @@ The sights come from two places: a ranking of Canada's 30 highest-rated attracti
 | 4 | Old Quebec and La Citadelle, Quebec City | Streets free, Citadelle {{p:6}} | 1–2 days |
 | 5 | Niagara Falls, Ontario | Views free, [Journey Behind the Falls](/go/t/journey-behind-the-falls.html?s=best-things-to-do-in-canada) {{p:7}} | 1 day |
 | 6 | Butchart Gardens, Victoria | {{p:8}} in December | 2–3 hours |
-| 7 | CN Tower, Toronto | {{p:9}} | 1.5–2 hours |
-| 8 | Capilano Suspension Bridge Park, North Vancouver | {{p:10}} online | 2–3 hours |
+| 7 | [CN Tower](/go/t/cn-tower.html?s=best-things-to-do-in-canada), Toronto | {{p:9}} | 1.5–2 hours |
+| 8 | [Capilano Suspension Bridge Park](/go/t/capilano-suspension-bridge-park.html?s=best-things-to-do-in-canada), North Vancouver | {{p:10}} online | 2–3 hours |
 
 **1. Stanley Park.** First in the TonyBet ranking. It is a city park with no gate and no ticket, so walking or cycling the seawall (the path around the edge of the park) costs nothing. Come on foot from downtown Vancouver; a Compass card bus ride is {{p:11}} if you need one (Daily Hive, July 2026 fares).
 

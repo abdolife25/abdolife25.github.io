@@ -51,7 +51,7 @@ These are adult prices on recent price lists, converted at about {{p:31}} = {{p:
 
 | Sight | Price (lei) | About (USD) |
 |---|---|---|
-| Palace of Parliament, Bucharest (standard tour) | 85 | {{p:33}} |
+| [Palace of Parliament, Bucharest](/go/t/palace-of-parliament.html?s=romania-trip-cost) (standard tour) | 85 | {{p:33}} |
 | [Peleș Castle](/go/t/peles-castle.html?s=romania-trip-cost), Sinaia (ground and first floor) | 100 | {{p:34}} |
 | Pelișor Castle, Sinaia | 30 | {{p:35}} |
 | [Bran Castle](/go/t/bran-castle.html?s=romania-trip-cost) | 70–100 | {{p:36}} |

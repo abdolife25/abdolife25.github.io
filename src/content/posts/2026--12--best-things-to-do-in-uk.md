@@ -11,7 +11,7 @@ heroImage: "/images/uk-stonehenge.jpg"
 
 Many of Britain's greatest museums, including the British Museum and the National Gallery, are free to walk into.
 
-**The best things to do in the UK start at {{p:1}} in London's big museums and go up to {{p:2}} for the [Tower of London](/go/t/tower-of-london.html?s=best-things-to-do-in-uk), and a supermarket meal deal (a sandwich, snack and drink sold together) costs about {{p:3}}.** Most famous sights cost {{p:4}} for an adult, and booking online the day before is almost always cheaper than the gate. This list puts the main sights in order of what they cost, cheapest first, with time needed and how to book.
+**The best things to do in the UK start at {{p:1}} in London's big museums and go up to {{p:2}} for the Tower of London, and a supermarket meal deal (a sandwich, snack and drink sold together) costs about {{p:3}}.** Most famous sights cost {{p:4}} for an adult, and booking online the day before is almost always cheaper than the gate. This list puts the main sights in order of what they cost, cheapest first, with time needed and how to book.
 
 *Prices checked {{checked}} against Historic Royal Palaces, English Heritage, Historic Environment Scotland, the Roman Baths, Westminster Abbey, the Royal Collection Trust, York Minster, King's College, the National Trust, Big Bus Tours, GOV.UK, Explore London, Lonely Planet, Loudavým krokem, The World Was Here First, Edinburgh Tourism, Hostelz, Omio and the ALVA 2025 visitor figures. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*
 
@@ -19,7 +19,7 @@ Many of Britain's greatest museums, including the British Museum and the Nationa
 
 ## The best things to do in the UK, ranked by cost
 
-The sights come from two places: the most-visited attractions in the ALVA (Association of Leading Visitor Attractions) figures for 2025, and the places our old UK guide covered. ALVA ranks the Natural History Museum first with 7,116,929 visits, the British Museum second and the Tower of London ninth, the most-visited paid attraction. [Edinburgh Castle](/go/t/edinburgh-castle.html?s=best-things-to-do-in-uk) is 15th, [Windsor Castle](/go/t/windsor-castle.html?s=best-things-to-do-in-uk) 23rd and [Stonehenge](/go/t/stonehenge.html?s=best-things-to-do-in-uk) 25th. The order below is by adult price, from cheapest to most expensive, so it is not a quality score. Times are our planning estimates, not official figures.
+The sights come from two places: the most-visited attractions in the ALVA (Association of Leading Visitor Attractions) figures for 2025, and the places our old UK guide covered. ALVA ranks the Natural History Museum first with 7,116,929 visits, the British Museum second and the Tower of London ninth, the most-visited paid attraction. Edinburgh Castle is 15th, Windsor Castle 23rd and Stonehenge 25th. The order below is by adult price, from cheapest to most expensive, so it is not a quality score. Times are our planning estimates, not official figures.
 
 | Rank | What | Cost (adult, booked online) | Time |
 |---|---|---|---|
@@ -27,12 +27,12 @@ The sights come from two places: the most-visited attractions in the ALVA (Assoc
 | 2 | [Giant's Causeway](/go/t/giants-causeway.html?s=best-things-to-do-in-uk), Northern Ireland | {{p:5}} visitor centre | 2–3 hours |
 | 3 | King's College Chapel, Cambridge | {{p:6}} on weekdays | 1 hour |
 | 4 | [York Minster](/go/t/york-minster.html?s=best-things-to-do-in-uk), York | {{p:7}} | 1.5–2 hours |
-| 5 | Edinburgh Castle, Edinburgh | {{p:8}} | 2–3 hours |
+| 5 | [Edinburgh Castle](/go/t/edinburgh-castle.html?s=best-things-to-do-in-uk), Edinburgh | {{p:8}} | 2–3 hours |
 | 6 | [Roman Baths](/go/t/roman-baths.html?s=best-things-to-do-in-uk), Bath | {{p:9}} on weekdays | 2 hours |
-| 7 | Stonehenge, Wiltshire | {{p:10}} | Half a day from Salisbury |
+| 7 | [Stonehenge](/go/t/stonehenge.html?s=best-things-to-do-in-uk), Wiltshire | {{p:10}} | Half a day from Salisbury |
 | 8 | [Westminster Abbey](/go/t/westminster-abbey.html?s=best-things-to-do-in-uk), London | {{p:11}} | 1.5–2 hours |
-| 9 | Windsor Castle, Windsor | {{p:12}} in 2027 | Half a day from London |
-| 10 | Tower of London, London | {{p:13}} | 3 hours |
+| 9 | [Windsor Castle](/go/t/windsor-castle.html?s=best-things-to-do-in-uk), Windsor | {{p:12}} in 2027 | Half a day from London |
+| 10 | [Tower of London](/go/t/tower-of-london.html?s=best-things-to-do-in-uk), London | {{p:13}} | 3 hours |
 
 **1. Natural History Museum and British Museum.** Both are free to enter, according to Lonely Planet (August 2026), and so are the V&A, the National Gallery, the Science Museum and Tate Modern. The Natural History Museum had the most visits of any UK attraction in 2025 (ALVA, March 2026), so go at opening time or late in the afternoon. Special exhibitions inside cost extra.
 

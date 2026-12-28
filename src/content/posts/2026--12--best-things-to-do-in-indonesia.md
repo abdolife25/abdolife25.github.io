@@ -11,7 +11,7 @@ heroImage: "/images/indonesia-mount-bromo.jpg"
 
 Indonesia stretches across more than 17,000 islands, so one week can hold a volcano sunrise, a 1,200-year-old temple and a walk through green rice terraces.
 
-**The best things to do in Indonesia range from a rice-terrace walk for {{p:1}} to a [Borobudur](/go/k/borobudur.html?s=best-things-to-do-in-indonesia) climb for {{p:2}}, and a warung (small family eatery) meal costs about {{p:3}}.** Volcano sunrises and the Komodo dragons sit in the middle, but the boat, jeep or tour that gets you there often costs more than the ticket. This list puts the main sights in order of what they cost, cheapest first, with time needed and how to book.
+**The best things to do in Indonesia range from a rice-terrace walk for {{p:1}} to a Borobudur climb for {{p:2}}, and a warung (small family eatery) meal costs about {{p:3}}.** Volcano sunrises and the Komodo dragons sit in the middle, but the boat, jeep or tour that gets you there often costs more than the ticket. This list puts the main sights in order of what they cost, cheapest first, with time needed and how to book.
 
 *Prices checked {{checked}} against Bali.live, The Bali Sun, Wira Tour Bali, Hey Bali, Travjoy, Loudavým krokem, Backindo, Komodo Resort, Divebooker, Ocean Earth Travels, Klook, Wego, Bali Holiday Secrets, Inivie, The Star and RRI. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*
 
@@ -19,7 +19,7 @@ Indonesia stretches across more than 17,000 islands, so one week can hold a volc
 
 ## The best things to do in Indonesia, ranked by cost
 
-The order is by price, from cheapest to most expensive. No single rating site covers all of these, so the order is not a quality score. For Yogyakarta, the city near Borobudur and [Prambanan](/go/k/prambanan.html?s=best-things-to-do-in-indonesia), see our full [things to do in Yogyakarta](/things-to-do-in-yogyakarta-java.html) guide.
+The order is by price, from cheapest to most expensive. No single rating site covers all of these, so the order is not a quality score. For Yogyakarta, the city near Borobudur and Prambanan, see our full [things to do in Yogyakarta](/things-to-do-in-yogyakarta-java.html) guide.
 
 | Rank | What | Cost (foreign adult) | Time |
 |---|---|---|---|
@@ -30,9 +30,9 @@ The order is by price, from cheapest to most expensive. No single rating site co
 | 5 | Kawah Ijen, East Java | {{p:8}} | A night: 1.5–2 hours up |
 | 6 | Komodo National Park, Flores | {{p:9}} a day | A full day |
 | 7 | Mount Bromo, East Java | {{p:10}} | Sunrise and the morning |
-| 8 | Prambanan, near Yogyakarta | {{p:11}} | 2 hours |
-| 9 | Borobudur climb, near Yogyakarta | {{p:12}} | About 90 minutes on the temple |
-| 10 | Mount Batur sunrise trek, Bali | {{p:13}} group tour | A night: back about noon |
+| 8 | [Prambanan](/go/k/prambanan.html?s=best-things-to-do-in-indonesia), near Yogyakarta | {{p:11}} | 2 hours |
+| 9 | [Borobudur](/go/k/borobudur.html?s=best-things-to-do-in-indonesia) climb, near Yogyakarta | {{p:12}} | About 90 minutes on the temple |
+| 10 | [Mount Batur sunrise trek, Bali](/go/k/mount-batur-trek.html?s=best-things-to-do-in-indonesia) | {{p:13}} group tour | A night: back about noon |
 
 **1. Tegallalang rice terraces.** The main ridge ticket point charges {{p:14}} a person, according to Travjoy (May 2026). Donation booths on the paths ask {{p:15}}. The photo swings are the expensive part: a single swing is {{p:16}}. A look from the ridge takes 15–30 minutes; a walk down through the valley takes 60–90 minutes. Go early, before the tour buses.
 

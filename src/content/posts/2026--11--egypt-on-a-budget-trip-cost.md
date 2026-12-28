@@ -9,7 +9,7 @@ path: "/egypt-trip-cost.html"
 heroImage: "/images/egypt-giza-pyramids-sphinx.jpg"
 ---
 
-**Egypt costs roughly {{p:4}} a day on a tight budget and {{p:5}} a day at mid-range, flights and long-distance trains not included.** Food, beds and local transport are cheap. The big costs are foreigner ticket prices at the major sights and the overnight train to Luxor. The trick is to base yourself in a budget hotel, eat where locals eat, and choose which paid sights are worth it, because the [Grand Egyptian Museum](/go/t/grand-egyptian-museum.html?s=egypt-trip-cost) alone is now about {{p:6}}.
+**Egypt costs roughly {{p:4}} a day on a tight budget and {{p:5}} a day at mid-range, flights and long-distance trains not included.** Food, beds and local transport are cheap. The big costs are foreigner ticket prices at the major sights and the overnight train to Luxor. The trick is to base yourself in a budget hotel, eat where locals eat, and choose which paid sights are worth it, because the Grand Egyptian Museum alone is now about {{p:6}}.
 
 *Prices checked {{checked}} against current travel-cost guides, ticket price lists and rail booking guides. All prices are in US dollars, converted at {{fx}}. Sight tickets are set in Egyptian pounds.*
 
@@ -43,7 +43,7 @@ Seven days and six nights: two nights in Cairo, the sleeper train to Luxor, two 
 | Sights | {{p:34}} | {{p:35}} |
 | **Total** | **about {{p:36}}** | **about {{p:37}}** |
 
-The train line is the biggest single cost: a shared two-berth Standard sleeper is about {{p:38}} each way and an Elite sleeper about {{p:39}}, and foreigners pay more than Egyptians. The low end uses Standard and cheap local transport, and the mid-range uses Elite plus private taxis. The sights line covers the six core tickets in the low case (Giza Plateau, the Grand Egyptian Museum, Karnak ([guided tour](/go/t/karnak.html?s=egypt-trip-cost)), [Luxor Temple](/go/t/luxor-temple.html?s=egypt-trip-cost), the [Valley of the Kings](/go/t/valley-of-the-kings.html?s=egypt-trip-cost) and Hatshepsut's temple ([guided tour](/go/t/hatshepsut-temple.html?s=egypt-trip-cost))) and adds the [Citadel](/go/t/cairo-citadel.html?s=egypt-trip-cost), the [Egyptian Museum](/go/t/egyptian-museum.html?s=egypt-trip-cost) and the [Great Pyramid](/go/t/pyramids-giza.html?s=egypt-trip-cost) interior in the high case; mid-range adds private guides. Add 10–15% for extras.
+The train line is the biggest single cost: a shared two-berth Standard sleeper is about {{p:38}} each way and an Elite sleeper about {{p:39}}, and foreigners pay more than Egyptians. The low end uses Standard and cheap local transport, and the mid-range uses Elite plus private taxis. The sights line covers the six core tickets in the low case (Giza Plateau, the Grand Egyptian Museum, Karnak ([guided tour](/go/t/karnak.html?s=egypt-trip-cost)), Luxor Temple, the Valley of the Kings and Hatshepsut's temple ([guided tour](/go/t/hatshepsut-temple.html?s=egypt-trip-cost))) and adds the Citadel, the Egyptian Museum and the Great Pyramid interior in the high case; mid-range adds private guides. Add 10–15% for extras.
 
 <div class="inline-cta"><div><strong>Book your big tickets and tours in advance.</strong><span>Compare Giza, Grand Egyptian Museum and Luxor tickets and day tours.</span></div><a class="btn sun" href="/go/tiqets.html?s=egypt-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Egypt tickets</a></div>
 
@@ -54,13 +54,13 @@ These are the foreign adult prices on a recent price list, converted at {{p:40}}
 | Sight | Price (EGP) | About (USD) |
 |---|---|---|
 | Giza Plateau | 700 | {{p:42}} |
-| Great Pyramid interior (extra) | 1,500 | {{p:43}} |
-| Grand Egyptian Museum | 1,830 | {{p:44}} |
-| Egyptian Museum, Tahrir | 550 | {{p:45}} |
-| Salah El Din Citadel | 550 | {{p:46}} |
+| [Great Pyramid](/go/t/pyramids-giza.html?s=egypt-trip-cost) interior (extra) | 1,500 | {{p:43}} |
+| [Grand Egyptian Museum](/go/t/grand-egyptian-museum.html?s=egypt-trip-cost) | 1,830 | {{p:44}} |
+| [Egyptian Museum](/go/t/egyptian-museum.html?s=egypt-trip-cost), Tahrir | 550 | {{p:45}} |
+| Salah El Din [Citadel](/go/t/cairo-citadel.html?s=egypt-trip-cost) | 550 | {{p:46}} |
 | Karnak Temple | 600 | {{p:47}} |
-| Luxor Temple | 500 | {{p:48}} |
-| Valley of the Kings (3 tombs) | 750 | {{p:49}} |
+| [Luxor Temple](/go/t/luxor-temple.html?s=egypt-trip-cost) | 500 | {{p:48}} |
+| [Valley of the Kings](/go/t/valley-of-the-kings.html?s=egypt-trip-cost) (3 tombs) | 750 | {{p:49}} |
 | Temple of Hatshepsut | 440 | {{p:50}} |
 
 The Grand Egyptian Museum raised its foreigner adult ticket to {{p:51}} on 1 November 2026. Some sources still quote {{p:52}} for the Great Pyramid interior, so check the counter. The Standard Luxor Pass is {{p:53}} and only pays off if you visit nearly every site on the list.
