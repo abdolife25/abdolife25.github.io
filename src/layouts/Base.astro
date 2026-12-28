@@ -4,7 +4,7 @@ import '../styles/global.css';
 import { ClientRouter } from 'astro:transitions';
 import { getCollection } from 'astro:content';
 import { SITE, REGIONS, slugify, placeOf, cardData } from '../lib/site';
-import { parseDest } from '../lib/radar';
+import { rankList } from '../lib/ranking.mjs';
 interface Props { title: string; seoTitle?: string; description?: string; path?: string; image?: string; type?: 'website' | 'article'; noindex?: boolean }
 const { title, seoTitle, description = SITE.tagline, path = Astro.url.pathname, image, type = 'website', noindex = false } = Astro.props;
 // Ahrefs flags descriptions over about 155 characters: stop the build instead of shipping one
@@ -18,11 +18,12 @@ const posts = await getCollection('posts');
 const counts = new Map<string, number>();
 posts.forEach((p) => { const pl = placeOf(p.data.labels); if (pl) counts.set(pl, (counts.get(pl) ?? 0) + 1); });
 const regions = Object.entries(REGIONS).map(([name, places]) => ({ name, places: places.filter((p) => counts.has(p)) }));
-// "from $X a day" per country, taken from our own trip-cost guides (tight budget, flights excluded)
+// "from $X a day" per country: the same daily cost as the "Cheapest places" ranking (each guide's own 7-day, tight-budget
+// total divided by 7), so the menu, the homepage and the ranking always show one number per place.
 const fromDay = new Map<string, number>();
-posts.filter((p) => /-trip-cost\.html$/.test(p.data.path)).forEach((p) => {
-  const d = parseDest(p, posts); const pl = placeOf(p.data.labels);
-  if (d && pl) fromDay.set(pl, Math.min(fromDay.get(pl) ?? Infinity, Math.round(d.day.tight[0])));
+rankList().forEach((r) => {
+  const p = posts.find((x) => x.data.path === r.guide), pl = p && placeOf(p.data.labels);
+  if (pl) fromDay.set(pl, Math.min(fromDay.get(pl) ?? Infinity, Math.round(r.day[0])));
 });
 const newest = [...posts].sort((a, b) => +b.data.pubDate - +a.data.pubDate).slice(0, 4).map((p) => { const c = cardData(p); return { href: c.href, place: c.place, title: c.title.split(':')[0] }; });
 const links = [{ href: '/cheapest-places-to-travel.html', label: 'Cheapest places' }];

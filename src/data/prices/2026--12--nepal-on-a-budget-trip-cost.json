@@ -23,7 +23,13 @@
    ],
    "where": "title",
    "context": "Nepal Trip Cost 2027: 7 Days for About $190 (Flights Excluded)",
-   "section": ""
+   "section": "",
+   "alias": {
+    "of": "30",
+    "map": [
+     0
+    ]
+   }
   },
   "2": {
    "kind": "u",
@@ -39,7 +45,13 @@
    ],
    "where": "seoTitle",
    "context": "Nepal Trip Cost 2027: 7 Days for About $190",
-   "section": ""
+   "section": "",
+   "alias": {
+    "of": "30",
+    "map": [
+     0
+    ]
+   }
   },
   "3": {
    "kind": "u",

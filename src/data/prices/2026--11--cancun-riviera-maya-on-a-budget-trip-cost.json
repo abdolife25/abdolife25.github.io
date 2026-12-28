@@ -11,57 +11,75 @@
  "items": {
   "1": {
    "kind": "u",
-   "text": "$293",
+   "text": "$297",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 293,
+     "v": 297,
      "dec": 0,
      "comma": false,
-     "imp": 5850
+     "imp": 5908.5
     }
    ],
    "where": "title",
    "context": "Cancún & Riviera Maya Trip Cost 2027: 7 Days From About $300 (Flights Excluded)",
    "section": "",
-   "checked": "2026-12-15"
+   "checked": "2026-12-15",
+   "alias": {
+    "of": "33",
+    "map": [
+     0
+    ]
+   }
   },
   "2": {
    "kind": "u",
-   "text": "$293",
+   "text": "$297",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 293,
+     "v": 297,
      "dec": 0,
      "comma": false,
-     "imp": 5850
+     "imp": 5908.5
     }
    ],
    "where": "seoTitle",
    "context": "Cancún Trip Cost 2027: 7 Days From $300",
    "section": "",
-   "checked": "2026-12-15"
+   "checked": "2026-12-15",
+   "alias": {
+    "of": "33",
+    "map": [
+     0
+    ]
+   }
   },
   "3": {
    "kind": "u",
-   "text": "$293",
+   "text": "$297",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 293,
+     "v": 297,
      "dec": 0,
      "comma": false,
-     "imp": 5850
+     "imp": 5908.5
     }
    ],
    "where": "description",
    "context": "Cancún and Riviera Maya trip cost 2027: 7 days from about $300 (flights excluded). USD prices for hostels, ADO buses, cenotes and the Visitax fee.",
    "section": "",
-   "checked": "2026-12-15"
+   "checked": "2026-12-15",
+   "alias": {
+    "of": "33",
+    "map": [
+     0
+    ]
+   }
   },
   "4": {
    "kind": "u",
