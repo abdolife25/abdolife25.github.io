@@ -1,60 +1,35 @@
 [
  {
-  "search": "Catedral de Santiago de Compostela fachada Obradoiro",
-  "prefix": "sp6-santiago",
-  "count": 4,
-  "source": "commons",
-  "results": [
-   {
-    "file": "photo-candidates/sp6-santiago-1.jpg",
-    "source": "commons",
-    "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:2013_-_Fachada_do_Obradoiro_desde_a_Alameda._Catedral_de_Santiago_de_Compostela-2.jpg",
-    "alt": "Obradoiro facade, Catedral de Santiago de Compostela, Santiago de Compostela, Galicia.",
-    "title": "File:2013 - Fachada do Obradoiro desde a Alameda. Catedral de Santiago de Compostela-2.jpg"
-   },
-   {
-    "file": "photo-candidates/sp6-santiago-2.jpg",
-    "source": "commons",
-    "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Fachada_do_Obradoiro_desde_a_Alameda._Catedral_de_Santiago_de_Compostela-3.jpg",
-    "alt": "Obradoiro facade, Catedral de Santiago de Compostela, Santiago de Compostela, Galicia.",
-    "title": "File:Fachada do Obradoiro desde a Alameda. Catedral de Santiago de Compostela-3.jpg"
-   },
-   {
-    "file": "photo-candidates/sp6-santiago-3.jpg",
-    "source": "commons",
-    "author": "Luis Miguel Bugallo Sánchez",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:2026._Fiestraxe_da_Fachada_do_Obradoiro._Santiago_de_Compostela._Galiza.jpg",
-    "alt": "Window on the Obradoiro Facade, Santiago de Compostela, Galicia.",
-    "title": "File:2026. Fiestraxe da Fachada do Obradoiro. Santiago de Compostela. Galiza.jpg"
-   },
-   {
-    "file": "photo-candidates/sp6-santiago-4.jpg",
-    "source": "commons",
-    "author": "Lmbuga",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:2025_Capitel_da_Fachada_do_Obradoiro._Santiago_de_Compostela._Galiza.jpg",
-    "alt": "Capital of the Obradoiro façade. Santiago de Compostela. Galicia (Spain).",
-    "title": "File:2025 Capitel da Fachada do Obradoiro. Santiago de Compostela. Galiza.jpg"
-   }
+  "pexels_ids": [
+   37226293,
+   21352835,
+   10801099,
+   16364818,
+   19407407
   ],
-  "status": "done"
+  "prefix": "sp7-sagrada"
  },
  {
-  "search": "Monte Albán gran plaza Oaxaca panorama",
-  "prefix": "mx6-montealban",
+  "pexels_ids": [
+   {
+    "id": 35784848,
+    "page": "https://www.pexels.com/photo/ancient-ruins-of-monte-alban-in-oaxaca-mexico-35784848/"
+   },
+   {
+    "id": 38911640,
+    "page": "https://www.pexels.com/photo/monte-alban-archaeological-site-on-a-sunny-day-38911640/"
+   },
+   {
+    "id": 17002196,
+    "page": "https://www.pexels.com/photo/back-view-of-a-man-in-a-hat-looking-at-the-monte-alban-oaxaca-mexico-17002196/"
+   }
+  ],
+  "prefix": "mx7-montealban"
+ },
+ {
+  "search": "Monte Alban archaeological site",
+  "prefix": "mx8-montealban",
   "count": 4,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "Commons: 0 files found, none usable ()"
+  "source": "commons"
  }
 ]
