@@ -41,3 +41,8 @@ Source data: the **Pinterest** tab of the Voyagelo task sheet (Pinterest Trends,
 - Write the Pinterest bulk CSV (Title, Media URL, Pinterest board, Thumbnail "00:07" for video, Description, Link, Publish date in UTC, Keywords). Times: 13:00, 17:00, 21:00 UTC (15:00, 19:00, 23:00 Cairo). Boards are created automatically.
 - Upload once at Pinterest Settings > Bulk create Pins. Pins take about 2 hours to be created.
 - About 20% of pins link straight to a partner (Klook via tp.media with sub_id=pin-<id>, Tiqets direct partner link) with "Affiliate link." at the start of the description.
+
+## Weekly run (from 28 Dec 2026)
+- Every Monday: schedule the next 7 days (Thursday to Wednesday), 21 pins. First pin date = the day after the last scheduled pin. Never overlap or leave a gap.
+- Copy the newest scripts/pins/weeks/<date>-plan.py, change dates, places and hooks, take every number from the live guide, run it (writes the .json and .csv), render, look at every image, push the files to `pins-media`, check every media address answers 200, then upload the CSV once.
+- Crop check: the landmark in the photo must be the one named on the pin. Use pos and size in the plan file (for example pos='45% 100%', size='auto 150%') to lift a landmark above the text.

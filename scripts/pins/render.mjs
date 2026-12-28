@@ -14,7 +14,7 @@ function page(p, W, H, motion) {
   return `<html><head><meta charset=utf-8><style>
 @font-face{font-family:B;src:url('${FONT}') format('woff2');font-weight:200 800}
 *{margin:0;box-sizing:border-box}body{width:${W}px;height:${H}px;overflow:hidden;position:relative;font-family:B;background:#000}
-#bg{position:absolute;inset:${motion?'-6%':'0'};background:url('${img}') ${p.pos||'center'}/cover}
+#bg{position:absolute;inset:${motion?'-6%':'0'};background:url('${img}') ${p.pos||'center'}/${p.size||'cover'} no-repeat}
 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.55) 60%,rgba(0,0,0,.86) 88%)}
 .box{position:absolute;left:${64*k}px;right:${64*k}px;bottom:${150*k}px;color:#fff}
 #kick{display:inline-block;background:${p.color||'#c8102e'};padding:${14*k}px ${26*k}px;font-size:${38*k}px;font-weight:700;border-radius:${8*k}px;margin-bottom:${26*k}px}
