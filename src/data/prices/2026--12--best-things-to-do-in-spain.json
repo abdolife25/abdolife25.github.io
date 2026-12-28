@@ -1,0 +1,1128 @@
+{
+ "post": "2026--12--best-things-to-do-in-spain",
+ "path": "/best-things-to-do-in-spain.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0704,
+  "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)",
+  "date": "2026-12-28"
+ },
+ "checked": "2026-12-28",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "€22.27 ($24)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22.27,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Spain cost less than most people expect: the Prado is free for the last two hours of every day, the Segovia aqueduct and Santiago Cathedral are free all day, and Córdoba's Mezquita is free early on Monday to Saturday mornings. The big tickets are the Alhambra at €22.27 ($24) and the Sagrada Família at €26 ($28).**",
+   "section": ""
+  },
+  "2": {
+   "kind": "lu",
+   "text": "€26 ($28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Spain cost less than most people expect: the Prado is free for the last two hours of every day, the Segovia aqueduct and Santiago Cathedral are free all day, and Córdoba's Mezquita is free early on Monday to Saturday mornings. The big tickets are the Alhambra at €22.27 ($24) and the Sagrada Família at €26 ($28).**",
+   "section": ""
+  },
+  "3": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | Prado Museum, free hours | Madrid | Free for the last two hours; €15 ($16.06) before | 2 hours |",
+   "section": "The best things to do in Spain, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 2,
+    "col": 3,
+    "label": "1",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "4": {
+   "kind": "lu",
+   "text": "€6.90 ($7.39)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.9,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.39,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Segovia and its Roman aqueduct | Day trip from Madrid | Free; bus from €6.90 ($7.39) each way | A day |",
+   "section": "The best things to do in Spain, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 3,
+    "col": 3,
+    "label": "2",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "5": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Mezquita (Mosque-Cathedral) | Córdoba | €15 ($16.06), or free 8:30–9:30, Monday to Saturday | 1–2 hours |",
+   "section": "The best things to do in Spain, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 4,
+    "col": 3,
+    "label": "3",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "6": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Santiago Cathedral | Santiago de Compostela | Free; rooftop tour €15 ($16.06) | Half a day |",
+   "section": "The best things to do in Spain, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 5,
+    "col": 3,
+    "label": "4",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "lu",
+   "text": "€22.27 ($24)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22.27,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 6 | The Alhambra | Granada | €22.27 ($24) | Half a day |",
+   "section": "The best things to do in Spain, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 7,
+    "col": 3,
+    "label": "6",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "lu",
+   "text": "€14 ($14.99)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14.99,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 7 | Toledo old town | Day trip from Madrid | Free; seven monuments €14 ($14.99) | A day |",
+   "section": "The best things to do in Spain, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 8,
+    "col": 3,
+    "label": "7",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "lu",
+   "text": "€26 ($28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 8 | Sagrada Família | Barcelona | €26 ($28) | 2 hours |",
+   "section": "The best things to do in Spain, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 9,
+    "col": 3,
+    "label": "8",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 9 | Guggenheim Museum | Bilbao | €15 ($16.06); outside free | 2–3 hours |",
+   "section": "The best things to do in Spain, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 10,
+    "col": 3,
+    "label": "9",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "lu",
+   "text": "€43 ($46)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 43,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 46,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 10 | Mount Teide | Tenerife | Park free; cable car €43 ($46) return | A day |",
+   "section": "The best things to do in Spain, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 11,
+    "col": 3,
+    "label": "10",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "lu",
+   "text": "€26 ($28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Want a set entry time?** [Sagrada Família tickets](/go/t/sagrada-familia.html?s=best-things-to-do-in-spain) (Tiqets) cost more than the official site but can be cancelled. The €26 ($28) base ticket is sold only on the official site.",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "13": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. The Prado in its free hours, Madrid.** Velázquez, Goya and Bosch in one building. The normal ticket is €15 ($16.06), and the last two hours before closing cost nothing. Join the queue about half an hour early and pick one floor, because two hours is not enough for all of it.",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "14": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Segovia.** A Roman aqueduct crosses the middle of town, held together without mortar, and you can walk under it for free at any hour. The fairy-tale castle (the Alcázar) is about €10 ($10.70) with the museum and the tower. Buses from Madrid's Moncloa station take about 1 hour 20 minutes.",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "15": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. The Mezquita, Córdoba.** A forest of red and white arches from the 8th century with a cathedral built into its middle. It is €15 ($16.06), or free from 8:30 to 9:30, Monday to Saturday. The bell tower is a separate €4 ($4.28). It is an easy day trip from Seville by fast train: see our [guide to Andalusia](/things-to-do-in-andalusia.html).",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€4 ($4.28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.28,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. The Mezquita, Córdoba.** A forest of red and white arches from the 8th century with a cathedral built into its middle. It is €15 ($16.06), or free from 8:30 to 9:30, Monday to Saturday. The bell tower is a separate €4 ($4.28). It is an easy day trip from Seville by fast train: see our [guide to Andalusia](/things-to-do-in-andalusia.html).",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. Santiago de Compostela.** The end of the Camino pilgrim route. The cathedral is free and open every day from 7:00 to 21:00, and the square in front fills with walkers finishing their last kilometre. The guided walk over the stone roof is €15 ($16.06).",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€22.27 ($24)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22.27,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. The Alhambra, Granada.** Palaces, gardens and a fortress on a hill. The general ticket is €22.27 ($24) and gives you a fixed time for the Nasrid Palaces: miss it and you lose them. The gardens-only ticket is €12.73 ($13.63). Book as soon as you know your dates.",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€12.73 ($13.63)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12.73,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13.63,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. The Alhambra, Granada.** Palaces, gardens and a fortress on a hill. The general ticket is €22.27 ($24) and gives you a fixed time for the Nasrid Palaces: miss it and you lose them. The gardens-only ticket is €12.73 ($13.63). Book as soon as you know your dates.",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€14 ($14.99)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 14,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14.99,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Toledo.** A walled hill city with a mosque, synagogues and a huge cathedral within a few streets. Walking it is free. The tourist bracelet covers seven monuments for €14 ($14.99), against €4 ($4.28) each, so it pays off from the fourth. The cathedral is separate, at €12 ($12.84).",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€4 ($4.28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.28,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Toledo.** A walled hill city with a mosque, synagogues and a huge cathedral within a few streets. Walking it is free. The tourist bracelet covers seven monuments for €14 ($14.99), against €4 ($4.28) each, so it pays off from the fourth. The cathedral is separate, at €12 ($12.84).",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€12 ($12.84)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12.84,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Toledo.** A walled hill city with a mosque, synagogues and a huge cathedral within a few streets. Walking it is free. The tourist bracelet covers seven monuments for €14 ($14.99), against €4 ($4.28) each, so it pays off from the fourth. The cathedral is separate, at €12 ($12.84).",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€26 ($28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. The Sagrada Família, Barcelona.** The coloured light inside is the reason to pay, and it is strongest in the morning and late afternoon. The ticket is €26 ($28) with the audio guide, or €36 ($39) with a tower. Skip the tower if you are short of money: the free viewpoint at Turó de les Tres Creus in Park Güell shows you the church and the city.",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "€36 ($39)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 36,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 39,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. The Sagrada Família, Barcelona.** The coloured light inside is the reason to pay, and it is strongest in the morning and late afternoon. The ticket is €26 ($28) with the audio guide, or €36 ($39) with a tower. Skip the tower if you are short of money: the free viewpoint at Turó de les Tres Creus in Park Güell shows you the church and the city.",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. The Guggenheim, Bilbao.** The titanium building and the giant flower dog outside are free. Inside, the price moves with the exhibitions: €15 ($16.06) in December 2026, and between €12 ($12.84) and €18 ($19.27) during the year.",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€12 ($12.84)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12.84,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. The Guggenheim, Bilbao.** The titanium building and the giant flower dog outside are free. Inside, the price moves with the exhibitions: €15 ($16.06) in December 2026, and between €12 ($12.84) and €18 ($19.27) during the year.",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "€18 ($19.27)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. The Guggenheim, Bilbao.** The titanium building and the giant flower dog outside are free. Inside, the price moves with the exhibitions: €15 ($16.06) in December 2026, and between €12 ($12.84) and €18 ($19.27) during the year.",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "€43 ($46)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 43,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 46,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**10. Mount Teide, Tenerife.** Spain's highest mountain, at 3,715 m. The national park is free. The cable car is €43 ($46) return for non-residents and stops below the top. The last climb needs a named permit, which has cost non-residents €15 ($16.06) since January 2026. See the [Canary Islands trip cost guide](/canary-islands-trip-cost.html) for the rest of the island.",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "29": {
+   "kind": "lu",
+   "text": "€15 ($16.06)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.06,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**10. Mount Teide, Tenerife.** Spain's highest mountain, at 3,715 m. The national park is free. The cable car is €43 ($46) return for non-residents and stops below the top. The last climb needs a named permit, which has cost non-residents €15 ($16.06) since January 2026. See the [Canary Islands trip cost guide](/canary-islands-trip-cost.html) for the rest of the island.",
+   "section": "The best things to do in Spain, ranked by value"
+  },
+  "30": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Tower tickets at the Sagrada Família.** They add €10 ($10.70) for a short visit and a long staircase down.",
+   "section": "What to skip or pay for carefully"
+  },
+  "31": {
+   "kind": "lu",
+   "text": "€12–18 ($12.84–19.27)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12.84,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Dinner on the main squares.** Eat the *menú del día* (set lunch) instead: three courses for about €12–18 ($12.84–19.27) on weekdays.",
+   "section": "What to skip or pay for carefully"
+  },
+  "32": {
+   "kind": "lu",
+   "text": "€12–18 ($12.84–19.27)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12.84,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "## A one-day Madrid route for about €12–18 ($12.84–19.27)",
+   "section": "A one-day Madrid route for about "
+  },
+  "33": {
+   "kind": "lu",
+   "text": "€12–18 ($12.84–19.27)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12.84,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: walk from Puerta del Sol to Plaza Mayor and the outside of the Royal Palace, all free. Midday: a set lunch, the only thing you pay for (€12–18 ($12.84–19.27)). Afternoon: Retiro Park and its lake. Evening: join the Prado queue half an hour before the free hours start. Everything is within walking distance.",
+   "section": "A one-day Madrid route for about €12–18 ($12.84–19.27)"
+  },
+  "34": {
+   "kind": "lu",
+   "text": "€28 ($30)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Buying train tickets on the day.** Madrid to Seville starts at about €28 ($30) early and can reach €75 ($80) at the station.",
+   "section": "Common mistakes"
+  },
+  "35": {
+   "kind": "lu",
+   "text": "€75 ($80)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 80,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Buying train tickets on the day.** Madrid to Seville starts at about €28 ($30) early and can reach €75 ($80) at the station.",
+   "section": "Common mistakes"
+  },
+  "36": {
+   "kind": "lu",
+   "text": "€26 ($28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**What is the number one attraction in Spain?** The Sagrada Família in Barcelona, with more than 4.8 million visitors in 2025, the most of any monument in the country. A ticket is €26 ($28) on the official site.",
+   "section": "Frequently asked questions"
+  },
+  "37": {
+   "kind": "u",
+   "text": "$421–670",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 421,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 670,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is 7 days enough to visit Spain?** Yes, for three cities on one train line, such as Barcelona, Madrid and Seville. A week on that route costs about $421–670 on a tight budget, flights excluded. <a href=\"/tools/trip-cost-radar.html?d=spain&n=6&t=2\" data-astro-reload>See what 7 days cost for you on the Trip Cost Radar</a>.",
+   "section": "Frequently asked questions"
+  },
+  "38": {
+   "kind": "u",
+   "text": "$51–93",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 51,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 93,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Spain expensive to visit?** Not by Western European standards. Plan about $51–93 a day on a tight budget and $116–259 at mid-range, flights excluded. Barcelona and the islands in summer are the dear parts.",
+   "section": "Frequently asked questions"
+  },
+  "39": {
+   "kind": "u",
+   "text": "$116–259",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 116,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 259,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Spain expensive to visit?** Not by Western European standards. Plan about $51–93 a day on a tight budget and $116–259 at mid-range, flights excluded. Barcelona and the islands in summer are the dear parts.",
+   "section": "Frequently asked questions"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "€15–25 ($16–27)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**What is the cheapest city to visit in Spain?** Granada is one of the cheapest big names: dorm beds run about €15–25 ($16–27), and a free tapa comes with each drink in most bars.",
+   "section": "Frequently asked questions"
+  },
+  "41": {
+   "kind": "lu",
+   "text": "€165.27 ($177)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 165.27,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 177,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much should you budget for sights in Spain?** The tickets in the table above cost about €165.27 ($177) in all, transport excluded, or about €135.27 ($145) if you use the free hours at the Prado and the Mezquita. <a href=\"/tools/trip-cost-radar.html?d=spain&n=9&t=1\" data-astro-reload>Add your days and beds on the Radar</a>.",
+   "section": "Frequently asked questions"
+  },
+  "42": {
+   "kind": "lu",
+   "text": "€135.27 ($145)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 135.27,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 145,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much should you budget for sights in Spain?** The tickets in the table above cost about €165.27 ($177) in all, transport excluded, or about €135.27 ($145) if you use the free hours at the Prado and the Mezquita. <a href=\"/tools/trip-cost-radar.html?d=spain&n=9&t=1\" data-astro-reload>Add your days and beds on the Radar</a>.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "28 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)"
+  }
+ }
+}

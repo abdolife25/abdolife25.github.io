@@ -104,6 +104,8 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **Islands next:** [where to stay in the Balearic Islands on a budget](/where-to-stay-balearic-islands.html) picks the cheapest bases in Mallorca, Ibiza and Menorca. On the coast, see the [things to do in Valencia and Alicante](/things-to-do-in-valencia-alicante.html) ranked by value.
 
+**What to see:** the [best things to do in Spain](/best-things-to-do-in-spain.html) with ticket prices and free hours, and [things to do in Andalusia](/things-to-do-in-andalusia.html) with a 7-day route by train.
+
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Spain?** About {{p:53}} for a tight budget with dorm beds and {{p:54}} at mid-range, excluding flights, based on the Barcelona, Madrid and Seville route above.

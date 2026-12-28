@@ -70,7 +70,7 @@ Morning: a taxi or colectivo to Ek Balam for opening ({{p:37}}, {{p:38}}) or, fo
 
 ## Planning your Yucatán trip
 
-For a full budget, see our [Mexico trip cost guide](/mexico-trip-cost.html) and, for the beach side, our [Cancún and Riviera Maya trip cost guide](/cancun-riviera-maya-trip-cost.html). You can browse more [Mexico guides](/tags/mexico.html) or all [Americas guides](/tags/americas.html).
+For the whole country ranked by value, see the [best things to do in Mexico](/best-things-to-do-in-mexico.html). For a full budget, see our [Mexico trip cost guide](/mexico-trip-cost.html) and, for the beach side, our [Cancún and Riviera Maya trip cost guide](/cancun-riviera-maya-trip-cost.html). You can browse more [Mexico guides](/tags/mexico.html) or all [Americas guides](/tags/americas.html).
 
 ## Frequently asked questions
 

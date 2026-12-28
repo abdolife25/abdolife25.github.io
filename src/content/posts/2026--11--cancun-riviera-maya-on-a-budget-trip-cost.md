@@ -94,7 +94,7 @@ September and October are the cheapest months, about 25–40% below peak, but th
 
 ## Planning Cancún and the Riviera Maya from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Mexican immigration page before you book. Use bank ATMs rather than airport exchange kiosks. Our [Mexico trip cost guide](/mexico-trip-cost.html) covers Mexico City and Oaxaca, our [Yucatán things to do guide](/things-to-do-in-yucatan-colonial-cities.html) covers the ruins and cenotes inland, and our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest. You can browse more [Mexico guides](/tags/mexico.html) or all [Americas guides](/tags/americas.html).
+For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Mexican immigration page before you book. Use bank ATMs rather than airport exchange kiosks. Our [Mexico trip cost guide](/mexico-trip-cost.html) covers Mexico City and Oaxaca, the [best things to do in Mexico](/best-things-to-do-in-mexico.html) ranks the big sights by value, our [Yucatán things to do guide](/things-to-do-in-yucatan-colonial-cities.html) covers the ruins and cenotes inland, and our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest. You can browse more [Mexico guides](/tags/mexico.html) or all [Americas guides](/tags/americas.html).
 
 ## Frequently asked questions
 

@@ -98,6 +98,8 @@ August, September and October are the cheapest months for beds, with dorm prices
 
 For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Mexican immigration page before you book. Use bank ATMs rather than airport exchange kiosks, which can sit 8–15% below the mid-market rate. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Mexico guides](/tags/mexico.html) or all [Americas guides](/tags/americas.html).
 
+**What to see:** the [best things to do in Mexico](/best-things-to-do-in-mexico.html), ranked by value with entry fees and safety notes by state.
+
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Mexico?** About {{p:59}} for a tight budget with dorm beds and {{p:60}} at mid-range, excluding flights, based on the Mexico City and Oaxaca route above.

@@ -120,7 +120,7 @@ Morning: the Central Market and the Silk Exchange ({{p:34}}). Midday: the Serran
 
 ## Planning your trip
 
-Our [Spain trip cost guide](/spain-trip-cost.html) prices food, trains and beds for a full week. From Valencia and Dénia, ferries cross to the islands: see the [Balearic Islands trip cost guide](/balearic-islands-trip-cost.html). If you would rather have everything included, compare [all-inclusive resorts in Spain](/spain-all-inclusive-resorts.html).
+Our [Spain trip cost guide](/spain-trip-cost.html) prices food, trains and beds for a full week. For the rest of the country, see the [best things to do in Spain](/best-things-to-do-in-spain.html) and [things to do in Andalusia](/things-to-do-in-andalusia.html). From Valencia and Dénia, ferries cross to the islands: see the [Balearic Islands trip cost guide](/balearic-islands-trip-cost.html). If you would rather have everything included, compare [all-inclusive resorts in Spain](/spain-all-inclusive-resorts.html).
 
 ## Frequently asked questions
 

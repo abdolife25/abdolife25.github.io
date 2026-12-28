@@ -1,0 +1,1130 @@
+{
+ "post": "2026--12--best-things-to-do-in-mexico",
+ "path": "/best-things-to-do-in-mexico.html",
+ "currency": "MXN",
+ "fx": {
+  "usdPerLocal": 0.05025125628140704,
+  "text": "about 19.9 pesos to $1 (the ECB reference rate on 14 December)",
+  "date": "2026-12-28"
+ },
+ "checked": "2026-12-28",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "210 pesos ($10.55)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 210,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Mexico charges foreign visitors 210 pesos ($10.55) at Teotihuacán and 697 pesos ($35) at Chichén Itzá, so the most famous ruin in the country costs more than three times the biggest one.",
+   "section": ""
+  },
+  "2": {
+   "kind": "lu",
+   "text": "697 pesos ($35)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 697,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Mexico charges foreign visitors 210 pesos ($10.55) at Teotihuacán and 697 pesos ($35) at Chichén Itzá, so the most famous ruin in the country costs more than three times the biggest one.",
+   "section": ""
+  },
+  "3": {
+   "kind": "lu",
+   "text": "210 pesos ($10.55)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 210,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Mexico are cheap by any standard: Mexico City's historic centre is free, the Anthropology Museum, Teotihuacán and Monte Albán are 210 pesos ($10.55) each, and you can swim in the Bacalar lagoon from a public pier for nothing. The expensive day is Chichén Itzá, at 697 pesos ($35).**",
+   "section": ""
+  },
+  "4": {
+   "kind": "lu",
+   "text": "697 pesos ($35)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 697,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Mexico are cheap by any standard: Mexico City's historic centre is free, the Anthropology Museum, Teotihuacán and Monte Albán are 210 pesos ($10.55) each, and you can swim in the Bacalar lagoon from a public pier for nothing. The expensive day is Chichén Itzá, at 697 pesos ($35).**",
+   "section": ""
+  },
+  "5": {
+   "kind": "lu",
+   "text": "210 pesos ($10.55)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 210,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Teotihuacán pyramids | Day trip from Mexico City | 210 pesos ($10.55) + bus 120 pesos ($6.03) return | Half a day |",
+   "section": "The best things to do in Mexico, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 3,
+    "col": 3,
+    "label": "2",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "6": {
+   "kind": "lu",
+   "text": "120 pesos ($6.03)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 120,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6.03,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Teotihuacán pyramids | Day trip from Mexico City | 210 pesos ($10.55) + bus 120 pesos ($6.03) return | Half a day |",
+   "section": "The best things to do in Mexico, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 3,
+    "col": 3,
+    "label": "2",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "lu",
+   "text": "210 pesos ($10.55)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 210,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | National Museum of Anthropology | Mexico City | 210 pesos ($10.55) | Half a day |",
+   "section": "The best things to do in Mexico, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 4,
+    "col": 3,
+    "label": "3",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "lu",
+   "text": "210 pesos ($10.55)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 210,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Monte Albán | Oaxaca | 210 pesos ($10.55) | Half a day |",
+   "section": "The best things to do in Mexico, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 5,
+    "col": 3,
+    "label": "4",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "lu",
+   "text": "70–90 pesos ($3.52–4.52)",
+   "tpl": "{0}–{1} pesos (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 90,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.52,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.52,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 6 | Hierve el Agua | Near Oaxaca | 70–90 pesos ($3.52–4.52) | Half a day |",
+   "section": "The best things to do in Mexico, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 7,
+    "col": 3,
+    "label": "6",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "u",
+   "text": "$32",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 32,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 7 | Isla Mujeres | Off Cancún | Beach free; ferry about $32 return | A day |",
+   "section": "The best things to do in Mexico, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 8,
+    "col": 3,
+    "label": "7",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "lu",
+   "text": "750 pesos ($38)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 750,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 8 | Xochimilco canals | Mexico City | 750 pesos ($38) an hour for the whole boat | 2–3 hours |",
+   "section": "The best things to do in Mexico, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 9,
+    "col": 3,
+    "label": "8",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "lu",
+   "text": "265 pesos ($13.32)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 265,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13.32,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 9 | Tulum ruins | Tulum | 265 pesos ($13.32) | 2 hours |",
+   "section": "The best things to do in Mexico, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 10,
+    "col": 3,
+    "label": "9",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "lu",
+   "text": "697 pesos ($35)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 697,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 10 | Chichén Itzá | Yucatán | 697 pesos ($35) | Half a day |",
+   "section": "The best things to do in Mexico, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 11,
+    "col": 3,
+    "label": "10",
+    "head": [
+     "Rank",
+     "What",
+     "Where",
+     "Cost",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "lu",
+   "text": "5 pesos ($0.25)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.25,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. The historic centre of Mexico City.** One of the largest squares in the world, a cathedral that is slowly sinking, and the remains of the Aztec Templo Mayor beside it. Walking around costs nothing, and you can look down on the ruins from the street. The metro is 5 pesos ($0.25) a ride.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "15": {
+   "kind": "lu",
+   "text": "60 pesos ($3.02)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 60,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.02,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Teotihuacán.** Buses leave Mexico City's northern terminal every 15 to 20 minutes, take about an hour and cost 60 pesos ($3.02) each way. The ticket is 210 pesos ($10.55). You can no longer climb the Pyramid of the Sun, and only the first level of the Pyramid of the Moon is open. Arrive at 8:00, before the heat and the coach groups.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "210 pesos ($10.55)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 210,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Teotihuacán.** Buses leave Mexico City's northern terminal every 15 to 20 minutes, take about an hour and cost 60 pesos ($3.02) each way. The ticket is 210 pesos ($10.55). You can no longer climb the Pyramid of the Sun, and only the first level of the Pyramid of the Moon is open. Arrive at 8:00, before the heat and the coach groups.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "210 pesos ($10.55)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 210,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. The National Museum of Anthropology, Mexico City.** The Aztec Sun Stone, a full-size Maya tomb and one hall for each culture. It is 210 pesos ($10.55) and closed on Mondays. See it before the ruins and the ruins make more sense.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "210 pesos ($10.55)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 210,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. Monte Albán, Oaxaca.** A Zapotec city on a flattened mountaintop, 20 to 30 minutes from Oaxaca's centre. The ticket is 210 pesos ($10.55), and the site is quieter than any ruin near Cancún.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "25–140 pesos ($1.26–7.04)",
+   "tpl": "{0}–{1} pesos (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 140,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.26,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.04,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. Bacalar.** A freshwater lagoon in seven shades of blue near the border with Belize. Several town piers are free. Private swimming clubs and cenotes (natural pools) charge 25–140 pesos ($1.26–7.04), and a shared boat starts at about $25. Do not wear sunscreen in the water: the lagoon's living rocks, the stromatolites, are fragile.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "20": {
+   "kind": "u",
+   "text": "$25",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. Bacalar.** A freshwater lagoon in seven shades of blue near the border with Belize. Several town piers are free. Private swimming clubs and cenotes (natural pools) charge 25–140 pesos ($1.26–7.04), and a shared boat starts at about $25. Do not wear sunscreen in the water: the lagoon's living rocks, the stromatolites, are fragile.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "50–70 pesos ($2.51–3.52)",
+   "tpl": "{0}–{1} pesos (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.51,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.52,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Hierve el Agua.** Mineral pools on the edge of a cliff, above a \"waterfall\" made of stone. Entry is 50–70 pesos ($2.51–3.52) plus a 20 pesos ($1.01) road fee, paid in cash to the village. Without a car, take a bus to Mitla and a shared truck up the hill.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "20 pesos ($1.01)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.01,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Hierve el Agua.** Mineral pools on the edge of a cliff, above a \"waterfall\" made of stone. Entry is 50–70 pesos ($2.51–3.52) plus a 20 pesos ($1.01) road fee, paid in cash to the village. Without a car, take a bus to Mitla and a shared truck up the hill.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "23": {
+   "kind": "u",
+   "text": "$32",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 32,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Isla Mujeres.** The easiest beach escape from Cancún. Playa Norte is public, shallow and free. The ferry is the main cost, at about $32 return.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "750 pesos ($38)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 750,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Xochimilco.** Painted boats on canals dug before the Spanish came. The official price is 750 pesos ($38) an hour for the whole boat, which holds up to 18 people. Shared by six, two hours costs 250 pesos ($12.56) each. If someone quotes that price per person, walk to the next pier.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "250 pesos ($12.56)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 250,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12.56,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Xochimilco.** Painted boats on canals dug before the Spanish came. The official price is 750 pesos ($38) an hour for the whole boat, which holds up to 18 people. Shared by six, two hours costs 250 pesos ($12.56) each. If someone quotes that price per person, walk to the next pier.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "265 pesos ($13.32)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 265,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13.32,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. The Tulum ruins.** Small ruins with a very big view. Since July 2026 foreign visitors pay one combined fee of 265 pesos ($13.32) for the park and the ruins. Many older guides still quote 210 pesos ($10.55), or much higher totals from before the change.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "210 pesos ($10.55)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 210,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. The Tulum ruins.** Small ruins with a very big view. Since July 2026 foreign visitors pay one combined fee of 265 pesos ($13.32) for the park and the ruins. Many older guides still quote 210 pesos ($10.55), or much higher totals from before the change.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "697 pesos ($35)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 697,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**10. Chichén Itzá.** The 697 pesos ($35) is two fees in one: 105 pesos ($5.28) for the national institute and 592 pesos ($30) for the state of Yucatán. It is still worth seeing once. Sleep in Valladolid and be at the gate at 8:00, before the buses from Cancún arrive. Our [Yucatán guide](/things-to-do-in-yucatan-colonial-cities.html) has the cheaper ruins and cenotes nearby.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "29": {
+   "kind": "lu",
+   "text": "105 pesos ($5.28)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 105,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.28,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**10. Chichén Itzá.** The 697 pesos ($35) is two fees in one: 105 pesos ($5.28) for the national institute and 592 pesos ($30) for the state of Yucatán. It is still worth seeing once. Sleep in Valladolid and be at the gate at 8:00, before the buses from Cancún arrive. Our [Yucatán guide](/things-to-do-in-yucatan-colonial-cities.html) has the cheaper ruins and cenotes nearby.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "30": {
+   "kind": "lu",
+   "text": "592 pesos ($30)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 592,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 30,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**10. Chichén Itzá.** The 697 pesos ($35) is two fees in one: 105 pesos ($5.28) for the national institute and 592 pesos ($30) for the state of Yucatán. It is still worth seeing once. Sleep in Valladolid and be at the gate at 8:00, before the buses from Cancún arrive. Our [Yucatán guide](/things-to-do-in-yucatan-colonial-cities.html) has the cheaper ruins and cenotes nearby.",
+   "section": "The best things to do in Mexico, ranked by value"
+  },
+  "31": {
+   "kind": "lu",
+   "text": "435 pesos ($22)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 435,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Palenque (Chiapas).** Superb jungle ruins, 435 pesos ($22) with the park fee.",
+   "section": "Check the safety advice before you add these"
+  },
+  "32": {
+   "kind": "lu",
+   "text": "320 pesos ($16.08)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 320,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.08,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "## A one-day Mexico City route for about 320 pesos ($16.08)",
+   "section": "A one-day Mexico City route for about "
+  },
+  "33": {
+   "kind": "lu",
+   "text": "5 pesos ($0.25)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.25,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Zócalo and the cathedral, free. Late morning: the metro (5 pesos ($0.25)) to Chapultepec for the Anthropology Museum (210 pesos ($10.55)). Lunch: five street tacos (about 100 pesos ($5.03)). Afternoon: a walk in Chapultepec park, then the metro back (5 pesos ($0.25)). Swap the museum for Teotihuacán on a second day.",
+   "section": "A one-day Mexico City route for about 320 pesos ($16.08)"
+  },
+  "34": {
+   "kind": "lu",
+   "text": "210 pesos ($10.55)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 210,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.55,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Zócalo and the cathedral, free. Late morning: the metro (5 pesos ($0.25)) to Chapultepec for the Anthropology Museum (210 pesos ($10.55)). Lunch: five street tacos (about 100 pesos ($5.03)). Afternoon: a walk in Chapultepec park, then the metro back (5 pesos ($0.25)). Swap the museum for Teotihuacán on a second day.",
+   "section": "A one-day Mexico City route for about 320 pesos ($16.08)"
+  },
+  "35": {
+   "kind": "lu",
+   "text": "100 pesos ($5.03)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.03,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Zócalo and the cathedral, free. Late morning: the metro (5 pesos ($0.25)) to Chapultepec for the Anthropology Museum (210 pesos ($10.55)). Lunch: five street tacos (about 100 pesos ($5.03)). Afternoon: a walk in Chapultepec park, then the metro back (5 pesos ($0.25)). Swap the museum for Teotihuacán on a second day.",
+   "section": "A one-day Mexico City route for about 320 pesos ($16.08)"
+  },
+  "36": {
+   "kind": "lu",
+   "text": "5 pesos ($0.25)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.25,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Zócalo and the cathedral, free. Late morning: the metro (5 pesos ($0.25)) to Chapultepec for the Anthropology Museum (210 pesos ($10.55)). Lunch: five street tacos (about 100 pesos ($5.03)). Afternoon: a walk in Chapultepec park, then the metro back (5 pesos ($0.25)). Swap the museum for Teotihuacán on a second day.",
+   "section": "A one-day Mexico City route for about 320 pesos ($16.08)"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "966 pesos ($49)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 966,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 49,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Trying to join Mexico City, Oaxaca and Cancún by bus in one week.** Mexico City to Oaxaca is about 6 hours and from 966 pesos ($49), and Cancún needs a flight.",
+   "section": "Common mistakes"
+  },
+  "38": {
+   "kind": "u",
+   "text": "$500",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 500,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How long will $500 last in Mexico?** About 7 to 12 days on a tight budget of $41–73 a day, flights not included. In Cancún and Tulum in high season, count on the shorter end. <a href=\"/tools/trip-cost-radar.html?d=mexico&n=6&t=2\" data-astro-reload>Set your days and see the total on the Trip Cost Radar</a>.",
+   "section": "Frequently asked questions"
+  },
+  "39": {
+   "kind": "u",
+   "text": "$41–73",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 41,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 73,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How long will $500 last in Mexico?** About 7 to 12 days on a tight budget of $41–73 a day, flights not included. In Cancún and Tulum in high season, count on the shorter end. <a href=\"/tools/trip-cost-radar.html?d=mexico&n=6&t=2\" data-astro-reload>Set your days and see the total on the Trip Cost Radar</a>.",
+   "section": "Frequently asked questions"
+  },
+  "40": {
+   "kind": "u",
+   "text": "$100",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How far does $100 go in Mexico?** One to two full days with a dorm bed, street food, local transport and a ruin. At mid-range, about one day.",
+   "section": "Frequently asked questions"
+  },
+  "41": {
+   "kind": "u",
+   "text": "$5",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is $5 a lot in Mexico?** It buys lunch. Five dollars is about 100 pesos: five street tacos at 15–20 pesos ($0.75–1.01) each, or a set lunch in a market.",
+   "section": "Frequently asked questions"
+  },
+  "42": {
+   "kind": "l",
+   "text": "100 pesos",
+   "tpl": "{0} pesos",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is $5 a lot in Mexico?** It buys lunch. Five dollars is about 100 pesos: five street tacos at 15–20 pesos ($0.75–1.01) each, or a set lunch in a market.",
+   "section": "Frequently asked questions"
+  },
+  "43": {
+   "kind": "lu",
+   "text": "15–20 pesos ($0.75–1.01)",
+   "tpl": "{0}–{1} pesos (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 0.75,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.01,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is $5 a lot in Mexico?** It buys lunch. Five dollars is about 100 pesos: five street tacos at 15–20 pesos ($0.75–1.01) each, or a set lunch in a market.",
+   "section": "Frequently asked questions"
+  },
+  "44": {
+   "kind": "lu",
+   "text": "697 pesos ($35)",
+   "tpl": "{0} pesos (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 697,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does Chichén Itzá cost?** 697 pesos ($35) for foreign adults in 2026, both fees included.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "28 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about 19.9 pesos to $1 (the ECB reference rate on 14 December)"
+  }
+ }
+}

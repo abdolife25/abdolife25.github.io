@@ -718,5 +718,47 @@
    "Palace of Parliament"
   ],
   "url": "https://www.tiqets.com/en/palace-of-the-parliament-tickets-l147020/?partner=voyagelo-192223"
+ },
+ "seville-cathedral": {
+  "name": "Seville Cathedral and the Giralda",
+  "city": "Seville",
+  "country": "es",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/seville-cathedral-tickets-l146312/?partner=voyagelo-192223"
+ },
+ "caminito-del-rey": {
+  "name": "Caminito del Rey",
+  "city": "El Chorro",
+  "country": "es",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/caminito-del-rey-tickets-l172573/?partner=voyagelo-192223"
+ },
+ "guggenheim-bilbao": {
+  "name": "Guggenheim Museum Bilbao",
+  "city": "Bilbao",
+  "country": "es",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/guggenheim-museum-bilbao-tickets-l146674/?partner=voyagelo-192223"
+ },
+ "teide": {
+  "name": "Mount Teide tours and cable car",
+  "city": "Tenerife",
+  "country": "ic",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/volcano-teide-national-park-tickets-l168746/?partner=voyagelo-192223"
+ },
+ "toledo-segovia-day-trip": {
+  "name": "Toledo and Segovia day trip",
+  "city": "Madrid",
+  "country": "es",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/madrid-attractions-c66254/tickets-for-toledo-segovia-day-trip-from-madrid-p1087906/?partner=voyagelo-192223"
+ },
+ "anthropology-museum": {
+  "name": "National Museum of Anthropology",
+  "city": "Mexico City",
+  "country": "mx",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/museo-nacional-de-antropologia-tickets-l147108/?partner=voyagelo-192223"
  }
 }
