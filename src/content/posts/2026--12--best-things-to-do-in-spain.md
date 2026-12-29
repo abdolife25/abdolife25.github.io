@@ -143,7 +143,7 @@ Morning: walk from Puerta del Sol to Plaza Mayor and the outside of the Royal Pa
 
 ## Planning your trip
 
-The [Spain trip cost guide](/spain-trip-cost.html) prices beds, food and trains for a full week. For the south, read [things to do in Andalusia](/things-to-do-in-andalusia.html). For the islands, start with the [best beaches in Mallorca, Ibiza and Menorca](/best-beaches-mallorca-ibiza-menorca.html).
+The [Spain trip cost guide](/spain-trip-cost.html) prices beds, food and trains for a full week. For the south, read [things to do in Andalusia](/things-to-do-in-andalusia.html). For the islands, start with the [best beaches in Mallorca, Ibiza and Menorca](/best-beaches-mallorca-ibiza-menorca.html). Going deeper: [things to do in Barcelona](/things-to-do-in-barcelona.html) and [the Basque Country and northern Spain](/things-to-do-in-basque-country-northern-spain.html).
 
 ## Frequently asked questions
 

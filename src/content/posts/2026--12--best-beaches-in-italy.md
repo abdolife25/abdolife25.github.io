@@ -140,7 +140,7 @@ Take the 06:30 or a mid-morning SITA bus from Sorrento to Positano for {{p:52}},
 
 ## Planning your trip
 
-For daily costs, trains and beds across Italy, see our [Italy trip cost guide](/italy-trip-cost.html). If you have a bonus to spend, our [all-inclusive resorts in Italy](/italy-all-inclusive-resorts.html) are splurge picks, mostly on Sicily's beaches. Flights to Olbia, Alghero, Palermo or Lampedusa often connect through Rome or Milan; if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-beaches-in-italy) can check whether you are owed money.
+For daily costs, trains and beds across Italy, see our [Italy trip cost guide](/italy-trip-cost.html). If you have a bonus to spend, our [all-inclusive resorts in Italy](/italy-all-inclusive-resorts.html) are splurge picks, mostly on Sicily's beaches. Flights to Olbia, Alghero, Palermo or Lampedusa often connect through Rome or Milan; if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-beaches-in-italy) can check whether you are owed money. Around the Puglia beaches, see the [best things to do in Puglia](/things-to-do-in-puglia.html) by train and bus.
 
 **Staying on the coast:** [where to stay on the Amalfi Coast on a budget](/where-to-stay-amalfi-coast.html) compares Sorrento, Naples and Positano, and the [best time to visit Italy](/best-time-to-visit-italy.html) shows when the beaches are warm but cheaper.
 

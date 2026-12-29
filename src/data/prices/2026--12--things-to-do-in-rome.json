@@ -1,0 +1,1234 @@
+{
+ "post": "2026--12--things-to-do-in-rome",
+ "path": "/things-to-do-in-rome.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0704,
+  "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)",
+  "date": "2026-12-29"
+ },
+ "checked": "2026-12-29",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "€88 ($94)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 88,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 94,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Rome's five big tickets cost €88 ($94) together. On the first Sunday of the month, four of them are free.",
+   "section": ""
+  },
+  "2": {
+   "kind": "l",
+   "text": "€18",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best free things to do in Rome are St Peter's Basilica, the Trevi Fountain seen from the square, Piazza Navona, the Appian Way and the churches that hang Caravaggios on their walls. Worth paying for: the Colosseum and Forum (€18, $19.27), the Pantheon (€7, $7.49) and the Borghese Gallery (€18, $19.27). The Vatican Museums go up to €22 ($24) on 1 January 2027, plus €5 ($5.35) to book.**",
+   "section": ""
+  },
+  "3": {
+   "kind": "u",
+   "text": "$19.27",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best free things to do in Rome are St Peter's Basilica, the Trevi Fountain seen from the square, Piazza Navona, the Appian Way and the churches that hang Caravaggios on their walls. Worth paying for: the Colosseum and Forum (€18, $19.27), the Pantheon (€7, $7.49) and the Borghese Gallery (€18, $19.27). The Vatican Museums go up to €22 ($24) on 1 January 2027, plus €5 ($5.35) to book.**",
+   "section": ""
+  },
+  "4": {
+   "kind": "l",
+   "text": "€7",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best free things to do in Rome are St Peter's Basilica, the Trevi Fountain seen from the square, Piazza Navona, the Appian Way and the churches that hang Caravaggios on their walls. Worth paying for: the Colosseum and Forum (€18, $19.27), the Pantheon (€7, $7.49) and the Borghese Gallery (€18, $19.27). The Vatican Museums go up to €22 ($24) on 1 January 2027, plus €5 ($5.35) to book.**",
+   "section": ""
+  },
+  "5": {
+   "kind": "u",
+   "text": "$7.49",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 7.49,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best free things to do in Rome are St Peter's Basilica, the Trevi Fountain seen from the square, Piazza Navona, the Appian Way and the churches that hang Caravaggios on their walls. Worth paying for: the Colosseum and Forum (€18, $19.27), the Pantheon (€7, $7.49) and the Borghese Gallery (€18, $19.27). The Vatican Museums go up to €22 ($24) on 1 January 2027, plus €5 ($5.35) to book.**",
+   "section": ""
+  },
+  "6": {
+   "kind": "l",
+   "text": "€18",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best free things to do in Rome are St Peter's Basilica, the Trevi Fountain seen from the square, Piazza Navona, the Appian Way and the churches that hang Caravaggios on their walls. Worth paying for: the Colosseum and Forum (€18, $19.27), the Pantheon (€7, $7.49) and the Borghese Gallery (€18, $19.27). The Vatican Museums go up to €22 ($24) on 1 January 2027, plus €5 ($5.35) to book.**",
+   "section": ""
+  },
+  "7": {
+   "kind": "u",
+   "text": "$19.27",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best free things to do in Rome are St Peter's Basilica, the Trevi Fountain seen from the square, Piazza Navona, the Appian Way and the churches that hang Caravaggios on their walls. Worth paying for: the Colosseum and Forum (€18, $19.27), the Pantheon (€7, $7.49) and the Borghese Gallery (€18, $19.27). The Vatican Museums go up to €22 ($24) on 1 January 2027, plus €5 ($5.35) to book.**",
+   "section": ""
+  },
+  "8": {
+   "kind": "lu",
+   "text": "€22 ($24)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best free things to do in Rome are St Peter's Basilica, the Trevi Fountain seen from the square, Piazza Navona, the Appian Way and the churches that hang Caravaggios on their walls. Worth paying for: the Colosseum and Forum (€18, $19.27), the Pantheon (€7, $7.49) and the Borghese Gallery (€18, $19.27). The Vatican Museums go up to €22 ($24) on 1 January 2027, plus €5 ($5.35) to book.**",
+   "section": ""
+  },
+  "9": {
+   "kind": "lu",
+   "text": "€5 ($5.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best free things to do in Rome are St Peter's Basilica, the Trevi Fountain seen from the square, Piazza Navona, the Appian Way and the churches that hang Caravaggios on their walls. Worth paying for: the Colosseum and Forum (€18, $19.27), the Pantheon (€7, $7.49) and the Borghese Gallery (€18, $19.27). The Vatican Museums go up to €22 ($24) on 1 January 2027, plus €5 ($5.35) to book.**",
+   "section": ""
+  },
+  "10": {
+   "kind": "lu",
+   "text": "€17 ($18.20)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 18.2,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | St Peter's Basilica | Free; dome from €17 ($18.20) | Always | 1–2 hours |",
+   "section": "The best things to do in Rome, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 2,
+    "col": 2,
+    "label": "1",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Free when",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "lu",
+   "text": "€2 ($2.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 2 | Trevi Fountain, Piazza Navona and the Spanish Steps | Free; €2 ($2.14) to stand at the Trevi basin | After 22:00 | 2 hours |",
+   "section": "The best things to do in Rome, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 3,
+    "col": 2,
+    "label": "2",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Free when",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "lu",
+   "text": "€18 ($19.27)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Colosseum, Roman Forum and Palatine | €18 ($19.27) | First Sunday of the month | Half a day |",
+   "section": "The best things to do in Rome, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "4",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Free when",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "lu",
+   "text": "€7 ($7.49)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.49,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Pantheon | €7 ($7.49) | First Sunday of the month | 45 minutes |",
+   "section": "The best things to do in Rome, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 6,
+    "col": 2,
+    "label": "5",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Free when",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "lu",
+   "text": "€18 ($19.27)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 8 | Borghese Gallery | €18 ($19.27); last slot €13 ($13.92) | First Sunday, booking needed | 2 hours |",
+   "section": "The best things to do in Rome, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 9,
+    "col": 2,
+    "label": "8",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Free when",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "15": {
+   "kind": "lu",
+   "text": "€13 ($13.92)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13.92,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 8 | Borghese Gallery | €18 ($19.27); last slot €13 ($13.92) | First Sunday, booking needed | 2 hours |",
+   "section": "The best things to do in Rome, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 9,
+    "col": 2,
+    "label": "8",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Free when",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€22 ($24)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 9 | Vatican Museums and Sistine Chapel | €22 ($24), or €27 ($29) booked online | Last Sunday of the month | Half a day |",
+   "section": "The best things to do in Rome, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 10,
+    "col": 2,
+    "label": "9",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Free when",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€27 ($29)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 9 | Vatican Museums and Sistine Chapel | €22 ($24), or €27 ($29) booked online | Last Sunday of the month | Half a day |",
+   "section": "The best things to do in Rome, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 10,
+    "col": 2,
+    "label": "9",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Free when",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€18 ($19)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 10 | Castel Sant'Angelo | About €18 ($19) | First Sunday of the month | 1–2 hours |",
+   "section": "The best things to do in Rome, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 11,
+    "col": 2,
+    "label": "10",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Free when",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€17 ($18.20)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 18.2,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. St Peter's Basilica.** The largest church in the world, with Michelangelo's *Pietà* just inside on the right. Entry is free. The queue is for the security check, so come before 8:30 or after 16:00. Climbing the dome costs €17 ($18.20) by the stairs or €22 ($24) with the lift for the first part. Shoulders and knees must be covered.",
+   "section": "The best things to do in Rome, ranked by value"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€22 ($24)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. St Peter's Basilica.** The largest church in the world, with Michelangelo's *Pietà* just inside on the right. Entry is free. The queue is for the security check, so come before 8:30 or after 16:00. Climbing the dome costs €17 ($18.20) by the stairs or €22 ($24) with the lift for the first part. Shoulders and knees must be covered.",
+   "section": "The best things to do in Rome, ranked by value"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€2 ($2.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. Trevi, Navona and the Spanish Steps.** All three are free to look at, and they sit within a 20-minute walk. Since February 2026 visitors pay €2 ($2.14) to go down to the edge of the Trevi basin, from 9:00 to 22:00 (from 11:30 on Mondays and Fridays). After 22:00 the edge is free again. Do not sit on the Spanish Steps: the police move people on and can fine them.",
+   "section": "The best things to do in Rome, ranked by value"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€18 ($19.27)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. The Colosseum, Forum and Palatine.** One €18 ($19.27) ticket covers all three for 24 hours, with one entry to each part. Official tickets go on sale 30 days ahead, and morning slots go first. Do the Forum and the Palatine as well: they are included, and they are where most of the city actually was.",
+   "section": "The best things to do in Rome, ranked by value"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€5 ($5.35)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.35,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. The Pantheon.** A Roman temple with its dome intact after 1,900 years, and a hole in the roof that lets in the rain. It went from €5 ($5.35) to €7 ($7.49) in July 2026. It is still the best short stop in the city.",
+   "section": "The best things to do in Rome, ranked by value"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "€7 ($7.49)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7.49,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. The Pantheon.** A Roman temple with its dome intact after 1,900 years, and a hole in the roof that lets in the rain. It went from €5 ($5.35) to €7 ($7.49) in July 2026. It is still the best short stop in the city.",
+   "section": "The best things to do in Rome, ranked by value"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€18 ($19.27)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. The Borghese Gallery.** Bernini's best sculptures in a villa, with a limited number of visitors in each two-hour slot. It is €18 ($19.27), or €13 ($13.92) for the last slot of the day. You cannot walk in without a booking, even on free Sundays.",
+   "section": "The best things to do in Rome, ranked by value"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€13 ($13.92)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13.92,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. The Borghese Gallery.** Bernini's best sculptures in a villa, with a limited number of visitors in each two-hour slot. It is €18 ($19.27), or €13 ($13.92) for the last slot of the day. You cannot walk in without a booking, even on free Sundays.",
+   "section": "The best things to do in Rome, ranked by value"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "€22 ($24)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. The Vatican Museums.** The Sistine Chapel is at the end of a long, crowded walk. From 1 January 2027 the ticket is €22 ($24) at the door or €27 ($29) booked. It is worth it once, on a weekday morning or late afternoon. The last Sunday of the month is free, and very full.",
+   "section": "The best things to do in Rome, ranked by value"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "€27 ($29)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. The Vatican Museums.** The Sistine Chapel is at the end of a long, crowded walk. From 1 January 2027 the ticket is €22 ($24) at the door or €27 ($29) booked. It is worth it once, on a weekday morning or late afternoon. The last Sunday of the month is free, and very full.",
+   "section": "The best things to do in Rome, ranked by value"
+  },
+  "29": {
+   "kind": "lu",
+   "text": "€7.50 ($8.03)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8.03,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Four city museums are free for everyone, all year: the **Museo delle Mura** (you walk inside the ancient city walls), the **Museo di Casal de' Pazzi**, the **Museo della Repubblica Romana** and the **Casa Museo Alberto Moravia** (booking needed). Five others that older guides still call free, such as the Barracco and Napoleonic museums, have charged visitors €7.50 ($8.03) since February 2026.",
+   "section": "Free museums in Rome"
+  },
+  "30": {
+   "kind": "l",
+   "text": "€18",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 1, ancient Rome:** the Colosseum at opening, then the Forum and the Palatine (€18, $19.27). San Pietro in Vincoli for *Moses*. Sunset from the orange garden.",
+   "section": "Rome in 3 days"
+  },
+  "31": {
+   "kind": "u",
+   "text": "$19.27",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 1, ancient Rome:** the Colosseum at opening, then the Forum and the Palatine (€18, $19.27). San Pietro in Vincoli for *Moses*. Sunset from the orange garden.",
+   "section": "Rome in 3 days"
+  },
+  "32": {
+   "kind": "l",
+   "text": "€7",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 2, the centre:** the Pantheon (€7, $7.49), San Luigi dei Francesi, Piazza Navona, the Spanish Steps, and Trevi after dinner, when the edge is free.",
+   "section": "Rome in 3 days"
+  },
+  "33": {
+   "kind": "u",
+   "text": "$7.49",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 7.49,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 2, the centre:** the Pantheon (€7, $7.49), San Luigi dei Francesi, Piazza Navona, the Spanish Steps, and Trevi after dinner, when the edge is free.",
+   "section": "Rome in 3 days"
+  },
+  "34": {
+   "kind": "l",
+   "text": "€27",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 3, the Vatican:** St Peter's early, then the Vatican Museums (€27, $29 booked). Or skip the museums and take the Appian Way.",
+   "section": "Rome in 3 days"
+  },
+  "35": {
+   "kind": "u",
+   "text": "$29",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 3, the Vatican:** St Peter's early, then the Vatican Museums (€27, $29 booked). Or skip the museums and take the Appian Way.",
+   "section": "Rome in 3 days"
+  },
+  "36": {
+   "kind": "lu",
+   "text": "€52 ($56)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 52,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 56,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Tickets for all three days: €52 ($56). Without the Vatican Museums: €25 ($27).",
+   "section": "Rome in 3 days"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "€25 ($27)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Tickets for all three days: €52 ($56). Without the Vatican Museums: €25 ($27).",
+   "section": "Rome in 3 days"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "€1.50 ($1.61)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.61,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Ostia Antica.** The port city of ancient Rome, quieter than Pompeii and and the train there costs a normal €1.50 ($1.61) city ticket. The ruins themselves are paid.",
+   "section": "Places most visitors miss"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "€1.50 ($1.61)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.61,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Taxis inside the centre.** Almost everything here is within a 30-minute walk, and a metro ticket is €1.50 ($1.61).",
+   "section": "What is not worth your money"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "€36 ($39)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 36,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 39,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "## A one-day route for about €36 ($39)",
+   "section": "A one-day route for about "
+  },
+  "41": {
+   "kind": "l",
+   "text": "€18",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Colosseum, Forum and Palatine (€18, $19.27). Lunch: a plate of pasta (about €15, $16). Afternoon: walk to Piazza Navona by way of San Luigi dei Francesi and look at the Pantheon from the square. Evening: Trevi after 22:00. Add two metro rides (€3, $3.21).",
+   "section": "A one-day route for about €36 ($39)"
+  },
+  "42": {
+   "kind": "u",
+   "text": "$19.27",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 19.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Colosseum, Forum and Palatine (€18, $19.27). Lunch: a plate of pasta (about €15, $16). Afternoon: walk to Piazza Navona by way of San Luigi dei Francesi and look at the Pantheon from the square. Evening: Trevi after 22:00. Add two metro rides (€3, $3.21).",
+   "section": "A one-day route for about €36 ($39)"
+  },
+  "43": {
+   "kind": "l",
+   "text": "€15",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Colosseum, Forum and Palatine (€18, $19.27). Lunch: a plate of pasta (about €15, $16). Afternoon: walk to Piazza Navona by way of San Luigi dei Francesi and look at the Pantheon from the square. Evening: Trevi after 22:00. Add two metro rides (€3, $3.21).",
+   "section": "A one-day route for about €36 ($39)"
+  },
+  "44": {
+   "kind": "u",
+   "text": "$16",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Colosseum, Forum and Palatine (€18, $19.27). Lunch: a plate of pasta (about €15, $16). Afternoon: walk to Piazza Navona by way of San Luigi dei Francesi and look at the Pantheon from the square. Evening: Trevi after 22:00. Add two metro rides (€3, $3.21).",
+   "section": "A one-day route for about €36 ($39)"
+  },
+  "45": {
+   "kind": "l",
+   "text": "€3",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Colosseum, Forum and Palatine (€18, $19.27). Lunch: a plate of pasta (about €15, $16). Afternoon: walk to Piazza Navona by way of San Luigi dei Francesi and look at the Pantheon from the square. Evening: Trevi after 22:00. Add two metro rides (€3, $3.21).",
+   "section": "A one-day route for about €36 ($39)"
+  },
+  "46": {
+   "kind": "u",
+   "text": "$3.21",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 3.21,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: the Colosseum, Forum and Palatine (€18, $19.27). Lunch: a plate of pasta (about €15, $16). Afternoon: walk to Piazza Navona by way of San Luigi dei Francesi and look at the Pantheon from the square. Evening: Trevi after 22:00. Add two metro rides (€3, $3.21).",
+   "section": "A one-day route for about €36 ($39)"
+  },
+  "47": {
+   "kind": "u",
+   "text": "$100",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Stay near **Termini** for the lowest prices and the airport trains, in **Monti** to walk to the Colosseum, or in **Trastevere** for the evenings. Compare [hotels and private rooms in Rome](/go/h/rome.html?s=things-to-do-in-rome) (Booking.com) for your dates first: the cheapest room for two goes from about $100 a night in January to $152 in June. For a dorm bed, use the hostel list below.",
+   "section": "Where to sleep in Rome"
+  },
+  "48": {
+   "kind": "u",
+   "text": "$152",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 152,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Stay near **Termini** for the lowest prices and the airport trains, in **Monti** to walk to the Colosseum, or in **Trastevere** for the evenings. Compare [hotels and private rooms in Rome](/go/h/rome.html?s=things-to-do-in-rome) (Booking.com) for your dates first: the cheapest room for two goes from about $100 a night in January to $152 in June. For a dorm bed, use the hostel list below.",
+   "section": "Where to sleep in Rome"
+  },
+  "49": {
+   "kind": "lu",
+   "text": "€61 ($65)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 61,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Coming on the first Sunday without a plan.** It saves you up to €61 ($65), but the Colosseum gives out free tickets on the spot and the queue is long.",
+   "section": "Common mistakes"
+  },
+  "50": {
+   "kind": "lu",
+   "text": "€22 ($24)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 22,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Can I enter the Sistine Chapel for free?** Yes, on the last Sunday of the month, when the Vatican Museums are free with shorter hours. Arrive well before opening. On other days it is €22 ($24), or €27 ($29) booked online.",
+   "section": "Frequently asked questions"
+  },
+  "51": {
+   "kind": "lu",
+   "text": "€27 ($29)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Can I enter the Sistine Chapel for free?** Yes, on the last Sunday of the month, when the Vatican Museums are free with shorter hours. Arrive well before opening. On other days it is €22 ($24), or €27 ($29) booked online.",
+   "section": "Frequently asked questions"
+  },
+  "52": {
+   "kind": "lu",
+   "text": "€2 ($2.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Do you have to pay to see the Trevi Fountain?** No. Looking at it from the square is free. Going down to the basin costs €2 ($2.14) during the day and nothing after 22:00.",
+   "section": "Frequently asked questions"
+  },
+  "53": {
+   "kind": "u",
+   "text": "$65–99",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 65,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 99,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Rome expensive?** Less than its name suggests. A tight budget in Italy is about $65–99 a day with a dorm bed, and most of Rome's best sights are free. Rooms are the big cost: about $100 a night for two in January and $152 in June at the low end.",
+   "section": "Frequently asked questions"
+  },
+  "54": {
+   "kind": "u",
+   "text": "$100",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Rome expensive?** Less than its name suggests. A tight budget in Italy is about $65–99 a day with a dorm bed, and most of Rome's best sights are free. Rooms are the big cost: about $100 a night for two in January and $152 in June at the low end.",
+   "section": "Frequently asked questions"
+  },
+  "55": {
+   "kind": "u",
+   "text": "$152",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 152,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Rome expensive?** Less than its name suggests. A tight budget in Italy is about $65–99 a day with a dorm bed, and most of Rome's best sights are free. Rooms are the big cost: about $100 a night for two in January and $152 in June at the low end.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "29 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)"
+  }
+ }
+}
