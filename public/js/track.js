@@ -58,7 +58,16 @@
       return send('click_link', p);
     }
     var b = t.closest('button, [role="button"], summary');
+    if (b && b.closest('.faq')) return; // counted as faq_open below
     if (b) send('click_button', { button_text: clip(b.textContent || b.getAttribute('aria-label'), 60), link_area: area(b) });
+  }, true);
+
+  // 1b. FAQ drop-downs: which question a visitor opens (each one once per page view)
+  var faqSeen = {};
+  document.addEventListener('toggle', function (e) {
+    var d = e.target; if (!d || !d.open || !d.classList || !d.classList.contains('faq')) return;
+    var q = clip(d.querySelector('summary').textContent, 90); if (faqSeen[q]) return; faqSeen[q] = 1;
+    send('faq_open', { button_text: q, faq_position: Array.prototype.indexOf.call(document.querySelectorAll('.faq'), d) + 1 });
   }, true);
 
   // 2. Radar and calculator settings (once per setting per page)
@@ -92,5 +101,5 @@
   document.addEventListener('keydown', function () { feel('key'); });
 
   // Page changes inside the site (view transitions) start a fresh page
-  document.addEventListener('astro:page-load', function () { marks = {}; setDone = {}; start = Date.now(); human = false; moves = 0; });
+  document.addEventListener('astro:page-load', function () { marks = {}; setDone = {}; faqSeen = {}; start = Date.now(); human = false; moves = 0; });
 })();

@@ -129,6 +129,8 @@ Yucatán and Campeche have the lowest warning level in the country. Mexico City,
 
 Morning: the Zócalo and the cathedral, free. Late morning: the metro ({{p:33}}) to Chapultepec for the Anthropology Museum ({{p:34}}). Lunch: five street tacos (about {{p:35}}). Afternoon: a walk in Chapultepec park, then the metro back ({{p:36}}). Swap the museum for Teotihuacán on a second day.
 
+**Use a ride app after dark, not a street taxi.** It needs data. [A Mexico eSIM](/go/yesim.html?s=best-things-to-do-in-mexico-hook) takes five minutes to set up at home.
+
 ## What to skip or pay for carefully
 
 - **Chichén Itzá tours from Cancún.** They leave late and arrive with everyone else. The bus from Valladolid is cheaper and earlier.
@@ -136,12 +138,15 @@ Morning: the Zócalo and the cathedral, free. Late morning: the metro ({{p:33}})
 - **Beach clubs in Tulum.** The sand is public. Ask for the free access path.
 - **Paying in dollars.** Site fees, buses and villages want pesos, and the rate you get in dollars is poor.
 
+**Where to sleep:** stay in the historic centres and walk. Compare [rooms in Mexico City](/go/h/mexico-city.html?s=best-things-to-do-in-mexico-sleep), [Oaxaca](/go/h/oaxaca.html?s=best-things-to-do-in-mexico-sleep) and [Valladolid](/go/h/valladolid.html?s=best-things-to-do-in-mexico-sleep) (Booking.com).
+
 ## Common mistakes
 
 - **Trying to join Mexico City, Oaxaca and Cancún by bus in one week.** Mexico City to Oaxaca is about 6 hours and from {{p:37}}, and Cancún needs a flight.
 - **Going to the museum on a Monday,** when it is closed, or to a ruin on a Sunday, when entry is free for locals and the site is full.
 - **Expecting to climb the big pyramids.** Chichén Itzá and Teotihuacán's Pyramid of the Sun are closed to climbers.
 - **Arriving without cash.** Hierve el Agua and many small sites take nothing else.
+- **Travelling without medical cover.** Private hospitals often ask for payment first. If you live in the US, Medicare usually does not pay in Mexico. [Compare travel cover](/go/travelex.html?s=best-things-to-do-in-mexico-hook) before you book the canyon or the reef.
 
 <div class="inline-cta"><div><strong>Sleep near the old centres.</strong><span>Compare hostels in Mexico City, Oaxaca, Bacalar and Valladolid, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=things-to-do-mexico-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Mexico hostels</a></div>
 
@@ -173,4 +178,12 @@ The [Mexico trip cost guide](/mexico-trip-cost.html) prices a week in Mexico Cit
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Mexico City or Cancún:** [check fares for your dates](/go/ovago.html?s=best-things-to-do-in-mexico-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-mexico-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=best-things-to-do-in-mexico-end) at home, on wifi.
+5. **A car, for the Yucatán only:** [compare cars in Mexico](/go/getrentacar.html?s=best-things-to-do-in-mexico-end). Buses are better everywhere else.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

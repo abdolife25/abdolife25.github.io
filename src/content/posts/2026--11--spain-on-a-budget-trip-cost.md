@@ -6,7 +6,7 @@ pubDate: "2026-11-21T12:00:00Z"
 updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/spain-trip-cost.html"
-heroImage: "/images/spain-seville-plaza-de-espana.jpg"
+heroImage: "/images/spain-barcelona-cathedral-hero.jpg"
 ---
 
 **Spain costs roughly {{p:4}} a day on a tight budget and {{p:5}} a day at mid-range, flights not included.** It is cheapest in Seville and Granada and outside July and August, and most expensive in Barcelona and on the islands in summer. The budget tricks are the same everywhere: sleep in a dorm, eat the *menú del día* (set lunch), book high-speed trains early and pay for only the two or three sights you really want.
@@ -63,8 +63,8 @@ Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for abou
 ![A Gothic stone bridge spanning Carrer del Bisbe in Barcelona's Gothic Quarter](/images/spain-barcelona-gothic-quarter-bridge.jpg)
 *Carrer del Bisbe, Gothic Quarter, Barcelona, Spain · Photo: [AXP Photography](https://www.pexels.com/photo/27397585/) on [Pexels](https://www.pexels.com)*
 
-![The spire of Barcelona Cathedral at the end of a Gothic Quarter street](/images/spain-barcelona-cathedral-spire.jpg)
-*Barcelona Cathedral, Gothic Quarter, Spain · Photo: [Diana Nguyen](https://www.pexels.com/photo/32542546/) on [Pexels](https://www.pexels.com)*
+![Barcelona Cathedral at the end of a street in the Gothic Quarter, under a blue sky](/images/spain-barcelona-cathedral-hero.jpg)
+*Barcelona Cathedral, Gothic Quarter, Spain · Photo: [Oleg Prachuk](https://www.pexels.com/photo/8298825/) on [Pexels](https://www.pexels.com)*
 
 #### Days 3–4: Madrid
 
@@ -92,6 +92,8 @@ Fly out of Seville, or take the train back to Madrid if your flight is from ther
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=spain-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Spain flights</a></div>
 
+**The most common loss in Spain is a phone, not a passport.** Barcelona's metro is where it happens. If you live in the US, [compare travel cover](/go/travelex.html?s=spain-trip-cost-hook) and check what it pays for stolen things.
+
 ## Cheapest time to go
 
 Outside July and August prices drop, and winter is the cheapest season for beds, though some northern and island resorts are quiet. Spring and autumn are the best balance of weather and price. One guide notes that the cheapest month for flights from the US is September and the most expensive is late June, so check your own route. Book Sagrada Família and any other timed ticket early in spring, summer and around Easter and Christmas.
@@ -105,6 +107,8 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **Islands next:** [where to stay in the Balearic Islands on a budget](/where-to-stay-balearic-islands.html) picks the cheapest bases in Mallorca, Ibiza and Menorca. On the coast, see the [things to do in Valencia and Alicante](/things-to-do-in-valencia-alicante.html) ranked by value.
 
 **What to see:** the [best things to do in Spain](/best-things-to-do-in-spain.html) with ticket prices and free hours, and [things to do in Andalusia](/things-to-do-in-andalusia.html) with a 7-day route by train.
+
+**Museum free hours, train seats and the Alhambra all need a quick check online.** [A Spain eSIM](/go/yesim.html?s=spain-trip-cost-hook) does it from the queue.
 
 ## Frequently asked questions
 
@@ -124,6 +128,13 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Madrid or Barcelona:** [check fares for your dates](/go/ovago.html?s=spain-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=spain-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=spain-trip-cost-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Plaza de España, Seville, Spain · Header photo: [Quentin Martinez](https://www.pexels.com/photo/32647482/) on [Pexels](https://www.pexels.com)*

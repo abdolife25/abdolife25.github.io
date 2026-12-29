@@ -2,8 +2,8 @@
 title: "Things to Do in Florence and Tuscany: What Is Worth Your Money and What Is Not"
 seoTitle: "Things to Do in Florence and Tuscany on a Budget (2027)"
 description: "Things to do in Florence and Tuscany ranked by value: 2027 ticket prices, free sights, day trips by train and bus, and what to skip."
-pubDate: "2026-12-31T08:10:00Z"
-updatedDate: "2026-12-31T08:10:00Z"
+pubDate: "2026-12-29T08:10:00Z"
+updatedDate: "2026-12-29T08:10:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/things-to-do-in-florence-tuscany.html"
 heroImage: "/images/tuscany-florence-duomo-dome.jpg"
@@ -120,6 +120,8 @@ This is our order, from most to least for your money.
 
 Morning: the cathedral, the baptistery doors and Piazza della Signoria (free). Lunch: a sandwich or a bowl at the Mercato Centrale (about {{p:31}}, {{p:32}} with a drink). Afternoon: Ponte Vecchio and the Oltrarno, then the Uffizi after 16:00 ({{p:33}}, {{p:34}}). In summer you still have time for sunset at Piazzale Michelangelo.
 
+**Tuscany's buses are easy only if you can see the timetable.** [An Italy eSIM](/go/yesim.html?s=things-to-do-in-florence-tuscany-hook) shows the last one back from Siena.
+
 ## Where to sleep in Florence and Tuscany
 
 Stay near **Santa Maria Novella** station if you plan day trips, or in the **Oltrarno**, across the river, for lower prices and better dinners. Compare [rooms in Florence](/go/h/florence.html?s=things-to-do-in-florence-tuscany) and, if the Florence price hurts, [rooms in Siena](/go/h/siena.html?s=things-to-do-in-florence-tuscany) (Booking.com). For a dorm bed, use the hostel list below.
@@ -132,6 +134,7 @@ Stay near **Santa Maria Novella** station if you plan day trips, or in the **Olt
 - **Paying for a "David" combo when you wanted the Uffizi.** They are separate museums with separate tickets.
 - **Seeing Tuscany in one coach day.** Siena, San Gimignano and Pisa in ten hours means about an hour in each.
 - **Sleeping in the centre in June.** Look near the station or across the river first.
+- **Prepaying the whole trip with no cover.** Cheap room rates and timed tickets are often non-refundable. If you live in the US, [compare travel cover](/go/travelex.html?s=things-to-do-in-florence-tuscany-hook) when you make the first payment.
 
 ## Planning your trip
 
@@ -164,7 +167,8 @@ In this order, because prices move in this order:
 1. **Flights to Florence or Pisa:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-florence-tuscany) (Ovago).
 2. **A room:** compare the areas above and choose free cancellation.
 3. **Travel insurance, if you live in the US:** [compare cover](/go/travelex.html?s=things-to-do-in-florence-tuscany) (Travelex) for medical costs, delays and lost bags. Buy it soon after the first payment.
-4. **Timed tickets:** only the ones marked above.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-florence-tuscany) at home, on wifi.
+5. **Timed tickets:** only the ones marked above.
 
 These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 

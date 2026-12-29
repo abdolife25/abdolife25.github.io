@@ -112,6 +112,8 @@ Fake villa listings are a real problem. Total Croatia News (May 2026) reports a 
 - From 1 January 2027, rentals must show an official registration number on booking sites (Croatia Week). Check it is there.
 - Search the villa's photos to see if they appear under another name.
 
+**A villa deposit is a lot of money sent early.** Insurance does not replace checking the owner, but it can help if you get ill before the trip. If you live in the US, [compare travel cover](/go/travelex.html?s=croatia-villa-rental-hook) and check the cancellation limit against the price of the villa.
+
 ## What to skip
 
 Skip Hvar Town in July and August unless you want the nightlife: you pay the highest prices on the coast. Skip a villa for 2–3 nights in Dubrovnik; minimum stays and cleaning fees make a hotel cheaper. And skip any spring or October booking where the pool season (often April to September) does not cover your dates.
@@ -133,6 +135,8 @@ The main airports for villa regions are Pula (for Istria), Split (for Brač, Hva
 
 <div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Split, Pula or Dubrovnik for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=croatia-villa-rental-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Croatia flights</a></div>
 
+**Village roads and gate codes are easier with a map and a phone signal.** [A Croatia eSIM](/go/yesim.html?s=croatia-villa-rental-hook) is ready when you pick up the car.
+
 ## Frequently asked questions
 
 **How much does a villa rental in Croatia cost per night?** From about {{p:55}} a night for a small pool house near Split, outside summer. A typical 4-bedroom pool villa in Istria costs {{p:56}} a night in summer, and a large luxury villa can reach {{p:57}} in July and August.
@@ -147,4 +151,11 @@ The main airports for villa regions are Pula (for Istria), Split (for Brač, Hva
 
 ## Book it
 
-Compare stays for your dates, check flights and rent a car before you land. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Split, Pula or Dubrovnik:** [check fares for your dates](/go/ovago.html?s=croatia-villa-rental-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** compare the links above for your dates, and check what the refund rule says.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=croatia-villa-rental-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=croatia-villa-rental-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -95,6 +95,8 @@ It pays for itself on a full museum day on Bygdøy. The Folk Museum, Fram and Ko
 
 Morning: Vigeland Park (free), then the T-bane to the centre on a 24-hour Ruter ticket, {{p:37}} according to Oslo Spirit. Late morning: the National Museum, {{p:38}}. Lunch: a supermarket lunch, {{p:39}}. Afternoon: walk the Akershus Fortress walls and the Opera House roof (free), then the Munch museum next door, {{p:40}}. Dinner: a kebab with salad, {{p:41}}. That is about {{p:42}}, or {{p:43}} with a 24-hour Oslo Pass instead of the tickets, so buy the tickets separately for this route.
 
+**The transport ticket is an app.** It covers trams, metro and the fjord ferries. [A Norway eSIM](/go/yesim.html?s=things-to-do-in-oslo-hook) keeps it working on the pier.
+
 ## What it costs per day
 
 Oslo Spirit (October 2026, using 2026 prices) puts a **tight budget** at {{p:44}} a day and **mid-range** at {{p:45}}. Its own table adds up to a little more and a little less than those targets, so treat them as rough.
@@ -102,6 +104,8 @@ Oslo Spirit (October 2026, using 2026 prices) puts a **tight budget** at {{p:44}
 Beds are the biggest cost. A hostel dorm bed is {{p:46}} a night, a budget hotel double {{p:47}} and a mid-range double {{p:48}}, according to Oslo Spirit. Hostelz lists dorm beds from {{p:49}} at Bunks At Rode and {{p:50}} at HI Oslo Haraldsheim, but these depend on the date you choose.
 
 Food and drink, from Oslo Spirit: a supermarket lunch {{p:51}}, a kebab with salad {{p:52}}, a restaurant main course with a drink {{p:53}}, a beer in a bar {{p:54}} and a filter coffee {{p:55}}. A single zone 1 ticket is {{p:56}}, a 24-hour ticket {{p:57}} and a 7-day ticket {{p:58}}. We could not open Ruter's own price list, so check the Ruter app before you buy.
+
+**Where to sleep:** near Oslo S for trains, or in Grünerløkka for cafés. Compare [rooms in Oslo](/go/h/oslo.html?s=things-to-do-in-oslo-sleep) (Booking.com). A kitchen or a free breakfast saves more here than a cheaper room.
 
 ## Places most visitors miss
 
@@ -141,6 +145,7 @@ Oslo Spirit finds winter (December to February) has the lowest hotel prices, wit
 - **Paying for children.** Under-18s go free at MUNCH, the Folk Museum and the National Museum.
 - **Buying train tickets late.** The Oslo – Myrdal fare goes from {{p:70}} to {{p:71}}.
 - **Missing the free Munch evening.** It is the first Wednesday of the month, 18:00–21:00, but not in July to September.
+- **Visiting an expensive country with no cover.** A clinic in Norway is priced like everything else in Norway. If you live in the US, [compare travel cover](/go/travelex.html?s=things-to-do-in-oslo-hook).
 
 ## Planning your trip
 
@@ -162,6 +167,13 @@ For more of Europe on a budget see our [Croatia trip cost](/croatia-trip-cost.ht
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Oslo:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-oslo-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-oslo-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-oslo-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).

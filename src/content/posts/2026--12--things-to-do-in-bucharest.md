@@ -77,9 +77,13 @@ Morning: walk the Old Town and Stavropoleos (free), then the Palace of the Parli
 
 <div class="inline-cta"><div><strong>Cheap beds in Bucharest.</strong><span>Compare hostels and guesthouses in and around the Old Town.</span></div><a class="btn sun" href="/go/hostelworld.html?s=bucharest-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Bucharest hostels</a></div>
 
+**Ride apps are the only taxi worth taking here.** They need data. [A Romania eSIM](/go/yesim.html?s=things-to-do-in-bucharest-hook) works from the airport.
+
 ## Getting around Bucharest
 
 The metro single fare is {{p:28}} and a 24-hour pass {{p:29}}. A planned rise to {{p:30}} was cancelled in June 2026, according to Le Petit Journal, but some guides, including bucharest.ro, still show {{p:31}}, so check at the machine. Buses and trams cost {{p:32}} for a 90-minute trip, {{p:33}} for 24 hours and {{p:34}} for 72 hours on the TPBI ticket list. Bolt and Uber rides cost {{p:35}} a trip, according to bucharest.ro.
+
+**Where to sleep:** near Universitate or the edge of the Old Town, not above a bar street. Compare [rooms in Bucharest](/go/h/bucharest.html?s=things-to-do-in-bucharest-sleep) (Booking.com).
 
 ## What Bucharest costs per day
 
@@ -112,6 +116,7 @@ Bucharest is a city break, so there is no beach season to avoid, but July and Au
 - **Planning museums on a Monday or Tuesday.** The art museum is closed both days, and the Village Museum on Monday and Tuesday too.
 - **Taking a taxi from the airport rank without checking the price.** Bus 100 or a ride-hailing app is much cheaper.
 - **Spending only one day.** The palace tour and the Old Town take most of a day. Add a second day for the museums or Mogoșoaia.
+- **Taking a street taxi and travelling uninsured.** Both are cheap until they are not. If you live in the US, [compare travel cover](/go/travelex.html?s=things-to-do-in-bucharest-hook) before you add the mountains.
 
 ## Planning your trip
 
@@ -133,4 +138,11 @@ Bucharest is usually the first stop in Romania. Our [Romania itinerary](/romania
 
 ## Book it
 
-Compare hostels and budget hotels, check flights and book tickets with the links above. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Bucharest:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-bucharest-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-bucharest-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-bucharest-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

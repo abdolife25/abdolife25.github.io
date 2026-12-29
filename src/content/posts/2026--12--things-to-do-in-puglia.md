@@ -2,8 +2,8 @@
 title: "Things to Do in Puglia: What Is Worth Your Money and What Is Not"
 seoTitle: "Things to Do in Puglia Without a Car: Prices and Itinerary (2027)"
 description: "Things to do in Puglia ranked by value, with 2027 train and bus fares from Bari, free sights, a 5-day itinerary and what to skip."
-pubDate: "2026-12-31T08:20:00Z"
-updatedDate: "2026-12-31T08:20:00Z"
+pubDate: "2026-12-29T08:20:00Z"
+updatedDate: "2026-12-29T08:20:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/things-to-do-in-puglia.html"
 heroImage: "/images/puglia-alberobello-trulli.jpg"
@@ -116,6 +116,8 @@ All the fares, airport included, come to {{p:33}} without Lecce. A comfortable b
 
 Morning train to Polignano a Mare ({{p:39}}, {{p:40}}): the bridge, the beach and the old town. Lunch: focaccia and a drink (about {{p:41}}, {{p:42}}). Five minutes on to Monopoli ({{p:43}}, {{p:44}}) for the harbour and a swim. Back in Bari ({{p:45}}, {{p:46}}), walk the old town at sunset with a gelato and a coffee (about {{p:47}}, {{p:48}}).
 
+**Miss a small train and the next one can be a long wait.** Keep the timetable open with [an Italy eSIM](/go/yesim.html?s=things-to-do-in-puglia-hook).
+
 ## Where to sleep in Puglia
 
 Pick **Bari**, close to the central station, for the first four nights: every day trip in this guide starts there. Add **Lecce** for the south. Compare [rooms in Bari](/go/h/bari.html?s=things-to-do-in-puglia) and [rooms in Lecce](/go/h/lecce.html?s=things-to-do-in-puglia) (Booking.com). For a dorm bed, use the hostel list below.
@@ -128,6 +130,7 @@ Pick **Bari**, close to the central station, for the first four nights: every da
 - **Trying Alberobello, Ostuni and Lecce in one day.** They look close on the map, but the connections do not fit.
 - **Coming in August.** Italians holiday then, and beach towns charge their highest prices.
 - **Relying on Sunday trains.** The small lines run fewer trains, and some use buses.
+- **Swimming off the rocks with no cover.** Polignano's cliffs are the reason. If you live in the US, Medicare usually does not pay for care abroad, so [compare travel cover](/go/travelex.html?s=things-to-do-in-puglia-hook).
 
 ## Planning your trip
 
@@ -160,7 +163,8 @@ In this order, because prices move in this order:
 1. **Flights to Bari:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-puglia) (Ovago).
 2. **A room:** compare the areas above and choose free cancellation.
 3. **Travel insurance, if you live in the US:** [compare cover](/go/travelex.html?s=things-to-do-in-puglia) (Travelex) for medical costs, delays and lost bags. Buy it soon after the first payment.
-4. **Timed tickets:** only the ones marked above.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-puglia) at home, on wifi.
+5. **Timed tickets:** only the ones marked above.
 
 These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 

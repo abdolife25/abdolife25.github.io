@@ -102,11 +102,15 @@ The order is by price, from free to expensive. No single rating site covers all 
 
 Morning: the Ho Chi Minh Mausoleum when it opens (free; not Monday or Friday). Walk on to the Temple of Literature, {{p:63}}. Lunch: bun cha, {{p:64}}. Afternoon: Hoa Lo Prison, {{p:65}}, then a Grab motorbike to the Old Quarter, {{p:66}}. Evening: a walk round Hoan Kiem Lake, a bowl of pho for {{p:67}} and a glass of bia hoi for {{p:68}}. Tickets, food and rides come to about {{p:69}}.
 
+**Grab bikes cross the Old Quarter for small change.** [A Vietnam eSIM](/go/yesim.html?s=best-things-to-do-in-vietnam-hook) means no bargaining in the street.
+
 ## What it costs per day
 
 A November 2026 Vietnam Tourism guide puts a **tight budget** in Ho Chi Minh City at {{p:70}} a day: a dorm bed, street food, buses and a few tickets. **Mid-range** is {{p:71}} a day with a private room and local restaurants. A dorm bed is {{p:72}} in Hoi An, and a 3-star hotel in Hanoi, Ho Chi Minh City or Da Nang is {{p:73}} a night, according to Vietnam Tourism. A Grab motorbike across central Hanoi is {{p:74}}.
 
 Between cities, the Hanoi–Hue train is 12.5–15 hours. Vietnam Tourism lists the official fares at {{p:75}} for a soft seat, {{p:76}} for a hard sleeper (six berths) and {{p:77}} for a soft sleeper (four berths). A sleeper bus on the same route starts at {{p:78}}.
+
+**Where to sleep:** compare [rooms in Hanoi's Old Quarter](/go/h/hanoi.html?s=best-things-to-do-in-vietnam-sleep), [Hoi An](/go/h/hoi-an.html?s=best-things-to-do-in-vietnam-sleep) and [Ho Chi Minh City](/go/h/ho-chi-minh.html?s=best-things-to-do-in-vietnam-sleep) (Booking.com). Family-run homestays with breakfast are the ones to look for.
 
 ## Places most visitors miss
 
@@ -127,6 +131,7 @@ Our sources name the expensive times, not a cheapest month. Vietnam Tourism says
 - **Buying the cheapest Ha Long tour without asking what it includes.** Check the park fee and lunch.
 - **Paying for a Hue combo you will not use.** Single tickets are cheaper for one or two tombs.
 - **Bringing only a card to Phong Nha or the Temple of Literature.** Both take cash only.
+- **Riding a motorbike with no licence and no cover.** One usually cancels the other. If you live in the US, [compare travel cover](/go/travelex.html?s=best-things-to-do-in-vietnam-hook) and check the motorbike line first.
 
 ## Planning your trip
 
@@ -148,6 +153,13 @@ For more of the region see our [Cambodia itinerary](/cambodia-itinerary.html), [
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Hanoi or Ho Chi Minh City:** [check fares for your dates](/go/ovago.html?s=best-things-to-do-in-vietnam-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-vietnam-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=best-things-to-do-in-vietnam-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).

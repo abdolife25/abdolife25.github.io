@@ -120,9 +120,13 @@ June and September are the best value: the sea is as warm as July, a Cinque Terr
 - **Arrive early:** Lama Monachile and Spiaggia Grande are small, and the free sections fill first.
 - **August is the busiest month** and the dearest for lidos everywhere we checked.
 
+**Where to sleep for the beach:** pick the town with the bus. Compare [rooms in Sorrento](/go/h/sorrento.html?s=best-beaches-in-italy-sleep) for the Amalfi Coast, [Bari](/go/h/bari.html?s=best-beaches-in-italy-sleep) for Puglia and [Alghero](/go/h/alghero.html?s=best-beaches-in-italy-sleep) for Sardinia (Booking.com).
+
 ## A one-day route: Sorrento to Positano by bus
 
 Take the 06:30 or a mid-morning SITA bus from Sorrento to Positano for {{p:52}}, about 40 minutes. Swim at the free end of Spiaggia Grande, then walk to Fornillo for lunch on a free stretch. Take the bus back in the late afternoon for {{p:53}}. With water and a picnic, the transport is about {{p:54}}. Add a lido only if you want shade: {{p:55}} a person.
+
+**The SITA bus runs late and fills up.** Check the next one, and the ferry as plan B, with [an Italy eSIM](/go/yesim.html?s=best-beaches-in-italy-hook).
 
 ## Common mistakes
 
@@ -132,6 +136,7 @@ Take the 06:30 or a mid-morning SITA bus from Sorrento to Positano for {{p:52}},
 - **Buying the Cinque Terre Card just for Monterosso.** Two single tickets cost {{p:58}}; the 1-day card costs {{p:59}} and is only worth it if you visit several villages.
 - **Paying a full lido day for an afternoon.** Ask for the half-day price.
 - **Walking on Spiaggia Rosa (Budelli).** You can only see it from a boat; Euronews reported fines of {{p:60}} and more for stepping on the sand.
+- **Leaving the bag on the sand and the cover at home.** Beach thefts and rocky entries are the two usual problems. If you live in the US, [compare travel cover](/go/travelex.html?s=best-beaches-in-italy-hook).
 
 ## Planning your trip
 
@@ -153,4 +158,11 @@ For daily costs, trains and beds across Italy, see our [Italy trip cost guide](/
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Naples, Bari or Olbia:** [check fares for your dates](/go/ovago.html?s=best-beaches-in-italy-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-beaches-in-italy-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=best-beaches-in-italy-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

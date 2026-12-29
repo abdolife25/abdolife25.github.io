@@ -143,6 +143,8 @@ These are better off-peak than the big names in peak season.
 
 The most expensive month is **June**, the dearest for both rooms and flights. December is the second dearest month for flights from the US ({{p:33}} on KAYAK), because of Christmas.
 
+**Found your month? Check the beds next.** The cheapest room for two in Rome costs about half as much again in June as in January. Compare [Rome](/go/h/rome.html?s=best-time-to-visit-italy-sleep), [Florence](/go/h/florence.html?s=best-time-to-visit-italy-sleep) and [Venice](/go/h/venice.html?s=best-time-to-visit-italy-sleep) (Booking.com) for your dates.
+
 ## 2027 dates to plan around
 
 | Date | What happens |
@@ -156,6 +158,8 @@ The most expensive month is **June**, the dearest for both rooms and flights. De
 | Early April / late November | Dolomites ski season ends / next season begins |
 | 8 December, 25–26 December | Holidays: museums close or change hours |
 
+**Two things no calendar shows in advance: strikes (*scioperi*) and high water in Venice.** Check them on the day with [an Italy eSIM](/go/yesim.html?s=best-time-to-visit-italy-hook).
+
 ## Common mistakes
 
 - **Picking August to save money.** Rome's low-end rooms in August ({{p:34}}) cost the same as March, and August has the most visitors of the year.
@@ -163,6 +167,7 @@ The most expensive month is **June**, the dearest for both rooms and flights. De
 - **Day-tripping to Venice without registering.** On the 72 fee days in 2027 you need the QR code, and paying late doubles the fee from {{p:35}} to {{p:36}}.
 - **Arriving on a closed day.** Check the Vatican Museums' closures (Sundays except the last one, and the holidays above) before you fix your Rome dates.
 - **Booking Easter or Carnival week by accident.** In 2027 Easter is 28 March and the Venice Carnival 23 January to 9 February.
+- **Booking non-refundable rooms months ahead with no cover.** Low-season trips meet strikes and storms, summer trips meet heat. If you live in the US, [compare travel cover](/go/travelex.html?s=best-time-to-visit-italy-hook) when you make the first payment.
 
 ## Planning your trip
 
@@ -182,4 +187,11 @@ For what a week in Rome, Florence and Venice costs, see our [Italy trip cost gui
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Rome, Milan or Venice:** [check fares for your dates](/go/ovago.html?s=best-time-to-visit-italy-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-time-to-visit-italy-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=best-time-to-visit-italy-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

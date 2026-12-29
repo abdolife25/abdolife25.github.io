@@ -99,9 +99,13 @@ The order is by price, from free to expensive. No single rating site covers all 
 
 Morning: the Grand Palace at 8:30 when it opens, {{p:46}}. Walk on to Wat Pho, {{p:47}}. Lunch: street food near Tha Tien, about {{p:48}}. Afternoon: the ferry to Wat Arun, about {{p:49}}, and the {{p:50}} ticket. Evening: the Chao Phraya Express boat back, {{p:51}}, and dinner at a night market for about {{p:52}}. A Grab ride for a short city hop is {{p:53}}. Tickets, food and boats come to about {{p:54}}.
 
+**Boats, skytrain and Grab: Bangkok needs all three.** [A Thailand eSIM](/go/yesim.html?s=best-things-to-do-in-thailand-hook) tells you which one is faster right now.
+
 ## What it costs per day
 
 Visit Thailand Today puts a tight budget at about {{p:55}} a day, in a band of {{p:56}}, and mid-range at about {{p:57}}, in a band of {{p:58}}. A hostel dorm bed is {{p:59}}, a budget hotel room {{p:60}} and a mid-range hotel {{p:61}}. The BTS Skytrain and MRT in Bangkok cost {{p:62}} a trip. A sleeper train berth from Bangkok to Chiang Mai is {{p:63}}.
+
+**Where to sleep:** near a river pier or a skytrain stop in Bangkok, inside the moat in Chiang Mai. Compare [rooms in Bangkok](/go/h/bangkok.html?s=best-things-to-do-in-thailand-sleep), [Chiang Mai](/go/h/chiang-mai.html?s=best-things-to-do-in-thailand-sleep) and [Ao Nang](/go/h/ao-nang.html?s=best-things-to-do-in-thailand-sleep) (Booking.com).
 
 ## Places most visitors miss
 
@@ -122,6 +126,7 @@ June to October is cheapest: Visit Thailand Today says beach rooms are 20–30% 
 - **Buying the Ayutthaya combined ticket** for only two or three temples. Single tickets are cheaper.
 - **Using a Tonsai ATM on Phi Phi.** Foreign cards are charged {{p:67}} a withdrawal. Bring cash for the park fees.
 - **Trusting old price lists.** The White Temple fee doubled in 2026 and Phi Phi boat fares rose in April 2026.
+- **Hiring a scooter without checking your cover.** Many insurers do not pay if you have no motorcycle licence. If you live in the US, [compare travel cover](/go/travelex.html?s=best-things-to-do-in-thailand-hook) before the islands, not after.
 
 ## Planning your trip
 
@@ -145,6 +150,13 @@ For more of the region see our [Cambodia itinerary](/cambodia-itinerary.html) an
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Bangkok:** [check fares for your dates](/go/ovago.html?s=best-things-to-do-in-thailand-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-thailand-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=best-things-to-do-in-thailand-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).

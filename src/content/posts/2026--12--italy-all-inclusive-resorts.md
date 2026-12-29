@@ -97,6 +97,8 @@ A resort of eight hotels on Sardinia's south coast (British Airways Holidays). I
 - **Compare per-person and per-room prices.** It's All Inclusive quotes per person; Kayak and Mr & Mrs Smith quote per room. Double a per-person price for two people before you compare.
 - **Ask what the plan covers.** Spas at Grand Palladium and Club Med cost extra, and Himera's drinks stop at 11pm.
 
+**Early-booking rates save the most and refund the least.** If you live in the US, [compare travel cover](/go/travelex.html?s=italy-all-inclusive-resorts-hook) with a cancellation limit as high as the price of your stay.
+
 ## What to skip
 
 Skip the Lake Como and Amalfi Coast hotels if you want all-inclusive: none of the ones in our old guide offers it, so dinner and drinks come on top of the room. Skip Forte Village if you need a fixed price: its rooms are half board and its Kayak scores rest on only 7 to 12 reviews. And skip Himera between mid-September and May if you travel with young children, because its kids' club is closed.
@@ -121,6 +123,8 @@ Four of the seven resorts are in Sicily: fly to Palermo for Cefalù, Himera and 
 
 <div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Palermo, Catania, Bari or Cagliari for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=italy-all-inclusive-resorts-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Italy flights</a></div>
 
+**The nearest town is often a bus ride away.** [An Italy eSIM](/go/yesim.html?s=italy-all-inclusive-resorts-hook) finds it, and dinner outside the resort.
+
 ## Frequently asked questions
 
 **Are there real all-inclusive resorts in Italy?** Yes, but few. It's All Inclusive found 12 that qualify, all of its top 10 in Sicily. Club Med Cefalù, Grand Palladium Sicilia, Mangia's Himera and Mangia's Selinunte include meals and drinks in one price.
@@ -135,4 +139,12 @@ Four of the seven resorts are in Sicily: fly to Palermo for Cefalù, Himera and 
 
 ## Book it
 
-Compare resort prices for your dates, check flights and book temple tickets before you go. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Palermo, Catania or Cagliari:** [check fares for your dates](/go/ovago.html?s=italy-all-inclusive-resorts-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** compare the links above for your dates, and check what the refund rule says.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=italy-all-inclusive-resorts-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=italy-all-inclusive-resorts-end) at home, on wifi.
+5. **A car, for Sicily and Sardinia:** [compare cars at the airport](/go/getrentacar.html?s=italy-all-inclusive-resorts-end).
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

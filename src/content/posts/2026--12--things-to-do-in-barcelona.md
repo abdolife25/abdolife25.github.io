@@ -2,8 +2,8 @@
 title: "Things to Do in Barcelona: What Is Worth Your Money and What Is Not"
 seoTitle: "Free Things to Do in Barcelona and What to Pay For (2027)"
 description: "Free things to do in Barcelona, free museum hours, and which Gaudí tickets are worth it, with 2027 prices in USD and a one-day route."
-pubDate: "2026-12-31T08:30:00Z"
-updatedDate: "2026-12-31T08:30:00Z"
+pubDate: "2026-12-29T08:30:00Z"
+updatedDate: "2026-12-29T08:30:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/things-to-do-in-barcelona.html"
 heroImage: "/images/barcelona-sagrada-familia-spires.jpg"
@@ -121,6 +121,8 @@ Put the free museums on your calendar first and build the paid sights around the
 
 Morning: the Gothic Quarter before 10:00 (free). Late morning: the Sagrada Família ({{p:28}}, {{p:29}}). Lunch: a set menu away from the church (about {{p:30}}, {{p:31}}). Afternoon: walk down Passeig de Gràcia past both Gaudí houses, then the beach. Evening: tapas in El Born or Poble-sec. Add one metro ride ({{p:32}}, {{p:33}}), or use a ten-ride card.
 
+**Gaudí's time slots do not wait.** Check the next metro with [a Spain eSIM](/go/yesim.html?s=things-to-do-in-barcelona-hook) instead of guessing.
+
 ## Where to sleep in Barcelona
 
 **Eixample** is the safe choice: near the Gaudí houses and on every metro line. **Poble-sec** and **Sants** cost less and are still central. The Gothic Quarter is lovely by day and loud at night. Compare [hotels and private rooms in Barcelona](/go/h/barcelona.html?s=things-to-do-in-barcelona) (Booking.com) for your dates. For a dorm bed, use the hostel list below.
@@ -133,6 +135,7 @@ Morning: the Gothic Quarter before 10:00 (free). Late morning: the Sagrada Famí
 - **Buying single metro tickets.** One is {{p:35}}. The T-casual card is {{p:36}} for ten rides in 2027 ({{p:37}}, {{p:38}} until 31 December), but each person needs their own.
 - **Using the T-casual for the airport metro.** It is not valid there. The commuter train from Terminal 2 is.
 - **Carrying a phone in a back pocket.** Pickpockets work the metro, La Rambla and the beach.
+- **Losing the phone that holds every ticket.** Take screenshots before you go out, and if you live in the US, [compare travel cover](/go/travelex.html?s=things-to-do-in-barcelona-hook) that pays for stolen things.
 
 ## Planning your trip
 
@@ -167,7 +170,8 @@ In this order, because prices move in this order:
 1. **Flights to Barcelona:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-barcelona) (Ovago).
 2. **A room:** compare the areas above and choose free cancellation.
 3. **Travel insurance, if you live in the US:** [compare cover](/go/travelex.html?s=things-to-do-in-barcelona) (Travelex) for medical costs, delays and lost bags. Buy it soon after the first payment.
-4. **Timed tickets:** only the ones marked above.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-barcelona) at home, on wifi.
+5. **Timed tickets:** only the ones marked above.
 
 These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 

@@ -129,6 +129,8 @@ Each guide builds its week the same way, so the places can be compared:
 
 Mid-range means a shared 3-star room, sit-down restaurant meals and faster transport such as a tourist van or a better train class. Flights, visas, insurance and souvenirs are not included anywhere.
 
+**The cheapest places have one thing in common: you pay the doctor yourself.** US Medicare and Medicaid do not pay for care abroad (State Department). If you live in the US, [compare travel cover](/go/travelex.html?s=cheapest-places-to-travel-hook) for your whole route, not country by country.
+
 ## Places most visitors miss
 
 These cost little to add to a trip in one of the five cheapest places.
@@ -157,12 +159,16 @@ If a long-haul flight with a connection is delayed or cancelled, you may be owed
 
 <div class="inline-cta"><div><strong>Find a cheap flight first.</strong><span>The flight decides which of these places is cheapest for you.</span></div><a class="btn sun" href="/go/ovago.html?s=cheapest-places-to-travel-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Search flights</a></div>
 
+**A cheap trip runs on ride apps, maps and bus times.** [Compare eSIM plans](/go/yesim.html?s=cheapest-places-to-travel-hook) for the countries on your list before you leave home.
+
 ## Common mistakes
 
 - **Comparing costs without the flight.** A cheap week in Nepal ({{rank:nepal.week}}) can end up costing more than a week in Romania ({{rank:romania.week}}) if you live in Europe.
 - **Leaving out the big tickets.** The Angkor Pass, a Ha Long Bay tour or a trek in Nepal can add more than a day's budget each.
 - **Booking peak season.** Tet in Vietnam and the December–February dry season in Cambodia push room prices up.
 - **Moving every day.** Long-distance buses and trains are the main cost after beds. Two or three bases a week keep the cost near the tight-budget line.
+
+**Want your own door instead of a dorm?** Private rooms are cheap in these places. Compare [rooms in Kathmandu](/go/h/kathmandu.html?s=cheapest-places-to-travel-sleep), [Bangkok](/go/h/bangkok.html?s=cheapest-places-to-travel-sleep) and [Hanoi](/go/h/hanoi.html?s=cheapest-places-to-travel-sleep) (Booking.com) for your dates.
 
 ## Frequently asked questions
 
@@ -190,4 +196,11 @@ If a long-haul flight with a connection is delayed or cancelled, you may be owed
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to the place you chose:** [check fares for your dates](/go/ovago.html?s=cheapest-places-to-travel-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=cheapest-places-to-travel-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=cheapest-places-to-travel-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -120,6 +120,8 @@ This is our order, from most to least for your money.
 - **Seeing Toledo and Segovia in one day by yourself.** Both need a trip back through Madrid. Pick one.
 - **Dinner on the main squares.** Eat the *menú del día* (set lunch) instead: three courses for about {{p:31}} on weekdays.
 
+**Where to sleep:** inside the old towns, where you can walk home. Compare [rooms in Madrid](/go/h/madrid.html?s=best-things-to-do-in-spain-sleep), [Granada](/go/h/granada.html?s=best-things-to-do-in-spain-sleep) and [San Sebastián](/go/h/san-sebastian.html?s=best-things-to-do-in-spain-sleep) (Booking.com).
+
 ## A one-day Madrid route for about {{p:32}}
 
 Morning: walk from Puerta del Sol to Plaza Mayor and the outside of the Royal Palace, all free. Midday: a set lunch, the only thing you pay for ({{p:33}}). Afternoon: Retiro Park and its lake. Evening: join the Prado queue half an hour before the free hours start. Everything is within walking distance.
@@ -127,12 +129,15 @@ Morning: walk from Puerta del Sol to Plaza Mayor and the outside of the Royal Pa
 ![The lake in Retiro Park, Madrid](/images/spain-madrid-retiro.jpg)
 *Retiro Park, Madrid, Spain · Photo: [FDV](https://commons.wikimedia.org/wiki/File:Retiro-020116.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
+**Free museum hours start with a queue.** Check the line and the next metro with [a Spain eSIM](/go/yesim.html?s=best-things-to-do-in-spain-hook).
+
 ## Common mistakes
 
 - **Leaving Barcelona and Granada tickets for later.** The Sagrada Família sells out two to four weeks ahead in high season, and the Alhambra needs two to three months in July, August and Holy Week.
 - **Buying train tickets on the day.** Madrid to Seville starts at about {{p:34}} early and can reach {{p:35}} at the station.
 - **Trying to see the whole country in a week.** Three cities on one train line is a trip. Six is a list of stations.
 - **Planning museums on a Monday** without checking. Several close that day.
+- **Carrying your phone, cards and passport in one pocket.** Pickpockets count on it. Split them, and if you live in the US, [compare travel cover](/go/travelex.html?s=best-things-to-do-in-spain-hook) that pays for stolen things.
 
 <div class="inline-cta"><div><strong>Sleep near the sights, not near the airport.</strong><span>Compare hostels in Madrid, Granada, Bilbao and San Sebastián, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=things-to-do-spain-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Spain hostels</a></div>
 
@@ -164,4 +169,12 @@ The [Spain trip cost guide](/spain-trip-cost.html) prices beds, food and trains 
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Madrid or Barcelona:** [check fares for your dates](/go/ovago.html?s=best-things-to-do-in-spain-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-spain-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=best-things-to-do-in-spain-end) at home, on wifi.
+5. **A car, for the white villages and the north coast:** [compare cars in Spain](/go/getrentacar.html?s=best-things-to-do-in-spain-end). Between big cities, take the train.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

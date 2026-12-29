@@ -45,6 +45,8 @@ Seven days and six nights: two nights in Phnom Penh, then four nights in Siem Re
 
 The low end uses dorms, street food, the cheapest bus from Phnom Penh to Siem Reap, a 3-day Angkor pass, a small-circuit tuk-tuk on each temple day and three sights in Phnom Penh. The mid-range adds a shared double room, sit-down meals, the Giant Ibis bus, app tuk-tuks, the Tuol Sleng audio guide and the National Museum. Add the {{p:33}} tourist visa and 10–15% for extras.
 
+**Serious cases are often flown out to Thailand or Singapore.** That flight is the reason to have cover here. If you live in the US, [compare travel cover](/go/travelex.html?s=cambodia-itinerary-hook) and check that medical evacuation is included.
+
 ## Angkor Wat tickets: price per pass and where to buy
 
 Angkor tickets are called the Angkor Pass. They are priced and sold in US dollars; the riel column is only a guide.
@@ -127,6 +129,8 @@ Fly out from Siem Reap, or add Battambang or Kampot (below) before you leave.
 - **The wet-season boat to Siem Reap if you are on a tight budget.** It costs about five times the cheapest bus.
 - **Planning to rent a motorbike in Siem Reap.** TravelDojo says tourists cannot rent motorbikes there. Use tuk-tuks, or rent a scooter elsewhere ({{p:68}} a day).
 
+**Private rooms, even with a pool, are cheap here.** Compare [rooms in Siem Reap](/go/h/siem-reap.html?s=cambodia-itinerary-sleep) and [Phnom Penh](/go/h/phnom-penh.html?s=cambodia-itinerary-sleep) (Booking.com) before you settle for a bunk.
+
 ## Places most visitors miss
 
 - **Battambang.** A quiet river town with French colonial streets. The bus from Siem Reap takes about 3–4 hours and costs {{p:69}} on Cambodia Unlock or {{p:70}} on TravelDojo.
@@ -143,6 +147,8 @@ The dry season from December to February is the best time to visit Cambodia for 
 
 Most visitors need a visa. The official e-visa costs {{p:78}} at evisa.gov.kh, takes about 3 business days and allows a 30-day stay. A visa on arrival is also {{p:79}}, paid in cash dollars, with a passport photo. You also fill in a free e-Arrival card online at arrival.gov.kh within 7 days before you land, and your passport must be valid for more than six months. Phnom Penh Newsroom reported in November 2026 that the land border crossings with Thailand were closed, so if you planned to come overland from Bangkok, check your government's travel advice first. For most visitors the flight is the biggest single cost, so compare fares from your own airport. If your flight to Cambodia is late or cancelled, [Compensair](/go/compensair.html?s=cambodia) checks whether you are owed compensation. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest.
 
+**Tuk-tuks by app cost less than tuk-tuks by hand signal.** [A Cambodia eSIM](/go/yesim.html?s=cambodia-itinerary-hook) works from the airport, before anyone quotes you a price.
+
 ## Frequently asked questions
 
 **How much does a trip to Cambodia cost?** For 7 days, about {{p:31}} on a tight budget and {{p:32}} at mid-range, without flights or the visa, based on the Phnom Penh and Siem Reap route above.
@@ -157,6 +163,13 @@ Most visitors need a visa. The official e-visa costs {{p:78}} at evisa.gov.kh, t
 
 ## Book it
 
-Compare hostels and guesthouses, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Phnom Penh or Siem Reap:** [check fares for your dates](/go/ovago.html?s=cambodia-itinerary-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=cambodia-itinerary-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=cambodia-itinerary-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).

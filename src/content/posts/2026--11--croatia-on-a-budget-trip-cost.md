@@ -76,6 +76,8 @@ The bus from Split to Dubrovnik takes about 3 hours 45 minutes, and FlixBus fare
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=croatia-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Croatia flights</a></div>
 
+**What the total does not cover: a cancelled ferry.** Strong wind stops the catamarans, and a missed connection can cost you a night. If you live in the US, [compare travel cover](/go/travelex.html?s=croatia-trip-cost-hook) that includes delays, not only medical bills.
+
 ## Camping in Croatia on a budget
 
 ![Tents under pine trees at a seaside campsite on Brač](/images/croatia-brac-campsite.jpg)
@@ -131,6 +133,8 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **Got a bonus to spend?** See our [private villa guide](/croatia-villa-rental.html), or browse all [splurge picks](/tags/splurge.html). They are separate from this budget guide.
 
+**Ferries, buses and Plitvice slots are all booked on a phone.** [A Croatia eSIM](/go/yesim.html?s=croatia-trip-cost-hook) means you can change the plan from the harbour.
+
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Croatia?** About {{p:52}} for a tight budget with dorm beds and {{p:53}} at mid-range, excluding flights, based on the route above. The low end needs a quieter month.
@@ -147,4 +151,12 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Zagreb, Split or Dubrovnik:** [check fares for your dates](/go/ovago.html?s=croatia-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=croatia-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=croatia-trip-cost-end) at home, on wifi.
+5. **A car, for Istria and Plitvice:** [compare cars in Croatia](/go/getrentacar.html?s=croatia-trip-cost-end). Leave it out for Split, Dubrovnik and the islands.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

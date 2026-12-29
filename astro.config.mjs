@@ -15,6 +15,7 @@ for (const dir of ['src/content/posts', 'src/content/pages']) {
 }
 
 import { rehypeLinks } from './src/lib/rehype-links.mjs';
+import { rehypeFaq } from './src/lib/rehype-faq.mjs';
 
 export default defineConfig({
   site: 'https://www.voyagelo.com',
@@ -33,5 +34,5 @@ export default defineConfig({
       return item;
     },
   })],
-  markdown: { rehypePlugins: [rehypeLinks] },
+  markdown: { rehypePlugins: [rehypeLinks, rehypeFaq] },
 });

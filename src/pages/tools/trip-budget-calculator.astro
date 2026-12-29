@@ -115,7 +115,7 @@ const ld = [
     </table></div>
     <p>Not sure where to go yet? The <a href="/tools/trip-cost-radar.html" data-astro-reload>Trip Cost Radar</a> ranks every destination by your budget, and our <a href="/cheapest-places-to-travel.html">cheapest places to travel</a> guide explains the best picks.</p>
     <h2>Frequently asked questions</h2>
-    {faqs.map(([q, a]) => <Fragment><h3>{q}</h3><p>{a}</p></Fragment>)}
+    {faqs.map(([q, a]) => <details class="faq"><summary><h3>{q}</h3></summary><p>{a}</p></details>)}
   </div>
   {ld.map((x) => <script type="application/ld+json" set:html={JSON.stringify(x)} />)}
 </Base>

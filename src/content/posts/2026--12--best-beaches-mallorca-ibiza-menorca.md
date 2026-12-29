@@ -98,6 +98,8 @@ Playa de Muro is first because it is the only one on Tripadvisor's 2026 world li
 ![Turquoise water and white sand at Cala Galdana, Menorca](/images/balearics-cala-galdana.jpg)
 *Cala Galdana, Menorca, Spain · Photo: [Marzan](https://commons.wikimedia.org/wiki/File:Es_Pas_Vermell.jpg), [CC BY-SA 3.0 ES](https://creativecommons.org/licenses/by-sa/3.0/es/deed.en), via Wikimedia Commons*
 
+**Where to sleep for the beach buses:** compare [rooms in Palma](/go/h/palma.html?s=best-beaches-mallorca-ibiza-menorca-sleep), [Ibiza Town](/go/h/ibiza-town.html?s=best-beaches-mallorca-ibiza-menorca-sleep) and [Ciutadella](/go/h/ciutadella.html?s=best-beaches-mallorca-ibiza-menorca-sleep) (Booking.com). A room near the bus station beats one near a single beach.
+
 ## Best months for the beach
 
 | Month | Average sea temperature, Palma |
@@ -111,6 +113,8 @@ Playa de Muro is first because it is the only one on Tripadvisor's 2026 world li
 
 **September is the sweet spot:** the sea is warmer than in July and most beach buses still run. October's sea is as warm as June's, but beach buses stop around the middle of the month.
 
+**Flags, wind and the last bus change daily.** Check all three with [a Spain eSIM](/go/yesim.html?s=best-beaches-mallorca-ibiza-menorca-hook) before you carry a cooler to a cove.
+
 ## Common mistakes
 
 - **Forgetting to tap out on TIB buses.** Tap the same card at the exit or you pay the maximum fare.
@@ -118,6 +122,7 @@ Playa de Muro is first because it is the only one on Tripadvisor's 2026 world li
 - **Driving to Macarella at noon.** The car park is full by then, and you cannot reserve a space.
 - **Mixing up the two Illetes.** Illetes is a Palma bus stop; Ses Illetes is on Formentera, a ferry away.
 - **Expecting beach buses in winter.** Most run only from about May to October.
+- **Jumping off rocks without cover.** If you live in the US, Medicare usually does not pay for care abroad. [Compare travel cover](/go/travelex.html?s=best-beaches-mallorca-ibiza-menorca-hook) before the first cala.
 
 ## Planning your trip
 
@@ -145,4 +150,12 @@ Start with our [Balearic Islands trip cost guide](/balearic-islands-trip-cost.ht
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Palma, Ibiza or Menorca:** [check fares for your dates](/go/ovago.html?s=best-beaches-mallorca-ibiza-menorca-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-beaches-mallorca-ibiza-menorca-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=best-beaches-mallorca-ibiza-menorca-end) at home, on wifi.
+5. **A car, for the hidden coves:** [compare cars at the island airports](/go/getrentacar.html?s=best-beaches-mallorca-ibiza-menorca-end).
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

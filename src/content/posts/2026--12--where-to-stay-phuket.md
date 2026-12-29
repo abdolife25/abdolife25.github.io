@@ -93,6 +93,8 @@ Rawai is at the southern tip, near Promthep Cape, with quieter beaches and digit
 
 The airport is about 32 km north of Phuket Town. The Luna Hostel Phuket Airport, rated 9.8 from 2,179 reviews, has dorms and private rooms from {{p:40}}; The Snug Airportel has dorms from {{p:41}}. Stay one night here before a dawn flight, not for your holiday.
 
+**Phuket taxis are expensive by Thai standards.** An app with a fixed fare is the fix. [A Thailand eSIM](/go/yesim.html?s=where-to-stay-phuket-hook) works from the arrivals hall.
+
 ## Day trips everyone wants: Phi Phi and James Bond Island
 
 **Phang Nga Bay in a day:** the [James Bond Island and Phang Nga Bay tour from Phuket](/go/k/james-bond-island-phuket.html?s=where-to-stay-phuket) (Klook) includes Hong Island and sea-canoeing.
@@ -117,6 +119,8 @@ A ferry from Phuket to Koh Phi Phi is 400–700 baht ({{p:42}}) one way and a sp
 - **Travel in green season.** Beach rooms in Thailand are cheaper from June to October.
 - **Book the airport hostel only for the last night.** It is far from every beach.
 
+**The cheap scooter is the expensive mistake here.** Many insurers do not pay if you ride without a motorcycle licence. If you live in the US, [compare travel cover](/go/travelex.html?s=where-to-stay-phuket-hook) before you rent one.
+
 ## Planning your trip
 
 For daily costs, temples and the best things to do across the country, see our [best things to do in Thailand](/best-things-to-do-in-thailand.html). For the next islands south, see [where to stay in Krabi](/where-to-stay-krabi.html) and [where to stay on Koh Samui](/where-to-stay-koh-samui.html).
@@ -137,4 +141,11 @@ For daily costs, temples and the best things to do across the country, see our [
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Phuket:** [check fares for your dates](/go/ovago.html?s=where-to-stay-phuket-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=where-to-stay-phuket-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=where-to-stay-phuket-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

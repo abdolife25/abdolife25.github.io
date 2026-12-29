@@ -2,8 +2,8 @@
 title: "Things to Do in the Basque Country and Northern Spain: What Is Worth Your Money and What Is Not"
 seoTitle: "Things to Do in the Basque Country and Northern Spain (2027)"
 description: "Things to do in the Basque Country and northern Spain ranked by value: 2027 prices, a 7-day itinerary by bus and what to skip."
-pubDate: "2026-12-31T08:40:00Z"
-updatedDate: "2026-12-31T08:40:00Z"
+pubDate: "2026-12-29T08:40:00Z"
+updatedDate: "2026-12-29T08:40:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/things-to-do-in-basque-country-northern-spain.html"
 heroImage: "/images/basque-gaztelugatxe.jpg"
@@ -127,6 +127,8 @@ With only four days, stop after San Sebastián. Playa de las Catedrales is furth
 
 Bilbao. Morning: walk around the Guggenheim for free, then go in ({{p:30}}, {{p:31}}). Lunch: four pintxos and a drink in Plaza Nueva (about {{p:32}}, {{p:33}}). Afternoon: the metro to Portugalete (about {{p:34}}, {{p:35}}) and the gondola across under the Vizcaya Bridge ({{p:36}}, {{p:37}}). Evening: the river path and the old town.
 
+**Tides, rain and Gaztelugatxe slots all change the plan.** Check them on the day with [a Spain eSIM](/go/yesim.html?s=things-to-do-in-basque-country-hook).
+
 ## Where to sleep in the north
 
 Use **Bilbao** as the cheaper base, near the Casco Viejo metro stop. In **San Sebastián**, the Gros district is next to the surf beach and a short walk from the old town. Compare [rooms in Bilbao](/go/h/bilbao.html?s=things-to-do-in-basque-country) and [rooms in San Sebastián](/go/h/san-sebastian.html?s=things-to-do-in-basque-country) (Booking.com). For a dorm bed, use the hostel list below.
@@ -139,6 +141,7 @@ Use **Bilbao** as the cheaper base, near the Casco Viejo metro stop. In **San Se
 - **Going to Gaztelugatxe without checking the calendar.** On reservation days, people without a slot are turned back.
 - **Arriving at Playa de las Catedrales at high tide.** There is no beach then.
 - **Filling one plate at the first bar.** Have one pintxo and one drink, pay, and move on. That is how it works.
+- **Hiking the coast and the Picos with no cover.** Fog and wet rock are normal here. If you live in the US, [compare travel cover](/go/travelex.html?s=things-to-do-in-basque-country-hook) and check that hiking is included.
 
 ## Planning your trip
 
@@ -173,7 +176,8 @@ In this order, because prices move in this order:
 1. **Flights to Bilbao:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-basque-country) (Ovago).
 2. **A room:** compare the areas above and choose free cancellation.
 3. **Travel insurance, if you live in the US:** [compare cover](/go/travelex.html?s=things-to-do-in-basque-country) (Travelex) for medical costs, delays and lost bags. Buy it soon after the first payment.
-4. **Timed tickets:** only the ones marked above.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-basque-country) at home, on wifi.
+5. **Timed tickets:** only the ones marked above.
 
 These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 

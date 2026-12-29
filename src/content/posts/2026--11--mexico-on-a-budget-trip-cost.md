@@ -80,6 +80,8 @@ Fly home from Oaxaca (usually through Mexico City) or take the bus back. A colec
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=mexico-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Mexico flights</a></div>
 
+**Private hospitals in Mexico often ask for payment before treatment.** That is hard on a trip priced this low. If you live in the US, Medicare usually does not pay for care abroad, so [compare travel cover](/go/travelex.html?s=mexico-trip-cost-hook).
+
 ## Going to Cancún and the Riviera Maya instead
 
 Cancún, Tulum and Playa del Carmen cost more than Mexico City and Oaxaca, and they add fees. Quintana Roo's Visitax is about {{p:52}} for visitors to Cancún, Tulum and Playa del Carmen, and the Cancún hotel environmental tax is about {{p:53}} per room per night. Entry to the ruins costs more too: Tulum is {{p:54}} since the January 2026 increase, Uxmal {{p:55}} and [Chichén Itzá](/go/t/chichen-itza.html?s=mexico-trip-cost) {{p:56}} for foreign visitors, paid as one single ticket. Mexico's federal visitor fee is about {{p:57}} and is usually included in your airfare, so check your ticket. Plan on the mid-range column for the Riviera Maya, even with dorm beds.
@@ -100,6 +102,8 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **What to see:** the [best things to do in Mexico](/best-things-to-do-in-mexico.html), ranked by value with entry fees and safety notes by state.
 
+**Ride apps are the safer and cheaper taxi in Mexico City.** They need data from the moment you leave the airport. [Set up a Mexico eSIM](/go/yesim.html?s=mexico-trip-cost-hook) at home.
+
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Mexico?** About {{p:59}} for a tight budget with dorm beds and {{p:60}} at mid-range, excluding flights, based on the Mexico City and Oaxaca route above.
@@ -118,6 +122,13 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Mexico City:** [check fares for your dates](/go/ovago.html?s=mexico-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=mexico-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=mexico-trip-cost-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Palacio de Bellas Artes, Mexico City, Mexico · Header photo: [Zaylard](https://www.pexels.com/photo/19908868/) on [Pexels](https://www.pexels.com)*

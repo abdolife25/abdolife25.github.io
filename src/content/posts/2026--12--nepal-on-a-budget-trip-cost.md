@@ -114,6 +114,8 @@ Most first trips are only Kathmandu and Pokhara. These are cheap to add and far 
 
 **Trekking** is why many people come. The Annapurna Conservation Area permit is {{p:57}}, about {{p:58}}. Since April 2023, Nepal has required foreign trekkers in national parks and conservation areas to hire a licensed guide. Reports from the Annapurna region say enforcement varies, and the rules around the TIMS card have also changed more than once, so check the latest rules with the Nepal Tourism Board before you plan a trek, and budget for a guide.
 
+**Trekking? This is the one trip where cover is not optional.** A helicopter off the mountain costs more than this whole week, and many policies stop at a set altitude. If you live in the US, [compare travel cover](/go/travelex.html?s=nepal-trip-cost-hook). Before you pay, check two things: the height limit and helicopter evacuation.
+
 ## Best time to visit Nepal (and the cheapest)
 
 Autumn (October to November) and spring (March to May) bring the clearest mountain views and the best trekking, and also the highest guesthouse prices. Winter, December to February, is cold in the mountains but dry and quiet, and a good time for a cities-and-Pokhara trip like this one. The monsoon, June to September, is the cheapest season, but rain, cloud and landslides make the roads slower and hide the peaks.
@@ -121,6 +123,8 @@ Autumn (October to November) and spring (March to May) bring the clearest mounta
 ## Planning Nepal from your country
 
 For most visitors the flight to Kathmandu is the biggest single cost, so check fares from your own airport and compare more than one airline. Visa rules depend on your passport, so check the Nepal Tourism Board and your own government's current travel advice before you book. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and the [Trip Cost Radar](/tools/trip-cost-radar.html) compares Nepal with other cheap destinations.
+
+**Mobile data disappears on the trail, so use it well in town.** Download maps and book rides in Kathmandu and Pokhara with [a Nepal eSIM](/go/yesim.html?s=nepal-trip-cost-hook), then switch it off.
 
 ## Frequently asked questions
 
@@ -136,4 +140,11 @@ For most visitors the flight to Kathmandu is the biggest single cost, so check f
 
 ## Book it
 
-Compare hostels and guesthouses, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Kathmandu:** [check fares for your dates](/go/ovago.html?s=nepal-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=nepal-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=nepal-trip-cost-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

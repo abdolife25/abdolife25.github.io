@@ -2,8 +2,8 @@
 title: "Things to Do in Rome: What Is Worth Your Money and What Is Not"
 seoTitle: "Free Things to Do in Rome and What Is Worth Paying For (2027)"
 description: "Free things to do in Rome, the tickets worth buying, 2027 prices for the Vatican and Colosseum, and a 3-day plan that uses the free days."
-pubDate: "2026-12-31T08:00:00Z"
-updatedDate: "2026-12-31T08:00:00Z"
+pubDate: "2026-12-29T08:00:00Z"
+updatedDate: "2026-12-29T08:00:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/things-to-do-in-rome.html"
 heroImage: "/images/rome-colosseum-exterior.jpg"
@@ -126,6 +126,8 @@ Tickets for all three days: {{p:36}}. Without the Vatican Museums: {{p:37}}.
 
 Morning: the Colosseum, Forum and Palatine ({{p:41}}, {{p:42}}). Lunch: a plate of pasta (about {{p:43}}, {{p:44}}). Afternoon: walk to Piazza Navona by way of San Luigi dei Francesi and look at the Pantheon from the square. Evening: Trevi after 22:00. Add two metro rides ({{p:45}}, {{p:46}}).
 
+**Your Colosseum ticket, bus ticket and map are all on your phone.** [An Italy eSIM](/go/yesim.html?s=things-to-do-in-rome-hook) keeps them open in the queue.
+
 ## Where to sleep in Rome
 
 Stay near **Termini** for the lowest prices and the airport trains, in **Monti** to walk to the Colosseum, or in **Trastevere** for the evenings. Compare [hotels and private rooms in Rome](/go/h/rome.html?s=things-to-do-in-rome) (Booking.com) for your dates first: the cheapest room for two goes from about {{p:47}} a night in January to {{p:48}} in June. For a dorm bed, use the hostel list below.
@@ -138,6 +140,7 @@ Stay near **Termini** for the lowest prices and the airport trains, in **Monti**
 - **Booking the Vatican for a Monday.** Many other museums are closed that day, so everyone goes there.
 - **Buying bottled water all day.** The street fountains (*nasoni*) run cold, free drinking water.
 - **Standing at the bar and then sitting down.** Coffee at a table can cost several times the bar price.
+- **Leaving home without cover because it is only a city trip.** Strikes, stolen bags and wet marble are the usual three. If you live in the US, [compare travel cover](/go/travelex.html?s=things-to-do-in-rome-hook).
 
 ## Planning your trip
 
@@ -170,7 +173,8 @@ In this order, because prices move in this order:
 1. **Flights to Rome:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-rome) (Ovago).
 2. **A room:** compare the areas above and choose free cancellation.
 3. **Travel insurance, if you live in the US:** [compare cover](/go/travelex.html?s=things-to-do-in-rome) (Travelex) for medical costs, delays and lost bags. Buy it soon after the first payment.
-4. **Timed tickets:** only the ones marked above.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-rome) at home, on wifi.
+5. **Timed tickets:** only the ones marked above.
 
 These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 

@@ -82,6 +82,8 @@ Railay is about 3 km from Ao Nang but has no road: you arrive by longtail boat, 
 
 **See Railay from the water:** the [4 Islands day tour](/go/k/krabi-4-islands.html?s=where-to-stay-krabi) (Klook) stops at Phra Nang Cave Beach on the Railay peninsula, then Chicken Island, Poda and Tup.
 
+**The last longtail back depends on the tide.** Check it, and message your guesthouse, with [a Thailand eSIM](/go/yesim.html?s=where-to-stay-krabi-hook).
+
 ## Three budget picks
 
 1. **Nomads Ao Nang Beach:** dorms from {{p:37}}, rated 9.7 from 3,724 reviews, near two beaches.
@@ -94,6 +96,8 @@ Railay is about 3 km from Ao Nang but has no road: you arrive by longtail boat, 
 - **Use the shared longtail, not a private boat.** A private longtail is about 800 baht ({{p:40}}) one way, against 100 baht ({{p:41}}) shared.
 - **Travel in green season.** Beach rooms in Thailand are cheaper from June to October.
 - **Carry cash on Phi Phi.** ATM fees and cash-only park fees add up fast.
+
+**Climbing at Railay or hiring a scooter? Check your cover first.** Many policies leave out one or both. If you live in the US, [compare travel cover](/go/travelex.html?s=where-to-stay-krabi-hook) and read the sports section.
 
 ## Planning your trip
 
@@ -115,4 +119,11 @@ For daily costs, temples, Phi Phi boat fares and the best things to do, see our 
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Krabi:** [check fares for your dates](/go/ovago.html?s=where-to-stay-krabi-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=where-to-stay-krabi-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=where-to-stay-krabi-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

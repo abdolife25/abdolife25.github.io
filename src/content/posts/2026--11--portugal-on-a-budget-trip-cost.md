@@ -84,6 +84,8 @@ Take the train back to Faro and fly out. Booking an open-jaw flight (into Porto,
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=portugal-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Portugal flights</a></div>
 
+**What the total does not show: a wave or a wet tram step.** If you live in the US, Medicare usually does not pay for care abroad. [Compare travel cover](/go/travelex.html?s=portugal-trip-cost-hook) and check the limits for medical bills.
+
 ## Cheapest time to go
 
 The cheapest months are November to March (excluding the Christmas weeks), when guides put prices 25–50% below peak, though the Algarve is quieter and some beach services close. April, May, September and October are the best balance: temperatures in the Algarve are around 22–25°C (72–77°F) and prices are mid-range. July and August are the most expensive, especially in the Algarve, and prices also climb around festivals.
@@ -91,6 +93,8 @@ The cheapest months are November to March (excluding the Christmas weeks), when 
 ## Planning Portugal from your country
 
 For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Portuguese and EU border pages before you book. Train fares change often, so confirm on the CP website before you go. Use Multibanco ATMs instead of the stand-alone Euronet machines, which charge extra fees. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Portugal guides](/tags/portugal.html).
+
+**The cheap train fares are on the app, not at the counter.** [A Portugal eSIM](/go/yesim.html?s=portugal-trip-cost-hook) also gets you from the airport metro to your door.
 
 ## Frequently asked questions
 
@@ -108,4 +112,12 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Lisbon or Porto:** [check fares for your dates](/go/ovago.html?s=portugal-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=portugal-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=portugal-trip-cost-end) at home, on wifi.
+5. **A car, for the Alentejo and the west coast:** [compare cars in Portugal](/go/getrentacar.html?s=portugal-trip-cost-end). Lisbon and Porto are easier without one.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

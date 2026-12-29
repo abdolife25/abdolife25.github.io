@@ -102,11 +102,15 @@ Our sources did not list free sights, so this list is short and honest:
 
 Morning: rent a scooter for the day, about {{p:58}} (Bali Holiday Secrets; you need an international driving permit). Go to the Monkey Forest when it opens at 9:00, {{p:59}}. Lunch: nasi campur (rice with mixed sides) at a warung, about {{p:60}}. Afternoon: ride north to the Tegallalang terraces, {{p:61}}, and walk down into the valley. Evening: a second warung meal, {{p:62}}. The scooter, tickets and two meals come to about {{p:63}}.
 
+**Ride apps show a fair price; street drivers start higher.** [An Indonesia eSIM](/go/yesim.html?s=best-things-to-do-in-indonesia-hook) gives you something to compare with.
+
 ## What it costs per day
 
 Guides disagree. Wego (June 2026) puts a **tight budget** in Bali at {{p:64}} a day and **mid-range** at {{p:65}}. Bali Holiday Secrets (May 2026) puts them at {{p:66}} and {{p:67}}. Hostels and homestays are {{p:68}} a night (Wego). A GoRide (motorbike taxi) trip under 5 km is {{p:69}}, according to Bali Holiday Secrets.
 
 Bali charges every foreign visitor a one-time tourist levy of {{p:70}}, paid on the official Love Bali site. A fast boat from Sanur to Nusa Penida is {{p:71}} one way if booked online and {{p:72}} at the harbour, according to Inivie (August 2026).
+
+**Where to sleep:** Ubud for rice fields, Yogyakarta for temples. Compare [rooms in Ubud](/go/h/ubud.html?s=best-things-to-do-in-indonesia-sleep) and [Yogyakarta](/go/h/yogyakarta.html?s=best-things-to-do-in-indonesia-sleep) (Booking.com). A guesthouse with breakfast is often the best value on the island.
 
 ## Places most visitors miss
 
@@ -129,6 +133,7 @@ Our sources name the expensive times, not a cheapest month. At Bromo, jeep price
 - **Expecting a grounds-only Borobudur ticket.** Foreigners must buy the climb ticket.
 - **Hiring a Bromo jeep alone.** Share it.
 - **Forgetting the Bali levy.** Pay it on the Love Bali site before you land.
+- **Renting a scooter in Bali on a car licence.** Many insurers refuse the claim after a fall. If you live in the US, [compare travel cover](/go/travelex.html?s=best-things-to-do-in-indonesia-hook) and read the scooter line before you sign for the keys.
 
 ## Planning your trip
 
@@ -150,6 +155,13 @@ For more of the region see our [things to do in Yogyakarta](/things-to-do-in-yog
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Bali or Jakarta:** [check fares for your dates](/go/ovago.html?s=best-things-to-do-in-indonesia-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-indonesia-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=best-things-to-do-in-indonesia-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).
