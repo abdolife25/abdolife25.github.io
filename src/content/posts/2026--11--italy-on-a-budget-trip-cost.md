@@ -89,7 +89,7 @@ Low season is roughly November to February, when flights and hotels are cheapest
 
 ## Planning Italy from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport before anything else. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest. If beaches are also on your list, see our [guide to Italy's best beaches](/best-beaches-in-italy.html), and browse more [Europe guides](/tags/europe.html).
+For most visitors the flight is the biggest single cost, so check fares from your own airport before anything else. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest. If beaches are also on your list, see our [guide to Italy's best beaches](/best-beaches-in-italy.html), and browse more [Europe guides](/tags/europe.html). For what to see and what to skip, read our guides to [Rome](/things-to-do-in-rome.html), [Florence and Tuscany](/things-to-do-in-florence-tuscany.html) and [Puglia](/things-to-do-in-puglia.html).
 
 **Got a bonus to spend?** See our [Italy all-inclusive resort picks](/italy-all-inclusive-resorts.html) or browse all [splurge picks](/tags/splurge.html). They are separate from this budget guide.
 
