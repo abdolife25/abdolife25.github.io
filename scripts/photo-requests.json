@@ -3,60 +3,300 @@
   "search": "Colosseum Rome exterior",
   "prefix": "w6ro-colosseum",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/w6ro-colosseum-1.jpg",
+    "source": "commons",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome_and_Roman_forum.jpg",
+    "alt": "Colosseum of Rome and Roman Forum, Italy",
+    "title": "File:Colosseum of Rome and Roman forum.jpg"
+   },
+   {
+    "file": "photo-candidates/w6ro-colosseum-2.jpg",
+    "source": "commons",
+    "author": "Nicholas Hartmann",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_2.jpg",
+    "alt": "Exterior view of the Colosseum (Flavian amphitheatre) in Rome",
+    "title": "File:Rome Colosseum exterior 2.jpg"
+   },
+   {
+    "file": "photo-candidates/w6ro-colosseum-3.jpg",
+    "source": "commons",
+    "author": "Nicholas Hartmann",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_panorama.jpg",
+    "alt": "Exterior panoramic view of the Colosseum (Flavian amphitheatre) in Rome",
+    "title": "File:Rome Colosseum exterior panorama.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Trevi Fountain Rome",
   "prefix": "w6ro-trevi",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "Commons cirrussearch-too-busy-error"
  },
  {
   "search": "Pantheon Rome exterior Piazza della Rotonda",
   "prefix": "w6ro-pantheon",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/w6ro-pantheon-1.jpg",
+    "source": "commons",
+    "author": "Nicholas Hartmann",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rome_Pantheon_facade_and_Piazza_della_Rotonda.jpg",
+    "alt": "Facade of the Pantheon in Rome, facing the Piazza della Rotonda with its fountain.",
+    "title": "File:Rome Pantheon facade and Piazza della Rotonda.jpg"
+   },
+   {
+    "file": "photo-candidates/w6ro-pantheon-2.jpg",
+    "source": "commons",
+    "author": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_della_Rotonda_Rome_04_2016_5921.jpg",
+    "alt": "Piazza della Rotonda, Rome. The Pantheon in the background.",
+    "title": "File:Piazza della Rotonda Rome 04 2016 5921.jpg"
+   },
+   {
+    "file": "photo-candidates/w6ro-pantheon-3.jpg",
+    "source": "commons",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Pantheon_and_Piazza_della_Rotonda_with_crowds,_Rome_(original_raw).tif",
+    "alt": "The Pantheon and the fountain with its obelisk in Piazza della Rotonda, crowded with visitors, Rome.",
+    "title": "File:Pantheon and Piazza della Rotonda with crowds, Rome (original raw).tif"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Saint Peter's Square Vatican",
   "prefix": "w6ro-stpeter",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/w6ro-stpeter-1.jpg",
+    "source": "commons",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Square,_Vatican_City_-_April_2007.jpg",
+    "alt": "A 5x6 segment panoramic image taken by myself with a Canon 5D and 70-200mm f/2.8L lens from the dome of St Peter's in Vatican City in Rome.",
+    "title": "File:St Peter's Square, Vatican City - April 2007.jpg"
+   },
+   {
+    "file": "photo-candidates/w6ro-stpeter-2.jpg",
+    "source": "commons",
+    "author": "valyag",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_Peter%27s_Square_from_the_dome.jpg",
+    "alt": "Saint Peter's square from the St. Peter's Basilica's dome in Vatican City. Architect: Gian Lorenzo Bernini.",
+    "title": "File:Saint Peter's Square from the dome.jpg"
+   },
+   {
+    "file": "photo-candidates/w6ro-stpeter-3.jpg",
+    "source": "commons",
+    "author": "Radomił Binek",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:JPII_29_09_2004_2.JPG",
+    "alt": "Pope John Paul II during General Audiency, 29 September 2004, St. Peter Square, Vatican",
+    "title": "File:JPII 29 09 2004 2.JPG"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Vatican Museums spiral staircase",
   "prefix": "w6ro-vatican",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "Commons cirrussearch-too-busy-error"
  },
  {
   "search": "Roman Forum view",
   "prefix": "w6ro-forum",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/w6ro-forum-1.jpg",
+    "source": "commons",
+    "author": "Julian Lupyan",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Stone_Relief_in_the_Roman_Forum,_Rome,_Italy.jpg",
+    "alt": "Carved stone in the Roman Forum, Rome, Italy",
+    "title": "File:Stone Relief in the Roman Forum, Rome, Italy.jpg"
+   },
+   {
+    "file": "photo-candidates/w6ro-forum-2.jpg",
+    "source": "commons",
+    "author": "Bernard Gagnon",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_forum_(Cherchelll)_02.jpg",
+    "alt": "A capital in Ancient Roman forum in Cherchell, Algeria",
+    "title": "File:Ancient Roman forum (Cherchelll) 02.jpg"
+   },
+   {
+    "file": "photo-candidates/w6ro-forum-3.jpg",
+    "source": "commons",
+    "author": "Palauenc05",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roman_forum_zadar_croatia.jpg",
+    "alt": "Roman Forum with Church of St. Donatus in Zadar, Croatia (view from SW).",
+    "title": "File:Roman forum zadar croatia.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Piazza Navona Rome",
   "prefix": "w6ro-navona",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/w6ro-navona-1.jpg",
+    "source": "commons",
+    "author": "Myrabella",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_1.jpg",
+    "alt": "Piazza Navona, Rome",
+    "title": "File:Piazza Navona 1.jpg"
+   },
+   {
+    "file": "photo-candidates/w6ro-navona-2.jpg",
+    "source": "commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rome_(Italy),_Piazza_Navona_--_2013_--_4418.jpg",
+    "alt": "Sign at the Piazza Navona in Rome, Italy",
+    "title": "File:Rome (Italy), Piazza Navona -- 2013 -- 4418.jpg"
+   },
+   {
+    "file": "photo-candidates/w6ro-navona-3.jpg",
+    "source": "commons",
+    "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_Gange_fontana_dei_Fiumi_Roma.jpg",
+    "alt": "Allegory of the Ganges river in the Fountain of the four rivers on Piazza Navona in Rome.",
+    "title": "File:Piazza Navona Gange fontana dei Fiumi Roma.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Castel Sant'Angelo Ponte Rome",
   "prefix": "w6ro-angelo",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/w6ro-angelo-1.jpg",
+    "source": "commons",
+    "author": "Jebulon",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Castel_Sant%27Angelo_at_dusk,_Rome,_Italy.jpg",
+    "alt": "Castel Sant'Angelo at dusk, Rome, Italy.",
+    "title": "File:Castel Sant'Angelo at dusk, Rome, Italy.jpg"
+   },
+   {
+    "file": "photo-candidates/w6ro-angelo-2.jpg",
+    "source": "commons",
+    "author": "KOSTYÁL, Zsigmond HoremWeb Place of Auditions",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vista_di_Roma_dal_Castel_Sant%27Angelo_155Mpx.jpg",
+    "alt": "View of Rome and Vatican from Castel Saint Angelo.",
+    "title": "File:Vista di Roma dal Castel Sant'Angelo 155Mpx.jpg"
+   },
+   {
+    "file": "photo-candidates/w6ro-angelo-3.jpg",
+    "source": "commons",
+    "author": "Andreas Tille",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RomaCastelSantAngelo.jpg",
+    "alt": "Castel Sant' Angelo, Roma.",
+    "title": "File:RomaCastelSantAngelo.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Appian Way Rome Via Appia Antica",
   "prefix": "w6ro-appia",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "Commons cirrussearch-too-busy-error"
  },
  {
   "search": "Galleria Borghese Rome",
   "prefix": "w6ro-borghese",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/w6ro-borghese-1.jpg",
+    "source": "commons",
+    "author": "Alessio Damato",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Galleria_borghese_facade.jpg",
+    "alt": "Facade of the museum Galleria Borghese in Rome, Italy. I made it taking 3 different pictures and stitching them together with Hugin. I have also inverted the prospective. Post-processed with Gimp.",
+    "title": "File:Galleria borghese facade.jpg"
+   },
+   {
+    "file": "photo-candidates/w6ro-borghese-2.jpg",
+    "source": "commons",
+    "author": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ceiling_%22suicide_of_Dido%22_in_Galleria_Borghese_(Rome).jpg",
+    "alt": "Ceiling \"suicide of Dido\" in Galleria Borghese (Rome)",
+    "title": "File:Ceiling \"suicide of Dido\" in Galleria Borghese (Rome).jpg"
+   },
+   {
+    "file": "photo-candidates/w6ro-borghese-3.jpg",
+    "source": "commons",
+    "author": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ceiling_in_Galleria_Borghese_(Rome).jpg",
+    "alt": "Ceiling in Galleria Borghese (Rome)",
+    "title": "File:Ceiling in Galleria Borghese (Rome).jpg"
+   }
+  ],
+  "status": "done"
  }
 ]
