@@ -1,302 +1,62 @@
 [
  {
-  "search": "Florence Cathedral from Piazzale Michelangelo",
-  "prefix": "w6fl-duomo",
+  "search": "Alberobello trulli Rione Monti",
+  "prefix": "w6pu-alberobello",
   "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "Commons cirrussearch-too-busy-error"
+  "source": "commons"
  },
  {
-  "search": "Ponte Vecchio Florence Arno",
-  "prefix": "w6fl-vecchio",
+  "search": "Polignano a Mare Lama Monachile",
+  "prefix": "w6pu-polignano",
   "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "Commons cirrussearch-too-busy-error"
+  "source": "commons"
  },
  {
-  "search": "Uffizi Gallery Florence",
-  "prefix": "w6fl-uffizi",
+  "search": "Lecce Basilica di Santa Croce",
+  "prefix": "w6pu-lecce",
   "count": 3,
-  "source": "commons",
-  "results": [
-   {
-    "file": "photo-candidates/w6fl-uffizi-1.jpg",
-    "source": "commons",
-    "author": "Petar Milošević",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Uffizi_Gallery_-_Daughter_of_Niobe_bent_by_terror.jpg",
-    "alt": "Daughter of | bent by terror of Artemis. Uffizi Gallery - Sala della Niobe. Florence, Italy.",
-    "title": "File:Uffizi Gallery - Daughter of Niobe bent by terror.jpg"
-   },
-   {
-    "file": "photo-candidates/w6fl-uffizi-2.jpg",
-    "source": "commons",
-    "author": "Diego Delso",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Galer%C3%ADa_Uffizi,_Florencia,_Italia,_2022-09-18,_DD_72.jpg",
-    "alt": "Rich ceiling of the Niobe room, Uffizi Gallery, Florence, Italy. The room is an example of neoclassical architecture. It was commissioned by Leopold II to provide an appropriate setting for the sculpt",
-    "title": "File:Galería Uffizi, Florencia, Italia, 2022-09-18, DD 72.jpg"
-   },
-   {
-    "file": "photo-candidates/w6fl-uffizi-3.jpg",
-    "source": "commons",
-    "author": "Wikibusters",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Leonardo_da_Vinci_(Uffizi).jpg",
-    "alt": "Statue of Leonardo da Vinci, outside the Uffizi Gallery in Florence, Italy",
-    "title": "File:Statue of Leonardo da Vinci (Uffizi).jpg"
-   }
-  ],
-  "status": "done"
+  "source": "commons"
  },
  {
-  "search": "David Michelangelo Accademia Florence",
-  "prefix": "w6fl-david",
+  "search": "Ostuni white city panorama",
+  "prefix": "w6pu-ostuni",
   "count": 3,
-  "source": "commons",
-  "results": [
-   {
-    "file": "photo-candidates/w6fl-david-1.jpg",
-    "source": "commons",
-    "author": "Livioandronico2013",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_David_2015.jpg",
-    "alt": "Michelangelo's David",
-    "title": "File:Michelangelo's David 2015.jpg"
-   },
-   {
-    "file": "photo-candidates/w6fl-david-2.jpg",
-    "source": "commons",
-    "author": "Mariordo",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Accademia_David_Florence_04_2024_6058_5x7.jpg",
-    "alt": "David by Michelangelo Buonarroti at the Galleria dell´Accademia di Firenze. Florence, Italy",
-    "title": "File:Accademia David Florence 04 2024 6058 5x7.jpg"
-   },
-   {
-    "file": "photo-candidates/w6fl-david-3.jpg",
-    "source": "commons",
-    "author": "Mariordo",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Accademia_David_Florence_04_2024_6066_5x7.jpg",
-    "alt": "David by Michelangelo Buonarroti at the Galleria dell´Accademia di Firenze. Florence, Italy",
-    "title": "File:Accademia David Florence 04 2024 6066 5x7.jpg"
-   }
-  ],
-  "status": "done"
+  "source": "commons"
  },
  {
-  "search": "Piazza del Campo Siena",
-  "prefix": "w6fl-siena",
+  "search": "Castel del Monte Andria",
+  "prefix": "w6pu-castel",
   "count": 3,
-  "source": "commons",
-  "results": [
-   {
-    "file": "photo-candidates/w6fl-siena-1.jpg",
-    "source": "commons",
-    "author": "Perituss",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Piazza_del_Campo_2014_01.jpg",
-    "alt": "Piazza del Campo in Siena as of July 2014.",
-    "title": "File:Piazza del Campo 2014 01.jpg"
-   },
-   {
-    "file": "photo-candidates/w6fl-siena-2.jpg",
-    "source": "commons",
-    "author": "Massimo Catarinella",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:PiazzadelCampoSiena.jpg",
-    "alt": "A photograph taken of the Piazza del Campo in Siena with tower Torre del Mangia and landscape with hills in background.",
-    "title": "File:PiazzadelCampoSiena.jpg"
-   },
-   {
-    "file": "photo-candidates/w6fl-siena-3.jpg",
-    "source": "commons",
-    "author": "Rhododendrites",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Piazza_del_Campo_(02269p).jpg",
-    "alt": "Piazza del Campo in Siena, Italy",
-    "title": "File:Piazza del Campo (02269p).jpg"
-   }
-  ],
-  "status": "done"
+  "source": "commons"
  },
  {
-  "search": "Leaning Tower of Pisa Piazza dei Miracoli",
-  "prefix": "w6fl-pisa",
+  "search": "Bari Basilica San Nicola",
+  "prefix": "w6pu-bari",
   "count": 3,
-  "source": "commons",
-  "results": [
-   {
-    "file": "photo-candidates/w6fl-pisa-1.jpg",
-    "source": "commons",
-    "author": "PaestumPaestum",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Piazza_dei_Miracoli_(Pisa)_2023.jpg",
-    "alt": "Piazza dei Miracoli (Pisa)",
-    "title": "File:Piazza dei Miracoli (Pisa) 2023.jpg"
-   },
-   {
-    "file": "photo-candidates/w6fl-pisa-2.jpg",
-    "source": "commons",
-    "author": "Ввласенко",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Here_it_is,_The_Piazza_dei_Miracoli!_Pisa,_Italy.jpg",
-    "alt": "Piazza dei Miracoli - Pisa Cathedral and The Leaning Tower",
-    "title": "File:Here it is, The Piazza dei Miracoli! Pisa, Italy.jpg"
-   },
-   {
-    "file": "photo-candidates/w6fl-pisa-3.jpg",
-    "source": "commons",
-    "author": "Luca Aless",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Pisa_-_Piazza_dei_Miracoli_dalla_torre.jpg",
-    "alt": "Piazza dei Miracoli vista dalla Torre di Pisa",
-    "title": "File:Pisa - Piazza dei Miracoli dalla torre.jpg"
-   }
-  ],
-  "status": "done"
+  "source": "commons"
  },
  {
-  "search": "San Gimignano towers panorama",
-  "prefix": "w6fl-gimignano",
+  "search": "Locorotondo panorama",
+  "prefix": "w6pu-locorotondo",
   "count": 3,
-  "source": "commons",
-  "results": [
-   {
-    "file": "photo-candidates/w6fl-gimignano-1.jpg",
-    "source": "commons",
-    "author": "Giorgio Galeotti",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:San_Gimignano_-_San_Gimignano,_Siena,_Italia_-_26_Marzo_2016.jpg",
-    "alt": "A view from tower Torre Grossa to village Santa Lucia (left), Via San Giovanni in San Gimignano, Rocca and forested mountain Poggio del Comune in Tuscany landscape.",
-    "title": "File:San Gimignano - San Gimignano, Siena, Italia - 26 Marzo 2016.jpg"
-   },
-   {
-    "file": "photo-candidates/w6fl-gimignano-2.jpg",
-    "source": "commons",
-    "author": "Davide Papalini",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:San_Gimignano-panorama_da_Racciano3.jpg",
-    "alt": "Panorama di San Gimignano, Toscana, Italia, a view from Racciano up to the towers.",
-    "title": "File:San Gimignano-panorama da Racciano3.jpg"
-   },
-   {
-    "file": "photo-candidates/w6fl-gimignano-3.jpg",
-    "source": "commons",
-    "author": "Adrian Farwell",
-    "license": "CC BY 3.0",
-    "license_url": "https://creativecommons.org/licenses/by/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:San_Gimignano_-_Panorama_from_the_Highest_Tower_-_panoramio.jpg",
-    "alt": "San Gimignano - Panorama from the Highest Tower",
-    "title": "File:San Gimignano - Panorama from the Highest Tower - panoramio.jpg"
-   }
-  ],
-  "status": "done"
+  "source": "commons"
  },
  {
-  "search": "Val d'Orcia Tuscany landscape",
-  "prefix": "w6fl-orcia",
+  "search": "Otranto Puglia sea",
+  "prefix": "w6pu-otranto",
   "count": 3,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "Commons cirrussearch-too-busy-error"
+  "source": "commons"
  },
  {
-  "search": "Lucca city walls",
-  "prefix": "w6fl-lucca",
+  "search": "Vieste Pizzomunno Gargano",
+  "prefix": "w6pu-vieste",
   "count": 3,
-  "source": "commons",
-  "results": [
-   {
-    "file": "photo-candidates/w6fl-lucca-1.jpg",
-    "source": "commons",
-    "author": "No machine-readable author provided. JoJan assumed (based on copyright claims).",
-    "license": "CC BY-SA 3.0",
-    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "page": "https://commons.wikimedia.org/wiki/File:Lucca.city_walls01.jpg",
-    "alt": "City walls; Lucca, Italy Own photo - photo made by Georges Jansoone on 10 October 2005",
-    "title": "File:Lucca.city walls01.jpg"
-   },
-   {
-    "file": "photo-candidates/w6fl-lucca-2.jpg",
-    "source": "commons",
-    "author": "Stefano Sansavini",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:2011_lucca_065.jpg",
-    "alt": "mura di Lucca",
-    "title": "File:2011 lucca 065.jpg"
-   },
-   {
-    "file": "photo-candidates/w6fl-lucca-3.jpg",
-    "source": "commons",
-    "author": "Notafly",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:LuccaWallsDetail.JPG",
-    "alt": "Lucca, Italy June 2015 detail of the walls",
-    "title": "File:LuccaWallsDetail.JPG"
-   }
-  ],
-  "status": "done"
+  "source": "commons"
  },
  {
-  "search": "Piazza della Signoria Florence",
-  "prefix": "w6fl-signoria",
+  "search": "Matera Sassi panorama",
+  "prefix": "w6pu-matera",
   "count": 3,
-  "source": "commons",
-  "results": [
-   {
-    "file": "photo-candidates/w6fl-signoria-1.jpg",
-    "source": "commons",
-    "author": "Eusebius",
-    "license": "CC BY 3.0",
-    "license_url": "https://creativecommons.org/licenses/by/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Florence_-_David_-_t%C3%AAte.jpg",
-    "alt": "The marble copy of Michelangelo's David in the Piazza della Signoria in Florence.",
-    "title": "File:Florence - David - tête.jpg"
-   },
-   {
-    "file": "photo-candidates/w6fl-signoria-2.jpg",
-    "source": "commons",
-    "author": "Ввласенко",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:View_of_Piazza_della_Signoria_and_Basilica_of_Santa_Croce_from_Giotto%27s_Bell_Tower._Florence,_Italy.jpg",
-    "alt": "View of Piazza della Signoria and Basilica of Santa Croce from Giotto's Bell Tower. Florence, Italy",
-    "title": "File:View of Piazza della Signoria and Basilica of Santa Croce from Giotto's Bell Tower. Florence, Italy.jpg"
-   },
-   {
-    "file": "photo-candidates/w6fl-signoria-3.jpg",
-    "source": "commons",
-    "author": "Jebulon",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Arso_Savonarola_Firenze.jpg",
-    "alt": "Here was hanged and burnt Girolamo Savonarola.... Plaque Piazza della Signoria, Florence, Italy.",
-    "title": "File:Arso Savonarola Firenze.jpg"
-   }
-  ],
-  "status": "done"
+  "source": "commons"
  }
 ]
