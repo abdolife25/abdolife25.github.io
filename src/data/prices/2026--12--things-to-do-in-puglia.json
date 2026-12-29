@@ -1,0 +1,1042 @@
+{
+ "post": "2026--12--things-to-do-in-puglia",
+ "path": "/things-to-do-in-puglia.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0704,
+  "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)",
+  "date": "2026-12-29"
+ },
+ "checked": "2026-12-29",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "€44 ($47)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 44,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 47,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "You do not need a rental car for the famous half of Puglia. Every train and bus for a five-day trip from Bari adds up to about €44 ($47).",
+   "section": ""
+  },
+  "2": {
+   "kind": "l",
+   "text": "€25",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Puglia are the trulli of Alberobello, Polignano a Mare, the old towns of Lecce, Ostuni and Bari, and the cave city of Matera just across the border. Walking around all of them is free. The one ticket worth planning for is the Castellana Caves (€25, $27). Sleep in Bari and take day trips by train and bus.**",
+   "section": ""
+  },
+  "3": {
+   "kind": "u",
+   "text": "$27",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in Puglia are the trulli of Alberobello, Polignano a Mare, the old towns of Lecce, Ostuni and Bari, and the cave city of Matera just across the border. Walking around all of them is free. The one ticket worth planning for is the Castellana Caves (€25, $27). Sleep in Bari and take day trips by train and bus.**",
+   "section": ""
+  },
+  "4": {
+   "kind": "lu",
+   "text": "€3.10 ($3.32)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.1,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.32,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 1 | Polignano a Mare | Train, 23–43 min | €3.10 ($3.32) | Free |",
+   "section": "The best things to do in Puglia, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 2,
+    "col": 3,
+    "label": "1",
+    "head": [
+     "Rank",
+     "What",
+     "From Bari",
+     "Fare each way",
+     "Entry"
+    ],
+    "total": false
+   }
+  },
+  "5": {
+   "kind": "lu",
+   "text": "€6.20 ($6.64)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6.64,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Matera (Basilicata) | FAL train, 1 h 50 | €6.20 ($6.64) | Free to walk |",
+   "section": "The best things to do in Puglia, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 4,
+    "col": 3,
+    "label": "3",
+    "head": [
+     "Rank",
+     "What",
+     "From Bari",
+     "Fare each way",
+     "Entry"
+    ],
+    "total": false
+   }
+  },
+  "6": {
+   "kind": "lu",
+   "text": "€5.20 ($5.57)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.57,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Alberobello | Bus, 1 h 15 | €5.20 ($5.57) | Free to walk |",
+   "section": "The best things to do in Puglia, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 5,
+    "col": 3,
+    "label": "4",
+    "head": [
+     "Rank",
+     "What",
+     "From Bari",
+     "Fare each way",
+     "Entry"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "lu",
+   "text": "€13.20 ($14.13)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 13.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 14.13,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Lecce | Train, 1 h 41–2 h 03 | €13.20 ($14.13) | Churches €11 ($11.77) |",
+   "section": "The best things to do in Puglia, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 6,
+    "col": 3,
+    "label": "5",
+    "head": [
+     "Rank",
+     "What",
+     "From Bari",
+     "Fare each way",
+     "Entry"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "lu",
+   "text": "€11 ($11.77)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11.77,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Lecce | Train, 1 h 41–2 h 03 | €13.20 ($14.13) | Churches €11 ($11.77) |",
+   "section": "The best things to do in Puglia, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 6,
+    "col": 4,
+    "label": "5",
+    "head": [
+     "Rank",
+     "What",
+     "From Bari",
+     "Fare each way",
+     "Entry"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "u",
+   "text": "$7.10",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 7.1,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 6 | Ostuni | Train, then bus | From $7.10 | Free |",
+   "section": "The best things to do in Puglia, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 7,
+    "col": 3,
+    "label": "6",
+    "head": [
+     "Rank",
+     "What",
+     "From Bari",
+     "Fare each way",
+     "Entry"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 9 | Castel del Monte | Train and bus | See below | €10 ($10.70) |",
+   "section": "The best things to do in Puglia, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 10,
+    "col": 4,
+    "label": "9",
+    "head": [
+     "Rank",
+     "What",
+     "From Bari",
+     "Fare each way",
+     "Entry"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "lu",
+   "text": "€3.10 ($3.32)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.1,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.32,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. Polignano a Mare.** White houses on the edge of a cliff, with a small pebble beach between the rocks. The train from Bari is €3.10 ($3.32). Go in the morning, then ride five more minutes to Monopoli (€1.30, $1.39), which has a working harbour and fewer visitors. The train back to Bari is €4 ($4.28).",
+   "section": "The best things to do in Puglia, ranked by value"
+  },
+  "12": {
+   "kind": "l",
+   "text": "€1.30",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.3,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. Polignano a Mare.** White houses on the edge of a cliff, with a small pebble beach between the rocks. The train from Bari is €3.10 ($3.32). Go in the morning, then ride five more minutes to Monopoli (€1.30, $1.39), which has a working harbour and fewer visitors. The train back to Bari is €4 ($4.28).",
+   "section": "The best things to do in Puglia, ranked by value"
+  },
+  "13": {
+   "kind": "u",
+   "text": "$1.39",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1.39,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. Polignano a Mare.** White houses on the edge of a cliff, with a small pebble beach between the rocks. The train from Bari is €3.10 ($3.32). Go in the morning, then ride five more minutes to Monopoli (€1.30, $1.39), which has a working harbour and fewer visitors. The train back to Bari is €4 ($4.28).",
+   "section": "The best things to do in Puglia, ranked by value"
+  },
+  "14": {
+   "kind": "lu",
+   "text": "€4 ($4.28)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.28,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. Polignano a Mare.** White houses on the edge of a cliff, with a small pebble beach between the rocks. The train from Bari is €3.10 ($3.32). Go in the morning, then ride five more minutes to Monopoli (€1.30, $1.39), which has a working harbour and fewer visitors. The train back to Bari is €4 ($4.28).",
+   "section": "The best things to do in Puglia, ranked by value"
+  },
+  "15": {
+   "kind": "lu",
+   "text": "€6.20 ($6.64)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6.64,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. Matera.** It is in Basilicata, not Puglia, but it is the best day trip in the area. Two valleys of cave houses were lived in until the 1950s. The train is run by Ferrovie Appulo Lucane, from its own station next to Bari Centrale, for €6.20 ($6.64) each way. Check the times before a Sunday trip.",
+   "section": "The best things to do in Puglia, ranked by value"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€5.20 ($5.57)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.57,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. Alberobello.** Around 1,500 cone-roofed trulli, on the UNESCO list since 1996. The bus takes 1 hour 15 minutes for €5.20 ($5.57); the train is slower and costs €6.30 ($6.74). Rione Monti is the photo, and full of shops. Cross the road to Aia Piccola, where people still live and nobody sells anything.",
+   "section": "The best things to do in Puglia, ranked by value"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€6.30 ($6.74)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.3,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6.74,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. Alberobello.** Around 1,500 cone-roofed trulli, on the UNESCO list since 1996. The bus takes 1 hour 15 minutes for €5.20 ($5.57); the train is slower and costs €6.30 ($6.74). Rione Monti is the photo, and full of shops. Cross the road to Aia Piccola, where people still live and nobody sells anything.",
+   "section": "The best things to do in Puglia, ranked by value"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€11 ($11.77)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11.77,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. Lecce.** The baroque capital of the south, carved in soft golden stone. The streets and the Roman amphitheatre in the main square are free to look at. One €11 ($11.77) ticket covers the main churches. It works as a long day from Bari, and better with a night.",
+   "section": "The best things to do in Puglia, ranked by value"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€10 ($10.70)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 10.7,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Castel del Monte.** An eight-sided castle with eight eight-sided towers, on the back of Italy's 1-cent coin. Entry is €10 ($10.70). Without a car it means a train to Andria, the suburban bus (€1.50, $1.61 each way) and a €2 ($2.14) shuttle, so it is a full day for one building. With a car, go.",
+   "section": "The best things to do in Puglia, ranked by value"
+  },
+  "20": {
+   "kind": "l",
+   "text": "€1.50",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Castel del Monte.** An eight-sided castle with eight eight-sided towers, on the back of Italy's 1-cent coin. Entry is €10 ($10.70). Without a car it means a train to Andria, the suburban bus (€1.50, $1.61 each way) and a €2 ($2.14) shuttle, so it is a full day for one building. With a car, go.",
+   "section": "The best things to do in Puglia, ranked by value"
+  },
+  "21": {
+   "kind": "u",
+   "text": "$1.61",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1.61,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Castel del Monte.** An eight-sided castle with eight eight-sided towers, on the back of Italy's 1-cent coin. Entry is €10 ($10.70). Without a car it means a train to Andria, the suburban bus (€1.50, $1.61 each way) and a €2 ($2.14) shuttle, so it is a full day for one building. With a car, go.",
+   "section": "The best things to do in Puglia, ranked by value"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€2 ($2.14)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.14,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Castel del Monte.** An eight-sided castle with eight eight-sided towers, on the back of Italy's 1-cent coin. Entry is €10 ($10.70). Without a car it means a train to Andria, the suburban bus (€1.50, $1.61 each way) and a €2 ($2.14) shuttle, so it is a full day for one building. With a car, go.",
+   "section": "The best things to do in Puglia, ranked by value"
+  },
+  "23": {
+   "kind": "l",
+   "text": "€5.30",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5.3,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 1:** airport train to Bari (€5.30, $5.67), then the old town and the seafront.",
+   "section": "A 5-day Puglia itinerary without a car"
+  },
+  "24": {
+   "kind": "u",
+   "text": "$5.67",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5.67,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 1:** airport train to Bari (€5.30, $5.67), then the old town and the seafront.",
+   "section": "A 5-day Puglia itinerary without a car"
+  },
+  "25": {
+   "kind": "l",
+   "text": "€8.40",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 2:** Polignano a Mare, Monopoli and back (€8.40, $8.99 for the loop).",
+   "section": "A 5-day Puglia itinerary without a car"
+  },
+  "26": {
+   "kind": "u",
+   "text": "$8.99",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 8.99,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 2:** Polignano a Mare, Monopoli and back (€8.40, $8.99 for the loop).",
+   "section": "A 5-day Puglia itinerary without a car"
+  },
+  "27": {
+   "kind": "l",
+   "text": "€10.40",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 3:** Alberobello, with Locorotondo if you have the energy (from €10.40, $11.13 return).",
+   "section": "A 5-day Puglia itinerary without a car"
+  },
+  "28": {
+   "kind": "u",
+   "text": "$11.13",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 11.13,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 3:** Alberobello, with Locorotondo if you have the energy (from €10.40, $11.13 return).",
+   "section": "A 5-day Puglia itinerary without a car"
+  },
+  "29": {
+   "kind": "l",
+   "text": "€12.40",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 4:** Matera (€12.40, $13.27 return).",
+   "section": "A 5-day Puglia itinerary without a car"
+  },
+  "30": {
+   "kind": "u",
+   "text": "$13.27",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 13.27,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 4:** Matera (€12.40, $13.27 return).",
+   "section": "A 5-day Puglia itinerary without a car"
+  },
+  "31": {
+   "kind": "l",
+   "text": "€26.40",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26.4,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 5:** Bari's market and the airport train. With a late flight, swap in Lecce (€26.40, $28 return).",
+   "section": "A 5-day Puglia itinerary without a car"
+  },
+  "32": {
+   "kind": "u",
+   "text": "$28",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Day 5:** Bari's market and the airport train. With a late flight, swap in Lecce (€26.40, $28 return).",
+   "section": "A 5-day Puglia itinerary without a car"
+  },
+  "33": {
+   "kind": "lu",
+   "text": "€41.80–44 ($45–47)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 41.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 44,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 45,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 47,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "All the fares, airport included, come to €41.80–44 ($45–47) without Lecce. A comfortable budget day here is about €95 ($102) per person with a room.",
+   "section": "A 5-day Puglia itinerary without a car"
+  },
+  "34": {
+   "kind": "lu",
+   "text": "€95 ($102)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 95,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 102,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "All the fares, airport included, come to €41.80–44 ($45–47) without Lecce. A comfortable budget day here is about €95 ($102) per person with a room.",
+   "section": "A 5-day Puglia itinerary without a car"
+  },
+  "35": {
+   "kind": "lu",
+   "text": "€5.20 ($5.57)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5.2,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5.57,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **A private driver between towns.** The bus to Alberobello is €5.20 ($5.57).",
+   "section": "What is not worth your money"
+  },
+  "36": {
+   "kind": "l",
+   "text": "€25",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **The long cave tour with small children.** The Castellana Caves (€25, $27) are impressive, but the full route is 3 km on foot.",
+   "section": "What is not worth your money"
+  },
+  "37": {
+   "kind": "u",
+   "text": "$27",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **The long cave tour with small children.** The Castellana Caves (€25, $27) are impressive, but the full route is 3 km on foot.",
+   "section": "What is not worth your money"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "€24 ($26)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 24,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "## A one-day route for about €24 ($26)",
+   "section": "A one-day route for about "
+  },
+  "39": {
+   "kind": "l",
+   "text": "€3.10",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.1,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning train to Polignano a Mare (€3.10, $3.32): the bridge, the beach and the old town. Lunch: focaccia and a drink (about €10, $11). Five minutes on to Monopoli (€1.30, $1.39) for the harbour and a swim. Back in Bari (€4, $4.28), walk the old town at sunset with a gelato and a coffee (about €5, $5).",
+   "section": "A one-day route for about €24 ($26)"
+  },
+  "40": {
+   "kind": "u",
+   "text": "$3.32",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 3.32,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning train to Polignano a Mare (€3.10, $3.32): the bridge, the beach and the old town. Lunch: focaccia and a drink (about €10, $11). Five minutes on to Monopoli (€1.30, $1.39) for the harbour and a swim. Back in Bari (€4, $4.28), walk the old town at sunset with a gelato and a coffee (about €5, $5).",
+   "section": "A one-day route for about €24 ($26)"
+  },
+  "41": {
+   "kind": "l",
+   "text": "€10",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning train to Polignano a Mare (€3.10, $3.32): the bridge, the beach and the old town. Lunch: focaccia and a drink (about €10, $11). Five minutes on to Monopoli (€1.30, $1.39) for the harbour and a swim. Back in Bari (€4, $4.28), walk the old town at sunset with a gelato and a coffee (about €5, $5).",
+   "section": "A one-day route for about €24 ($26)"
+  },
+  "42": {
+   "kind": "u",
+   "text": "$11",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning train to Polignano a Mare (€3.10, $3.32): the bridge, the beach and the old town. Lunch: focaccia and a drink (about €10, $11). Five minutes on to Monopoli (€1.30, $1.39) for the harbour and a swim. Back in Bari (€4, $4.28), walk the old town at sunset with a gelato and a coffee (about €5, $5).",
+   "section": "A one-day route for about €24 ($26)"
+  },
+  "43": {
+   "kind": "l",
+   "text": "€1.30",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.3,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning train to Polignano a Mare (€3.10, $3.32): the bridge, the beach and the old town. Lunch: focaccia and a drink (about €10, $11). Five minutes on to Monopoli (€1.30, $1.39) for the harbour and a swim. Back in Bari (€4, $4.28), walk the old town at sunset with a gelato and a coffee (about €5, $5).",
+   "section": "A one-day route for about €24 ($26)"
+  },
+  "44": {
+   "kind": "u",
+   "text": "$1.39",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1.39,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning train to Polignano a Mare (€3.10, $3.32): the bridge, the beach and the old town. Lunch: focaccia and a drink (about €10, $11). Five minutes on to Monopoli (€1.30, $1.39) for the harbour and a swim. Back in Bari (€4, $4.28), walk the old town at sunset with a gelato and a coffee (about €5, $5).",
+   "section": "A one-day route for about €24 ($26)"
+  },
+  "45": {
+   "kind": "l",
+   "text": "€4",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning train to Polignano a Mare (€3.10, $3.32): the bridge, the beach and the old town. Lunch: focaccia and a drink (about €10, $11). Five minutes on to Monopoli (€1.30, $1.39) for the harbour and a swim. Back in Bari (€4, $4.28), walk the old town at sunset with a gelato and a coffee (about €5, $5).",
+   "section": "A one-day route for about €24 ($26)"
+  },
+  "46": {
+   "kind": "u",
+   "text": "$4.28",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 4.28,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning train to Polignano a Mare (€3.10, $3.32): the bridge, the beach and the old town. Lunch: focaccia and a drink (about €10, $11). Five minutes on to Monopoli (€1.30, $1.39) for the harbour and a swim. Back in Bari (€4, $4.28), walk the old town at sunset with a gelato and a coffee (about €5, $5).",
+   "section": "A one-day route for about €24 ($26)"
+  },
+  "47": {
+   "kind": "l",
+   "text": "€5",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning train to Polignano a Mare (€3.10, $3.32): the bridge, the beach and the old town. Lunch: focaccia and a drink (about €10, $11). Five minutes on to Monopoli (€1.30, $1.39) for the harbour and a swim. Back in Bari (€4, $4.28), walk the old town at sunset with a gelato and a coffee (about €5, $5).",
+   "section": "A one-day route for about €24 ($26)"
+  },
+  "48": {
+   "kind": "u",
+   "text": "$5",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning train to Polignano a Mare (€3.10, $3.32): the bridge, the beach and the old town. Lunch: focaccia and a drink (about €10, $11). Five minutes on to Monopoli (€1.30, $1.39) for the harbour and a swim. Back in Bari (€4, $4.28), walk the old town at sunset with a gelato and a coffee (about €5, $5).",
+   "section": "A one-day route for about €24 ($26)"
+  },
+  "49": {
+   "kind": "u",
+   "text": "$529–804",
+   "tpl": "${0}–{1}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 529,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 804,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does a week in Italy cost?** About $529–804 per person on a tight budget, without flights. <a href=\"/tools/trip-cost-radar.html?d=italy&n=6&t=2\" data-astro-reload>Change the dates and travelers on the Radar</a>.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "29 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0704 (ECB reference rate, 18 December 2026)"
+  }
+ }
+}

@@ -8,5 +8,6 @@
  "phuket": ["Phuket", "city/th/phuket"], "kata": ["Kata Beach, Phuket", "city/th/ban-kata"], "patong": ["Patong, Phuket", "city/th/ban-patong"],
  "thailand": ["Thailand", "country/th"], "nepal": ["Nepal", "country/np"], "vietnam": ["Vietnam", "country/vn"], "cambodia": ["Cambodia", "country/kh"], "india": ["India", "country/in"], "romania": ["Romania", "country/ro"],
  "mexico": ["Mexico", "country/mx"], "cancun-riviera-maya": ["Cancún", "city/mx/cancun"], "dubai": ["Dubai", "city/ae/dubai"], "canary-islands": ["Tenerife", "region/es/tenerife-island"], "balearic-islands": ["the Balearic Islands", "region/es/balearic-islands"],
- "portugal": ["Portugal", "country/pt"], "croatia": ["Croatia", "country/hr"], "spain": ["Spain", "country/es"], "japan": ["Japan", "country/jp"], "greece": ["Greece", "country/gr"], "egypt": ["Egypt", "country/eg"], "italy": ["Italy", "country/it"]
+ "portugal": ["Portugal", "country/pt"], "croatia": ["Croatia", "country/hr"], "spain": ["Spain", "country/es"], "japan": ["Japan", "country/jp"], "greece": ["Greece", "country/gr"], "egypt": ["Egypt", "country/eg"], "italy": ["Italy", "country/it"],
+ "rome": ["Rome", "city/it/rome"], "florence": ["Florence", "city/it/florence"], "siena": ["Siena", "city/it/siena"], "bari": ["Bari", "city/it/bari"], "lecce": ["Lecce", "city/it/lecce"], "barcelona": ["Barcelona", "city/es/barcelona"], "bilbao": ["Bilbao", "city/es/bilbao"], "san-sebastian": ["San Sebastián", "city/es/donostia-san-sebastian"]
 }
