@@ -6,7 +6,7 @@ pubDate: "2026-11-21T12:00:00Z"
 updatedDate: "2026-12-15T12:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/spain-trip-cost.html"
-heroImage: "/images/spain-seville-plaza-de-espana.jpg"
+heroImage: "/images/spain-barcelona-cathedral-hero.jpg"
 ---
 
 **Spain costs roughly {{p:4}} a day on a tight budget and {{p:5}} a day at mid-range, flights not included.** It is cheapest in Seville and Granada and outside July and August, and most expensive in Barcelona and on the islands in summer. The budget tricks are the same everywhere: sleep in a dorm, eat the *menú del día* (set lunch), book high-speed trains early and pay for only the two or three sights you really want.
@@ -63,8 +63,8 @@ Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for abou
 ![A Gothic stone bridge spanning Carrer del Bisbe in Barcelona's Gothic Quarter](/images/spain-barcelona-gothic-quarter-bridge.jpg)
 *Carrer del Bisbe, Gothic Quarter, Barcelona, Spain · Photo: [AXP Photography](https://www.pexels.com/photo/27397585/) on [Pexels](https://www.pexels.com)*
 
-![The spire of Barcelona Cathedral at the end of a Gothic Quarter street](/images/spain-barcelona-cathedral-spire.jpg)
-*Barcelona Cathedral, Gothic Quarter, Spain · Photo: [Diana Nguyen](https://www.pexels.com/photo/32542546/) on [Pexels](https://www.pexels.com)*
+![Barcelona Cathedral at the end of a street in the Gothic Quarter, under a blue sky](/images/spain-barcelona-cathedral-hero.jpg)
+*Barcelona Cathedral, Gothic Quarter, Spain · Photo: [Oleg Prachuk](https://www.pexels.com/photo/8298825/) on [Pexels](https://www.pexels.com)*
 
 #### Days 3–4: Madrid
 
