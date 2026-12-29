@@ -32,7 +32,7 @@ Krabi province has dorm beds for under {{p:1}} a night, but the same money buys 
 
 ## Ao Nang: the best all-round base
 
-Ao Nang is Krabi's main beach town, with the most hostels and the boats to Railay and the islands. The shuttle bus from Krabi airport is about {{p:15}}; a taxi is about 600 baht ({{p:16}}) for up to three or four people.
+Ao Nang is Krabi's main beach town, with the most hostels and the boats to Railay and the islands. [Fly into Krabi](/go/ovago.html?s=where-to-stay-krabi-fly); the shuttle bus from the airport is about {{p:15}}; a taxi is about 600 baht ({{p:16}}) for up to three or four people.
 
 - **Cheapest:** KOKO Party Hostel, near Ao Nang Beach, dorms from {{p:17}}, with free breakfast.
 - **Best rated:** Nomads Ao Nang Beach, about 600 m from Ao Nang and Nopparat Thara beaches, dorms from {{p:18}}, rated 9.7 from 3,724 reviews.
@@ -116,14 +116,3 @@ For daily costs, temples, Phi Phi boat fares and the best things to do, see our 
 **How much is the bus from Krabi airport to Ao Nang?** The shuttle bus is about {{p:48}}; a taxi is about 600 baht ({{p:49}}) for the car.
 
 **When is the cheapest time to stay in Krabi?** June to October, the green season, when beach rooms cost less and the rain mostly comes in short bursts.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Krabi:** [check fares for your dates](/go/ovago.html?s=where-to-stay-krabi-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=where-to-stay-krabi-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=where-to-stay-krabi-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

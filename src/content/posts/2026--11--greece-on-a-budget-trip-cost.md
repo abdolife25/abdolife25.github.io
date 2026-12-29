@@ -74,7 +74,7 @@ Take a ferry from Piraeus. The cheapest Piraeus to Mykonos sailings listed start
 
 #### Day 7: home
 
-Fly home from the island, or take the ferry back and fly from Athens. Ferry timetables and prices change by month, so check Ferryhopper for your date before you book flights.
+Fly home from the island, or take the ferry back and fly from Athens: [compare both fares](/go/ovago.html?s=greece-trip-cost-fly) before you decide. Ferry timetables and prices change by month, so check Ferryhopper for your date before you book flights.
 
 <div class="inline-cta"><div><strong>A car can be cheaper than taxis on an island.</strong><span>Compare rental cars for your dates and pick-up point.</span></div><a class="btn sun" href="/go/getrentacar.html?s=greece-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Greece car hire</a></div>
 
@@ -86,7 +86,7 @@ April, May, September and October are the best balance of weather and price. On 
 
 ## Planning Greece from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Greek and EU border pages before you book. Ferry fares, ticket prices and the climate fee change, so confirm them on the operator and ticket sites before you go. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Greece guides](/tags/greece.html), or compare with [Italy](/italy-trip-cost.html) and [Croatia](/croatia-trip-cost.html).
+For most visitors the flight is the biggest single cost, so [check fares from your own airport](/go/ovago.html?s=greece-trip-cost-fly) and compare more than one airline. Entry rules depend on your passport, so check the official Greek and EU border pages before you book. Ferry fares, ticket prices and the climate fee change, so confirm them on the operator and ticket sites before you go. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Greece guides](/tags/greece.html), or compare with [Italy](/italy-trip-cost.html) and [Croatia](/croatia-trip-cost.html).
 
 **Choosing an island base:** [where to stay in Mykonos on a budget](/where-to-stay-mykonos.html) compares Mykonos Town, the beaches, and cheaper Paros and Naxos.
 
@@ -107,16 +107,5 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **How much does a trip to Greece cost for 2 people?** For 7 days, about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included, with three nights in Athens and three on one island. <a href="/tools/trip-cost-radar.html?d=greece&n=6&t=2" data-astro-reload>Try more islands and more nights</a>.
 
 **How much should I budget for food in Greece?** For 7 days, about {{p:69}} per person on a tight budget and {{p:70}} at mid-range. A gyro is about {{p:71}}, a lunch special {{p:72}} and a sit-down dinner with wine about {{p:73}} in Athens or {{p:74}} on Santorini. Set souvenir money aside separately.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Athens:** [check fares for your dates](/go/ovago.html?s=greece-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=greece-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=greece-trip-cost-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *The Parthenon, Athens, Greece · Header photo: [Federico Abis](https://www.pexels.com/photo/17919908/) on [Pexels](https://www.pexels.com)*

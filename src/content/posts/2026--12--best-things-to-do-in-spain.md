@@ -110,7 +110,7 @@ This is our order, from most to least for your money.
 
 - **Cuenca.** A town on a cliff with wooden balconies hanging over the gorge, a UNESCO World Heritage site between Madrid and Valencia. Fast trains on that line stop there.
 - **Cáceres.** Towers and stone lanes in Extremadura, near the border with Portugal, also UNESCO-listed and free to wander at night.
-- **Bardenas Reales.** A semi-desert of clay towers in Navarre, an easy detour if you are driving between Bilbao and Zaragoza.
+- **Bardenas Reales.** A semi-desert of clay towers in Navarre, an easy detour if you are [driving](/go/getrentacar.html?s=best-things-to-do-in-spain-car) between Bilbao and Zaragoza.
 - **Úbeda and Baeza.** Two small Renaissance towns among the olive groves of Jaén, halfway between Córdoba and Granada by road.
 
 ## What to skip or pay for carefully
@@ -123,6 +123,8 @@ This is our order, from most to least for your money.
 **Where to sleep:** inside the old towns, where you can walk home. Compare [rooms in Madrid](/go/h/madrid.html?s=best-things-to-do-in-spain-sleep), [Granada](/go/h/granada.html?s=best-things-to-do-in-spain-sleep) and [San Sebastián](/go/h/san-sebastian.html?s=best-things-to-do-in-spain-sleep) (Booking.com).
 
 ## A one-day Madrid route for about {{p:32}}
+
+Madrid is an easy place to start: [compare flights to Madrid and Barcelona](/go/ovago.html?s=best-things-to-do-in-spain-fly), then take the train between them.
 
 Morning: walk from Puerta del Sol to Plaza Mayor and the outside of the Royal Palace, all free. Midday: a set lunch, the only thing you pay for ({{p:33}}). Afternoon: Retiro Park and its lake. Evening: join the Prado queue half an hour before the free hours start. Everything is within walking distance.
 
@@ -166,15 +168,3 @@ The [Spain trip cost guide](/spain-trip-cost.html) prices beds, food and trains 
 **What are the best things to do in Spain in winter?** Cities rather than beaches: the Prado, Seville, Córdoba and Granada, with shorter queues. The Canary Islands stay warm enough for the beach.
 
 **How much should you budget for sights in Spain?** The tickets in the table above cost about {{p:41}} in all, transport excluded, or about {{p:42}} if you use the free hours at the Prado and the Mezquita. <a href="/tools/trip-cost-radar.html?d=spain&n=9&t=1" data-astro-reload>Add your days and beds on the Radar</a>.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Madrid or Barcelona:** [check fares for your dates](/go/ovago.html?s=best-things-to-do-in-spain-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-spain-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=best-things-to-do-in-spain-end) at home, on wifi.
-5. **A car, for the white villages and the north coast:** [compare cars in Spain](/go/getrentacar.html?s=best-things-to-do-in-spain-end). Between big cities, take the train.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

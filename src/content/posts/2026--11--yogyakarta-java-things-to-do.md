@@ -59,7 +59,7 @@ heroImage: "/images/indonesia-borobudur-misty-sunrise.jpg"
 
 ## A one-day route from Yogyakarta for about {{p:22}}
 
-Morning: drive to Borobudur for an early timed climb (about {{p:23}}). Lunch: a warung near the temple, about {{p:24}}. Afternoon: continue to Prambanan (about {{p:25}}) for the lighter late-day views. Evening: back in the city for gudeg or a street-food dinner at about {{p:26}}. The tickets and meals come to about {{p:27}}, plus a driver or ride-hailing rides, so agree a price in advance. The airport express train from the airport to the city is about {{p:28}}, a short city ride on a GrabBike about {{p:29}}, and a motorbike rental about {{p:30}} a day (you need an international driving permit).
+Morning: drive to Borobudur for an early timed climb (about {{p:23}}). Lunch: a warung near the temple, about {{p:24}}. Afternoon: continue to Prambanan (about {{p:25}}) for the lighter late-day views. Evening: back in the city for gudeg or a street-food dinner at about {{p:26}}. The tickets and meals come to about {{p:27}}, plus a driver or ride-hailing rides, so agree a price in advance. [Flights to Yogyakarta](/go/ovago.html?s=things-to-do-in-yogyakarta-java-fly) land outside the city: the airport express train into the centre is about {{p:28}}, a short city ride on a GrabBike about {{p:29}}, and a motorbike rental about {{p:30}} a day (you need an international driving permit).
 
 <div class="inline-cta"><div><strong>Cheap beds in Yogyakarta.</strong><span>Compare hostels and guesthouses around Prawirotaman and Malioboro.</span></div><a class="btn sun" href="/go/hostelworld.html?s=yogyakarta-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Yogyakarta hostels</a></div>
 
@@ -93,16 +93,5 @@ For more Indonesia guides see our [Indonesia pages](/tags/indonesia.html) and al
 **Is Yogyakarta cheap?** Yes. A warung meal is about {{p:41}}, a dorm bed about {{p:42}} and a city ride about {{p:43}}.
 
 **When is the cheapest time to go?** January and February, about 30% below peak. May, June and September are the best value, and July, August, December and Lebaran are the most expensive.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Yogyakarta or Jakarta:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-yogyakarta-java-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-yogyakarta-java-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-yogyakarta-java-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Borobudur at misty sunrise, Yogyakarta, Indonesia · Header photo: [Xiaoying Zhao](https://www.pexels.com/photo/30108014/) on [Pexels](https://www.pexels.com)*

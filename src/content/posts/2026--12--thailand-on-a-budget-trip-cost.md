@@ -79,7 +79,7 @@ Old-city temples, the night bazaar and Doi Suthep, the hilltop temple, for {{p:5
 
 ## Flights to Thailand
 
-KAYAK's 12-month average for a round trip from the US to Bangkok Suvarnabhumi is {{p:56}}; from Los Angeles it averages {{p:57}}. Flights often connect in the Gulf or Asia. If a delay makes you miss a connection, [Compensair](/go/compensair.html?s=thailand-trip-cost) can check whether you are owed money.
+KAYAK's 12-month average for a round trip from the US to Bangkok Suvarnabhumi is {{p:56}}; from Los Angeles it averages {{p:57}}. [Check today's fare for your dates](/go/ovago.html?s=thailand-trip-cost-fly). Flights often connect in the Gulf or Asia. If a delay makes you miss a connection, [Compensair](/go/compensair.html?s=thailand-trip-cost) can check whether you are owed money.
 
 ## The islands: what they add
 
@@ -118,14 +118,3 @@ June to October is cheapest: beach rooms are 20–30% cheaper, the rain mostly c
 **How much does 2 weeks in Thailand cost?** About {{trip:n=13}} per person on a tight budget and {{trip:n=13;s=mid}} at mid-range, flights not included, based on Bangkok and Chiang Mai. Beach islands cost more. Going for three weeks? <a href="/tools/trip-cost-radar.html?d=thailand&n=20&t=1" data-astro-reload>Stretch the trip on the Radar</a>.
 
 **How much spending money do I need for Thailand?** With your bed paid, about {{trip:n=6;only=spend}} per person a week on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. For 10 days that is about {{trip:n=9;only=spend}} or {{trip:n=9;only=spend;s=mid}}, and for 3 weeks {{trip:n=20;only=spend}} or {{trip:n=20;only=spend;s=mid}}. Island tours are extra.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Bangkok:** [check fares for your dates](/go/ovago.html?s=thailand-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=thailand-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=thailand-trip-cost-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

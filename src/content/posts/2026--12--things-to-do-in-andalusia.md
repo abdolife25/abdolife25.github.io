@@ -126,7 +126,7 @@ This is our order, from most to least for your money.
 | 7 | Málaga | Alcazaba, beach, flight home | {{p:40}} |
 | **Total** | | **Main monuments** | **{{p:41}}** |
 
-Plan it around the free hours (the Alcázar on Monday, the Mezquita before 9:30 and the Alcazaba on Sunday) and the total drops to {{p:42}}. Seville and Málaga both have large airports, so fly into one and out of the other.
+Plan it around the free hours (the Alcázar on Monday, the Mezquita before 9:30 and the Alcazaba on Sunday) and the total drops to {{p:42}}. Seville and Málaga both have large airports, so [fly into one and out of the other](/go/ovago.html?s=things-to-do-in-andalusia-fly).
 
 **With 10 days**, add a night in Cádiz, a night in Ronda and a day on the Caminito del Rey or in Nerja.
 
@@ -171,7 +171,7 @@ The [Spain trip cost guide](/spain-trip-cost.html) prices a full week with beds 
 
 **How do I get into the Alhambra if tickets are sold out?** Try four things, in this order: a licensed guided tour, which holds its own places (from about {{p:54}}); the official site around midnight, when returned tickets go back on sale; the night visit to the palaces ({{p:55}}); and the gardens and fortress ticket ({{p:56}}), which does not include the palaces.
 
-**Can I do Andalusia by public transport?** Yes. Trains link Seville, Córdoba, Granada, Málaga, Cádiz and Ronda, and buses reach Nerja. You need a car only for the white villages and Cabo de Gata.
+**Can I do Andalusia by public transport?** Yes. Trains link Seville, Córdoba, Granada, Málaga, Cádiz and Ronda, and buses reach Nerja. You need [a car](/go/getrentacar.html?s=things-to-do-in-andalusia-car) only for the white villages and Cabo de Gata.
 
 **What should you not miss in Andalusia?** The Alhambra in Granada, the Mezquita in Córdoba and the Real Alcázar in Seville. The three tickets together are {{p:57}}.
 
@@ -182,15 +182,3 @@ The [Spain trip cost guide](/spain-trip-cost.html) prices a full week with beds 
 **What is the best month to visit Andalusia?** April, May or October. Córdoba's courtyard festival is in the first half of May, and beds cost more then.
 
 **Is Andalusia expensive?** It is one of the cheaper parts of Spain. Dorm beds run about {{p:58}} in Granada and {{p:59}} in Seville, and a set lunch costs {{p:60}}. <a href="/tools/trip-cost-radar.html?d=spain&n=6&t=1" data-astro-reload>Build your own budget on the Radar</a>.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Málaga or Seville:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-andalusia-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-andalusia-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-andalusia-end) at home, on wifi.
-5. **A car, for the white villages:** [compare cars in Málaga or Seville](/go/getrentacar.html?s=things-to-do-in-andalusia-end) for one or two days.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

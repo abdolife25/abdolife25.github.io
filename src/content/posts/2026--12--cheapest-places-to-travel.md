@@ -153,7 +153,7 @@ The cheapest month is different in each place, and it is often the wet or hot se
 
 ## Planning from your country
 
-Flights are not in any number above, and they often cost more than the whole week on the ground. From Europe, Romania is a short, cheap flight, and Egypt, Dubai and the Canary Islands are short-haul too. From North America, Mexico and Cancún are the cheap long weekends, and Southeast Asia needs a long flight with a connection. From Australia, Bali and Southeast Asia are the short flights.
+Flights are not in any number above, and they often cost more than the whole week on the ground, so [check the fare](/go/ovago.html?s=cheapest-places-to-travel-fly) before you pick from this list. From Europe, Romania is a short, cheap flight, and Egypt, Dubai and the Canary Islands are short-haul too. From North America, Mexico and Cancún are the cheap long weekends, and Southeast Asia needs a long flight with a connection. From Australia, Bali and Southeast Asia are the short flights.
 
 If a long-haul flight with a connection is delayed or cancelled, you may be owed compensation; [Compensair](/go/compensair.html?s=cheapest-places-to-travel) checks your claim.
 
@@ -193,14 +193,3 @@ If a long-haul flight with a connection is delayed or cancelled, you may be owed
 **What is a good cheap destination for a family of four?** Thailand. A mid-range week costs about {{p:134}} for four at full adult prices, flights not included. In Europe, Romania is the cheapest we cover, at about {{p:135}}. Children often pay less, so treat these as the upper end. <a href="/tools/trip-cost-radar.html?d=thailand&n=6&t=4&s=mid" data-astro-reload>Price it for your family</a>.
 
 **Mexico, Portugal or Vietnam: which is cheapest for 2 weeks in February?** Vietnam on the ground: about {{p:136}} per person on a tight budget, against {{p:137}} in Mexico and {{p:138}} in Portugal, flights not included. From the US, Mexico's cheaper flight often wins. In February, check Vietnam's Tet holiday dates, when city prices can double.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to the place you chose:** [check fares for your dates](/go/ovago.html?s=cheapest-places-to-travel-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=cheapest-places-to-travel-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=cheapest-places-to-travel-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

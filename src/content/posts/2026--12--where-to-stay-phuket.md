@@ -117,7 +117,7 @@ A ferry from Phuket to Koh Phi Phi is 400–700 baht ({{p:42}}) one way and a sp
 
 - **Take the Smart Bus, not a taxi.** 100 baht ({{p:48}}) against 700–800 baht ({{p:49}}) to Patong.
 - **Base in the Old Town, day-trip the beaches.** Songthaews to Patong, Karon and Kata are 40–50 baht ({{p:50}}).
-- **Travel in green season.** Beach rooms in Thailand are cheaper from June to October.
+- **Travel in green season**, and [compare the fare](/go/ovago.html?s=where-to-stay-phuket-fly) with high season. Beach rooms in Thailand are cheaper from June to October.
 - **Book the airport hostel only for the last night.** It is far from every beach.
 
 **The cheap scooter is the expensive mistake here.** Many insurers do not pay if you ride without a motorcycle licence. If you live in the US, [compare travel cover](/go/travelex.html?s=where-to-stay-phuket-hook) before you rent one.
@@ -139,14 +139,3 @@ For daily costs, temples and the best things to do across the country, see our [
 **Are there cheap hostels in Phuket?** Yes. Hostelworld lists 156 hostels in Phuket, with dorms from {{p:55}} in Kata and Karon.
 
 **How much money do I need for 2 weeks in Phuket, and should I bring cash?** Beds for 13 nights start at about {{p:56}} in a dorm. Our Thailand guide puts food, local transport and sights at about {{p:57}} for 2 weeks on a tight budget and {{p:58}} at mid-range; tours and taxis are extra, and an airport taxi alone is {{p:59}}. Carry baht in cash for songthaews and markets, and a card for hotels. <a href="/tools/trip-cost-radar.html?d=thailand&n=13&t=2" data-astro-reload>Price your 2 weeks on the Radar</a>.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Phuket:** [check fares for your dates](/go/ovago.html?s=where-to-stay-phuket-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=where-to-stay-phuket-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=where-to-stay-phuket-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

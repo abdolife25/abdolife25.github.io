@@ -51,7 +51,7 @@ heroImage: "/images/portugal-porto-ribeira-dusk.jpg"
 ![The courtyard of the University of Coimbra](/images/portugal-coimbra-university-courtyard.jpg)
 *University of Coimbra courtyard, Coimbra, Portugal · Photo: [Pedro Rodrigues Barros](https://www.pexels.com/photo/38825929/) on [Pexels](https://www.pexels.com)*
 
-**6. The Douro Valley.** The most scenic option. The CP Douro line from Porto São Bento to Pinhão is about {{p:31}} each way and takes about 2.5 hours. If you add a boat, a shared Pinhão–Régua trip is {{p:32}}, a full-day cruise from the Ribeira with lunch is {{p:33}} and a quinta tasting is {{p:34}}. A self-guided train day comes to about {{p:35}}.
+**6. The Douro Valley.** The most scenic option. The train does it well; to stop at the wine estates between stations, [compare a one-day car from Porto](/go/getrentacar.html?s=things-to-do-in-portugal-centre-north-car). The CP Douro line from Porto São Bento to Pinhão is about {{p:31}} each way and takes about 2.5 hours. If you add a boat, a shared Pinhão–Régua trip is {{p:32}}, a full-day cruise from the Ribeira with lunch is {{p:33}} and a quinta tasting is {{p:34}}. A self-guided train day comes to about {{p:35}}.
 
 ![The Douro River winding through terraced vineyards](/images/portugal-douro-valley.jpg)
 *Douro Valley, Portugal · Photo: [Joost van Os](https://www.pexels.com/photo/32050673/) on [Pexels](https://www.pexels.com)*
@@ -66,6 +66,8 @@ heroImage: "/images/portugal-porto-ribeira-dusk.jpg"
 **Where to sleep:** near São Bento or Trindade in Porto, so that the first train is a short walk. Compare [rooms in Porto](/go/h/porto.html?s=things-to-do-in-portugal-centre-north-sleep), or [Coimbra](/go/h/coimbra.html?s=things-to-do-in-portugal-centre-north-sleep) for a night without the day-trippers (Booking.com).
 
 ## A one-day route from Porto for about {{p:38}}
+
+Porto is the airport to aim for: [compare flights to Porto](/go/ovago.html?s=things-to-do-in-portugal-centre-north-fly) before you fix your dates. This route needs no car.
 
 Morning: the train to Aveiro ({{p:39}}, {{p:40}} each way, about {{p:41}} return), then the canals on foot. Midday: a moliceiro ride ({{p:42}}, {{p:43}}) and a prato do dia lunch of about {{p:44}}. Afternoon: the bus or a taxi to Costa Nova for the striped houses and the beach. Return by train in the evening. That is about {{p:45}} for the basics, and one guide's estimate for the whole day, including extras such as the bus to Costa Nova, is {{p:46}}. For a bigger day, swap in Braga and Guimarães: about {{p:47}} in transport and about {{p:48}} in tickets.
 
@@ -97,17 +99,5 @@ For a full budget, see our [Portugal trip cost guide](/portugal-trip-cost.html),
 **Is Aveiro worth a day trip from Porto?** Yes. It is about {{p:55}} each way by urban train, a moliceiro canal ride is {{p:56}} and the whole day can be done for about {{p:57}}.
 
 **Can I do the Douro Valley without a tour?** Yes. The CP train from São Bento to Pinhão is about {{p:58}} each way and takes about 2.5 hours, and a tasting at a quinta is {{p:59}}.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Porto:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-portugal-centre-north-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-portugal-centre-north-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-portugal-centre-north-end) at home, on wifi.
-5. **A car, for the Douro and the schist villages:** [compare cars in Porto](/go/getrentacar.html?s=things-to-do-in-portugal-centre-north-end).
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Ribeira and the Douro River at dusk, Porto, Portugal · Header photo: [beachbumology](https://www.pexels.com/photo/20434161/) on [Pexels](https://www.pexels.com)*

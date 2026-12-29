@@ -137,9 +137,11 @@ Our sources name the expensive times, not a cheapest month. At Bromo, jeep price
 
 ## Planning your trip
 
-Most visitors need a visa on arrival or an e-VOA (electronic visa on arrival). Wego (May 2026) gives the fee as {{p:77}} for 30 days, extendable once. In August 2026 The Star and RRI reported a rise to {{p:78}} for an e-VOA done before you fly and {{p:79}} on arrival, with no start date given, so check the official evisa.imigrasi.go.id site before you book. Flights to Indonesia often connect in Asia or the Gulf, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-things-to-do-in-indonesia) can check whether you are owed money.
+Most visitors need a visa on arrival or an e-VOA (electronic visa on arrival). Wego (May 2026) gives the fee as {{p:77}} for 30 days, extendable once. In August 2026 The Star and RRI reported a rise to {{p:78}} for an e-VOA done before you fly and {{p:79}} on arrival, with no start date given, so check the official evisa.imigrasi.go.id site before you book. [Flights to Indonesia](/go/ovago.html?s=best-things-to-do-in-indonesia-fly) often connect in Asia or the Gulf, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-things-to-do-in-indonesia) can check whether you are owed money.
 
 For more of the region see our [things to do in Yogyakarta](/things-to-do-in-yogyakarta-java.html), [things to do in Vietnam](/best-things-to-do-in-vietnam.html), [things to do in Thailand](/best-things-to-do-in-thailand.html) and all [Indonesia pages](/tags/indonesia.html).
+
+For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).
 
 ## Frequently asked questions
 
@@ -152,16 +154,3 @@ For more of the region see our [things to do in Yogyakarta](/things-to-do-in-yog
 **Is Indonesia still cheap in 2027?** Yes for food and beds. A warung meal is about {{p:87}} and a tight budget in Bali is {{p:88}} a day, according to Wego. Tours, boats and jeeps are the big costs.
 
 **Do I need a visa for Indonesia?** Most visitors need a visa on arrival or an e-VOA. The fee was {{p:89}}, and a rise to {{p:90}} for an e-VOA was announced in August 2026. Check evisa.imigrasi.go.id.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Bali or Jakarta:** [check fares for your dates](/go/ovago.html?s=best-things-to-do-in-indonesia-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-indonesia-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=best-things-to-do-in-indonesia-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
-
-For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).

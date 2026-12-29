@@ -63,7 +63,7 @@ The low end assumes dorm beds, a *menú del día* each day with a supermarket di
 
 #### Days 1–3: Palma
 
-Fly into Palma. The EMT airport bus is about {{p:51}}, and Palma's cash single fare is going from {{p:52}} to {{p:53}}, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. [Palma Cathedral](/go/t/palma-cathedral.html?s=balearic-islands-trip-cost) is about {{p:54}} for general entry and about {{p:55}} with the terrace, Castell de Bellver about {{p:56}} and free on Sundays, and the [Almudaina Palace](/go/t/almudaina-palace.html?s=balearic-islands-trip-cost) about {{p:57}}. The city beaches and the old town are free.
+Fly into Palma ([compare fares](/go/ovago.html?s=balearic-islands-trip-cost-fly) to Ibiza and Mahón too). The EMT airport bus is about {{p:51}}, and Palma's cash single fare is going from {{p:52}} to {{p:53}}, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. [Palma Cathedral](/go/t/palma-cathedral.html?s=balearic-islands-trip-cost) is about {{p:54}} for general entry and about {{p:55}} with the terrace, Castell de Bellver about {{p:56}} and free on Sundays, and the [Almudaina Palace](/go/t/almudaina-palace.html?s=balearic-islands-trip-cost) about {{p:57}}. The city beaches and the old town are free.
 
 ![La Seu Cathedral and palm trees beside the water in Palma](/images/balearics-palma-cathedral.jpg)
 *La Seu Cathedral, Palma, Mallorca, Spain · Photo: [Lucas Klein](https://www.pexels.com/photo/37707039/) on [Pexels](https://www.pexels.com)*
@@ -90,7 +90,7 @@ Spend a day on a free beach, then take the airport bus back. If you want more is
 - **Beach clubs and club nights in Ibiza.** A club beer is {{p:66}} and standard club entry about {{p:67}}.
 - **Peak summer.** Beds in July and August can double or triple.
 - **Paying for sunbeds** where a free stretch of sand is a short walk away.
-- **A rental car for the whole week.** One guide suggests 2 or 3 days only, since Palma and the main towns are served by bus.
+- **A rental car for the whole week.** One guide suggests 2 or 3 days only, since Palma and the main towns are served by bus. [Compare two-day car prices](/go/getrentacar.html?s=balearic-islands-trip-cost-car) at Palma, Ibiza or Mahón.
 
 ## Cheapest time to go
 
@@ -98,7 +98,7 @@ May, June, September and October are the best value, with Palma hotels about 20%
 
 ## Planning the Balearics from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Spain's entry rules depend on your passport, so check the official page before you book. Use bank ATMs rather than airport exchange kiosks. Our [Spain trip cost guide](/spain-trip-cost.html) covers the mainland, and our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest. You can browse more [Spain guides](/tags/spain.html) or all [Europe guides](/tags/europe.html).
+For most visitors the flight is the biggest single cost, so [check fares from your own airport](/go/ovago.html?s=balearic-islands-trip-cost-fly) and compare more than one airline. Spain's entry rules depend on your passport, so check the official page before you book. Use bank ATMs rather than airport exchange kiosks. Our [Spain trip cost guide](/spain-trip-cost.html) covers the mainland, and our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest. You can browse more [Spain guides](/tags/spain.html) or all [Europe guides](/tags/europe.html).
 
 **Choosing a base:** [where to stay in the Balearic Islands on a budget](/where-to-stay-balearic-islands.html) compares Palma, Sóller, Ibiza Town, San Antonio and Menorca by price and who each suits. For the sand, see the [best beaches in Mallorca, Ibiza and Menorca by bus](/best-beaches-mallorca-ibiza-menorca.html).
 
@@ -117,17 +117,5 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **How much is the bus from Palma airport?** About {{p:74}} on the EMT airport line, and the Ibiza Línea 10 airport bus is about {{p:75}}.
 
 **How much spending money do I need for a week in Mallorca?** With your bed paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range, for food, buses and sights. Beaches are free if you bring your own towel. <a href="/tools/trip-cost-radar.html?d=balearic-islands&n=6&t=2" data-astro-reload>See the full week for two</a>.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Palma, Ibiza or Menorca:** [check fares for your dates](/go/ovago.html?s=balearic-islands-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=balearic-islands-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=balearic-islands-trip-cost-end) at home, on wifi.
-5. **A car, for the far coves only:** [compare cars at Palma, Ibiza or Mahón](/go/getrentacar.html?s=balearic-islands-trip-cost-end). Two people sharing one for a day or two is enough.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Cove on the Mallorca coast, Spain · Header photo: [Mike Art](https://www.pexels.com/photo/36532618/) on [Pexels](https://www.pexels.com)*

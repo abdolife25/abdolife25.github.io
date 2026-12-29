@@ -130,7 +130,7 @@ For luxury hotels, the cheapest months are June and July, based on Kayak's month
 
 ## Planning a Dubai splurge from your country
 
-Dubai International (DXB) is served from most of the world, but some European airlines had not fully returned by December 2026 (Skift), so compare airlines and check your connection. If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=dubai-luxury-hotels) checks whether you are owed compensation. For the rest of the trip, our [Dubai trip cost guide](/dubai-trip-cost.html) covers food, metro fares and attraction tickets, and you can see all our [splurge picks](/tags/splurge.html).
+Dubai International (DXB) is served from most of the world, but some European airlines had not fully returned by December 2026 (Skift), so [compare airlines](/go/ovago.html?s=dubai-luxury-hotels-fly) and check your connection. If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=dubai-luxury-hotels) checks whether you are owed compensation. For the rest of the trip, our [Dubai trip cost guide](/dubai-trip-cost.html) covers food, metro fares and attraction tickets, and you can see all our [splurge picks](/tags/splurge.html).
 
 <div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Dubai for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=dubai-luxury-hotels-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Dubai flights</a></div>
 
@@ -147,14 +147,3 @@ Dubai International (DXB) is served from most of the world, but some European ai
 **What is the cheapest month for luxury hotels in Dubai?** June and July have the lowest averages on Kayak, but they are the hottest months. January is the cheapest month with good weather at Atlantis, The Palm, according to HotelMonitor.
 
 **Is the Armani Hotel Dubai open?** Not yet. It closed on 1 April 2026 for a refurbishment and is expected back in March 2027, but the hotel has not confirmed a date.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Dubai:** [check fares for your dates](/go/ovago.html?s=dubai-luxury-hotels-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** compare the links above for your dates, and check what the refund rule says.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=dubai-luxury-hotels-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=dubai-luxury-hotels-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

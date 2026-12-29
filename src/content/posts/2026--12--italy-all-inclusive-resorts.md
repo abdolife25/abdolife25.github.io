@@ -119,7 +119,7 @@ The cheapest months differ by resort: November at Verdura, March at Borgo Egnazi
 
 ## Planning an Italian resort splurge from your country
 
-Four of the seven resorts are in Sicily: fly to Palermo for Cefalù, Himera and Grand Palladium, or to Palermo or Catania for Verdura and Selinunte. Fly to Bari for Borgo Egnazia and to Cagliari for Forte Village. If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=italy-all-inclusive-resorts) checks whether you are owed compensation. For a cheaper trip, see our [Italy trip cost guide](/italy-trip-cost.html) and all our [splurge picks](/tags/splurge.html).
+Four of the seven resorts are in Sicily: [fly to Palermo](/go/ovago.html?s=italy-all-inclusive-resorts-fly) for Cefalù, Himera and Grand Palladium, or to Palermo or Catania for Verdura and Selinunte. Fly to Bari for Borgo Egnazia and to Cagliari for Forte Village. To see more than the resort, [compare cars at the airport](/go/getrentacar.html?s=italy-all-inclusive-resorts-car). If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=italy-all-inclusive-resorts) checks whether you are owed compensation. For a cheaper trip, see our [Italy trip cost guide](/italy-trip-cost.html) and all our [splurge picks](/tags/splurge.html).
 
 <div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Palermo, Catania, Bari or Cagliari for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=italy-all-inclusive-resorts-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Italy flights</a></div>
 
@@ -136,15 +136,3 @@ Four of the seven resorts are in Sicily: fly to Palermo for Cefalù, Himera and 
 **Is Borgo Egnazia all-inclusive?** No. Mr & Mrs Smith says its rates usually include breakfast, from {{p:54}} a night. Lunch, dinner and drinks are extra.
 
 **When is the cheapest time for an Italian resort?** Outside summer: November at Verdura and March at Borgo Egnazia (Kayak). August is the dearest month at Borgo Egnazia.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Palermo, Catania or Cagliari:** [check fares for your dates](/go/ovago.html?s=italy-all-inclusive-resorts-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** compare the links above for your dates, and check what the refund rule says.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=italy-all-inclusive-resorts-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=italy-all-inclusive-resorts-end) at home, on wifi.
-5. **A car, for Sicily and Sardinia:** [compare cars at the airport](/go/getrentacar.html?s=italy-all-inclusive-resorts-end).
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -37,7 +37,7 @@ Business hotels in Tokyo and Osaka can run {{p:20}} a night depending on the wee
 
 ## What 7 days costs: Tokyo, Kyoto and Osaka
 
-This is the classic first-trip route: three nights in Tokyo, two in Kyoto, two in Osaka, with a day trip to Nara. Fly into Tokyo and out of Osaka (Kansai) so you never backtrack.
+This is the classic first-trip route: three nights in Tokyo, two in Kyoto, two in Osaka, with a day trip to Nara. [Fly into Tokyo and out of Osaka](/go/ovago.html?s=japan-trip-cost-fly) (Kansai) so you never backtrack.
 
 | Cost (6 nights, 7 days) | Tight budget | Mid-range |
 |---|---|---|
@@ -89,7 +89,7 @@ Mid-January to early March is the cheapest stretch, after New Year and before ch
 
 ## Planning Japan from your country
 
-Most of your budget is the flight, so check fares from your own airport before anything else. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you compare destinations by total cost, and the Budget Radar is where we will list fare drops when it launches. For a wider view, browse the [Asia guides](/tags/asia.html).
+Most of your budget is the flight, so [check fares from your own airport](/go/ovago.html?s=japan-trip-cost-fly) before anything else. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you compare destinations by total cost, and the Budget Radar is where we will list fare drops when it launches. For a wider view, browse the [Asia guides](/tags/asia.html).
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=japan-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Japan flights</a></div>
 
@@ -112,14 +112,3 @@ Most of your budget is the flight, so check fares from your own airport before a
 **When are cherry blossom season and Golden Week in Japan in 2027?** The first official forecast expects Tokyo's cherry blossoms to open around 19 March and peak around 27 March 2027, earlier than usual. Golden Week falls on 29 April and 3–5 May. Both are the most expensive weeks of spring, so book beds and trains early, or go in early March and pay less.
 
 **How much should I save for a trip to Japan?** For 7 days, save about {{trip:n=6}} on a tight budget or {{trip:n=6;s=mid}} at mid-range, plus your flight. The cheapest recent round trips we found were about {{p:50}} from Los Angeles and {{p:51}} from New York (24 December 2026). <a href="/tools/trip-cost-radar.html?d=japan&n=6&t=1" data-astro-reload>Add the fare from your own city</a> on the Radar.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Tokyo or Osaka:** [check fares for your dates](/go/ovago.html?s=japan-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=japan-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=japan-trip-cost-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

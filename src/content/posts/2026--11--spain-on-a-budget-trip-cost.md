@@ -88,7 +88,7 @@ Take the Madrid–Seville high-speed train (about 2 hours 30 minutes). Booked in
 
 #### Day 7: home from Seville
 
-Fly out of Seville, or take the train back to Madrid if your flight is from there. Booking an open-jaw flight (into Barcelona, out of Seville) saves a day of backtracking, so check that when you search.
+Fly out of Seville, or take the train back to Madrid if your flight is from there. Booking [an open-jaw flight](/go/ovago.html?s=spain-trip-cost-fly) (into Barcelona, out of Seville) saves a day of backtracking, so check that when you search.
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=spain-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Spain flights</a></div>
 
@@ -100,7 +100,7 @@ Outside July and August prices drop, and winter is the cheapest season for beds,
 
 ## Planning Spain from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Spanish and EU border pages before you book. Train fares move with demand, so confirm them on Renfe, Ouigo and Iryo before you go. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Spain guides](/tags/spain.html), or compare with [Portugal](/portugal-trip-cost.html). For what to see and what to skip, read our guides to [Barcelona](/things-to-do-in-barcelona.html) and [the Basque Country and northern Spain](/things-to-do-in-basque-country-northern-spain.html).
+For most visitors the flight is the biggest single cost, so [check fares from your own airport](/go/ovago.html?s=spain-trip-cost-fly) and compare more than one airline. Entry rules depend on your passport, so check the official Spanish and EU border pages before you book. Train fares move with demand, so confirm them on Renfe, Ouigo and Iryo before you go. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Spain guides](/tags/spain.html), or compare with [Portugal](/portugal-trip-cost.html). For what to see and what to skip, read our guides to [Barcelona](/things-to-do-in-barcelona.html) and [the Basque Country and northern Spain](/things-to-do-in-basque-country-northern-spain.html).
 
 **Got a bonus to spend?** See our [Spain all-inclusive resort picks](/spain-all-inclusive-resorts.html) or browse all [splurge picks](/tags/splurge.html). They are separate from this budget guide.
 
@@ -125,16 +125,5 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **How much do 10 days or 2 weeks in Spain cost?** For one person, 10 days cost about {{trip:n=9}} on a tight budget and {{trip:n=9;s=mid}} at mid-range. Two weeks cost about {{trip:n=13}} and {{trip:n=13;s=mid}}. Flights are not included. Adding a beach week? <a href="/tools/trip-cost-radar.html?d=spain&n=13&t=2" data-astro-reload>Try the longer trip on the Radar</a> first.
 
 **How much spending money do I need for a week in Spain? Is 800 euros enough?** With your bed and trains paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. So 800 euros (about {{p:59}}) is plenty for food, transport and sights on a tight budget, and enough for a careful mid-range week. <a href="/tools/trip-cost-radar.html?d=spain&n=6&t=1" data-astro-reload>Check your own budget</a>.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Madrid or Barcelona:** [check fares for your dates](/go/ovago.html?s=spain-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=spain-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=spain-trip-cost-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Plaza de España, Seville, Spain · Header photo: [Quentin Martinez](https://www.pexels.com/photo/32647482/) on [Pexels](https://www.pexels.com)*

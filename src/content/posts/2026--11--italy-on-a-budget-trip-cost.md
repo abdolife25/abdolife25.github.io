@@ -36,7 +36,7 @@ Rome and Florence charge a small city tax per person per night, paid at your acc
 
 ## What 7 days costs: Rome, Florence and Venice
 
-The classic first trip: three nights in Rome, two in Florence and one in Venice, flying into Rome and out of Venice so you never backtrack.
+The classic first trip: three nights in Rome, two in Florence and one in Venice, [flying into Rome and out of Venice](/go/ovago.html?s=italy-trip-cost-fly) so you never backtrack.
 
 | Cost (6 nights, 7 days) | Tight budget | Mid-range |
 |---|---|---|
@@ -89,7 +89,7 @@ Low season is roughly November to February, when flights and hotels are cheapest
 
 ## Planning Italy from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport before anything else. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest. If beaches are also on your list, see our [guide to Italy's best beaches](/best-beaches-in-italy.html), and browse more [Europe guides](/tags/europe.html). For what to see and what to skip, read our guides to [Rome](/things-to-do-in-rome.html), [Florence and Tuscany](/things-to-do-in-florence-tuscany.html) and [Puglia](/things-to-do-in-puglia.html).
+For most visitors the flight is the biggest single cost, so [check fares from your own airport](/go/ovago.html?s=italy-trip-cost-fly) before anything else. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest. If beaches are also on your list, see our [guide to Italy's best beaches](/best-beaches-in-italy.html), and browse more [Europe guides](/tags/europe.html). For what to see and what to skip, read our guides to [Rome](/things-to-do-in-rome.html), [Florence and Tuscany](/things-to-do-in-florence-tuscany.html) and [Puglia](/things-to-do-in-puglia.html).
 
 **Got a bonus to spend?** See our [Italy all-inclusive resort picks](/italy-all-inclusive-resorts.html) or browse all [splurge picks](/tags/splurge.html). They are separate from this budget guide.
 
@@ -118,14 +118,3 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **How much does a solo trip to Italy cost?** About {{trip:n=6}} for 7 days, flights not included. Every total in this guide is already per person, and the tight budget assumes a dorm bed, which is what keeps a solo trip cheap. Want your own room? Use the mid-range figure of {{trip:n=6;s=mid}} as your guide.
 
 **Is $14,000 too much for 2 weeks in Italy?** For a budget or mid-range trip, yes. Two people spend about {{trip:n=13;t=2;s=mid}} together on 2 weeks at mid-range, before flights. Ask what the quote adds: business-class flights, 5-star hotels and private tours are usually where the rest goes. <a href="/tools/trip-cost-radar.html?d=italy&n=13&t=2" data-astro-reload>Check the quote against real prices</a> before you pay.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Rome or Milan:** [check fares for your dates](/go/ovago.html?s=italy-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=italy-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=italy-trip-cost-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

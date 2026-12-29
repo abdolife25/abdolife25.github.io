@@ -131,7 +131,7 @@ Bilbao. Morning: walk around the Guggenheim for free, then go in ({{p:30}}, {{p:
 
 ## Where to sleep in the north
 
-Use **Bilbao** as the cheaper base, near the Casco Viejo metro stop. In **San Sebastián**, the Gros district is next to the surf beach and a short walk from the old town. Compare [rooms in Bilbao](/go/h/bilbao.html?s=things-to-do-in-basque-country) and [rooms in San Sebastián](/go/h/san-sebastian.html?s=things-to-do-in-basque-country) (Booking.com). For a dorm bed, use the hostel list below.
+Use **Bilbao** as the cheaper base, near the Casco Viejo metro stop, and [compare flights to Bilbao](/go/ovago.html?s=things-to-do-in-basque-country-fly) before you book the bed. In **San Sebastián**, the Gros district is next to the surf beach and a short walk from the old town. Compare [rooms in Bilbao](/go/h/bilbao.html?s=things-to-do-in-basque-country) and [rooms in San Sebastián](/go/h/san-sebastian.html?s=things-to-do-in-basque-country) (Booking.com). For a dorm bed, use the hostel list below.
 
 <div class="inline-cta"><div><strong>Bilbao is the cheaper base.</strong><span>Compare hostels in Bilbao and San Sebastián, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=basque-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Bilbao hostels</a></div>
 
@@ -168,16 +168,3 @@ The [Spain trip cost guide](/spain-trip-cost.html) has the daily budget for the 
 **Is it warm enough to swim in northern Spain?** From late June to September. The Atlantic is cooler than the Mediterranean, around 20–22°C (68–72°F) at its best.
 
 **How much is a pintxo?** Usually {{p:39}}, and up to {{p:40}} for hot dishes made to order. <a href="/tools/trip-cost-radar.html?d=spain&n=4&t=2" data-astro-reload>Price a four-day trip to Spain</a>.
-
-## Book it
-
-In this order, because prices move in this order:
-
-1. **Flights to Bilbao:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-basque-country) (Ovago).
-2. **A room:** compare the areas above and choose free cancellation.
-3. **Travel insurance, if you live in the US:** [compare cover](/go/travelex.html?s=things-to-do-in-basque-country) (Travelex) for medical costs, delays and lost bags. Buy it soon after the first payment.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-basque-country) at home, on wifi.
-5. **Timed tickets:** only the ones marked above.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
-

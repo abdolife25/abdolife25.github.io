@@ -113,7 +113,7 @@ The coast works well by bus. The hill towns do not: rent a car for a single day 
 
 ## Common mistakes
 
-- **Trying to see Istria from Dubrovnik.** It is at the other end of the country. Fly into Pula or Rijeka, or come by bus from Zagreb.
+- **Trying to see Istria from Dubrovnik.** It is at the other end of the country. [Fly into Pula or Rijeka](/go/ovago.html?s=things-to-do-in-istria-fly), or come by bus from Zagreb.
 - **Going to Brijuni without checking the boat.** In winter only two boats a day leave Fažana, at 09:00 and 11:30.
 - **Visiting hill towns by bus.** You will lose the day to connections.
 - **Coming only in August.** May, June and September have the same sights with fewer people and lower gate fees.
@@ -136,14 +136,3 @@ Our [Croatia trip cost guide](/croatia-trip-cost.html) covers daily budgets, foo
 **Can you visit Istria without a car?** Yes for Pula, Rovinj, Poreč and Opatija, which buses link. You need a car, or a tour, for Motovun and the other hill towns.
 
 **Is Istria cheaper than Dubrovnik?** For the main sights, yes. The Pula Arena is {{p:47}} and Rovinj's old town is free, while Dubrovnik's city walls are {{p:48}} in summer. Dubrovnik is also Croatia's most expensive city for a dorm bed. <a href="/tools/trip-cost-radar.html?d=croatia&n=6&t=2" data-astro-reload>See what a week in Croatia costs for two</a>.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Pula or Zagreb:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-istria-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-istria-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-istria-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

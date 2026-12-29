@@ -138,9 +138,11 @@ For hostels, Hostelz (December 2026) finds January to March the cheapest months 
 
 ## Planning your trip
 
-Visitors with a passport from a visa-exempt country who fly to Canada need an eTA (electronic travel authorization). It costs {{p:78}} on the Government of Canada site, and US green card holders are exempt, according to Canada.ca. Check your own country's rules on canada.ca before you book. Flights to Canada often connect in the US or Europe, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-things-to-do-in-canada) can check whether you are owed money.
+Visitors with a passport from a visa-exempt country who fly to Canada need an eTA (electronic travel authorization). It costs {{p:78}} on the Government of Canada site, and US green card holders are exempt, according to Canada.ca. Check your own country's rules on canada.ca before you book. [Flights to Canada](/go/ovago.html?s=best-things-to-do-in-canada-fly) often connect in the US or Europe, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-things-to-do-in-canada) can check whether you are owed money.
 
 For more of the Americas see our [Mexico trip cost](/mexico-trip-cost.html), [Cancun and Riviera Maya trip cost](/cancun-riviera-maya-trip-cost.html) and all [Canada pages](/tags/canada.html).
+
+For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).
 
 ## Frequently asked questions
 
@@ -153,16 +155,3 @@ For more of the Americas see our [Mexico trip cost](/mexico-trip-cost.html), [Ca
 **Is Canada expensive to visit in 2027?** Beds are the main cost. A tight budget is about {{p:84}} a day according to Canada Spirit, and Budget Your Trip gives {{p:85}}.
 
 **Do I need an eTA to visit Canada?** If you fly in on a passport from a visa-exempt country, yes. It costs {{p:86}} on canada.ca; US green card holders are exempt.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Toronto, Vancouver or Calgary:** [check fares for your dates](/go/ovago.html?s=best-things-to-do-in-canada-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-canada-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=best-things-to-do-in-canada-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
-
-For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).

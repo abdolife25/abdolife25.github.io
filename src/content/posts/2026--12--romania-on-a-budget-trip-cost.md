@@ -133,7 +133,7 @@ Hostelz's monthly averages show Romanian dorm beds cheapest in November (about {
 
 ## Planning Romania from your country
 
-For Romania travel rules, start with this: Romania is in the Schengen Area, so the usual Schengen short-stay rules apply. ETIAS, the EU's new travel authorisation for visa-free visitors, is planned for 2027 with a fee of about {{p:68}} (€20), according to the European Commission and the Polish government, but no start date has been set yet. Check your own government's travel advice before you book. For most visitors the flight to Bucharest is the biggest single cost, so compare fares from your own airport. If your flight to Romania is late or cancelled, [Compensair](/go/compensair.html?s=romania) checks whether you are owed compensation. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest.
+For Romania travel rules, start with this: Romania is in the Schengen Area, so the usual Schengen short-stay rules apply. ETIAS, the EU's new travel authorisation for visa-free visitors, is planned for 2027 with a fee of about {{p:68}} (€20), according to the European Commission and the Polish government, but no start date has been set yet. Check your own government's travel advice before you book. For most visitors the flight to Bucharest is the biggest single cost, so [compare fares from your own airport](/go/ovago.html?s=romania-trip-cost-fly). If your flight to Romania is late or cancelled, [Compensair](/go/compensair.html?s=romania) checks whether you are owed compensation. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest.
 
 **Trains run late and ride apps are cheap.** You need data for both. [A Romania eSIM](/go/yesim.html?s=romania-trip-cost-hook) is easier than finding a shop on arrival.
 
@@ -150,14 +150,3 @@ For Romania travel rules, start with this: Romania is in the Schengen Area, so t
 **Which is better, Peleș or Bran Castle?** Peleș, for its rooms. Bran is famous for the Dracula story but is smaller and busier. Peleș costs {{p:74}} and Bran {{p:75}}.
 
 **Is Constanța worth visiting?** Yes, in summer, as a two- or three-day beach stop after Bucharest. The train takes about 2 hours 15 minutes to 2 hours 30 minutes and costs about {{p:76}}, and the restored seafront Casino is {{p:77}}. From October to May most beach bars are closed, so skip it then.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Bucharest:** [check fares for your dates](/go/ovago.html?s=romania-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=romania-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=romania-trip-cost-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

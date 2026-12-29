@@ -35,7 +35,7 @@ Palma has 30 hostels on Hostelworld; Menorca has almost no dorm beds at all. Whe
 
 ### Palma Old Town and Santa Catalina: the best budget base
 
-Palma is where the Balearic budget works best. Most of Mallorca's hostels are here, the EMT airport bus is about {{p:12}}, and TIB buses leave Palma for almost every corner of the island (about {{p:13}}, {{p:14}}, cash across four zones, or {{p:15}}, {{p:16}}, with a contactless bank card).
+Palma is where the Balearic budget works best: [compare flights to Palma](/go/ovago.html?s=where-to-stay-balearic-islands-fly) first. Most of Mallorca's hostels are here, the EMT airport bus is about {{p:12}}, and TIB buses leave Palma for almost every corner of the island (about {{p:13}}, {{p:14}}, cash across four zones, or {{p:15}}, {{p:16}}, with a contactless bank card).
 
 - **Old Town:** El Josemari Hostel sits on Plaza de Quadrado in a former convent, with dorms from {{p:17}} and a 9.3 rating from 876 reviews.
 - **Santa Catalina:** west of the Old Town and one of Palma's most popular areas for food and nightlife. Urban Hostel Palma has dorms from {{p:18}} and private rooms from {{p:19}}.
@@ -86,7 +86,7 @@ Ibiza Town has Dalt Vila, the walled old town, and the port for Formentera (abou
 
 ### Ciutadella: the budget base for Menorca's coves
 
-Menorca has almost no dorms: every budget bed we found was a private room. Ciutadella, the old capital on the west coast, has the most of them, such as Hotel Cala Bona-Mar Blava in the town centre from {{p:33}}. Island buses cost about {{p:34}} end to end, and the shuttle to Cala Macarelleta from Ciutadella is about {{p:35}}. It suits couples and slower trips.
+Menorca has almost no dorms: every budget bed we found was a private room. Ciutadella, the old capital on the west coast, has the most of them, such as Hotel Cala Bona-Mar Blava in the town centre from {{p:33}}. For the quieter coves, [compare a car for a day or two](/go/getrentacar.html?s=where-to-stay-balearic-islands-car). Island buses cost about {{p:34}} end to end, and the shuttle to Cala Macarelleta from Ciutadella is about {{p:35}}. It suits couples and slower trips.
 
 ![Turquoise water in the pine-fringed cove of Cala Macarella, Menorca](/images/balearics-cala-macarella.jpg)
 *Cala Macarella, Ciutadella, Menorca, Spain · Photo: [Annalise Tingler](https://www.pexels.com/photo/scenic-beach-at-ciutadella-de-menorca-spain-33667441/) on [Pexels](https://www.pexels.com)*
@@ -137,15 +137,3 @@ For daily costs, food prices and a 7-day budget, see our [Balearic Islands trip 
 **Are there hostels in Menorca?** Very few dorms. Most budget beds are small hotels and guesthouses with private rooms, from {{p:45}} in Ciutadella.
 
 **How much is the Balearic tourist tax for a hostel?** {{p:46}} per person per night plus 10% VAT in the high season (May to October), less in winter.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Palma, Ibiza or Menorca:** [check fares for your dates](/go/ovago.html?s=where-to-stay-balearic-islands-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=where-to-stay-balearic-islands-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=where-to-stay-balearic-islands-end) at home, on wifi.
-5. **A car, for the coves:** [compare cars at the island airports](/go/getrentacar.html?s=where-to-stay-balearic-islands-end). Rent for two days, not for the whole week.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

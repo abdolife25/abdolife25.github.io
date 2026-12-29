@@ -125,7 +125,7 @@ Morning: the Gothic Quarter before 10:00 (free). Late morning: the Sagrada Famí
 
 ## Where to sleep in Barcelona
 
-**Eixample** is the safe choice: near the Gaudí houses and on every metro line. **Poble-sec** and **Sants** cost less and are still central. The Gothic Quarter is lovely by day and loud at night. Compare [hotels and private rooms in Barcelona](/go/h/barcelona.html?s=things-to-do-in-barcelona) (Booking.com) for your dates. For a dorm bed, use the hostel list below.
+**Eixample** is the safe choice: near the Gaudí houses and on every metro line. **Poble-sec** and **Sants** cost less and are still central. The Gothic Quarter is lovely by day and loud at night. Fix the flight first ([compare fares to Barcelona](/go/ovago.html?s=things-to-do-in-barcelona-fly)), because it sets your nights. Then compare [hotels and private rooms in Barcelona](/go/h/barcelona.html?s=things-to-do-in-barcelona) (Booking.com) for your dates. For a dorm bed, use the hostel list below.
 
 <div class="inline-cta"><div><strong>A dorm bed here costs about {{p:34}}.</strong><span>Compare Barcelona hostels by price and area, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=barcelona-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Barcelona hostels</a></div>
 
@@ -162,16 +162,3 @@ The [Spain trip cost guide](/spain-trip-cost.html) prices a week in Barcelona, M
 **What are the hidden gems in Barcelona?** Sant Pau, the maze in Horta, Gràcia's squares and Poblenou.
 
 **Is Barcelona safe for tourists?** Violent crime against visitors is rare, but pickpocketing is common. Keep your phone and wallet in front of you. <a href="/tools/trip-cost-radar.html?d=spain&n=6&t=2" data-astro-reload>Price a full week in Spain</a>.
-
-## Book it
-
-In this order, because prices move in this order:
-
-1. **Flights to Barcelona:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-barcelona) (Ovago).
-2. **A room:** compare the areas above and choose free cancellation.
-3. **Travel insurance, if you live in the US:** [compare cover](/go/travelex.html?s=things-to-do-in-barcelona) (Travelex) for medical costs, delays and lost bags. Buy it soon after the first payment.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-barcelona) at home, on wifi.
-5. **Timed tickets:** only the ones marked above.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
-

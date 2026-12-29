@@ -135,9 +135,11 @@ Our sources name the expensive times, not a cheapest month. Vietnam Tourism says
 
 ## Planning your trip
 
-Most visitors need an e-visa. MyVietnamVisa, a private agency, gives the government fee as {{p:85}} for single entry and {{p:86}} for multiple entry, valid for up to 90 days; apply on the official evisa.gov.vn site to avoid agency fees, and check your country's rules before you book. Flights to Vietnam often connect in Asia or the Gulf, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-things-to-do-in-vietnam) can check whether you are owed money.
+Most visitors need an e-visa. MyVietnamVisa, a private agency, gives the government fee as {{p:85}} for single entry and {{p:86}} for multiple entry, valid for up to 90 days; apply on the official evisa.gov.vn site to avoid agency fees, and check your country's rules before you book. [Flights to Vietnam](/go/ovago.html?s=best-things-to-do-in-vietnam-fly) often connect in Asia or the Gulf, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-things-to-do-in-vietnam) can check whether you are owed money.
 
 For more of the region see our [Cambodia itinerary](/cambodia-itinerary.html), [things to do in Thailand](/best-things-to-do-in-thailand.html) and all [Asia guides](/tags/asia.html).
+
+For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).
 
 ## Frequently asked questions
 
@@ -150,16 +152,3 @@ For more of the region see our [Cambodia itinerary](/cambodia-itinerary.html), [
 **Is Vietnam still cheap in 2027?** Yes for food and transport. A bowl of pho is {{p:93}} and a tight daily budget is about {{p:94}}. Cruises, tours and long trains are the big costs.
 
 **Do I need a visa for Vietnam?** Most visitors need an e-visa: {{p:95}} for single entry, valid for up to 90 days. Check your country's rules on evisa.gov.vn.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Hanoi or Ho Chi Minh City:** [check fares for your dates](/go/ovago.html?s=best-things-to-do-in-vietnam-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-vietnam-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=best-things-to-do-in-vietnam-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
-
-For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).

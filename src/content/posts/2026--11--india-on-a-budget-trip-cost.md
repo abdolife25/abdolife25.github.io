@@ -69,7 +69,7 @@ The Taj Mahal is {{p:53}} for entry plus {{p:54}} for the main mausoleum chamber
 
 #### Days 1–2: Delhi
 
-Land in Delhi and ride the Airport Express metro into the city, which costs well under {{p:57}}. Spend the first day at Humayun's Tomb (about {{p:58}}) and the Red Fort (about {{p:59}}), and add Qutub Minar (about {{p:60}}) on day 2 if you have time. Eat chole bhature and thali for lunch and save your money for the sights.
+Land in Delhi ([check fares for your dates](/go/ovago.html?s=india-trip-cost-fly)) and ride the Airport Express metro into the city, which costs well under {{p:57}}. Spend the first day at Humayun's Tomb (about {{p:58}}) and the Red Fort (about {{p:59}}), and add Qutub Minar (about {{p:60}}) on day 2 if you have time. Eat chole bhature and thali for lunch and save your money for the sights.
 
 ![Humayun's Tomb in Delhi, a red sandstone and white marble mausoleum framed by palm trees](/images/india-humayuns-tomb-delhi.jpg)
 *Humayun's Tomb, Delhi, India · Photo: [Tarun Malik](https://www.pexels.com/photo/8385841/) on [Pexels](https://www.pexels.com)*
@@ -117,7 +117,7 @@ North India is at its best from about November to February, when days are mild a
 
 ## Planning India from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Visa and entry rules depend on your passport, so check the official Indian e-visa portal and your own government's current travel advice before you book. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [India guides](/tags/india.html).
+For most visitors the flight is the biggest single cost, so [check fares from your own airport](/go/ovago.html?s=india-trip-cost-fly) and compare more than one airline. Visa and entry rules depend on your passport, so check the official Indian e-visa portal and your own government's current travel advice before you book. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [India guides](/tags/india.html).
 
 **Tuk-tuk prices drop when you can open a ride app.** Buying a local SIM means forms, a photo and a wait. [An India eSIM](/go/yesim.html?s=india-trip-cost-hook) skips all three.
 
@@ -132,14 +132,3 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **How much is the train from Delhi to Agra?** About {{p:78}} in an air-conditioned chair car on the Gatimaan Express, and about {{p:79}} in executive class. The trip takes about 1 hour 40 minutes.
 
 **Do I need a visa for India?** Most nationalities need an e-visa, which is {{p:80}} for 30 days from July to March and {{p:81}} from April to June. Check the official portal for your passport.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Delhi:** [check fares for your dates](/go/ovago.html?s=india-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=india-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=india-trip-cost-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

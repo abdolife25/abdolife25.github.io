@@ -1,11 +1,10 @@
 ---
 import Base from './Base.astro';
 import GuideCard from '../components/GuideCard.astro';
-import AffiliateBox from '../components/AffiliateBox.astro';
 import EmailSignup from '../components/EmailSignup.astro';
 import HotelSearch from '../components/HotelSearch.astro';
 import { getCollection } from 'astro:content';
-import { PARTNERS, offersFor, usedInText, goHref, freeOf } from '../lib/affiliates';
+import { PARTNERS, usedInText, goHref } from '../lib/affiliates';
 import { rankList, keyOf } from '../lib/ranking.mjs';
 import { SITE, slugify, placeOf, regionOf, readMins, cardData } from '../lib/site';
 interface Props { entry: any; kind: 'post' | 'page'; rendered: any }
@@ -28,16 +27,13 @@ if (kind === 'post') {
 }
 const isPost = kind === 'post';
 const rk = isPost ? rankList().find((r) => r.key === keyOf(d.path)) : undefined;
-// Sidebar: ONE featured partner, the top-priority one not already linked in the text. The end box skips it, so nothing repeats.
+// Partners linked anywhere in the text.
 const usedLinks = usedInText(String(entry.body || ''));
-// Guides with a numbered "Book it" list (29 Dec 2026) carry their own end list: no automatic box. Their sidebar shows one job
-// that is not linked mid-text: flights, then hotels, then insurance.
-const bookList = /^## Book it\n+In this order/m.test(String(entry.body || ''));
-const midLinks = usedInText(String(entry.body || '').split(/^## Book it$/m)[0]);
+// Affiliate links live in the text, at the moment the reader needs them (29 Dec 2026): no list or box at the end of a guide.
+// The sidebar shows one job that the text does not already link: flights, then hotels, then insurance; flights again if all three are in the text.
 const cityHotels = /\/go\/h\//.test(String(entry.body || ''));
-const featured = !isPost ? undefined : bookList
-  ? ['ovago', ...(cityHotels ? [] : ['tripcom']), 'travelex'].filter((i) => !midLinks.includes(i)).map((i) => PARTNERS[i])[0]
-  : freeOf(offersFor(place, region), usedLinks)[0];
+const featured = !isPost ? undefined
+  : ['ovago', ...(cityHotels ? [] : ['tripcom']), 'travelex'].filter((i) => !usedLinks.includes(i)).map((i) => PARTNERS[i])[0] ?? PARTNERS.ovago;
 // Structured data for search and AI answers. Built from the post itself, nothing is typed twice.
 const plain = (t: string) => t.replace(/<[^>]+>/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/[*_`]/g, '').replace(/\s+/g, ' ').trim();
 const body = String(entry.body || '');
@@ -101,7 +97,6 @@ const shares = [
         </details>
       )}
       <Content />
-      {isPost && !bookList && <AffiliateBox place={place} region={region} tag={tag} used={usedLinks} skip={featured ? [featured.id] : []} />}
       {isPost && (
         <div class="share">
           <strong>Share this guide</strong>

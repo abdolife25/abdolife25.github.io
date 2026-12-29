@@ -140,7 +140,7 @@ Take the 06:30 or a mid-morning SITA bus from Sorrento to Positano for {{p:52}},
 
 ## Planning your trip
 
-For daily costs, trains and beds across Italy, see our [Italy trip cost guide](/italy-trip-cost.html). If you have a bonus to spend, our [all-inclusive resorts in Italy](/italy-all-inclusive-resorts.html) are splurge picks, mostly on Sicily's beaches. Flights to Olbia, Alghero, Palermo or Lampedusa often connect through Rome or Milan; if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-beaches-in-italy) can check whether you are owed money. Around the Puglia beaches, see the [best things to do in Puglia](/things-to-do-in-puglia.html) by train and bus.
+For daily costs, trains and beds across Italy, see our [Italy trip cost guide](/italy-trip-cost.html). If you have a bonus to spend, our [all-inclusive resorts in Italy](/italy-all-inclusive-resorts.html) are splurge picks, mostly on Sicily's beaches. [Flights to Olbia, Alghero, Palermo or Lampedusa](/go/ovago.html?s=best-beaches-in-italy-fly) often connect through Rome or Milan; if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-beaches-in-italy) can check whether you are owed money. Around the Puglia beaches, see the [best things to do in Puglia](/things-to-do-in-puglia.html) by train and bus.
 
 **Staying on the coast:** [where to stay on the Amalfi Coast on a budget](/where-to-stay-amalfi-coast.html) compares Sorrento, Naples and Positano, and the [best time to visit Italy](/best-time-to-visit-italy.html) shows when the beaches are warm but cheaper.
 
@@ -155,14 +155,3 @@ For daily costs, trains and beds across Italy, see our [Italy trip cost guide](/
 **When is the sea warm enough to swim in Italy?** From June to October. The warmest beaches average 24°C in June, 28°C in August and 24°C in October (SeaTemperatu.re).
 
 **Which Italian beaches can I reach without a car?** Positano (SITA bus from Sorrento), Monterosso (train from La Spezia), Polignano a Mare (train from Bari), Isola Bella (bus or cable car from Taormina), San Vito Lo Capo (bus from Palermo) and La Pelosa (bus from Alghero). Cala Goloritzè needs a car.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Naples, Bari or Olbia:** [check fares for your dates](/go/ovago.html?s=best-beaches-in-italy-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-beaches-in-italy-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=best-beaches-in-italy-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

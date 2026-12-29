@@ -146,9 +146,11 @@ For London hostels, Hostelz (December 2026) finds January, February and November
 
 ## Planning your trip
 
-Most visitors who do not need a visa need an ETA (electronic travel authorisation), including visitors from Europe, the USA, Canada and Australia, and including babies and children. It costs {{p:85}} on GOV.UK, and other websites may charge more. In February 2026 The Points Guy reported a planned rise of up to 25%, with no start date confirmed, so check gov.uk/eta before you book. If a delay on the way makes you miss a connection, [Compensair](/go/compensair.html?s=best-things-to-do-in-uk) can check whether you are owed money.
+Most visitors who do not need a visa need an ETA (electronic travel authorisation), including visitors from Europe, the USA, Canada and Australia, and including babies and children. It costs {{p:85}} on GOV.UK, and other websites may charge more. In February 2026 The Points Guy reported a planned rise of up to 25%, with no start date confirmed, so check gov.uk/eta before you book. [Compare flights to London](/go/ovago.html?s=best-things-to-do-in-uk-fly) once the ETA is clear. If a delay on the way makes you miss a connection, [Compensair](/go/compensair.html?s=best-things-to-do-in-uk) can check whether you are owed money.
 
 For more of Europe see our [Romania trip cost](/romania-trip-cost.html), [Croatia trip cost](/croatia-trip-cost.html) and all [UK pages](/tags/uk.html).
+
+For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).
 
 ## Frequently asked questions
 
@@ -161,16 +163,3 @@ For more of Europe see our [Romania trip cost](/romania-trip-cost.html), [Croati
 **Is the UK expensive to visit in 2027?** Yes for beds and big sights, less so for food and transport. A solo tight budget in London is {{p:91}} a day according to Lonely Planet, and the Tube stops charging at {{p:92}} a day in zones 1–2.
 
 **Do I need an ETA to visit the UK?** Most visitors who do not need a visa do, including Americans, Canadians, Australians and Europeans. It costs {{p:93}} on GOV.UK; a rise of up to 25% has been announced with no date.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to London or Edinburgh:** [check fares for your dates](/go/ovago.html?s=best-things-to-do-in-uk-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-uk-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=best-things-to-do-in-uk-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
-
-For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).

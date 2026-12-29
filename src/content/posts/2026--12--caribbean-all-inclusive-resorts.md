@@ -128,7 +128,7 @@ The Atlantic hurricane season runs from 1 June to 30 November, with the historic
 
 ## Planning a Caribbean splurge from your country
 
-Five of the eight resorts are near Punta Cana (PUJ) or Cancún (CUN) airports; compare connections before you choose Saint Vincent or Saint Lucia. Jamaica has more seats than last year: over 1.3 million airline seats are secured for January to April 2027, up 23.5% (Travel Market Report). If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=caribbean-all-inclusive-resorts) checks whether you are owed compensation. For a cheaper trip, see our [Mexico trip cost guide](/mexico-trip-cost.html) and all our [splurge picks](/tags/splurge.html).
+Five of the eight resorts are near Punta Cana (PUJ) or Cancún (CUN) airports; [compare connections](/go/ovago.html?s=caribbean-all-inclusive-resorts-fly) before you choose Saint Vincent or Saint Lucia. Jamaica has more seats than last year: over 1.3 million airline seats are secured for January to April 2027, up 23.5% (Travel Market Report). If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=caribbean-all-inclusive-resorts) checks whether you are owed compensation. For a cheaper trip, see our [Mexico trip cost guide](/mexico-trip-cost.html) and all our [splurge picks](/tags/splurge.html).
 
 <div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Punta Cana, Cancún or Montego Bay for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=caribbean-all-inclusive-resorts-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Caribbean flights</a></div>
 
@@ -147,14 +147,3 @@ Five of the eight resorts are near Punta Cana (PUJ) or Cancún (CUN) airports; c
 **What is the cheapest month for an all-inclusive in the Caribbean?** August and September have the lowest averages on Kayak, but they are in the peak of hurricane season. Outside hurricane season (December to May), avoid December and February, the dearest months at most resorts we checked.
 
 **Is airfare included in Caribbean all-inclusive prices, and what does a week cost with flights?** Usually not: the resort prices here cover the room, meals and drinks only. A week for two at Bahia Principe Explore Akumal averages about {{p:76}} for 7 nights. Two round trips from New York to Cancún add about {{p:77}} at the cheapest recent fare we found (24 December 2026), so plan on about {{p:78}}.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Punta Cana, Cancún or Montego Bay:** [check fares for your dates](/go/ovago.html?s=caribbean-all-inclusive-resorts-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** compare the links above for your dates, and check what the refund rule says.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=caribbean-all-inclusive-resorts-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=caribbean-all-inclusive-resorts-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

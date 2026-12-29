@@ -69,7 +69,7 @@ The Grand Egyptian Museum raised its foreigner adult ticket to {{p:51}} on 1 Nov
 
 #### Days 1–2: Cairo and Giza
 
-Land in Cairo and spend the first day in Islamic Cairo: Khan el-Khalili bazaar is free to walk, and the Citadel is about {{p:54}}. On day 2 take an Uber to the Giza Plateau (about {{p:55}} from downtown) and buy the {{p:56}} plateau ticket, with the Great Pyramid interior as an optional {{p:57}} extra. Go early in the day to avoid the heat and the crowds.
+Land in Cairo ([check fares for your dates](/go/ovago.html?s=egypt-trip-cost-fly)) and spend the first day in Islamic Cairo: Khan el-Khalili bazaar is free to walk, and the Citadel is about {{p:54}}. On day 2 take an Uber to the Giza Plateau (about {{p:55}} from downtown) and buy the {{p:56}} plateau ticket, with the Great Pyramid interior as an optional {{p:57}} extra. Go early in the day to avoid the heat and the crowds.
 
 ![A cobbled alley in Khan el-Khalili bazaar in Cairo lined with brass lanterns and ceramics](/images/egypt-khan-el-khalili-cairo.jpg)
 *Khan el-Khalili bazaar, Cairo, Egypt · Photo: [Dounia Hussein](https://www.pexels.com/photo/31589053/) on [Pexels](https://www.pexels.com)*
@@ -108,7 +108,7 @@ Guides put November, March and October as the best value, with pleasant weather 
 
 ## Planning Egypt from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry and visa rules depend on your passport, so check the official Egyptian visa pages and your own government's current travel advice before you book. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Egypt guides](/tags/egypt.html) or all [Middle East guides](/tags/middle-east.html).
+For most visitors the flight is the biggest single cost, so [check fares from your own airport](/go/ovago.html?s=egypt-trip-cost-fly) and compare more than one airline. Entry and visa rules depend on your passport, so check the official Egyptian visa pages and your own government's current travel advice before you book. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Egypt guides](/tags/egypt.html) or all [Middle East guides](/tags/middle-east.html).
 
 **The best way to avoid haggling is an app.** Ride apps show the price before you get in, in Cairo and Alexandria. [An Egypt eSIM](/go/yesim.html?s=egypt-trip-cost-hook) makes them work from the airport.
 
@@ -125,14 +125,3 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **When is the cheapest time to visit Egypt?** June to August is cheapest but very hot. November, March and October balance weather and price.
 
 **How much does a 5-day trip to Egypt cost for a couple?** About {{trip:n=4;t=2}} together on a tight budget and {{trip:n=4;t=2;s=mid}} at mid-range, flights and visas not included. That includes the sleeper train to Luxor; staying in Cairo only is cheaper. <a href="/tools/trip-cost-radar.html?d=egypt&n=4&t=2" data-astro-reload>Change the days and see the difference</a>.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Cairo:** [check fares for your dates](/go/ovago.html?s=egypt-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=egypt-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=egypt-trip-cost-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

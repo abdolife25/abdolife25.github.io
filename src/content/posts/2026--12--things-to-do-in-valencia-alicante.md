@@ -74,7 +74,7 @@ This is our order, from most to least for your money.
 ![The castle rock of Guadalest with its cypress trees](/images/guadalest.jpg)
 *El Castell de Guadalest, Costa Blanca, Spain · Photo: [Diego Delso](https://commons.wikimedia.org/wiki/File:Castillo,_Guadalest,_Alicante,_Espa%C3%B1a,_2023-01-21,_DD_27.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
-**8. Guadalest.** A tiny village squeezed onto a rock above a turquoise reservoir. Bus 16 from Benidorm costs about {{p:25}}, but in winter there is only one a day each way, so check the return first.
+**8. Guadalest.** A tiny village squeezed onto a rock above a turquoise reservoir. Bus 16 from Benidorm costs about {{p:25}}, but in winter there is only one a day each way ([a one-day car from Alicante](/go/getrentacar.html?s=things-to-do-in-valencia-alicante-car) is the alternative), so check the return first.
 
 ![Cacti and tall palms in the Huerto del Cura garden](/images/elche-huerto-del-cura.jpg)
 *Huerto del Cura, Elche, Spain · Photo: [Diego Delso](https://commons.wikimedia.org/wiki/File:Huerto_del_Cura,_Elche,_Espa%C3%B1a,_2014-07-05,_DD_35.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
@@ -125,7 +125,7 @@ Morning: the Central Market and the Silk Exchange ({{p:34}}). Midday: the Serran
 
 ## Planning your trip
 
-Our [Spain trip cost guide](/spain-trip-cost.html) prices food, trains and beds for a full week. For the rest of the country, see the [best things to do in Spain](/best-things-to-do-in-spain.html) and [things to do in Andalusia](/things-to-do-in-andalusia.html). From Valencia and Dénia, ferries cross to the islands: see the [Balearic Islands trip cost guide](/balearic-islands-trip-cost.html). If you would rather have everything included, compare [all-inclusive resorts in Spain](/spain-all-inclusive-resorts.html).
+Our [Spain trip cost guide](/spain-trip-cost.html) prices food, trains and beds for a full week. For the rest of the country, see the [best things to do in Spain](/best-things-to-do-in-spain.html) and [things to do in Andalusia](/things-to-do-in-andalusia.html). Valencia and Alicante each have an airport and a train links them, so [compare fares to both](/go/ovago.html?s=things-to-do-in-valencia-alicante-fly). From Valencia and Dénia, ferries cross to the islands: see the [Balearic Islands trip cost guide](/balearic-islands-trip-cost.html). If you would rather have everything included, compare [all-inclusive resorts in Spain](/spain-all-inclusive-resorts.html).
 
 ## Frequently asked questions
 
@@ -150,15 +150,3 @@ Our [Spain trip cost guide](/spain-trip-cost.html) prices food, trains and beds 
 **Is Valencia worth it after Barcelona?** Yes, because it is a different trip, not a smaller Barcelona. You get the City of Arts and Sciences, a sunset boat on a rice lagoon and a UNESCO-listed trading hall for {{p:46}}.
 
 **How much spending money do I need in Benidorm?** About {{p:47}} a day covers two simple restaurant meals at about {{p:48}} each, two large beers at about {{p:49}} each and a return tram trip. That is about {{p:50}} for a week. The beach is free. Meal and beer prices are averages reported to Numbeo, June 2026.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Valencia or Alicante:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-valencia-alicante-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-valencia-alicante-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-valencia-alicante-end) at home, on wifi.
-5. **A car, for the Costa Blanca villages:** [compare cars in Alicante](/go/getrentacar.html?s=things-to-do-in-valencia-alicante-end).
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

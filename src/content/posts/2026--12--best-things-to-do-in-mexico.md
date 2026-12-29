@@ -96,7 +96,7 @@ This is our order, from most to least for your money. Prices are for foreign vis
 
 **9. The Tulum ruins.** Small ruins with a very big view. Since July 2026 foreign visitors pay one combined fee of {{p:26}} for the park and the ruins. Many older guides still quote {{p:27}}, or much higher totals from before the change.
 
-**10. Chichén Itzá.** The {{p:28}} is two fees in one: {{p:29}} for the national institute and {{p:30}} for the state of Yucatán. It is still worth seeing once. Sleep in Valladolid and be at the gate at 8:00, before the buses from Cancún arrive. Our [Yucatán guide](/things-to-do-in-yucatan-colonial-cities.html) has the cheaper ruins and cenotes nearby.
+**10. Chichén Itzá.** The {{p:28}} is two fees in one: {{p:29}} for the national institute and {{p:30}} for the state of Yucatán. It is still worth seeing once. Sleep in Valladolid and be at the gate at 8:00, before the buses from Cancún arrive. In the Yucatán, unlike the rest of this list, [a rental car](/go/getrentacar.html?s=best-things-to-do-in-mexico-car) makes the ruins and cenotes easier. Our [Yucatán guide](/things-to-do-in-yucatan-colonial-cities.html) has the cheaper ruins and cenotes nearby.
 
 ## The best free things to do in Mexico
 
@@ -142,7 +142,7 @@ Morning: the Zócalo and the cathedral, free. Late morning: the metro ({{p:33}})
 
 ## Common mistakes
 
-- **Trying to join Mexico City, Oaxaca and Cancún by bus in one week.** Mexico City to Oaxaca is about 6 hours and from {{p:37}}, and Cancún needs a flight.
+- **Trying to join Mexico City, Oaxaca and Cancún by bus in one week.** Mexico City to Oaxaca is about 6 hours and from {{p:37}}, and Cancún needs [a flight](/go/ovago.html?s=best-things-to-do-in-mexico-fly).
 - **Going to the museum on a Monday,** when it is closed, or to a ruin on a Sunday, when entry is free for locals and the site is full.
 - **Expecting to climb the big pyramids.** Chichén Itzá and Teotihuacán's Pyramid of the Sun are closed to climbers.
 - **Arriving without cash.** Hierve el Agua and many small sites take nothing else.
@@ -175,15 +175,3 @@ The [Mexico trip cost guide](/mexico-trip-cost.html) prices a week in Mexico Cit
 **How much does Chichén Itzá cost?** {{p:44}} for foreign adults in 2026, both fees included.
 
 **What is the cheapest month to go to Mexico?** August, September and October have the lowest bed prices. They are also rainy months, with hurricane season on the Caribbean coast, so use them for Mexico City and Oaxaca. <a href="/tools/trip-cost-radar.html?d=mexico&n=6&t=1" data-astro-reload>Compare the cost on the Radar</a>.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Mexico City or Cancún:** [check fares for your dates](/go/ovago.html?s=best-things-to-do-in-mexico-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-mexico-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=best-things-to-do-in-mexico-end) at home, on wifi.
-5. **A car, for the Yucatán only:** [compare cars in Mexico](/go/getrentacar.html?s=best-things-to-do-in-mexico-end). Buses are better everywhere else.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

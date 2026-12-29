@@ -94,6 +94,8 @@ Sairee is Koh Tao's main beach, with restaurants, bars and dive schools. Nomads 
 
 ## Getting between the islands
 
+Samui is the only one of the three with an airport. [Compare flights to Koh Samui](/go/ovago.html?s=where-to-stay-koh-samui-fly) with flying to Surat Thani on the mainland and taking the ferry.
+
 - **Samui to Koh Phangan:** the Raja car ferry from Lipa Noi is 150 baht ({{p:31}}) and takes about 90 minutes; Lomprayah speedboats are 350 baht ({{p:32}}), sometimes 300 baht ({{p:33}}) on promotion, and take about 30 minutes.
 - **Mainland to Koh Phangan:** the Don Sak ferry rose from 300 to 320 baht ({{p:34}}) on 8 April 2026.
 - **Samui to Koh Tao:** ferries from about {{p:35}}; the fastest take about 1.5 hours.
@@ -130,14 +132,3 @@ For temples, food prices and the best things to do across the country, see our [
 **How much is the ferry from Koh Samui to Koh Phangan?** 150 baht ({{p:41}}) on the slow Raja ferry, or 350 baht ({{p:42}}) by Lomprayah speedboat.
 
 **Is Koh Tao good for budget travellers?** Yes: dorms from {{p:43}} in Mae Haad, and some dive schools include a bed with the course.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Koh Samui or Surat Thani:** [check fares for your dates](/go/ovago.html?s=where-to-stay-koh-samui-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=where-to-stay-koh-samui-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=where-to-stay-koh-samui-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

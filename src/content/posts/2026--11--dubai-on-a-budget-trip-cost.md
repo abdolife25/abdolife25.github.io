@@ -33,7 +33,7 @@ Cafeteria plates and shawarma in Karama, Satwa and Deira cost about {{p:16}}, ma
 
 ## What 7 days costs in Dubai
 
-Seven days and six nights, flying in and out of Dubai International (DXB).
+Seven days and six nights, flying in and out of Dubai International (DXB): [check fares for your dates](/go/ovago.html?s=dubai-trip-cost-fly).
 
 | Cost (6 nights, 7 days) | Tight budget | Mid-range |
 |---|---|---|
@@ -85,7 +85,7 @@ The cheapest months are May to September, when hotel and flight prices can be 40
 
 ## Planning Dubai from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Middle East guides](/tags/middle-east.html).
+For most visitors the flight is the biggest single cost, so [check fares from your own airport](/go/ovago.html?s=dubai-trip-cost-fly) and compare more than one airline. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Middle East guides](/tags/middle-east.html).
 
 **Got a bonus to spend?** See our [luxury Dubai hotel guide](/dubai-luxury-hotels.html) or browse all [splurge picks](/tags/splurge.html). They are separate from this budget guide.
 
@@ -108,14 +108,3 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **How much does a trip to Dubai cost for 2 people?** For 7 days, about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included. <a href="/tools/trip-cost-radar.html?d=dubai&n=6&t=2" data-astro-reload>See the split between hotel, food and sights</a>.
 
 **Is 1,000 euros enough for 10 days in Dubai?** Yes, on a tight budget. Ten days cost about {{trip:n=9}} per person including a dorm bed, and 1,000 euros is about {{p:47}}. It is not enough for mid-range hotels. If your hotel is already paid, plan about {{trip:n=9;only=spend}} for food, transport and sights, or {{trip:n=9;only=spend;s=mid}} in more comfort.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Dubai:** [check fares for your dates](/go/ovago.html?s=dubai-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=dubai-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=dubai-trip-cost-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

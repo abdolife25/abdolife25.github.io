@@ -130,7 +130,7 @@ Morning: the Colosseum, Forum and Palatine ({{p:41}}, {{p:42}}). Lunch: a plate 
 
 ## Where to sleep in Rome
 
-Stay near **Termini** for the lowest prices and the airport trains, in **Monti** to walk to the Colosseum, or in **Trastevere** for the evenings. Compare [hotels and private rooms in Rome](/go/h/rome.html?s=things-to-do-in-rome) (Booking.com) for your dates first: the cheapest room for two goes from about {{p:47}} a night in January to {{p:48}} in June. For a dorm bed, use the hostel list below.
+Stay near **Termini** for the lowest prices and the airport trains, in **Monti** to walk to the Colosseum, or in **Trastevere** for the evenings. Compare [hotels and private rooms in Rome](/go/h/rome.html?s=things-to-do-in-rome) (Booking.com) once [your flight to Rome](/go/ovago.html?s=things-to-do-in-rome-fly) is fixed: the cheapest room for two goes from about {{p:47}} a night in January to {{p:48}} in June. For a dorm bed, use the hostel list below.
 
 <div class="inline-cta"><div><strong>Beds near Termini are the cheapest in the centre.</strong><span>Compare Rome hostels by price and area, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=rome-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Rome hostels</a></div>
 
@@ -165,16 +165,3 @@ The [Italy trip cost guide](/italy-trip-cost.html) prices a week in Rome, Floren
 **How far ahead should you book the Colosseum?** 30 days, which is when official tickets open. If they are gone, look for a guided tour, which holds its own places.
 
 **What is the cheapest month to visit Rome?** January, outside the first week. <a href="/tools/trip-cost-radar.html?d=italy&n=6&t=2" data-astro-reload>Get the total for a week in Italy</a>.
-
-## Book it
-
-In this order, because prices move in this order:
-
-1. **Flights to Rome:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-rome) (Ovago).
-2. **A room:** compare the areas above and choose free cancellation.
-3. **Travel insurance, if you live in the US:** [compare cover](/go/travelex.html?s=things-to-do-in-rome) (Travelex) for medical costs, delays and lost bags. Buy it soon after the first payment.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-rome) at home, on wifi.
-5. **Timed tickets:** only the ones marked above.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
-

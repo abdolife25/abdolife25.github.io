@@ -123,7 +123,7 @@ Skip the Marbella hotels if you want a fixed price: neither Don Pepe nor Marbell
 
 - **s'Albufera Natural Park**: wetlands full of birds right behind Playa de Muro Village. Entry is free, but you collect a free permit at the sa Roca information centre at the entrance by the Pont dels Anglesos on the Ma-12. The park is open 9am to 5pm from October to March and 9am to 6pm from April to September; bus lines L302, L315 and L324 stop outside (Balearic government).
 - **Mondragó Natural Park**: two sandy coves, Cala Mondragó and s'Amarador, with no buildings, south of Cala d'Or in Santanyí. Entry is free; the two car parks charge a fee and the information centre opens 9am to 4pm daily (Illes Balears tourist board).
-- **Masca**: a hamlet on a ridge in Tenerife's Teno mountains. Take bus 325 to Santiago del Teide and then minibus 355 to Masca; the bus from Los Gigantes costs about {{p:51}} (Wikivoyage). The gorge hike below needs a permit and booking.
+- **Masca**: a hamlet on a ridge in Tenerife's Teno mountains. Without [a rental car](/go/getrentacar.html?s=spain-all-inclusive-resorts-car), take bus 325 to Santiago del Teide and then minibus 355 to Masca; the bus from Los Gigantes costs about {{p:51}} (Wikivoyage). The gorge hike below needs a permit and booking.
 - **Mount Teide**: Spain's highest peak, in the middle of Tenerife. The cable car costs {{p:52}} return for adults and {{p:53}} for children aged 3 to 13; it runs 9am to 5pm until 31 December 2026, and the summit crater needs a separate permit (Volcano Teide). A [cable car tour](/go/t/mount-teide.html?s=spain-all-inclusive-resorts) adds transport from the coast.
 - **Casares**: a white hill village above the coast near Estepona. Bus L-77 runs twice a day from Estepona and Manilva (Andalucia.com).
 
@@ -141,7 +141,7 @@ The cheapest months differ by resort: November at Fantasia and Ikos Andalusia, J
 
 ## Planning a Spanish resort splurge from your country
 
-Fly to Tenerife South for Costa Adeje and Fantasia, to Palma for Zafiro Palace, Playa de Muro Village and Fido Gardens, and to Málaga for Ikos Andalusia and Marbella. If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=spain-all-inclusive-resorts) checks whether you are owed compensation. For a cheaper trip, see our [Spain trip cost guide](/spain-trip-cost.html), the [Canary Islands](/canary-islands-trip-cost.html) and [Balearic Islands](/balearic-islands-trip-cost.html) budget guides, and all our [splurge picks](/tags/splurge.html).
+[Fly to Tenerife South](/go/ovago.html?s=spain-all-inclusive-resorts-fly) for Costa Adeje and Fantasia, to Palma for Zafiro Palace, Playa de Muro Village and Fido Gardens, and to Málaga for Ikos Andalusia and Marbella. If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=spain-all-inclusive-resorts) checks whether you are owed compensation. For a cheaper trip, see our [Spain trip cost guide](/spain-trip-cost.html), the [Canary Islands](/canary-islands-trip-cost.html) and [Balearic Islands](/balearic-islands-trip-cost.html) budget guides, and all our [splurge picks](/tags/splurge.html).
 
 <div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Tenerife, Palma or Málaga for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=spain-all-inclusive-resorts-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Spain flights</a></div>
 
@@ -158,15 +158,3 @@ Fly to Tenerife South for Costa Adeje and Fantasia, to Palma for Zafiro Palace, 
 **Is Marbella Club all-inclusive?** No. No source we checked sells it all-inclusive. Its rooms cost from {{p:56}} a night, with a weeknight average of {{p:57}} (Kayak).
 
 **When is the cheapest time for a Spanish resort?** Outside July and August: November at Fantasia and Ikos Andalusia, September at Playa de Muro Village and October at Zafiro Palace (Kayak).
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Tenerife, Palma or Málaga:** [check fares for your dates](/go/ovago.html?s=spain-all-inclusive-resorts-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** compare the links above for your dates, and check what the refund rule says.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=spain-all-inclusive-resorts-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=spain-all-inclusive-resorts-end) at home, on wifi.
-5. **A car, for one or two days out:** [compare cars at Tenerife South, Palma or Málaga](/go/getrentacar.html?s=spain-all-inclusive-resorts-end).
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -130,11 +130,13 @@ June to October is cheapest: Visit Thailand Today says beach rooms are 20–30% 
 
 ## Planning your trip
 
-Most visitors can enter without a visa, but the rules change, so check your country's rules with the Thai embassy before you book. Fill in the free Thailand Digital Arrival Card (TDAC) online within 72 hours before your flight, according to Wego. A tourist entry fee is approved but not yet charged: Thailand's government approved a {{p:68}} fee on 15 December 2026, and Khaosod English reports that collection from air arrivals is not expected before June or July 2027. Flights to Bangkok often connect in the Gulf or Asia, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-things-to-do-in-thailand) can check whether you are owed money.
+Most visitors can enter without a visa, but the rules change, so check your country's rules with the Thai embassy before you book. Fill in the free Thailand Digital Arrival Card (TDAC) online within 72 hours before your flight, according to Wego. A tourist entry fee is approved but not yet charged: Thailand's government approved a {{p:68}} fee on 15 December 2026, and Khaosod English reports that collection from air arrivals is not expected before June or July 2027. [Flights to Bangkok](/go/ovago.html?s=best-things-to-do-in-thailand-fly) often connect in the Gulf or Asia, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=best-things-to-do-in-thailand) can check whether you are owed money.
 
 For more of the region see our [Cambodia itinerary](/cambodia-itinerary.html) and all [Asia guides](/tags/asia.html).
 
 **Costs and beds:** the [Thailand trip cost guide](/thailand-trip-cost.html) prices a full week, and [where to stay in Phuket on a budget](/where-to-stay-phuket.html) compares Old Town, Kata, Patong and Rawai.
+
+For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).
 
 ## Frequently asked questions
 
@@ -147,16 +149,3 @@ For more of the region see our [Cambodia itinerary](/cambodia-itinerary.html) an
 **Is Thailand still cheap in 2027?** Yes for food and transport. A street meal is {{p:73}} and a tight daily budget is about {{p:74}}. Island boats and tours are the big costs.
 
 **Is there a tourist entry fee for Thailand?** Not yet, as of December 2026. A {{p:75}} fee was approved on 15 December 2026, but collection from air arrivals is not expected before June or July 2027.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Bangkok:** [check fares for your dates](/go/ovago.html?s=best-things-to-do-in-thailand-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-thailand-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=best-things-to-do-in-thailand-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
-
-For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).

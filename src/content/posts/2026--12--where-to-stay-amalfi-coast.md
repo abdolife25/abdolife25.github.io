@@ -53,7 +53,7 @@ A SITA single to Positano is {{p:18}} (about 50 minutes), Sorrento to Amalfi {{p
 
 ## Naples: the cheapest beds, the best pizza
 
-Naples has the biggest choice of hostels in the region, and the best-reviewed ones cost less than any bed on the coast:
+Naples is also the main airport for this coast ([compare fares](/go/ovago.html?s=where-to-stay-amalfi-coast-fly)). It has the biggest choice of hostels in the region, and the best-reviewed ones cost less than any bed on the coast:
 
 - **La Controra Hostel Naples:** dorms from {{p:23}} and private rooms from {{p:24}}, rated 9.0 from 6,846 reviews.
 - **Hostel of the Sun:** dorms from {{p:25}}, rated 9.2 from 10,553 reviews.
@@ -127,14 +127,3 @@ For the best months to go, see our [best time to visit Italy](/best-time-to-visi
 **Where should I stay in Capri?** On a budget, don't: Capri is a 20-minute hydrofoil from Sorrento for about {{p:45}}, so visit for the day.
 
 **How much is the bus from Sorrento to Positano?** A SITA single is {{p:46}}; the 24-hour ticket is {{p:47}}.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Naples:** [check fares for your dates](/go/ovago.html?s=where-to-stay-amalfi-coast-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=where-to-stay-amalfi-coast-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=where-to-stay-amalfi-coast-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

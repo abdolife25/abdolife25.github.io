@@ -90,7 +90,7 @@ This is our order, from most to least for your money.
 
 ## A 5-day Puglia itinerary without a car
 
-- **Day 1:** airport train to Bari ({{p:23}}, {{p:24}}), then the old town and the seafront.
+- **Day 1:** [fly into Bari](/go/ovago.html?s=things-to-do-in-puglia-fly), then the airport train to the centre ({{p:23}}, {{p:24}}), then the old town and the seafront.
 - **Day 2:** Polignano a Mare, Monopoli and back ({{p:25}}, {{p:26}} for the loop).
 - **Day 3:** Alberobello, with Locorotondo if you have the energy (from {{p:27}}, {{p:28}} return).
 - **Day 4:** Matera ({{p:29}}, {{p:30}} return).
@@ -155,16 +155,3 @@ The [Italy trip cost guide](/italy-trip-cost.html) prices a week in Italy. For s
 **Is Matera in Puglia?** No, it is in Basilicata, about 1 hour 50 minutes from Bari by train.
 
 **How much does a week in Italy cost?** About {{p:49}} per person on a tight budget, without flights. <a href="/tools/trip-cost-radar.html?d=italy&n=6&t=2" data-astro-reload>Change the dates and travelers on the Radar</a>.
-
-## Book it
-
-In this order, because prices move in this order:
-
-1. **Flights to Bari:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-puglia) (Ovago).
-2. **A room:** compare the areas above and choose free cancellation.
-3. **Travel insurance, if you live in the US:** [compare cover](/go/travelex.html?s=things-to-do-in-puglia) (Travelex) for medical costs, delays and lost bags. Buy it soon after the first payment.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-puglia) at home, on wifi.
-5. **Timed tickets:** only the ones marked above.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
-

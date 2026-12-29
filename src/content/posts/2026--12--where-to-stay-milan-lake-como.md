@@ -91,7 +91,7 @@ Lake Como Hostel La Primula in Menaggio is about 50 m from the lake, with dorms 
 ![Varenna's houses and bell tower lit by evening sun on Lake Como](/images/lake-como-varenna.jpg)
 *Varenna, Lake Como, Italy · Photo: [Davide Facchetti](https://commons.wikimedia.org/wiki/File:Varenna_dal_battello.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
-These are the two villages in most photos of the lake, and both are priced for it. Take the direct train from Milano Centrale to Varenna (about 64 minutes, {{p:31}}), then the 15-minute ferry to Bellagio for {{p:32}}. That is under {{p:33}} return from Milan, less than one extra night's bed in either village.
+These are the two villages in most photos of the lake, and both are priced for it. Take the direct train from Milano Centrale to Varenna (about 64 minutes, {{p:31}}), then the 15-minute ferry to Bellagio for {{p:32}}. That is under {{p:33}} return from Milan, less than one extra night's bed in either village. Rent [a car](/go/getrentacar.html?s=where-to-stay-milan-lake-como-car) only for the hills behind the lake.
 
 ## Lake Garda
 
@@ -107,7 +107,7 @@ Garda is the biggest lake and the easiest to combine with Verona or Venice. Meet
 ![The towers and rooftops of Bergamo's upper town seen from Via al Castello](/images/bergamo-citta-alta.jpg)
 *Città Alta, Bergamo, Italy · Photo: [Ввласенко](https://commons.wikimedia.org/wiki/File:The_Upper_City_of_Bergamo._View_from_Via_al_Castello._Italy.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons*
 
-Many budget flights land at Bergamo, not Milan. Its walled upper town is worth a day by itself. Quarenghi16, in the San Leonardo area, has private rooms from {{p:38}} per person. Trains to Milano Centrale take about 50 minutes and cost about {{p:39}}.
+Many [budget flights](/go/ovago.html?s=where-to-stay-milan-lake-como-fly) land at Bergamo, not Milan. Its walled upper town is worth a day by itself. Quarenghi16, in the San Leonardo area, has private rooms from {{p:38}} per person. Trains to Milano Centrale take about 50 minutes and cost about {{p:39}}.
 
 **Hotels and private rooms in Bergamo:** [compare prices on Booking.com](/go/h/bergamo.html?s=where-to-stay-milan-lake-como).
 
@@ -158,15 +158,3 @@ Our [Italy trip cost guide](/italy-trip-cost.html) prices a full week with train
 **How much is the tourist tax in Milan in 2027?** {{p:58}} per person per night in youth hostels and {{p:59}} in three-star hotels and B&Bs, from 1 January 2027.
 
 **How many days do you need for Milan and the lakes?** Three to four: one for Milan, one for Varenna and Bellagio, one for Bergamo or Garda. Got a week or a bigger group? <a href="/tools/trip-cost-radar.html?d=italy&n=6&t=2" data-astro-reload>Set your own days and people on the Radar</a> and see the total.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Milan:** [check fares for your dates](/go/ovago.html?s=where-to-stay-milan-lake-como-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=where-to-stay-milan-lake-como-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=where-to-stay-milan-lake-como-end) at home, on wifi.
-5. **A car, for the hills behind the lakes:** [compare cars in Milan](/go/getrentacar.html?s=where-to-stay-milan-lake-como-end). Around Como itself, use the boat and the train.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

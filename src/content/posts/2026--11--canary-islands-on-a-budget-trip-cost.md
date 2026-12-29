@@ -73,7 +73,7 @@ Spend a day on the north coast, where the natural ocean pools are free and guach
 
 #### Days 6–7: free hikes and home
 
-Use the last days for free hikes and coastal walks, or take a ferry to La Gomera if you want a second island. Fly home from either airport.
+Use the last days for free hikes and coastal walks, or take a ferry to La Gomera if you want a second island. Fly home from either airport: [compare fares](/go/ovago.html?s=canary-islands-trip-cost-fly) for Tenerife North and South.
 
 ![White and colourful houses above black lava rock on Tenerife's coast](/images/canary-tenerife-coastal-village.jpg)
 *Coastal village, Tenerife, Spain · Photo: [freestockpro](https://www.pexels.com/photo/28436094/) on [Pexels](https://www.pexels.com)*
@@ -88,7 +88,7 @@ May, June and September are the cheapest months, with prices about 20–30% belo
 
 ## Planning the Canary Islands from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. The Canary Islands are part of Spain, so entry rules follow Spain's, which depend on your passport; check the official Spanish and EU border pages before you book. Bus prices and cable car prices change, so confirm them on the TITSA and Teide cable car websites. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Spain guides](/tags/spain.html), or see the mainland in our [Spain trip cost](/spain-trip-cost.html).
+For most visitors the flight is the biggest single cost, so [check fares from your own airport](/go/ovago.html?s=canary-islands-trip-cost-fly) and compare more than one airline. The Canary Islands are part of Spain, so entry rules follow Spain's, which depend on your passport; check the official Spanish and EU border pages before you book. Bus prices and cable car prices change, so confirm them on the TITSA and Teide cable car websites. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Spain guides](/tags/spain.html), or see the mainland in our [Spain trip cost](/spain-trip-cost.html).
 
 **Download the map before the mountain.** The bus app and the trail maps both need data. [A Spain eSIM](/go/yesim.html?s=canary-islands-trip-cost-hook) works in the Canaries from the airport bus onwards.
 
@@ -103,16 +103,5 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **Do I need a car in Tenerife?** Not for the main towns, because TITSA buses cover the island and a seven-day card is about {{p:54}}. A car at about {{p:55}} a day can be cheaper for two or three people sharing.
 
 **Which Canary Island is cheapest?** This guide covers Tenerife only. Gran Canaria, Lanzarote and the other islands have their own prices, so check them before you book.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Tenerife South:** [check fares for your dates](/go/ovago.html?s=canary-islands-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=canary-islands-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=canary-islands-trip-cost-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Mount Teide, Tenerife, Spain · Header photo: [hert](https://www.pexels.com/photo/3224156/) on [Pexels](https://www.pexels.com)*

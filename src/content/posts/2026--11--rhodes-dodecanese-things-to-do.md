@@ -50,7 +50,7 @@ heroImage: "/images/rhodes-lindos-st-pauls-bay.jpg"
 ## What to skip or pay for carefully
 
 - **Taxis to Lindos.** About {{p:13}} for the full trip, against about {{p:14}} on the bus.
-- **Car hire in summer.** A car is about {{p:15}} a day in spring and autumn and above {{p:16}} in July and August. Rhodes Town and Lindos are easy by bus, so hire only for the days you want beaches off the bus routes.
+- **Car hire in summer.** A car is about {{p:15}} a day in spring and autumn and above {{p:16}} in July and August. Rhodes Town and Lindos are easy by bus, so [hire a car](/go/getrentacar.html?s=things-to-do-in-rhodes-dodecanese-car) only for the days you want beaches off the bus routes.
 - **Old Town squares.** A beer is {{p:17}} in town and more on the Old Town squares. Eat a block back from the main squares.
 - **Fish by the kilo.** It is priced by weight, so ask the price before you order.
 
@@ -91,7 +91,7 @@ Spring and autumn are the best balance of weather and price, and car hire is far
 
 ## Planning Rhodes from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Greek and EU border pages before you book. Ticket and bus prices change, so confirm them on hhticket.gr and the bus operators before you go. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Greece guides](/tags/greece.html), or read the full [Greece trip cost](/greece-trip-cost.html).
+For most visitors the flight is the biggest single cost, so [check fares from your own airport](/go/ovago.html?s=things-to-do-in-rhodes-dodecanese-fly) and compare more than one airline. Entry rules depend on your passport, so check the official Greek and EU border pages before you book. Ticket and bus prices change, so confirm them on hhticket.gr and the bus operators before you go. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Greece guides](/tags/greece.html), or read the full [Greece trip cost](/greece-trip-cost.html).
 
 ## Frequently asked questions
 
@@ -106,17 +106,5 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **How do I get from the airport to Rhodes Town?** The airport bus is about {{p:48}}, and the airport is about 25 minutes from town by taxi.
 
 **Is Rhodes expensive?** Not for a Greek island. A day in Rhodes Town costs about {{p:49}} plus your bed, with the Palace ticket and street food, because the Old Town, the moat walk and Elli beach are free. A dorm bed is {{p:50}}. The two big tickets, the Palace and Lindos, are about {{p:51}} each.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Rhodes:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-rhodes-dodecanese-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-rhodes-dodecanese-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-rhodes-dodecanese-end) at home, on wifi.
-5. **A car, for the west coast and the south:** [compare cars in Rhodes](/go/getrentacar.html?s=things-to-do-in-rhodes-dodecanese-end) for one or two days.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *St Paul's Bay, Lindos, Rhodes, Greece · Header photo: [Heinz Klier](https://www.pexels.com/photo/26650993/) on [Pexels](https://www.pexels.com)*

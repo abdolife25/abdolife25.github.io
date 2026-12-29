@@ -69,7 +69,7 @@ Bhaktapur is the one to check before you go. Most lists show {{p:41}} for foreig
 
 #### Days 1–3: Kathmandu Valley
 
-Land at Tribhuvan airport and take a taxi to Thamel, the main backpacker district. On day 1, walk to Kathmandu Durbar Square (about {{p:43}}) and climb to Swayambhunath (about {{p:44}}) for the sunset view over the city. On day 2, see Pashupatinath (about {{p:45}}), the Hindu temple on the river where cremations take place in the open, then walk to Boudhanath (about {{p:46}}), one of the largest stupas in the world. Day 3 is for Patan (about {{p:47}}) in the morning and Bhaktapur (about {{p:48}}) in the afternoon. Both are old Newar royal towns, and Bhaktapur is the best preserved.
+Land at Tribhuvan airport ([check fares for your dates](/go/ovago.html?s=nepal-trip-cost-fly)) and take a taxi to Thamel, the main backpacker district. On day 1, walk to Kathmandu Durbar Square (about {{p:43}}) and climb to Swayambhunath (about {{p:44}}) for the sunset view over the city. On day 2, see Pashupatinath (about {{p:45}}), the Hindu temple on the river where cremations take place in the open, then walk to Boudhanath (about {{p:46}}), one of the largest stupas in the world. Day 3 is for Patan (about {{p:47}}) in the morning and Bhaktapur (about {{p:48}}) in the afternoon. Both are old Newar royal towns, and Bhaktapur is the best preserved.
 
 ![The gold spire and painted Buddha eyes of Swayambhunath stupa under prayer flags](/images/nepal-swayambhunath-kathmandu.jpg)
 *Swayambhunath, Kathmandu, Nepal · Photo: [Sagar Gnawali](https://www.pexels.com/photo/6534814/) on [Pexels](https://www.pexels.com)*
@@ -122,7 +122,7 @@ Autumn (October to November) and spring (March to May) bring the clearest mounta
 
 ## Planning Nepal from your country
 
-For most visitors the flight to Kathmandu is the biggest single cost, so check fares from your own airport and compare more than one airline. Visa rules depend on your passport, so check the Nepal Tourism Board and your own government's current travel advice before you book. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and the [Trip Cost Radar](/tools/trip-cost-radar.html) compares Nepal with other cheap destinations.
+For most visitors the flight to Kathmandu is the biggest single cost, so [check fares from your own airport](/go/ovago.html?s=nepal-trip-cost-fly) and compare more than one airline. Visa rules depend on your passport, so check the Nepal Tourism Board and your own government's current travel advice before you book. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and the [Trip Cost Radar](/tools/trip-cost-radar.html) compares Nepal with other cheap destinations.
 
 **Mobile data disappears on the trail, so use it well in town.** Download maps and book rides in Kathmandu and Pokhara with [a Nepal eSIM](/go/yesim.html?s=nepal-trip-cost-hook), then switch it off.
 
@@ -137,14 +137,3 @@ For most visitors the flight to Kathmandu is the biggest single cost, so check f
 **How much is the bus from Kathmandu to Pokhara?** About {{p:65}} on the regular tourist bus and about {{p:66}} on Greenline. The trip takes about 7 hours.
 
 **Do I need a guide to trek in Nepal?** Since April 2023, foreign trekkers in national parks and conservation areas are required to hire a licensed guide. Enforcement on some Annapurna trails has been reported as uneven, so check the current rules before you go.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Kathmandu:** [check fares for your dates](/go/ovago.html?s=nepal-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=nepal-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=nepal-trip-cost-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

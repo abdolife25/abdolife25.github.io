@@ -135,14 +135,3 @@ Bucharest is usually the first stop in Romania. Our [Romania itinerary](/romania
 **How much does a day in Bucharest cost?** About {{p:56}} on a tight budget and {{p:57}} at mid-range, including a bed.
 
 **Is one day enough in Bucharest?** One day covers the Old Town and the palace tour. Two days let you add the Village Museum, the art museum or Mogoșoaia.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Bucharest:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-bucharest-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-bucharest-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-bucharest-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -131,7 +131,7 @@ October to mid-May is cheapest. Villa Retreat Istria charges {{p:51}} a night fr
 
 ## Planning a Croatia villa stay from your country
 
-The main airports for villa regions are Pula (for Istria), Split (for Brač, Hvar and the Makarska coast) and Dubrovnik. Most villas are outside towns, so you will need a car; compare prices with [GetRentacar](/go/getrentacar.html?s=croatia-villa-rental). If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=croatia-villa-rental) checks whether you are owed compensation. For food, ferries and sight prices, see our [Croatia trip cost guide](/croatia-trip-cost.html), and you can see all our [splurge picks](/tags/splurge.html).
+[The main airports](/go/ovago.html?s=croatia-villa-rental-fly) for villa regions are Pula (for Istria), Split (for Brač, Hvar and the Makarska coast) and Dubrovnik. Most villas are outside towns, so you will need a car; compare prices with [GetRentacar](/go/getrentacar.html?s=croatia-villa-rental). If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=croatia-villa-rental) checks whether you are owed compensation. For food, ferries and sight prices, see our [Croatia trip cost guide](/croatia-trip-cost.html), and you can see all our [splurge picks](/tags/splurge.html).
 
 <div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Split, Pula or Dubrovnik for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=croatia-villa-rental-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Croatia flights</a></div>
 
@@ -148,14 +148,3 @@ The main airports for villa regions are Pula (for Istria), Split (for Brač, Hva
 **How do I avoid a fake villa listing in Croatia?** Pay only on a known booking site, never by bank transfer to a stranger from social media, and from 2027 check that the listing shows an official registration number.
 
 **When is the cheapest time to rent a villa in Croatia?** Mid-September to mid-May. The same Istrian villa costs {{p:58}} a night in October and {{p:59}} in late July.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Split, Pula or Dubrovnik:** [check fares for your dates](/go/ovago.html?s=croatia-villa-rental-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** compare the links above for your dates, and check what the refund rule says.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=croatia-villa-rental-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=croatia-villa-rental-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

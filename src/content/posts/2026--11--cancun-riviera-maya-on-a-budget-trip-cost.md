@@ -54,7 +54,7 @@ The low end assumes dorm beds, tacos and market lunches, public buses and travel
 ![White sand and turquoise water on a Cancún beach with hotels in the distance](/images/mexico-cancun-white-sand-beach.jpg)
 *Cancún beach, Quintana Roo, Mexico · Photo: [Luka Peternel](https://commons.wikimedia.org/wiki/File:Cancun-beach-Mexico-2016-Luka-Peternel.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
-Fly into Cancún. Skip the taxi: the R1 bus between the Hotel Zone and downtown is {{p:37}}, paid by card or the Mobi app (no cash), while a taxi is about {{p:38}}. Stay downtown, eat at the market stalls and Parque de las Palapas, and spend a day on Isla Mujeres: the Xailing ferry is about {{p:39}} round trip. The public beaches in the Hotel Zone cost nothing.
+Fly into Cancún ([check fares for your dates](/go/ovago.html?s=cancun-riviera-maya-trip-cost-fly)). Skip the taxi: the R1 bus between the Hotel Zone and downtown is {{p:37}}, paid by card or the Mobi app (no cash), while a taxi is about {{p:38}}. Stay downtown, eat at the market stalls and Parque de las Palapas, and spend a day on Isla Mujeres: the Xailing ferry is about {{p:39}} round trip. The public beaches in the Hotel Zone cost nothing.
 
 ![Sunset over the sea and a stone house on the shore of Isla Mujeres](/images/cancun-isla-mujeres-sunset.jpg)
 *Isla Mujeres, Quintana Roo, Mexico · Photo: [Sascha Weber](https://www.pexels.com/photo/13814002/) on [Pexels](https://www.pexels.com)*
@@ -65,7 +65,7 @@ The ADO bus from Cancún airport to Playa del Carmen is about {{p:40}} and takes
 
 #### Days 4–6: Playa del Carmen and Tulum
 
-Playa del Carmen is the budget base: dorm beds from about {{p:44}} and walkable streets. Tulum's ruins are {{p:45}}, and cenotes are the day's main cost: Ik Kil is about {{p:46}} for entry only, Dos Ojos about {{p:47}} and Gran Cenote about {{p:48}}, and a rented life jacket is about {{p:49}} if it is not included. A Chichén Itzá day is {{p:50}} for the ticket, and a tour from about {{p:51}}.
+Playa del Carmen is the budget base: dorm beds from about {{p:44}} and walkable streets. Tulum's ruins are {{p:45}}, and cenotes are the day's main cost: Ik Kil is about {{p:46}} for entry only, Dos Ojos about {{p:47}} and Gran Cenote about {{p:48}}, and a rented life jacket is about {{p:49}} if it is not included. Planning several cenotes in one day? [Compare a one-day car](/go/getrentacar.html?s=cancun-riviera-maya-trip-cost-car) with the tours. A Chichén Itzá day is {{p:50}} for the ticket, and a tour from about {{p:51}}.
 
 ![A white-sand beach below the cliffs at the Tulum ruins with turquoise water](/images/cancun-tulum-beach.jpg)
 *Tulum, Quintana Roo, Mexico · Photo: [Maddy Jaya](https://www.pexels.com/photo/90947/) on [Pexels](https://www.pexels.com)*
@@ -96,7 +96,7 @@ September and October are the cheapest months, about 25–40% below peak, but th
 
 ## Planning Cancún and the Riviera Maya from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Mexican immigration page before you book. Use bank ATMs rather than airport exchange kiosks. Our [Mexico trip cost guide](/mexico-trip-cost.html) covers Mexico City and Oaxaca, the [best things to do in Mexico](/best-things-to-do-in-mexico.html) ranks the big sights by value, our [Yucatán things to do guide](/things-to-do-in-yucatan-colonial-cities.html) covers the ruins and cenotes inland, and our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest. You can browse more [Mexico guides](/tags/mexico.html) or all [Americas guides](/tags/americas.html).
+For most visitors the flight is the biggest single cost, so [check fares from your own airport](/go/ovago.html?s=cancun-riviera-maya-trip-cost-fly) and compare more than one airline. Entry rules depend on your passport, so check the official Mexican immigration page before you book. Use bank ATMs rather than airport exchange kiosks. Our [Mexico trip cost guide](/mexico-trip-cost.html) covers Mexico City and Oaxaca, the [best things to do in Mexico](/best-things-to-do-in-mexico.html) ranks the big sights by value, our [Yucatán things to do guide](/things-to-do-in-yucatan-colonial-cities.html) covers the ruins and cenotes inland, and our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest. You can browse more [Mexico guides](/tags/mexico.html) or all [Americas guides](/tags/americas.html).
 
 **Say no to the airport taxi desk.** The ADO bus app and a map get you to town for a fraction of the price, and both need data. [Set up a Mexico eSIM](/go/yesim.html?s=cancun-riviera-maya-trip-cost-hook) before you land.
 
@@ -115,17 +115,5 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **How much spending money do I need for a week in Cancún?** With your bed paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range, for food, buses and sights. Eating downtown instead of in the Hotel Zone is the biggest saving. <a href="/tools/trip-cost-radar.html?d=cancun-riviera-maya&n=6&t=2" data-astro-reload>See the full week for two</a>.
 
 **How much should I tip at an all-inclusive in Cancún?** First ask if tips are included, because some resorts do that. If not, Frommer's suggests {{p:63}} each for porters and room cleaners, and {{p:64}} a drink at the bar. The Cancun Sun goes higher for housekeeping, at about {{p:65}} a day. Bring small peso notes.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Cancún:** [check fares for your dates](/go/ovago.html?s=cancun-riviera-maya-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=cancun-riviera-maya-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=cancun-riviera-maya-trip-cost-end) at home, on wifi.
-5. **A car, for the cenotes:** [compare cars in Cancún](/go/getrentacar.html?s=cancun-riviera-maya-trip-cost-end). You do not need one for the beach towns.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Hotel zone, Cancún, Mexico · Header photo: [Liliana Dawson](https://www.pexels.com/photo/12333806/) on [Pexels](https://www.pexels.com)*

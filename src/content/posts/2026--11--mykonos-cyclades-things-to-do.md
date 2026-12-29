@@ -89,7 +89,7 @@ April, May, September and October are the cheapest and best months, with lower p
 
 ## Planning Mykonos from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Greek and EU border pages before you book. Prices change, so confirm Delos and museum tickets on the official Greek Ministry of Culture pages before you go. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Greece guides](/tags/greece.html), or read the full [Greece trip cost](/greece-trip-cost.html).
+For most visitors the flight is the biggest single cost, so [check fares from your own airport](/go/ovago.html?s=things-to-do-in-mykonos-cyclades-fly) and compare more than one airline. Entry rules depend on your passport, so check the official Greek and EU border pages before you book. Prices change, so confirm Delos and museum tickets on the official Greek Ministry of Culture pages before you go. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Greece guides](/tags/greece.html), or read the full [Greece trip cost](/greece-trip-cost.html).
 
 **Where to sleep:** [where to stay in Mykonos on a budget](/where-to-stay-mykonos.html) has dorm and room prices by area, plus when Paros or Naxos is the smarter base.
 
@@ -104,16 +104,5 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **Do I need a car on Mykonos?** No. Buses cost about {{p:46}} a ride and a SeaBus links the two ports. A car or ATV is optional.
 
 **Is tap water safe to drink?** One guide says it is not, so buy bottled water at about {{p:47}} in a shop.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Mykonos or Athens:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-mykonos-cyclades-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-mykonos-cyclades-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-mykonos-cyclades-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Little Venice at sunset, Mykonos, Greece · Header photo: [Nirjhar Basak](https://www.pexels.com/photo/30162466/) on [Pexels](https://www.pexels.com)*

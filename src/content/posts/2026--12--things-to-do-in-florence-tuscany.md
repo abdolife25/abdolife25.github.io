@@ -124,7 +124,7 @@ Morning: the cathedral, the baptistery doors and Piazza della Signoria (free). L
 
 ## Where to sleep in Florence and Tuscany
 
-Stay near **Santa Maria Novella** station if you plan day trips, or in the **Oltrarno**, across the river, for lower prices and better dinners. Compare [rooms in Florence](/go/h/florence.html?s=things-to-do-in-florence-tuscany) and, if the Florence price hurts, [rooms in Siena](/go/h/siena.html?s=things-to-do-in-florence-tuscany) (Booking.com). For a dorm bed, use the hostel list below.
+Stay near **Santa Maria Novella** station if you plan day trips, or in the **Oltrarno**, across the river, for lower prices and better dinners. Flying in? [Compare fares to Florence and Pisa](/go/ovago.html?s=things-to-do-in-florence-tuscany-fly); the train links the two. Then compare [rooms in Florence](/go/h/florence.html?s=things-to-do-in-florence-tuscany) and, if the Florence price hurts, [rooms in Siena](/go/h/siena.html?s=things-to-do-in-florence-tuscany) (Booking.com). For a dorm bed, use the hostel list below.
 
 <div class="inline-cta"><div><strong>Florence dorms fill up first in May, June and September.</strong><span>Compare hostels in Florence, Siena and Pisa, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=tuscany-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Florence hostels</a></div>
 
@@ -159,16 +159,3 @@ The [Italy trip cost guide](/italy-trip-cost.html) has a week in Rome, Florence 
 **How much is it to see the *David*?** {{p:36}} at the door or {{p:37}} online since 15 December 2026. The copy in Piazza della Signoria is free.
 
 **Is the Leaning Tower of Pisa worth it?** The outside is, as a free stop on the way to Lucca. The climb is {{p:38}} for a view that other Tuscan towers beat.
-
-## Book it
-
-In this order, because prices move in this order:
-
-1. **Flights to Florence or Pisa:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-florence-tuscany) (Ovago).
-2. **A room:** compare the areas above and choose free cancellation.
-3. **Travel insurance, if you live in the US:** [compare cover](/go/travelex.html?s=things-to-do-in-florence-tuscany) (Travelex) for medical costs, delays and lost bags. Buy it soon after the first payment.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-florence-tuscany) at home, on wifi.
-5. **Timed tickets:** only the ones marked above.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
-

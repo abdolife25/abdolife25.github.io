@@ -111,7 +111,7 @@ Playa de Muro is first because it is the only one on Tripadvisor's 2026 world li
 | September | 25.1°C (77°F) |
 | October | 22.7°C (73°F) |
 
-**September is the sweet spot:** the sea is warmer than in July and most beach buses still run. October's sea is as warm as June's, but beach buses stop around the middle of the month.
+**September is the sweet spot:** the sea is warmer than in July and most beach buses still run. October's sea is as warm as June's, but beach buses stop around the middle of the month. Before you fix a month, [compare flights to Palma, Ibiza and Mahón](/go/ovago.html?s=best-beaches-mallorca-ibiza-menorca-fly). For coves after the buses stop, [compare a one-day car](/go/getrentacar.html?s=best-beaches-mallorca-ibiza-menorca-car).
 
 **Flags, wind and the last bus change daily.** Check all three with [a Spain eSIM](/go/yesim.html?s=best-beaches-mallorca-ibiza-menorca-hook) before you carry a cooler to a cove.
 
@@ -147,15 +147,3 @@ Start with our [Balearic Islands trip cost guide](/balearic-islands-trip-cost.ht
 **Which Balearic island is best without a car?** Mallorca. Palma's city buses and the TIB network reach beaches all over the island, and some run all year. Menorca works in summer from Ciutadella and Maó, Ibiza from Sant Antoni, and Formentera by ferry and bus.
 
 **Which is better, Ibiza or Mallorca?** Mallorca for most budget trips: more beaches by bus and a lower daily cost, about {{p:36}} against {{p:37}} for Ibiza. Choose Ibiza for sunsets and nightlife, and go in May, June or September to avoid the peak prices. <a href="/tools/trip-cost-radar.html?d=balearic-islands&n=6&t=2" data-astro-reload>See what a Mallorca week costs</a>.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Palma, Ibiza or Menorca:** [check fares for your dates](/go/ovago.html?s=best-beaches-mallorca-ibiza-menorca-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-beaches-mallorca-ibiza-menorca-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=best-beaches-mallorca-ibiza-menorca-end) at home, on wifi.
-5. **A car, for the hidden coves:** [compare cars at the island airports](/go/getrentacar.html?s=best-beaches-mallorca-ibiza-menorca-end).
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

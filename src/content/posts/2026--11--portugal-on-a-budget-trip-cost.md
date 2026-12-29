@@ -73,14 +73,14 @@ Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked
 
 #### Days 5–6: Lagos and the Algarve
 
-Take an Intercidades train from Lisbon to Faro (about 3 hours 40 minutes), then a regional train to Lagos (about 1 hour 45 minutes). Booked ahead, the Lisbon–Faro leg was about {{p:59}}, with a full fare of about {{p:60}}, and the Faro–Lagos train is about {{p:61}}. Lagos is a budget Algarve base: dorms around {{p:62}}, a beer about {{p:63}} and a local bus ride {{p:64}}. It is a long day, so plan it as your transfer day. Spend the next day on the beaches and cliff paths, which are free, and compare boat trips to the caves before booking.
+Take an Intercidades train from Lisbon to Faro (about 3 hours 40 minutes), then a regional train to Lagos (about 1 hour 45 minutes). Booked ahead, the Lisbon–Faro leg was about {{p:59}}, with a full fare of about {{p:60}}, and the Faro–Lagos train is about {{p:61}}. Lagos is a budget Algarve base: dorms around {{p:62}}, a beer about {{p:63}} and a local bus ride {{p:64}}. For beaches beyond the bus lines, [compare a one-day car](/go/getrentacar.html?s=portugal-trip-cost-car). It is a long day, so plan it as your transfer day. Spend the next day on the beaches and cliff paths, which are free, and compare boat trips to the caves before booking.
 
 ![Golden sandstone sea stacks and cliffs rising from turquoise water near Lagos in the Algarve](/images/portugal-lagos-ponta-da-piedade.jpg)
 *Ponta da Piedade, Lagos, Algarve, Portugal · Photo: [clickerhappy](https://www.pexels.com/photo/3807/) on [Pexels](https://www.pexels.com)*
 
 #### Day 7: home from Faro
 
-Take the train back to Faro and fly out. Booking an open-jaw flight (into Porto, out of Faro) saves you a day of backtracking, so check that on your search.
+Take the train back to Faro and fly out. Booking [an open-jaw flight](/go/ovago.html?s=portugal-trip-cost-fly) (into Porto, out of Faro) saves you a day of backtracking, so check that on your search.
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=portugal-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Portugal flights</a></div>
 
@@ -92,7 +92,7 @@ The cheapest months are November to March (excluding the Christmas weeks), when 
 
 ## Planning Portugal from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Portuguese and EU border pages before you book. Train fares change often, so confirm on the CP website before you go. Use Multibanco ATMs instead of the stand-alone Euronet machines, which charge extra fees. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Portugal guides](/tags/portugal.html).
+For most visitors the flight is the biggest single cost, so [check fares from your own airport](/go/ovago.html?s=portugal-trip-cost-fly) and compare more than one airline. Entry rules depend on your passport, so check the official Portuguese and EU border pages before you book. Train fares change often, so confirm on the CP website before you go. Use Multibanco ATMs instead of the stand-alone Euronet machines, which charge extra fees. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Portugal guides](/tags/portugal.html).
 
 **The cheap train fares are on the app, not at the counter.** [A Portugal eSIM](/go/yesim.html?s=portugal-trip-cost-hook) also gets you from the airport metro to your door.
 
@@ -109,15 +109,3 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **Which is cheaper, Lisbon or Porto?** Porto. Guides put a Porto dorm bed from about {{p:69}} and a daily budget of about {{p:70}}, against about {{p:71}} a day in Lisbon.
 
 **How much does a Portugal and Spain trip cost?** Seven days in each cost about {{p:72}} per person on a tight budget and {{p:73}} at mid-range, before flights and the journey between the two. Two shorter routes cost less: <a href="/tools/trip-cost-radar.html?d=portugal&n=4&t=2" data-astro-reload>cut Portugal to 5 days on the Radar</a>, then do the same for Spain.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Lisbon or Porto:** [check fares for your dates](/go/ovago.html?s=portugal-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=portugal-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=portugal-trip-cost-end) at home, on wifi.
-5. **A car, for the Alentejo and the west coast:** [compare cars in Portugal](/go/getrentacar.html?s=portugal-trip-cost-end). Lisbon and Porto are easier without one.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

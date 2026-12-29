@@ -108,7 +108,7 @@ These seven beaches are listed from the quickest to reach to the longest trip, s
 4. **Nugal, near Makarska.** A wild cove with no facilities, reached by a footpath through the woods from Makarska or by boat. Bring water and shoes for the rocks.
 5. **Zlatni Rat, Bol (Brač island).** The pebble spit that changes shape with the wind. Take the Jadrolinija ferry from Split to Supetar (50 minutes, {{p:74}} per adult), then the Arriva bus to Bol (about 1 hour 15 minutes, {{p:75}}), and walk 20–30 minutes west along the promenade. From mid-May to September a Kapetan Luka catamaran goes direct from Split to Bol for {{p:76}}.
 6. **Stiniva, Vis island.** A small cove inside high cliffs. The Split–Vis Jadrolinija ferry costs {{p:77}} from June to September and {{p:78}} the rest of the year. From the island the path down is steep; a taxi boat is the easier way in, so go early.
-7. **Sakarun, Dugi Otok.** About 800 metres of white pebbles and shallow water, good for children. The Jadrolinija ferry from Zadar to Brbinj takes 1 hour 40 minutes, and the 2026 price list shows {{p:79}} one way per adult (we read this from the PDF list, so check it when you book). From Brbinj you need a car or the local bus to reach the beach.
+7. **Sakarun, Dugi Otok.** About 800 metres of white pebbles and shallow water, good for children. The Jadrolinija ferry from Zadar to Brbinj takes 1 hour 40 minutes, and the 2026 price list shows {{p:79}} one way per adult (we read this from the PDF list, so check it when you book). From Brbinj you need [a car](/go/getrentacar.html?s=croatia-trip-cost-car) or the local bus to reach the beach.
 
 ![The pine-topped Kamen Brela rock in clear water off Brela](/images/croatia-brela-punta-rata.jpg)
 *Kamen Brela rock near Punta Rata, Brela, Croatia · Photo: [Berthold Werner](https://commons.wikimedia.org/wiki/File:Brela_BW_2024-10-04_16-50-10.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
@@ -127,7 +127,7 @@ The cheapest months are November to March, when park and wall tickets drop by ab
 
 ## Planning Croatia from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Croatian and EU border pages before you book. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, you can browse more [Croatia guides](/tags/croatia.html), and if you are travelling with a tent or a camper, read the [camping section](#camping-in-croatia-on-a-budget) above.
+For most visitors the flight is the biggest single cost, so [check fares from your own airport](/go/ovago.html?s=croatia-trip-cost-fly) and compare more than one airline. Entry rules depend on your passport, so check the official Croatian and EU border pages before you book. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, you can browse more [Croatia guides](/tags/croatia.html), and if you are travelling with a tent or a camper, read the [camping section](#camping-in-croatia-on-a-budget) above.
 
 **Beyond Dubrovnik:** the [best things to do in Istria](/things-to-do-in-istria.html) ranks Pula, Rovinj, Opatija and the hill towns by value.
 
@@ -148,15 +148,3 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **Can I get from Split to Dubrovnik cheaply?** Yes. FlixBus runs at least seven trips a day, takes about 3 hours 45 minutes and starts from about {{p:58}} when booked early.
 
 **How much spending money do I need for a week in Croatia?** With your bed and long-distance buses paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range, for food, local transport and sights. In July and August take the higher figure: the Dubrovnik walls and Plitvice are {{p:80}} each. <a href="/tools/trip-cost-radar.html?d=croatia&n=6&t=2" data-astro-reload>See the full week for two</a>.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Zagreb, Split or Dubrovnik:** [check fares for your dates](/go/ovago.html?s=croatia-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=croatia-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=croatia-trip-cost-end) at home, on wifi.
-5. **A car, for Istria and Plitvice:** [compare cars in Croatia](/go/getrentacar.html?s=croatia-trip-cost-end). Leave it out for Split, Dubrovnik and the islands.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

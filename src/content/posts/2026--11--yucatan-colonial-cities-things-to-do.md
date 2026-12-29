@@ -37,7 +37,7 @@ heroImage: "/images/yucatan-chichen-itza-el-castillo.jpg"
 ![The Ek Balam pyramid rising above dense jungle in Yucatán](/images/yucatan-ek-balam-pyramid.jpg)
 *Ek Balam, Yucatán, Mexico · Photo: [Israel Humberto](https://www.pexels.com/photo/17148886/) on [Pexels](https://www.pexels.com)*
 
-**5. Uxmal.** {{p:25}} for foreigners, south of Mérida, and the better choice if Mérida is your base. I could not confirm a current bus fare to the site, so check at the Mérida terminal.
+**5. Uxmal.** {{p:25}} for foreigners, south of Mérida, and the better choice if Mérida is your base. I could not confirm a current bus fare to the site, so [price a one-day car](/go/getrentacar.html?s=things-to-do-in-yucatan-colonial-cities-car) as well, and check at the Mérida terminal.
 
 ![The Pyramid of the Magician at Uxmal under a blue sky](/images/yucatan-uxmal-pyramid-of-the-magician.jpg)
 *Pyramid of the Magician, Uxmal, Yucatán, Mexico · Photo: [Mike van Schoonderwalt](https://www.pexels.com/photo/5484586/) on [Pexels](https://www.pexels.com)*
@@ -57,6 +57,8 @@ heroImage: "/images/yucatan-chichen-itza-el-castillo.jpg"
 **Where to sleep:** Valladolid for the ruins and cenotes, Mérida for food and music. Compare [rooms in Valladolid](/go/h/valladolid.html?s=things-to-do-in-yucatan-colonial-cities-sleep) and [Mérida](/go/h/merida.html?s=things-to-do-in-yucatan-colonial-cities-sleep) (Booking.com).
 
 ## A one-day route from Valladolid for about {{p:36}}
+
+Valladolid is a bus ride from both Mérida and Cancún, so [compare fares to both airports](/go/ovago.html?s=things-to-do-in-yucatan-colonial-cities-fly) before you book.
 
 Morning: a taxi or colectivo to Ek Balam for opening ({{p:37}}, {{p:38}}) or, for a cheaper day, Cenote Suytun ({{p:39}}, {{p:40}}) first thing before the crowds. Midday: the market or a cheap lunch in town, about {{p:41}}, then Cenote Zací ({{p:42}}, {{p:43}}) to cool off. Afternoon: walk the plaza and the Casa de los Venados (about {{p:44}} donation). Evening: tacos and a walk through the lit-up square. With Ek Balam that is about {{p:45}} plus transport, and with Suytun and Zací about {{p:46}}. One guide puts the daily budget in Valladolid at about {{p:47}} for a tight budget and {{p:48}} at mid-range.
 
@@ -88,17 +90,5 @@ For the whole country ranked by value, see the [best things to do in Mexico](/be
 **How much is the bus from Valladolid to Mérida?** About {{p:57}} on ADO and {{p:58}} by colectivo, taking about 2 to 2.5 hours.
 
 **Is Ek Balam or Uxmal better?** Ek Balam is smaller and quieter and sits near Valladolid. Uxmal is larger and is the better choice if you are based in Mérida.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Cancún or Mérida:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-yucatan-colonial-cities-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-yucatan-colonial-cities-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-yucatan-colonial-cities-end) at home, on wifi.
-5. **A car, for cenotes and Uxmal:** [compare cars in Mérida or Cancún](/go/getrentacar.html?s=things-to-do-in-yucatan-colonial-cities-end).
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *El Castillo, Chichén Itzá, Yucatán, Mexico · Header photo: [TonyNojmanSK](https://www.pexels.com/photo/11885202/) on [Pexels](https://www.pexels.com)*

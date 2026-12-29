@@ -149,9 +149,11 @@ Oslo Spirit finds winter (December to February) has the lowest hotel prices, wit
 
 ## Planning your trip
 
-Norway uses the Norwegian krone (NOK), and cards are taken almost everywhere. The airport train to the centre is included in the Oslo Pass; Ruter tickets are valid on the Flybussen airport bus but not on Flytoget (the airport express train), according to Ruter. Flights to Norway often connect in another European hub, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=things-to-do-in-oslo) can check whether you are owed money.
+Norway uses the Norwegian krone (NOK), and cards are taken almost everywhere. The airport train to the centre is included in the Oslo Pass; Ruter tickets are valid on the Flybussen airport bus but not on Flytoget (the airport express train), according to Ruter. [Flights to Norway](/go/ovago.html?s=things-to-do-in-oslo-fly) often connect in another European hub, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=things-to-do-in-oslo) can check whether you are owed money.
 
 For more of Europe on a budget see our [Croatia trip cost](/croatia-trip-cost.html), [Romania itinerary](/romania-trip-cost.html), [things to do in the UK](/best-things-to-do-in-uk.html) and all [Norway pages](/tags/norway.html).
+
+For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).
 
 ## Frequently asked questions
 
@@ -164,16 +166,3 @@ For more of Europe on a budget see our [Croatia trip cost](/croatia-trip-cost.ht
 **Is the Viking Ship Museum open?** No. It closed in 2021 and will reopen as the Museum of the Viking Age; sources say 2027 or 2028.
 
 **How much does a day in Oslo cost?** Oslo Spirit puts a tight budget at {{p:77}} a day and mid-range at {{p:78}}, with a dorm bed at {{p:79}}.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Oslo:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-oslo-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-oslo-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-oslo-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
-
-For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).

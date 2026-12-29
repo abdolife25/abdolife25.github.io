@@ -52,7 +52,7 @@ The low end assumes {{p:40}} dorm beds, street food and market lunches, and a bu
 
 #### Days 1–3: Mexico City
 
-Fly into Mexico City. In the centre you can walk or ride the metro for about {{p:43}}. Spend two days on street food, markets and museums, and one day at Teotihuacán, where foreign visitors pay {{p:44}} at the gate. Eat at market stalls and ask for the *comida corrida* at lunch.
+Fly into Mexico City ([check fares for your dates](/go/ovago.html?s=mexico-trip-cost-fly)). In the centre you can walk or ride the metro for about {{p:43}}. Spend two days on street food, markets and museums, and one day at Teotihuacán, where foreign visitors pay {{p:44}} at the gate. Eat at market stalls and ask for the *comida corrida* at lunch.
 
 ![The twin towers of the Metropolitan Cathedral at the end of a street in Mexico City's historic centre](/images/mexico-city-metropolitan-cathedral.jpg)
 *Metropolitan Cathedral, Mexico City, Mexico · Photo: [Jimmy Elizarraras](https://www.pexels.com/photo/20848560/) on [Pexels](https://www.pexels.com)*
@@ -98,7 +98,7 @@ August, September and October are the cheapest months for beds, with dorm prices
 
 ## Planning Mexico from your country
 
-For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Mexican immigration page before you book. Use bank ATMs rather than airport exchange kiosks, which can sit 8–15% below the mid-market rate. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Mexico guides](/tags/mexico.html) or all [Americas guides](/tags/americas.html).
+For most visitors the flight is the biggest single cost, so [check fares from your own airport](/go/ovago.html?s=mexico-trip-cost-fly) and compare more than one airline. Entry rules depend on your passport, so check the official Mexican immigration page before you book. Use bank ATMs rather than airport exchange kiosks, which can sit 8–15% below the mid-market rate. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Mexico guides](/tags/mexico.html) or all [Americas guides](/tags/americas.html).
 
 **What to see:** the [best things to do in Mexico](/best-things-to-do-in-mexico.html), ranked by value with entry fees and safety notes by state.
 
@@ -119,16 +119,5 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **How much spending money do I need for a week in Mexico?** With your bed and long-distance buses paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range, for food, local transport and sights. Beach resorts such as Cancún and Los Cabos cost more. <a href="/tools/trip-cost-radar.html?d=mexico&n=6&t=1" data-astro-reload>Set your own budget on the Radar</a>.
 
 **How much does a trip to Mexico cost for 2 people?** For 7 days, about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included, on the Mexico City and Oaxaca route. <a href="/tools/trip-cost-radar.html?d=mexico&n=6&t=2" data-astro-reload>Add flights from your city</a>.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Mexico City:** [check fares for your dates](/go/ovago.html?s=mexico-trip-cost-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=mexico-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=mexico-trip-cost-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Palacio de Bellas Artes, Mexico City, Mexico · Header photo: [Zaylard](https://www.pexels.com/photo/19908868/) on [Pexels](https://www.pexels.com)*

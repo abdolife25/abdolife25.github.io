@@ -70,7 +70,7 @@ Two things the table shows. Rome rooms are not cheapest in August, even though I
 
 ## Winter (December to February): the cheapest Italy
 
-January is the cheapest month to sleep in Rome, about {{p:17}} a night for two at the low end, and February is the cheapest month to fly from the US, with KAYAK's round trips averaging {{p:18}}. Winter has about 20 million guest nights a month across Italy, under a quarter of August's.
+January is the cheapest month to sleep in Rome, about {{p:17}} a night for two at the low end, and February is [the cheapest month to fly](/go/ovago.html?s=best-time-to-visit-italy-fly) from the US, with KAYAK's round trips averaging {{p:18}}. Winter has about 20 million guest nights a month across Italy, under a quarter of August's.
 
 What you trade: short days, cold nights (3°C, 38°F, in Rome) and closed coasts. Ferries along the Amalfi Coast run from April to October, so winter is a cities trip: Rome, Florence, Naples, Bologna and Venice.
 
@@ -184,14 +184,3 @@ For what a week in Rome, Florence and Venice costs, see our [Italy trip cost gui
 **Do I have to pay to enter Venice in 2027?** Only as a day-tripper on the 72 fee days from 26 March to 15 August, between 8:30 and 16:30: {{p:39}} if you pay by the tenth day before, {{p:40}} after. Overnight guests do not pay but must register.
 
 **Is it worth visiting Italy in winter?** Yes, for cities. Rome is 12–13°C (54–55°F) by day, rooms are the cheapest of the year and museum queues are short; the coasts and islands are mostly closed.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Rome, Milan or Venice:** [check fares for your dates](/go/ovago.html?s=best-time-to-visit-italy-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-time-to-visit-italy-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=best-time-to-visit-italy-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

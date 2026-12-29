@@ -128,7 +128,7 @@ Vietnam Tourism names March, April, September and October as the cheapest months
 
 ## Planning Vietnam from your country
 
-Most visitors need an e-visa. MyVietnamVisa, a private agency, gives the government fee as {{p:73}} for single entry, valid for up to 90 days; apply on the official evisa.gov.vn site to avoid agency fees, and check your country's rules before you book. The flight is your biggest cost: fly into Hanoi and out of Da Nang (an "open-jaw" ticket) so you do not backtrack. Long-haul flights to Vietnam often connect in Asia or the Gulf, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=vietnam-itinerary) can check whether you are owed money. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest.
+Most visitors need an e-visa. MyVietnamVisa, a private agency, gives the government fee as {{p:73}} for single entry, valid for up to 90 days; apply on the official evisa.gov.vn site to avoid agency fees, and check your country's rules before you book. The flight is your biggest cost: [fly into Hanoi and out of Da Nang](/go/ovago.html?s=vietnam-itinerary-fly) (an "open-jaw" ticket) so you do not backtrack. Long-haul flights to Vietnam often connect in Asia or the Gulf, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=vietnam-itinerary) can check whether you are owed money. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest.
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares into Hanoi and out of Da Nang for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=vietnam-itinerary-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Vietnam flights</a></div>
 
@@ -149,14 +149,3 @@ Most visitors need an e-visa. MyVietnamVisa, a private agency, gives the governm
 **How much do 2 or 3 weeks in Vietnam cost?** Per person, about {{trip:n=13}} for 2 weeks and {{trip:n=20}} for 3 weeks on a tight budget, or {{trip:n=13;s=mid}} and {{trip:n=20;s=mid}} at mid-range, flights and visa not included. Slow down and it gets cheaper, because the Ha Long Bay tour and the overnight bus are one-time costs.
 
 **How much does a trip to Vietnam cost for 2 people?** For 7 days, about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights and visa not included, on the Hanoi to Hoi An route.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Hanoi:** [check fares for your dates](/go/ovago.html?s=vietnam-itinerary-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=vietnam-itinerary-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=vietnam-itinerary-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

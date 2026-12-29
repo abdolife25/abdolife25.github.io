@@ -91,7 +91,7 @@ Delos, the sacred island of ancient Greece, is a short boat ride from the Old Po
 
 ## How to save on Mykonos beds
 
-- **Go in May, June or September.** The same dorm bed is {{p:32}} in peak summer.
+- **Go in May, June or September**, and [check the fare](/go/ovago.html?s=where-to-stay-mykonos-fly) for the same weeks. The same dorm bed is {{p:32}} in peak summer.
 - **Sleep in town, not at a beach.** Every bus starts in Chora, so you save the taxi.
 - **Use the SeaBus and the KTEL bus.** {{p:33}} a ride against about {{p:34}} for a taxi.
 - **Base on Paros or Naxos in July and August** and visit Mykonos for the day.
@@ -113,14 +113,3 @@ For the free and paid things to do, see our [things to do in Mykonos and the Cyc
 **Is it cheaper to stay on Paros or Naxos?** Yes. Paros has dorms from {{p:39}} and private rooms from {{p:40}}, and the ferry to Mykonos is from {{p:41}}.
 
 **How do I get from the Mykonos ferry port to town?** Take the SeaBus from the New Port to the Old Port for {{p:42}}, or the bus for {{p:43}}.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Mykonos or Athens:** [check fares for your dates](/go/ovago.html?s=where-to-stay-mykonos-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=where-to-stay-mykonos-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=where-to-stay-mykonos-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -111,7 +111,7 @@ The bus takes about 6 hours. GeckoRoutes lists the cheapest seat at {{p:57}}, wi
 ![A quiet white-sand beach with a small jetty on Koh Rong Sanloem](/images/cambodia-koh-rong-sanloem.jpg)
 *Sunset Beach, Koh Rong Sanloem, Cambodia · Photo: [Treehill](https://commons.wikimedia.org/wiki/File:Sunset_Beach,_Koh_Rong_Ranloem_-_1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
-Fly out from Siem Reap, or add Battambang or Kampot (below) before you leave.
+[Fly out from Siem Reap](/go/ovago.html?s=cambodia-itinerary-fly), or add Battambang or Kampot (below) before you leave.
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares to Phnom Penh or Siem Reap for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=cambodia-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Cambodia flights</a></div>
 
@@ -145,9 +145,11 @@ The dry season from December to February is the best time to visit Cambodia for 
 
 ## Planning Cambodia from your country
 
-Most visitors need a visa. The official e-visa costs {{p:78}} at evisa.gov.kh, takes about 3 business days and allows a 30-day stay. A visa on arrival is also {{p:79}}, paid in cash dollars, with a passport photo. You also fill in a free e-Arrival card online at arrival.gov.kh within 7 days before you land, and your passport must be valid for more than six months. Phnom Penh Newsroom reported in November 2026 that the land border crossings with Thailand were closed, so if you planned to come overland from Bangkok, check your government's travel advice first. For most visitors the flight is the biggest single cost, so compare fares from your own airport. If your flight to Cambodia is late or cancelled, [Compensair](/go/compensair.html?s=cambodia) checks whether you are owed compensation. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest.
+Most visitors need a visa. The official e-visa costs {{p:78}} at evisa.gov.kh, takes about 3 business days and allows a 30-day stay. A visa on arrival is also {{p:79}}, paid in cash dollars, with a passport photo. You also fill in a free e-Arrival card online at arrival.gov.kh within 7 days before you land, and your passport must be valid for more than six months. Phnom Penh Newsroom reported in November 2026 that the land border crossings with Thailand were closed, so if you planned to come overland from Bangkok, check your government's travel advice first. For most visitors the flight is the biggest single cost, so [compare fares from your own airport](/go/ovago.html?s=cambodia-itinerary-fly). If your flight to Cambodia is late or cancelled, [Compensair](/go/compensair.html?s=cambodia) checks whether you are owed compensation. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest.
 
 **Tuk-tuks by app cost less than tuk-tuks by hand signal.** [A Cambodia eSIM](/go/yesim.html?s=cambodia-itinerary-hook) works from the airport, before anyone quotes you a price.
+
+For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).
 
 ## Frequently asked questions
 
@@ -160,16 +162,3 @@ Most visitors need a visa. The official e-visa costs {{p:78}} at evisa.gov.kh, t
 **What is the Cambodia trip cost per day?** About {{p:12}} on a tight budget and {{p:13}} at mid-range, flights not included. Beds and food are cheap; the Angkor pass and tuk-tuks add the most.
 
 **Do I need US dollars in Cambodia?** Yes. Prices for tickets, beds and tours are mostly in dollars, and riel is used for small change, at a little over four thousand riel to the dollar. Bring clean dollar notes for the visa on arrival and the Royal Palace.
-
-## Book it
-
-In this order, because one step decides the next:
-
-1. **Flights to Phnom Penh or Siem Reap:** [check fares for your dates](/go/ovago.html?s=cambodia-itinerary-end) (Ovago). Do this first, because it decides the rest.
-2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
-3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=cambodia-itinerary-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
-4. **Data:** [set up an eSIM](/go/yesim.html?s=cambodia-itinerary-end) at home, on wifi.
-
-These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
-
-For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).
