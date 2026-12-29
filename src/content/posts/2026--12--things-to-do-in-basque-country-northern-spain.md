@@ -15,7 +15,7 @@ The most famous sights of northern Spain are free. What costs you money here is 
 
 *Prices checked {{checked}} against guggenheim-bilbao.eus, tiketa.eus (Gaztelugatxe), getxo.eus (Vizcaya Bridge), ascatedrais.xunta.gal (Playa de las Catedrales), cultura.gob.es (Altamira), asturias.com (Covadonga bus), alsa.com and obilet.com (buses), metrobilbao.eus (metro) and atlasandawe.blog (dorms). All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>Going to Bilbao for the Guggenheim?</strong><span>Compare tickets and day tours to Gaztelugatxe and San Sebastián.</span></div><a class="btn sun" href="/go/tiqets.html?s=basque-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Bilbao tickets</a></div>
+<div class="inline-cta"><div><strong>Going to Bilbao for the Guggenheim?</strong><span>Compare tickets and day tours to Gaztelugatxe and San Sebastián.</span></div><a class="btn sun" href="/go/tiqets.html?s=basque-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Bilbao tickets</a></div>
 
 ## The best things to do in the Basque Country and northern Spain, ranked by value
 
@@ -133,7 +133,7 @@ Bilbao. Morning: walk around the Guggenheim for free, then go in ({{p:30}}, {{p:
 
 Use **Bilbao** as the cheaper base, near the Casco Viejo metro stop. In **San Sebastián**, the Gros district is next to the surf beach and a short walk from the old town. Compare [rooms in Bilbao](/go/h/bilbao.html?s=things-to-do-in-basque-country) and [rooms in San Sebastián](/go/h/san-sebastian.html?s=things-to-do-in-basque-country) (Booking.com). For a dorm bed, use the hostel list below.
 
-<div class="inline-cta"><div><strong>Bilbao is the cheaper base.</strong><span>Compare hostels in Bilbao and San Sebastián, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=basque-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Bilbao hostels</a></div>
+<div class="inline-cta"><div><strong>Bilbao is the cheaper base.</strong><span>Compare hostels in Bilbao and San Sebastián, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=basque-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Bilbao hostels</a></div>
 
 ## Common mistakes
 

@@ -3,7 +3,7 @@ title: "Best Things to Do in Thailand 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Thailand 2027: Budget List, Real Prices"
 description: "The best things to do in Thailand in 2027 with checked prices: Bangkok temples, Ayutthaya, Chiang Mai, the White Temple and Phi Phi, from street food up."
 pubDate: "2024-09-13T16:13:00Z"
-updatedDate: "2026-12-23T17:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/best-things-to-do-in-thailand.html"
 heroImage: "/images/thailand-grand-palace.jpg"
@@ -15,7 +15,7 @@ Golden temples, night markets and islands framed by limestone cliffs: Thailand i
 
 *Prices checked {{checked}} against the Royal Grand Palace ticket page, Your Thai Guide's 2026 Bangkok entry-fee list, In Your Pocket Bangkok, Khao San Road, Ayutthaya-history.com, Visit Thailand Today, Chiang Mai Citylife, Trvlogue, Khaosod English, Phuket Ferry, The Phuket News, MileAsia and VnExpress. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*
 
-<div class="inline-cta"><div><strong>Cheap beds in Bangkok, Chiang Mai and the islands.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=best-things-to-do-in-thailand-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Thailand hostels</a></div>
+<div class="inline-cta"><div><strong>Cheap beds in Bangkok, Chiang Mai and the islands.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=best-things-to-do-in-thailand-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Thailand hostels</a></div>
 
 ## The best things to do in Thailand, ranked by cost
 
@@ -86,7 +86,7 @@ The order is by price, from free to expensive. No single rating site covers all 
 - **Elephant sanctuary.** A half day at an ethical sanctuary near Chiang Mai is {{p:43}}. Pick one with no riding and no shows.
 - **Phi Phi longtail tour.** A shared longtail (a narrow wooden boat) tour around Phi Phi Leh is {{p:44}}.
 
-<div class="inline-cta"><div><strong>Book day trips and classes online.</strong><span>Compare Ayutthaya trips, cooking classes and island tours, with free cancellation on many.</span></div><a class="btn sun" href="/go/klook.html?s=best-things-to-do-in-thailand-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Thailand activities</a></div>
+<div class="inline-cta"><div><strong>Book day trips and classes online.</strong><span>Compare Ayutthaya trips, cooking classes and island tours, with free cancellation on many.</span></div><a class="btn sun" href="/go/klook.html?s=best-things-to-do-in-thailand-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Thailand activities</a></div>
 
 ## Free things to do in Thailand
 

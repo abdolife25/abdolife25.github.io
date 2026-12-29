@@ -15,7 +15,7 @@ Four Gaudí tickets cost about {{p:1}}. Buy two of them, because the other two l
 
 *Prices checked {{checked}} against sagradafamilia.org, parkguell.barcelona, casabatllo.es, lapedrera.com, catedralbcn.org, museunacional.cat, museupicassobcn.cat, tmb.cat (metro), turistren.cat and 2daysinbarcelona.com (Montserrat) and beteve.cat (Magic Fountain). All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>The Sagrada Família sells out days ahead.</strong><span>Compare timed tickets for the Gaudí sights and keep them on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=barcelona-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Barcelona tickets</a></div>
+<div class="inline-cta"><div><strong>The Sagrada Família sells out days ahead.</strong><span>Compare timed tickets for the Gaudí sights and keep them on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=barcelona-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Barcelona tickets</a></div>
 
 ## The best things to do in Barcelona, ranked by value
 
@@ -127,7 +127,7 @@ Morning: the Gothic Quarter before 10:00 (free). Late morning: the Sagrada Famí
 
 **Eixample** is the safe choice: near the Gaudí houses and on every metro line. **Poble-sec** and **Sants** cost less and are still central. The Gothic Quarter is lovely by day and loud at night. Compare [hotels and private rooms in Barcelona](/go/h/barcelona.html?s=things-to-do-in-barcelona) (Booking.com) for your dates. For a dorm bed, use the hostel list below.
 
-<div class="inline-cta"><div><strong>A dorm bed here costs about {{p:34}}.</strong><span>Compare Barcelona hostels by price and area, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=barcelona-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Barcelona hostels</a></div>
+<div class="inline-cta"><div><strong>A dorm bed here costs about {{p:34}}.</strong><span>Compare Barcelona hostels by price and area, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=barcelona-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Barcelona hostels</a></div>
 
 ## Common mistakes
 

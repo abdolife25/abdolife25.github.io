@@ -9,6 +9,7 @@ on:
         type: boolean
         default: false
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -53,9 +54,14 @@ jobs:
           node-version: 22
       # Wait for the new pages to be reachable, then tell IndexNow engines what changed.
       - run: sleep 45
+      # Compare with the last deploy that finished: a cancelled deploy must not leave its pages unannounced.
+      - id: last
+        run: echo "sha=$(gh run list --workflow deploy.yml --branch main --status success -L 1 --json headSha -q '.[0].headSha')" >> "$GITHUB_OUTPUT"
+        env:
+          GH_TOKEN: ${{ github.token }}
       - run: node scripts/indexnow.mjs
         env:
           KEY: ddbc88ba481264a21470423d7d8778ef
-          BEFORE: ${{ github.event.before }}
+          BEFORE: ${{ steps.last.outputs.sha || github.event.before }}
           AFTER: ${{ github.sha }}
           ALL: ${{ inputs.submit_all && '1' || '' }}

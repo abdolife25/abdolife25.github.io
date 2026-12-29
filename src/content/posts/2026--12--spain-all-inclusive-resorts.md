@@ -3,7 +3,7 @@ title: "All-Inclusive Resorts in Spain 2027: Splurge Picks Worth the Money"
 seoTitle: "All-Inclusive Resorts in Spain 2027: Splurge Picks, Real Prices"
 description: "All-inclusive resorts in Spain for 2027 in Tenerife, Mallorca and the Costa del Sol: checked nightly prices, scores, who each suits, cheapest months."
 pubDate: "2024-06-26T10:43:00Z"
-updatedDate: "2026-12-14T09:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Spain", "Splurge"]
 path: "/spain-all-inclusive-resorts.html"
 heroImage: "/images/spain-palmanova.jpg"
@@ -15,7 +15,7 @@ Ikos Andalusia, near Estepona, was named Time Out's best all-inclusive resort in
 
 *Prices checked {{checked}} against Kayak (hotel pages, some stored copies from October 2026), Iberostar, Meliá, Expedia, Time Out, easyJet holidays, Jet2holidays, Logitravel, Volcano Teide and Wikivoyage. All prices are in US dollars, converted at {{fx}}; pound prices from Kayak UK, Time Out and easyJet were converted at £1 = $1.2932 (Bank of England, 10 December 2026).*
 
-<div class="inline-cta"><div><strong>Resort rates in Spain change by the week.</strong><span>Compare prices for your dates before you book a splurge stay.</span></div><a class="btn sun" href="/go/tripcom.html?s=spain-all-inclusive-resorts-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Spain resorts</a></div>
+<div class="inline-cta"><div><strong>Resort rates in Spain change by the week.</strong><span>Compare prices for your dates before you book a splurge stay.</span></div><a class="btn sun" href="/go/tripcom.html?s=spain-all-inclusive-resorts-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Spain resorts</a></div>
 
 ## What "all-inclusive" means in Spain
 
@@ -65,7 +65,7 @@ The cheapest all-inclusive in this guide, on the cliffs above Playa Paraíso in 
 
 The old guide's "castle" resort is now part of the Hyatt Inclusive Collection. Its own page says it runs on an all-inclusive format with five restaurants, four bars, seven pools and a children's water park, plus a kids' club, a teens' club and adults-only swim-up rooms. Expedia lists all buffet meals, snacks, basic alcoholic drinks and a non-alcoholic minibar as included, and counts 525 rooms. Kayak scores it 8.6/10 (1,552 reviews), with rooms from {{p:26}} a night and averages of {{p:27}} on weeknights and {{p:28}} at weekends over the last two weeks. November is the cheapest month (average {{p:29}}) and August the dearest (average {{p:30}}). Kayak says booking about 12 weeks ahead saved about 20%. Pick it for a family week with a water park on site, and check [Bahia Principe Explore Fantasia's own rates](/go/b/fantasia.html?s=spain-all-inclusive-resorts-section) for your dates.
 
-<div class="inline-cta"><div><strong>Both Tenerife picks are Bahia Principe resorts.</strong><span>Check Bahia Principe's own rates for your dates before you book.</span></div><a class="btn sun" href="/go/bahia.html?s=spain-all-inclusive-resorts-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">See Bahia Principe resorts</a></div>
+<div class="inline-cta"><div><strong>Both Tenerife picks are Bahia Principe resorts.</strong><span>Check Bahia Principe's own rates for your dates before you book.</span></div><a class="btn sun" href="/go/bahia.html?s=spain-all-inclusive-resorts-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">See Bahia Principe resorts</a></div>
 
 ## All-inclusive resorts in Mallorca
 
@@ -143,7 +143,7 @@ The cheapest months differ by resort: November at Fantasia and Ikos Andalusia, J
 
 Fly to Tenerife South for Costa Adeje and Fantasia, to Palma for Zafiro Palace, Playa de Muro Village and Fido Gardens, and to Málaga for Ikos Andalusia and Marbella. If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=spain-all-inclusive-resorts) checks whether you are owed compensation. For a cheaper trip, see our [Spain trip cost guide](/spain-trip-cost.html), the [Canary Islands](/canary-islands-trip-cost.html) and [Balearic Islands](/balearic-islands-trip-cost.html) budget guides, and all our [splurge picks](/tags/splurge.html).
 
-<div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Tenerife, Palma or Málaga for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=spain-all-inclusive-resorts-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Spain flights</a></div>
+<div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Tenerife, Palma or Málaga for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=spain-all-inclusive-resorts-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Spain flights</a></div>
 
 **The best day of a resort week is the one outside it.** Plan it with [a Spain eSIM](/go/yesim.html?s=spain-all-inclusive-resorts-hook) instead of the tour desk.
 

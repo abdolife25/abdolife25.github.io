@@ -3,7 +3,7 @@ title: "Portugal Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Portugal Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "What a Portugal trip really costs: 7 days from about {{p:3}} (flights excluded), with hostel and hotel prices, food, trains, Sintra and Algarve costs."
 pubDate: "2026-11-18T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Portugal", "Europe"]
 path: "/portugal-trip-cost.html"
 heroImage: "/images/portugal-pena-palace-sintra.jpg"
@@ -13,7 +13,7 @@ heroImage: "/images/portugal-pena-palace-sintra.jpg"
 
 *Prices checked {{checked}} against current travel-cost guides, official ticket pages and CP train fares. All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>Cheapest beds in Portugal are hostel dorms.</strong><span>Compare hostels in Porto, Lisbon and Lagos, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=portugal-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Portugal hostels</a></div>
+<div class="inline-cta"><div><strong>Cheapest beds in Portugal are hostel dorms.</strong><span>Compare hostels in Porto, Lisbon and Lagos, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=portugal-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Portugal hostels</a></div>
 
 ## What Portugal costs per day (2027)
 
@@ -45,7 +45,7 @@ Seven days and six nights on a Porto, Lisbon and Algarve route (Lagos), using tr
 
 The low end assumes dorm beds, booked-ahead trains and travel between November and March, or at least outside July and August. In July and August, plan on the high end or more: guides put Lisbon and Porto 30–50% higher in peak season and the Algarve 40–60% higher. A tight budget here means dorms, lunch specials and two or three paid sights. Add 10–15% for extras.
 
-<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Sintra palaces, Lisbon monuments and Porto tours in advance.</span></div><a class="btn sun" href="/go/tiqets.html?s=portugal-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Portugal tickets</a></div>
+<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Sintra palaces, Lisbon monuments and Porto tours in advance.</span></div><a class="btn sun" href="/go/tiqets.html?s=portugal-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Portugal tickets</a></div>
 
 ### The route, day by day
 
@@ -82,7 +82,7 @@ Take an Intercidades train from Lisbon to Faro (about 3 hours 40 minutes), then 
 
 Take the train back to Faro and fly out. Booking an open-jaw flight (into Porto, out of Faro) saves you a day of backtracking, so check that on your search.
 
-<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=portugal-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Portugal flights</a></div>
+<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=portugal-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Portugal flights</a></div>
 
 **What the total does not show: a wave or a wet tram step.** If you live in the US, Medicare usually does not pay for care abroad. [Compare travel cover](/go/travelex.html?s=portugal-trip-cost-hook) and check the limits for medical bills.
 

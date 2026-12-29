@@ -3,7 +3,7 @@ title: "Villa Rental Croatia 2027: Villas Worth a Splurge, With Real Prices"
 seoTitle: "Villa Rental Croatia 2027: Splurge Villas With Real Prices"
 description: "Villa rental in Croatia for 2027: checked nightly prices for pool villas in Istria, Brač, Hvar and Dubrovnik, deposits, extra fees and how to avoid scams."
 pubDate: "2024-05-22T17:47:00Z"
-updatedDate: "2026-12-12T13:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Croatia", "Splurge", "Europe"]
 path: "/croatia-villa-rental.html"
 heroImage: "/images/croatia-stari-grad-hvar.jpg"
@@ -15,7 +15,7 @@ A stone villa with its own pool, a short drive from the Adriatic, is one of the 
 
 *Prices checked {{checked}} against Interhome, Easyreserve, VIP Holiday Booker, Smiling House, Marriott Homes & Villas, Villas Croatia and Private Villas of Croatia. All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>Villa prices move by the week in summer.</strong><span>Compare stays for your dates before you pay a deposit.</span></div><a class="btn sun" href="/go/tripcom.html?s=croatia-villa-rental-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Croatia stays</a></div>
+<div class="inline-cta"><div><strong>Villa prices move by the week in summer.</strong><span>Compare stays for your dates before you pay a deposit.</span></div><a class="btn sun" href="/go/tripcom.html?s=croatia-villa-rental-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Croatia stays</a></div>
 
 ## How we checked these villas
 
@@ -133,7 +133,7 @@ October to mid-May is cheapest. Villa Retreat Istria charges {{p:51}} a night fr
 
 The main airports for villa regions are Pula (for Istria), Split (for Brač, Hvar and the Makarska coast) and Dubrovnik. Most villas are outside towns, so you will need a car; compare prices with [GetRentacar](/go/getrentacar.html?s=croatia-villa-rental). If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=croatia-villa-rental) checks whether you are owed compensation. For food, ferries and sight prices, see our [Croatia trip cost guide](/croatia-trip-cost.html), and you can see all our [splurge picks](/tags/splurge.html).
 
-<div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Split, Pula or Dubrovnik for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=croatia-villa-rental-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Croatia flights</a></div>
+<div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Split, Pula or Dubrovnik for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=croatia-villa-rental-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Croatia flights</a></div>
 
 **Village roads and gate codes are easier with a map and a phone signal.** [A Croatia eSIM](/go/yesim.html?s=croatia-villa-rental-hook) is ready when you pick up the car.
 

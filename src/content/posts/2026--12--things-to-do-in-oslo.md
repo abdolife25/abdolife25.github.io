@@ -3,7 +3,7 @@ title: "Things to Do in Oslo 2027: What Is Worth Your Money and What Is Not"
 seoTitle: "Things to Do in Oslo 2027: What Is Worth Your Money"
 description: "Things to do in Oslo in 2027 with checked prices: free Vigeland Park and Opera roof, Munch, Bygdøy museums, Holmenkollen, the Oslo Pass and fjord trips."
 pubDate: "2024-05-17T10:36:00Z"
-updatedDate: "2026-12-13T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Norway", "Europe"]
 path: "/things-to-do-in-oslo.html"
 heroImage: "/images/norway-oslo-vigeland-park.jpg"
@@ -15,7 +15,7 @@ Oslo sits at the head of a fjord, with forest trails and swimming islands a shor
 
 *Prices checked {{checked}} against the Munch museum, VisitOSLO, the Norsk Folkemuseum, the Fram Museum, the Kon-Tiki Museum, the Norwegian Maritime Museum, Routes North, WhichMuseum, Oslo Spirit, Hostelz, Loudavým krokem, Fjord Line and Visit Norway. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*
 
-<div class="inline-cta"><div><strong>Cheap beds in Oslo.</strong><span>Compare hostels and budget rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=things-to-do-in-oslo-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Oslo hostels</a></div>
+<div class="inline-cta"><div><strong>Cheap beds in Oslo.</strong><span>Compare hostels and budget rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=things-to-do-in-oslo-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Oslo hostels</a></div>
 
 ## The best things to do in Oslo, ranked by cost
 
@@ -89,7 +89,7 @@ It pays for itself on a full museum day on Bygdøy. The Folk Museum, Fram and Ko
 - **The Munch museum on the first Wednesday of the month,** 18:00–21:00, except July to September.
 - **Museums for children.** Under-18s go free at MUNCH, the Folk Museum and the National Museum.
 
-<div class="inline-cta"><div><strong>Oslo museums and tours.</strong><span>Compare the Oslo Pass, museum tickets and fjord cruises, with free cancellation on many.</span></div><a class="btn sun" href="/go/tiqets.html?s=things-to-do-in-oslo-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Oslo tickets</a></div>
+<div class="inline-cta"><div><strong>Oslo museums and tours.</strong><span>Compare the Oslo Pass, museum tickets and fjord cruises, with free cancellation on many.</span></div><a class="btn sun" href="/go/tiqets.html?s=things-to-do-in-oslo-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Oslo tickets</a></div>
 
 ## A one-day Oslo route for about {{p:36}}
 

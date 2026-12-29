@@ -3,7 +3,7 @@ title: "Things to Do in Istria, Croatia: Pula, Rovinj and Opatija with Real Pric
 seoTitle: "Things to Do in Istria, Croatia: Pula, Rovinj, Opatija (2027)"
 description: "The best things to do in Istria and Kvarner, ranked by value: Pula Arena, Rovinj, Poreč, Kamenjak, Brijuni, Opatija and Krk, with real ticket prices."
 pubDate: "2026-12-24T12:00:00Z"
-updatedDate: "2026-12-24T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Croatia", "Europe"]
 path: "/things-to-do-in-istria.html"
 heroImage: "/images/croatia-rovinj-aerial.jpg"
@@ -15,7 +15,7 @@ Dubrovnik gets the crowds. Istria has a Roman arena, a Venetian harbour town and
 
 *Prices checked {{checked}} against arenapula.hr (Pula Arena), rovinj.travel and Tripadvisor (Rovinj), ourcroatia.com (Poreč), croatiaguidebook.com (Kamenjak, Motovun, Rijeka), bookiscout.com and np-brijuni.hr (Brijuni), baredine.com (Baredine Cave), and Busbud, CheckMyBus, FlixBus and Rome2Rio (buses). All prices are in US dollars, converted at {{fx}}. Ticket prices are the 2026 season's.*
 
-<div class="inline-cta"><div><strong>Base yourself in Pula or Rovinj.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=things-to-do-istria-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Istria hostels</a></div>
+<div class="inline-cta"><div><strong>Base yourself in Pula or Rovinj.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=things-to-do-istria-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Istria hostels</a></div>
 
 ## The best things to do in Istria and Kvarner, ranked by value
 

@@ -3,7 +3,7 @@ title: "Best Beaches in Mallorca, Ibiza and Menorca: Easy to Reach, Honest Costs
 seoTitle: "Best Beaches in Mallorca, Ibiza & Menorca by Bus (2027)"
 description: "The best beaches in Mallorca, Ibiza, Menorca and Formentera you can reach without a car: bus lines, real fares, sunbed prices and the best months."
 pubDate: "2026-12-24T12:00:00Z"
-updatedDate: "2026-12-24T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/best-beaches-mallorca-ibiza-menorca.html"
 heroImage: "/images/balearics-formentor-beach.jpg"
@@ -15,7 +15,7 @@ You do not need a rental car for the Balearics' famous beaches. You need the rig
 
 *Prices checked {{checked}} against Tripadvisor's 2026 Best of the Best beaches, palmaweekly.com and majorque.org (Mallorca buses), Majorca Daily Bulletin and Ara Balears (sunbeds), balearsnatura.com and mymenorca.info (Menorca buses), alsaibiza.es and ibiza-calendar.com (Ibiza buses), esvedratours.com and clubtickets.com (Formentera) and seatemperature.org. All prices are in US dollars, converted at {{fx}}. Fares and timetables are the 2026 season's; 2027 beach-bus timetables are not published yet.*
 
-<div class="inline-cta"><div><strong>Sleep near the beach buses.</strong><span>Compare hostels and guesthouses in Palma, Ibiza and Menorca.</span></div><a class="btn sun" href="/go/hostelworld.html?s=best-beaches-balearics-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Balearic hostels</a></div>
+<div class="inline-cta"><div><strong>Sleep near the beach buses.</strong><span>Compare hostels and guesthouses in Palma, Ibiza and Menorca.</span></div><a class="btn sun" href="/go/hostelworld.html?s=best-beaches-balearics-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Balearic hostels</a></div>
 
 ## The best beaches in the Balearic Islands, ranked
 

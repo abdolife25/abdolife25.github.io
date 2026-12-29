@@ -3,7 +3,7 @@ title: "Greece Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excluded)"
 seoTitle: "Greece Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Greece trip cost 2027: 7 days in Athens and one Cyclades island from about {{p:3}} (flights excluded). USD prices for beds, ferries, Acropolis, climate fee."
 pubDate: "2026-11-23T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Greece", "Europe"]
 path: "/greece-trip-cost.html"
 heroImage: "/images/greece-athens-parthenon-sunset.jpg"
@@ -13,7 +13,7 @@ heroImage: "/images/greece-athens-parthenon-sunset.jpg"
 
 *Prices checked {{checked}} against current travel-cost guides, official ticket and transport pages and ferry listings. All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>Cheapest beds in Greece are hostel dorms.</strong><span>Compare hostels in Athens and on the islands, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=greece-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Greece hostels</a></div>
+<div class="inline-cta"><div><strong>Cheapest beds in Greece are hostel dorms.</strong><span>Compare hostels in Athens and on the islands, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=greece-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Greece hostels</a></div>
 
 ## What Greece costs per day (2027)
 
@@ -48,7 +48,7 @@ Seven days and six nights, three nights in Athens and three on one Cyclades isla
 
 The low end assumes Athens dorms at {{p:41}} and island dorms at {{p:42}} a night, slow ferries at about {{p:43}} a ride and the [Acropolis](/go/t/acropolis-athens.html?s=greece-trip-cost) plus one or two other sights. Mid-range assumes a shared double, faster ferries at {{p:44}} a ride, two days of car or ATV hire and a boat excursion. In July and August expect the high end or more on the islands. As a check, one backpacker guide puts a day at {{p:45}} and a middle-of-the-road day at {{p:46}}, both close to these figures.
 
-<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=greece-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Greece flights</a></div>
+<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=greece-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Greece flights</a></div>
 
 ### The week, day by day
 
@@ -76,7 +76,7 @@ Take a ferry from Piraeus. The cheapest Piraeus to Mykonos sailings listed start
 
 Fly home from the island, or take the ferry back and fly from Athens. Ferry timetables and prices change by month, so check Ferryhopper for your date before you book flights.
 
-<div class="inline-cta"><div><strong>A car can be cheaper than taxis on an island.</strong><span>Compare rental cars for your dates and pick-up point.</span></div><a class="btn sun" href="/go/getrentacar.html?s=greece-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Greece car hire</a></div>
+<div class="inline-cta"><div><strong>A car can be cheaper than taxis on an island.</strong><span>Compare rental cars for your dates and pick-up point.</span></div><a class="btn sun" href="/go/getrentacar.html?s=greece-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Greece car hire</a></div>
 
 **The wind can add a night to this total.** When ferries stop, you pay for the extra bed and sometimes a missed flight. If you live in the US, [compare travel cover](/go/travelex.html?s=greece-trip-cost-hook) that pays for delays as well as doctors.
 

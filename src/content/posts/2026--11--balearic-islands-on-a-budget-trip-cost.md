@@ -3,7 +3,7 @@ title: "Balearic Islands Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excl
 seoTitle: "Balearic Islands Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Balearic Islands trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for dorms, buses, menú del día, sunbeds and the cheapest months."
 pubDate: "2026-11-28T12:00:00Z"
-updatedDate: "2026-12-23T17:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/balearic-islands-trip-cost.html"
 heroImage: "/images/balearics-mallorca-cove.jpg"
@@ -13,7 +13,7 @@ heroImage: "/images/balearics-mallorca-cove.jpg"
 
 *Prices checked {{checked}} against 2026 travel-cost guides, Mallorca bus and transport pages and island price lists. All prices are in US dollars, converted at {{fx}}. The 7-day table is a worked estimate for a Mallorca trip from these unit prices, not a quote.*
 
-<div class="inline-cta"><div><strong>Cheapest beds in the Balearics are hostel dorms.</strong><span>Compare hostels in Palma, Ibiza and Menorca, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=balearics-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Balearic hostels</a></div>
+<div class="inline-cta"><div><strong>Cheapest beds in the Balearics are hostel dorms.</strong><span>Compare hostels in Palma, Ibiza and Menorca, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=balearics-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Balearic hostels</a></div>
 
 ## What the Balearic Islands cost per day (2027)
 
@@ -57,7 +57,7 @@ Seven days and six nights on Mallorca: three nights in Palma, two on the west co
 
 The low end assumes dorm beds, a *menú del día* each day with a supermarket dinner and travel from May to June or September to October. In July and August, plan on the high end or more: one guide puts Palma 40–60% above its baseline in summer. The mid-range column assumes about two days of car hire at roughly {{p:50}} a day, the shoulder-season range one Menorca guide gives, so check Mallorca prices on a comparison site. Add 10–15% for extras.
 
-<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Palma Cathedral, Sóller train and island tours in advance.</span></div><a class="btn sun" href="/go/tiqets.html?s=balearics-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Balearic tickets</a></div>
+<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Palma Cathedral, Sóller train and island tours in advance.</span></div><a class="btn sun" href="/go/tiqets.html?s=balearics-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Balearic tickets</a></div>
 
 ### The route, day by day
 

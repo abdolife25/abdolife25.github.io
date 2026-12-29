@@ -3,7 +3,7 @@ title: "Where to Stay in the Balearic Islands on a Budget: Best Areas and Real P
 seoTitle: "Where to Stay in Mallorca, Ibiza and Menorca on a Budget (2027)"
 description: "Where to stay in Mallorca, Ibiza and Menorca on a budget: best areas ranked, real room prices from {{p:1}}, buses and the tourist tax."
 pubDate: "2026-12-22T15:00:00Z"
-updatedDate: "2026-12-23T17:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/where-to-stay-balearic-islands.html"
 heroImage: "/images/balearics-cala-macarella.jpg"
@@ -15,7 +15,7 @@ Palma has 30 hostels on Hostelworld; Menorca has almost no dorm beds at all. Whe
 
 *Prices checked {{checked}} against Hostelworld (Palma, Ibiza and Menorca listings, lowest prices for upcoming dates), our Balearic Islands trip cost guide (bus and ferry fares, checked 15 December 2026), and click-mallorca.com and mallorca.com (2026 tourist tax rates). All prices are in US dollars, converted at {{fx}}. Hostelworld "from" prices are winter prices: expect beds to double in July and August.*
 
-<div class="inline-cta"><div><strong>Compare every hostel in Palma, Ibiza and Menorca.</strong><span>Dorms, private rooms and real reviews.</span></div><a class="btn sun" href="/go/hostelworld.html?s=where-to-stay-balearics-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Balearic hostels</a></div>
+<div class="inline-cta"><div><strong>Compare every hostel in Palma, Ibiza and Menorca.</strong><span>Dorms, private rooms and real reviews.</span></div><a class="btn sun" href="/go/hostelworld.html?s=where-to-stay-balearics-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Balearic hostels</a></div>
 
 ## The best areas at a glance
 

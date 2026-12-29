@@ -3,7 +3,7 @@ title: "Things to Do in Mykonos & the Cyclades: What Is Worth Your Money and Wha
 seoTitle: "Things to Do in Mykonos: What Is Worth Your Money"
 description: "Things to do in Mykonos in 2027 with real USD prices: free sights, Delos tickets and boats, beaches, buses and ferries, plus what to skip."
 pubDate: "2026-11-23T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Greece", "Europe"]
 path: "/things-to-do-in-mykonos-cyclades.html"
 heroImage: "/images/mykonos-little-venice-sunset.jpg"
@@ -13,7 +13,7 @@ heroImage: "/images/mykonos-little-venice-sunset.jpg"
 
 *Prices checked {{checked}} against the Greek Ministry of Culture ticket pages, ferry listings and current travel-cost guides. All prices are in US dollars, converted at {{fx}}. Mykonos is the focus; other Cyclades islands have their own prices.*
 
-<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Delos and island tours in advance and keep tickets on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=mykonos-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Mykonos tickets</a></div>
+<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Delos and island tours in advance and keep tickets on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=mykonos-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Mykonos tickets</a></div>
 
 ## The best things to do in Mykonos, ranked by value
 
@@ -58,7 +58,7 @@ heroImage: "/images/mykonos-little-venice-sunset.jpg"
 
 Morning: ferry from Mykonos Town to Delos (about {{p:19}}) and the site ticket ({{p:20}}). Lunch: street food at about {{p:21}}. Afternoon: wander Chora and Little Venice. Sunset: the windmills at Kato Mili, which are free. Dinner: street food again, or a taverna meal of about {{p:22}}. Add about {{p:23}} for a bus or the SeaBus. That comes to about {{p:24}} with street food and about {{p:25}} with a sit-down dinner.
 
-<div class="inline-cta"><div><strong>Cheapest beds in Mykonos are hostel dorms.</strong><span>Compare hostels and low-cost rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=mykonos-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Mykonos hostels</a></div>
+<div class="inline-cta"><div><strong>Cheapest beds in Mykonos are hostel dorms.</strong><span>Compare hostels and low-cost rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=mykonos-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Mykonos hostels</a></div>
 
 **The wind decides which beach is good today.** Check it, and the bus times, on [a Greece eSIM](/go/yesim.html?s=things-to-do-in-mykonos-cyclades-hook) before you leave town.
 

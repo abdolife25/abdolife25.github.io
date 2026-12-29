@@ -3,7 +3,7 @@ title: "Things to Do in Bucharest 2027: What Is Worth Your Money and What Is Not
 seoTitle: "Things to Do in Bucharest 2027: What Is Worth Your Money"
 description: "Things to do in Bucharest in 2027 with real USD prices: Palace of Parliament tour, museums, Therme, free walks, metro fares and a one-day route."
 pubDate: "2024-12-13T20:40:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Romania", "Europe"]
 path: "/things-to-do-in-bucharest.html"
 heroImage: "/images/romania-bucharest-palace-of-parliament.jpg"
@@ -15,7 +15,7 @@ Bucharest has one of the largest government buildings in the world, wide bouleva
 
 *Prices checked {{checked}} against the Palace of the Parliament visitor office (CIC), the TPBI ticket list, bucharest.ro, Le Petit Journal, Playtech, Bugetul, Tiqets, Hostelz and ViaTravelers. All prices are in US dollars, converted at {{fx}}. Some sources disagree, so ranges are shown and you should confirm before you pay.*
 
-<div class="inline-cta"><div><strong>Book Bucharest tickets and tours online.</strong><span>Compare guided tours and attraction tickets, with free cancellation on many.</span></div><a class="btn sun" href="/go/tiqets.html?s=bucharest-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Bucharest activities</a></div>
+<div class="inline-cta"><div><strong>Book Bucharest tickets and tours online.</strong><span>Compare guided tours and attraction tickets, with free cancellation on many.</span></div><a class="btn sun" href="/go/tiqets.html?s=bucharest-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Bucharest activities</a></div>
 
 ## The best things to do in Bucharest, ranked by value
 
@@ -75,7 +75,7 @@ Bucharest has one of the largest government buildings in the world, wide bouleva
 
 Morning: walk the Old Town and Stavropoleos (free), then the Palace of the Parliament tour at {{p:23}}. Lunch: a *meniul zilei* (weekday set lunch) at {{p:24}}, on bucharest.ro's 2026 figures. Afternoon: walk Calea Victoriei to the Athenaeum and Revolution Square, then rest in Cișmigiu Gardens (all free). Evening: a casual dinner at {{p:25}}. A 24-hour metro pass is {{p:26}}. Tickets, food and transport come to about {{p:27}}.
 
-<div class="inline-cta"><div><strong>Cheap beds in Bucharest.</strong><span>Compare hostels and guesthouses in and around the Old Town.</span></div><a class="btn sun" href="/go/hostelworld.html?s=bucharest-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Bucharest hostels</a></div>
+<div class="inline-cta"><div><strong>Cheap beds in Bucharest.</strong><span>Compare hostels and guesthouses in and around the Old Town.</span></div><a class="btn sun" href="/go/hostelworld.html?s=bucharest-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Bucharest hostels</a></div>
 
 **Ride apps are the only taxi worth taking here.** They need data. [A Romania eSIM](/go/yesim.html?s=things-to-do-in-bucharest-hook) works from the airport.
 
@@ -122,7 +122,7 @@ Bucharest is a city break, so there is no beach season to avoid, but July and Au
 
 Bucharest is usually the first stop in Romania. Our [Romania itinerary](/romania-trip-cost.html) adds Brașov, Peleș and Bran castles and Sighișoara, with train fares. Romania is in the Schengen Area, so the usual Schengen short-stay rules apply. If your flight to Bucharest is late or cancelled, [Compensair](/go/compensair.html?s=things-to-do-in-bucharest) checks whether you are owed compensation.
 
-<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares to Bucharest for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=bucharest-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Bucharest flights</a></div>
+<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares to Bucharest for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=bucharest-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Bucharest flights</a></div>
 
 ## Frequently asked questions
 

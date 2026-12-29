@@ -3,7 +3,7 @@ title: "Things to Do in Yogyakarta & Central Java: What Is Worth Your Money and 
 seoTitle: "Things to Do in Yogyakarta: What Is Worth Your Money"
 description: "Things to do in Yogyakarta in 2027 with real USD prices: Borobudur and Prambanan tickets, the Kraton, warung food, trains and a one-day temple route."
 pubDate: "2026-11-28T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Indonesia", "Asia"]
 path: "/things-to-do-in-yogyakarta-java.html"
 heroImage: "/images/indonesia-borobudur-misty-sunrise.jpg"
@@ -13,7 +13,7 @@ heroImage: "/images/indonesia-borobudur-misty-sunrise.jpg"
 
 *Prices checked {{checked}} against 2026 ticket guides, the official InJourney ticket promotions and travel-cost averages. All prices are in US dollars, converted at {{fx}}. Temple prices differ between sources, so ranges are shown and you should confirm the final price on the official ticket site before you pay.*
 
-<div class="inline-cta"><div><strong>Book temple tickets and tours online.</strong><span>Compare Borobudur, Prambanan and day trips from Yogyakarta, with free cancellation on many.</span></div><a class="btn sun" href="/go/klook.html?s=yogyakarta-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Yogyakarta activities</a></div>
+<div class="inline-cta"><div><strong>Book temple tickets and tours online.</strong><span>Compare Borobudur, Prambanan and day trips from Yogyakarta, with free cancellation on many.</span></div><a class="btn sun" href="/go/klook.html?s=yogyakarta-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Yogyakarta activities</a></div>
 
 ## The best things to do in Yogyakarta, ranked by value
 
@@ -61,7 +61,7 @@ heroImage: "/images/indonesia-borobudur-misty-sunrise.jpg"
 
 Morning: drive to Borobudur for an early timed climb (about {{p:23}}). Lunch: a warung near the temple, about {{p:24}}. Afternoon: continue to Prambanan (about {{p:25}}) for the lighter late-day views. Evening: back in the city for gudeg or a street-food dinner at about {{p:26}}. The tickets and meals come to about {{p:27}}, plus a driver or ride-hailing rides, so agree a price in advance. The airport express train from the airport to the city is about {{p:28}}, a short city ride on a GrabBike about {{p:29}}, and a motorbike rental about {{p:30}} a day (you need an international driving permit).
 
-<div class="inline-cta"><div><strong>Cheap beds in Yogyakarta.</strong><span>Compare hostels and guesthouses around Prawirotaman and Malioboro.</span></div><a class="btn sun" href="/go/hostelworld.html?s=yogyakarta-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Yogyakarta hostels</a></div>
+<div class="inline-cta"><div><strong>Cheap beds in Yogyakarta.</strong><span>Compare hostels and guesthouses around Prawirotaman and Malioboro.</span></div><a class="btn sun" href="/go/hostelworld.html?s=yogyakarta-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Yogyakarta hostels</a></div>
 
 **Two temples in one day means a lot of rides.** The apps show the price before you go. [An Indonesia eSIM](/go/yesim.html?s=things-to-do-in-yogyakarta-java-hook) keeps drivers honest.
 

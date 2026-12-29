@@ -3,7 +3,7 @@ title: "Things to Do in the Yucatán & Its Colonial Cities: What Is Worth Your M
 seoTitle: "Things to Do in the Yucatán: What Is Worth Your Money"
 description: "Things to do in the Yucatán in 2027 with real USD prices: Chichén Itzá's single ticket, Uxmal, Ek Balam, cenotes, Mérida and Valladolid buses."
 pubDate: "2026-11-28T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/things-to-do-in-yucatan-colonial-cities.html"
 heroImage: "/images/yucatan-chichen-itza-el-castillo.jpg"
@@ -13,7 +13,7 @@ heroImage: "/images/yucatan-chichen-itza-el-castillo.jpg"
 
 *Prices checked {{checked}} against Chichén Itzá's single-ticket announcement, a Yucatán press list of 2026 ruins fees, cenote price lists updated on 26 November and bus guides. All prices are in US dollars, converted at {{fx}}. Pesos are shown for the fees you pay at the gate.*
 
-<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Yucatán ruins, cenotes and tours in advance and keep tickets on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=yucatan-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Yucatán tickets</a></div>
+<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Yucatán ruins, cenotes and tours in advance and keep tickets on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=yucatan-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Yucatán tickets</a></div>
 
 ## The best things to do in the Yucatán, ranked by value
 
@@ -60,7 +60,7 @@ heroImage: "/images/yucatan-chichen-itza-el-castillo.jpg"
 
 Morning: a taxi or colectivo to Ek Balam for opening ({{p:37}}, {{p:38}}) or, for a cheaper day, Cenote Suytun ({{p:39}}, {{p:40}}) first thing before the crowds. Midday: the market or a cheap lunch in town, about {{p:41}}, then Cenote Zací ({{p:42}}, {{p:43}}) to cool off. Afternoon: walk the plaza and the Casa de los Venados (about {{p:44}} donation). Evening: tacos and a walk through the lit-up square. With Ek Balam that is about {{p:45}} plus transport, and with Suytun and Zací about {{p:46}}. One guide puts the daily budget in Valladolid at about {{p:47}} for a tight budget and {{p:48}} at mid-range.
 
-<div class="inline-cta"><div><strong>Cheap beds in Mérida and Valladolid.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=yucatan-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Yucatán hostels</a></div>
+<div class="inline-cta"><div><strong>Cheap beds in Mérida and Valladolid.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=yucatan-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Yucatán hostels</a></div>
 
 **Colectivos and ADO buses do not wait.** Check the last one back with [a Mexico eSIM](/go/yesim.html?s=things-to-do-in-yucatan-colonial-cities-hook).
 

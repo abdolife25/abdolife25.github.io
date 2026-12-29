@@ -3,7 +3,7 @@ title: "Mexico Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excluded)"
 seoTitle: "Mexico Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Mexico trip cost 2027: 7 days in Mexico City and Oaxaca from about {{p:3}} (flights excluded). USD prices for hostels, street food, buses and ruins tickets."
 pubDate: "2026-11-21T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/mexico-trip-cost.html"
 heroImage: "/images/mexico-city-bellas-artes.jpg"
@@ -13,7 +13,7 @@ heroImage: "/images/mexico-city-bellas-artes.jpg"
 
 *Prices checked {{checked}} against current travel-cost guides, official fee announcements and the euro and peso reference rates. All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>Cheapest beds in Mexico are hostel dorms.</strong><span>Compare hostels in Mexico City, Oaxaca and Tulum, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=mexico-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Mexico hostels</a></div>
+<div class="inline-cta"><div><strong>Cheapest beds in Mexico are hostel dorms.</strong><span>Compare hostels in Mexico City, Oaxaca and Tulum, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=mexico-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Mexico hostels</a></div>
 
 ## What Mexico costs per day (2027)
 
@@ -46,7 +46,7 @@ Seven days and six nights on a Mexico City and Oaxaca route: three nights in Mex
 
 The low end assumes {{p:40}} dorm beds, street food and market lunches, and a bus rather than a flight between the two cities. Mid-range assumes a shared double (the beds line is per person) and includes a full-day Oaxaca tour. As a check, one backpacker guide puts a social, hostel-based week at about {{p:41}} and another guide puts a mid-range day at about {{p:42}}, both inside these ranges. Add 10–15% for extras.
 
-<div class="inline-cta"><div><strong>A car helps outside the big cities.</strong><span>Compare rental cars for your dates and pick-up point.</span></div><a class="btn sun" href="/go/getrentacar.html?s=mexico-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Mexico car hire</a></div>
+<div class="inline-cta"><div><strong>A car helps outside the big cities.</strong><span>Compare rental cars for your dates and pick-up point.</span></div><a class="btn sun" href="/go/getrentacar.html?s=mexico-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Mexico car hire</a></div>
 
 ### The route, day by day
 
@@ -78,7 +78,7 @@ Oaxaca's food is the draw: tlayudas, tamales, tacos and mezcal at prices well be
 
 Fly home from Oaxaca (usually through Mexico City) or take the bus back. A colectivo from the Oaxaca airport to the centre is about {{p:50}} and a private taxi about {{p:51}}, so share a ride into town when you arrive.
 
-<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=mexico-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Mexico flights</a></div>
+<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=mexico-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Mexico flights</a></div>
 
 **Private hospitals in Mexico often ask for payment before treatment.** That is hard on a trip priced this low. If you live in the US, Medicare usually does not pay for care abroad, so [compare travel cover](/go/travelex.html?s=mexico-trip-cost-hook).
 

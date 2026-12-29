@@ -3,7 +3,7 @@ title: "India Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "India Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "What an India trip really costs: 7 days from about {{p:3}} (flights excluded), with Delhi, Agra and Jaipur prices, Taj Mahal tickets, trains, food and visa."
 pubDate: "2026-11-19T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "India", "Asia"]
 path: "/india-trip-cost.html"
 heroImage: "/images/india-taj-mahal-agra.jpg"
@@ -13,7 +13,7 @@ heroImage: "/images/india-taj-mahal-agra.jpg"
 
 *Prices checked {{checked}} against current travel-cost guides, ticket price lists and rail fare pages. All prices are in US dollars, converted at {{fx}}. Monument tickets are set in rupees.*
 
-<div class="inline-cta"><div><strong>Cheapest beds in India are hostels and small guesthouses.</strong><span>Compare hostels in Delhi, Agra, Jaipur and beyond, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=india-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare India hostels</a></div>
+<div class="inline-cta"><div><strong>Cheapest beds in India are hostels and small guesthouses.</strong><span>Compare hostels in Delhi, Agra, Jaipur and beyond, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=india-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare India hostels</a></div>
 
 ## What India costs per day (2027)
 
@@ -45,7 +45,7 @@ Seven days and six nights on the Golden Triangle: two nights in Delhi, two in Ag
 
 The low end uses dorms or budget rooms, Standard chair-car trains and the sights you most want. The high end adds all ten sights in the table below and nicer rooms. Mid-range uses executive trains and a mix of taxis, and the guide fees in the mid-range row are rough estimates, because guide prices vary by person. Add 10–15% for extras, and the visa is on top.
 
-<div class="inline-cta"><div><strong>Book your big tickets and tours in advance.</strong><span>Compare Taj Mahal, Amber Fort and Delhi tickets and day tours.</span></div><a class="btn sun" href="/go/tiqets.html?s=india-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse India tickets</a></div>
+<div class="inline-cta"><div><strong>Book your big tickets and tours in advance.</strong><span>Compare Taj Mahal, Amber Fort and Delhi tickets and day tours.</span></div><a class="btn sun" href="/go/tiqets.html?s=india-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse India tickets</a></div>
 
 ### Sight ticket prices for foreigners
 
@@ -103,7 +103,7 @@ Take the Vande Bharat to Delhi, which is the fastest train and takes about 3 hou
 
 **How foreigners book trains:** the easiest route is an online agent such as 12Go, which sells confirmed seats and accepts overseas cards. IRCTC works but takes time to register, and Tatkal tickets are effectively closed to foreigners since July 2025. For a train that is full, the International Tourist Bureau at New Delhi station sells tourist-quota seats.
 
-<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=india-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check India flights</a></div>
+<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=india-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check India flights</a></div>
 
 **Keep one line of the budget for a clinic.** An upset stomach is the most common souvenir on a first India trip. If you live in the US, Medicare usually does not pay for care abroad, so [compare travel cover](/go/travelex.html?s=india-trip-cost-hook) before you fly.
 

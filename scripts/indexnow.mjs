@@ -14,12 +14,18 @@ const pathOf = (file) => {
   return m ? m[1] : null;
 };
 let files = [];
-if (process.env.ALL) {
+const { BEFORE, AFTER } = process.env;
+const range = BEFORE && !/^0+$/.test(BEFORE) ? `${BEFORE} ${AFTER || 'HEAD'}` : 'HEAD~1 HEAD';
+const changed = process.env.ALL ? [] : execSync(`git diff --name-only --diff-filter=AM ${range}`).toString().split('\n').filter(Boolean);
+// A template change alters every page, so every page in the live sitemap is announced.
+const all = process.env.ALL || changed.some((f) => /^src\/(layouts|components|lib)\/|^astro\.config/.test(f));
+let extra = [];
+if (all) {
+  const get = async (u) => (await fetch(u)).text();
+  const locs = (x) => [...x.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  try { for (const u of locs(await get(`https://${HOST}/sitemap-index.xml`))) extra.push(...locs(await get(u))); } catch (e) { console.log('Sitemap not read:', e.message); }
   for (const dir of ['src/content/posts', 'src/content/pages']) files.push(...readdirSync(dir).filter((f) => f.endsWith('.md')).map((f) => `${dir}/${f}`));
 } else {
-  const { BEFORE, AFTER } = process.env;
-  const range = BEFORE && !/^0+$/.test(BEFORE) ? `${BEFORE} ${AFTER || 'HEAD'}` : 'HEAD~1 HEAD';
-  const changed = execSync(`git diff --name-only --diff-filter=AM ${range}`).toString().split('\n');
   files = changed.filter((f) => /^src\/content\/(posts|pages)\/.+\.md$/.test(f));
   // A price or exchange-rate update changes the page too: map src/data/prices/<post>.json back to its post.
   for (const f of changed.filter((x) => /^src\/data\/prices\/.+\.json$/.test(x))) {
@@ -27,7 +33,7 @@ if (process.env.ALL) {
     try { readFileSync(post); files.push(post); } catch {}
   }
 }
-const urls = [...new Set(files.map(pathOf).filter(Boolean))].map((p) => `https://${HOST}${p}`);
+const urls = [...new Set([...files.map(pathOf).filter(Boolean).map((p) => `https://${HOST}${p}`), ...extra])];
 if (!urls.length) { console.log('No changed pages to submit.'); process.exit(0); }
 console.log(`Submitting ${urls.length} URL(s)`); urls.forEach((u) => console.log(' ', u));
 if (process.env.DRY) process.exit(0);

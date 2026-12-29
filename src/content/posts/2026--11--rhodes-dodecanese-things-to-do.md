@@ -3,7 +3,7 @@ title: "Things to Do in Rhodes & the Dodecanese: What Is Worth Your Money and Wh
 seoTitle: "Things to Do in Rhodes: What Is Worth Your Money"
 description: "Things to do in Rhodes in 2027 with real USD prices: free Old Town sights, Lindos and Grand Master tickets, buses, beaches and two budget day plans."
 pubDate: "2026-11-23T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Greece", "Europe"]
 path: "/things-to-do-in-rhodes-dodecanese.html"
 heroImage: "/images/rhodes-lindos-st-pauls-bay.jpg"
@@ -13,7 +13,7 @@ heroImage: "/images/rhodes-lindos-st-pauls-bay.jpg"
 
 *Prices checked {{checked}} against the official Rhodes tourism timetable, current travel-cost guides and bus listings. All prices are in US dollars, converted at {{fx}}. Greece repriced many state sites in April 2025, so confirm ticket prices on the official hhticket.gr page before you go.*
 
-<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Lindos and the Grand Master's Palace in advance and keep tickets on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=rhodes-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Rhodes tickets</a></div>
+<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Lindos and the Grand Master's Palace in advance and keep tickets on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=rhodes-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Rhodes tickets</a></div>
 
 ## The best things to do in Rhodes, ranked by value
 
@@ -60,7 +60,7 @@ heroImage: "/images/rhodes-lindos-st-pauls-bay.jpg"
 
 **A Lindos day, about {{p:28}}.** Take the KTEL bus both ways (about {{p:29}}, {{p:30}}), climb the acropolis ({{p:31}}, {{p:32}}) and eat a simple lunch for {{p:33}}. Swim at the beach below the village for free.
 
-<div class="inline-cta"><div><strong>Cheapest beds in Rhodes are hostel dorms.</strong><span>Compare hostels and low-cost rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=rhodes-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Rhodes hostels</a></div>
+<div class="inline-cta"><div><strong>Cheapest beds in Rhodes are hostel dorms.</strong><span>Compare hostels and low-cost rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=rhodes-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Rhodes hostels</a></div>
 
 **Bus times to Lindos change by season.** Check them the night before with [a Greece eSIM](/go/yesim.html?s=things-to-do-in-rhodes-dodecanese-hook).
 

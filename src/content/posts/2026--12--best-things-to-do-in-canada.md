@@ -3,7 +3,7 @@ title: "Best Things to Do in Canada 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Canada 2027: Budget List, Real Prices"
 description: "The best things to do in Canada in 2027 with checked prices: Stanley Park, Banff, Old Quebec, Niagara Falls, the CN Tower, Butchart Gardens and more."
 pubDate: "2024-05-28T19:04:00Z"
-updatedDate: "2026-12-13T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Canada", "Americas"]
 path: "/best-things-to-do-in-canada.html"
 heroImage: "/images/canada-moraine-lake.jpg"
@@ -15,7 +15,7 @@ Canada has more lakes than any other country, and many of its best views cost no
 
 *Prices checked {{checked}} against Parks Canada, the CN Tower, Niagara Parks, Notre-Dame Basilica, La Citadelle de Québec, The Butchart Gardens, Capilano Suspension Bridge Park, the TTC, Daily Hive, Government of Canada, Budget Your Trip, Canada Spirit, Hostelz, TorontoTourism.org and the TonyBet ranking reported by Yahoo. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*
 
-<div class="inline-cta"><div><strong>Cheap beds in Toronto, Vancouver and Banff.</strong><span>Compare hostels and budget rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=best-things-to-do-in-canada-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Canada hostels</a></div>
+<div class="inline-cta"><div><strong>Cheap beds in Toronto, Vancouver and Banff.</strong><span>Compare hostels and budget rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=best-things-to-do-in-canada-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Canada hostels</a></div>
 
 ## The best things to do in Canada, ranked by cost
 

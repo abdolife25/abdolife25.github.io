@@ -3,7 +3,7 @@ title: "Things to Do in Andalusia: What Is Worth Your Money and What Is Not"
 seoTitle: "Things to Do in Andalusia 2027: What Is Worth Paying For"
 description: "Things to do in Andalusia with real prices: the Alhambra, Seville, Córdoba, Ronda and Cádiz, free hours, and 7 and 10-day routes without a car."
 pubDate: "2026-12-28T12:30:00Z"
-updatedDate: "2026-12-28T12:30:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/things-to-do-in-andalusia.html"
 heroImage: "/images/andalusia-alhambra-san-nicolas.jpg"
@@ -15,7 +15,7 @@ The Alhambra lets in a fixed number of people per half hour, so the most famous 
 
 *Prices checked {{checked}} against alhambra-patronato.es, alcazarsevilla.org, catedraldesevilla.es, mezquita-catedraldecordoba.es, alcazabaygibralfaro.malaga.eu and caminitodelrey.info (official sites), onsevilla.com (free hours in Seville), picuco.com (Ronda), cadizexperience.com (Cádiz), medinaazahara.org, and Trainline and Busbud (fares). All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>Book the Alhambra first, then your trains.</strong><span>Compare tickets for Granada, Seville and Córdoba and keep them on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=andalusia-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Andalusia tickets</a></div>
+<div class="inline-cta"><div><strong>Book the Alhambra first, then your trains.</strong><span>Compare tickets for Granada, Seville and Córdoba and keep them on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=andalusia-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Andalusia tickets</a></div>
 
 ## The best things to do in Andalusia, ranked by value
 
@@ -143,7 +143,7 @@ Plan it around the free hours (the Alcázar on Monday, the Mezquita before 9:30 
 
 These are the lowest fares booked early. On the day they can be several times higher.
 
-<div class="inline-cta"><div><strong>Beds in Granada cost less than in Seville.</strong><span>Compare hostels in Seville, Granada, Córdoba and Málaga, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=andalusia-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Andalusia hostels</a></div>
+<div class="inline-cta"><div><strong>Beds in Granada cost less than in Seville.</strong><span>Compare hostels in Seville, Granada, Córdoba and Málaga, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=andalusia-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Andalusia hostels</a></div>
 
 ## A one-day Seville route for about {{p:49}}
 

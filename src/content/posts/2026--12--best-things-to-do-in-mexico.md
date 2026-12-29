@@ -3,7 +3,7 @@ title: "Best Things to Do in Mexico: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Mexico 2027: Real Prices, Ranked"
 description: "The best things to do in Mexico ranked by value: ruins, museums, lagoons and beaches with 2026 foreigner prices, a one-day route and safety notes by state."
 pubDate: "2026-12-28T13:00:00Z"
-updatedDate: "2026-12-28T13:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/best-things-to-do-in-mexico.html"
 heroImage: "/images/mexico-chichen-itza-pyramid.jpg"
@@ -15,7 +15,7 @@ Mexico charges foreign visitors {{p:1}} at Teotihuacán and {{p:2}} at Chichén 
 
 *Prices checked {{checked}} against visitateotihuacan.inah.gob.mx, puebleandomexico.com (official INAH fees for 161 sites) and visitmexicocityguide.com (museum), tributulum.com (Tulum fee since July 2026), hierveelagua.org, xochimilcoboattour.com, bacalar-lagoon.com, casagoliana.com and ADO (buses), and travel.state.gov (safety). All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>Going to the ruins without a car?</strong><span>Compare tickets and day tours for Teotihuacán, Monte Albán, Tulum and Chichén Itzá.</span></div><a class="btn sun" href="/go/tiqets.html?s=things-to-do-mexico-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Mexico tickets</a></div>
+<div class="inline-cta"><div><strong>Going to the ruins without a car?</strong><span>Compare tickets and day tours for Teotihuacán, Monte Albán, Tulum and Chichén Itzá.</span></div><a class="btn sun" href="/go/tiqets.html?s=things-to-do-mexico-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Mexico tickets</a></div>
 
 ## The best things to do in Mexico, ranked by value
 
@@ -148,7 +148,7 @@ Morning: the Zócalo and the cathedral, free. Late morning: the metro ({{p:33}})
 - **Arriving without cash.** Hierve el Agua and many small sites take nothing else.
 - **Travelling without medical cover.** Private hospitals often ask for payment first. If you live in the US, Medicare usually does not pay in Mexico. [Compare travel cover](/go/travelex.html?s=best-things-to-do-in-mexico-hook) before you book the canyon or the reef.
 
-<div class="inline-cta"><div><strong>Sleep near the old centres.</strong><span>Compare hostels in Mexico City, Oaxaca, Bacalar and Valladolid, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=things-to-do-mexico-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Mexico hostels</a></div>
+<div class="inline-cta"><div><strong>Sleep near the old centres.</strong><span>Compare hostels in Mexico City, Oaxaca, Bacalar and Valladolid, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=things-to-do-mexico-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Mexico hostels</a></div>
 
 ## Planning your trip
 

@@ -3,7 +3,7 @@ title: "Best Things to Do in Vietnam 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Vietnam 2027: Budget List, Real Prices"
 description: "The best things to do in Vietnam in 2027 with checked prices: Hanoi, Ha Long Bay, Ninh Binh, Hue, Hoi An, Phong Nha and Cu Chi, from street food up."
 pubDate: "2024-09-05T18:02:00Z"
-updatedDate: "2026-12-13T08:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Vietnam", "Asia"]
 path: "/best-things-to-do-in-vietnam.html"
 heroImage: "/images/vietnam-ha-long-bay.jpg"
@@ -15,7 +15,7 @@ From the limestone islands of Ha Long Bay to the lantern-lit lanes of Hoi An, Vi
 
 *Prices checked {{checked}} against the Ha Long Bay Management Board, the Hoi An Heritage Conservation Center, Da Nang Fantasticity, Vietnam Tourism, VietnamSpot, VinWonders, Good Morning Hoi An, Jungle Boss Tours, MyVietnamVisa and VnExpress International. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*
 
-<div class="inline-cta"><div><strong>Cheap beds in Hanoi, Hoi An and Saigon.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=best-things-to-do-in-vietnam-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Vietnam hostels</a></div>
+<div class="inline-cta"><div><strong>Cheap beds in Hanoi, Hoi An and Saigon.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=best-things-to-do-in-vietnam-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Vietnam hostels</a></div>
 
 ## The best things to do in Vietnam, ranked by cost
 
@@ -88,7 +88,7 @@ The order is by price, from free to expensive. No single rating site covers all 
 - **A tailored suit in Hoi An.** Vietnam Tourism lists {{p:59}} for a full suit and {{p:60}} for a shirt. Order on day one so there is time for a fitting.
 - **Shooting at Cu Chi.** At {{p:61}} a bullet it adds up fast. Skip it.
 
-<div class="inline-cta"><div><strong>Book day trips and cave tours online.</strong><span>Compare Ha Long day cruises, Ninh Binh trips and Cu Chi tours, with free cancellation on many.</span></div><a class="btn sun" href="/go/klook.html?s=best-things-to-do-in-vietnam-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Vietnam activities</a></div>
+<div class="inline-cta"><div><strong>Book day trips and cave tours online.</strong><span>Compare Ha Long day cruises, Ninh Binh trips and Cu Chi tours, with free cancellation on many.</span></div><a class="btn sun" href="/go/klook.html?s=best-things-to-do-in-vietnam-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Vietnam activities</a></div>
 
 ## Free things to do in Vietnam
 

@@ -3,7 +3,7 @@ title: "Where to Stay in Krabi and the Andaman Islands on a Budget: Best Areas a
 seoTitle: "Where to Stay in Krabi on a Budget: Ao Nang, Railay, Phi Phi, Lanta"
 description: "Where to stay in Krabi on a budget: Ao Nang, Krabi Town, Railay, Koh Phi Phi and Koh Lanta ranked, with real hostel prices, boat fares and who each suits."
 pubDate: "2026-12-22T16:00:00Z"
-updatedDate: "2026-12-23T17:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/where-to-stay-krabi.html"
 heroImage: "/images/krabi-limestone-cliff.jpg"
@@ -15,7 +15,7 @@ Krabi province has dorm beds for under {{p:1}} a night, but the same money buys 
 
 *Prices checked {{checked}} against Hostelworld (Krabi, Koh Phi Phi and Koh Lanta listings, lowest prices for upcoming dates), Welcome Pickups (Krabi airport transfers), We Seek Travel and Shipped Away (Railay longtail fares), 12Go (Ao Nang to Koh Lanta) and our Thailand guide (Phi Phi ferries and fees, checked 12 December 2026). All prices are in US dollars, converted at {{fx}}. December to March is high season: book early.*
 
-<div class="inline-cta"><div><strong>Compare every hostel in Ao Nang, Phi Phi and Lanta.</strong><span>Dorms, private rooms and real reviews.</span></div><a class="btn sun" href="/go/hostelworld.html?s=where-to-stay-krabi-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Krabi hostels</a></div>
+<div class="inline-cta"><div><strong>Compare every hostel in Ao Nang, Phi Phi and Lanta.</strong><span>Dorms, private rooms and real reviews.</span></div><a class="btn sun" href="/go/hostelworld.html?s=where-to-stay-krabi-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Krabi hostels</a></div>
 
 ## The best areas at a glance
 

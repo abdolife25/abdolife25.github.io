@@ -3,7 +3,7 @@ title: "Italy Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Italy Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "Italy trip cost 2027: 7 days in Rome, Florence and Venice from about {{p:3}} (flights excluded). USD prices for trains, tickets and the cheapest months."
 pubDate: "2026-11-17T18:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/italy-trip-cost.html"
 heroImage: "/images/italy-amalfi-coast-aerial.jpg"
@@ -16,7 +16,7 @@ heroImage: "/images/italy-amalfi-coast-aerial.jpg"
 ![Aerial view of the Amalfi Coast and its turquoise bay, Italy](/images/italy-amalfi-coast-aerial.jpg)
 *Amalfi Coast, Italy · Photo: [Matteo Parisi](https://www.pexels.com/photo/17807444/) on [Pexels](https://www.pexels.com)*
 
-<div class="inline-cta"><div><strong>Cheapest beds in Italy are dorm beds.</strong><span>Compare hostels and low-cost private rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=italy-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Italy hostels</a></div>
+<div class="inline-cta"><div><strong>Cheapest beds in Italy are dorm beds.</strong><span>Compare hostels and low-cost private rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=italy-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Italy hostels</a></div>
 
 ## Is Italy expensive?
 
@@ -58,7 +58,7 @@ Venice is the most expensive stop for beds, which is why it gets one night here.
 ![The Colosseum in Rome on a sunny morning](/images/rome-colosseum.jpg)
 *Colosseum, Rome, Italy · Photo: [c1superstar](https://www.pexels.com/photo/18001389/) on [Pexels](https://www.pexels.com)*
 
-<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Colosseum, Vatican and other Italy tickets in advance and keep them on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=italy-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Italy tickets</a></div>
+<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Colosseum, Vatican and other Italy tickets in advance and keep them on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=italy-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Italy tickets</a></div>
 
 #### Days 4–5: Florence
 
@@ -93,7 +93,7 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **Got a bonus to spend?** See our [Italy all-inclusive resort picks](/italy-all-inclusive-resorts.html) or browse all [splurge picks](/tags/splurge.html). They are separate from this budget guide.
 
-<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=italy-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Italy flights</a></div>
+<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=italy-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Italy flights</a></div>
 
 **When and where:** the [best time to visit Italy](/best-time-to-visit-italy.html) shows the cheapest months, and [where to stay on the Amalfi Coast on a budget](/where-to-stay-amalfi-coast.html) compares Sorrento, Naples and Positano. Going north? See [where to stay in Milan and Lake Como](/where-to-stay-milan-lake-como.html).
 

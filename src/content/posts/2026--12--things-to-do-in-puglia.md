@@ -15,7 +15,7 @@ You do not need a rental car for the famous half of Puglia. Every train and bus 
 
 *Prices checked {{checked}} against pugliapicks.com and trip.com (train and bus fares), grottedicastellana.it (caves), leccetravelguide.com (Lecce churches), dolceroutes.com and italyonfoot.com (Castel del Monte) and tonyplan.com (daily budget). All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>Short on days?</strong><span>Compare day trips from Bari to Alberobello, Polignano and Matera.</span></div><a class="btn sun" href="/go/tiqets.html?s=puglia-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse tours and tickets</a></div>
+<div class="inline-cta"><div><strong>Short on days?</strong><span>Compare day trips from Bari to Alberobello, Polignano and Matera.</span></div><a class="btn sun" href="/go/tiqets.html?s=puglia-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse tours and tickets</a></div>
 
 ## The best things to do in Puglia, ranked by value
 
@@ -122,7 +122,7 @@ Morning train to Polignano a Mare ({{p:39}}, {{p:40}}): the bridge, the beach an
 
 Pick **Bari**, close to the central station, for the first four nights: every day trip in this guide starts there. Add **Lecce** for the south. Compare [rooms in Bari](/go/h/bari.html?s=things-to-do-in-puglia) and [rooms in Lecce](/go/h/lecce.html?s=things-to-do-in-puglia) (Booking.com). For a dorm bed, use the hostel list below.
 
-<div class="inline-cta"><div><strong>Bari is the cheapest base with the best trains.</strong><span>Compare hostels and budget rooms in Bari and Lecce, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=puglia-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Bari hostels</a></div>
+<div class="inline-cta"><div><strong>Bari is the cheapest base with the best trains.</strong><span>Compare hostels and budget rooms in Bari and Lecce, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=puglia-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Bari hostels</a></div>
 
 ## Common mistakes
 

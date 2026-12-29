@@ -3,6 +3,7 @@ title: "Thailand Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excluded)"
 seoTitle: "Thailand Trip Cost 2027: 7 Days From About {{p:2}}"
 description: "Thailand trip cost 2027: 7 days in Bangkok and Chiang Mai from about {{p:3}} tight or {{p:4}} mid-range, with real hostel, food, train and temple prices."
 pubDate: "2026-12-23T17:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/thailand-trip-cost.html"
 heroImage: "/images/thailand-grand-palace.jpg"
@@ -12,7 +13,7 @@ heroImage: "/images/thailand-grand-palace.jpg"
 
 *Prices checked {{checked}} against Hostelworld (Bangkok and Chiang Mai listings, lowest prices for upcoming dates, 23 December 2026), KAYAK (US to Bangkok fares, last 12 months), Visit Thailand Today (daily budgets and room prices), the Royal Grand Palace ticket page and our Thailand guide (temple fees, trains and food, checked 12 December 2026), and Khaosod English, The Nation and VisasNews (the new entry fee). All prices are in US dollars, converted at {{fx}}; hostel prices listed in euros use 1.0704 dollars to the euro (ECB, 18 December 2026). The baht moves, so expect small shifts.*
 
-<div class="inline-cta"><div><strong>The cheapest Thai beds are dorm beds.</strong><span>Compare hostels in Bangkok and Chiang Mai, with real reviews.</span></div><a class="btn sun" href="/go/hostelworld.html?s=thailand-trip-cost-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Thailand hostels</a></div>
+<div class="inline-cta"><div><strong>The cheapest Thai beds are dorm beds.</strong><span>Compare hostels in Bangkok and Chiang Mai, with real reviews.</span></div><a class="btn sun" href="/go/hostelworld.html?s=thailand-trip-cost-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Thailand hostels</a></div>
 
 ![The golden stupa and roofs of the Grand Palace in Bangkok](/images/thailand-grand-palace.jpg)
 *Grand Palace, Bangkok, Thailand · Photo: [phutanet boonsuwan](https://www.pexels.com/photo/30322239/) on [Pexels](https://www.pexels.com)*

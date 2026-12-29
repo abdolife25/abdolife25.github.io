@@ -3,7 +3,7 @@ title: "Nepal Trip Cost 2027: 7 Days for About {{p:1}} (Flights Excluded)"
 seoTitle: "Nepal Trip Cost 2027: 7 Days for About {{p:2}}"
 description: "What Nepal really costs: 7 days from about {{p:3}} (flights excluded), with Kathmandu and Pokhara prices, heritage fees, buses, trek permits and visa."
 pubDate: "2024-10-18T19:20:00Z"
-updatedDate: "2026-12-09T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Nepal", "Asia"]
 path: "/nepal-trip-cost.html"
 heroImage: "/images/nepal-pokhara-phewa-lake.jpg"
@@ -15,7 +15,7 @@ Eight of the world's ten highest mountains, Everest included, stand in Nepal or 
 
 *Prices checked {{checked}} against the Nepal Tourism Board, recent travel-cost guides and bus and activity price lists. All prices are in US dollars, converted at {{fx}}. Site fees are set in rupees.*
 
-<div class="inline-cta"><div><strong>The cheapest beds in Nepal are hostels and small guesthouses.</strong><span>Compare hostels in Kathmandu and Pokhara, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=nepal-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Nepal hostels</a></div>
+<div class="inline-cta"><div><strong>The cheapest beds in Nepal are hostels and small guesthouses.</strong><span>Compare hostels in Kathmandu and Pokhara, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=nepal-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Nepal hostels</a></div>
 
 ## What Nepal costs per day (2027)
 
@@ -91,7 +91,7 @@ The tourist bus from Kathmandu to Pokhara takes about 7 hours and costs about {{
 
 Take the morning bus back to Kathmandu, and leave a full day's margin before an international flight. The road is mountainous and delays are common, especially in the monsoon.
 
-<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares to Kathmandu for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=nepal-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Nepal flights</a></div>
+<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares to Kathmandu for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=nepal-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Nepal flights</a></div>
 
 ## Places most visitors miss
 

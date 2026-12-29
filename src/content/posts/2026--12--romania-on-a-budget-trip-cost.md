@@ -3,7 +3,7 @@ title: "Things to Do in Romania 2027: A 7-Day Itinerary with Real Costs"
 seoTitle: "Things to Do in Romania 2027: 7-Day Itinerary and Costs"
 description: "Things to do in Romania on a 7-day itinerary: Bucharest, Brașov, Peleș and Bran castles, Sighișoara, with checked prices from about {{p:1}} (flights extra)."
 pubDate: "2024-10-15T21:01:00Z"
-updatedDate: "2026-12-12T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Romania", "Europe"]
 path: "/romania-trip-cost.html"
 heroImage: "/images/romania-peles-castle-sinaia.jpg"
@@ -15,7 +15,7 @@ Carpathian castles, medieval Saxon towns and the castle tied to the Dracula lege
 
 *Prices checked {{checked}} against the Palace of Parliament visitor office, CFR Călători train fares, Peleș and Bran Castle price lists, Hostelz, Via Travelers, Romanian Friend and FlixBus. All prices are in US dollars, converted at {{fx}}; euro figures from sources converted at about $1.08).*
 
-<div class="inline-cta"><div><strong>The cheapest beds in Romania are hostels in Bucharest and Brașov.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=romania-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Romania hostels</a></div>
+<div class="inline-cta"><div><strong>The cheapest beds in Romania are hostels in Bucharest and Brașov.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=romania-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Romania hostels</a></div>
 
 ## What Romania costs per day (2027)
 
@@ -100,7 +100,7 @@ The InterRegio train from Bucharest Nord to Brașov takes about 2 hours 30 minut
 
 Take the morning train back to Bucharest (about {{p:56}}) and leave a margin before an evening flight. Trains on this line run about every hour.
 
-<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares to Bucharest for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=romania-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Romania flights</a></div>
+<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares to Bucharest for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=romania-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Romania flights</a></div>
 
 **Mountain roads, castle steps and winter ice are all on this route.** If you live in the US, Medicare usually does not pay for care abroad, so [compare travel cover](/go/travelex.html?s=romania-trip-cost-hook) before you add the hikes.
 

@@ -3,7 +3,7 @@ title: "Things to Do in Valencia and Alicante: What Is Free and What Is Worth Pa
 seoTitle: "Things to Do in Valencia and Alicante: Real Prices (2027)"
 description: "Things to do in Valencia, Alicante and the Costa Blanca with real prices: free sights, City of Arts and Sciences, Albufera boats, castles and day trips."
 pubDate: "2026-12-24T12:00:00Z"
-updatedDate: "2026-12-24T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/things-to-do-in-valencia-alicante.html"
 heroImage: "/images/valencia-city-of-arts.jpg"
@@ -15,7 +15,7 @@ Valencia's most photographed place is free to walk around. You only pay to go in
 
 *Prices checked {{checked}} against oceanografic.org and cac.es (City of Arts and Sciences), catedraldevalencia.es, visitvalencia.com, valencia-trip.com and citybreakgeek.com (Valencia sights and Albufera), castillodesantabarbara.com and alicanteturismo.com (Alicante), tramalacant.es (TRAM), calpe.es (Peñón de Ifach), huertodelcura.com (Elche), benidormandbeyond.com and Rome2Rio (buses) and Omio (trains). All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>Skip the ticket queues in Valencia.</strong><span>Book the aquarium and museums in advance and keep tickets on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=valencia-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Valencia tickets</a></div>
+<div class="inline-cta"><div><strong>Skip the ticket queues in Valencia.</strong><span>Book the aquarium and museums in advance and keep tickets on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=valencia-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Valencia tickets</a></div>
 
 ## The best things to do in Valencia and Alicante, ranked by value
 
@@ -113,7 +113,7 @@ Morning: the Central Market and the Silk Exchange ({{p:34}}). Midday: the Serran
 | Around Valencia | EMT bus, single | {{p:43}} |
 | Alicante to Benidorm | TRAM | Up to {{p:44}} single |
 
-<div class="inline-cta"><div><strong>Sleep between the beach and the old town.</strong><span>Compare hostels in Valencia, Alicante and Benidorm, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=valencia-alicante-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Valencia hostels</a></div>
+<div class="inline-cta"><div><strong>Sleep between the beach and the old town.</strong><span>Compare hostels in Valencia, Alicante and Benidorm, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=valencia-alicante-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Valencia hostels</a></div>
 
 ## Common mistakes
 

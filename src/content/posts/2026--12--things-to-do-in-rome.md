@@ -15,7 +15,7 @@ Rome's five big tickets cost {{p:1}} together. On the first Sunday of the month,
 
 *Prices checked {{checked}} against colosseo.it, museivaticani.va, direzionemuseiroma.cultura.gov.it (Pantheon), galleriaborghese.cultura.gov.it and coopculture.it (Castel Sant'Angelo), cnn.com and romeing.it (Trevi Fountain fee), artvisitguide.com (free museums), faciletours.com (St Peter's dome) and romesite.com (metro). All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>The Colosseum and the Vatican sell out first.</strong><span>Compare timed tickets for both and keep them on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=rome-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Rome tickets</a></div>
+<div class="inline-cta"><div><strong>The Colosseum and the Vatican sell out first.</strong><span>Compare timed tickets for both and keep them on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=rome-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Rome tickets</a></div>
 
 ## The best things to do in Rome, ranked by value
 
@@ -132,7 +132,7 @@ Morning: the Colosseum, Forum and Palatine ({{p:41}}, {{p:42}}). Lunch: a plate 
 
 Stay near **Termini** for the lowest prices and the airport trains, in **Monti** to walk to the Colosseum, or in **Trastevere** for the evenings. Compare [hotels and private rooms in Rome](/go/h/rome.html?s=things-to-do-in-rome) (Booking.com) for your dates first: the cheapest room for two goes from about {{p:47}} a night in January to {{p:48}} in June. For a dorm bed, use the hostel list below.
 
-<div class="inline-cta"><div><strong>Beds near Termini are the cheapest in the centre.</strong><span>Compare Rome hostels by price and area, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=rome-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Rome hostels</a></div>
+<div class="inline-cta"><div><strong>Beds near Termini are the cheapest in the centre.</strong><span>Compare Rome hostels by price and area, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=rome-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Rome hostels</a></div>
 
 ## Common mistakes
 

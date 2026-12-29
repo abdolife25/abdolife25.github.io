@@ -3,7 +3,7 @@ title: "Cancún & Riviera Maya Trip Cost 2027: 7 Days From About {{p:1}} (Flight
 seoTitle: "Cancún Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Cancún and Riviera Maya trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for hostels, ADO buses, cenotes and the Visitax fee."
 pubDate: "2026-11-28T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/cancun-riviera-maya-trip-cost.html"
 heroImage: "/images/mexico-cancun-white-sand-beach.jpg"
@@ -13,7 +13,7 @@ heroImage: "/images/mexico-cancun-white-sand-beach.jpg"
 
 *Prices checked {{checked}} against current travel-cost guides, ADO and colectivo fare lists, cenote price lists updated on 26 November and Quintana Roo's visitor fees. All prices are in US dollars, converted at {{fx}}. Mexican prices move with the peso, so treat them as planning ranges.*
 
-<div class="inline-cta"><div><strong>Cheapest beds in Cancún and Playa del Carmen are hostel dorms.</strong><span>Compare hostels with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=cancun-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Cancún hostels</a></div>
+<div class="inline-cta"><div><strong>Cheapest beds in Cancún and Playa del Carmen are hostel dorms.</strong><span>Compare hostels with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=cancun-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Cancún hostels</a></div>
 
 ## What Cancún and the Riviera Maya cost per day (2027)
 
@@ -45,7 +45,7 @@ Seven days and six nights: three nights in downtown Cancún (with a day trip to 
 
 The low end assumes dorm beds, tacos and market lunches, public buses and travel in September, October, May or June. Guides that price a 4-star Hotel Zone room and Tulum's beach strip put mid-range at {{p:35}} a day (about {{p:36}} for a week), so if you want to stay on the beach, plan well above the mid-range column. Add 10–15% for extras. The sights row includes the Visitax, a ferry to Isla Mujeres and a couple of cenotes at the low end, and adds a [Chichén Itzá](/go/t/chichen-itza.html?s=cancun-riviera-maya-trip-cost) day and Tulum at the high end, but not a theme park.
 
-<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Chichén Itzá, cenote and Isla Mujeres tickets in advance.</span></div><a class="btn sun" href="/go/tiqets.html?s=cancun-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Cancún tickets</a></div>
+<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Chichén Itzá, cenote and Isla Mujeres tickets in advance.</span></div><a class="btn sun" href="/go/tiqets.html?s=cancun-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Cancún tickets</a></div>
 
 ### The route, day by day
 

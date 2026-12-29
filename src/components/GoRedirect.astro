@@ -18,7 +18,7 @@ const p = { name, url, cj };
   <body>
     <main>
       <p>Taking you to {p.name}…</p>
-      <p><a id="go" href={p.url} rel="sponsored noopener">Continue to {p.name}</a></p>
+      <p><a id="go" href={p.url} rel="sponsored nofollow noopener">Continue to {p.name}</a></p>
     </main>
     <script is:inline define:vars={{ base: p.url, cj: p.cj, gtm: SITE.gtm }}>
       // Page tag from the button (?s=post-slug), passed on to CJ partners as sid.

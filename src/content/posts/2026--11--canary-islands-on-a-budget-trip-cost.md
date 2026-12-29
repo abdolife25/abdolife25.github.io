@@ -3,7 +3,7 @@ title: "Canary Islands Trip Cost 2027: 7 Days From About {{p:1}} (Flights Exclud
 seoTitle: "Canary Islands Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Canary Islands trip cost 2027: 7 days in Tenerife from about {{p:3}} (flights excluded). USD prices for hostels, buses, car hire, Teide and Siam Park."
 pubDate: "2026-11-21T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/canary-islands-trip-cost.html"
 heroImage: "/images/canary-teide-above-clouds.jpg"
@@ -13,7 +13,7 @@ heroImage: "/images/canary-teide-above-clouds.jpg"
 
 *Prices checked {{checked}} against current travel-cost guides, official ticket pages and the TITSA bus fares. All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>Cheapest beds in Tenerife are hostel dorms.</strong><span>Compare hostels in Santa Cruz, La Laguna and the south, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=canary-islands-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Tenerife hostels</a></div>
+<div class="inline-cta"><div><strong>Cheapest beds in Tenerife are hostel dorms.</strong><span>Compare hostels in Santa Cruz, La Laguna and the south, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=canary-islands-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Tenerife hostels</a></div>
 
 ## What Tenerife costs per day (2027)
 
@@ -46,7 +46,7 @@ Seven days and six nights based in Santa Cruz or La Laguna in the north, with da
 
 The low end assumes dorm beds, a seven-day bus card, the free Teide hike and guachinche meals, in spring or autumn. Mid-range assumes a shared double (the beds line is per person) and three days of car hire at about {{p:34}} a day, plus fuel. Prices rise around Carnaval in February, when beds in Santa Cruz and Las Palmas jump. As a check, one guide puts the average traveler at about {{p:35}} a day across all styles, which sits inside our mid-range.
 
-<div class="inline-cta"><div><strong>A car can be cheaper than buses for two or three people.</strong><span>Compare rental cars for your dates and pick-up point.</span></div><a class="btn sun" href="/go/getrentacar.html?s=canary-islands-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Tenerife car hire</a></div>
+<div class="inline-cta"><div><strong>A car can be cheaper than buses for two or three people.</strong><span>Compare rental cars for your dates and pick-up point.</span></div><a class="btn sun" href="/go/getrentacar.html?s=canary-islands-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Tenerife car hire</a></div>
 
 ### The week, day by day
 
@@ -78,7 +78,7 @@ Use the last days for free hikes and coastal walks, or take a ferry to La Gomera
 ![White and colourful houses above black lava rock on Tenerife's coast](/images/canary-tenerife-coastal-village.jpg)
 *Coastal village, Tenerife, Spain · Photo: [freestockpro](https://www.pexels.com/photo/28436094/) on [Pexels](https://www.pexels.com)*
 
-<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=canary-islands-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Canary Islands flights</a></div>
+<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=canary-islands-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Canary Islands flights</a></div>
 
 **One thing this total leaves out: cover for the mountain.** Teide is 3,715 metres high and the island's best walks are far from a clinic. If you live in the US, [compare travel cover](/go/travelex.html?s=canary-islands-trip-cost-hook) and check that hiking is included.
 

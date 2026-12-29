@@ -3,7 +3,7 @@ title: "Best Things to Do in Spain: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Spain 2027: Real Prices, Ranked"
 description: "The best things to do in Spain ranked by value, with real ticket prices, free hours, a one-day Madrid route and the mistakes that cost money."
 pubDate: "2026-12-28T12:00:00Z"
-updatedDate: "2026-12-28T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/best-things-to-do-in-spain.html"
 heroImage: "/images/spain-sagrada-familia-exterior.jpg"
@@ -15,7 +15,7 @@ Spain's most visited monument is still a building site: the Sagrada Família, be
 
 *Prices checked {{checked}} against museodelprado.es, sagradafamilia.org, alhambra-patronato.es, mezquita-catedraldecordoba.es, guggenheim-bilbao.eus, volcanoteide.com and catedraldesantiago.es (official sites), toledopass.com and toledomonumental.com (Toledo), segoviaventura.com and lyko.tech (Segovia), tenerifepulse.com (Teide permit) and spaintourismstatistics.com (visitor numbers). All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>Two tickets sell out weeks ahead.</strong><span>Book the Sagrada Família and the Alhambra before you book your trains.</span></div><a class="btn sun" href="/go/tiqets.html?s=things-to-do-spain-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Spain tickets</a></div>
+<div class="inline-cta"><div><strong>Two tickets sell out weeks ahead.</strong><span>Book the Sagrada Família and the Alhambra before you book your trains.</span></div><a class="btn sun" href="/go/tiqets.html?s=things-to-do-spain-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Spain tickets</a></div>
 
 ## The best things to do in Spain, ranked by value
 
@@ -139,7 +139,7 @@ Morning: walk from Puerta del Sol to Plaza Mayor and the outside of the Royal Pa
 - **Planning museums on a Monday** without checking. Several close that day.
 - **Carrying your phone, cards and passport in one pocket.** Pickpockets count on it. Split them, and if you live in the US, [compare travel cover](/go/travelex.html?s=best-things-to-do-in-spain-hook) that pays for stolen things.
 
-<div class="inline-cta"><div><strong>Sleep near the sights, not near the airport.</strong><span>Compare hostels in Madrid, Granada, Bilbao and San Sebastián, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=things-to-do-spain-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Spain hostels</a></div>
+<div class="inline-cta"><div><strong>Sleep near the sights, not near the airport.</strong><span>Compare hostels in Madrid, Granada, Bilbao and San Sebastián, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=things-to-do-spain-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Spain hostels</a></div>
 
 ## Planning your trip
 

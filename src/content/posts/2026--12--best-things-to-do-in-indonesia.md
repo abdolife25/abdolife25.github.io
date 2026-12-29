@@ -3,7 +3,7 @@ title: "Best Things to Do in Indonesia 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Indonesia 2027: Budget List, Real Prices"
 description: "The best things to do in Indonesia in 2027 with checked prices: Bali temples and rice terraces, Bromo, Ijen, Komodo, Borobudur and Prambanan."
 pubDate: "2024-09-27T18:23:00Z"
-updatedDate: "2026-12-13T10:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Indonesia", "Asia"]
 path: "/best-things-to-do-in-indonesia.html"
 heroImage: "/images/indonesia-mount-bromo.jpg"
@@ -15,7 +15,7 @@ Indonesia stretches across more than 17,000 islands, so one week can hold a volc
 
 *Prices checked {{checked}} against Bali.live, The Bali Sun, Wira Tour Bali, Hey Bali, Travjoy, Loudavým krokem, Backindo, Komodo Resort, Divebooker, Ocean Earth Travels, Klook, Wego, Bali Holiday Secrets, Inivie, The Star and RRI. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*
 
-<div class="inline-cta"><div><strong>Cheap beds in Bali, Java and Flores.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=best-things-to-do-in-indonesia-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Indonesia hostels</a></div>
+<div class="inline-cta"><div><strong>Cheap beds in Bali, Java and Flores.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=best-things-to-do-in-indonesia-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Indonesia hostels</a></div>
 
 ## The best things to do in Indonesia, ranked by cost
 
@@ -88,7 +88,7 @@ The order is by price, from cheapest to most expensive. No single rating site co
 - **A Bromo jeep to yourself.** {{p:55}} a car is cheap when four people share it and expensive alone. Join others in Cemoro Lawang or take a shared tour.
 - **Kecak dance at Uluwatu.** About {{p:56}} at the gate. Worth it for the sunset over the cliffs; book online to save a little.
 
-<div class="inline-cta"><div><strong>Book temple tickets and volcano trips online.</strong><span>Compare Borobudur and Prambanan tickets, Bromo and Ijen tours, with free cancellation on many.</span></div><a class="btn sun" href="/go/klook.html?s=best-things-to-do-in-indonesia-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Indonesia activities</a></div>
+<div class="inline-cta"><div><strong>Book temple tickets and volcano trips online.</strong><span>Compare Borobudur and Prambanan tickets, Bromo and Ijen tours, with free cancellation on many.</span></div><a class="btn sun" href="/go/klook.html?s=best-things-to-do-in-indonesia-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Indonesia activities</a></div>
 
 ## Free things to do in Indonesia
 

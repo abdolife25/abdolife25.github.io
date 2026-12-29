@@ -3,7 +3,7 @@ title: "Egypt Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Egypt Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "Egypt trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for Cairo and Luxor, pyramid and museum tickets, the sleeper train and food."
 pubDate: "2026-11-18T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Egypt", "Middle East"]
 path: "/egypt-trip-cost.html"
 heroImage: "/images/egypt-giza-pyramids-sphinx.jpg"
@@ -13,7 +13,7 @@ heroImage: "/images/egypt-giza-pyramids-sphinx.jpg"
 
 *Prices checked {{checked}} against current travel-cost guides, ticket price lists and rail booking guides. All prices are in US dollars, converted at {{fx}}. Sight tickets are set in Egyptian pounds.*
 
-<div class="inline-cta"><div><strong>Cheapest beds in Egypt are hostels and small guesthouses.</strong><span>Compare hostels in Cairo, Luxor and beyond, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=egypt-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Egypt hostels</a></div>
+<div class="inline-cta"><div><strong>Cheapest beds in Egypt are hostels and small guesthouses.</strong><span>Compare hostels in Cairo, Luxor and beyond, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=egypt-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Egypt hostels</a></div>
 
 ## What Egypt costs per day (2027)
 
@@ -45,7 +45,7 @@ Seven days and six nights: two nights in Cairo, the sleeper train to Luxor, two 
 
 The train line is the biggest single cost: a shared two-berth Standard sleeper is about {{p:38}} each way and an Elite sleeper about {{p:39}}, and foreigners pay more than Egyptians. The low end uses Standard and cheap local transport, and the mid-range uses Elite plus private taxis. The sights line covers the six core tickets in the low case (Giza Plateau, the Grand Egyptian Museum, Karnak ([guided tour](/go/t/karnak.html?s=egypt-trip-cost)), Luxor Temple, the Valley of the Kings and Hatshepsut's temple ([guided tour](/go/t/hatshepsut-temple.html?s=egypt-trip-cost))) and adds the Citadel, the Egyptian Museum and the Great Pyramid interior in the high case; mid-range adds private guides. Add 10–15% for extras.
 
-<div class="inline-cta"><div><strong>Book your big tickets and tours in advance.</strong><span>Compare Giza, Grand Egyptian Museum and Luxor tickets and day tours.</span></div><a class="btn sun" href="/go/tiqets.html?s=egypt-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Egypt tickets</a></div>
+<div class="inline-cta"><div><strong>Book your big tickets and tours in advance.</strong><span>Compare Giza, Grand Egyptian Museum and Luxor tickets and day tours.</span></div><a class="btn sun" href="/go/tiqets.html?s=egypt-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Egypt tickets</a></div>
 
 ### Sight ticket prices for foreigners
 
@@ -98,7 +98,7 @@ Use day 6 for a free felucca ride or a Nile ferry crossing and a slow walk, then
 ![A felucca with a red sail crossing the Nile at sunset near Luxor](/images/egypt-nile-felucca-luxor.jpg)
 *Felucca on the Nile, Luxor, Egypt · Photo: [AXP Photography](https://www.pexels.com/photo/16386724/) on [Pexels](https://www.pexels.com)*
 
-<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=egypt-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Egypt flights</a></div>
+<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=egypt-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Egypt flights</a></div>
 
 **The cheapest week on this page has one expensive risk: your stomach.** A bad day in Luxor means a private clinic, paid in cash or by card on the spot. If you live in the US, Medicare usually does not pay for care abroad, so [compare travel cover](/go/travelex.html?s=egypt-trip-cost-hook).
 

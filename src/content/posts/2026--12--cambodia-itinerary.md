@@ -3,7 +3,7 @@ title: "Cambodia Itinerary 2027: Things to Do, Angkor Wat Tickets and Real Costs
 seoTitle: "Cambodia Itinerary 2027: Angkor Wat Tickets and Real Costs"
 description: "A 7-day Cambodia itinerary: Phnom Penh, Siem Reap and the Angkor temples, with Angkor Wat ticket prices and checked costs from about {{p:12}} a day."
 pubDate: "2024-09-20T16:35:00Z"
-updatedDate: "2026-12-12T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Cambodia", "Asia"]
 path: "/cambodia-itinerary.html"
 heroImage: "/images/cambodia-angkor-wat.jpg"
@@ -15,7 +15,7 @@ Angkor Wat is the largest religious monument in the world, and on a three-day pa
 
 *Prices checked {{checked}} against Angkor Enterprise pass prices (via Wander Khmer and My Siem Reap Tours), evisa.gov.kh (via Cambodia Transport Guide), the Royal Palace visitor guide, Tr4vel, Cambodia Unlock, TravelDojo, Travel Cool Places, GeckoRoutes and Phnom Penh Newsroom. All prices are in US dollars, converted at {{fx}}; dollars are used day to day and riel for small change).*
 
-<div class="inline-cta"><div><strong>The cheapest beds in Cambodia are hostels in Phnom Penh and Siem Reap.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=cambodia-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Cambodia hostels</a></div>
+<div class="inline-cta"><div><strong>The cheapest beds in Cambodia are hostels in Phnom Penh and Siem Reap.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=cambodia-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Cambodia hostels</a></div>
 
 ## What Cambodia costs per day (2027)
 
@@ -113,7 +113,7 @@ The bus takes about 6 hours. GeckoRoutes lists the cheapest seat at {{p:57}}, wi
 
 Fly out from Siem Reap, or add Battambang or Kampot (below) before you leave.
 
-<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares to Phnom Penh or Siem Reap for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=cambodia-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Cambodia flights</a></div>
+<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares to Phnom Penh or Siem Reap for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=cambodia-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Cambodia flights</a></div>
 
 ## Free things to do in Cambodia
 

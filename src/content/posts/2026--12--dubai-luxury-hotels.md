@@ -3,7 +3,7 @@ title: "Luxury Hotels in Dubai 2027: The Best Splurge Stays, With Real Prices"
 seoTitle: "Luxury Hotels in Dubai 2027: Best Splurge Stays and Prices"
 description: "Luxury hotels in Dubai for 2027: 8 open splurge stays with checked nightly prices, who each suits, and which famous hotels are closed until 2027."
 pubDate: "2024-05-22T16:09:00Z"
-updatedDate: "2026-12-12T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Dubai", "Splurge", "Middle East"]
 path: "/dubai-luxury-hotels.html"
 heroImage: "/images/dubai-palm-jumeirah-aerial.jpg"
@@ -18,7 +18,7 @@ Dubai has some of the most famous hotels in the world, and one splurge night can
 
 *Prices checked {{checked}} against Kayak, HotelsCombined, HotelMonitor, TripExpert, Luxury Hotel Compare and Riiiich, with hotel status from Gulf News, Deep Arrival, dubai.co.uk, What's On and Jumeirah. All prices are in US dollars, converted at {{fx}}. HotelMonitor quotes pounds, converted at about 1.29 dollars per pound.*
 
-<div class="inline-cta"><div><strong>Luxury rates in Dubai change by the week.</strong><span>Compare prices for your dates before you book a splurge stay.</span></div><a class="btn sun" href="/go/tripcom.html?s=dubai-luxury-hotels-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Dubai hotels</a></div>
+<div class="inline-cta"><div><strong>Luxury rates in Dubai change by the week.</strong><span>Compare prices for your dates before you book a splurge stay.</span></div><a class="btn sun" href="/go/tripcom.html?s=dubai-luxury-hotels-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Dubai hotels</a></div>
 
 ## Check the situation before you book
 
@@ -132,7 +132,7 @@ For luxury hotels, the cheapest months are June and July, based on Kayak's month
 
 Dubai International (DXB) is served from most of the world, but some European airlines had not fully returned by December 2026 (Skift), so compare airlines and check your connection. If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=dubai-luxury-hotels) checks whether you are owed compensation. For the rest of the trip, our [Dubai trip cost guide](/dubai-trip-cost.html) covers food, metro fares and attraction tickets, and you can see all our [splurge picks](/tags/splurge.html).
 
-<div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Dubai for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=dubai-luxury-hotels-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Dubai flights</a></div>
+<div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Dubai for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=dubai-luxury-hotels-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Dubai flights</a></div>
 
 **Restaurant bookings, taxis and pool passes are all on apps.** [A UAE eSIM](/go/yesim.html?s=dubai-luxury-hotels-hook) skips the SIM counter in arrivals.
 

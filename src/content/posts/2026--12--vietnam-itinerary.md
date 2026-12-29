@@ -3,7 +3,7 @@ title: "Vietnam Itinerary on a Budget: 7 Days with Real Costs (2027)"
 seoTitle: "Vietnam Itinerary 2027: 7 Days on a Budget with Real Costs"
 description: "A 7-day Vietnam itinerary for 2027: Hanoi, Ha Long Bay, Ninh Binh, Hue and Hoi An, with checked prices for beds, buses, trains and tickets in US dollars."
 pubDate: "2024-10-27T20:13:00Z"
-updatedDate: "2026-12-13T09:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Vietnam", "Asia"]
 path: "/vietnam-itinerary.html"
 heroImage: "/images/vietnam-japanese-bridge-hoi-an.jpg"
@@ -15,7 +15,7 @@ In seven days you can sail past the limestone islands of Ha Long Bay, take a row
 
 *Prices checked {{checked}} against Vietnam Tourism, the Ha Long Bay Management Board, the Hoi An Heritage Conservation Center, Good Morning Hoi An, Hostelz, 12Go, Vietnam Airlines, Jungle Boss Tours, Bhaya Cruises, MyVietnamVisa and VnExpress International. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*
 
-<div class="inline-cta"><div><strong>Cheap beds in Hanoi, Ninh Binh and Hoi An.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=vietnam-itinerary-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Vietnam hostels</a></div>
+<div class="inline-cta"><div><strong>Cheap beds in Hanoi, Ninh Binh and Hoi An.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=vietnam-itinerary-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Vietnam hostels</a></div>
 
 ## What Vietnam costs per day (2027)
 
@@ -103,7 +103,7 @@ Buy the {{p:63}} ticket, which covers the old town plus six sites and a museum, 
 ![The Japanese Covered Bridge in Hoi An reflected in the canal](/images/vietnam-japanese-bridge-hoi-an.jpg)
 *Japanese Covered Bridge, Hoi An, Vietnam · Photo: [Steffen Schmitz](https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-02.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
-<div class="inline-cta"><div><strong>Book the Ha Long day tour and Ninh Binh trips online.</strong><span>Compare day cruises and tours, with free cancellation on many.</span></div><a class="btn sun" href="/go/klook.html?s=vietnam-itinerary-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Vietnam activities</a></div>
+<div class="inline-cta"><div><strong>Book the Ha Long day tour and Ninh Binh trips online.</strong><span>Compare day cruises and tours, with free cancellation on many.</span></div><a class="btn sun" href="/go/klook.html?s=vietnam-itinerary-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Vietnam activities</a></div>
 
 **The motorbike is the risk, not the food.** Many insurers refuse a claim if you ride without the right licence. If you live in the US, [compare travel cover](/go/travelex.html?s=vietnam-itinerary-hook) and check that line before you rent one.
 
@@ -130,7 +130,7 @@ Vietnam Tourism names March, April, September and October as the cheapest months
 
 Most visitors need an e-visa. MyVietnamVisa, a private agency, gives the government fee as {{p:73}} for single entry, valid for up to 90 days; apply on the official evisa.gov.vn site to avoid agency fees, and check your country's rules before you book. The flight is your biggest cost: fly into Hanoi and out of Da Nang (an "open-jaw" ticket) so you do not backtrack. Long-haul flights to Vietnam often connect in Asia or the Gulf, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=vietnam-itinerary) can check whether you are owed money. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest.
 
-<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares into Hanoi and out of Da Nang for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=vietnam-itinerary-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Vietnam flights</a></div>
+<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares into Hanoi and out of Da Nang for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=vietnam-itinerary-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Vietnam flights</a></div>
 
 **Crossing Hanoi is easier from the back of a Grab.** The app shows the price first. [A Vietnam eSIM](/go/yesim.html?s=vietnam-itinerary-hook) gets you one outside arrivals.
 

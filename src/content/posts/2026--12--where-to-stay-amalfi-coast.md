@@ -3,6 +3,7 @@ title: "Where to Stay on the Amalfi Coast on a Budget: Sorrento, Naples or Posit
 seoTitle: "Where to Stay on the Amalfi Coast on a Budget (Real Prices)"
 description: "Where to stay on the Amalfi Coast on a budget: Sorrento, Naples, Agerola, Amalfi and Positano ranked, with real hostel prices, bus, train and ferry fares."
 pubDate: "2026-12-23T16:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/where-to-stay-amalfi-coast.html"
 heroImage: "/images/italy-positano.jpg"
@@ -14,7 +15,7 @@ A dorm bed in Positano costs {{p:1}}. In Sorrento, 50 minutes away by bus, the c
 
 *Prices checked {{checked}} against Hostelworld (Sorrento, Naples, Agerola, Amalfi and Positano listings, lowest prices for upcoming dates, 23 December 2026), the Unico Campania SITA bus fares (Brikette's 2026 transport guide and Sorrento Insider), Citizen Daily Post and Gecko Routes (Circumvesuviana train), Blue Keys (Sorrento to Capri ferries, 2026) and positano.com (Positano ferries). All prices are in US dollars, converted at {{fx}}. Coast ferries run from April to October; book summer beds early.*
 
-<div class="inline-cta"><div><strong>Compare hostels in Sorrento, Naples and on the coast.</strong><span>Dorms, private rooms and real reviews.</span></div><a class="btn sun" href="/go/hostelworld.html?s=where-to-stay-amalfi-coast-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Amalfi Coast hostels</a></div>
+<div class="inline-cta"><div><strong>Compare hostels in Sorrento, Naples and on the coast.</strong><span>Dorms, private rooms and real reviews.</span></div><a class="btn sun" href="/go/hostelworld.html?s=where-to-stay-amalfi-coast-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Amalfi Coast hostels</a></div>
 
 ## The best areas at a glance
 

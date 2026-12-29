@@ -3,7 +3,7 @@ title: "Best All-Inclusive Resorts in the Caribbean 2027 (Splurge Picks)"
 seoTitle: "Best All-Inclusive Resorts in the Caribbean 2027: Splurge Picks"
 description: "The best all-inclusive resorts in the Caribbean for 2027: 8 open resorts with checked nightly prices, review scores, who each suits and cheapest months."
 pubDate: "2024-06-02T06:17:00Z"
-updatedDate: "2026-12-13T14:30:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Caribbean", "Splurge", "Mexico"]
 path: "/caribbean-all-inclusive-resorts.html"
 heroImage: "/images/caribbean-cayo-levantado.jpg"
@@ -15,7 +15,7 @@ Turquoise water, white sand and every meal already paid for: an all-inclusive we
 
 *Prices checked {{checked}} against Kayak (hotel pages with prices from October to December 2026), Magic Guides, Coconut Bay's own site and Expedia, with awards from Tripadvisor (via Acento and Travel Off Path) and TravelPulse, and resort news from Hyatt, Caribbean Journal and Travel Market Report. All prices are in US dollars, converted at {{fx}}; the Akumal price was quoted in Canadian dollars and converted at about C$1.44 to $1 (Trading Economics, 10 December).*
 
-<div class="inline-cta"><div><strong>Bahia Principe resorts are on sale for Dominican Republic, Mexico and Jamaica.</strong><span>Check prices for your dates before you book a splurge stay.</span></div><a class="btn sun" href="/go/bahia.html?s=caribbean-all-inclusive-resorts-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">See Bahia Principe resorts</a></div>
+<div class="inline-cta"><div><strong>Bahia Principe resorts are on sale for Dominican Republic, Mexico and Jamaica.</strong><span>Check prices for your dates before you book a splurge stay.</span></div><a class="btn sun" href="/go/bahia.html?s=caribbean-all-inclusive-resorts-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">See Bahia Principe resorts</a></div>
 
 ## What changed since our last guide
 
@@ -130,7 +130,7 @@ The Atlantic hurricane season runs from 1 June to 30 November, with the historic
 
 Five of the eight resorts are near Punta Cana (PUJ) or Cancún (CUN) airports; compare connections before you choose Saint Vincent or Saint Lucia. Jamaica has more seats than last year: over 1.3 million airline seats are secured for January to April 2027, up 23.5% (Travel Market Report). If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=caribbean-all-inclusive-resorts) checks whether you are owed compensation. For a cheaper trip, see our [Mexico trip cost guide](/mexico-trip-cost.html) and all our [splurge picks](/tags/splurge.html).
 
-<div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Punta Cana, Cancún or Montego Bay for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=caribbean-all-inclusive-resorts-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Caribbean flights</a></div>
+<div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Punta Cana, Cancún or Montego Bay for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=caribbean-all-inclusive-resorts-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Caribbean flights</a></div>
 
 **Resort wifi is good at the pool and gone at the gate.** For trips outside, [pick a Caribbean eSIM](/go/yesim.html?s=caribbean-all-inclusive-resorts-hook) before you fly.
 

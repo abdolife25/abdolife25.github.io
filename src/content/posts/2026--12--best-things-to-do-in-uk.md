@@ -3,7 +3,7 @@ title: "Best Things to Do in the UK 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in the UK 2027: Budget List, Real Prices"
 description: "The best things to do in the UK in 2027 with checked prices: free London museums, Stonehenge, Edinburgh Castle, Bath, York, Windsor and the Tower."
 pubDate: "2024-05-17T10:38:00Z"
-updatedDate: "2026-12-13T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "UK", "Europe"]
 path: "/best-things-to-do-in-uk.html"
 heroImage: "/images/uk-stonehenge.jpg"
@@ -15,7 +15,7 @@ Many of Britain's greatest museums, including the British Museum and the Nationa
 
 *Prices checked {{checked}} against Historic Royal Palaces, English Heritage, Historic Environment Scotland, the Roman Baths, Westminster Abbey, the Royal Collection Trust, York Minster, King's College, the National Trust, Big Bus Tours, GOV.UK, Explore London, Lonely Planet, Loudavým krokem, The World Was Here First, Edinburgh Tourism, Hostelz, Omio and the ALVA 2025 visitor figures. All prices are in US dollars, converted at {{fx}}. Where sources disagree, both prices are shown.*
 
-<div class="inline-cta"><div><strong>Cheap beds in London, Edinburgh and York.</strong><span>Compare hostels and budget rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=best-things-to-do-in-uk-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare UK hostels</a></div>
+<div class="inline-cta"><div><strong>Cheap beds in London, Edinburgh and York.</strong><span>Compare hostels and budget rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=best-things-to-do-in-uk-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare UK hostels</a></div>
 
 ## The best things to do in the UK, ranked by cost
 
@@ -69,7 +69,7 @@ The sights come from two places: the most-visited attractions in the ALVA (Assoc
 ![The standing stones of Stonehenge on Salisbury Plain](/images/uk-stonehenge.jpg)
 *Stonehenge, Wiltshire, England · Photo: [Diego Delso](https://commons.wikimedia.org/wiki/File:Stonehenge,_Condado_de_Wiltshire,_Inglaterra,_2014-08-12,_DD_18.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
-<div class="inline-cta"><div><strong>See London or Edinburgh from an open-top bus.</strong><span>Hop-on hop-off tickets that pass the Tower, Westminster and the Royal Mile in one ride.</span></div><a class="btn sun" href="/go/bigbus.html?s=best-things-to-do-in-uk-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">See Big Bus tours</a></div>
+<div class="inline-cta"><div><strong>See London or Edinburgh from an open-top bus.</strong><span>Hop-on hop-off tickets that pass the Tower, Westminster and the Royal Mile in one ride.</span></div><a class="btn sun" href="/go/bigbus.html?s=best-things-to-do-in-uk-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">See Big Bus tours</a></div>
 
 **8. Westminster Abbey.** Adults pay {{p:38}}, people over 65 and students {{p:39}}, children aged 6–17 {{p:40}}, and under-6s go free, according to Westminster Abbey. On a sample Monday in November 2026, sightseeing entry was 9:30–15:30. Attending a daily service costs nothing, but you see the church as a worshipper, not as a sightseer. The Abbey can close at short notice.
 

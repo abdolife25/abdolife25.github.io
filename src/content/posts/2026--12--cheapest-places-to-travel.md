@@ -3,7 +3,7 @@ title: "Cheapest Places to Travel in 2027: Real Daily Costs from Our Guides"
 seoTitle: "Cheapest Places to Travel in 2027: Real Daily Costs"
 description: "The cheapest places to travel in 2027, ranked by what a week really costs: {{rank:1.name}}, {{rank:2.name}} and {{rank:3.name}} lead. Flights excluded."
 pubDate: "2024-08-26T15:59:00Z"
-updatedDate: "2026-12-25T18:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel"]
 path: "/cheapest-places-to-travel.html"
 heroImage: "/images/nepal-patan-durbar-square.jpg"
@@ -15,7 +15,7 @@ Hostelworld's list of the cheapest countries to visit, updated in November 2026,
 
 *Prices checked {{checked}} against our own trip-cost guides and itineraries (each guide lists its sources, and their prices were checked between 17 November and 14 December 2026) and Hostelworld's cheapest-countries list (updated 5 November 2026). All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>Beds are the biggest cost on a tight budget.</strong><span>Compare hostel dorms and guesthouses in Kathmandu, Bangkok, Hanoi and Bali.</span></div><a class="btn sun" href="/go/hostelworld.html?s=cheapest-places-to-travel-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare cheap beds</a></div>
+<div class="inline-cta"><div><strong>Beds are the biggest cost on a tight budget.</strong><span>Compare hostel dorms and guesthouses in Kathmandu, Bangkok, Hanoi and Bali.</span></div><a class="btn sun" href="/go/hostelworld.html?s=cheapest-places-to-travel-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare cheap beds</a></div>
 
 ## The cheapest places to travel in 2027, ranked
 
@@ -157,7 +157,7 @@ Flights are not in any number above, and they often cost more than the whole wee
 
 If a long-haul flight with a connection is delayed or cancelled, you may be owed compensation; [Compensair](/go/compensair.html?s=cheapest-places-to-travel) checks your claim.
 
-<div class="inline-cta"><div><strong>Find a cheap flight first.</strong><span>The flight decides which of these places is cheapest for you.</span></div><a class="btn sun" href="/go/ovago.html?s=cheapest-places-to-travel-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Search flights</a></div>
+<div class="inline-cta"><div><strong>Find a cheap flight first.</strong><span>The flight decides which of these places is cheapest for you.</span></div><a class="btn sun" href="/go/ovago.html?s=cheapest-places-to-travel-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Search flights</a></div>
 
 **A cheap trip runs on ride apps, maps and bus times.** [Compare eSIM plans](/go/yesim.html?s=cheapest-places-to-travel-hook) for the countries on your list before you leave home.
 

@@ -75,7 +75,7 @@ const ld = [
           <p class="calc-help" data-help></p>
           {lines.map((l) => (
             <div class="cl" data-line={l.id}>
-              <div class="cl-h"><strong>{l.name}</strong>{l.link && <a data-link={l.id} href={goHref(l.link[0], 'calculator')} target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">{l.link[1]}</a>}</div>
+              <div class="cl-h"><strong>{l.name}</strong>{l.link && <a data-link={l.id} href={goHref(l.link[0], 'calculator')} target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">{l.link[1]}</a>}</div>
               <div class="cl-c">
                 <button type="button" class="ours" data-ours aria-pressed="false"><small>Our price</small><b data-our-val></b><span data-our-note></span></button>
                 <div class="mine"><label for={l.id}><small>My price, {l.unit}</small></label><span class="usd"><input id={l.id} type="number" min="0" step="any" inputmode="decimal" placeholder="Type yours"></span></div>
@@ -84,7 +84,7 @@ const ld = [
           ))}
         </fieldset>
         <fieldset><legend>Extras (optional)</legend>
-          {extras.map((l) => <div class="row"><label for={l.id}>{l.name}<small>USD, {l.unit}{l.link && <Fragment>. <a href={goHref(l.link[0], 'calculator')} target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">{l.link[1]}</a></Fragment>}</small></label><input id={l.id} type="number" min="0" step="any" inputmode="decimal" placeholder="0"></div>)}
+          {extras.map((l) => <div class="row"><label for={l.id}>{l.name}<small>USD, {l.unit}{l.link && <Fragment>. <a href={goHref(l.link[0], 'calculator')} target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">{l.link[1]}</a></Fragment>}</small></label><input id={l.id} type="number" min="0" step="any" inputmode="decimal" placeholder="0"></div>)}
           <div class="row"><label for="buf">Safety buffer, percent<small>For price changes and surprises</small></label><input id="buf" type="number" min="0" max="100" step="1" value="10" inputmode="numeric"></div>
         </fieldset>
         <a class="calc-bar" href="#calc-total"><span>Trip total</span><b data-bar-total></b></a>

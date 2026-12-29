@@ -15,7 +15,7 @@ Two famous museums in Florence cost {{p:1}} if you book both ahead. A day in Sie
 
 *Prices checked {{checked}} against uffizi.it, galleriaaccademiafirenze.it, duomo.firenze.it and florencetourism.org (cathedral passes), leaningtowerofpisa-guide.com and thingstodopisa.com (Pisa), tiqets.com (Siena), mytravelintuscany.com, omio.com and trip.com (trains and buses). All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>The Uffizi and the David need a time slot in high season.</strong><span>Compare Florence tickets and keep them on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=tuscany-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Florence tickets</a></div>
+<div class="inline-cta"><div><strong>The Uffizi and the David need a time slot in high season.</strong><span>Compare Florence tickets and keep them on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=tuscany-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Florence tickets</a></div>
 
 ## The best things to do in Florence and Tuscany, ranked by value
 
@@ -126,7 +126,7 @@ Morning: the cathedral, the baptistery doors and Piazza della Signoria (free). L
 
 Stay near **Santa Maria Novella** station if you plan day trips, or in the **Oltrarno**, across the river, for lower prices and better dinners. Compare [rooms in Florence](/go/h/florence.html?s=things-to-do-in-florence-tuscany) and, if the Florence price hurts, [rooms in Siena](/go/h/siena.html?s=things-to-do-in-florence-tuscany) (Booking.com). For a dorm bed, use the hostel list below.
 
-<div class="inline-cta"><div><strong>Florence dorms fill up first in May, June and September.</strong><span>Compare hostels in Florence, Siena and Pisa, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=tuscany-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Florence hostels</a></div>
+<div class="inline-cta"><div><strong>Florence dorms fill up first in May, June and September.</strong><span>Compare hostels in Florence, Siena and Pisa, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=tuscany-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Florence hostels</a></div>
 
 ## Common mistakes
 

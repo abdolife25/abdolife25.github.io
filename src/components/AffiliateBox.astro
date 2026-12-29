@@ -16,7 +16,7 @@ const offers = freeOf(offersFor(place, region), [...used, ...skip]).filter((o) =
           <strong>{o.headline}</strong>
           <span>{o.blurb}</span>
         </div>
-        <a class="btn" href={goHref(o.id, tag)} target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">{o.cta}</a>
+        <a class="btn" href={goHref(o.id, tag)} target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">{o.cta}</a>
       </li>
     ))}
   </ul>

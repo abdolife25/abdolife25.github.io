@@ -3,7 +3,7 @@ title: "Things to Do in Portugal's Centre & North: What Is Worth Your Money and 
 seoTitle: "Things to Do in Northern Portugal: Worth Your Money"
 description: "Things to do in northern Portugal in 2027 with real USD prices: Porto, Aveiro, Braga, Guimarães, Coimbra and the Douro, trains included. What to skip."
 pubDate: "2026-11-28T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Portugal", "Europe"]
 path: "/things-to-do-in-portugal-centre-north.html"
 heroImage: "/images/portugal-porto-ribeira-dusk.jpg"
@@ -13,7 +13,7 @@ heroImage: "/images/portugal-porto-ribeira-dusk.jpg"
 
 *Prices checked {{checked}} against CP train fares, the University of Coimbra's visitor page, Livraria Lello's ticket page and current day-trip guides. All prices are in US dollars, converted at {{fx}}.*
 
-<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Porto sights, Douro tours and Coimbra visits in advance and keep tickets on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=portugal-north-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Porto and North tickets</a></div>
+<div class="inline-cta"><div><strong>Skip the ticket queues.</strong><span>Book Porto sights, Douro tours and Coimbra visits in advance and keep tickets on your phone.</span></div><a class="btn sun" href="/go/tiqets.html?s=portugal-north-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Browse Porto and North tickets</a></div>
 
 ## The best things to do in Portugal's centre and north, ranked by value
 
@@ -69,7 +69,7 @@ heroImage: "/images/portugal-porto-ribeira-dusk.jpg"
 
 Morning: the train to Aveiro ({{p:39}}, {{p:40}} each way, about {{p:41}} return), then the canals on foot. Midday: a moliceiro ride ({{p:42}}, {{p:43}}) and a prato do dia lunch of about {{p:44}}. Afternoon: the bus or a taxi to Costa Nova for the striped houses and the beach. Return by train in the evening. That is about {{p:45}} for the basics, and one guide's estimate for the whole day, including extras such as the bus to Costa Nova, is {{p:46}}. For a bigger day, swap in Braga and Guimarães: about {{p:47}} in transport and about {{p:48}} in tickets.
 
-<div class="inline-cta"><div><strong>Cheap beds in Porto and the north.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=portugal-north-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Porto hostels</a></div>
+<div class="inline-cta"><div><strong>Cheap beds in Porto and the north.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=portugal-north-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Porto hostels</a></div>
 
 **This route hangs on two train times.** [A Portugal eSIM](/go/yesim.html?s=things-to-do-in-portugal-centre-north-hook) shows the next one if you stay for another glass.
 

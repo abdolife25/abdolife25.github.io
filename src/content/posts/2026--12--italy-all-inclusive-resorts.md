@@ -3,7 +3,7 @@ title: "All-Inclusive Resorts in Italy 2027: Splurge Picks Worth the Money"
 seoTitle: "All-Inclusive Resorts in Italy 2027: Splurge Picks, Real Prices"
 description: "All-inclusive resorts in Italy for 2027: which are truly all-inclusive, checked nightly prices, review scores, who each suits and the cheapest months."
 pubDate: "2024-06-10T13:34:00Z"
-updatedDate: "2026-12-14T09:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Italy", "Splurge"]
 path: "/italy-all-inclusive-resorts.html"
 heroImage: "/images/italy-cefalu.jpg"
@@ -15,7 +15,7 @@ All ten of the top-rated all-inclusive resorts in Italy on It's All Inclusive's 
 
 *Prices checked {{checked}} against It's All Inclusive (ranking last reviewed September 2026), Kayak (hotel pages with prices from October to December 2026), Mr & Mrs Smith, Luxuo, Pickyourtrail, CoopCulture, Italy's culture ministry and Expedia, with review scores from Kayak and Tripadvisor. All prices are in US dollars, converted at {{fx}}; euro prices are shown where a hotel or site quotes in euros.*
 
-<div class="inline-cta"><div><strong>Resort rates in Italy change by the week.</strong><span>Compare prices for your dates before you book a splurge stay.</span></div><a class="btn sun" href="/go/tripcom.html?s=italy-all-inclusive-resorts-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Italy resorts</a></div>
+<div class="inline-cta"><div><strong>Resort rates in Italy change by the week.</strong><span>Compare prices for your dates before you book a splurge stay.</span></div><a class="btn sun" href="/go/tripcom.html?s=italy-all-inclusive-resorts-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Italy resorts</a></div>
 
 ## What "all-inclusive" means in Italy
 
@@ -121,7 +121,7 @@ The cheapest months differ by resort: November at Verdura, March at Borgo Egnazi
 
 Four of the seven resorts are in Sicily: fly to Palermo for Cefalù, Himera and Grand Palladium, or to Palermo or Catania for Verdura and Selinunte. Fly to Bari for Borgo Egnazia and to Cagliari for Forte Village. If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=italy-all-inclusive-resorts) checks whether you are owed compensation. For a cheaper trip, see our [Italy trip cost guide](/italy-trip-cost.html) and all our [splurge picks](/tags/splurge.html).
 
-<div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Palermo, Catania, Bari or Cagliari for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=italy-all-inclusive-resorts-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Italy flights</a></div>
+<div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Palermo, Catania, Bari or Cagliari for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=italy-all-inclusive-resorts-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Italy flights</a></div>
 
 **The nearest town is often a bus ride away.** [An Italy eSIM](/go/yesim.html?s=italy-all-inclusive-resorts-hook) finds it, and dinner outside the resort.
 

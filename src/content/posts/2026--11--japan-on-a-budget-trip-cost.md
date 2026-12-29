@@ -3,7 +3,7 @@ title: "Japan Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Japan Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "Japan trip cost 2027: 7 days from as little as {{p:3}} (flights excluded). USD prices for hostels, food, bullet trains and the new JR Pass."
 pubDate: "2026-11-17T12:00:00Z"
-updatedDate: "2026-12-15T12:00:00Z"
+updatedDate: "2026-12-29T14:22:00Z"
 labels: ["Budget Travel", "Japan", "Asia"]
 path: "/japan-trip-cost.html"
 oldPath: "/2024/11/budget-friendly-7-day-japan-itinerary.html"
@@ -17,7 +17,7 @@ heroImage: "/images/japan-mount-fuji-chureito-pagoda.jpg"
 ![Mount Fuji rising behind the red Chureito Pagoda, Japan](/images/japan-mount-fuji-chureito-pagoda.jpg)
 *Mount Fuji and Chureito Pagoda, Fujiyoshida, Japan · Photo: [railgunbreaker](https://www.pexels.com/@railgunbreaker/) on [Pexels](https://www.pexels.com)*
 
-<div class="inline-cta"><div><strong>Cheapest beds in Japan are dorm beds.</strong><span>Compare hostels and low-cost private rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=japan-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Japan hostels</a></div>
+<div class="inline-cta"><div><strong>Cheapest beds in Japan are dorm beds.</strong><span>Compare hostels and low-cost private rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=japan-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Compare Japan hostels</a></div>
 
 ## Is Japan expensive?
 
@@ -50,7 +50,7 @@ This is the classic first-trip route: three nights in Tokyo, two in Kyoto, two i
 
 The Tokyo–Kyoto bullet train is about {{p:33}} for an unreserved seat and {{p:34}} reserved ({{p:35}} and {{p:36}}), and Kyoto to Osaka is a short, cheap rapid-train ride of a few hundred yen. Your biggest savings are the bed and the food: dorms and convenience stores or ramen and conveyor-belt sushi shops hold daily spending down without feeling like sacrifice.
 
-<div class="inline-cta"><div><strong>Land with data, skip the airport SIM queue.</strong><span>Install a Japan eSIM before you fly.</span></div><a class="btn sun" href="/go/yesim.html?s=japan-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Get a Japan eSIM</a></div>
+<div class="inline-cta"><div><strong>Land with data, skip the airport SIM queue.</strong><span>Install a Japan eSIM before you fly.</span></div><a class="btn sun" href="/go/yesim.html?s=japan-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Get a Japan eSIM</a></div>
 
 ### The route, day by day
 
@@ -91,7 +91,7 @@ Mid-January to early March is the cheapest stretch, after New Year and before ch
 
 Most of your budget is the flight, so check fares from your own airport before anything else. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you compare destinations by total cost, and the Budget Radar is where we will list fare drops when it launches. For a wider view, browse the [Asia guides](/tags/asia.html).
 
-<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=japan-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Japan flights</a></div>
+<div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=japan-inline" target="_blank" rel="sponsored nofollow noopener" data-astro-reload data-astro-prefetch="false">Check Japan flights</a></div>
 
 ## Frequently asked questions
 
