@@ -3,7 +3,7 @@ title: "Things to Do in Valencia and Alicante: What Is Free and What Is Worth Pa
 seoTitle: "Things to Do in Valencia and Alicante: Real Prices (2027)"
 description: "Things to do in Valencia, Alicante and the Costa Blanca with real prices: free sights, City of Arts and Sciences, Albufera boats, castles and day trips."
 pubDate: "2026-12-24T12:00:00Z"
-updatedDate: "2026-12-29T14:22:00Z"
+updatedDate: "2026-12-29T15:02:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/things-to-do-in-valencia-alicante.html"
 heroImage: "/images/valencia-city-of-arts.jpg"

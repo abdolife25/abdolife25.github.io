@@ -3,7 +3,7 @@ title: "Thailand Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excluded)"
 seoTitle: "Thailand Trip Cost 2027: 7 Days From About {{p:2}}"
 description: "Thailand trip cost 2027: 7 days in Bangkok and Chiang Mai from about {{p:3}} tight or {{p:4}} mid-range, with real hostel, food, train and temple prices."
 pubDate: "2026-12-23T17:00:00Z"
-updatedDate: "2026-12-29T14:22:00Z"
+updatedDate: "2026-12-29T15:02:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/thailand-trip-cost.html"
 heroImage: "/images/thailand-grand-palace.jpg"

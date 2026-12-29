@@ -3,7 +3,7 @@ title: "Best Things to Do in Vietnam 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Vietnam 2027: Budget List, Real Prices"
 description: "The best things to do in Vietnam in 2027 with checked prices: Hanoi, Ha Long Bay, Ninh Binh, Hue, Hoi An, Phong Nha and Cu Chi, from street food up."
 pubDate: "2024-09-05T18:02:00Z"
-updatedDate: "2026-12-29T14:22:00Z"
+updatedDate: "2026-12-29T15:02:00Z"
 labels: ["Budget Travel", "Vietnam", "Asia"]
 path: "/best-things-to-do-in-vietnam.html"
 heroImage: "/images/vietnam-ha-long-bay.jpg"

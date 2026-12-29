@@ -3,7 +3,7 @@ title: "Things to Do in Rome: What Is Worth Your Money and What Is Not"
 seoTitle: "Free Things to Do in Rome and What Is Worth Paying For (2027)"
 description: "Free things to do in Rome, the tickets worth buying, 2027 prices for the Vatican and Colosseum, and a 3-day plan that uses the free days."
 pubDate: "2026-12-29T08:00:00Z"
-updatedDate: "2026-12-29T08:00:00Z"
+updatedDate: "2026-12-29T15:02:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/things-to-do-in-rome.html"
 heroImage: "/images/rome-colosseum-exterior.jpg"

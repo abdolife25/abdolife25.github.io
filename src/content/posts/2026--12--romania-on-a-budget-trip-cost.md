@@ -3,7 +3,7 @@ title: "Things to Do in Romania 2027: A 7-Day Itinerary with Real Costs"
 seoTitle: "Things to Do in Romania 2027: 7-Day Itinerary and Costs"
 description: "Things to do in Romania on a 7-day itinerary: Bucharest, Brașov, Peleș and Bran castles, Sighișoara, with checked prices from about {{p:1}} (flights extra)."
 pubDate: "2024-10-15T21:01:00Z"
-updatedDate: "2026-12-29T14:22:00Z"
+updatedDate: "2026-12-29T15:02:00Z"
 labels: ["Budget Travel", "Romania", "Europe"]
 path: "/romania-trip-cost.html"
 heroImage: "/images/romania-peles-castle-sinaia.jpg"

@@ -3,7 +3,7 @@ title: "Villa Rental Croatia 2027: Villas Worth a Splurge, With Real Prices"
 seoTitle: "Villa Rental Croatia 2027: Splurge Villas With Real Prices"
 description: "Villa rental in Croatia for 2027: checked nightly prices for pool villas in Istria, Brač, Hvar and Dubrovnik, deposits, extra fees and how to avoid scams."
 pubDate: "2024-05-22T17:47:00Z"
-updatedDate: "2026-12-29T14:22:00Z"
+updatedDate: "2026-12-29T15:02:00Z"
 labels: ["Croatia", "Splurge", "Europe"]
 path: "/croatia-villa-rental.html"
 heroImage: "/images/croatia-stari-grad-hvar.jpg"

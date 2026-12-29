@@ -3,7 +3,7 @@ title: "Vietnam Itinerary on a Budget: 7 Days with Real Costs (2027)"
 seoTitle: "Vietnam Itinerary 2027: 7 Days on a Budget with Real Costs"
 description: "A 7-day Vietnam itinerary for 2027: Hanoi, Ha Long Bay, Ninh Binh, Hue and Hoi An, with checked prices for beds, buses, trains and tickets in US dollars."
 pubDate: "2024-10-27T20:13:00Z"
-updatedDate: "2026-12-29T14:22:00Z"
+updatedDate: "2026-12-29T15:02:00Z"
 labels: ["Budget Travel", "Vietnam", "Asia"]
 path: "/vietnam-itinerary.html"
 heroImage: "/images/vietnam-japanese-bridge-hoi-an.jpg"

@@ -3,7 +3,7 @@ title: "Where to Stay in Krabi and the Andaman Islands on a Budget: Best Areas a
 seoTitle: "Where to Stay in Krabi on a Budget: Ao Nang, Railay, Phi Phi, Lanta"
 description: "Where to stay in Krabi on a budget: Ao Nang, Krabi Town, Railay, Koh Phi Phi and Koh Lanta ranked, with real hostel prices, boat fares and who each suits."
 pubDate: "2026-12-22T16:00:00Z"
-updatedDate: "2026-12-29T14:22:00Z"
+updatedDate: "2026-12-29T15:02:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/where-to-stay-krabi.html"
 heroImage: "/images/krabi-limestone-cliff.jpg"

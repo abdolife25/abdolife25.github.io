@@ -3,7 +3,7 @@ title: "Cambodia Itinerary 2027: Things to Do, Angkor Wat Tickets and Real Costs
 seoTitle: "Cambodia Itinerary 2027: Angkor Wat Tickets and Real Costs"
 description: "A 7-day Cambodia itinerary: Phnom Penh, Siem Reap and the Angkor temples, with Angkor Wat ticket prices and checked costs from about {{p:12}} a day."
 pubDate: "2024-09-20T16:35:00Z"
-updatedDate: "2026-12-29T14:22:00Z"
+updatedDate: "2026-12-29T15:02:00Z"
 labels: ["Budget Travel", "Cambodia", "Asia"]
 path: "/cambodia-itinerary.html"
 heroImage: "/images/cambodia-angkor-wat.jpg"

@@ -3,7 +3,7 @@ title: "Where to Stay on the Amalfi Coast on a Budget: Sorrento, Naples or Posit
 seoTitle: "Where to Stay on the Amalfi Coast on a Budget (Real Prices)"
 description: "Where to stay on the Amalfi Coast on a budget: Sorrento, Naples, Agerola, Amalfi and Positano ranked, with real hostel prices, bus, train and ferry fares."
 pubDate: "2026-12-23T16:00:00Z"
-updatedDate: "2026-12-29T14:22:00Z"
+updatedDate: "2026-12-29T15:02:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/where-to-stay-amalfi-coast.html"
 heroImage: "/images/italy-positano.jpg"

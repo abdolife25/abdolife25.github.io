@@ -3,7 +3,7 @@ title: "Portugal Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Portugal Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "What a Portugal trip really costs: 7 days from about {{p:3}} (flights excluded), with hostel and hotel prices, food, trains, Sintra and Algarve costs."
 pubDate: "2026-11-18T12:00:00Z"
-updatedDate: "2026-12-29T14:22:00Z"
+updatedDate: "2026-12-29T15:02:00Z"
 labels: ["Budget Travel", "Portugal", "Europe"]
 path: "/portugal-trip-cost.html"
 heroImage: "/images/portugal-pena-palace-sintra.jpg"
@@ -73,7 +73,7 @@ Take the train from Porto to Lisbon (about 3 hours on the Alfa Pendular). Booked
 
 #### Days 5–6: Lagos and the Algarve
 
-Take an Intercidades train from Lisbon to Faro (about 3 hours 40 minutes), then a regional train to Lagos (about 1 hour 45 minutes). Booked ahead, the Lisbon–Faro leg was about {{p:59}}, with a full fare of about {{p:60}}, and the Faro–Lagos train is about {{p:61}}. Lagos is a budget Algarve base: dorms around {{p:62}}, a beer about {{p:63}} and a local bus ride {{p:64}}. For beaches beyond the bus lines, [compare a one-day car](/go/getrentacar.html?s=portugal-trip-cost-car). It is a long day, so plan it as your transfer day. Spend the next day on the beaches and cliff paths, which are free, and compare boat trips to the caves before booking.
+Take an Intercidades train from Lisbon to Faro (about 3 hours 40 minutes), then a regional train to Lagos (about 1 hour 45 minutes). Booked ahead, the Lisbon–Faro leg was about {{p:59}}, with a full fare of about {{p:60}}, and the Faro–Lagos train is about {{p:61}}. Lagos is a budget Algarve base: dorms around {{p:62}}, a beer about {{p:63}} and a local bus ride {{p:64}}. It is a long day, so plan it as your transfer day. Spend the next day on the beaches and cliff paths, which are free, and compare boat trips to the caves before booking. For beaches beyond the bus lines, [compare a one-day car](/go/getrentacar.html?s=portugal-trip-cost-car).
 
 ![Golden sandstone sea stacks and cliffs rising from turquoise water near Lagos in the Algarve](/images/portugal-lagos-ponta-da-piedade.jpg)
 *Ponta da Piedade, Lagos, Algarve, Portugal · Photo: [clickerhappy](https://www.pexels.com/photo/3807/) on [Pexels](https://www.pexels.com)*
