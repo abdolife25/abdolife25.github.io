@@ -6,7 +6,42 @@
    37880956,
    39468469
   ],
-  "prefix": "pxro-trevi"
+  "prefix": "pxro-trevi",
+  "results": [
+   {
+    "file": "photo-candidates/pxro-trevi-1.jpg",
+    "source": "pexels",
+    "pexels": 39375516,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/39375516/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxro-trevi-2.jpg",
+    "source": "pexels",
+    "pexels": 37880958,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37880958/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxro-trevi-3.jpg",
+    "source": "pexels",
+    "pexels": 37880956,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37880956/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxro-trevi-4.jpg",
+    "source": "pexels",
+    "pexels": 39468469,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/39468469/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -15,7 +50,42 @@
    40823874,
    8761426
   ],
-  "prefix": "pxro-vatican"
+  "prefix": "pxro-vatican",
+  "results": [
+   {
+    "file": "photo-candidates/pxro-vatican-1.jpg",
+    "source": "pexels",
+    "pexels": 36559717,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36559717/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxro-vatican-2.jpg",
+    "source": "pexels",
+    "pexels": 40491158,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/40491158/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxro-vatican-3.jpg",
+    "source": "pexels",
+    "pexels": 40823874,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/40823874/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxro-vatican-4.jpg",
+    "source": "pexels",
+    "pexels": 8761426,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/8761426/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -24,14 +94,68 @@
    35839690,
    37890608
   ],
-  "prefix": "pxro-forum"
+  "prefix": "pxro-forum",
+  "results": [
+   {
+    "file": "photo-candidates/pxro-forum-1.jpg",
+    "source": "pexels",
+    "pexels": 36635789,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36635789/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxro-forum-2.jpg",
+    "source": "pexels",
+    "pexels": 38514827,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38514827/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxro-forum-3.jpg",
+    "source": "pexels",
+    "pexels": 35839690,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/35839690/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxro-forum-4.jpg",
+    "source": "pexels",
+    "pexels": 37890608,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37890608/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
    16240685,
    28802625
   ],
-  "prefix": "pxro-appia"
+  "prefix": "pxro-appia",
+  "results": [
+   {
+    "file": "photo-candidates/pxro-appia-1.jpg",
+    "source": "pexels",
+    "pexels": 16240685,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/16240685/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxro-appia-2.jpg",
+    "source": "pexels",
+    "pexels": 28802625,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/28802625/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -40,7 +164,34 @@
    19976932,
    36414418
   ],
-  "prefix": "pxfl-duomo"
+  "prefix": "pxfl-duomo",
+  "results": [
+   {
+    "file": "photo-candidates/pxfl-duomo-1.jpg",
+    "source": "pexels",
+    "pexels": 34832325,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34832325/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-duomo-2.jpg",
+    "source": "pexels",
+    "pexels": 19976932,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/19976932/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-duomo-3.jpg",
+    "source": "pexels",
+    "pexels": 36414418,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36414418/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -49,7 +200,42 @@
    41086498,
    41065219
   ],
-  "prefix": "pxfl-vecchio"
+  "prefix": "pxfl-vecchio",
+  "results": [
+   {
+    "file": "photo-candidates/pxfl-vecchio-1.jpg",
+    "source": "pexels",
+    "pexels": 39853551,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/39853551/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-vecchio-2.jpg",
+    "source": "pexels",
+    "pexels": 41563048,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/41563048/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-vecchio-3.jpg",
+    "source": "pexels",
+    "pexels": 41086498,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/41086498/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-vecchio-4.jpg",
+    "source": "pexels",
+    "pexels": 41065219,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/41065219/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -58,7 +244,42 @@
    30018173,
    27659795
   ],
-  "prefix": "pxfl-orcia"
+  "prefix": "pxfl-orcia",
+  "results": [
+   {
+    "file": "photo-candidates/pxfl-orcia-1.jpg",
+    "source": "pexels",
+    "pexels": 38440306,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38440306/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-orcia-2.jpg",
+    "source": "pexels",
+    "pexels": 27377438,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/27377438/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-orcia-3.jpg",
+    "source": "pexels",
+    "pexels": 30018173,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30018173/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-orcia-4.jpg",
+    "source": "pexels",
+    "pexels": 27659795,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/27659795/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -67,7 +288,42 @@
    34266739,
    38478799
   ],
-  "prefix": "pxfl-gimignano"
+  "prefix": "pxfl-gimignano",
+  "results": [
+   {
+    "file": "photo-candidates/pxfl-gimignano-1.jpg",
+    "source": "pexels",
+    "pexels": 31237240,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/31237240/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-gimignano-2.jpg",
+    "source": "pexels",
+    "pexels": 36483990,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36483990/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-gimignano-3.jpg",
+    "source": "pexels",
+    "pexels": 34266739,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34266739/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-gimignano-4.jpg",
+    "source": "pexels",
+    "pexels": 38478799,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38478799/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -76,7 +332,42 @@
    18819300,
    30313101
   ],
-  "prefix": "pxfl-lucca"
+  "prefix": "pxfl-lucca",
+  "results": [
+   {
+    "file": "photo-candidates/pxfl-lucca-1.jpg",
+    "source": "pexels",
+    "pexels": 41920183,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/41920183/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-lucca-2.jpg",
+    "source": "pexels",
+    "pexels": 36520294,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36520294/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-lucca-3.jpg",
+    "source": "pexels",
+    "pexels": 18819300,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/18819300/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-lucca-4.jpg",
+    "source": "pexels",
+    "pexels": 30313101,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30313101/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -85,7 +376,42 @@
    33739150,
    30910816
   ],
-  "prefix": "pxfl-signoria"
+  "prefix": "pxfl-signoria",
+  "results": [
+   {
+    "file": "photo-candidates/pxfl-signoria-1.jpg",
+    "source": "pexels",
+    "pexels": 31700261,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/31700261/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-signoria-2.jpg",
+    "source": "pexels",
+    "pexels": 39965018,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/39965018/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-signoria-3.jpg",
+    "source": "pexels",
+    "pexels": 33739150,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/33739150/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxfl-signoria-4.jpg",
+    "source": "pexels",
+    "pexels": 30910816,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30910816/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -94,7 +420,42 @@
    39037138,
    34119028
   ],
-  "prefix": "pxpu-alberobello"
+  "prefix": "pxpu-alberobello",
+  "results": [
+   {
+    "file": "photo-candidates/pxpu-alberobello-1.jpg",
+    "source": "pexels",
+    "pexels": 38788221,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38788221/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-alberobello-2.jpg",
+    "source": "pexels",
+    "pexels": 36645012,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36645012/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-alberobello-3.jpg",
+    "source": "pexels",
+    "pexels": 39037138,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/39037138/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-alberobello-4.jpg",
+    "source": "pexels",
+    "pexels": 34119028,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34119028/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -103,7 +464,42 @@
    40628262,
    37895098
   ],
-  "prefix": "pxpu-polignano"
+  "prefix": "pxpu-polignano",
+  "results": [
+   {
+    "file": "photo-candidates/pxpu-polignano-1.jpg",
+    "source": "pexels",
+    "pexels": 30433342,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30433342/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-polignano-2.jpg",
+    "source": "pexels",
+    "pexels": 34485645,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34485645/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-polignano-3.jpg",
+    "source": "pexels",
+    "pexels": 40628262,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/40628262/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-polignano-4.jpg",
+    "source": "pexels",
+    "pexels": 37895098,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37895098/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -111,7 +507,34 @@
    36817352,
    30433331
   ],
-  "prefix": "pxpu-bari"
+  "prefix": "pxpu-bari",
+  "results": [
+   {
+    "file": "photo-candidates/pxpu-bari-1.jpg",
+    "source": "pexels",
+    "pexels": 12464243,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/12464243/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-bari-2.jpg",
+    "source": "pexels",
+    "pexels": 36817352,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36817352/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-bari-3.jpg",
+    "source": "pexels",
+    "pexels": 30433331,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30433331/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -119,7 +542,34 @@
    35537126,
    37190946
   ],
-  "prefix": "pxpu-matera"
+  "prefix": "pxpu-matera",
+  "results": [
+   {
+    "file": "photo-candidates/pxpu-matera-1.jpg",
+    "source": "pexels",
+    "pexels": 37190929,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37190929/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-matera-2.jpg",
+    "source": "pexels",
+    "pexels": 35537126,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/35537126/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-matera-3.jpg",
+    "source": "pexels",
+    "pexels": 37190946,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37190946/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -128,7 +578,42 @@
    29794332,
    30007398
   ],
-  "prefix": "pxpu-lecce"
+  "prefix": "pxpu-lecce",
+  "results": [
+   {
+    "file": "photo-candidates/pxpu-lecce-1.jpg",
+    "source": "pexels",
+    "pexels": 30007417,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30007417/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-lecce-2.jpg",
+    "source": "pexels",
+    "pexels": 30007413,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30007413/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-lecce-3.jpg",
+    "source": "pexels",
+    "pexels": 29794332,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/29794332/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-lecce-4.jpg",
+    "source": "pexels",
+    "pexels": 30007398,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30007398/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -136,7 +621,34 @@
    36772895,
    31300691
   ],
-  "prefix": "pxpu-ostuni"
+  "prefix": "pxpu-ostuni",
+  "results": [
+   {
+    "file": "photo-candidates/pxpu-ostuni-1.jpg",
+    "source": "pexels",
+    "pexels": 37971528,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37971528/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-ostuni-2.jpg",
+    "source": "pexels",
+    "pexels": 36772895,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36772895/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-ostuni-3.jpg",
+    "source": "pexels",
+    "pexels": 31300691,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/31300691/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -145,20 +657,85 @@
    36817403,
    37971543
   ],
-  "prefix": "pxpu-locorotondo"
+  "prefix": "pxpu-locorotondo",
+  "results": [
+   {
+    "file": "photo-candidates/pxpu-locorotondo-1.jpg",
+    "source": "pexels",
+    "pexels": 30433322,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30433322/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-locorotondo-2.jpg",
+    "source": "pexels",
+    "pexels": 30433272,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30433272/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-locorotondo-3.jpg",
+    "source": "pexels",
+    "pexels": 36817403,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36817403/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-locorotondo-4.jpg",
+    "source": "pexels",
+    "pexels": 37971543,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37971543/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
    27633927,
    6614742
   ],
-  "prefix": "pxpu-otranto"
+  "prefix": "pxpu-otranto",
+  "results": [
+   {
+    "file": "photo-candidates/pxpu-otranto-1.jpg",
+    "source": "pexels",
+    "pexels": 27633927,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/27633927/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-otranto-2.jpg",
+    "source": "pexels",
+    "pexels": 6614742,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/6614742/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
    36817356
   ],
-  "prefix": "pxpu-castel"
+  "prefix": "pxpu-castel",
+  "results": [
+   {
+    "file": "photo-candidates/pxpu-castel-1.jpg",
+    "source": "pexels",
+    "pexels": 36817356,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36817356/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -166,7 +743,34 @@
    29450150,
    9000626
   ],
-  "prefix": "pxpu-vieste"
+  "prefix": "pxpu-vieste",
+  "results": [
+   {
+    "file": "photo-candidates/pxpu-vieste-1.jpg",
+    "source": "pexels",
+    "pexels": 8645059,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/8645059/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-vieste-2.jpg",
+    "source": "pexels",
+    "pexels": 29450150,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/29450150/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxpu-vieste-3.jpg",
+    "source": "pexels",
+    "pexels": 9000626,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/9000626/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -175,7 +779,42 @@
    27348437,
    14902909
   ],
-  "prefix": "pxba-sagrada"
+  "prefix": "pxba-sagrada",
+  "results": [
+   {
+    "file": "photo-candidates/pxba-sagrada-1.jpg",
+    "source": "pexels",
+    "pexels": 12809589,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/12809589/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-sagrada-2.jpg",
+    "source": "pexels",
+    "pexels": 30823574,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30823574/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-sagrada-3.jpg",
+    "source": "pexels",
+    "pexels": 27348437,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/27348437/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-sagrada-4.jpg",
+    "source": "pexels",
+    "pexels": 14902909,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/14902909/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -184,7 +823,42 @@
    41740426,
    31869325
   ],
-  "prefix": "pxba-gothic"
+  "prefix": "pxba-gothic",
+  "results": [
+   {
+    "file": "photo-candidates/pxba-gothic-1.jpg",
+    "source": "pexels",
+    "pexels": 41579470,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/41579470/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-gothic-2.jpg",
+    "source": "pexels",
+    "pexels": 41579466,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/41579466/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-gothic-3.jpg",
+    "source": "pexels",
+    "pexels": 41740426,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/41740426/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-gothic-4.jpg",
+    "source": "pexels",
+    "pexels": 31869325,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/31869325/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -193,7 +867,42 @@
    5350999,
    15792155
   ],
-  "prefix": "pxba-bunkers"
+  "prefix": "pxba-bunkers",
+  "results": [
+   {
+    "file": "photo-candidates/pxba-bunkers-1.jpg",
+    "source": "pexels",
+    "pexels": 38611516,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38611516/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-bunkers-2.jpg",
+    "source": "pexels",
+    "pexels": 35582095,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/35582095/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-bunkers-3.jpg",
+    "source": "pexels",
+    "pexels": 5350999,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/5350999/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-bunkers-4.jpg",
+    "source": "pexels",
+    "pexels": 15792155,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/15792155/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -202,7 +911,42 @@
    6446807,
    14513877
   ],
-  "prefix": "pxba-montjuic"
+  "prefix": "pxba-montjuic",
+  "results": [
+   {
+    "file": "photo-candidates/pxba-montjuic-1.jpg",
+    "source": "pexels",
+    "pexels": 18803552,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/18803552/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-montjuic-2.jpg",
+    "source": "pexels",
+    "pexels": 34986803,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34986803/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-montjuic-3.jpg",
+    "source": "pexels",
+    "pexels": 6446807,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/6446807/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-montjuic-4.jpg",
+    "source": "pexels",
+    "pexels": 14513877,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/14513877/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -210,7 +954,34 @@
    34998182,
    34998186
   ],
-  "prefix": "pxba-beach"
+  "prefix": "pxba-beach",
+  "results": [
+   {
+    "file": "photo-candidates/pxba-beach-1.jpg",
+    "source": "pexels",
+    "pexels": 34998188,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34998188/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-beach-2.jpg",
+    "source": "pexels",
+    "pexels": 34998182,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34998182/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-beach-3.jpg",
+    "source": "pexels",
+    "pexels": 34998186,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34998186/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -219,7 +990,42 @@
    38543451,
    38162512
   ],
-  "prefix": "pxba-guell"
+  "prefix": "pxba-guell",
+  "results": [
+   {
+    "file": "photo-candidates/pxba-guell-1.jpg",
+    "source": "pexels",
+    "pexels": 35792730,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/35792730/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-guell-2.jpg",
+    "source": "pexels",
+    "pexels": 27278819,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/27278819/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-guell-3.jpg",
+    "source": "pexels",
+    "pexels": 38543451,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38543451/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-guell-4.jpg",
+    "source": "pexels",
+    "pexels": 38162512,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38162512/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -228,7 +1034,42 @@
    32422815,
    40539428
   ],
-  "prefix": "pxba-montserrat"
+  "prefix": "pxba-montserrat",
+  "results": [
+   {
+    "file": "photo-candidates/pxba-montserrat-1.jpg",
+    "source": "pexels",
+    "pexels": 33619716,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/33619716/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-montserrat-2.jpg",
+    "source": "pexels",
+    "pexels": 40287192,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/40287192/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-montserrat-3.jpg",
+    "source": "pexels",
+    "pexels": 32422815,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/32422815/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-montserrat-4.jpg",
+    "source": "pexels",
+    "pexels": 40539428,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/40539428/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -237,14 +1078,68 @@
    41080030,
    12809591
   ],
-  "prefix": "pxba-batllo"
+  "prefix": "pxba-batllo",
+  "results": [
+   {
+    "file": "photo-candidates/pxba-batllo-1.jpg",
+    "source": "pexels",
+    "pexels": 41667963,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/41667963/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-batllo-2.jpg",
+    "source": "pexels",
+    "pexels": 40778026,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/40778026/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-batllo-3.jpg",
+    "source": "pexels",
+    "pexels": 41080030,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/41080030/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-batllo-4.jpg",
+    "source": "pexels",
+    "pexels": 12809591,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/12809591/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
    17590503,
    17590492
   ],
-  "prefix": "pxba-mila"
+  "prefix": "pxba-mila",
+  "results": [
+   {
+    "file": "photo-candidates/pxba-mila-1.jpg",
+    "source": "pexels",
+    "pexels": 17590503,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/17590503/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxba-mila-2.jpg",
+    "source": "pexels",
+    "pexels": 17590492,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/17590492/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -253,7 +1148,42 @@
    40188434,
    34186468
   ],
-  "prefix": "pxbq-gaztelugatxe"
+  "prefix": "pxbq-gaztelugatxe",
+  "results": [
+   {
+    "file": "photo-candidates/pxbq-gaztelugatxe-1.jpg",
+    "source": "pexels",
+    "pexels": 40953768,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/40953768/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-gaztelugatxe-2.jpg",
+    "source": "pexels",
+    "pexels": 40188437,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/40188437/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-gaztelugatxe-3.jpg",
+    "source": "pexels",
+    "pexels": 40188434,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/40188434/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-gaztelugatxe-4.jpg",
+    "source": "pexels",
+    "pexels": 34186468,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34186468/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -261,7 +1191,34 @@
    18551395,
    38001740
   ],
-  "prefix": "pxbq-concha"
+  "prefix": "pxbq-concha",
+  "results": [
+   {
+    "file": "photo-candidates/pxbq-concha-1.jpg",
+    "source": "pexels",
+    "pexels": 32302296,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/32302296/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-concha-2.jpg",
+    "source": "pexels",
+    "pexels": 18551395,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/18551395/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-concha-3.jpg",
+    "source": "pexels",
+    "pexels": 38001740,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38001740/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -269,7 +1226,34 @@
    17836613,
    6917309
   ],
-  "prefix": "pxbq-casco"
+  "prefix": "pxbq-casco",
+  "results": [
+   {
+    "file": "photo-candidates/pxbq-casco-1.jpg",
+    "source": "pexels",
+    "pexels": 16906007,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/16906007/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-casco-2.jpg",
+    "source": "pexels",
+    "pexels": 17836613,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/17836613/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-casco-3.jpg",
+    "source": "pexels",
+    "pexels": 6917309,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/6917309/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -278,7 +1262,42 @@
    31748326,
    37443008
   ],
-  "prefix": "pxbq-guggenheim"
+  "prefix": "pxbq-guggenheim",
+  "results": [
+   {
+    "file": "photo-candidates/pxbq-guggenheim-1.jpg",
+    "source": "pexels",
+    "pexels": 40494394,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/40494394/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-guggenheim-2.jpg",
+    "source": "pexels",
+    "pexels": 40834440,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/40834440/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-guggenheim-3.jpg",
+    "source": "pexels",
+    "pexels": 31748326,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/31748326/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-guggenheim-4.jpg",
+    "source": "pexels",
+    "pexels": 37443008,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37443008/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -287,14 +1306,68 @@
    13820865,
    35657629
   ],
-  "prefix": "pxbq-covadonga"
+  "prefix": "pxbq-covadonga",
+  "results": [
+   {
+    "file": "photo-candidates/pxbq-covadonga-1.jpg",
+    "source": "pexels",
+    "pexels": 35657634,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/35657634/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-covadonga-2.jpg",
+    "source": "pexels",
+    "pexels": 35657635,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/35657635/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-covadonga-3.jpg",
+    "source": "pexels",
+    "pexels": 13820865,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/13820865/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-covadonga-4.jpg",
+    "source": "pexels",
+    "pexels": 35657629,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/35657629/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
    20350238,
    5462652
   ],
-  "prefix": "pxbq-catedrales"
+  "prefix": "pxbq-catedrales",
+  "results": [
+   {
+    "file": "photo-candidates/pxbq-catedrales-1.jpg",
+    "source": "pexels",
+    "pexels": 20350238,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/20350238/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-catedrales-2.jpg",
+    "source": "pexels",
+    "pexels": 5462652,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/5462652/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -303,20 +1376,85 @@
    14151003,
    40148081
   ],
-  "prefix": "pxbq-vizcaya"
+  "prefix": "pxbq-vizcaya",
+  "results": [
+   {
+    "file": "photo-candidates/pxbq-vizcaya-1.jpg",
+    "source": "pexels",
+    "pexels": 40184678,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/40184678/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-vizcaya-2.jpg",
+    "source": "pexels",
+    "pexels": 40184664,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/40184664/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-vizcaya-3.jpg",
+    "source": "pexels",
+    "pexels": 14151003,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/14151003/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-vizcaya-4.jpg",
+    "source": "pexels",
+    "pexels": 40148081,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/40148081/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
    38149941,
    38323522
   ],
-  "prefix": "pxbq-santillana"
+  "prefix": "pxbq-santillana",
+  "results": [
+   {
+    "file": "photo-candidates/pxbq-santillana-1.jpg",
+    "source": "pexels",
+    "pexels": 38149941,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38149941/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-santillana-2.jpg",
+    "source": "pexels",
+    "pexels": 38323522,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38323522/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
    14423261
   ],
-  "prefix": "pxbq-hondarribia"
+  "prefix": "pxbq-hondarribia",
+  "results": [
+   {
+    "file": "photo-candidates/pxbq-hondarribia-1.jpg",
+    "source": "pexels",
+    "pexels": 14423261,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/14423261/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -324,6 +1462,33 @@
    32483014,
    21550693
   ],
-  "prefix": "pxbq-vitoria"
+  "prefix": "pxbq-vitoria",
+  "results": [
+   {
+    "file": "photo-candidates/pxbq-vitoria-1.jpg",
+    "source": "pexels",
+    "pexels": 35499248,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/35499248/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-vitoria-2.jpg",
+    "source": "pexels",
+    "pexels": 32483014,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/32483014/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/pxbq-vitoria-3.jpg",
+    "source": "pexels",
+    "pexels": 21550693,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/21550693/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  }
 ]
