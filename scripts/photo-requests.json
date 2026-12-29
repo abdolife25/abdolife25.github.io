@@ -3,60 +3,300 @@
   "search": "Alberobello trulli Rione Monti",
   "prefix": "w6pu-alberobello",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/w6pu-alberobello-1.jpg",
+    "source": "commons",
+    "author": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alberobello_-_Trulli_del_Rione_Monti_-_03.jpg",
+    "alt": "Alberobello (Apulia, Italy) - Rione Monti neighborhood - Trulli roofs",
+    "title": "File:Alberobello - Trulli del Rione Monti - 03.jpg"
+   },
+   {
+    "file": "photo-candidates/w6pu-alberobello-2.jpg",
+    "source": "commons",
+    "author": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alberobello_-_Trulli_del_Rione_Monti_-_10.jpg",
+    "alt": "Alberobello (Apulia, Italy) - Rione Monti neighborhood - Trulli converted into a souvenir shop, via Monte Nero",
+    "title": "File:Alberobello - Trulli del Rione Monti - 10.jpg"
+   },
+   {
+    "file": "photo-candidates/w6pu-alberobello-3.jpg",
+    "source": "commons",
+    "author": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alberobello_-_Trulli_del_Rione_Monti_-_06.jpg",
+    "alt": "Alberobello (Apulia, Italy) - Rione Monti neighborhood - Two trulli with painted symbols on the roof, at Via Monte Pertica 7-9",
+    "title": "File:Alberobello - Trulli del Rione Monti - 06.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Polignano a Mare Lama Monachile",
   "prefix": "w6pu-polignano",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/w6pu-polignano-1.jpg",
+    "source": "commons",
+    "author": "Calogero77",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lama_Monachile.jpg",
+    "alt": "Lama Monachile",
+    "title": "File:Lama Monachile.jpg"
+   },
+   {
+    "file": "photo-candidates/w6pu-polignano-2.jpg",
+    "source": "commons",
+    "author": "Marzano Enrico",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Polignano_a_Mare_-_lama_Monachile_-_202109120604.jpg",
+    "alt": "Polignano a Mare - bagnanti nella spiaggia di lama Monachile",
+    "title": "File:Polignano a Mare - lama Monachile - 202109120604.jpg"
+   },
+   {
+    "file": "photo-candidates/w6pu-polignano-3.jpg",
+    "source": "commons",
+    "author": "Marzano Enrico",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Polignano_a_Mare_-_lama_Monachile_-_202109150511.jpg",
+    "alt": "Polignano a Mare - spiaggia lama Monachile con il bastione di Santo Stefano",
+    "title": "File:Polignano a Mare - lama Monachile - 202109150511.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Lecce Basilica di Santa Croce",
   "prefix": "w6pu-lecce",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/w6pu-lecce-1.jpg",
+    "source": "commons",
+    "author": "Bernard Gagnon",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilica_of_Santa_Croce,_Lecce_06.jpg",
+    "alt": "Detail of façade of Basilica of Santa Croce, Lecce, Italy",
+    "title": "File:Basilica of Santa Croce, Lecce 06.jpg"
+   },
+   {
+    "file": "photo-candidates/w6pu-lecce-2.jpg",
+    "source": "commons",
+    "author": "Bernard Gagnon",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilica_of_Santa_Croce,_Lecce_05.jpg",
+    "alt": "Detail of façade of Basilica of Santa Croce, Lecce, Italy",
+    "title": "File:Basilica of Santa Croce, Lecce 05.jpg"
+   },
+   {
+    "file": "photo-candidates/w6pu-lecce-3.jpg",
+    "source": "commons",
+    "author": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lecce_-_Santa_Croce_-_04.jpg",
+    "alt": "Lecce (Apulia, Italy) - Basilica of the Holy Cross - Façade details : two double capitals and three atlantes",
+    "title": "File:Lecce - Santa Croce - 04.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Ostuni white city panorama",
   "prefix": "w6pu-ostuni",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "Commons: 0 files found, none usable ()"
  },
  {
   "search": "Castel del Monte Andria",
   "prefix": "w6pu-castel",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/w6pu-castel-1.jpg",
+    "source": "commons",
+    "author": "ParisTaras",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castel_del_Monte_-_Andria.jpg",
+    "alt": "Castel del Monte - Andria",
+    "title": "File:Castel del Monte - Andria.jpg"
+   },
+   {
+    "file": "photo-candidates/w6pu-castel-2.jpg",
+    "source": "commons",
+    "author": "Iama84",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Andria_-_Castel_del_Monte_-_202209010147.jpg",
+    "alt": "Andria - Castel del Monte",
+    "title": "File:Andria - Castel del Monte - 202209010147.jpg"
+   },
+   {
+    "file": "photo-candidates/w6pu-castel-3.jpg",
+    "source": "commons",
+    "author": "Luca Lombardi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castel_del_Monte,_Andria.jpg",
+    "alt": "Castel del Monte, Andria",
+    "title": "File:Castel del Monte, Andria.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Bari Basilica San Nicola",
   "prefix": "w6pu-bari",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "Commons cirrussearch-too-busy-error"
  },
  {
   "search": "Locorotondo panorama",
   "prefix": "w6pu-locorotondo",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/w6pu-locorotondo-1.jpg",
+    "source": "commons",
+    "author": "FalantoTaras",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DSC00488_Panorama_Locorotondo.jpg",
+    "alt": "DSC00488 Panorama Locorotondo",
+    "title": "File:DSC00488 Panorama Locorotondo.jpg"
+   },
+   {
+    "file": "photo-candidates/w6pu-locorotondo-2.jpg",
+    "source": "commons",
+    "author": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Locorotondo.jpg",
+    "alt": "Panorama of Locorotondo",
+    "title": "File:Panorama of Locorotondo.jpg"
+   },
+   {
+    "file": "photo-candidates/w6pu-locorotondo-3.jpg",
+    "source": "commons",
+    "author": "Saggittarius A",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Locorotondo_panorama_villa_comunale.jpg",
+    "alt": "Countryside around Locorotondo, seen from \"Villa comunale\".",
+    "title": "File:Locorotondo panorama villa comunale.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Otranto Puglia sea",
   "prefix": "w6pu-otranto",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/w6pu-otranto-1.jpg",
+    "source": "commons",
+    "author": "Giuseppe Milo",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Otranto_Puglia_Italy_Cityscape_Photography_(175099973).jpeg",
+    "alt": "500px provided description: If you like my pictures please support me buying a print from my shop www.pixael.com/en/pictures thanks! You can follow me on www.facebook.com/giuseppemilophoto twitter.com",
+    "title": "File:Otranto Puglia Italy Cityscape Photography (175099973).jpeg"
+   },
+   {
+    "file": "photo-candidates/w6pu-otranto-2.jpg",
+    "source": "commons",
+    "author": "Giuseppe Milo",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Otranto_Puglia_Italy_Seascape_Photography_(172734585).jpeg",
+    "alt": "500px provided description: If you like my pictures please support me buying a print from my shop www.pixael.com/en/pictures thanks! You can follow me on www.facebook.com/giuseppemilophoto twitter.com",
+    "title": "File:Otranto Puglia Italy Seascape Photography (172734585).jpeg"
+   },
+   {
+    "file": "photo-candidates/w6pu-otranto-3.jpg",
+    "source": "commons",
+    "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:ISS027-E-31512_-_View_of_Earth_-_Mediterranean_Sea_-_Strait_of_Otranto_-_Apulia_(Puglia)_-_Balkans_(cropped).jpg",
+    "alt": "View of Earth taken during ISS Expedition 27. Mediterranean Sea - Strait of Otranto. Apulia - Balkans.",
+    "title": "File:ISS027-E-31512 - View of Earth - Mediterranean Sea - Strait of Otranto - Apulia (Puglia) - Balkans (cropped).jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Vieste Pizzomunno Gargano",
   "prefix": "w6pu-vieste",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/w6pu-vieste-1.jpg",
+    "source": "commons",
+    "author": "Einaz80",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pizzomunno_(Vieste).jpg",
+    "alt": "An impressive limestone monolith (25 meters high) rising from the beach of the Castello in Vieste (Gargano, Puglia, Italy)",
+    "title": "File:Pizzomunno (Vieste).jpg"
+   },
+   {
+    "file": "photo-candidates/w6pu-vieste-2.jpg",
+    "source": "commons",
+    "author": "Einaz80",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pizzomunno_(Vieste)_4.jpg",
+    "alt": "An impressive limestone monolith (25 meters high) rising from the beach of the Castello in Vieste (Gargano, Puglia, Italy)",
+    "title": "File:Pizzomunno (Vieste) 4.jpg"
+   },
+   {
+    "file": "photo-candidates/w6pu-vieste-3.jpg",
+    "source": "commons",
+    "author": "Einaz80",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pizzomunno_(Vieste)_2.jpg",
+    "alt": "An impressive limestone monolith (25 meters high) rising from the beach of the Castello in Vieste (Gargano, Puglia, Italy)",
+    "title": "File:Pizzomunno (Vieste) 2.jpg"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Matera Sassi panorama",
   "prefix": "w6pu-matera",
   "count": 3,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "Commons cirrussearch-too-busy-error"
  }
 ]
