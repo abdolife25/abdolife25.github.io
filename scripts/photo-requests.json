@@ -6,7 +6,42 @@
    30877365,
    18305330
   ],
-  "prefix": "p2ro-trevi"
+  "prefix": "p2ro-trevi",
+  "results": [
+   {
+    "file": "photo-candidates/p2ro-trevi-1.jpg",
+    "source": "pexels",
+    "pexels": 36973938,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36973938/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/p2ro-trevi-2.jpg",
+    "source": "pexels",
+    "pexels": 36132782,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36132782/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/p2ro-trevi-3.jpg",
+    "source": "pexels",
+    "pexels": 30877365,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30877365/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/p2ro-trevi-4.jpg",
+    "source": "pexels",
+    "pexels": 18305330,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/18305330/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -16,13 +51,59 @@
    30417093,
    30417097
   ],
-  "prefix": "p2pu-alberobello"
+  "prefix": "p2pu-alberobello",
+  "results": [
+   {
+    "file": "photo-candidates/p2pu-alberobello-1.jpg",
+    "source": "pexels",
+    "pexels": 37304861,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37304861/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/p2pu-alberobello-2.jpg",
+    "source": "pexels",
+    "pexels": 30417089,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30417089/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/p2pu-alberobello-3.jpg",
+    "source": "pexels",
+    "pexels": 12464165,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/12464165/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/p2pu-alberobello-4.jpg",
+    "source": "pexels",
+    "pexels": 30417093,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30417093/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/p2pu-alberobello-5.jpg",
+    "source": "pexels",
+    "pexels": 30417097,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30417097/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
    26077661
   ],
-  "prefix": "p2pu-ostuni"
+  "prefix": "p2pu-ostuni",
+  "results": [],
+  "status": "failed",
+  "reason": "no Pexels id could be downloaded"
  },
  {
   "pexels_ids": [
@@ -30,42 +111,271 @@
    19085367,
    27397512
   ],
-  "prefix": "p2ba-mila"
+  "prefix": "p2ba-mila",
+  "results": [
+   {
+    "file": "photo-candidates/p2ba-mila-1.jpg",
+    "source": "pexels",
+    "pexels": 34972988,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34972988/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/p2ba-mila-2.jpg",
+    "source": "pexels",
+    "pexels": 19085367,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/19085367/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/p2ba-mila-3.jpg",
+    "source": "pexels",
+    "pexels": 27397512,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/27397512/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
    6566995
   ],
-  "prefix": "p2bq-catedrales"
+  "prefix": "p2bq-catedrales",
+  "results": [
+   {
+    "file": "photo-candidates/p2bq-catedrales-1.jpg",
+    "source": "pexels",
+    "pexels": 6566995,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/6566995/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Via Appia Antica Roma",
   "prefix": "ovro-appia",
   "count": 4,
-  "source": "openverse"
+  "source": "openverse",
+  "results": [
+   {
+    "file": "photo-candidates/ovro-appia-1.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Dieterdreist",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=94276939",
+    "alt": "Nasone Via Appia Antica, Roma, Italia Sep 20, 2020 05-25-19 PM",
+    "title": "Nasone Via Appia Antica, Roma, Italia Sep 20, 2020 05-25-19 PM"
+   },
+   {
+    "file": "photo-candidates/ovro-appia-2.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Juliana Bastos Marques (Domusaurea)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=16031520",
+    "alt": "Via Appia Roma 2007",
+    "title": "Via Appia Roma 2007"
+   },
+   {
+    "file": "photo-candidates/ovro-appia-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Lalupa",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=36731326",
+    "alt": "Circo di Massenzio - mausoleo interno P1060404",
+    "title": "Circo di Massenzio - mausoleo interno P1060404"
+   },
+   {
+    "file": "photo-candidates/ovro-appia-4.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Palickap",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=66219751",
+    "alt": "Roma, San Nicola a Capo di Bove",
+    "title": "Roma, San Nicola a Capo di Bove"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Castel del Monte Andria",
   "prefix": "ovpu-castel",
   "count": 4,
-  "source": "openverse"
+  "source": "openverse",
+  "results": [
+   {
+    "file": "photo-candidates/ovpu-castel-1.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "ParisTaras",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=123165088",
+    "alt": "Castel del Monte - Andria",
+    "title": "Castel del Monte - Andria"
+   },
+   {
+    "file": "photo-candidates/ovpu-castel-2.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Luca Lombardi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=40262532",
+    "alt": "Castel del Monte, Andria",
+    "title": "Castel del Monte, Andria"
+   },
+   {
+    "file": "photo-candidates/ovpu-castel-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Enric",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=123171412",
+    "alt": "09 Castel del Monte (Andria), façana est, portal d'entrada",
+    "title": "09 Castel del Monte (Andria), façana est, portal d'entrada"
+   },
+   {
+    "file": "photo-candidates/ovpu-castel-4.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Vondenusk",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=175788705",
+    "alt": "CASTEL DEL MONTE ANDRIA",
+    "title": "CASTEL DEL MONTE ANDRIA"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Ostuni Puglia panorama",
   "prefix": "ovpu-ostuni",
   "count": 4,
-  "source": "openverse"
+  "source": "openverse",
+  "results": [],
+  "status": "failed",
+  "reason": "no results"
  },
  {
   "search": "Santillana del Mar",
   "prefix": "ovbq-santillana",
   "count": 4,
-  "source": "openverse"
+  "source": "openverse",
+  "results": [
+   {
+    "file": "photo-candidates/ovbq-santillana-1.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Musgosos",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=109871130",
+    "alt": "Bandera de Santillana del Mar (Cantabria)",
+    "title": "Bandera de Santillana del Mar (Cantabria)"
+   },
+   {
+    "file": "photo-candidates/ovbq-santillana-2.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Luis Fermín TURIEL PEREDO",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=112441585",
+    "alt": "Santillana del Mar nucleo",
+    "title": "Santillana del Mar nucleo"
+   },
+   {
+    "file": "photo-candidates/ovbq-santillana-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "fredpanassac",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=3773075",
+    "alt": "Rues de Santillana del Mar (Cantabria)",
+    "title": "Rues de Santillana del Mar (Cantabria)"
+   },
+   {
+    "file": "photo-candidates/ovbq-santillana-4.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Luis Fermín TURIEL PEREDO",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=112494648",
+    "alt": "Palacio de Velarde, Santillana del Mar pan",
+    "title": "Palacio de Velarde, Santillana del Mar pan"
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Praia das Catedrais",
   "prefix": "ovbq-catedrales",
   "count": 4,
-  "source": "openverse"
+  "source": "openverse",
+  "results": [
+   {
+    "file": "photo-candidates/ovbq-catedrales-1.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Original uploader was Xelo2004 at gl.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=16892680",
+    "alt": "Praia das Catedrais-Xelo2004",
+    "title": "Praia das Catedrais-Xelo2004"
+   },
+   {
+    "file": "photo-candidates/ovbq-catedrales-2.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Jaume Meneses",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=8883317",
+    "alt": "Praia das Catedrais, Ribadeo, provincia de Lugo, Galicia (España)",
+    "title": "Praia das Catedrais, Ribadeo, provincia de Lugo, Galicia (España)"
+   },
+   {
+    "file": "photo-candidates/ovbq-catedrales-3.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Fernando Losada Rodríguez",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=99891631",
+    "alt": "Bos primigenius taurus.005 - Praia das Catedrais",
+    "title": "Bos primigenius taurus.005 - Praia das Catedrais"
+   },
+   {
+    "file": "photo-candidates/ovbq-catedrales-4.jpg",
+    "source": "openverse",
+    "provider": "wikimedia",
+    "author": "Jaume Meneses",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=9389950",
+    "alt": "Ribadeo, praia das Catedrais",
+    "title": "Ribadeo, praia das Catedrais"
+   }
+  ],
+  "status": "done"
  }
 ]
