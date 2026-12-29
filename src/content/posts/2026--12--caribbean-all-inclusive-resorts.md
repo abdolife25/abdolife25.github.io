@@ -124,11 +124,15 @@ Skip paying adults-only prices if you only want a pool and a beach: Escape Aquam
 
 The Atlantic hurricane season runs from 1 June to 30 November, with the historical peak from mid-September through October (NOAA). That is also when prices are lowest: Kayak's cheapest month is September at Hyatt Zilara, Escape Ambar and Explore Legend, and August at Sandals Saint Vincent and Le Blanc. If you go in those months, pick refundable rates and travel insurance that covers storms. Outside hurricane season, avoid December and February, the dearest months at most resorts above.
 
+**The cheap months are the hurricane months.** A prepaid resort week is exactly what trip insurance is for. If you live in the US, [compare travel cover](/go/travelex.html?s=caribbean-all-inclusive-resorts-hook) and buy it before a storm has a name: after that, it no longer counts as unexpected.
+
 ## Planning a Caribbean splurge from your country
 
 Five of the eight resorts are near Punta Cana (PUJ) or Cancún (CUN) airports; compare connections before you choose Saint Vincent or Saint Lucia. Jamaica has more seats than last year: over 1.3 million airline seats are secured for January to April 2027, up 23.5% (Travel Market Report). If your flight is delayed or cancelled, [Compensair](/go/compensair.html?s=caribbean-all-inclusive-resorts) checks whether you are owed compensation. For a cheaper trip, see our [Mexico trip cost guide](/mexico-trip-cost.html) and all our [splurge picks](/tags/splurge.html).
 
 <div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Punta Cana, Cancún or Montego Bay for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=caribbean-all-inclusive-resorts-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Caribbean flights</a></div>
+
+**Resort wifi is good at the pool and gone at the gate.** For trips outside, [pick a Caribbean eSIM](/go/yesim.html?s=caribbean-all-inclusive-resorts-hook) before you fly.
 
 ## Frequently asked questions
 
@@ -146,4 +150,11 @@ Five of the eight resorts are near Punta Cana (PUJ) or Cancún (CUN) airports; c
 
 ## Book it
 
-Compare resort prices for your dates, check flights and grab an eSIM before you land. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Punta Cana, Cancún or Montego Bay:** [check fares for your dates](/go/ovago.html?s=caribbean-all-inclusive-resorts-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** compare the links above for your dates, and check what the refund rule says.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=caribbean-all-inclusive-resorts-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=caribbean-all-inclusive-resorts-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -82,6 +82,8 @@ A TIB intercity bus across four zones is about {{p:58}} in cash or about {{p:59}
 
 Spend a day on a free beach, then take the airport bus back. If you want more islands, the Formentera ferry from Ibiza is about {{p:62}} fast or about {{p:63}} slow, and in Menorca a Cala Macarelleta shuttle from Ciutadella is {{p:64}} return from June to September, with free walking on the Camí de Cavalls trails.
 
+**The cost that is not in this total: a doctor.** Coves, cliffs and hired scooters are the usual reasons. Visitors from the EU have their health card. If you live in the US, Medicare usually does not pay for care abroad, so [compare travel cover](/go/travelex.html?s=balearic-islands-trip-cost-hook) before you go.
+
 ## What to skip
 
 - **Taxis.** A Palma airport run to the north of the island is quoted at {{p:65}}. The bus is a fraction of that.
@@ -100,6 +102,8 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 **Choosing a base:** [where to stay in the Balearic Islands on a budget](/where-to-stay-balearic-islands.html) compares Palma, Sóller, Ibiza Town, San Antonio and Menorca by price and who each suits. For the sand, see the [best beaches in Mallorca, Ibiza and Menorca by bus](/best-beaches-mallorca-ibiza-menorca.html).
 
+**Bus times are the whole plan here.** The island buses and ferries change by season, so you will check them daily. [A Spain eSIM](/go/yesim.html?s=balearic-islands-trip-cost-hook) saves you from relying on café wifi.
+
 ## Frequently asked questions
 
 **How much money do I need for 7 days in the Balearic Islands?** About {{p:68}} for a tight budget with dorm beds and {{p:69}} at mid-range, excluding flights, based on the Mallorca route above.
@@ -116,6 +120,14 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Palma, Ibiza or Menorca:** [check fares for your dates](/go/ovago.html?s=balearic-islands-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=balearic-islands-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=balearic-islands-trip-cost-end) at home, on wifi.
+5. **A car, for the far coves only:** [compare cars at Palma, Ibiza or Mahón](/go/getrentacar.html?s=balearic-islands-trip-cost-end). Two people sharing one for a day or two is enough.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Cove on the Mallorca coast, Spain · Header photo: [Mike Art](https://www.pexels.com/photo/36532618/) on [Pexels](https://www.pexels.com)*

@@ -91,6 +91,8 @@ The sights come from two places: a ranking of Canada's 30 highest-rated attracti
 
 Morning: the CN Tower at opening, {{p:51}} before tax. Lunch: a casual meal, {{p:52}} (Canada Spirit). Afternoon: walk the harbourfront. Travel: a PRESTO day pass on the TTC (Toronto's subway, streetcars and buses) is {{p:53}}; a single ride by credit card or PRESTO is {{p:54}}, according to the TTC. The day comes to about {{p:55}} before tax.
 
+**Save the maps before the mountains.** Coverage is good in cities and thin in the parks. [A Canada eSIM](/go/yesim.html?s=best-things-to-do-in-canada-hook) handles the city days.
+
 ## What it costs per day
 
 Guides disagree. For a **tight budget**, Budget Your Trip (November 2026) gives {{p:56}} a day per person, and Canada Spirit's 2027 guide gives {{p:57}} for backpackers. For **mid-range**, Budget Your Trip gives {{p:58}} and Canada Spirit {{p:59}}.
@@ -98,6 +100,8 @@ Guides disagree. For a **tight budget**, Budget Your Trip (November 2026) gives 
 Beds are the biggest cost. Canada Spirit puts a Banff hostel dorm bed at {{p:60}} a night and a private hostel room at {{p:61}}, with budget city hotels at {{p:62}}. Mid-range hotels cost {{p:63}} in summer and {{p:64}} in winter. A sit-down dinner is {{p:65}}.
 
 In Toronto a TTC ride is {{p:66}} by card and {{p:67}} in cash. In Vancouver a one-zone ride is {{p:68}} on a Compass card and {{p:69}} in cash since 1 July 2026, and trips from the airport add a {{p:70}} AddFare (Daily Hive).
+
+**Where to sleep:** book the mountains first, because Banff fills up early for summer. Compare [rooms in Banff](/go/h/banff.html?s=best-things-to-do-in-canada-sleep), [Vancouver](/go/h/vancouver.html?s=best-things-to-do-in-canada-sleep) and [Toronto](/go/h/toronto.html?s=best-things-to-do-in-canada-sleep) (Booking.com).
 
 ## Places most visitors miss
 
@@ -130,6 +134,7 @@ For hostels, Hostelz (December 2026) finds January to March the cheapest months 
 - **Planning Butchart for late January.** The gardens close from 18 to 31 January.
 - **Visiting Notre-Dame on a Sunday morning.** Sightseeing starts only at 12:30.
 - **Using an unofficial eTA site.** The government fee is {{p:77}} on canada.ca.
+- **Thinking free healthcare includes you.** Canada's public system does not cover visitors, and mountain rescues happen every summer. If you live in the US, [compare travel cover](/go/travelex.html?s=best-things-to-do-in-canada-hook) even for a short trip north.
 
 ## Planning your trip
 
@@ -151,6 +156,13 @@ For more of the Americas see our [Mexico trip cost](/mexico-trip-cost.html), [Ca
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Toronto, Vancouver or Calgary:** [check fares for your dates](/go/ovago.html?s=best-things-to-do-in-canada-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-canada-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=best-things-to-do-in-canada-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).

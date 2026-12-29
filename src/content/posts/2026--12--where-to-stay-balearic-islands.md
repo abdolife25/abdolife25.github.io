@@ -101,6 +101,8 @@ Cala Macarella sits next to Cala Macarelleta, where the Ciutadella shuttle stops
 
 **Hotels and private rooms in Ciutadella:** [compare prices on Booking.com](/go/h/ciutadella.html?s=where-to-stay-balearic-islands).
 
+**Staying without a car means living by the bus app.** [A Spain eSIM](/go/yesim.html?s=where-to-stay-balearic-islands-hook) works on all three islands.
+
 ## Three budget picks
 
 1. **Urban Hostel Palma, Santa Catalina:** dorms from {{p:36}}, the cheapest dorm in Palma's best food district.
@@ -117,6 +119,8 @@ Every Balearic stay pays the sustainable tourism tax per person per night. At ho
 - **Sleep in Palma and day-trip.** One base plus TIB buses costs less than moving hotels around Mallorca.
 - **In Ibiza, choose by night plans.** Sant Antoni is cheapest for rooms; Ibiza Town saves on ferries to Formentera.
 - **In Menorca, share a room.** Without dorms, a shared private room is the cheapest bed.
+
+**The cheapest rates here are non-refundable.** If you live in the US, [compare travel cover](/go/travelex.html?s=where-to-stay-balearic-islands-hook) that pays back a cancelled stay, not only the doctor.
 
 ## Planning your trip
 
@@ -136,4 +140,12 @@ For daily costs, food prices and a 7-day budget, see our [Balearic Islands trip 
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Palma, Ibiza or Menorca:** [check fares for your dates](/go/ovago.html?s=where-to-stay-balearic-islands-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=where-to-stay-balearic-islands-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=where-to-stay-balearic-islands-end) at home, on wifi.
+5. **A car, for the coves:** [compare cars at the island airports](/go/getrentacar.html?s=where-to-stay-balearic-islands-end). Rent for two days, not for the whole week.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

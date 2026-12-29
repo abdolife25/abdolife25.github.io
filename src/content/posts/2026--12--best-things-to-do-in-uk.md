@@ -109,6 +109,8 @@ The sights come from two places: the most-visited attractions in the ALVA (Assoc
 
 Morning: the British Museum, free. Lunch: a supermarket meal deal, about {{p:59}}. Afternoon: walk south to the Thames and cross the Millennium Bridge to Tate Modern, free. Late afternoon: Evensong at St Paul's, free. Travel: a contactless bank card on the Tube and buses stops charging at the daily cap of {{p:60}} for zones 1–2, according to Explore London (December 2026). Lunch plus a full day of travel comes to about {{p:61}}.
 
+**Buses show their real arrival times online.** It beats waiting in the rain. [A UK eSIM](/go/yesim.html?s=best-things-to-do-in-uk-hook) works from the airport train.
+
 ## What it costs per day
 
 Guides disagree. For London, Lonely Planet (August 2026) puts a solo **tight budget** at {{p:62}} a day. The World Was Here First gives {{p:63}} a day for two people sharing, with a central dorm bed at "at least {{p:64}}" ({{p:65}}) a night. For **mid-range**, a 2026 London budget guide on machupicchu.org gives {{p:66}} a day and budget chain hotels at {{p:67}} a night.
@@ -116,6 +118,8 @@ Guides disagree. For London, Lonely Planet (August 2026) puts a solo **tight bud
 Edinburgh is a little cheaper out of season. Edinburgh Tourism (December 2026) gives dorm beds from about {{p:68}} a night from November to March, {{p:69}} in summer and {{p:70}} in August, and a budget day at {{p:71}}. Since 24 July 2026 Edinburgh adds a visitor levy (tourist tax) of 5% of the room price for the first five nights.
 
 In London a single Tube ride in zone 1 is {{p:72}} at peak times and {{p:73}} off-peak, a bus ride is {{p:74}} and buses stop charging at {{p:75}} a day (Explore London). A Visitor Oyster card has a {{p:76}} fee you do not get back, so use a contactless card instead. Coaches from London to Edinburgh start from about {{p:77}} booked well ahead, according to Omio, but the cheapest seat for the next day was {{p:78}} when we checked, and the trip takes about 8–10 hours.
+
+**Where to sleep:** near a Zone 2 tube station in London, and in the centre everywhere else. Compare [rooms in London](/go/h/london.html?s=best-things-to-do-in-uk-sleep), [Edinburgh](/go/h/edinburgh.html?s=best-things-to-do-in-uk-sleep) and [York](/go/h/york.html?s=best-things-to-do-in-uk-sleep) (Booking.com).
 
 ## Places most visitors miss
 
@@ -138,6 +142,7 @@ For London hostels, Hostelz (December 2026) finds January, February and November
 - **Buying a Visitor Oyster card.** The {{p:84}} fee is lost; a contactless card gets the same daily cap.
 - **Booking Edinburgh in August without checking prices.** Beds can cost more than twice the winter price.
 - **Forgetting the ETA.** You need it before you fly (see below).
+- **Expecting the NHS to be free for visitors.** Most overseas visitors are charged for hospital treatment. If you live in the US, [compare travel cover](/go/travelex.html?s=best-things-to-do-in-uk-hook) before you fly.
 
 ## Planning your trip
 
@@ -159,6 +164,13 @@ For more of Europe see our [Romania trip cost](/romania-trip-cost.html), [Croati
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to London or Edinburgh:** [check fares for your dates](/go/ovago.html?s=best-things-to-do-in-uk-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-uk-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=best-things-to-do-in-uk-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).

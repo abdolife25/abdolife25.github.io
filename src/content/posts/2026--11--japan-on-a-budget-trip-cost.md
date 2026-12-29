@@ -75,6 +75,8 @@ Dotonbori street food, [Osaka Castle](/go/k/osaka-castle.html?s=japan-trip-cost)
 ![Dotonbori canal in Osaka lit up at night](/images/osaka-dotonbori-canal-night.jpg)
 *Dotonbori, Osaka, Japan · Photo: [shtefutsa](https://www.pexels.com/photo/38944349/) on [Pexels](https://www.pexels.com)*
 
+**Hospitals in Japan can ask visitors to pay the full bill first.** You claim it back later, if you have something to claim from. If you live in the US, [compare travel cover](/go/travelex.html?s=japan-trip-cost-hook) before you go.
+
 ## Do you need the JR Pass?
 
 The Japan Rail Pass (JR Pass) is a prepaid ticket sold to foreign visitors that gives unlimited rides on most JR trains for 7, 14 or 21 days, including most shinkansen (bullet trains) but not the fastest Nozomi and Mizuho services, which need an extra payment. You buy it before you travel (stations inside Japan stopped selling it in 2023), collect it with your passport at a major JR station, then ride through the ticket gates instead of paying for each ticket. Riding Nozomi on Tokyo–Kyoto would add about {{p:38}} on top. It is great for long, fast trips across the country but can cost more than the tickets you would actually use.
@@ -113,4 +115,11 @@ Most of your budget is the flight, so check fares from your own airport before a
 
 ## Book it
 
-Compare hostels and budget hotels, grab a data plan before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Tokyo or Osaka:** [check fares for your dates](/go/ovago.html?s=japan-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=japan-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=japan-trip-cost-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

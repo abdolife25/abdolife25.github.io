@@ -102,6 +102,8 @@ Take the morning train back to Bucharest (about {{p:56}}) and leave a margin bef
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares to Bucharest for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=romania-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Romania flights</a></div>
 
+**Mountain roads, castle steps and winter ice are all on this route.** If you live in the US, Medicare usually does not pay for care abroad, so [compare travel cover](/go/travelex.html?s=romania-trip-cost-hook) before you add the hikes.
+
 ## What to skip
 
 - **Bran as your only castle.** If you have time for one castle, choose Peleș. Bran is small and gets the biggest crowds, and its Dracula link is mostly marketing.
@@ -133,6 +135,8 @@ Hostelz's monthly averages show Romanian dorm beds cheapest in November (about {
 
 For Romania travel rules, start with this: Romania is in the Schengen Area, so the usual Schengen short-stay rules apply. ETIAS, the EU's new travel authorisation for visa-free visitors, is planned for 2027 with a fee of about {{p:68}} (€20), according to the European Commission and the Polish government, but no start date has been set yet. Check your own government's travel advice before you book. For most visitors the flight to Bucharest is the biggest single cost, so compare fares from your own airport. If your flight to Romania is late or cancelled, [Compensair](/go/compensair.html?s=romania) checks whether you are owed compensation. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest.
 
+**Trains run late and ride apps are cheap.** You need data for both. [A Romania eSIM](/go/yesim.html?s=romania-trip-cost-hook) is easier than finding a shop on arrival.
+
 ## Frequently asked questions
 
 **How much does a trip to Romania cost?** For 7 days, the Romania trip cost is about {{p:69}} for a tight budget and {{p:70}} at mid-range, excluding flights, based on the Bucharest and Brașov route above.
@@ -149,4 +153,11 @@ For Romania travel rules, start with this: Romania is in the Schengen Area, so t
 
 ## Book it
 
-Compare hostels and guesthouses, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Bucharest:** [check fares for your dates](/go/ovago.html?s=romania-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=romania-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=romania-trip-cost-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

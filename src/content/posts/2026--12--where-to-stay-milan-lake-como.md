@@ -120,6 +120,8 @@ Many budget flights land at Bergamo, not Milan. Its walled upper town is worth a
 | Malpensa | Malpensa Express train | {{p:42}} | 38–51 min |
 | Bergamo | Coach to Milano Centrale | About {{p:43}} | 50–60 min |
 
+**Three airports, five ways into town.** Compare them on the spot with [an Italy eSIM](/go/yesim.html?s=where-to-stay-milan-lake-como-hook), and buy the train ticket on your phone.
+
 ## The tourist tax gets cheaper in 2027
 
 From 1 January 2027 Milan charges {{p:44}} per person per night in youth hostels (it was {{p:45}}), {{p:46}} in three-star hotels and B&Bs (it was {{p:47}}) and {{p:48}} in four- and five-star hotels. You usually pay it at the property, on top of the price you booked. The lake towns set their own rates, so check your booking.
@@ -136,6 +138,8 @@ From 1 January 2027 Milan charges {{p:44}} per person per night in youth hostels
 - **Do the lakes on weekdays.** Weekend trains and ferries are the fullest.
 - **Buy regional train tickets on the day.** Trenord fares are fixed, so there is no early-booking discount to chase.
 - **Compare the total, not the bed.** A {{p:52}} dorm with a {{p:53}} return train costs more than a good bed in Milan if you only want one day at the lake.
+
+**Lake rooms in summer are often prepaid and non-refundable.** If you live in the US, [compare travel cover](/go/travelex.html?s=where-to-stay-milan-lake-como-hook) that pays back a cancelled stay.
 
 ## Planning your trip
 
@@ -157,4 +161,12 @@ Our [Italy trip cost guide](/italy-trip-cost.html) prices a full week with train
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Milan:** [check fares for your dates](/go/ovago.html?s=where-to-stay-milan-lake-como-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=where-to-stay-milan-lake-como-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=where-to-stay-milan-lake-como-end) at home, on wifi.
+5. **A car, for the hills behind the lakes:** [compare cars in Milan](/go/getrentacar.html?s=where-to-stay-milan-lake-como-end). Around Como itself, use the boat and the train.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -78,6 +78,8 @@ Fly home from the island, or take the ferry back and fly from Athens. Ferry time
 
 <div class="inline-cta"><div><strong>A car can be cheaper than taxis on an island.</strong><span>Compare rental cars for your dates and pick-up point.</span></div><a class="btn sun" href="/go/getrentacar.html?s=greece-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Greece car hire</a></div>
 
+**The wind can add a night to this total.** When ferries stop, you pay for the extra bed and sometimes a missed flight. If you live in the US, [compare travel cover](/go/travelex.html?s=greece-trip-cost-hook) that pays for delays as well as doctors.
+
 ## Cheapest time to go
 
 April, May, September and October are the best balance of weather and price. On Mykonos, prices from June to August can triple against spring and autumn, and in winter many businesses close. State sites no longer charge less in winter: the [Acropolis of Lindos](/go/t/acropolis-lindos.html?s=greece-trip-cost) on Rhodes is {{p:63}} all year. Many are free on the first and third Sunday of each month from November to March. Ferries run less often outside summer, so check the schedule before you plan an island week.
@@ -87,6 +89,8 @@ April, May, September and October are the best balance of weather and price. On 
 For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Greek and EU border pages before you book. Ferry fares, ticket prices and the climate fee change, so confirm them on the operator and ticket sites before you go. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Greece guides](/tags/greece.html), or compare with [Italy](/italy-trip-cost.html) and [Croatia](/croatia-trip-cost.html).
 
 **Choosing an island base:** [where to stay in Mykonos on a budget](/where-to-stay-mykonos.html) compares Mykonos Town, the beaches, and cheaper Paros and Naxos.
+
+**Ferry times change with the weather.** You will want them on your phone, not on a board at the port. [A Greece eSIM](/go/yesim.html?s=greece-trip-cost-hook) covers the mainland and the islands.
 
 ## Frequently asked questions
 
@@ -106,6 +110,13 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Athens:** [check fares for your dates](/go/ovago.html?s=greece-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=greece-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=greece-trip-cost-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *The Parthenon, Athens, Greece · Header photo: [Federico Abis](https://www.pexels.com/photo/17919908/) on [Pexels](https://www.pexels.com)*

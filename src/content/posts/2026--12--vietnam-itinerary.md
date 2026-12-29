@@ -105,11 +105,15 @@ Buy the {{p:63}} ticket, which covers the old town plus six sites and a museum, 
 
 <div class="inline-cta"><div><strong>Book the Ha Long day tour and Ninh Binh trips online.</strong><span>Compare day cruises and tours, with free cancellation on many.</span></div><a class="btn sun" href="/go/klook.html?s=vietnam-itinerary-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Browse Vietnam activities</a></div>
 
+**The motorbike is the risk, not the food.** Many insurers refuse a claim if you ride without the right licence. If you live in the US, [compare travel cover](/go/travelex.html?s=vietnam-itinerary-hook) and check that line before you rent one.
+
 ## What to skip on a 7-day Vietnam itinerary
 
 - **Trying to add Ho Chi Minh City and the Mekong Delta.** Vietnam is long. Seven days covers the north and centre well. If you need to end in the south, fly: Vietnam Tourism lists domestic flights at {{p:65}} booked early, and Vietnam Airlines shows Ho Chi Minh City–Da Nang fares from about {{p:66}}. Booked three days ahead, Vietnam Tourism says Hanoi–Da Nang can be {{p:67}}.
 - **An overnight Ha Long cruise on a tight budget.** Vietnam Tourism's budget page lists two-day cruises at {{p:68}} for a cabin with meals. The day tour shows you the same karsts.
 - **Agency-booked buses.** The same route can cost two or three times the bus-office fare (see day 4).
+
+**Private rooms are the bargain on this route.** Compare [rooms in Hanoi](/go/h/hanoi.html?s=vietnam-itinerary-sleep), [Hue](/go/h/hue.html?s=vietnam-itinerary-sleep) and [Hoi An](/go/h/hoi-an.html?s=vietnam-itinerary-sleep) (Booking.com) for each stop.
 
 ## Places most visitors miss
 
@@ -127,6 +131,8 @@ Vietnam Tourism names March, April, September and October as the cheapest months
 Most visitors need an e-visa. MyVietnamVisa, a private agency, gives the government fee as {{p:73}} for single entry, valid for up to 90 days; apply on the official evisa.gov.vn site to avoid agency fees, and check your country's rules before you book. The flight is your biggest cost: fly into Hanoi and out of Da Nang (an "open-jaw" ticket) so you do not backtrack. Long-haul flights to Vietnam often connect in Asia or the Gulf, and if a delay makes you miss a connection, [Compensair](/go/compensair.html?s=vietnam-itinerary) can check whether you are owed money. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest.
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares into Hanoi and out of Da Nang for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=vietnam-itinerary-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Vietnam flights</a></div>
+
+**Crossing Hanoi is easier from the back of a Grab.** The app shows the price first. [A Vietnam eSIM](/go/yesim.html?s=vietnam-itinerary-hook) gets you one outside arrivals.
 
 ## Frequently asked questions
 
@@ -146,4 +152,11 @@ Most visitors need an e-visa. MyVietnamVisa, a private agency, gives the governm
 
 ## Book it
 
-Compare hostels and guesthouses, book the Ha Long day tour and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Hanoi:** [check fares for your dates](/go/ovago.html?s=vietnam-itinerary-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=vietnam-itinerary-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=vietnam-itinerary-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

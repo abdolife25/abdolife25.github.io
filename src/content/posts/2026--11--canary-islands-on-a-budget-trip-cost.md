@@ -80,6 +80,8 @@ Use the last days for free hikes and coastal walks, or take a ferry to La Gomera
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=canary-islands-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Canary Islands flights</a></div>
 
+**One thing this total leaves out: cover for the mountain.** Teide is 3,715 metres high and the island's best walks are far from a clinic. If you live in the US, [compare travel cover](/go/travelex.html?s=canary-islands-trip-cost-hook) and check that hiking is included.
+
 ## Cheapest time to go
 
 May, June and September are the cheapest months, with prices about 20–30% below peak, and May and October are listed as the best value, with May weather around 24°C (75°F) and hotel rates about {{p:49}} cheaper. Spring and autumn also bring cheaper car hire. Avoid Carnaval in February, when beds in Santa Cruz and Las Palmas rise sharply.
@@ -87,6 +89,8 @@ May, June and September are the cheapest months, with prices about 20–30% belo
 ## Planning the Canary Islands from your country
 
 For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. The Canary Islands are part of Spain, so entry rules follow Spain's, which depend on your passport; check the official Spanish and EU border pages before you book. Bus prices and cable car prices change, so confirm them on the TITSA and Teide cable car websites. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Spain guides](/tags/spain.html), or see the mainland in our [Spain trip cost](/spain-trip-cost.html).
+
+**Download the map before the mountain.** The bus app and the trail maps both need data. [A Spain eSIM](/go/yesim.html?s=canary-islands-trip-cost-hook) works in the Canaries from the airport bus onwards.
 
 ## Frequently asked questions
 
@@ -102,6 +106,13 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Tenerife South:** [check fares for your dates](/go/ovago.html?s=canary-islands-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=canary-islands-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=canary-islands-trip-cost-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Mount Teide, Tenerife, Spain · Header photo: [hert](https://www.pexels.com/photo/3224156/) on [Pexels](https://www.pexels.com)*

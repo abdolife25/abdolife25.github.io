@@ -77,6 +77,8 @@ Public beaches such as Kite Beach and JBR are free, and the Marina and JBR prome
 
 The metro runs to the airport, which is far cheaper than a taxi.
 
+**Read the small print before you buy cover for Dubai.** Many travel policies exclude war and any event that was already in the news when you bought them. If you live in the US, [compare travel cover](/go/travelex.html?s=dubai-trip-cost-hook), and read the part on cancellations first.
+
 ## Cheapest time to go
 
 The cheapest months are May to September, when hotel and flight prices can be 40–60% lower, but highs reach 40–45°C. April and October offer the best balance of price and weather. November to March is peak season, with the most comfortable weather and the highest prices; Ramadan brings hotel promotions but restricts eating in public during daylight.
@@ -88,6 +90,8 @@ For most visitors the flight is the biggest single cost, so check fares from you
 **Got a bonus to spend?** See our [luxury Dubai hotel guide](/dubai-luxury-hotels.html) or browse all [splurge picks](/tags/splurge.html). They are separate from this budget guide.
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=dubai-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Dubai flights</a></div>
+
+**Taxis, metro maps and ticket slots run on apps here.** [A UAE eSIM](/go/yesim.html?s=dubai-trip-cost-hook) is ready when you land, so you can skip the SIM counters in arrivals.
 
 ## Frequently asked questions
 
@@ -107,4 +111,11 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Dubai:** [check fares for your dates](/go/ovago.html?s=dubai-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=dubai-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=dubai-trip-cost-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

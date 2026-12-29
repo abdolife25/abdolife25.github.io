@@ -105,6 +105,8 @@ Take the Vande Bharat to Delhi, which is the fastest train and takes about 3 hou
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=india-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check India flights</a></div>
 
+**Keep one line of the budget for a clinic.** An upset stomach is the most common souvenir on a first India trip. If you live in the US, Medicare usually does not pay for care abroad, so [compare travel cover](/go/travelex.html?s=india-trip-cost-hook) before you fly.
+
 ## Beyond the Golden Triangle
 
 This route is the cheapest first trip, but India is huge. If you have more time, popular add-ons include Goa and the Kerala coast for beaches and backwaters, and Varanasi for the Ganges ghats. Each is a flight or a long train away, so price the extra transport before you add them. Our [India guides](/tags/india.html) cover more.
@@ -116,6 +118,8 @@ North India is at its best from about November to February, when days are mild a
 ## Planning India from your country
 
 For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Visa and entry rules depend on your passport, so check the official Indian e-visa portal and your own government's current travel advice before you book. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [India guides](/tags/india.html).
+
+**Tuk-tuk prices drop when you can open a ride app.** Buying a local SIM means forms, a photo and a wait. [An India eSIM](/go/yesim.html?s=india-trip-cost-hook) skips all three.
 
 ## Frequently asked questions
 
@@ -131,4 +135,11 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Delhi:** [check fares for your dates](/go/ovago.html?s=india-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=india-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=india-trip-cost-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

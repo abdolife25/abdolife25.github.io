@@ -114,6 +114,8 @@ This is our order, from most to least for your money.
 - **Alhambra tickets from strangers.** Your name is on the ticket and the gate checks your passport.
 - **Flamenco with dinner included.** Buy the show on its own and eat tapas afterwards.
 
+**Where to sleep:** in the old centres, because these cities are made for walking at night. Compare [rooms in Seville](/go/h/seville.html?s=things-to-do-in-andalusia-sleep), [Granada](/go/h/granada.html?s=things-to-do-in-andalusia-sleep) and [Córdoba](/go/h/cordoba.html?s=things-to-do-in-andalusia-sleep) (Booking.com).
+
 ## Andalusia in 7 days without a car
 
 | Days | Base | What you do | Tickets |
@@ -147,12 +149,15 @@ These are the lowest fares booked early. On the day they can be several times hi
 
 Morning: Plaza de España before the heat, then the Real Alcázar at opening ({{p:50}}). Midday: a set lunch ({{p:51}}). Afternoon: the Cathedral and the Giralda ({{p:52}}). Evening: cross the bridge to Triana and walk back along the river. On a Monday, take the free Alcázar hour and save {{p:53}}.
 
+**Seville's lanes confuse every paper map.** [A Spain eSIM](/go/yesim.html?s=things-to-do-in-andalusia-hook) also shows the next bus to the Alhambra later in the trip.
+
 ## Common mistakes
 
 - **Leaving the Alhambra until you arrive.** Book two to three months ahead for July, August and Holy Week, and two to four weeks ahead in spring and autumn.
 - **Coming in July for sightseeing.** The average afternoon high in Seville is about 36°C. Come from March to May, or in October and November.
 - **Forgetting Holy Week and the April Fair.** Seville's beds fill and prices jump. Check the dates before you book.
 - **Driving into the old towns.** Granada, Córdoba and Seville restrict cars in the centre, and cameras send the fine to the rental company.
+- **Skipping cover in the summer heat.** Inland days pass 40°C (104°F), and heat is what sends visitors to the doctor. If you live in the US, [compare travel cover](/go/travelex.html?s=things-to-do-in-andalusia-hook).
 
 ## Planning your trip
 
@@ -180,4 +185,12 @@ The [Spain trip cost guide](/spain-trip-cost.html) prices a full week with beds 
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Málaga or Seville:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-andalusia-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-andalusia-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-andalusia-end) at home, on wifi.
+5. **A car, for the white villages:** [compare cars in Málaga or Seville](/go/getrentacar.html?s=things-to-do-in-andalusia-end) for one or two days.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -95,9 +95,13 @@ This is our order, from most to least for your money.
 - **Paying for monuments on a weekday.** The Silk Exchange and the Serranos Towers ({{p:32}}) are both free on Sundays.
 - **The Tourist Card.** Worth it only if you use the airport metro, buses and several museums in the same two days.
 
+**Where to sleep:** Ruzafa or the old town in Valencia, near the tram in Alicante. Compare [rooms in Valencia](/go/h/valencia.html?s=things-to-do-in-valencia-alicante-sleep) and [Alicante](/go/h/alicante.html?s=things-to-do-in-valencia-alicante-sleep) (Booking.com).
+
 ## A one-day Valencia route for about {{p:33}}
 
 Morning: the Central Market and the Silk Exchange ({{p:34}}). Midday: the Serranos Towers ({{p:35}}), then walk the green Turia riverbed park to the City of Arts and Sciences, both free. Late afternoon: bus to the Albufera ({{p:36}}), a sunset boat (about {{p:37}}) and the bus back ({{p:38}}). On a Sunday the two monuments are free and the total drops to about {{p:39}}.
+
+**The bike lanes and the free-museum hours are easier with a map in your hand.** [A Spain eSIM](/go/yesim.html?s=things-to-do-in-valencia-alicante-hook) covers both cities.
 
 ## Getting there and around
 
@@ -117,6 +121,7 @@ Morning: the Central Market and the Silk Exchange ({{p:34}}). Midday: the Serran
 - **Turning up at Peñón de Ifach without a reservation.** You can be refused at the entrance to the upper trail.
 - **Doing Alicante as a quick day trip from Valencia.** It is two hours each way. Sleep a night or two instead.
 - **Ordering paella for dinner.** Locals eat it at lunch, when it is fresh and often part of a cheaper set menu.
+- **Forgetting that the beach is where bags disappear.** If you live in the US, [compare travel cover](/go/travelex.html?s=things-to-do-in-valencia-alicante-hook) and check what it pays for stolen things.
 
 ## Planning your trip
 
@@ -148,4 +153,12 @@ Our [Spain trip cost guide](/spain-trip-cost.html) prices food, trains and beds 
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Valencia or Alicante:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-valencia-alicante-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-valencia-alicante-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-valencia-alicante-end) at home, on wifi.
+5. **A car, for the Costa Blanca villages:** [compare cars in Alicante](/go/getrentacar.html?s=things-to-do-in-valencia-alicante-end).
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

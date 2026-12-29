@@ -110,6 +110,8 @@ A low-rise beach hotel at JBR, where you can walk to the beach promenade and doz
 - **Check the tourism fee.** Dubai normally adds a "tourism dirham" (a city fee per room per night) to the bill, about {{p:43}} a night at five-star hotels according to Superdestinations. The National reported in May 2026 that Dubai halted hotel and restaurant fees as part of a relief package, so read your booking to see if it applies.
 - **Do not pay for a closed feature.** If a water park or beach club matters to you, check it is open for your dates. Wild Wadi is closed until further notice.
 
+**The prepaid rate is the cheapest, and the riskiest here.** Many policies exclude war and any event already in the news. If you live in the US, [compare travel cover](/go/travelex.html?s=dubai-luxury-hotels-hook) and read the cancellation part before you choose the rate without refund.
+
 ## What to skip
 
 Skip booking anything that promises Burj Al Arab or Armani Hotel stays, afternoon tea or tours before they reopen in 2027. Skip paying a premium at Jumeirah Beach Hotel for water park access while Wild Wadi is closed. And skip the most expensive week of the year (Christmas to New Year) unless your dates are fixed; the same room often costs half in January.
@@ -132,6 +134,8 @@ Dubai International (DXB) is served from most of the world, but some European ai
 
 <div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Dubai for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=dubai-luxury-hotels-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Dubai flights</a></div>
 
+**Restaurant bookings, taxis and pool passes are all on apps.** [A UAE eSIM](/go/yesim.html?s=dubai-luxury-hotels-hook) skips the SIM counter in arrivals.
+
 ## Frequently asked questions
 
 **How much does a luxury hotel in Dubai cost per night?** From about {{p:48}} a night at a beach resort in a quiet week to over {{p:49}} on Palm Jumeirah in December. Averages we found run from about {{p:50}} (Raffles The Palm) to about {{p:51}} (Atlantis The Royal on weeknights).
@@ -146,4 +150,11 @@ Dubai International (DXB) is served from most of the world, but some European ai
 
 ## Book it
 
-Compare hotel prices for your dates, check flights and grab an eSIM before you land. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Dubai:** [check fares for your dates](/go/ovago.html?s=dubai-luxury-hotels-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** compare the links above for your dates, and check what the refund rule says.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=dubai-luxury-hotels-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=dubai-luxury-hotels-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

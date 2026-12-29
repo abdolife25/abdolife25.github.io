@@ -60,6 +60,8 @@ Morning: ferry from Mykonos Town to Delos (about {{p:19}}) and the site ticket (
 
 <div class="inline-cta"><div><strong>Cheapest beds in Mykonos are hostel dorms.</strong><span>Compare hostels and low-cost rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=mykonos-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Mykonos hostels</a></div>
 
+**The wind decides which beach is good today.** Check it, and the bus times, on [a Greece eSIM](/go/yesim.html?s=things-to-do-in-mykonos-cyclades-hook) before you leave town.
+
 ## How much Mykonos costs per day
 
 | Item | Typical price |
@@ -73,9 +75,13 @@ Morning: ferry from Mykonos Town to Delos (about {{p:19}}) and the site ticket (
 
 One guide puts a backpacker day at about {{p:33}}, or about {{p:34}} in peak season, and a mid-range day at about {{p:35}}, or about {{p:36}} in summer. Another puts a budget day at {{p:37}} in February. Dorm beds swing from winter to summer, so when you go matters more than anything else. Add 10–15% for extras.
 
+**Sleep in town and save the taxis.** Compare [rooms in Mykonos Town](/go/h/mykonos.html?s=things-to-do-in-mykonos-cyclades-sleep) (Booking.com), or a cheaper base on [Naxos](/go/h/naxos.html?s=things-to-do-in-mykonos-cyclades-sleep) or [Paros](/go/h/paros.html?s=things-to-do-in-mykonos-cyclades-sleep).
+
 ## Getting there and beyond Mykonos
 
 Most visitors arrive by ferry from Athens. The cheapest Piraeus to Mykonos sailings start at about {{p:38}}, with the highest fares near {{p:39}}; slow ferries take about 4.5 hours and high-speed ones about 2.5 hours. Other Cyclades islands are reached the same way: a longer Athens to Milos crossing is about {{p:40}}, and general island ferry fares run about {{p:41}}. Overnight boats can save up to half. Ferry prices and timetables change by month, so check Ferryhopper for your date.
+
+**Planning tightly around ferries? Protect the plan.** Wind stops boats here, even in July. If you live in the US, [compare travel cover](/go/travelex.html?s=things-to-do-in-mykonos-cyclades-hook) that pays for delays.
 
 ## Cheapest time to go
 
@@ -101,6 +107,13 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Mykonos or Athens:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-mykonos-cyclades-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-mykonos-cyclades-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-mykonos-cyclades-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Little Venice at sunset, Mykonos, Greece · Header photo: [Nirjhar Basak](https://www.pexels.com/photo/30162466/) on [Pexels](https://www.pexels.com)*

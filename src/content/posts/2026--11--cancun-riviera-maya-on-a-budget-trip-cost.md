@@ -80,6 +80,8 @@ Playa del Carmen is the budget base: dorm beds from about {{p:44}} and walkable 
 
 Take the ADO back to the airport (about {{p:52}}) or the colectivo plus a short bus if you are on a tight budget. Build in a margin of three hours before an international flight.
 
+**Compare this total with one night in a private clinic.** Tourist-area hospitals in Mexico often want payment up front, and hurricane season runs from June to November. If you live in the US, [compare travel cover](/go/travelex.html?s=cancun-riviera-maya-trip-cost-hook) and buy it before a storm has a name: after that, it no longer counts as unexpected.
+
 ## What to skip
 
 - **Airport taxis and private transfers.** The ADO bus is about {{p:53}} to Playa del Carmen, against about {{p:54}} for a private transfer and more for a taxi.
@@ -95,6 +97,8 @@ September and October are the cheapest months, about 25–40% below peak, but th
 ## Planning Cancún and the Riviera Maya from your country
 
 For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry rules depend on your passport, so check the official Mexican immigration page before you book. Use bank ATMs rather than airport exchange kiosks. Our [Mexico trip cost guide](/mexico-trip-cost.html) covers Mexico City and Oaxaca, the [best things to do in Mexico](/best-things-to-do-in-mexico.html) ranks the big sights by value, our [Yucatán things to do guide](/things-to-do-in-yucatan-colonial-cities.html) covers the ruins and cenotes inland, and our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest. You can browse more [Mexico guides](/tags/mexico.html) or all [Americas guides](/tags/americas.html).
+
+**Say no to the airport taxi desk.** The ADO bus app and a map get you to town for a fraction of the price, and both need data. [Set up a Mexico eSIM](/go/yesim.html?s=cancun-riviera-maya-trip-cost-hook) before you land.
 
 ## Frequently asked questions
 
@@ -114,6 +118,14 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Cancún:** [check fares for your dates](/go/ovago.html?s=cancun-riviera-maya-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=cancun-riviera-maya-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=cancun-riviera-maya-trip-cost-end) at home, on wifi.
+5. **A car, for the cenotes:** [compare cars in Cancún](/go/getrentacar.html?s=cancun-riviera-maya-trip-cost-end). You do not need one for the beach towns.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Hotel zone, Cancún, Mexico · Header photo: [Liliana Dawson](https://www.pexels.com/photo/12333806/) on [Pexels](https://www.pexels.com)*

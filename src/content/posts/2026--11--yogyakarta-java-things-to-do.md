@@ -55,11 +55,15 @@ heroImage: "/images/indonesia-borobudur-misty-sunrise.jpg"
 - **Street ticket sellers.** Buy on the official ticket site or from a trusted platform, not from someone near the entrance.
 - **Peak months.** July, August and December run 30–50% above normal, and the Lebaran holiday raises hotel prices sharply.
 
+**Where to sleep:** Prawirotaman for cafés, Malioboro for the train. Compare [rooms in Yogyakarta](/go/h/yogyakarta.html?s=things-to-do-in-yogyakarta-java-sleep) (Booking.com).
+
 ## A one-day route from Yogyakarta for about {{p:22}}
 
 Morning: drive to Borobudur for an early timed climb (about {{p:23}}). Lunch: a warung near the temple, about {{p:24}}. Afternoon: continue to Prambanan (about {{p:25}}) for the lighter late-day views. Evening: back in the city for gudeg or a street-food dinner at about {{p:26}}. The tickets and meals come to about {{p:27}}, plus a driver or ride-hailing rides, so agree a price in advance. The airport express train from the airport to the city is about {{p:28}}, a short city ride on a GrabBike about {{p:29}}, and a motorbike rental about {{p:30}} a day (you need an international driving permit).
 
 <div class="inline-cta"><div><strong>Cheap beds in Yogyakarta.</strong><span>Compare hostels and guesthouses around Prawirotaman and Malioboro.</span></div><a class="btn sun" href="/go/hostelworld.html?s=yogyakarta-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Yogyakarta hostels</a></div>
+
+**Two temples in one day means a lot of rides.** The apps show the price before you go. [An Indonesia eSIM](/go/yesim.html?s=things-to-do-in-yogyakarta-java-hook) keeps drivers honest.
 
 ## What it costs per day
 
@@ -72,6 +76,7 @@ Guides put a tight daily budget in Yogyakarta between about {{p:31}} and about {
 - **Wearing shoulders and knees uncovered at the temples.** Dress modestly.
 - **Not agreeing a price with a driver.** Settle the total before you set off.
 - **Travelling over Lebaran** without booking a bed early.
+- **Climbing a volcano without cover.** Merapi and Bromo are far from a good hospital. If you live in the US, [compare travel cover](/go/travelex.html?s=things-to-do-in-yogyakarta-java-hook) and check that volcano hikes are included.
 
 ## Planning your trip
 
@@ -91,6 +96,13 @@ For more Indonesia guides see our [Indonesia pages](/tags/indonesia.html) and al
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Yogyakarta or Jakarta:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-yogyakarta-java-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-yogyakarta-java-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-yogyakarta-java-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Borobudur at misty sunrise, Yogyakarta, Indonesia · Header photo: [Xiaoying Zhao](https://www.pexels.com/photo/30108014/) on [Pexels](https://www.pexels.com)*

@@ -54,11 +54,15 @@ heroImage: "/images/yucatan-chichen-itza-el-castillo.jpg"
 - **Midday visits.** The heat peaks between 11:00 and 15:00. Go at 08:00 or late afternoon and swim in a cenote in between.
 - **Premium buses for short trips.** ADO between Valladolid and Mérida is about {{p:33}}, takes 2 to 2.5 hours and runs several times a day. ADO GL, the wider-seat class, is {{p:34}}. A colectivo (shared van) is cheaper at {{p:35}}, but it leaves when full, so you may wait 20–45 minutes.
 
+**Where to sleep:** Valladolid for the ruins and cenotes, Mérida for food and music. Compare [rooms in Valladolid](/go/h/valladolid.html?s=things-to-do-in-yucatan-colonial-cities-sleep) and [Mérida](/go/h/merida.html?s=things-to-do-in-yucatan-colonial-cities-sleep) (Booking.com).
+
 ## A one-day route from Valladolid for about {{p:36}}
 
 Morning: a taxi or colectivo to Ek Balam for opening ({{p:37}}, {{p:38}}) or, for a cheaper day, Cenote Suytun ({{p:39}}, {{p:40}}) first thing before the crowds. Midday: the market or a cheap lunch in town, about {{p:41}}, then Cenote Zací ({{p:42}}, {{p:43}}) to cool off. Afternoon: walk the plaza and the Casa de los Venados (about {{p:44}} donation). Evening: tacos and a walk through the lit-up square. With Ek Balam that is about {{p:45}} plus transport, and with Suytun and Zací about {{p:46}}. One guide puts the daily budget in Valladolid at about {{p:47}} for a tight budget and {{p:48}} at mid-range.
 
 <div class="inline-cta"><div><strong>Cheap beds in Mérida and Valladolid.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=yucatan-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Yucatán hostels</a></div>
+
+**Colectivos and ADO buses do not wait.** Check the last one back with [a Mexico eSIM](/go/yesim.html?s=things-to-do-in-yucatan-colonial-cities-hook).
 
 ## Common mistakes
 
@@ -67,6 +71,7 @@ Morning: a taxi or colectivo to Ek Balam for opening ({{p:37}}, {{p:38}}) or, fo
 - **Carrying only a card.** Several cenotes are cash only, and small change helps for life vests and parking.
 - **Booking a Cancún tour from a hotel desk** when you are already in the Yucatán interior.
 - **Ignoring the rainy season.** June to October is hot and wet, with afternoon storms, and the Caribbean coast has hurricane risk from June to November, so check your insurance.
+- **Driving to cenotes with no medical cover.** Private clinics in Mexico often want payment first. If you live in the US, [compare travel cover](/go/travelex.html?s=things-to-do-in-yucatan-colonial-cities-hook) before you go, and before a storm has a name.
 
 ## Planning your Yucatán trip
 
@@ -86,6 +91,14 @@ For the whole country ranked by value, see the [best things to do in Mexico](/be
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Cancún or Mérida:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-yucatan-colonial-cities-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-yucatan-colonial-cities-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-yucatan-colonial-cities-end) at home, on wifi.
+5. **A car, for cenotes and Uxmal:** [compare cars in Mérida or Cancún](/go/getrentacar.html?s=things-to-do-in-yucatan-colonial-cities-end).
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *El Castillo, Chichén Itzá, Yucatán, Mexico · Header photo: [TonyNojmanSK](https://www.pexels.com/photo/11885202/) on [Pexels](https://www.pexels.com)*

@@ -100,6 +100,8 @@ Use day 6 for a free felucca ride or a Nile ferry crossing and a slow walk, then
 
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=egypt-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Egypt flights</a></div>
 
+**The cheapest week on this page has one expensive risk: your stomach.** A bad day in Luxor means a private clinic, paid in cash or by card on the spot. If you live in the US, Medicare usually does not pay for care abroad, so [compare travel cover](/go/travelex.html?s=egypt-trip-cost-hook).
+
 ## Cheapest time to go
 
 Guides put November, March and October as the best value, with pleasant weather and mid-level prices. December to February is peak season, with prices 30–50% higher. June to August is the cheapest, about 25–40% lower, but temperatures often pass 40°C (104°F), which makes the big outdoor sites hard work.
@@ -107,6 +109,8 @@ Guides put November, March and October as the best value, with pleasant weather 
 ## Planning Egypt from your country
 
 For most visitors the flight is the biggest single cost, so check fares from your own airport and compare more than one airline. Entry and visa rules depend on your passport, so check the official Egyptian visa pages and your own government's current travel advice before you book. Our [trip budget calculator](/tools/trip-budget-calculator.html) helps you add up the rest, and you can browse more [Egypt guides](/tags/egypt.html) or all [Middle East guides](/tags/middle-east.html).
+
+**The best way to avoid haggling is an app.** Ride apps show the price before you get in, in Cairo and Alexandria. [An Egypt eSIM](/go/yesim.html?s=egypt-trip-cost-hook) makes them work from the airport.
 
 ## Frequently asked questions
 
@@ -124,4 +128,11 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Cairo:** [check fares for your dates](/go/ovago.html?s=egypt-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=egypt-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=egypt-trip-cost-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

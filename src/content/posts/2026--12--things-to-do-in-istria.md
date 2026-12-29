@@ -92,9 +92,13 @@ This is our order, from most to least for your money.
 - **Parking at the top of Motovun.** Use the lower car park and walk.
 - **Airport taxis.** Pula Airport is only a few kilometres from town; ask your host about the bus first.
 
+**Where to sleep:** Pula for buses and price, Rovinj for the evenings. Compare [rooms in Pula](/go/h/pula.html?s=things-to-do-in-istria-sleep) and [Rovinj](/go/h/rovinj.html?s=things-to-do-in-istria-sleep) (Booking.com).
+
 ## A one-day route for about {{p:34}}
 
 Morning: Pula Arena ({{p:35}}), then a free walk past the Roman forum. Midday: the bus to Rovinj, about 45 minutes and usually {{p:36}}. Afternoon: swim off the rocks below the old town. Evening: climb St Euphemia's bell tower ({{p:37}}), then watch the sunset from the harbour. Tickets come to {{p:38}}; the bus and food are extra.
+
+**Buses between the towns are few.** Miss one and you wait hours. Keep the timetable open with [a Croatia eSIM](/go/yesim.html?s=things-to-do-in-istria-hook).
 
 ## Getting around without a car
 
@@ -113,6 +117,7 @@ The coast works well by bus. The hill towns do not: rent a car for a single day 
 - **Going to Brijuni without checking the boat.** In winter only two boats a day leave Fažana, at 09:00 and 11:30.
 - **Visiting hill towns by bus.** You will lose the day to connections.
 - **Coming only in August.** May, June and September have the same sights with fewer people and lower gate fees.
+- **Cycling the Parenzana with no cover.** Gravel, tunnels and long drops are part of the fun. If you live in the US, [compare travel cover](/go/travelex.html?s=things-to-do-in-istria-hook) and check that cycling is included.
 
 ## Planning your trip
 
@@ -134,4 +139,11 @@ Our [Croatia trip cost guide](/croatia-trip-cost.html) covers daily budgets, foo
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Pula or Zagreb:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-istria-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-istria-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-istria-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

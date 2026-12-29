@@ -62,6 +62,8 @@ heroImage: "/images/rhodes-lindos-st-pauls-bay.jpg"
 
 <div class="inline-cta"><div><strong>Cheapest beds in Rhodes are hostel dorms.</strong><span>Compare hostels and low-cost rooms, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=rhodes-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Rhodes hostels</a></div>
 
+**Bus times to Lindos change by season.** Check them the night before with [a Greece eSIM](/go/yesim.html?s=things-to-do-in-rhodes-dodecanese-hook).
+
 ## How much Rhodes costs per day
 
 | Item | Typical price |
@@ -75,9 +77,13 @@ heroImage: "/images/rhodes-lindos-st-pauls-bay.jpg"
 
 One guide puts a careful day at about {{p:40}}, and another puts a budget day at about {{p:41}} and a mid-range day at about {{p:42}} in February. Add 10–15% for extras.
 
+**Where to sleep:** inside or just outside the Old Town walls, close to both bus stations. Compare [rooms in Rhodes Town](/go/h/rhodes-town.html?s=things-to-do-in-rhodes-dodecanese-sleep) (Booking.com).
+
 ## Beyond Rhodes: the Dodecanese
 
 The other Dodecanese islands, such as Symi and Kos, are reached by boat from Rhodes. Fares and timetables change by season, so check Ferryhopper for your date before you plan a day trip. This guide covers Rhodes only.
+
+**Island-hopping from here? Expect one ferry to move.** If you live in the US, [compare travel cover](/go/travelex.html?s=things-to-do-in-rhodes-dodecanese-hook) that pays for delays and a missed connection.
 
 ## Cheapest time to go
 
@@ -103,6 +109,14 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Rhodes:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-rhodes-dodecanese-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-rhodes-dodecanese-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-rhodes-dodecanese-end) at home, on wifi.
+5. **A car, for the west coast and the south:** [compare cars in Rhodes](/go/getrentacar.html?s=things-to-do-in-rhodes-dodecanese-end) for one or two days.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *St Paul's Bay, Lindos, Rhodes, Greece · Header photo: [Heinz Klier](https://www.pexels.com/photo/26650993/) on [Pexels](https://www.pexels.com)*

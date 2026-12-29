@@ -87,6 +87,8 @@ A week of islands costs more than a week in Bangkok and Chiang Mai, mainly for b
 ![Grilled sausages, fish balls and chicken skewers on a Thai street food stall](/images/thailand-street-food-skewers.jpg)
 *Street food stall, Thailand · Photo: [Per Meistrup](https://commons.wikimedia.org/wiki/File:FishBall-ChickenStick-Sausage_IMG_7461.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons*
 
+**Grab shows the fare before you get in.** That alone saves more than the data costs. [A Thailand eSIM](/go/yesim.html?s=thailand-trip-cost-hook) works from the airport and on the main islands.
+
 ## Cheapest time to go
 
 June to October is cheapest: beach rooms are 20–30% cheaper, the rain mostly comes in afternoon bursts, and the Gulf islands such as Koh Samui stay mostly dry, according to Visit Thailand Today. December and January add 20–30% to beach prices.
@@ -97,6 +99,8 @@ June to October is cheapest: beach rooms are 20–30% cheaper, the rain mostly c
 - **"The Grand Palace is closed today."** A classic scam. Walk to the gate and check.
 - **The new entry fee.** Thailand's government approved a {{p:60}} tourist entry fee on 15 December 2026. Collection from air arrivals is not expected before June or July 2027, and no start date has been set. Budget for it if you fly in late 2027.
 - **Taxis without the meter.** Use the Skytrain, river boats or Grab.
+
+**Before you hire a scooter, read your policy.** Scooter falls are the classic Thai hospital bill, and many insurers refuse to pay if you ride without a motorcycle licence. If you live in the US, [compare travel cover](/go/travelex.html?s=thailand-trip-cost-hook) and look for that line.
 
 ## Frequently asked questions
 
@@ -116,4 +120,11 @@ June to October is cheapest: beach rooms are 20–30% cheaper, the rain mostly c
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Bangkok:** [check fares for your dates](/go/ovago.html?s=thailand-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=thailand-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=thailand-trip-cost-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -63,11 +63,15 @@ heroImage: "/images/portugal-porto-ribeira-dusk.jpg"
 - **The bread and olives on the table.** If you eat them you are charged, usually about {{p:36}} per person.
 - **Alfa Pendular for short trips.** The urban and regional trains to Aveiro, Braga and Guimarães cost under {{p:37}} each.
 
+**Where to sleep:** near São Bento or Trindade in Porto, so that the first train is a short walk. Compare [rooms in Porto](/go/h/porto.html?s=things-to-do-in-portugal-centre-north-sleep), or [Coimbra](/go/h/coimbra.html?s=things-to-do-in-portugal-centre-north-sleep) for a night without the day-trippers (Booking.com).
+
 ## A one-day route from Porto for about {{p:38}}
 
 Morning: the train to Aveiro ({{p:39}}, {{p:40}} each way, about {{p:41}} return), then the canals on foot. Midday: a moliceiro ride ({{p:42}}, {{p:43}}) and a prato do dia lunch of about {{p:44}}. Afternoon: the bus or a taxi to Costa Nova for the striped houses and the beach. Return by train in the evening. That is about {{p:45}} for the basics, and one guide's estimate for the whole day, including extras such as the bus to Costa Nova, is {{p:46}}. For a bigger day, swap in Braga and Guimarães: about {{p:47}} in transport and about {{p:48}} in tickets.
 
 <div class="inline-cta"><div><strong>Cheap beds in Porto and the north.</strong><span>Compare hostels and guesthouses, with reviews from other travelers.</span></div><a class="btn sun" href="/go/hostelworld.html?s=portugal-north-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Compare Porto hostels</a></div>
+
+**This route hangs on two train times.** [A Portugal eSIM](/go/yesim.html?s=things-to-do-in-portugal-centre-north-hook) shows the next one if you stay for another glass.
 
 ## Common mistakes
 
@@ -76,6 +80,7 @@ Morning: the train to Aveiro ({{p:39}}, {{p:40}} each way, about {{p:41}} return
 - **Paying for a tour to Aveiro, Braga or Guimarães.** They are all a cheap train ride from Porto São Bento.
 - **Planning the Douro without checking train times.** The line is long, so look at the CP timetable before you set off.
 - **Going in July and August.** Guides put Porto 30–50% above the low season, and November, January and February run 25–40% below peak.
+- **Skipping cover because it is only Europe.** Wet stone steps and Atlantic waves send visitors to clinics too. If you live in the US, [compare travel cover](/go/travelex.html?s=things-to-do-in-portugal-centre-north-hook): Medicare usually does not pay abroad.
 
 ## Planning your trip
 
@@ -95,6 +100,14 @@ For a full budget, see our [Portugal trip cost guide](/portugal-trip-cost.html),
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Porto:** [check fares for your dates](/go/ovago.html?s=things-to-do-in-portugal-centre-north-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=things-to-do-in-portugal-centre-north-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=things-to-do-in-portugal-centre-north-end) at home, on wifi.
+5. **A car, for the Douro and the schist villages:** [compare cars in Porto](/go/getrentacar.html?s=things-to-do-in-portugal-centre-north-end).
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Ribeira and the Douro River at dusk, Porto, Portugal · Header photo: [beachbumology](https://www.pexels.com/photo/20434161/) on [Pexels](https://www.pexels.com)*

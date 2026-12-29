@@ -113,6 +113,8 @@ The old-money resort of the Golden Mile, about 2 miles from central Marbella, wi
 - **Pick the right board.** At Fido Gardens, Playa de Muro Village and Zafiro Palace all-inclusive is one option among several, so a low headline price may be half board.
 - **Compare per-person and per-room prices.** Package sites (easyJet holidays, Time Out's deals) quote per person with flights; Kayak and hotel sites quote per room. Double a per-person price for two people before you compare.
 
+**The lowest resort price is usually the one you cannot cancel.** If you live in the US, [compare travel cover](/go/travelex.html?s=spain-all-inclusive-resorts-hook) with a cancellation limit as high as the price of your stay.
+
 ## What to skip
 
 Skip the Marbella hotels if you want a fixed price: neither Don Pepe nor Marbella Club sells all-inclusive, and Marbella Club's weekend average is twice its weeknight one. Skip Ikos Andalusia for a winter break: it is closed until 24 March 2027. And skip the cheapest "from" prices on Kayak at Zafiro Palace and Playa de Muro Village: the averages are far higher.
@@ -143,6 +145,8 @@ Fly to Tenerife South for Costa Adeje and Fantasia, to Palma for Zafiro Palace, 
 
 <div class="inline-cta"><div><strong>The flight is the other big cost. Check it first.</strong><span>Search fares to Tenerife, Palma or Málaga for your dates.</span></div><a class="btn sun" href="/go/ovago.html?s=spain-all-inclusive-resorts-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Spain flights</a></div>
 
+**The best day of a resort week is the one outside it.** Plan it with [a Spain eSIM](/go/yesim.html?s=spain-all-inclusive-resorts-hook) instead of the tour desk.
+
 ## Frequently asked questions
 
 **What is the cheapest all-inclusive resort in Spain?** Of the resorts we checked, Bahia Principe Explore Costa Adeje in Tenerife, from {{p:54}} a room a night and {{p:55}} on an average weeknight (Kayak, October 2026).
@@ -157,4 +161,12 @@ Fly to Tenerife South for Costa Adeje and Fantasia, to Palma for Zafiro Palace, 
 
 ## Book it
 
-Compare resort prices for your dates, check flights and book Teide or Palma tickets before you go. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Tenerife, Palma or Málaga:** [check fares for your dates](/go/ovago.html?s=spain-all-inclusive-resorts-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** compare the links above for your dates, and check what the refund rule says.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=spain-all-inclusive-resorts-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=spain-all-inclusive-resorts-end) at home, on wifi.
+5. **A car, for one or two days out:** [compare cars at Tenerife South, Palma or Málaga](/go/getrentacar.html?s=spain-all-inclusive-resorts-end).
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

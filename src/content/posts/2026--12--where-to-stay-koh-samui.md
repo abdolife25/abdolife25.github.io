@@ -98,6 +98,8 @@ Sairee is Koh Tao's main beach, with restaurants, bars and dive schools. Nomads 
 - **Mainland to Koh Phangan:** the Don Sak ferry rose from 300 to 320 baht ({{p:34}}) on 8 April 2026.
 - **Samui to Koh Tao:** ferries from about {{p:35}}; the fastest take about 1.5 hours.
 
+**Ferries sell out around the Full Moon.** Book the next one from the beach with [a Thailand eSIM](/go/yesim.html?s=where-to-stay-koh-samui-hook).
+
 ## Three budget picks
 
 1. **The Nomad House, Koh Phangan:** dorms from {{p:36}}, rated 9.3 from 902 reviews, near Thong Sala.
@@ -110,6 +112,8 @@ Sairee is Koh Tao's main beach, with restaurants, bars and dive schools. Nomads 
 - **Sleep one street back from Chaweng.** The beachfront hostels cost up to four times more.
 - **Take the slow ferry.** The Raja ferry to Phangan costs less than half the speedboat.
 - **Book a dive course with a bed included** on Koh Tao instead of paying for both.
+
+**Save on the bed, not on the cover.** Scooters and dive boats fill the island clinics. If you live in the US, [compare travel cover](/go/travelex.html?s=where-to-stay-koh-samui-hook), and check the lines on scooters and diving.
 
 ## Planning your trip
 
@@ -129,4 +133,11 @@ For temples, food prices and the best things to do across the country, see our [
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Koh Samui or Surat Thani:** [check fares for your dates](/go/ovago.html?s=where-to-stay-koh-samui-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=where-to-stay-koh-samui-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=where-to-stay-koh-samui-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

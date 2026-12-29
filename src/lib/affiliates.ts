@@ -22,7 +22,7 @@ export const PARTNERS: Record<string, Partner> = {
 export const goHref = (id: string, tag: string) => `/go/${id}.html?s=${encodeURIComponent(tag)}`;
 
 // One partner per job, never two businesses doing the same thing, and at most MAX_PARTNERS different partners per guide.
-export const MAX_PARTNERS = 3;
+export const MAX_PARTNERS = 5; // raised from 3 on 29 Dec 2026 (Abdelrahman)
 
 // Candidates in priority order (best commission first), one per category:
 // stay (Hostelworld), eSIM (Yesim 18%), then ONE situational pick: car, then tickets, then flights, then insurance.

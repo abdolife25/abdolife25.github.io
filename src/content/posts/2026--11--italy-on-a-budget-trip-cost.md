@@ -74,6 +74,8 @@ Florence to Venice is another high-speed ride of about 2 hours. Wander the car-f
 ![The Grand Canal in Venice with Santa Maria della Salute](/images/venice-grand-canal-salute.jpg)
 *Grand Canal, Venice, Italy · Photo: [ogphotography](https://www.pexels.com/photo/31864998/) on [Pexels](https://www.pexels.com)*
 
+**What can break this budget: a strike or a stolen bag.** Train strikes are part of an Italian year, and pickpockets work the big stations. If you live in the US, [compare travel cover](/go/travelex.html?s=italy-trip-cost-hook) that includes delays and lost bags.
+
 ## Trains in Italy: what they really cost
 
 Book high-speed trains early. Trenitalia's cheapest advance fares are about {{p:47}} for Rome–Florence and Florence–Venice (about {{p:48}} each), but they are non-refundable and limited to one train; the flexible fare is roughly {{p:49}}. Rome to Venice directly runs from about {{p:50}} up to {{p:51}} or more on the day. Slower regional trains have a fixed low price and do not need advance booking, so if you are in no hurry they are the cheapest way to hop between cities. Check Trenitalia and Italo side by side before you buy; both run Rome–Florence–Venice.
@@ -94,6 +96,8 @@ For most visitors the flight is the biggest single cost, so check fares from you
 <div class="inline-cta"><div><strong>The flight is your biggest cost. Check it first.</strong><span>Search fares for your dates and compare before you pay.</span></div><a class="btn sun" href="/go/ovago.html?s=italy-inline" target="_blank" rel="sponsored noopener" data-astro-reload data-astro-prefetch="false">Check Italy flights</a></div>
 
 **When and where:** the [best time to visit Italy](/best-time-to-visit-italy.html) shows the cheapest months, and [where to stay on the Amalfi Coast on a budget](/where-to-stay-amalfi-coast.html) compares Sorrento, Naples and Positano. Going north? See [where to stay in Milan and Lake Como](/where-to-stay-milan-lake-como.html).
+
+**Your train ticket, museum slot and bus ticket all live on your phone.** [An Italy eSIM](/go/yesim.html?s=italy-trip-cost-hook) keeps them working on the platform, where the wifi does not.
 
 ## Frequently asked questions
 
@@ -117,4 +121,11 @@ For most visitors the flight is the biggest single cost, so check fares from you
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Rome or Milan:** [check fares for your dates](/go/ovago.html?s=italy-trip-cost-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel search at the end of this page, and the hostel list above for dorms.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=italy-trip-cost-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=italy-trip-cost-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -73,6 +73,8 @@ Ferries between the islands run daily from March to November. Base yourself on P
 
 Most visitors arrive by ferry from Athens. Piraeus to Mykonos is about {{p:25}}; Rafina, also near Athens, has the cheapest fares, from {{p:26}}. Big ferries dock at the New Port in Tourlos, about 2 km north of town: the SeaBus to the Old Port is {{p:27}} and takes 8 minutes, and the bus is {{p:28}}.
 
+**Two ports, one bus and a lot of wind.** Check which port your ferry uses with [a Greece eSIM](/go/yesim.html?s=where-to-stay-mykonos-hook) on the day.
+
 ## The one paid day everyone takes: Delos
 
 ![Whitewashed Mykonos Town seen from above, with the sea behind](/images/mykonos-town-from-above.jpg)
@@ -93,6 +95,8 @@ Delos, the sacred island of ancient Greece, is a short boat ride from the Old Po
 - **Use the SeaBus and the KTEL bus.** {{p:33}} a ride against about {{p:34}} for a taxi.
 - **Base on Paros or Naxos in July and August** and visit Mykonos for the day.
 
+**Your bed here may be the biggest prepaid cost of the trip.** Wind can stop the ferry that takes you to it. If you live in the US, [compare travel cover](/go/travelex.html?s=where-to-stay-mykonos-hook) that pays for delays and lost nights.
+
 ## Planning your trip
 
 For the free and paid things to do, see our [things to do in Mykonos and the Cyclades](/things-to-do-in-mykonos-cyclades.html), and for a whole Greek trip, our [Greece trip cost](/greece-trip-cost.html).
@@ -111,4 +115,11 @@ For the free and paid things to do, see our [things to do in Mykonos and the Cyc
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Mykonos or Athens:** [check fares for your dates](/go/ovago.html?s=where-to-stay-mykonos-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=where-to-stay-mykonos-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=where-to-stay-mykonos-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -94,6 +94,8 @@ Positano has very few budget beds. Hostel Brikette, rated 8.8 from 2,796 reviews
 
 **Hotels and private rooms in Positano:** [compare prices on Booking.com](/go/h/positano.html?s=where-to-stay-amalfi-coast).
 
+**The SITA bus is full or late, and the ferry is plan B.** [An Italy eSIM](/go/yesim.html?s=where-to-stay-amalfi-coast-hook) lets you check both from the stop.
+
 ## Three budget picks
 
 1. **Seven Hostel, Sorrento:** dorms from {{p:38}}, the cheapest bed near the coast.
@@ -106,6 +108,8 @@ Positano has very few budget beds. Hostel Brikette, rated 8.8 from 2,796 reviews
 - **Buy the 24-hour COSTIERASITA ticket** ({{p:41}}) on days with three or more bus rides.
 - **Take the morning bus.** Summer buses from Positano back to Sorrento often leave full; start early.
 - **Time the season.** Coast ferries run only from April to October; outside those months you depend on the buses.
+
+**Prepaid the room to save money? Protect it.** Non-refundable rates are the cheapest beds on this coast and the first thing you lose if you get ill. If you live in the US, [compare travel cover](/go/travelex.html?s=where-to-stay-amalfi-coast-hook) when you book.
 
 ## Planning your trip
 
@@ -125,4 +129,11 @@ For the best months to go, see our [best time to visit Italy](/best-time-to-visi
 
 ## Book it
 
-Compare hostels and budget hotels, grab an eSIM before you land and check flights below. These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
+In this order, because one step decides the next:
+
+1. **Flights to Naples:** [check fares for your dates](/go/ovago.html?s=where-to-stay-amalfi-coast-end) (Ovago). Do this first, because it decides the rest.
+2. **A bed:** use the hotel and hostel links above, and choose free cancellation while your dates can still move.
+3. **Insurance, if you live in the US:** [get a Travelex quote](/go/travelex.html?s=where-to-stay-amalfi-coast-end) soon after your first payment. Living elsewhere? Check your bank card and home insurer first.
+4. **Data:** [set up an eSIM](/go/yesim.html?s=where-to-stay-amalfi-coast-end) at home, on wifi.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
