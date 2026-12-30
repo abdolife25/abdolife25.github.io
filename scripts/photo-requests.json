@@ -1,16 +1,6 @@
 [
  {
   "pexels_ids": [
-   32473128,
-   19560861,
-   37267009,
-   36869833,
-   34204863,
-   26594162,
-   34168402,
-   39375930,
-   34707766,
-   36443961,
    36289625,
    31597667,
    36875475,
@@ -20,7 +10,12 @@
    38910101,
    39417132,
    37813958,
-   38390789,
+   38390789
+  ],
+  "prefix": "w6c0"
+ },
+ {
+  "pexels_ids": [
    14723977,
    7873337,
    20282904,
@@ -30,7 +25,12 @@
    14429807,
    6553668,
    34793650,
-   20460700,
+   20460700
+  ],
+  "prefix": "w6c1"
+ },
+ {
+  "pexels_ids": [
    38439017,
    13898467,
    34228335,
@@ -40,7 +40,12 @@
    38442078,
    37958492,
    27372236,
-   37178656,
+   37178656
+  ],
+  "prefix": "w6c2"
+ },
+ {
+  "pexels_ids": [
    38648760,
    31376153,
    35215253,
@@ -50,7 +55,12 @@
    15199399,
    35814020,
    36978397,
-   39044720,
+   39044720
+  ],
+  "prefix": "w6c3"
+ },
+ {
+  "pexels_ids": [
    35610750,
    26847898,
    30666090,
@@ -60,7 +70,12 @@
    38317811,
    36209962,
    13919146,
-   38267214,
+   38267214
+  ],
+  "prefix": "w6c4"
+ },
+ {
+  "pexels_ids": [
    40205229,
    16429140,
    32825582,
@@ -70,7 +85,12 @@
    32865198,
    27638882,
    31575244,
-   14679134,
+   14679134
+  ],
+  "prefix": "w6c5"
+ },
+ {
+  "pexels_ids": [
    34931062,
    37392271,
    33667438,
@@ -79,156 +99,9 @@
    32594143,
    31717404,
    17060216,
-   30021719
+   30021719,
+   16983086
   ],
-  "prefix": "w6b",
-  "results": [
-   {
-    "file": "photo-candidates/w6b-1.jpg",
-    "source": "pexels",
-    "pexels": 32473128,
-    "photographer": "",
-    "page": "https://www.pexels.com/photo/32473128/",
-    "alt": ""
-   },
-   {
-    "file": "photo-candidates/w6b-2.jpg",
-    "source": "pexels",
-    "pexels": 19560861,
-    "photographer": "",
-    "page": "https://www.pexels.com/photo/19560861/",
-    "alt": ""
-   },
-   {
-    "file": "photo-candidates/w6b-3.jpg",
-    "source": "pexels",
-    "pexels": 37267009,
-    "photographer": "",
-    "page": "https://www.pexels.com/photo/37267009/",
-    "alt": ""
-   },
-   {
-    "file": "photo-candidates/w6b-4.jpg",
-    "source": "pexels",
-    "pexels": 36869833,
-    "photographer": "",
-    "page": "https://www.pexels.com/photo/36869833/",
-    "alt": ""
-   },
-   {
-    "file": "photo-candidates/w6b-5.jpg",
-    "source": "pexels",
-    "pexels": 34204863,
-    "photographer": "",
-    "page": "https://www.pexels.com/photo/34204863/",
-    "alt": ""
-   },
-   {
-    "file": "photo-candidates/w6b-6.jpg",
-    "source": "pexels",
-    "pexels": 26594162,
-    "photographer": "",
-    "page": "https://www.pexels.com/photo/26594162/",
-    "alt": ""
-   },
-   {
-    "file": "photo-candidates/w6b-7.jpg",
-    "source": "pexels",
-    "pexels": 34168402,
-    "photographer": "",
-    "page": "https://www.pexels.com/photo/34168402/",
-    "alt": ""
-   },
-   {
-    "file": "photo-candidates/w6b-8.jpg",
-    "source": "pexels",
-    "pexels": 39375930,
-    "photographer": "",
-    "page": "https://www.pexels.com/photo/39375930/",
-    "alt": ""
-   },
-   {
-    "file": "photo-candidates/w6b-9.jpg",
-    "source": "pexels",
-    "pexels": 34707766,
-    "photographer": "",
-    "page": "https://www.pexels.com/photo/34707766/",
-    "alt": ""
-   },
-   {
-    "file": "photo-candidates/w6b-10.jpg",
-    "source": "pexels",
-    "pexels": 36443961,
-    "photographer": "",
-    "page": "https://www.pexels.com/photo/36443961/",
-    "alt": ""
-   }
-  ],
-  "status": "done"
- },
- {
-  "search": "Nohoch Mul Coba pyramid",
-  "prefix": "w6b-coba",
-  "count": 2,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "Commons cirrussearch-too-busy-error"
- },
- {
-  "search": "Playa Delfines Cancun",
-  "prefix": "w6b-delfines",
-  "count": 2,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "Commons cirrussearch-too-busy-error"
- },
- {
-  "search": "Samaria Gorge Crete",
-  "prefix": "w6b-samaria",
-  "count": 2,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "Commons cirrussearch-too-busy-error"
- },
- {
-  "search": "Ilha da Armona Olhão beach",
-  "prefix": "w6b-armona",
-  "count": 2,
-  "source": "commons",
-  "results": [],
-  "status": "failed",
-  "reason": "Commons cirrussearch-too-busy-error"
- },
- {
-  "search": "Museo Subacuático de Arte Cancún",
-  "prefix": "w6b-musa",
-  "count": 2,
-  "source": "commons",
-  "results": [
-   {
-    "file": "photo-candidates/w6b-musa-1.jpg",
-    "source": "commons",
-    "author": "Andy Blackledge from Scottsdale, AZ, USA",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Urban_Reef_(22330563812).jpg",
-    "alt": "by Jason deCaires Taylor At Museo Subacuatico de Arte, aka MUSA, between Cancun and Isla Mujeres, Mexico",
-    "title": "File:Urban Reef (22330563812).jpg"
-   },
-   {
-    "file": "photo-candidates/w6b-musa-2.jpg",
-    "source": "commons",
-    "author": "Andy Blackledge from Scottsdale, AZ, USA",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Dream_Collector_(22343585365).jpg",
-    "alt": "by Jason deCaires Taylor At Museo Subacuatico de Arte, aka MUSA, between Cancun and Isla Mujeres, Mexico",
-    "title": "File:The Dream Collector (22343585365).jpg"
-   }
-  ],
-  "status": "done"
+  "prefix": "w6c6"
  }
 ]
