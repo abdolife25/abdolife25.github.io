@@ -103,6 +103,8 @@ June to October is cheapest: beach rooms are 20–30% cheaper, the rain mostly c
 
 **Before you hire a scooter, read your policy.** Scooter falls are the classic Thai hospital bill, and many insurers refuse to pay if you ride without a motorcycle licence. If you live in the US, [compare travel cover](/go/travelex.html?s=thailand-trip-cost-hook) and look for that line.
 
+**What to see in the capital:** the [things to do in Bangkok](/things-to-do-in-bangkok.html), with which temples are worth the ticket.
+
 ## Frequently asked questions
 
 **How much does a trip to Thailand cost for a week?** About {{p:61}} on a tight budget and about {{p:62}} mid-range for 7 days in Bangkok and Chiang Mai, flights not included.

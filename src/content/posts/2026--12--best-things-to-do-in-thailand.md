@@ -138,6 +138,8 @@ For more of the region see our [Cambodia itinerary](/cambodia-itinerary.html) an
 
 For more low-cost trips, see our list of the [cheapest places to travel](/cheapest-places-to-travel.html).
 
+**Staying longer in one place?** See the [things to do in Bangkok](/things-to-do-in-bangkok.html) for the temples ticket by ticket, or [where to stay in Krabi](/where-to-stay-krabi.html) for the beaches.
+
 ## Frequently asked questions
 
 **How much is the Grand Palace ticket?** {{p:69}} for foreigners. It includes the Temple of the Emerald Buddha and the textile museum, and tickets are sold from 8:30 to 15:30.

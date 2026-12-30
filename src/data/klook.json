@@ -203,5 +203,21 @@
   "aliases": [],
   "klook": "https://www.klook.com/en-US/activity/18701-mount-batur-sunrise-trek-bali/",
   "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F18701-mount-batur-sunrise-trek-bali%2F"
+ },
+ "mahanakhon-skywalk": {
+  "name": "Mahanakhon SkyWalk",
+  "city": "Bangkok",
+  "country": "th",
+  "aliases": [],
+  "klook": "https://www.klook.com/en-US/activity/16870-king-power-mahanakhon-skywalk-ticket-bangkok/",
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F16870-king-power-mahanakhon-skywalk-ticket-bangkok%2F"
+ },
+ "damnoen-maeklong-tour": {
+  "name": "Damnoen Saduak and Maeklong railway market tour",
+  "city": "Bangkok",
+  "country": "th",
+  "aliases": [],
+  "klook": "https://www.klook.com/en-US/activity/397-floating-market-bangkok/",
+  "url": "https://tp.media/r?campaign_id=137&marker=582286&p=4110&trs=361290&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F397-floating-market-bangkok%2F"
  }
 }

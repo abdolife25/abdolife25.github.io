@@ -152,7 +152,7 @@ Morning: the Zócalo and the cathedral, free. Late morning: the metro ({{p:33}})
 
 ## Planning your trip
 
-The [Mexico trip cost guide](/mexico-trip-cost.html) prices a week in Mexico City and Oaxaca. For the Caribbean side, see the [Cancún and Riviera Maya cost guide](/cancun-riviera-maya-trip-cost.html) and [things to do in Yucatán](/things-to-do-in-yucatan-colonial-cities.html).
+The [Mexico trip cost guide](/mexico-trip-cost.html) prices a week in Mexico City and Oaxaca. For the Caribbean side, see the [Cancún and Riviera Maya cost guide](/cancun-riviera-maya-trip-cost.html), the [things to do in Cancún and the Riviera Maya](/things-to-do-in-cancun-riviera-maya.html) and [things to do in Yucatán](/things-to-do-in-yucatan-colonial-cities.html).
 
 ## Frequently asked questions
 

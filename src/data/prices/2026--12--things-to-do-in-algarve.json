@@ -1,0 +1,1120 @@
+{
+ "post": "2026--12--things-to-do-in-algarve",
+ "path": "/things-to-do-in-algarve.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0662,
+  "text": "about €1 = $1.0662 (ECB reference rate, 29 December 2026)",
+  "date": "2026-12-30"
+ },
+ "checked": "2026-12-30",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "€4.40 ($4.69)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.69,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in the Algarve cost little: the cliff paths at Ponta da Piedade, the Seven Hanging Valleys trail and every beach are free, and the ferry to the Ria Formosa islands is €4.40 ($4.69) return. Pay for one trip on the water: a boat to the caves starts at about €8–17 ($9–18) and a guided kayak at €15–25 ($16–27). Expect about €70 ($75) a day in Lagos.**",
+   "section": ""
+  },
+  "2": {
+   "kind": "lu",
+   "text": "€8–17 ($9–18)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in the Algarve cost little: the cliff paths at Ponta da Piedade, the Seven Hanging Valleys trail and every beach are free, and the ferry to the Ria Formosa islands is €4.40 ($4.69) return. Pay for one trip on the water: a boat to the caves starts at about €8–17 ($9–18) and a guided kayak at €15–25 ($16–27). Expect about €70 ($75) a day in Lagos.**",
+   "section": ""
+  },
+  "3": {
+   "kind": "lu",
+   "text": "€15–25 ($16–27)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in the Algarve cost little: the cliff paths at Ponta da Piedade, the Seven Hanging Valleys trail and every beach are free, and the ferry to the Ria Formosa islands is €4.40 ($4.69) return. Pay for one trip on the water: a boat to the caves starts at about €8–17 ($9–18) and a guided kayak at €15–25 ($16–27). Expect about €70 ($75) a day in Lagos.**",
+   "section": ""
+  },
+  "4": {
+   "kind": "lu",
+   "text": "€70 ($75)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best things to do in the Algarve cost little: the cliff paths at Ponta da Piedade, the Seven Hanging Valleys trail and every beach are free, and the ferry to the Ria Formosa islands is €4.40 ($4.69) return. Pay for one trip on the water: a boat to the caves starts at about €8–17 ($9–18) and a guided kayak at €15–25 ($16–27). Expect about €70 ($75) a day in Lagos.**",
+   "section": ""
+  },
+  "5": {
+   "kind": "lu",
+   "text": "€4.40 ($4.69)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.69,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Ria Formosa islands by ferry | €4.40 ($4.69) return | Olhão or Faro | 1 day |",
+   "section": "The best things to do in the Algarve, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "3",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Best base",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "6": {
+   "kind": "lu",
+   "text": "€8 ($9)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Benagil cave by boat or kayak | From €8 ($9) or €15 ($16) | Portimão or Benagil | 1–2 hours |",
+   "section": "The best things to do in the Algarve, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "4",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Best base",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "7": {
+   "kind": "lu",
+   "text": "€15 ($16)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | Benagil cave by boat or kayak | From €8 ($9) or €15 ($16) | Portimão or Benagil | 1–2 hours |",
+   "section": "The best things to do in the Algarve, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "4",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Best base",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "lu",
+   "text": "€1.95 ($2.08)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.95,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.08,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 6 | Tavira and its island | €1.95 ($2.08) return | Tavira | 1 day |",
+   "section": "The best things to do in the Algarve, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 7,
+    "col": 2,
+    "label": "6",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Best base",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "lu",
+   "text": "€10 ($11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 7 | Cabo de São Vicente and Sagres | Cape free, fortress €10 ($11) | Lagos | 1 day |",
+   "section": "The best things to do in the Algarve, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 8,
+    "col": 2,
+    "label": "7",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Best base",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "lu",
+   "text": "€2.80 ($2.99)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.99,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 8 | Silves Castle | €2.80 ($2.99) | Lagos or Portimão | 2 hours |",
+   "section": "The best things to do in the Algarve, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 9,
+    "col": 2,
+    "label": "8",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Best base",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "lu",
+   "text": "€17–20 ($18–21)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. Ponta da Piedade and the Lagos beaches.** Golden cliffs broken into arches and pillars, a 30-minute walk from Lagos old town. The clifftop boardwalk is free, and so are the small beaches on the way, Dona Ana and Camilo. If you pay for one thing here, take the boat: a 75-minute trip is about €17–20 ($18–21). A guided kayak is €25–40 ($27–43) for two hours or more.",
+   "section": "The best things to do in the Algarve, ranked by value"
+  },
+  "12": {
+   "kind": "lu",
+   "text": "€25–40 ($27–43)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 40,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 43,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**1. Ponta da Piedade and the Lagos beaches.** Golden cliffs broken into arches and pillars, a 30-minute walk from Lagos old town. The clifftop boardwalk is free, and so are the small beaches on the way, Dona Ana and Camilo. If you pay for one thing here, take the boat: a 75-minute trip is about €17–20 ($18–21). A guided kayak is €25–40 ($27–43) for two hours or more.",
+   "section": "The best things to do in the Algarve, ranked by value"
+  },
+  "13": {
+   "kind": "lu",
+   "text": "€6–10 ($6–11)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 6,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. The Seven Hanging Valleys trail.** The best free walk in the south of Portugal: 5.7 km one way along the cliffs from Praia da Marinha to Vale de Centeanes. You pass above the Benagil cave and can look down through its roof. There is no fee and no booking. Go early, because there is almost no shade. A taxi or Uber back to the start is about €6–10 ($6–11).",
+   "section": "The best things to do in the Algarve, ranked by value"
+  },
+  "14": {
+   "kind": "lu",
+   "text": "€4.40 ($4.69)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4.4,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.69,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. The Ria Formosa islands.** Long sandbars with no cars, across a lagoon full of birds. The public ferry from Olhão costs €4.40 ($4.69) return to Armona or Culatra and €5 ($5) to Farol, cash only. Armona is the easiest beach, 15 to 20 minutes away. Culatra is a real fishing village. Check the time of the last boat before you lie down.",
+   "section": "The best things to do in the Algarve, ranked by value"
+  },
+  "15": {
+   "kind": "lu",
+   "text": "€5 ($5)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. The Ria Formosa islands.** Long sandbars with no cars, across a lagoon full of birds. The public ferry from Olhão costs €4.40 ($4.69) return to Armona or Culatra and €5 ($5) to Farol, cash only. Armona is the easiest beach, 15 to 20 minutes away. Culatra is a real fishing village. Check the time of the last boat before you lie down.",
+   "section": "The best things to do in the Algarve, ranked by value"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€2,200 ($2,346)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2200,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 2346,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**4. Benagil cave: the rules in 2027.** The rules changed in August 2024 and again in July 2025. Nobody may land on the beach inside, and nobody may swim in. Fines start at €2,200 ($2,346). Kayaks and paddleboards need a licensed guide. A boat gets about two minutes inside, a kayak group up to eight.",
+   "section": "The best things to do in the Algarve, ranked by value"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€8 ($9)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Cheapest:** a boat from Portimão, from about €8 ($9).",
+   "section": "The best things to do in the Algarve, ranked by value"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€15 ($16)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Best value:** a guided kayak from Benagil beach, from €15 ($16), usually €26–27 ($28–29).",
+   "section": "The best things to do in the Algarve, ranked by value"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€26–27 ($28–29)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 26,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 27,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 28,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 29,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **Best value:** a guided kayak from Benagil beach, from €15 ($16), usually €26–27 ($28–29).",
+   "section": "The best things to do in the Algarve, ranked by value"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€1.95 ($2.08)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.95,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.08,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Tavira and its island.** The quietest pretty town on the coast: a bridge, tiled churches and a river. From Quatro Águas the ferry to the island beach is €1.95 ($2.08) return, the cheapest boat in the Algarve.",
+   "section": "The best things to do in the Algarve, ranked by value"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€10 ($11)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**7. Cabo de São Vicente and Sagres.** The south-western corner of Europe. The cape is free and best at sunset. The Sagres fortress is €10 ($11), and most of what you get for it is the wind and the view. Buses run from Lagos, but the last one back leaves before a summer sunset, so this is the day to [compare a one-day car](/go/getrentacar.html?s=things-to-do-in-algarve-car).",
+   "section": "The best things to do in the Algarve, ranked by value"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€2.80 ($2.99)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.8,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.99,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Silves Castle.** The old Moorish capital, inland and slower. The red castle is €2.80 ($2.99), or €3.90 ($4.16) with the archaeology museum. The train from Lagos is about €3.30 ($3.52), but the station is outside the town.",
+   "section": "The best things to do in the Algarve, ranked by value"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€3.90 ($4.16)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.9,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.16,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Silves Castle.** The old Moorish capital, inland and slower. The red castle is €2.80 ($2.99), or €3.90 ($4.16) with the archaeology museum. The train from Lagos is about €3.30 ($3.52), but the station is outside the town.",
+   "section": "The best things to do in the Algarve, ranked by value"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "€3.30 ($3.52)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.3,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.52,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. Silves Castle.** The old Moorish capital, inland and slower. The red castle is €2.80 ($2.99), or €3.90 ($4.16) with the archaeology museum. The train from Lagos is about €3.30 ($3.52), but the station is outside the town.",
+   "section": "The best things to do in the Algarve, ranked by value"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€8.30 ($9)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.3,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Faro to Lagos by train | €8.30 ($9) | 2026 regional fare, a little more from January |",
+   "section": "The Algarve without a car",
+   "table": {
+    "t": 76,
+    "kind": "other",
+    "row": 2,
+    "col": 1,
+    "label": "Faro to Lagos by train",
+    "head": [
+     "Trip",
+     "Fare",
+     "Note"
+    ],
+    "total": false
+   }
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€3.30 ($3.52)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.3,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.52,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Lagos to Silves by train | €3.30 ($3.52) | 2026 fare |",
+   "section": "The Algarve without a car",
+   "table": {
+    "t": 76,
+    "kind": "other",
+    "row": 3,
+    "col": 1,
+    "label": "Lagos to Silves by train",
+    "head": [
+     "Trip",
+     "Fare",
+     "Note"
+    ],
+    "total": false
+   }
+  },
+  "27": {
+   "kind": "lu",
+   "text": "€11 ($12)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 11,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Faro airport to Albufeira by bus | €11 ($12) | 8 a day in summer, 2 in winter |",
+   "section": "The Algarve without a car",
+   "table": {
+    "t": 76,
+    "kind": "other",
+    "row": 4,
+    "col": 1,
+    "label": "Faro airport to Albufeira by bus",
+    "head": [
+     "Trip",
+     "Fare",
+     "Note"
+    ],
+    "total": false
+   }
+  },
+  "28": {
+   "kind": "lu",
+   "text": "€17 ($18)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Faro airport to Lagos by bus | €17 ($18) | Same bus, about 2 hours |",
+   "section": "The Algarve without a car",
+   "table": {
+    "t": 76,
+    "kind": "other",
+    "row": 5,
+    "col": 1,
+    "label": "Faro airport to Lagos by bus",
+    "head": [
+     "Trip",
+     "Fare",
+     "Note"
+    ],
+    "total": false
+   }
+  },
+  "29": {
+   "kind": "lu",
+   "text": "€35 ($37)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 37,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| Bus pass for tourists, 3 days | €35 ($37) | Regional buses, not trains |",
+   "section": "The Algarve without a car",
+   "table": {
+    "t": 76,
+    "kind": "other",
+    "row": 6,
+    "col": 1,
+    "label": "Bus pass for tourists, 3 days",
+    "head": [
+     "Trip",
+     "Fare",
+     "Note"
+    ],
+    "total": false
+   }
+  },
+  "30": {
+   "kind": "lu",
+   "text": "€32 ($34)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 32,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 34,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "## A one-day route from Lagos for about €32 ($34)",
+   "section": "A one-day route from Lagos for about "
+  },
+  "31": {
+   "kind": "l",
+   "text": "€17",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: walk to Ponta da Piedade before 10:00, and down to Camilo beach (free). Late morning: the 75-minute boat from the marina (about €17, $18). Lunch: grilled fish or a set menu in the old town (about €15, $16). Afternoon: the long sand of Meia Praia. Evening: the city walls and a drink on the seafront.",
+   "section": "A one-day route from Lagos for about €32 ($34)"
+  },
+  "32": {
+   "kind": "u",
+   "text": "$18",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: walk to Ponta da Piedade before 10:00, and down to Camilo beach (free). Late morning: the 75-minute boat from the marina (about €17, $18). Lunch: grilled fish or a set menu in the old town (about €15, $16). Afternoon: the long sand of Meia Praia. Evening: the city walls and a drink on the seafront.",
+   "section": "A one-day route from Lagos for about €32 ($34)"
+  },
+  "33": {
+   "kind": "l",
+   "text": "€15",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: walk to Ponta da Piedade before 10:00, and down to Camilo beach (free). Late morning: the 75-minute boat from the marina (about €17, $18). Lunch: grilled fish or a set menu in the old town (about €15, $16). Afternoon: the long sand of Meia Praia. Evening: the city walls and a drink on the seafront.",
+   "section": "A one-day route from Lagos for about €32 ($34)"
+  },
+  "34": {
+   "kind": "u",
+   "text": "$16",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: walk to Ponta da Piedade before 10:00, and down to Camilo beach (free). Late morning: the 75-minute boat from the marina (about €17, $18). Lunch: grilled fish or a set menu in the old town (about €15, $16). Afternoon: the long sand of Meia Praia. Evening: the city walls and a drink on the seafront.",
+   "section": "A one-day route from Lagos for about €32 ($34)"
+  },
+  "35": {
+   "kind": "u",
+   "text": "$25",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 25,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "<div class=\"inline-cta\"><div><strong>Dorm beds in Lagos start at about $25.</strong><span>Compare Lagos, Faro and Albufeira hostels, with reviews from other travelers.</span></div><a class=\"btn sun\" href=\"/go/hostelworld.html?s=algarve-inline\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-astro-reload data-astro-prefetch=\"false\">Compare Algarve hostels</a></div>",
+   "section": "Where to sleep in the Algarve"
+  },
+  "36": {
+   "kind": "lu",
+   "text": "€8 ($9)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does it cost to visit the Benagil cave?** From about €8 ($9) by boat from Portimão and €15 ($16) by guided kayak. The cave itself has no ticket, and the view from the cliff is free.",
+   "section": "Frequently asked questions"
+  },
+  "37": {
+   "kind": "lu",
+   "text": "€15 ($16)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does it cost to visit the Benagil cave?** From about €8 ($9) by boat from Portimão and €15 ($16) by guided kayak. The cave itself has no ticket, and the view from the cliff is free.",
+   "section": "Frequently asked questions"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "€70 ($75)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is the Algarve expensive?** Not outside summer. About €70 ($75) a day covers a simple stay in Lagos. In July and August guides put prices 40 to 60% higher.",
+   "section": "Frequently asked questions"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "€490 ($522)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 490,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 522,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much do 7 days in the Algarve cost?** About €490 ($522) per person at €70 ($75) a day, flights not included, and less with a dorm bed and picnic lunches. <a href=\"/tools/trip-cost-radar.html?d=portugal&n=6&t=1\" data-astro-reload>Price six nights in Portugal on the Trip Cost Radar</a>.",
+   "section": "Frequently asked questions"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "€70 ($75)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much do 7 days in the Algarve cost?** About €490 ($522) per person at €70 ($75) a day, flights not included, and less with a dorm bed and picnic lunches. <a href=\"/tools/trip-cost-radar.html?d=portugal&n=6&t=1\" data-astro-reload>Price six nights in Portugal on the Trip Cost Radar</a>.",
+   "section": "Frequently asked questions"
+  },
+  "41": {
+   "kind": "lu",
+   "text": "€980 ($1,045)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 980,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1045,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**How much does a week in the Algarve cost for 2 people?** About €980 ($1,045) together at the same daily rate. Sharing a double room brings it down. <a href=\"/tools/trip-cost-radar.html?d=portugal&n=6&t=2\" data-astro-reload>See the total for two</a>.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "30 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0662 (ECB reference rate, 29 December 2026)"
+  }
+ }
+}

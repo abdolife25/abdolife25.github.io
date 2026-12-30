@@ -100,6 +100,8 @@ For most visitors the flight is the biggest single cost, so [check fares from yo
 
 **Say no to the airport taxi desk.** The ADO bus app and a map get you to town for a fraction of the price, and both need data. [Set up a Mexico eSIM](/go/yesim.html?s=cancun-riviera-maya-trip-cost-hook) before you land.
 
+**What to see:** the [things to do in Cancún and the Riviera Maya](/things-to-do-in-cancun-riviera-maya.html), from free beaches to cheap day trips.
+
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Cancún and the Riviera Maya?** About {{p:56}} for a tight budget with dorm beds and {{p:57}} at mid-range, excluding flights. If you stay in beachfront 4-star hotels, plan on {{p:58}} or more.

@@ -88,6 +88,8 @@ Morning: the train to Aveiro ({{p:39}}, {{p:40}} each way, about {{p:41}} return
 
 For a full budget, see our [Portugal trip cost guide](/portugal-trip-cost.html), and for the south, our other [Portugal guides](/tags/portugal.html) and all [Europe guides](/tags/europe.html).
 
+**Going south too?** See the [things to do in Lisbon](/things-to-do-in-lisbon.html) and [in the Algarve](/things-to-do-in-algarve.html).
+
 ## Frequently asked questions
 
 **How much is the train from Porto to Coimbra?** {{p:49}} on the Intercidades and {{p:50}} on the Alfa Pendular. The regional train is {{p:51}} and takes over two hours, and FlixBus starts at about {{p:52}}.

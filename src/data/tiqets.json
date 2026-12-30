@@ -830,5 +830,96 @@
   "country": "es",
   "aliases": [],
   "url": "https://www.tiqets.com/en/gaztelugatxe-tickets-l203897/?partner=voyagelo-192223"
+ },
+ "sao-jorge-castle": {
+  "name": "São Jorge Castle",
+  "city": "Lisbon",
+  "country": "pt",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/sao-jorge-castle-tickets-l219852/?partner=voyagelo-192223"
+ },
+ "quinta-da-regaleira": {
+  "name": "Quinta da Regaleira",
+  "city": "Sintra",
+  "country": "pt",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/quinta-da-regaleira-tickets-l191293/?partner=voyagelo-192223"
+ },
+ "benagil-boat": {
+  "name": "Benagil cave boat trips",
+  "city": "Algarve",
+  "country": "pt",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/benagil-cave-tours-l169901/?partner=voyagelo-192223"
+ },
+ "ponta-da-piedade": {
+  "name": "Ponta da Piedade boat and kayak trips",
+  "city": "Lagos",
+  "country": "pt",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/ponta-da-piedade-l246756/?partner=voyagelo-192223"
+ },
+ "ria-formosa": {
+  "name": "Ria Formosa boat trips",
+  "city": "Faro",
+  "country": "pt",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/ria-formosa-l246766/?partner=voyagelo-192223"
+ },
+ "meteora": {
+  "name": "Meteora day trips from Athens",
+  "city": "Kalambaka",
+  "country": "gr",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/meteora-day-trips-from-athens-l227713/?partner=voyagelo-192223"
+ },
+ "delphi": {
+  "name": "Delphi day trips from Athens",
+  "city": "Delphi",
+  "country": "gr",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/delphi-day-trips-from-athens-l228010/?partner=voyagelo-192223"
+ },
+ "knossos": {
+  "name": "Palace of Knossos",
+  "city": "Heraklion",
+  "country": "gr",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/palace-of-knossos-tickets-l160232/?partner=voyagelo-192223"
+ },
+ "sounion": {
+  "name": "Cape Sounion sunset tour",
+  "city": "Sounion",
+  "country": "gr",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/athens-attractions-c99239/tickets-for-cape-sounion-poseidon-temple-sunset-tour-from-athens-p1115220/?partner=voyagelo-192223"
+ },
+ "santorini-caldera": {
+  "name": "Santorini caldera boat trips",
+  "city": "Santorini",
+  "country": "gr",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/santorini-caldera-tickets-l242648/?partner=voyagelo-192223"
+ },
+ "musa-cancun": {
+  "name": "MUSA underwater museum snorkel tour",
+  "city": "Cancún",
+  "country": "mx",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/cancun-attractions-c24/tickets-for-musa-cancun-underwater-art-museum-snorkeling-tour-p975487/?partner=voyagelo-192223"
+ },
+ "tulum-coba-tour": {
+  "name": "Tulum, Cobá and cenote day trip",
+  "city": "Cancún",
+  "country": "mx",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/cancun-attractions-c24/tickets-for-mayan-ruins-of-tulum-coba-cenote-day-tour-from-cancun-p1024126/?partner=voyagelo-192223"
+ },
+ "cozumel-ferry": {
+  "name": "Cozumel ferry",
+  "city": "Playa del Carmen",
+  "country": "mx",
+  "aliases": [],
+  "url": "https://www.tiqets.com/en/playa-del-carmen-attractions-c73927/tickets-for-ferry-from-playa-del-carmen-to-cozumel-by-grupo-xcaret-p1089770/?partner=voyagelo-192223"
  }
 }

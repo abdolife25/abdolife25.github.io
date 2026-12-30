@@ -52,5 +52,12 @@
  "siem-reap": ["Siem Reap", "city/kh/siemreab"],
  "phnom-penh": ["Phnom Penh", "city/kh/phnom-penh"],
  "rhodes-town": ["Rhodes Town", "city/gr/rodos"],
- "san-sebastian": ["San Sebastián", "city/es/donostia-san-sebastian"]
+ "san-sebastian": ["San Sebastián", "city/es/donostia-san-sebastian"],
+ "lisbon": ["Lisbon", "city/pt/lisbon"],
+ "lagos": ["Lagos", "city/pt/lagos"],
+ "faro": ["Faro", "city/pt/faro"],
+ "athens": ["Athens", "city/gr/athens"],
+ "chania": ["Chania", "city/gr/chania-town"],
+ "playa-del-carmen": ["Playa del Carmen", "city/mx/playa-del-carmen"],
+ "tulum": ["Tulum", "city/mx/tulum"]
 }

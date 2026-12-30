@@ -96,6 +96,8 @@ For most visitors the flight is the biggest single cost, so [check fares from yo
 
 **The cheap train fares are on the app, not at the counter.** [A Portugal eSIM](/go/yesim.html?s=portugal-trip-cost-hook) also gets you from the airport metro to your door.
 
+**What to see:** the [things to do in Lisbon](/things-to-do-in-lisbon.html) and [in the Algarve](/things-to-do-in-algarve.html), with what is free and which tickets are worth paying for.
+
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Portugal?** About {{p:65}} for a tight budget with dorm beds and {{p:66}} at mid-range, excluding flights, based on the Porto, Lisbon and Lagos route above. The low end needs a quieter month.

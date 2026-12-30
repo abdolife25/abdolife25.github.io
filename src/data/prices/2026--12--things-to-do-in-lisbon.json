@@ -1,0 +1,1109 @@
+{
+ "post": "2026--12--things-to-do-in-lisbon",
+ "path": "/things-to-do-in-lisbon.html",
+ "currency": "EUR",
+ "fx": {
+  "usdPerLocal": 1.0662,
+  "text": "about €1 = $1.0662 (ECB reference rate, 29 December 2026)",
+  "date": "2026-12-30"
+ },
+ "checked": "2026-12-30",
+ "items": {
+  "1": {
+   "kind": "lu",
+   "text": "€18 ($19)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "The most famous church in Lisbon is free. The long queue beside it is for the €18 ($19) cloister next door.",
+   "section": ""
+  },
+  "2": {
+   "kind": "l",
+   "text": "€20",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best free things to do in Lisbon are the hilltop viewpoints, the lanes of Alfama, the Jerónimos church, the riverfront square and the Tuesday and Saturday flea market. Worth paying for: a day in Sintra with Pena Palace (€20, $21) and São Jorge Castle (€17, $18). See Belém Tower from outside. A tight day in Lisbon costs about €50–70 ($53–75) with a dorm bed.**",
+   "section": ""
+  },
+  "3": {
+   "kind": "u",
+   "text": "$21",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best free things to do in Lisbon are the hilltop viewpoints, the lanes of Alfama, the Jerónimos church, the riverfront square and the Tuesday and Saturday flea market. Worth paying for: a day in Sintra with Pena Palace (€20, $21) and São Jorge Castle (€17, $18). See Belém Tower from outside. A tight day in Lisbon costs about €50–70 ($53–75) with a dorm bed.**",
+   "section": ""
+  },
+  "4": {
+   "kind": "l",
+   "text": "€17",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best free things to do in Lisbon are the hilltop viewpoints, the lanes of Alfama, the Jerónimos church, the riverfront square and the Tuesday and Saturday flea market. Worth paying for: a day in Sintra with Pena Palace (€20, $21) and São Jorge Castle (€17, $18). See Belém Tower from outside. A tight day in Lisbon costs about €50–70 ($53–75) with a dorm bed.**",
+   "section": ""
+  },
+  "5": {
+   "kind": "u",
+   "text": "$18",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best free things to do in Lisbon are the hilltop viewpoints, the lanes of Alfama, the Jerónimos church, the riverfront square and the Tuesday and Saturday flea market. Worth paying for: a day in Sintra with Pena Palace (€20, $21) and São Jorge Castle (€17, $18). See Belém Tower from outside. A tight day in Lisbon costs about €50–70 ($53–75) with a dorm bed.**",
+   "section": ""
+  },
+  "6": {
+   "kind": "lu",
+   "text": "€50–70 ($53–75)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 53,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**The best free things to do in Lisbon are the hilltop viewpoints, the lanes of Alfama, the Jerónimos church, the riverfront square and the Tuesday and Saturday flea market. Worth paying for: a day in Sintra with Pena Palace (€20, $21) and São Jorge Castle (€17, $18). See Belém Tower from outside. A tight day in Lisbon costs about €50–70 ($53–75) with a dorm bed.**",
+   "section": ""
+  },
+  "7": {
+   "kind": "lu",
+   "text": "€20 ($21)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 3 | Sintra with Pena Palace | €20 ($21) | Timed ticket, train is extra | 1 day |",
+   "section": "The best things to do in Lisbon, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 4,
+    "col": 2,
+    "label": "3",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Good to know",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "8": {
+   "kind": "lu",
+   "text": "€17 ($18)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 4 | São Jorge Castle | €17 ($18) | Views from the walls | 2 hours |",
+   "section": "The best things to do in Lisbon, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 5,
+    "col": 2,
+    "label": "4",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Good to know",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "9": {
+   "kind": "lu",
+   "text": "€5 ($5)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 5 | Praça do Comércio and Baixa | Free | The arch viewpoint is €5 ($5) | 2 hours |",
+   "section": "The best things to do in Lisbon, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 6,
+    "col": 3,
+    "label": "5",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Good to know",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "10": {
+   "kind": "lu",
+   "text": "€20 ($21)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 6 | Quinta da Regaleira, Sintra | €20 ($21) | Same day as Pena | 2 hours |",
+   "section": "The best things to do in Lisbon, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 7,
+    "col": 2,
+    "label": "6",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Good to know",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "11": {
+   "kind": "lu",
+   "text": "€18 ($19)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 8 | Jerónimos cloister | €18 ($19) | Closed on Mondays | 1 hour |",
+   "section": "The best things to do in Lisbon, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 9,
+    "col": 2,
+    "label": "8",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Good to know",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "12": {
+   "kind": "lu",
+   "text": "€1.79 ($1.91)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.79,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.91,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 9 | Tram 28 | €1.79 ($1.91) | €3.50 ($3.73) if you pay on board | 1 hour |",
+   "section": "The best things to do in Lisbon, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 10,
+    "col": 2,
+    "label": "9",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Good to know",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "13": {
+   "kind": "lu",
+   "text": "€3.50 ($3.73)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.73,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 9 | Tram 28 | €1.79 ($1.91) | €3.50 ($3.73) if you pay on board | 1 hour |",
+   "section": "The best things to do in Lisbon, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 10,
+    "col": 3,
+    "label": "9",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Good to know",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "14": {
+   "kind": "lu",
+   "text": "€15 ($16)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "| 10 | Belém Tower | €15 ($16) | Outside is free | 1 hour |",
+   "section": "The best things to do in Lisbon, ranked by value",
+   "table": {
+    "t": 14,
+    "kind": "other",
+    "row": 11,
+    "col": 2,
+    "label": "10",
+    "head": [
+     "Rank",
+     "What",
+     "Cost",
+     "Good to know",
+     "Time"
+    ],
+    "total": false
+   }
+  },
+  "15": {
+   "kind": "lu",
+   "text": "€18 ($19)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 19,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**2. The Jerónimos church.** Stone columns carved like palm trees, and the tomb of Vasco da Gama. It has its own entrance and no ticket. It opens Tuesday to Saturday from 10:30 to 17:00 and on Sunday from 14:00. The cloister next door is the finer sight of the two, but it is also €18 ($19), so decide after you have seen the church.",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "16": {
+   "kind": "lu",
+   "text": "€2.55 ($2.72)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2.55,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 2.72,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. A day in Sintra.** The train from Rossio takes 40 minutes and costs €2.55 ($2.72) each way in 2026. Bus 434 climbs from the station to Pena Palace, and a 24-hour pass for it is €10.96 ($12). Pena is €20 ($21) for the standard visit, with a set entry time and no refund if you are late. A longer \"full visit\" is sold for €45 ($48); you do not need it. The garden-only ticket is €12 ($13) and goes",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€10.96 ($12)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 10.96,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. A day in Sintra.** The train from Rossio takes 40 minutes and costs €2.55 ($2.72) each way in 2026. Bus 434 climbs from the station to Pena Palace, and a 24-hour pass for it is €10.96 ($12). Pena is €20 ($21) for the standard visit, with a set entry time and no refund if you are late. A longer \"full visit\" is sold for €45 ($48); you do not need it. The garden-only ticket is €12 ($13) and goes",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€20 ($21)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. A day in Sintra.** The train from Rossio takes 40 minutes and costs €2.55 ($2.72) each way in 2026. Bus 434 climbs from the station to Pena Palace, and a 24-hour pass for it is €10.96 ($12). Pena is €20 ($21) for the standard visit, with a set entry time and no refund if you are late. A longer \"full visit\" is sold for €45 ($48); you do not need it. The garden-only ticket is €12 ($13) and goes",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€45 ($48)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 45,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 48,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. A day in Sintra.** The train from Rossio takes 40 minutes and costs €2.55 ($2.72) each way in 2026. Bus 434 climbs from the station to Pena Palace, and a 24-hour pass for it is €10.96 ($12). Pena is €20 ($21) for the standard visit, with a set entry time and no refund if you are late. A longer \"full visit\" is sold for €45 ($48); you do not need it. The garden-only ticket is €12 ($13) and goes",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€12 ($13)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. A day in Sintra.** The train from Rossio takes 40 minutes and costs €2.55 ($2.72) each way in 2026. Bus 434 climbs from the station to Pena Palace, and a 24-hour pass for it is €10.96 ($12). Pena is €20 ($21) for the standard visit, with a set entry time and no refund if you are late. A longer \"full visit\" is sold for €45 ($48); you do not need it. The garden-only ticket is €12 ($13) and goes",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€15 ($16)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**3. A day in Sintra.** The train from Rossio takes 40 minutes and costs €2.55 ($2.72) each way in 2026. Bus 434 climbs from the station to Pena Palace, and a 24-hour pass for it is €10.96 ($12). Pena is €20 ($21) for the standard visit, with a set entry time and no refund if you are late. A longer \"full visit\" is sold for €45 ($48); you do not need it. The garden-only ticket is €12 ($13) and goes",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€17 ($18)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. São Jorge Castle.** Eleven towers, walls you can walk on, and peacocks in the garden. The €17 ($18) ticket has no time limit, so arrive two hours before closing and stay for the light. Visitors aged 13 to 25 pay €8.50 ($9). If you only want the view, Senhora do Monte has a better one of the castle itself, for nothing.",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€8.50 ($9)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 8.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 9,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**4. São Jorge Castle.** Eleven towers, walls you can walk on, and peacocks in the garden. The €17 ($18) ticket has no time limit, so arrive two hours before closing and stay for the light. Visitors aged 13 to 25 pay €8.50 ($9). If you only want the view, Senhora do Monte has a better one of the castle itself, for nothing.",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "€5 ($5)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 5,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**5. Praça do Comércio and Baixa.** The grand square opens straight onto the river, and the streets behind it are a flat grid, a rare thing in Lisbon. The viewpoint on top of the arch is €5 ($5). Skip the restaurants on the square itself and walk ten minutes for lunch.",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€20 ($21)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**6. Quinta da Regaleira.** A garden full of tunnels, with a spiral stair that goes down into the ground like an upside-down tower. It costs €20 ($21) and it is a flat walk from the centre of Sintra. Go here in the afternoon, after Pena.",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "26": {
+   "kind": "l",
+   "text": "€0.50",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 0.5,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Tram 28.** A normal city tram on a beautiful route, not a tour. Load the *navegante* card (it costs €0.50, $0.53) with \"zapping\" credit and the ride is €1.79 ($1.91) from January 2027. Paying the driver costs €3.50 ($3.73). Board at Martim Moniz before 09:00 to get a seat, and keep your bag in front of you.",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "27": {
+   "kind": "u",
+   "text": "$0.53",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 0.53,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Tram 28.** A normal city tram on a beautiful route, not a tour. Load the *navegante* card (it costs €0.50, $0.53) with \"zapping\" credit and the ride is €1.79 ($1.91) from January 2027. Paying the driver costs €3.50 ($3.73). Board at Martim Moniz before 09:00 to get a seat, and keep your bag in front of you.",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "€1.79 ($1.91)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.79,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 1.91,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Tram 28.** A normal city tram on a beautiful route, not a tour. Load the *navegante* card (it costs €0.50, $0.53) with \"zapping\" credit and the ride is €1.79 ($1.91) from January 2027. Paying the driver costs €3.50 ($3.73). Board at Martim Moniz before 09:00 to get a seat, and keep your bag in front of you.",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "29": {
+   "kind": "lu",
+   "text": "€3.50 ($3.73)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 3.5,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 3.73,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**9. Tram 28.** A normal city tram on a beautiful route, not a tour. Load the *navegante* card (it costs €0.50, $0.53) with \"zapping\" credit and the ride is €1.79 ($1.91) from January 2027. Paying the driver costs €3.50 ($3.73). Board at Martim Moniz before 09:00 to get a seat, and keep your bag in front of you.",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "30": {
+   "kind": "lu",
+   "text": "€15 ($16)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 15,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**10. Belém Tower.** It is small, the stairs are narrow and the best part is the outside, which you can walk around for free. Spend the €15 ($16) on Sintra.",
+   "section": "The best things to do in Lisbon, ranked by value"
+  },
+  "31": {
+   "kind": "lu",
+   "text": "€6.30 ($7)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 6.3,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 7,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- **The Santa Justa lift.** It was still closed at our last check. When it runs, it costs €6.30 ($7) and lifts you to a street you can walk to.",
+   "section": "What is not worth your money"
+  },
+  "32": {
+   "kind": "lu",
+   "text": "€38 ($41)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 38,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 41,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "## A one-day route for about €38 ($41)",
+   "section": "A one-day route for about "
+  },
+  "33": {
+   "kind": "l",
+   "text": "€17",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 17,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: tram 28 from Martim Moniz, then Alfama and São Jorge Castle (€17, $18). Lunch: a *prato do dia* (set lunch) in a side street, about €12 ($13). Afternoon: tram 15 to Belém for the Jerónimos church (free), a custard tart (€1.30, $1.39) and the tower from outside. Sunset: Senhora do Monte. A 24-hour ticket for trams, buses and metro is €7.55 ($8) in 2027.",
+   "section": "A one-day route for about €38 ($41)"
+  },
+  "34": {
+   "kind": "u",
+   "text": "$18",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 18,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: tram 28 from Martim Moniz, then Alfama and São Jorge Castle (€17, $18). Lunch: a *prato do dia* (set lunch) in a side street, about €12 ($13). Afternoon: tram 15 to Belém for the Jerónimos church (free), a custard tart (€1.30, $1.39) and the tower from outside. Sunset: Senhora do Monte. A 24-hour ticket for trams, buses and metro is €7.55 ($8) in 2027.",
+   "section": "A one-day route for about €38 ($41)"
+  },
+  "35": {
+   "kind": "lu",
+   "text": "€12 ($13)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 12,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 13,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: tram 28 from Martim Moniz, then Alfama and São Jorge Castle (€17, $18). Lunch: a *prato do dia* (set lunch) in a side street, about €12 ($13). Afternoon: tram 15 to Belém for the Jerónimos church (free), a custard tart (€1.30, $1.39) and the tower from outside. Sunset: Senhora do Monte. A 24-hour ticket for trams, buses and metro is €7.55 ($8) in 2027.",
+   "section": "A one-day route for about €38 ($41)"
+  },
+  "36": {
+   "kind": "l",
+   "text": "€1.30",
+   "tpl": "€{0}",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1.3,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: tram 28 from Martim Moniz, then Alfama and São Jorge Castle (€17, $18). Lunch: a *prato do dia* (set lunch) in a side street, about €12 ($13). Afternoon: tram 15 to Belém for the Jerónimos church (free), a custard tart (€1.30, $1.39) and the tower from outside. Sunset: Senhora do Monte. A 24-hour ticket for trams, buses and metro is €7.55 ($8) in 2027.",
+   "section": "A one-day route for about €38 ($41)"
+  },
+  "37": {
+   "kind": "u",
+   "text": "$1.39",
+   "tpl": "${0}",
+   "parts": [
+    {
+     "side": "usd",
+     "v": 1.39,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: tram 28 from Martim Moniz, then Alfama and São Jorge Castle (€17, $18). Lunch: a *prato do dia* (set lunch) in a side street, about €12 ($13). Afternoon: tram 15 to Belém for the Jerónimos church (free), a custard tart (€1.30, $1.39) and the tower from outside. Sunset: Senhora do Monte. A 24-hour ticket for trams, buses and metro is €7.55 ($8) in 2027.",
+   "section": "A one-day route for about €38 ($41)"
+  },
+  "38": {
+   "kind": "lu",
+   "text": "€7.55 ($8)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 7.55,
+     "dec": 2,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 8,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "Morning: tram 28 from Martim Moniz, then Alfama and São Jorge Castle (€17, $18). Lunch: a *prato do dia* (set lunch) in a side street, about €12 ($13). Afternoon: tram 15 to Belém for the Jerónimos church (free), a custard tart (€1.30, $1.39) and the tower from outside. Sunset: Senhora do Monte. A 24-hour ticket for trams, buses and metro is €7.55 ($8) in 2027.",
+   "section": "A one-day route for about €38 ($41)"
+  },
+  "39": {
+   "kind": "lu",
+   "text": "€4 ($4.26)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 4,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 4.26,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Baixa and Rossio** are flat and next to the Sintra train. **Arroios** and **Intendente** cost less and sit on the green metro line. **Alfama** is the prettiest and the hardest with a suitcase. Lisbon adds a city tax of €4 ($4.26) per person per night for the first seven nights. Check [flights to Lisbon](/go/ovago.html?s=things-to-do-in-lisbon-fly) before you fix the nights, then compare [hotels ",
+   "section": "Where to sleep in Lisbon"
+  },
+  "40": {
+   "kind": "lu",
+   "text": "€20–35 ($21–37)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 20,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 35,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 21,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 37,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "<div class=\"inline-cta\"><div><strong>A Lisbon dorm bed is usually €20–35 ($21–37).</strong><span>Compare Lisbon hostels by price and area, with reviews from other travelers.</span></div><a class=\"btn sun\" href=\"/go/hostelworld.html?s=lisbon-inline\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-astro-reload data-astro-prefetch=\"false\">Compare Lisbon hostels</a></div>",
+   "section": "Where to sleep in Lisbon"
+  },
+  "41": {
+   "kind": "lu",
+   "text": "€50–70 ($53–75)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 50,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 70,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 53,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 75,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Is Lisbon expensive?** For Western Europe it is mid-priced. A tight budget is about €50–70 ($53–75) a day with a hostel bed, set lunches and public transport. Rooms are the expensive part, mostly from June to September.",
+   "section": "Frequently asked questions"
+  },
+  "42": {
+   "kind": "lu",
+   "text": "€150–210 ($160–224)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 150,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 210,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 160,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 224,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much do 3 days in Lisbon cost?** About €150–210 ($160–224) per person on a tight budget, flights not included. Sintra adds about €56 ($60) for the train, the bus pass, Pena and Quinta da Regaleira. <a href=\"/tools/trip-cost-radar.html?d=portugal&n=3&t=1\" data-astro-reload>Price your own nights in Portugal on the Trip Cost Radar</a>.",
+   "section": "Frequently asked questions"
+  },
+  "43": {
+   "kind": "lu",
+   "text": "€56 ($60)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 56,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 60,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much do 3 days in Lisbon cost?** About €150–210 ($160–224) per person on a tight budget, flights not included. Sintra adds about €56 ($60) for the train, the bus pass, Pena and Quinta da Regaleira. <a href=\"/tools/trip-cost-radar.html?d=portugal&n=3&t=1\" data-astro-reload>Price your own nights in Portugal on the Trip Cost Radar</a>.",
+   "section": "Frequently asked questions"
+  },
+  "44": {
+   "kind": "lu",
+   "text": "€100–140 ($107–149)",
+   "tpl": "€{0}–{1} (${2}–{3})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 100,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "local",
+     "v": 140,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 107,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 149,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**How much does Lisbon cost for 2 people?** Two people on a tight budget spend about €100–140 ($107–149) a day together. A private double often costs the same as two dorm beds, so compare both. <a href=\"/tools/trip-cost-radar.html?d=portugal&n=4&t=2\" data-astro-reload>See four nights for two</a>.",
+   "section": "Frequently asked questions"
+  },
+  "checked": {
+   "kind": "checked",
+   "text": "30 December 2026"
+  },
+  "fx": {
+   "kind": "fx",
+   "text": "about €1 = $1.0662 (ECB reference rate, 29 December 2026)"
+  }
+ }
+}

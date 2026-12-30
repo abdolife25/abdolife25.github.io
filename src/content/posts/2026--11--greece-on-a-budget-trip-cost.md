@@ -92,6 +92,8 @@ For most visitors the flight is the biggest single cost, so [check fares from yo
 
 **Ferry times change with the weather.** You will want them on your phone, not on a board at the port. [A Greece eSIM](/go/yesim.html?s=greece-trip-cost-hook) covers the mainland and the islands.
 
+**What to see:** the [best things to do in Greece](/best-things-to-do-in-greece.html), ranked by value with ticket prices and the cheapest islands.
+
 ## Frequently asked questions
 
 **How much money do I need for 7 days in Greece?** About {{p:64}} for a tight budget with dorm beds and {{p:65}} at mid-range, excluding flights, based on three nights in Athens and three on one island.
