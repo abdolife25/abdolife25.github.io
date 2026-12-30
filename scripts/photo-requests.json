@@ -12,7 +12,82 @@
    37813958,
    38390789
   ],
-  "prefix": "w6c0"
+  "prefix": "w6c0",
+  "results": [
+   {
+    "file": "photo-candidates/w6c0-1.jpg",
+    "source": "pexels",
+    "pexels": 36289625,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36289625/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c0-2.jpg",
+    "source": "pexels",
+    "pexels": 31597667,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/31597667/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c0-3.jpg",
+    "source": "pexels",
+    "pexels": 36875475,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36875475/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c0-4.jpg",
+    "source": "pexels",
+    "pexels": 39126042,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/39126042/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c0-5.jpg",
+    "source": "pexels",
+    "pexels": 11822515,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/11822515/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c0-6.jpg",
+    "source": "pexels",
+    "pexels": 38910101,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38910101/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c0-7.jpg",
+    "source": "pexels",
+    "pexels": 39417132,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/39417132/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c0-8.jpg",
+    "source": "pexels",
+    "pexels": 37813958,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37813958/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c0-9.jpg",
+    "source": "pexels",
+    "pexels": 38390789,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38390789/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -27,7 +102,90 @@
    34793650,
    20460700
   ],
-  "prefix": "w6c1"
+  "prefix": "w6c1",
+  "results": [
+   {
+    "file": "photo-candidates/w6c1-1.jpg",
+    "source": "pexels",
+    "pexels": 14723977,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/14723977/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c1-2.jpg",
+    "source": "pexels",
+    "pexels": 7873337,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/7873337/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c1-3.jpg",
+    "source": "pexels",
+    "pexels": 20282904,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/20282904/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c1-4.jpg",
+    "source": "pexels",
+    "pexels": 17192735,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/17192735/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c1-5.jpg",
+    "source": "pexels",
+    "pexels": 28664887,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/28664887/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c1-6.jpg",
+    "source": "pexels",
+    "pexels": 39517806,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/39517806/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c1-7.jpg",
+    "source": "pexels",
+    "pexels": 14429807,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/14429807/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c1-8.jpg",
+    "source": "pexels",
+    "pexels": 6553668,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/6553668/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c1-9.jpg",
+    "source": "pexels",
+    "pexels": 34793650,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34793650/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c1-10.jpg",
+    "source": "pexels",
+    "pexels": 20460700,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/20460700/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -42,7 +200,90 @@
    27372236,
    37178656
   ],
-  "prefix": "w6c2"
+  "prefix": "w6c2",
+  "results": [
+   {
+    "file": "photo-candidates/w6c2-1.jpg",
+    "source": "pexels",
+    "pexels": 38439017,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38439017/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c2-2.jpg",
+    "source": "pexels",
+    "pexels": 13898467,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/13898467/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c2-3.jpg",
+    "source": "pexels",
+    "pexels": 34228335,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34228335/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c2-4.jpg",
+    "source": "pexels",
+    "pexels": 37844951,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37844951/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c2-5.jpg",
+    "source": "pexels",
+    "pexels": 14436575,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/14436575/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c2-6.jpg",
+    "source": "pexels",
+    "pexels": 20571920,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/20571920/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c2-7.jpg",
+    "source": "pexels",
+    "pexels": 38442078,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38442078/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c2-8.jpg",
+    "source": "pexels",
+    "pexels": 37958492,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37958492/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c2-9.jpg",
+    "source": "pexels",
+    "pexels": 27372236,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/27372236/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c2-10.jpg",
+    "source": "pexels",
+    "pexels": 37178656,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37178656/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -57,7 +298,82 @@
    36978397,
    39044720
   ],
-  "prefix": "w6c3"
+  "prefix": "w6c3",
+  "results": [
+   {
+    "file": "photo-candidates/w6c3-1.jpg",
+    "source": "pexels",
+    "pexels": 38648760,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38648760/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c3-2.jpg",
+    "source": "pexels",
+    "pexels": 35215253,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/35215253/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c3-3.jpg",
+    "source": "pexels",
+    "pexels": 32414116,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/32414116/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c3-4.jpg",
+    "source": "pexels",
+    "pexels": 37089818,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37089818/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c3-5.jpg",
+    "source": "pexels",
+    "pexels": 14044207,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/14044207/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c3-6.jpg",
+    "source": "pexels",
+    "pexels": 15199399,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/15199399/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c3-7.jpg",
+    "source": "pexels",
+    "pexels": 35814020,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/35814020/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c3-8.jpg",
+    "source": "pexels",
+    "pexels": 36978397,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36978397/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c3-9.jpg",
+    "source": "pexels",
+    "pexels": 39044720,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/39044720/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -72,7 +388,90 @@
    13919146,
    38267214
   ],
-  "prefix": "w6c4"
+  "prefix": "w6c4",
+  "results": [
+   {
+    "file": "photo-candidates/w6c4-1.jpg",
+    "source": "pexels",
+    "pexels": 35610750,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/35610750/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c4-2.jpg",
+    "source": "pexels",
+    "pexels": 26847898,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/26847898/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c4-3.jpg",
+    "source": "pexels",
+    "pexels": 30666090,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30666090/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c4-4.jpg",
+    "source": "pexels",
+    "pexels": 29589435,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/29589435/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c4-5.jpg",
+    "source": "pexels",
+    "pexels": 33358020,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/33358020/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c4-6.jpg",
+    "source": "pexels",
+    "pexels": 38317812,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38317812/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c4-7.jpg",
+    "source": "pexels",
+    "pexels": 38317811,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38317811/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c4-8.jpg",
+    "source": "pexels",
+    "pexels": 36209962,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36209962/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c4-9.jpg",
+    "source": "pexels",
+    "pexels": 13919146,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/13919146/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c4-10.jpg",
+    "source": "pexels",
+    "pexels": 38267214,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/38267214/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -87,7 +486,90 @@
    31575244,
    14679134
   ],
-  "prefix": "w6c5"
+  "prefix": "w6c5",
+  "results": [
+   {
+    "file": "photo-candidates/w6c5-1.jpg",
+    "source": "pexels",
+    "pexels": 40205229,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/40205229/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c5-2.jpg",
+    "source": "pexels",
+    "pexels": 16429140,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/16429140/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c5-3.jpg",
+    "source": "pexels",
+    "pexels": 32825582,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/32825582/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c5-4.jpg",
+    "source": "pexels",
+    "pexels": 17061347,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/17061347/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c5-5.jpg",
+    "source": "pexels",
+    "pexels": 4306947,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/4306947/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c5-6.jpg",
+    "source": "pexels",
+    "pexels": 19943495,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/19943495/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c5-7.jpg",
+    "source": "pexels",
+    "pexels": 32865198,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/32865198/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c5-8.jpg",
+    "source": "pexels",
+    "pexels": 27638882,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/27638882/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c5-9.jpg",
+    "source": "pexels",
+    "pexels": 31575244,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/31575244/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c5-10.jpg",
+    "source": "pexels",
+    "pexels": 14679134,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/14679134/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "pexels_ids": [
@@ -102,6 +584,89 @@
    30021719,
    16983086
   ],
-  "prefix": "w6c6"
+  "prefix": "w6c6",
+  "results": [
+   {
+    "file": "photo-candidates/w6c6-1.jpg",
+    "source": "pexels",
+    "pexels": 34931062,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34931062/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c6-2.jpg",
+    "source": "pexels",
+    "pexels": 37392271,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37392271/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c6-3.jpg",
+    "source": "pexels",
+    "pexels": 33667438,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/33667438/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c6-4.jpg",
+    "source": "pexels",
+    "pexels": 34749924,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34749924/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c6-5.jpg",
+    "source": "pexels",
+    "pexels": 29550477,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/29550477/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c6-6.jpg",
+    "source": "pexels",
+    "pexels": 32594143,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/32594143/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c6-7.jpg",
+    "source": "pexels",
+    "pexels": 31717404,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/31717404/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c6-8.jpg",
+    "source": "pexels",
+    "pexels": 17060216,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/17060216/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c6-9.jpg",
+    "source": "pexels",
+    "pexels": 30021719,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/30021719/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6c6-10.jpg",
+    "source": "pexels",
+    "pexels": 16983086,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/16983086/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  }
 ]
