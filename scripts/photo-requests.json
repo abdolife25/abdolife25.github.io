@@ -1,1 +1,37 @@
-[{"pexels_ids": [12669652, 33467111, 37196482], "prefix": "w6d"}]
+[
+ {
+  "pexels_ids": [
+   12669652,
+   33467111,
+   37196482
+  ],
+  "prefix": "w6d",
+  "results": [
+   {
+    "file": "photo-candidates/w6d-1.jpg",
+    "source": "pexels",
+    "pexels": 12669652,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/12669652/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6d-2.jpg",
+    "source": "pexels",
+    "pexels": 33467111,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/33467111/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6d-3.jpg",
+    "source": "pexels",
+    "pexels": 37196482,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37196482/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
+ }
+]
