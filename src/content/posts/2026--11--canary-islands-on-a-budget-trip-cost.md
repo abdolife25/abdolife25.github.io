@@ -3,7 +3,7 @@ title: "Canary Islands Trip Cost 2027: 7 Days From About {{p:1}} (Flights Exclud
 seoTitle: "Canary Islands Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Canary Islands trip cost 2027: 7 days in Tenerife from about {{p:3}} (flights excluded). USD prices for hostels, buses, car hire, Teide and Siam Park."
 pubDate: "2026-11-21T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/canary-islands-trip-cost.html"
 heroImage: "/images/canary-teide-above-clouds.jpg"
@@ -103,5 +103,11 @@ For most visitors the flight is the biggest single cost, so [check fares from yo
 **Do I need a car in Tenerife?** Not for the main towns, because TITSA buses cover the island and a seven-day card is about {{p:54}}. A car at about {{p:55}} a day can be cheaper for two or three people sharing.
 
 **Which Canary Island is cheapest?** This guide covers Tenerife only. Gran Canaria, Lanzarote and the other islands have their own prices, so check them before you book.
+
+## Book it
+
+Start with the part that changes price while you read: [check fares to Tenerife South](/go/ovago.html?s=canary-islands-trip-cost-end) for two or three different days. Once the dates hold, book a room you can still cancel. Your phone is your map and your ticket here, so [get the eSIM](/go/yesim.html?s=canary-islands-trip-cost-end) working before you leave home. One bad day can cost more than the whole trip if you live in the US and have no cover abroad: [get a Travelex quote](/go/travelex.html?s=canary-islands-trip-cost-end) soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Mount Teide, Tenerife, Spain · Header photo: [hert](https://www.pexels.com/photo/3224156/) on [Pexels](https://www.pexels.com)*

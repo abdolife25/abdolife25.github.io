@@ -3,7 +3,7 @@ title: "Things to Do in Rome: What Is Worth Your Money and What Is Not"
 seoTitle: "Free Things to Do in Rome and What Is Worth Paying For (2027)"
 description: "Free things to do in Rome, the tickets worth buying, 2027 prices for the Vatican and Colosseum, and a 3-day plan that uses the free days."
 pubDate: "2026-12-29T08:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/things-to-do-in-rome.html"
 heroImage: "/images/rome-colosseum-exterior.jpg"
@@ -165,3 +165,9 @@ The [Italy trip cost guide](/italy-trip-cost.html) prices a week in Rome, Floren
 **How far ahead should you book the Colosseum?** 30 days, which is when official tickets open. If they are gone, look for a guided tour, which holds its own places.
 
 **What is the cheapest month to visit Rome?** January, outside the first week. <a href="/tools/trip-cost-radar.html?d=italy&n=6&t=2" data-astro-reload>Get the total for a week in Italy</a>.
+
+## Book it
+
+Two days earlier or later can change the fare more than any trick in this guide. [Compare fares to Rome](/go/ovago.html?s=things-to-do-in-rome-end) before you settle on dates. Keep the room flexible until the flight is paid. Want to be online before you reach the exit? [Install an eSIM](/go/yesim.html?s=things-to-do-in-rome-end) on your home wifi. Living in the US, check one more thing while the trip is still new: [what Travelex would pay](/go/travelex.html?s=things-to-do-in-rome-end) for a doctor, a delay or a lost bag.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

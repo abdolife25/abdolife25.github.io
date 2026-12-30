@@ -3,7 +3,7 @@ title: "Best Things to Do in the UK 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in the UK 2027: Budget List, Real Prices"
 description: "The best things to do in the UK in 2027 with checked prices: free London museums, Stonehenge, Edinburgh Castle, Bath, York, Windsor and the Tower."
 pubDate: "2024-05-17T10:38:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "UK", "Europe"]
 path: "/best-things-to-do-in-uk.html"
 heroImage: "/images/uk-stonehenge.jpg"
@@ -163,3 +163,9 @@ For more low-cost trips, see our list of the [cheapest places to travel](/cheape
 **Is the UK expensive to visit in 2027?** Yes for beds and big sights, less so for food and transport. A solo tight budget in London is {{p:91}} a day according to Lonely Planet, and the Tube stops charging at {{p:92}} a day in zones 1–2.
 
 **Do I need an ETA to visit the UK?** Most visitors who do not need a visa do, including Americans, Canadians, Australians and Europeans. It costs {{p:93}} on GOV.UK; a rise of up to 25% has been announced with no date.
+
+## Book it
+
+Start with the part that changes price while you read: [check fares to London or Edinburgh](/go/ovago.html?s=best-things-to-do-in-uk-end) for two or three different days. Once the dates hold, book a room you can still cancel. Your phone is your map and your ticket here, so [get the eSIM](/go/yesim.html?s=best-things-to-do-in-uk-end) working before you leave home. One bad day can cost more than the whole trip if you live in the US and have no cover abroad: [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-uk-end) soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

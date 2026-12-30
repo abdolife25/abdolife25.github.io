@@ -3,7 +3,7 @@ title: "Portugal Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Portugal Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "What a Portugal trip really costs: 7 days from about {{p:3}} (flights excluded), with hostel and hotel prices, food, trains, Sintra and Algarve costs."
 pubDate: "2026-11-18T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Portugal", "Europe"]
 path: "/portugal-trip-cost.html"
 heroImage: "/images/portugal-pena-palace-sintra.jpg"
@@ -109,3 +109,11 @@ For most visitors the flight is the biggest single cost, so [check fares from yo
 **Which is cheaper, Lisbon or Porto?** Porto. Guides put a Porto dorm bed from about {{p:69}} and a daily budget of about {{p:70}}, against about {{p:71}} a day in Lisbon.
 
 **How much does a Portugal and Spain trip cost?** Seven days in each cost about {{p:72}} per person on a tight budget and {{p:73}} at mid-range, before flights and the journey between the two. Two shorter routes cost less: <a href="/tools/trip-cost-radar.html?d=portugal&n=4&t=2" data-astro-reload>cut Portugal to 5 days on the Radar</a>, then do the same for Spain.
+
+## Book it
+
+Start with the part that changes price while you read: [check fares to Lisbon or Porto](/go/ovago.html?s=portugal-trip-cost-end) for two or three different days. Once the dates hold, book a room you can still cancel. Your phone is your map and your ticket here, so [get the eSIM](/go/yesim.html?s=portugal-trip-cost-end) working before you leave home. One bad day can cost more than the whole trip if you live in the US and have no cover abroad: [get a Travelex quote](/go/travelex.html?s=portugal-trip-cost-end) soon after your first payment.
+
+For the Alentejo and the west coast, a car earns its price: [compare cars in Portugal](/go/getrentacar.html?s=portugal-trip-cost-end) for a day or two. Lisbon and Porto are easier without one.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

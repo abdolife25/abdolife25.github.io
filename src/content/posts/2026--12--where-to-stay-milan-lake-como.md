@@ -3,7 +3,7 @@ title: "Where to Stay in Milan and Lake Como on a Budget: Best Areas, Real Price
 seoTitle: "Where to Stay in Milan and Lake Como on a Budget (2027)"
 description: "Where to stay in Milan and Lake Como on a budget: best areas ranked, real hostel prices, train fares to the lakes and Milan's lower 2027 tourist tax."
 pubDate: "2026-12-24T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/where-to-stay-milan-lake-como.html"
 heroImage: "/images/milan-duomo.jpg"
@@ -158,3 +158,11 @@ Our [Italy trip cost guide](/italy-trip-cost.html) prices a full week with train
 **How much is the tourist tax in Milan in 2027?** {{p:58}} per person per night in youth hostels and {{p:59}} in three-star hotels and B&Bs, from 1 January 2027.
 
 **How many days do you need for Milan and the lakes?** Three to four: one for Milan, one for Varenna and Bellagio, one for Bergamo or Garda. Got a week or a bigger group? <a href="/tools/trip-cost-radar.html?d=italy&n=6&t=2" data-astro-reload>Set your own days and people on the Radar</a> and see the total.
+
+## Book it
+
+Start with the part that changes price while you read: [check fares to Milan](/go/ovago.html?s=where-to-stay-milan-lake-como-end) for two or three different days. Once the dates hold, book a room you can still cancel. Your phone is your map and your ticket here, so [get the eSIM](/go/yesim.html?s=where-to-stay-milan-lake-como-end) working before you leave home. One bad day can cost more than the whole trip if you live in the US and have no cover abroad: [get a Travelex quote](/go/travelex.html?s=where-to-stay-milan-lake-como-end) soon after your first payment.
+
+For the hills behind the lakes, a car earns its price: [compare cars in Milan](/go/getrentacar.html?s=where-to-stay-milan-lake-como-end) for a day or two. Around Como itself, use the boat and the train.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -3,7 +3,7 @@ title: "Best Things to Do in Indonesia 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Indonesia 2027: Budget List, Real Prices"
 description: "The best things to do in Indonesia in 2027 with checked prices: Bali temples and rice terraces, Bromo, Ijen, Komodo, Borobudur and Prambanan."
 pubDate: "2024-09-27T18:23:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Indonesia", "Asia"]
 path: "/best-things-to-do-in-indonesia.html"
 heroImage: "/images/indonesia-mount-bromo.jpg"
@@ -154,3 +154,9 @@ For more low-cost trips, see our list of the [cheapest places to travel](/cheape
 **Is Indonesia still cheap in 2027?** Yes for food and beds. A warung meal is about {{p:87}} and a tight budget in Bali is {{p:88}} a day, according to Wego. Tours, boats and jeeps are the big costs.
 
 **Do I need a visa for Indonesia?** Most visitors need a visa on arrival or an e-VOA. The fee was {{p:89}}, and a rise to {{p:90}} for an e-VOA was announced in August 2026. Check evisa.imigrasi.go.id.
+
+## Book it
+
+Start with the part that changes price while you read: [check fares to Bali or Jakarta](/go/ovago.html?s=best-things-to-do-in-indonesia-end) for two or three different days. Once the dates hold, book a room you can still cancel. Your phone is your map and your ticket here, so [get the eSIM](/go/yesim.html?s=best-things-to-do-in-indonesia-end) working before you leave home. One bad day can cost more than the whole trip if you live in the US and have no cover abroad: [get a Travelex quote](/go/travelex.html?s=best-things-to-do-in-indonesia-end) soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

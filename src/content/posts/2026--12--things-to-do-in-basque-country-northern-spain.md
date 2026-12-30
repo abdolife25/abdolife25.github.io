@@ -3,7 +3,7 @@ title: "Things to Do in the Basque Country and Northern Spain: What Is Worth You
 seoTitle: "Things to Do in the Basque Country and Northern Spain (2027)"
 description: "Things to do in the Basque Country and northern Spain ranked by value: 2027 prices, a 7-day itinerary by bus and what to skip."
 pubDate: "2026-12-29T08:40:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/things-to-do-in-basque-country-northern-spain.html"
 heroImage: "/images/basque-gaztelugatxe.jpg"
@@ -168,3 +168,9 @@ The [Spain trip cost guide](/spain-trip-cost.html) has the daily budget for the 
 **Is it warm enough to swim in northern Spain?** From late June to September. The Atlantic is cooler than the Mediterranean, around 20–22°C (68–72°F) at its best.
 
 **How much is a pintxo?** Usually {{p:39}}, and up to {{p:40}} for hot dishes made to order. <a href="/tools/trip-cost-radar.html?d=spain&n=4&t=2" data-astro-reload>Price a four-day trip to Spain</a>.
+
+## Book it
+
+The flight decides everything else, so look at [today's fares to Bilbao](/go/ovago.html?s=things-to-do-in-basque-country-end) and slide your dates by a day or two before you pay. Then pick a bed with free cancellation, because plans move. [Set up your eSIM](/go/yesim.html?s=things-to-do-in-basque-country-end) at home and you walk past the SIM counter at the airport. And if you live in the US, [see what Travelex pays](/go/travelex.html?s=things-to-do-in-basque-country-end) when a bag or a connection goes missing: some of the cover only counts if you buy it soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

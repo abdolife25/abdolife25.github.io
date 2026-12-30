@@ -3,7 +3,7 @@ title: "Things to Do in Portugal's Centre & North: What Is Worth Your Money and 
 seoTitle: "Things to Do in Northern Portugal: Worth Your Money"
 description: "Things to do in northern Portugal in 2027 with real USD prices: Porto, Aveiro, Braga, Guimarães, Coimbra and the Douro, trains included. What to skip."
 pubDate: "2026-11-28T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Portugal", "Europe"]
 path: "/things-to-do-in-portugal-centre-north.html"
 heroImage: "/images/portugal-porto-ribeira-dusk.jpg"
@@ -99,5 +99,13 @@ For a full budget, see our [Portugal trip cost guide](/portugal-trip-cost.html),
 **Is Aveiro worth a day trip from Porto?** Yes. It is about {{p:55}} each way by urban train, a moliceiro canal ride is {{p:56}} and the whole day can be done for about {{p:57}}.
 
 **Can I do the Douro Valley without a tour?** Yes. The CP train from São Bento to Pinhão is about {{p:58}} each way and takes about 2.5 hours, and a tasting at a quinta is {{p:59}}.
+
+## Book it
+
+The flight decides everything else, so look at [today's fares to Porto](/go/ovago.html?s=things-to-do-in-portugal-centre-north-end) and slide your dates by a day or two before you pay. Then pick a bed with free cancellation, because plans move. [Set up your eSIM](/go/yesim.html?s=things-to-do-in-portugal-centre-north-end) at home and you walk past the SIM counter at the airport. And if you live in the US, [see what Travelex pays](/go/travelex.html?s=things-to-do-in-portugal-centre-north-end) when a bag or a connection goes missing: some of the cover only counts if you buy it soon after your first payment.
+
+For the Douro and the schist villages, a car earns its price: [compare cars in Porto](/go/getrentacar.html?s=things-to-do-in-portugal-centre-north-end) for a day or two.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Ribeira and the Douro River at dusk, Porto, Portugal · Header photo: [beachbumology](https://www.pexels.com/photo/20434161/) on [Pexels](https://www.pexels.com)*

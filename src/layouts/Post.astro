@@ -29,7 +29,7 @@ const isPost = kind === 'post';
 const rk = isPost ? rankList().find((r) => r.key === keyOf(d.path)) : undefined;
 // Partners linked anywhere in the text.
 const usedLinks = usedInText(String(entry.body || ''));
-// Affiliate links live in the text, at the moment the reader needs them (29 Dec 2026): no list or box at the end of a guide.
+// Affiliate links live in the text, at the moment the reader needs them (29 Dec 2026): no numbered list or box; the "Book it" section is a short paragraph.
 // The sidebar shows one job that the text does not already link: flights, then hotels, then insurance; flights again if all three are in the text.
 const cityHotels = /\/go\/h\//.test(String(entry.body || ''));
 const featured = !isPost ? undefined

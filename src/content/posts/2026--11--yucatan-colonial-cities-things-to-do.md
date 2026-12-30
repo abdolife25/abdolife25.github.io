@@ -3,7 +3,7 @@ title: "Things to Do in the Yucatán & Its Colonial Cities: What Is Worth Your M
 seoTitle: "Things to Do in the Yucatán: What Is Worth Your Money"
 description: "Things to do in the Yucatán in 2027 with real USD prices: Chichén Itzá's single ticket, Uxmal, Ek Balam, cenotes, Mérida and Valladolid buses."
 pubDate: "2026-11-28T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/things-to-do-in-yucatan-colonial-cities.html"
 heroImage: "/images/yucatan-chichen-itza-el-castillo.jpg"
@@ -90,5 +90,13 @@ For the whole country ranked by value, see the [best things to do in Mexico](/be
 **How much is the bus from Valladolid to Mérida?** About {{p:57}} on ADO and {{p:58}} by colectivo, taking about 2 to 2.5 hours.
 
 **Is Ek Balam or Uxmal better?** Ek Balam is smaller and quieter and sits near Valladolid. Uxmal is larger and is the better choice if you are based in Mérida.
+
+## Book it
+
+Start with the part that changes price while you read: [check fares to Cancún or Mérida](/go/ovago.html?s=things-to-do-in-yucatan-colonial-cities-end) for two or three different days. Once the dates hold, book a room you can still cancel. Your phone is your map and your ticket here, so [get the eSIM](/go/yesim.html?s=things-to-do-in-yucatan-colonial-cities-end) working before you leave home. One bad day can cost more than the whole trip if you live in the US and have no cover abroad: [get a Travelex quote](/go/travelex.html?s=things-to-do-in-yucatan-colonial-cities-end) soon after your first payment.
+
+For cenotes and Uxmal, a car earns its price: [compare cars in Mérida or Cancún](/go/getrentacar.html?s=things-to-do-in-yucatan-colonial-cities-end) for a day or two.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *El Castillo, Chichén Itzá, Yucatán, Mexico · Header photo: [TonyNojmanSK](https://www.pexels.com/photo/11885202/) on [Pexels](https://www.pexels.com)*

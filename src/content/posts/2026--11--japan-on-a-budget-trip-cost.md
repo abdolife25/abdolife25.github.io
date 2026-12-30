@@ -3,7 +3,7 @@ title: "Japan Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Japan Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "Japan trip cost 2027: 7 days from as little as {{p:3}} (flights excluded). USD prices for hostels, food, bullet trains and the new JR Pass."
 pubDate: "2026-11-17T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Japan", "Asia"]
 path: "/japan-trip-cost.html"
 oldPath: "/2024/11/budget-friendly-7-day-japan-itinerary.html"
@@ -112,3 +112,9 @@ Most of your budget is the flight, so [check fares from your own airport](/go/ov
 **When are cherry blossom season and Golden Week in Japan in 2027?** The first official forecast expects Tokyo's cherry blossoms to open around 19 March and peak around 27 March 2027, earlier than usual. Golden Week falls on 29 April and 3–5 May. Both are the most expensive weeks of spring, so book beds and trains early, or go in early March and pay less.
 
 **How much should I save for a trip to Japan?** For 7 days, save about {{trip:n=6}} on a tight budget or {{trip:n=6;s=mid}} at mid-range, plus your flight. The cheapest recent round trips we found were about {{p:50}} from Los Angeles and {{p:51}} from New York (24 December 2026). <a href="/tools/trip-cost-radar.html?d=japan&n=6&t=1" data-astro-reload>Add the fare from your own city</a> on the Radar.
+
+## Book it
+
+Start with the part that changes price while you read: [check fares to Tokyo or Osaka](/go/ovago.html?s=japan-trip-cost-end) for two or three different days. Once the dates hold, book a room you can still cancel. Your phone is your map and your ticket here, so [get the eSIM](/go/yesim.html?s=japan-trip-cost-end) working before you leave home. One bad day can cost more than the whole trip if you live in the US and have no cover abroad: [get a Travelex quote](/go/travelex.html?s=japan-trip-cost-end) soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -3,7 +3,7 @@ title: "Egypt Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Egypt Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "Egypt trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for Cairo and Luxor, pyramid and museum tickets, the sleeper train and food."
 pubDate: "2026-11-18T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Egypt", "Middle East"]
 path: "/egypt-trip-cost.html"
 heroImage: "/images/egypt-giza-pyramids-sphinx.jpg"
@@ -125,3 +125,9 @@ For most visitors the flight is the biggest single cost, so [check fares from yo
 **When is the cheapest time to visit Egypt?** June to August is cheapest but very hot. November, March and October balance weather and price.
 
 **How much does a 5-day trip to Egypt cost for a couple?** About {{trip:n=4;t=2}} together on a tight budget and {{trip:n=4;t=2;s=mid}} at mid-range, flights and visas not included. That includes the sleeper train to Luxor; staying in Cairo only is cheaper. <a href="/tools/trip-cost-radar.html?d=egypt&n=4&t=2" data-astro-reload>Change the days and see the difference</a>.
+
+## Book it
+
+Start with the part that changes price while you read: [check fares to Cairo](/go/ovago.html?s=egypt-trip-cost-end) for two or three different days. Once the dates hold, book a room you can still cancel. Your phone is your map and your ticket here, so [get the eSIM](/go/yesim.html?s=egypt-trip-cost-end) working before you leave home. One bad day can cost more than the whole trip if you live in the US and have no cover abroad: [get a Travelex quote](/go/travelex.html?s=egypt-trip-cost-end) soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

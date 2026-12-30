@@ -3,7 +3,7 @@ title: "Balearic Islands Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excl
 seoTitle: "Balearic Islands Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Balearic Islands trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for dorms, buses, menú del día, sunbeds and the cheapest months."
 pubDate: "2026-11-28T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/balearic-islands-trip-cost.html"
 heroImage: "/images/balearics-mallorca-cove.jpg"
@@ -117,5 +117,13 @@ For most visitors the flight is the biggest single cost, so [check fares from yo
 **How much is the bus from Palma airport?** About {{p:74}} on the EMT airport line, and the Ibiza Línea 10 airport bus is about {{p:75}}.
 
 **How much spending money do I need for a week in Mallorca?** With your bed paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range, for food, buses and sights. Beaches are free if you bring your own towel. <a href="/tools/trip-cost-radar.html?d=balearic-islands&n=6&t=2" data-astro-reload>See the full week for two</a>.
+
+## Book it
+
+The flight decides everything else, so look at [today's fares to Palma, Ibiza or Menorca](/go/ovago.html?s=balearic-islands-trip-cost-end) and slide your dates by a day or two before you pay. Then pick a bed with free cancellation, because plans move. [Set up your eSIM](/go/yesim.html?s=balearic-islands-trip-cost-end) at home and you walk past the SIM counter at the airport. And if you live in the US, [see what Travelex pays](/go/travelex.html?s=balearic-islands-trip-cost-end) when a bag or a connection goes missing: some of the cover only counts if you buy it soon after your first payment.
+
+For the far coves, a car earns its price: [compare cars at Palma, Ibiza or Mahón](/go/getrentacar.html?s=balearic-islands-trip-cost-end) for a day or two.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Cove on the Mallorca coast, Spain · Header photo: [Mike Art](https://www.pexels.com/photo/36532618/) on [Pexels](https://www.pexels.com)*

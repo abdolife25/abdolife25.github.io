@@ -3,7 +3,7 @@ title: "Things to Do in Bucharest 2027: What Is Worth Your Money and What Is Not
 seoTitle: "Things to Do in Bucharest 2027: What Is Worth Your Money"
 description: "Things to do in Bucharest in 2027 with real USD prices: Palace of Parliament tour, museums, Therme, free walks, metro fares and a one-day route."
 pubDate: "2024-12-13T20:40:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Romania", "Europe"]
 path: "/things-to-do-in-bucharest.html"
 heroImage: "/images/romania-bucharest-palace-of-parliament.jpg"
@@ -135,3 +135,9 @@ Bucharest is usually the first stop in Romania. Our [Romania itinerary](/romania
 **How much does a day in Bucharest cost?** About {{p:56}} on a tight budget and {{p:57}} at mid-range, including a bed.
 
 **Is one day enough in Bucharest?** One day covers the Old Town and the palace tour. Two days let you add the Village Museum, the art museum or Mogoșoaia.
+
+## Book it
+
+Start with the part that changes price while you read: [check fares to Bucharest](/go/ovago.html?s=things-to-do-in-bucharest-end) for two or three different days. Once the dates hold, book a room you can still cancel. Your phone is your map and your ticket here, so [get the eSIM](/go/yesim.html?s=things-to-do-in-bucharest-end) working before you leave home. One bad day can cost more than the whole trip if you live in the US and have no cover abroad: [get a Travelex quote](/go/travelex.html?s=things-to-do-in-bucharest-end) soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

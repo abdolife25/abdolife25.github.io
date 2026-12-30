@@ -3,7 +3,7 @@ title: "Things to Do in Oslo 2027: What Is Worth Your Money and What Is Not"
 seoTitle: "Things to Do in Oslo 2027: What Is Worth Your Money"
 description: "Things to do in Oslo in 2027 with checked prices: free Vigeland Park and Opera roof, Munch, Bygdøy museums, Holmenkollen, the Oslo Pass and fjord trips."
 pubDate: "2024-05-17T10:36:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Norway", "Europe"]
 path: "/things-to-do-in-oslo.html"
 heroImage: "/images/norway-oslo-vigeland-park.jpg"
@@ -166,3 +166,9 @@ For more low-cost trips, see our list of the [cheapest places to travel](/cheape
 **Is the Viking Ship Museum open?** No. It closed in 2021 and will reopen as the Museum of the Viking Age; sources say 2027 or 2028.
 
 **How much does a day in Oslo cost?** Oslo Spirit puts a tight budget at {{p:77}} a day and mid-range at {{p:78}}, with a dorm bed at {{p:79}}.
+
+## Book it
+
+The flight decides everything else, so look at [today's fares to Oslo](/go/ovago.html?s=things-to-do-in-oslo-end) and slide your dates by a day or two before you pay. Then pick a bed with free cancellation, because plans move. [Set up your eSIM](/go/yesim.html?s=things-to-do-in-oslo-end) at home and you walk past the SIM counter at the airport. And if you live in the US, [see what Travelex pays](/go/travelex.html?s=things-to-do-in-oslo-end) when a bag or a connection goes missing: some of the cover only counts if you buy it soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

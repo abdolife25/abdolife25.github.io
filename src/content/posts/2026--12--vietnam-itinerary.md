@@ -3,7 +3,7 @@ title: "Vietnam Itinerary on a Budget: 7 Days with Real Costs (2027)"
 seoTitle: "Vietnam Itinerary 2027: 7 Days on a Budget with Real Costs"
 description: "A 7-day Vietnam itinerary for 2027: Hanoi, Ha Long Bay, Ninh Binh, Hue and Hoi An, with checked prices for beds, buses, trains and tickets in US dollars."
 pubDate: "2024-10-27T20:13:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Vietnam", "Asia"]
 path: "/vietnam-itinerary.html"
 heroImage: "/images/vietnam-japanese-bridge-hoi-an.jpg"
@@ -149,3 +149,9 @@ Most visitors need an e-visa. MyVietnamVisa, a private agency, gives the governm
 **How much do 2 or 3 weeks in Vietnam cost?** Per person, about {{trip:n=13}} for 2 weeks and {{trip:n=20}} for 3 weeks on a tight budget, or {{trip:n=13;s=mid}} and {{trip:n=20;s=mid}} at mid-range, flights and visa not included. Slow down and it gets cheaper, because the Ha Long Bay tour and the overnight bus are one-time costs.
 
 **How much does a trip to Vietnam cost for 2 people?** For 7 days, about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights and visa not included, on the Hanoi to Hoi An route.
+
+## Book it
+
+The flight decides everything else, so look at [today's fares to Hanoi](/go/ovago.html?s=vietnam-itinerary-end) and slide your dates by a day or two before you pay. Then pick a bed with free cancellation, because plans move. [Set up your eSIM](/go/yesim.html?s=vietnam-itinerary-end) at home and you walk past the SIM counter at the airport. And if you live in the US, [see what Travelex pays](/go/travelex.html?s=vietnam-itinerary-end) when a bag or a connection goes missing: some of the cover only counts if you buy it soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

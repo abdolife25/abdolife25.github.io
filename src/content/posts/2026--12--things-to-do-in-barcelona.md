@@ -3,7 +3,7 @@ title: "Things to Do in Barcelona: What Is Worth Your Money and What Is Not"
 seoTitle: "Free Things to Do in Barcelona and What to Pay For (2027)"
 description: "Free things to do in Barcelona, free museum hours, and which Gaudí tickets are worth it, with 2027 prices in USD and a one-day route."
 pubDate: "2026-12-29T08:30:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/things-to-do-in-barcelona.html"
 heroImage: "/images/barcelona-sagrada-familia-spires.jpg"
@@ -162,3 +162,9 @@ The [Spain trip cost guide](/spain-trip-cost.html) prices a week in Barcelona, M
 **What are the hidden gems in Barcelona?** Sant Pau, the maze in Horta, Gràcia's squares and Poblenou.
 
 **Is Barcelona safe for tourists?** Violent crime against visitors is rare, but pickpocketing is common. Keep your phone and wallet in front of you. <a href="/tools/trip-cost-radar.html?d=spain&n=6&t=2" data-astro-reload>Price a full week in Spain</a>.
+
+## Book it
+
+Nothing here is bookable without a date, and the date comes from the flight, so [see what Barcelona costs from your airport](/go/ovago.html?s=things-to-do-in-barcelona-end) first. Choose a bed with free cancellation next. The easiest way to land with data is to [set up an eSIM](/go/yesim.html?s=things-to-do-in-barcelona-end) before you leave. If you live in the US, your health plan may stop at the border: [compare Travelex cover](/go/travelex.html?s=things-to-do-in-barcelona-end) soon after you pay for the first part of the trip.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

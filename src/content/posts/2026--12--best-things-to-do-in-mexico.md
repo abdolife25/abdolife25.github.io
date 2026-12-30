@@ -3,7 +3,7 @@ title: "Best Things to Do in Mexico: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Mexico 2027: Real Prices, Ranked"
 description: "The best things to do in Mexico ranked by value: ruins, museums, lagoons and beaches with 2026 foreigner prices, a one-day route and safety notes by state."
 pubDate: "2026-12-28T13:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/best-things-to-do-in-mexico.html"
 heroImage: "/images/mexico-chichen-itza-pyramid.jpg"
@@ -175,3 +175,11 @@ The [Mexico trip cost guide](/mexico-trip-cost.html) prices a week in Mexico Cit
 **How much does Chichén Itzá cost?** {{p:44}} for foreign adults in 2026, both fees included.
 
 **What is the cheapest month to go to Mexico?** August, September and October have the lowest bed prices. They are also rainy months, with hurricane season on the Caribbean coast, so use them for Mexico City and Oaxaca. <a href="/tools/trip-cost-radar.html?d=mexico&n=6&t=1" data-astro-reload>Compare the cost on the Radar</a>.
+
+## Book it
+
+Two days earlier or later can change the fare more than any trick in this guide. [Compare fares to Mexico City or Cancún](/go/ovago.html?s=best-things-to-do-in-mexico-end) before you settle on dates. Keep the room flexible until the flight is paid. Want to be online before you reach the exit? [Install an eSIM](/go/yesim.html?s=best-things-to-do-in-mexico-end) on your home wifi. Living in the US, check one more thing while the trip is still new: [what Travelex would pay](/go/travelex.html?s=best-things-to-do-in-mexico-end) for a doctor, a delay or a lost bag.
+
+For the Yucatán, a car earns its price: [compare cars in Mexico](/go/getrentacar.html?s=best-things-to-do-in-mexico-end) for a day or two. Buses are better everywhere else.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

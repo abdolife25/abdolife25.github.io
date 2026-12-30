@@ -3,7 +3,7 @@ title: "Best Things to Do in Canada 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Canada 2027: Budget List, Real Prices"
 description: "The best things to do in Canada in 2027 with checked prices: Stanley Park, Banff, Old Quebec, Niagara Falls, the CN Tower, Butchart Gardens and more."
 pubDate: "2024-05-28T19:04:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Canada", "Americas"]
 path: "/best-things-to-do-in-canada.html"
 heroImage: "/images/canada-moraine-lake.jpg"
@@ -155,3 +155,9 @@ For more low-cost trips, see our list of the [cheapest places to travel](/cheape
 **Is Canada expensive to visit in 2027?** Beds are the main cost. A tight budget is about {{p:84}} a day according to Canada Spirit, and Budget Your Trip gives {{p:85}}.
 
 **Do I need an eTA to visit Canada?** If you fly in on a passport from a visa-exempt country, yes. It costs {{p:86}} on canada.ca; US green card holders are exempt.
+
+## Book it
+
+The flight decides everything else, so look at [today's fares to Toronto, Vancouver or Calgary](/go/ovago.html?s=best-things-to-do-in-canada-end) and slide your dates by a day or two before you pay. Then pick a bed with free cancellation, because plans move. [Set up your eSIM](/go/yesim.html?s=best-things-to-do-in-canada-end) at home and you walk past the SIM counter at the airport. And if you live in the US, [see what Travelex pays](/go/travelex.html?s=best-things-to-do-in-canada-end) when a bag or a connection goes missing: some of the cover only counts if you buy it soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

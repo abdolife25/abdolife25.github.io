@@ -3,7 +3,7 @@ title: "Greece Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excluded)"
 seoTitle: "Greece Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Greece trip cost 2027: 7 days in Athens and one Cyclades island from about {{p:3}} (flights excluded). USD prices for beds, ferries, Acropolis, climate fee."
 pubDate: "2026-11-23T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Greece", "Europe"]
 path: "/greece-trip-cost.html"
 heroImage: "/images/greece-athens-parthenon-sunset.jpg"
@@ -107,5 +107,11 @@ For most visitors the flight is the biggest single cost, so [check fares from yo
 **How much does a trip to Greece cost for 2 people?** For 7 days, about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included, with three nights in Athens and three on one island. <a href="/tools/trip-cost-radar.html?d=greece&n=6&t=2" data-astro-reload>Try more islands and more nights</a>.
 
 **How much should I budget for food in Greece?** For 7 days, about {{p:69}} per person on a tight budget and {{p:70}} at mid-range. A gyro is about {{p:71}}, a lunch special {{p:72}} and a sit-down dinner with wine about {{p:73}} in Athens or {{p:74}} on Santorini. Set souvenir money aside separately.
+
+## Book it
+
+Two days earlier or later can change the fare more than any trick in this guide. [Compare fares to Athens](/go/ovago.html?s=greece-trip-cost-end) before you settle on dates. Keep the room flexible until the flight is paid. Want to be online before you reach the exit? [Install an eSIM](/go/yesim.html?s=greece-trip-cost-end) on your home wifi. Living in the US, check one more thing while the trip is still new: [what Travelex would pay](/go/travelex.html?s=greece-trip-cost-end) for a doctor, a delay or a lost bag.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *The Parthenon, Athens, Greece · Header photo: [Federico Abis](https://www.pexels.com/photo/17919908/) on [Pexels](https://www.pexels.com)*

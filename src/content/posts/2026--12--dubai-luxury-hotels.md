@@ -3,7 +3,7 @@ title: "Luxury Hotels in Dubai 2027: The Best Splurge Stays, With Real Prices"
 seoTitle: "Luxury Hotels in Dubai 2027: Best Splurge Stays and Prices"
 description: "Luxury hotels in Dubai for 2027: 8 open splurge stays with checked nightly prices, who each suits, and which famous hotels are closed until 2027."
 pubDate: "2024-05-22T16:09:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Dubai", "Splurge", "Middle East"]
 path: "/dubai-luxury-hotels.html"
 heroImage: "/images/dubai-palm-jumeirah-aerial.jpg"
@@ -147,3 +147,9 @@ Dubai International (DXB) is served from most of the world, but some European ai
 **What is the cheapest month for luxury hotels in Dubai?** June and July have the lowest averages on Kayak, but they are the hottest months. January is the cheapest month with good weather at Atlantis, The Palm, according to HotelMonitor.
 
 **Is the Armani Hotel Dubai open?** Not yet. It closed on 1 April 2026 for a refurbishment and is expected back in March 2027, but the hotel has not confirmed a date.
+
+## Book it
+
+The flight decides everything else, so look at [today's fares to Dubai](/go/ovago.html?s=dubai-luxury-hotels-end) and slide your dates by a day or two before you pay. Then pick a bed with free cancellation, because plans move. [Set up your eSIM](/go/yesim.html?s=dubai-luxury-hotels-end) at home and you walk past the SIM counter at the airport. And if you live in the US, [see what Travelex pays](/go/travelex.html?s=dubai-luxury-hotels-end) when a bag or a connection goes missing: some of the cover only counts if you buy it soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

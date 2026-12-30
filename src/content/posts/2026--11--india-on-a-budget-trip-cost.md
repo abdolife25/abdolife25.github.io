@@ -3,7 +3,7 @@ title: "India Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "India Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "What an India trip really costs: 7 days from about {{p:3}} (flights excluded), with Delhi, Agra and Jaipur prices, Taj Mahal tickets, trains, food and visa."
 pubDate: "2026-11-19T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "India", "Asia"]
 path: "/india-trip-cost.html"
 heroImage: "/images/india-taj-mahal-agra.jpg"
@@ -132,3 +132,9 @@ For most visitors the flight is the biggest single cost, so [check fares from yo
 **How much is the train from Delhi to Agra?** About {{p:78}} in an air-conditioned chair car on the Gatimaan Express, and about {{p:79}} in executive class. The trip takes about 1 hour 40 minutes.
 
 **Do I need a visa for India?** Most nationalities need an e-visa, which is {{p:80}} for 30 days from July to March and {{p:81}} from April to June. Check the official portal for your passport.
+
+## Book it
+
+Nothing here is bookable without a date, and the date comes from the flight, so [see what Delhi costs from your airport](/go/ovago.html?s=india-trip-cost-end) first. Choose a bed with free cancellation next. The easiest way to land with data is to [set up an eSIM](/go/yesim.html?s=india-trip-cost-end) before you leave. If you live in the US, your health plan may stop at the border: [compare Travelex cover](/go/travelex.html?s=india-trip-cost-end) soon after you pay for the first part of the trip.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -3,7 +3,7 @@ title: "Cancún & Riviera Maya Trip Cost 2027: 7 Days From About {{p:1}} (Flight
 seoTitle: "Cancún Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Cancún and Riviera Maya trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for hostels, ADO buses, cenotes and the Visitax fee."
 pubDate: "2026-11-28T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/cancun-riviera-maya-trip-cost.html"
 heroImage: "/images/mexico-cancun-white-sand-beach.jpg"
@@ -115,5 +115,13 @@ For most visitors the flight is the biggest single cost, so [check fares from yo
 **How much spending money do I need for a week in Cancún?** With your bed paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range, for food, buses and sights. Eating downtown instead of in the Hotel Zone is the biggest saving. <a href="/tools/trip-cost-radar.html?d=cancun-riviera-maya&n=6&t=2" data-astro-reload>See the full week for two</a>.
 
 **How much should I tip at an all-inclusive in Cancún?** First ask if tips are included, because some resorts do that. If not, Frommer's suggests {{p:63}} each for porters and room cleaners, and {{p:64}} a drink at the bar. The Cancun Sun goes higher for housekeeping, at about {{p:65}} a day. Bring small peso notes.
+
+## Book it
+
+Two days earlier or later can change the fare more than any trick in this guide. [Compare fares to Cancún](/go/ovago.html?s=cancun-riviera-maya-trip-cost-end) before you settle on dates. Keep the room flexible until the flight is paid. Want to be online before you reach the exit? [Install an eSIM](/go/yesim.html?s=cancun-riviera-maya-trip-cost-end) on your home wifi. Living in the US, check one more thing while the trip is still new: [what Travelex would pay](/go/travelex.html?s=cancun-riviera-maya-trip-cost-end) for a doctor, a delay or a lost bag.
+
+For the cenotes, a car earns its price: [compare cars in Cancún](/go/getrentacar.html?s=cancun-riviera-maya-trip-cost-end) for a day or two. You do not need one for the beach towns.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Hotel zone, Cancún, Mexico · Header photo: [Liliana Dawson](https://www.pexels.com/photo/12333806/) on [Pexels](https://www.pexels.com)*

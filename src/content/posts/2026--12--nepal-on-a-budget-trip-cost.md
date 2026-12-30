@@ -3,7 +3,7 @@ title: "Nepal Trip Cost 2027: 7 Days for About {{p:1}} (Flights Excluded)"
 seoTitle: "Nepal Trip Cost 2027: 7 Days for About {{p:2}}"
 description: "What Nepal really costs: 7 days from about {{p:3}} (flights excluded), with Kathmandu and Pokhara prices, heritage fees, buses, trek permits and visa."
 pubDate: "2024-10-18T19:20:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Nepal", "Asia"]
 path: "/nepal-trip-cost.html"
 heroImage: "/images/nepal-pokhara-phewa-lake.jpg"
@@ -137,3 +137,9 @@ For most visitors the flight to Kathmandu is the biggest single cost, so [check 
 **How much is the bus from Kathmandu to Pokhara?** About {{p:65}} on the regular tourist bus and about {{p:66}} on Greenline. The trip takes about 7 hours.
 
 **Do I need a guide to trek in Nepal?** Since April 2023, foreign trekkers in national parks and conservation areas are required to hire a licensed guide. Enforcement on some Annapurna trails has been reported as uneven, so check the current rules before you go.
+
+## Book it
+
+Two days earlier or later can change the fare more than any trick in this guide. [Compare fares to Kathmandu](/go/ovago.html?s=nepal-trip-cost-end) before you settle on dates. Keep the room flexible until the flight is paid. Want to be online before you reach the exit? [Install an eSIM](/go/yesim.html?s=nepal-trip-cost-end) on your home wifi. Living in the US, check one more thing while the trip is still new: [what Travelex would pay](/go/travelex.html?s=nepal-trip-cost-end) for a doctor, a delay or a lost bag.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

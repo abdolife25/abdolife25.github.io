@@ -3,7 +3,7 @@ title: "Things to Do in Mykonos & the Cyclades: What Is Worth Your Money and Wha
 seoTitle: "Things to Do in Mykonos: What Is Worth Your Money"
 description: "Things to do in Mykonos in 2027 with real USD prices: free sights, Delos tickets and boats, beaches, buses and ferries, plus what to skip."
 pubDate: "2026-11-23T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Greece", "Europe"]
 path: "/things-to-do-in-mykonos-cyclades.html"
 heroImage: "/images/mykonos-little-venice-sunset.jpg"
@@ -104,5 +104,11 @@ For most visitors the flight is the biggest single cost, so [check fares from yo
 **Do I need a car on Mykonos?** No. Buses cost about {{p:46}} a ride and a SeaBus links the two ports. A car or ATV is optional.
 
 **Is tap water safe to drink?** One guide says it is not, so buy bottled water at about {{p:47}} in a shop.
+
+## Book it
+
+Nothing here is bookable without a date, and the date comes from the flight, so [see what Mykonos or Athens costs from your airport](/go/ovago.html?s=things-to-do-in-mykonos-cyclades-end) first. Choose a bed with free cancellation next. The easiest way to land with data is to [set up an eSIM](/go/yesim.html?s=things-to-do-in-mykonos-cyclades-end) before you leave. If you live in the US, your health plan may stop at the border: [compare Travelex cover](/go/travelex.html?s=things-to-do-in-mykonos-cyclades-end) soon after you pay for the first part of the trip.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Little Venice at sunset, Mykonos, Greece · Header photo: [Nirjhar Basak](https://www.pexels.com/photo/30162466/) on [Pexels](https://www.pexels.com)*

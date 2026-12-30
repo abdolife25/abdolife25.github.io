@@ -3,7 +3,7 @@ title: "Cheapest Places to Travel in 2027: Real Daily Costs from Our Guides"
 seoTitle: "Cheapest Places to Travel in 2027: Real Daily Costs"
 description: "The cheapest places to travel in 2027, ranked by what a week really costs: {{rank:1.name}}, {{rank:2.name}} and {{rank:3.name}} lead. Flights excluded."
 pubDate: "2024-08-26T15:59:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel"]
 path: "/cheapest-places-to-travel.html"
 heroImage: "/images/nepal-patan-durbar-square.jpg"
@@ -193,3 +193,9 @@ If a long-haul flight with a connection is delayed or cancelled, you may be owed
 **What is a good cheap destination for a family of four?** Thailand. A mid-range week costs about {{p:134}} for four at full adult prices, flights not included. In Europe, Romania is the cheapest we cover, at about {{p:135}}. Children often pay less, so treat these as the upper end. <a href="/tools/trip-cost-radar.html?d=thailand&n=6&t=4&s=mid" data-astro-reload>Price it for your family</a>.
 
 **Mexico, Portugal or Vietnam: which is cheapest for 2 weeks in February?** Vietnam on the ground: about {{p:136}} per person on a tight budget, against {{p:137}} in Mexico and {{p:138}} in Portugal, flights not included. From the US, Mexico's cheaper flight often wins. In February, check Vietnam's Tet holiday dates, when city prices can double.
+
+## Book it
+
+Two days earlier or later can change the fare more than any trick in this guide. [Compare fares to the place you chose](/go/ovago.html?s=cheapest-places-to-travel-end) before you settle on dates. Keep the room flexible until the flight is paid. Want to be online before you reach the exit? [Install an eSIM](/go/yesim.html?s=cheapest-places-to-travel-end) on your home wifi. Living in the US, check one more thing while the trip is still new: [what Travelex would pay](/go/travelex.html?s=cheapest-places-to-travel-end) for a doctor, a delay or a lost bag.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

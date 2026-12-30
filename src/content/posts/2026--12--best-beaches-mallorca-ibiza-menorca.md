@@ -3,7 +3,7 @@ title: "Best Beaches in Mallorca, Ibiza and Menorca: Easy to Reach, Honest Costs
 seoTitle: "Best Beaches in Mallorca, Ibiza & Menorca by Bus (2027)"
 description: "The best beaches in Mallorca, Ibiza, Menorca and Formentera you can reach without a car: bus lines, real fares, sunbed prices and the best months."
 pubDate: "2026-12-24T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/best-beaches-mallorca-ibiza-menorca.html"
 heroImage: "/images/balearics-formentor-beach.jpg"
@@ -147,3 +147,11 @@ Start with our [Balearic Islands trip cost guide](/balearic-islands-trip-cost.ht
 **Which Balearic island is best without a car?** Mallorca. Palma's city buses and the TIB network reach beaches all over the island, and some run all year. Menorca works in summer from Ciutadella and Maó, Ibiza from Sant Antoni, and Formentera by ferry and bus.
 
 **Which is better, Ibiza or Mallorca?** Mallorca for most budget trips: more beaches by bus and a lower daily cost, about {{p:36}} against {{p:37}} for Ibiza. Choose Ibiza for sunsets and nightlife, and go in May, June or September to avoid the peak prices. <a href="/tools/trip-cost-radar.html?d=balearic-islands&n=6&t=2" data-astro-reload>See what a Mallorca week costs</a>.
+
+## Book it
+
+Nothing here is bookable without a date, and the date comes from the flight, so [see what Palma, Ibiza or Menorca costs from your airport](/go/ovago.html?s=best-beaches-mallorca-ibiza-menorca-end) first. Choose a bed with free cancellation next. The easiest way to land with data is to [set up an eSIM](/go/yesim.html?s=best-beaches-mallorca-ibiza-menorca-end) before you leave. If you live in the US, your health plan may stop at the border: [compare Travelex cover](/go/travelex.html?s=best-beaches-mallorca-ibiza-menorca-end) soon after you pay for the first part of the trip.
+
+For the hidden coves, a car earns its price: [compare cars at the island airports](/go/getrentacar.html?s=best-beaches-mallorca-ibiza-menorca-end) for a day or two.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

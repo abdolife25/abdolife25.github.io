@@ -3,7 +3,7 @@ title: "Spain Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excluded)"
 seoTitle: "Spain Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Spain trip cost 2027: 7 days in Barcelona, Madrid and Seville from about {{p:3}} (flights excluded). USD prices for dorms, set lunches, trains, tickets."
 pubDate: "2026-11-21T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/spain-trip-cost.html"
 heroImage: "/images/spain-barcelona-cathedral-hero.jpg"
@@ -125,5 +125,11 @@ For most visitors the flight is the biggest single cost, so [check fares from yo
 **How much do 10 days or 2 weeks in Spain cost?** For one person, 10 days cost about {{trip:n=9}} on a tight budget and {{trip:n=9;s=mid}} at mid-range. Two weeks cost about {{trip:n=13}} and {{trip:n=13;s=mid}}. Flights are not included. Adding a beach week? <a href="/tools/trip-cost-radar.html?d=spain&n=13&t=2" data-astro-reload>Try the longer trip on the Radar</a> first.
 
 **How much spending money do I need for a week in Spain? Is 800 euros enough?** With your bed and trains paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. So 800 euros (about {{p:59}}) is plenty for food, transport and sights on a tight budget, and enough for a careful mid-range week. <a href="/tools/trip-cost-radar.html?d=spain&n=6&t=1" data-astro-reload>Check your own budget</a>.
+
+## Book it
+
+Nothing here is bookable without a date, and the date comes from the flight, so [see what Madrid or Barcelona costs from your airport](/go/ovago.html?s=spain-trip-cost-end) first. Choose a bed with free cancellation next. The easiest way to land with data is to [set up an eSIM](/go/yesim.html?s=spain-trip-cost-end) before you leave. If you live in the US, your health plan may stop at the border: [compare Travelex cover](/go/travelex.html?s=spain-trip-cost-end) soon after you pay for the first part of the trip.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Plaza de España, Seville, Spain · Header photo: [Quentin Martinez](https://www.pexels.com/photo/32647482/) on [Pexels](https://www.pexels.com)*

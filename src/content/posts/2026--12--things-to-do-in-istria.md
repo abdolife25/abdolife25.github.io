@@ -3,7 +3,7 @@ title: "Things to Do in Istria, Croatia: Pula, Rovinj and Opatija with Real Pric
 seoTitle: "Things to Do in Istria, Croatia: Pula, Rovinj, Opatija (2027)"
 description: "The best things to do in Istria and Kvarner, ranked by value: Pula Arena, Rovinj, Poreč, Kamenjak, Brijuni, Opatija and Krk, with real ticket prices."
 pubDate: "2026-12-24T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Croatia", "Europe"]
 path: "/things-to-do-in-istria.html"
 heroImage: "/images/croatia-rovinj-aerial.jpg"
@@ -136,3 +136,9 @@ Our [Croatia trip cost guide](/croatia-trip-cost.html) covers daily budgets, foo
 **Can you visit Istria without a car?** Yes for Pula, Rovinj, Poreč and Opatija, which buses link. You need a car, or a tour, for Motovun and the other hill towns.
 
 **Is Istria cheaper than Dubrovnik?** For the main sights, yes. The Pula Arena is {{p:47}} and Rovinj's old town is free, while Dubrovnik's city walls are {{p:48}} in summer. Dubrovnik is also Croatia's most expensive city for a dorm bed. <a href="/tools/trip-cost-radar.html?d=croatia&n=6&t=2" data-astro-reload>See what a week in Croatia costs for two</a>.
+
+## Book it
+
+Nothing here is bookable without a date, and the date comes from the flight, so [see what Pula or Zagreb costs from your airport](/go/ovago.html?s=things-to-do-in-istria-end) first. Choose a bed with free cancellation next. The easiest way to land with data is to [set up an eSIM](/go/yesim.html?s=things-to-do-in-istria-end) before you leave. If you live in the US, your health plan may stop at the border: [compare Travelex cover](/go/travelex.html?s=things-to-do-in-istria-end) soon after you pay for the first part of the trip.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

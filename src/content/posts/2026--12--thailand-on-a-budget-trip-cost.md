@@ -3,7 +3,7 @@ title: "Thailand Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excluded)"
 seoTitle: "Thailand Trip Cost 2027: 7 Days From About {{p:2}}"
 description: "Thailand trip cost 2027: 7 days in Bangkok and Chiang Mai from about {{p:3}} tight or {{p:4}} mid-range, with real hostel, food, train and temple prices."
 pubDate: "2026-12-23T17:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/thailand-trip-cost.html"
 heroImage: "/images/thailand-grand-palace.jpg"
@@ -118,3 +118,9 @@ June to October is cheapest: beach rooms are 20–30% cheaper, the rain mostly c
 **How much does 2 weeks in Thailand cost?** About {{trip:n=13}} per person on a tight budget and {{trip:n=13;s=mid}} at mid-range, flights not included, based on Bangkok and Chiang Mai. Beach islands cost more. Going for three weeks? <a href="/tools/trip-cost-radar.html?d=thailand&n=20&t=1" data-astro-reload>Stretch the trip on the Radar</a>.
 
 **How much spending money do I need for Thailand?** With your bed paid, about {{trip:n=6;only=spend}} per person a week on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. For 10 days that is about {{trip:n=9;only=spend}} or {{trip:n=9;only=spend;s=mid}}, and for 3 weeks {{trip:n=20;only=spend}} or {{trip:n=20;only=spend;s=mid}}. Island tours are extra.
+
+## Book it
+
+Start with the part that changes price while you read: [check fares to Bangkok](/go/ovago.html?s=thailand-trip-cost-end) for two or three different days. Once the dates hold, book a room you can still cancel. Your phone is your map and your ticket here, so [get the eSIM](/go/yesim.html?s=thailand-trip-cost-end) working before you leave home. One bad day can cost more than the whole trip if you live in the US and have no cover abroad: [get a Travelex quote](/go/travelex.html?s=thailand-trip-cost-end) soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

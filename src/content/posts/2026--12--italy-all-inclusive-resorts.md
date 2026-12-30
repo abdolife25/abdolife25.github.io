@@ -3,7 +3,7 @@ title: "All-Inclusive Resorts in Italy 2027: Splurge Picks Worth the Money"
 seoTitle: "All-Inclusive Resorts in Italy 2027: Splurge Picks, Real Prices"
 description: "All-inclusive resorts in Italy for 2027: which are truly all-inclusive, checked nightly prices, review scores, who each suits and the cheapest months."
 pubDate: "2024-06-10T13:34:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Italy", "Splurge"]
 path: "/italy-all-inclusive-resorts.html"
 heroImage: "/images/italy-cefalu.jpg"
@@ -136,3 +136,11 @@ Four of the seven resorts are in Sicily: [fly to Palermo](/go/ovago.html?s=italy
 **Is Borgo Egnazia all-inclusive?** No. Mr & Mrs Smith says its rates usually include breakfast, from {{p:54}} a night. Lunch, dinner and drinks are extra.
 
 **When is the cheapest time for an Italian resort?** Outside summer: November at Verdura and March at Borgo Egnazia (Kayak). August is the dearest month at Borgo Egnazia.
+
+## Book it
+
+Start with the part that changes price while you read: [check fares to Palermo, Catania or Cagliari](/go/ovago.html?s=italy-all-inclusive-resorts-end) for two or three different days. Once the dates hold, book a room you can still cancel. Your phone is your map and your ticket here, so [get the eSIM](/go/yesim.html?s=italy-all-inclusive-resorts-end) working before you leave home. One bad day can cost more than the whole trip if you live in the US and have no cover abroad: [get a Travelex quote](/go/travelex.html?s=italy-all-inclusive-resorts-end) soon after your first payment.
+
+For Sicily and Sardinia, a car earns its price: [compare cars at the airport](/go/getrentacar.html?s=italy-all-inclusive-resorts-end) for a day or two.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -3,7 +3,7 @@ title: "Where to Stay in Koh Samui and the Gulf Islands on a Budget: Best Areas 
 seoTitle: "Where to Stay in Koh Samui, Koh Phangan and Koh Tao on a Budget"
 description: "Where to stay on Koh Samui, Koh Phangan and Koh Tao on a budget: areas ranked with real hostel prices, ferry fares and the Full Moon Party dates."
 pubDate: "2026-12-22T16:30:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/where-to-stay-koh-samui.html"
 heroImage: "/images/samui-ang-thong.jpg"
@@ -132,3 +132,9 @@ For temples, food prices and the best things to do across the country, see our [
 **How much is the ferry from Koh Samui to Koh Phangan?** 150 baht ({{p:41}}) on the slow Raja ferry, or 350 baht ({{p:42}}) by Lomprayah speedboat.
 
 **Is Koh Tao good for budget travellers?** Yes: dorms from {{p:43}} in Mae Haad, and some dive schools include a bed with the course.
+
+## Book it
+
+Nothing here is bookable without a date, and the date comes from the flight, so [see what Koh Samui or Surat Thani costs from your airport](/go/ovago.html?s=where-to-stay-koh-samui-end) first. Choose a bed with free cancellation next. The easiest way to land with data is to [set up an eSIM](/go/yesim.html?s=where-to-stay-koh-samui-end) before you leave. If you live in the US, your health plan may stop at the border: [compare Travelex cover](/go/travelex.html?s=where-to-stay-koh-samui-end) soon after you pay for the first part of the trip.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

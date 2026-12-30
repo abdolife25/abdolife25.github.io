@@ -3,7 +3,7 @@ title: "Things to Do in Yogyakarta & Central Java: What Is Worth Your Money and 
 seoTitle: "Things to Do in Yogyakarta: What Is Worth Your Money"
 description: "Things to do in Yogyakarta in 2027 with real USD prices: Borobudur and Prambanan tickets, the Kraton, warung food, trains and a one-day temple route."
 pubDate: "2026-11-28T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Indonesia", "Asia"]
 path: "/things-to-do-in-yogyakarta-java.html"
 heroImage: "/images/indonesia-borobudur-misty-sunrise.jpg"
@@ -93,5 +93,11 @@ For more Indonesia guides see our [Indonesia pages](/tags/indonesia.html) and al
 **Is Yogyakarta cheap?** Yes. A warung meal is about {{p:41}}, a dorm bed about {{p:42}} and a city ride about {{p:43}}.
 
 **When is the cheapest time to go?** January and February, about 30% below peak. May, June and September are the best value, and July, August, December and Lebaran are the most expensive.
+
+## Book it
+
+The flight decides everything else, so look at [today's fares to Yogyakarta or Jakarta](/go/ovago.html?s=things-to-do-in-yogyakarta-java-end) and slide your dates by a day or two before you pay. Then pick a bed with free cancellation, because plans move. [Set up your eSIM](/go/yesim.html?s=things-to-do-in-yogyakarta-java-end) at home and you walk past the SIM counter at the airport. And if you live in the US, [see what Travelex pays](/go/travelex.html?s=things-to-do-in-yogyakarta-java-end) when a bag or a connection goes missing: some of the cover only counts if you buy it soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Borobudur at misty sunrise, Yogyakarta, Indonesia · Header photo: [Xiaoying Zhao](https://www.pexels.com/photo/30108014/) on [Pexels](https://www.pexels.com)*

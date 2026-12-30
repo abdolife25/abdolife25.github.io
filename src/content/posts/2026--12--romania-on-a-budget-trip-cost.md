@@ -3,7 +3,7 @@ title: "Things to Do in Romania 2027: A 7-Day Itinerary with Real Costs"
 seoTitle: "Things to Do in Romania 2027: 7-Day Itinerary and Costs"
 description: "Things to do in Romania on a 7-day itinerary: Bucharest, Brașov, Peleș and Bran castles, Sighișoara, with checked prices from about {{p:1}} (flights extra)."
 pubDate: "2024-10-15T21:01:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Romania", "Europe"]
 path: "/romania-trip-cost.html"
 heroImage: "/images/romania-peles-castle-sinaia.jpg"
@@ -150,3 +150,9 @@ For Romania travel rules, start with this: Romania is in the Schengen Area, so t
 **Which is better, Peleș or Bran Castle?** Peleș, for its rooms. Bran is famous for the Dracula story but is smaller and busier. Peleș costs {{p:74}} and Bran {{p:75}}.
 
 **Is Constanța worth visiting?** Yes, in summer, as a two- or three-day beach stop after Bucharest. The train takes about 2 hours 15 minutes to 2 hours 30 minutes and costs about {{p:76}}, and the restored seafront Casino is {{p:77}}. From October to May most beach bars are closed, so skip it then.
+
+## Book it
+
+Nothing here is bookable without a date, and the date comes from the flight, so [see what Bucharest costs from your airport](/go/ovago.html?s=romania-trip-cost-end) first. Choose a bed with free cancellation next. The easiest way to land with data is to [set up an eSIM](/go/yesim.html?s=romania-trip-cost-end) before you leave. If you live in the US, your health plan may stop at the border: [compare Travelex cover](/go/travelex.html?s=romania-trip-cost-end) soon after you pay for the first part of the trip.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

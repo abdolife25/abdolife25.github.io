@@ -3,7 +3,7 @@ title: "Where to Stay in the Balearic Islands on a Budget: Best Areas and Real P
 seoTitle: "Where to Stay in Mallorca, Ibiza and Menorca on a Budget (2027)"
 description: "Where to stay in Mallorca, Ibiza and Menorca on a budget: best areas ranked, real room prices from {{p:1}}, buses and the tourist tax."
 pubDate: "2026-12-22T15:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/where-to-stay-balearic-islands.html"
 heroImage: "/images/balearics-cala-macarella.jpg"
@@ -137,3 +137,11 @@ For daily costs, food prices and a 7-day budget, see our [Balearic Islands trip 
 **Are there hostels in Menorca?** Very few dorms. Most budget beds are small hotels and guesthouses with private rooms, from {{p:45}} in Ciutadella.
 
 **How much is the Balearic tourist tax for a hostel?** {{p:46}} per person per night plus 10% VAT in the high season (May to October), less in winter.
+
+## Book it
+
+Two days earlier or later can change the fare more than any trick in this guide. [Compare fares to Palma, Ibiza or Menorca](/go/ovago.html?s=where-to-stay-balearic-islands-end) before you settle on dates. Keep the room flexible until the flight is paid. Want to be online before you reach the exit? [Install an eSIM](/go/yesim.html?s=where-to-stay-balearic-islands-end) on your home wifi. Living in the US, check one more thing while the trip is still new: [what Travelex would pay](/go/travelex.html?s=where-to-stay-balearic-islands-end) for a doctor, a delay or a lost bag.
+
+For the coves, a car earns its price: [compare cars at the island airports](/go/getrentacar.html?s=where-to-stay-balearic-islands-end) for a day or two.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

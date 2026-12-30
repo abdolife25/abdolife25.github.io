@@ -3,7 +3,7 @@ title: "Things to Do in Rhodes & the Dodecanese: What Is Worth Your Money and Wh
 seoTitle: "Things to Do in Rhodes: What Is Worth Your Money"
 description: "Things to do in Rhodes in 2027 with real USD prices: free Old Town sights, Lindos and Grand Master tickets, buses, beaches and two budget day plans."
 pubDate: "2026-11-23T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Greece", "Europe"]
 path: "/things-to-do-in-rhodes-dodecanese.html"
 heroImage: "/images/rhodes-lindos-st-pauls-bay.jpg"
@@ -106,5 +106,13 @@ For most visitors the flight is the biggest single cost, so [check fares from yo
 **How do I get from the airport to Rhodes Town?** The airport bus is about {{p:48}}, and the airport is about 25 minutes from town by taxi.
 
 **Is Rhodes expensive?** Not for a Greek island. A day in Rhodes Town costs about {{p:49}} plus your bed, with the Palace ticket and street food, because the Old Town, the moat walk and Elli beach are free. A dorm bed is {{p:50}}. The two big tickets, the Palace and Lindos, are about {{p:51}} each.
+
+## Book it
+
+Two days earlier or later can change the fare more than any trick in this guide. [Compare fares to Rhodes](/go/ovago.html?s=things-to-do-in-rhodes-dodecanese-end) before you settle on dates. Keep the room flexible until the flight is paid. Want to be online before you reach the exit? [Install an eSIM](/go/yesim.html?s=things-to-do-in-rhodes-dodecanese-end) on your home wifi. Living in the US, check one more thing while the trip is still new: [what Travelex would pay](/go/travelex.html?s=things-to-do-in-rhodes-dodecanese-end) for a doctor, a delay or a lost bag.
+
+For the west coast and the south, a car earns its price: [compare cars in Rhodes](/go/getrentacar.html?s=things-to-do-in-rhodes-dodecanese-end) for a day or two.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *St Paul's Bay, Lindos, Rhodes, Greece · Header photo: [Heinz Klier](https://www.pexels.com/photo/26650993/) on [Pexels](https://www.pexels.com)*

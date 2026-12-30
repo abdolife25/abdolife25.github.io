@@ -3,7 +3,7 @@ title: "Mexico Trip Cost 2027: 7 Days From About {{p:1}} (Flights Excluded)"
 seoTitle: "Mexico Trip Cost 2027: 7 Days From {{p:2}}"
 description: "Mexico trip cost 2027: 7 days in Mexico City and Oaxaca from about {{p:3}} (flights excluded). USD prices for hostels, street food, buses and ruins tickets."
 pubDate: "2026-11-21T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/mexico-trip-cost.html"
 heroImage: "/images/mexico-city-bellas-artes.jpg"
@@ -119,5 +119,11 @@ For most visitors the flight is the biggest single cost, so [check fares from yo
 **How much spending money do I need for a week in Mexico?** With your bed and long-distance buses paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range, for food, local transport and sights. Beach resorts such as Cancún and Los Cabos cost more. <a href="/tools/trip-cost-radar.html?d=mexico&n=6&t=1" data-astro-reload>Set your own budget on the Radar</a>.
 
 **How much does a trip to Mexico cost for 2 people?** For 7 days, about {{trip:n=6;t=2}} together on a tight budget and {{trip:n=6;t=2;s=mid}} at mid-range, flights not included, on the Mexico City and Oaxaca route. <a href="/tools/trip-cost-radar.html?d=mexico&n=6&t=2" data-astro-reload>Add flights from your city</a>.
+
+## Book it
+
+Two days earlier or later can change the fare more than any trick in this guide. [Compare fares to Mexico City](/go/ovago.html?s=mexico-trip-cost-end) before you settle on dates. Keep the room flexible until the flight is paid. Want to be online before you reach the exit? [Install an eSIM](/go/yesim.html?s=mexico-trip-cost-end) on your home wifi. Living in the US, check one more thing while the trip is still new: [what Travelex would pay](/go/travelex.html?s=mexico-trip-cost-end) for a doctor, a delay or a lost bag.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
 
 *Palacio de Bellas Artes, Mexico City, Mexico · Header photo: [Zaylard](https://www.pexels.com/photo/19908868/) on [Pexels](https://www.pexels.com)*

@@ -3,7 +3,7 @@ title: "Where to Stay in Krabi and the Andaman Islands on a Budget: Best Areas a
 seoTitle: "Where to Stay in Krabi on a Budget: Ao Nang, Railay, Phi Phi, Lanta"
 description: "Where to stay in Krabi on a budget: Ao Nang, Krabi Town, Railay, Koh Phi Phi and Koh Lanta ranked, with real hostel prices, boat fares and who each suits."
 pubDate: "2026-12-22T16:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/where-to-stay-krabi.html"
 heroImage: "/images/krabi-limestone-cliff.jpg"
@@ -116,3 +116,9 @@ For daily costs, temples, Phi Phi boat fares and the best things to do, see our 
 **How much is the bus from Krabi airport to Ao Nang?** The shuttle bus is about {{p:48}}; a taxi is about 600 baht ({{p:49}}) for the car.
 
 **When is the cheapest time to stay in Krabi?** June to October, the green season, when beach rooms cost less and the rain mostly comes in short bursts.
+
+## Book it
+
+The flight decides everything else, so look at [today's fares to Krabi](/go/ovago.html?s=where-to-stay-krabi-end) and slide your dates by a day or two before you pay. Then pick a bed with free cancellation, because plans move. [Set up your eSIM](/go/yesim.html?s=where-to-stay-krabi-end) at home and you walk past the SIM counter at the airport. And if you live in the US, [see what Travelex pays](/go/travelex.html?s=where-to-stay-krabi-end) when a bag or a connection goes missing: some of the cover only counts if you buy it soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -3,7 +3,7 @@ title: "Things to Do in Florence and Tuscany: What Is Worth Your Money and What 
 seoTitle: "Things to Do in Florence and Tuscany on a Budget (2027)"
 description: "Things to do in Florence and Tuscany ranked by value: 2027 ticket prices, free sights, day trips by train and bus, and what to skip."
 pubDate: "2026-12-29T08:10:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/things-to-do-in-florence-tuscany.html"
 heroImage: "/images/tuscany-florence-duomo-dome.jpg"
@@ -159,3 +159,9 @@ The [Italy trip cost guide](/italy-trip-cost.html) has a week in Rome, Florence 
 **How much is it to see the *David*?** {{p:36}} at the door or {{p:37}} online since 15 December 2026. The copy in Piazza della Signoria is free.
 
 **Is the Leaning Tower of Pisa worth it?** The outside is, as a free stop on the way to Lucca. The climb is {{p:38}} for a view that other Tuscan towers beat.
+
+## Book it
+
+Two days earlier or later can change the fare more than any trick in this guide. [Compare fares to Florence or Pisa](/go/ovago.html?s=things-to-do-in-florence-tuscany-end) before you settle on dates. Keep the room flexible until the flight is paid. Want to be online before you reach the exit? [Install an eSIM](/go/yesim.html?s=things-to-do-in-florence-tuscany-end) on your home wifi. Living in the US, check one more thing while the trip is still new: [what Travelex would pay](/go/travelex.html?s=things-to-do-in-florence-tuscany-end) for a doctor, a delay or a lost bag.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

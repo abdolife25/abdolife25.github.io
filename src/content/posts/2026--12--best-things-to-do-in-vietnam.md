@@ -3,7 +3,7 @@ title: "Best Things to Do in Vietnam 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Vietnam 2027: Budget List, Real Prices"
 description: "The best things to do in Vietnam in 2027 with checked prices: Hanoi, Ha Long Bay, Ninh Binh, Hue, Hoi An, Phong Nha and Cu Chi, from street food up."
 pubDate: "2024-09-05T18:02:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Vietnam", "Asia"]
 path: "/best-things-to-do-in-vietnam.html"
 heroImage: "/images/vietnam-ha-long-bay.jpg"
@@ -152,3 +152,9 @@ For more low-cost trips, see our list of the [cheapest places to travel](/cheape
 **Is Vietnam still cheap in 2027?** Yes for food and transport. A bowl of pho is {{p:93}} and a tight daily budget is about {{p:94}}. Cruises, tours and long trains are the big costs.
 
 **Do I need a visa for Vietnam?** Most visitors need an e-visa: {{p:95}} for single entry, valid for up to 90 days. Check your country's rules on evisa.gov.vn.
+
+## Book it
+
+Two days earlier or later can change the fare more than any trick in this guide. [Compare fares to Hanoi or Ho Chi Minh City](/go/ovago.html?s=best-things-to-do-in-vietnam-end) before you settle on dates. Keep the room flexible until the flight is paid. Want to be online before you reach the exit? [Install an eSIM](/go/yesim.html?s=best-things-to-do-in-vietnam-end) on your home wifi. Living in the US, check one more thing while the trip is still new: [what Travelex would pay](/go/travelex.html?s=best-things-to-do-in-vietnam-end) for a doctor, a delay or a lost bag.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

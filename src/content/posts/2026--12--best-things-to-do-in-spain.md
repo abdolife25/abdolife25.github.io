@@ -3,7 +3,7 @@ title: "Best Things to Do in Spain: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Spain 2027: Real Prices, Ranked"
 description: "The best things to do in Spain ranked by value, with real ticket prices, free hours, a one-day Madrid route and the mistakes that cost money."
 pubDate: "2026-12-28T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/best-things-to-do-in-spain.html"
 heroImage: "/images/spain-sagrada-familia-exterior.jpg"
@@ -168,3 +168,11 @@ The [Spain trip cost guide](/spain-trip-cost.html) prices beds, food and trains 
 **What are the best things to do in Spain in winter?** Cities rather than beaches: the Prado, Seville, Córdoba and Granada, with shorter queues. The Canary Islands stay warm enough for the beach.
 
 **How much should you budget for sights in Spain?** The tickets in the table above cost about {{p:41}} in all, transport excluded, or about {{p:42}} if you use the free hours at the Prado and the Mezquita. <a href="/tools/trip-cost-radar.html?d=spain&n=9&t=1" data-astro-reload>Add your days and beds on the Radar</a>.
+
+## Book it
+
+Nothing here is bookable without a date, and the date comes from the flight, so [see what Madrid or Barcelona costs from your airport](/go/ovago.html?s=best-things-to-do-in-spain-end) first. Choose a bed with free cancellation next. The easiest way to land with data is to [set up an eSIM](/go/yesim.html?s=best-things-to-do-in-spain-end) before you leave. If you live in the US, your health plan may stop at the border: [compare Travelex cover](/go/travelex.html?s=best-things-to-do-in-spain-end) soon after you pay for the first part of the trip.
+
+For the white villages and the north coast, a car earns its price: [compare cars in Spain](/go/getrentacar.html?s=best-things-to-do-in-spain-end) for a day or two. Between big cities, take the train.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

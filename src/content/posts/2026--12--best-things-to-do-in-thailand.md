@@ -3,7 +3,7 @@ title: "Best Things to Do in Thailand 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Thailand 2027: Budget List, Real Prices"
 description: "The best things to do in Thailand in 2027 with checked prices: Bangkok temples, Ayutthaya, Chiang Mai, the White Temple and Phi Phi, from street food up."
 pubDate: "2024-09-13T16:13:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/best-things-to-do-in-thailand.html"
 heroImage: "/images/thailand-grand-palace.jpg"
@@ -149,3 +149,9 @@ For more low-cost trips, see our list of the [cheapest places to travel](/cheape
 **Is Thailand still cheap in 2027?** Yes for food and transport. A street meal is {{p:73}} and a tight daily budget is about {{p:74}}. Island boats and tours are the big costs.
 
 **Is there a tourist entry fee for Thailand?** Not yet, as of December 2026. A {{p:75}} fee was approved on 15 December 2026, but collection from air arrivals is not expected before June or July 2027.
+
+## Book it
+
+The flight decides everything else, so look at [today's fares to Bangkok](/go/ovago.html?s=best-things-to-do-in-thailand-end) and slide your dates by a day or two before you pay. Then pick a bed with free cancellation, because plans move. [Set up your eSIM](/go/yesim.html?s=best-things-to-do-in-thailand-end) at home and you walk past the SIM counter at the airport. And if you live in the US, [see what Travelex pays](/go/travelex.html?s=best-things-to-do-in-thailand-end) when a bag or a connection goes missing: some of the cover only counts if you buy it soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

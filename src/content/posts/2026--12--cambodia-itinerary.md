@@ -3,7 +3,7 @@ title: "Cambodia Itinerary 2027: Things to Do, Angkor Wat Tickets and Real Costs
 seoTitle: "Cambodia Itinerary 2027: Angkor Wat Tickets and Real Costs"
 description: "A 7-day Cambodia itinerary: Phnom Penh, Siem Reap and the Angkor temples, with Angkor Wat ticket prices and checked costs from about {{p:12}} a day."
 pubDate: "2024-09-20T16:35:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Cambodia", "Asia"]
 path: "/cambodia-itinerary.html"
 heroImage: "/images/cambodia-angkor-wat.jpg"
@@ -162,3 +162,9 @@ For more low-cost trips, see our list of the [cheapest places to travel](/cheape
 **What is the Cambodia trip cost per day?** About {{p:12}} on a tight budget and {{p:13}} at mid-range, flights not included. Beds and food are cheap; the Angkor pass and tuk-tuks add the most.
 
 **Do I need US dollars in Cambodia?** Yes. Prices for tickets, beds and tours are mostly in dollars, and riel is used for small change, at a little over four thousand riel to the dollar. Bring clean dollar notes for the visa on arrival and the Royal Palace.
+
+## Book it
+
+The flight decides everything else, so look at [today's fares to Phnom Penh or Siem Reap](/go/ovago.html?s=cambodia-itinerary-end) and slide your dates by a day or two before you pay. Then pick a bed with free cancellation, because plans move. [Set up your eSIM](/go/yesim.html?s=cambodia-itinerary-end) at home and you walk past the SIM counter at the airport. And if you live in the US, [see what Travelex pays](/go/travelex.html?s=cambodia-itinerary-end) when a bag or a connection goes missing: some of the cover only counts if you buy it soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

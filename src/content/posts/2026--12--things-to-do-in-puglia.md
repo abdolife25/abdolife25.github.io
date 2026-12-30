@@ -3,7 +3,7 @@ title: "Things to Do in Puglia: What Is Worth Your Money and What Is Not"
 seoTitle: "Things to Do in Puglia Without a Car: Prices and Itinerary (2027)"
 description: "Things to do in Puglia ranked by value, with 2027 train and bus fares from Bari, free sights, a 5-day itinerary and what to skip."
 pubDate: "2026-12-29T08:20:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/things-to-do-in-puglia.html"
 heroImage: "/images/puglia-alberobello-trulli.jpg"
@@ -155,3 +155,9 @@ The [Italy trip cost guide](/italy-trip-cost.html) prices a week in Italy. For s
 **Is Matera in Puglia?** No, it is in Basilicata, about 1 hour 50 minutes from Bari by train.
 
 **How much does a week in Italy cost?** About {{p:49}} per person on a tight budget, without flights. <a href="/tools/trip-cost-radar.html?d=italy&n=6&t=2" data-astro-reload>Change the dates and travelers on the Radar</a>.
+
+## Book it
+
+Start with the part that changes price while you read: [check fares to Bari](/go/ovago.html?s=things-to-do-in-puglia-end) for two or three different days. Once the dates hold, book a room you can still cancel. Your phone is your map and your ticket here, so [get the eSIM](/go/yesim.html?s=things-to-do-in-puglia-end) working before you leave home. One bad day can cost more than the whole trip if you live in the US and have no cover abroad: [get a Travelex quote](/go/travelex.html?s=things-to-do-in-puglia-end) soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

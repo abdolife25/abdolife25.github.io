@@ -3,7 +3,7 @@ title: "Where to Stay on the Amalfi Coast on a Budget: Sorrento, Naples or Posit
 seoTitle: "Where to Stay on the Amalfi Coast on a Budget (Real Prices)"
 description: "Where to stay on the Amalfi Coast on a budget: Sorrento, Naples, Agerola, Amalfi and Positano ranked, with real hostel prices, bus, train and ferry fares."
 pubDate: "2026-12-23T16:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/where-to-stay-amalfi-coast.html"
 heroImage: "/images/italy-positano.jpg"
@@ -127,3 +127,9 @@ For the best months to go, see our [best time to visit Italy](/best-time-to-visi
 **Where should I stay in Capri?** On a budget, don't: Capri is a 20-minute hydrofoil from Sorrento for about {{p:45}}, so visit for the day.
 
 **How much is the bus from Sorrento to Positano?** A SITA single is {{p:46}}; the 24-hour ticket is {{p:47}}.
+
+## Book it
+
+Start with the part that changes price while you read: [check fares to Naples](/go/ovago.html?s=where-to-stay-amalfi-coast-end) for two or three different days. Once the dates hold, book a room you can still cancel. Your phone is your map and your ticket here, so [get the eSIM](/go/yesim.html?s=where-to-stay-amalfi-coast-end) working before you leave home. One bad day can cost more than the whole trip if you live in the US and have no cover abroad: [get a Travelex quote](/go/travelex.html?s=where-to-stay-amalfi-coast-end) soon after your first payment.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

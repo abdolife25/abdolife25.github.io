@@ -3,7 +3,7 @@ title: "Croatia Trip Cost 2027: 7 Days for Only {{p:1}} (Flights Excluded)"
 seoTitle: "Croatia Trip Cost 2027: 7 Days for Only {{p:2}}"
 description: "Croatia trip cost 2027: 7 days from about {{p:3}} (flights excluded). USD prices for hostels, hotels, food, buses, Dubrovnik walls and Plitvice tickets."
 pubDate: "2026-11-18T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Croatia", "Europe"]
 path: "/croatia-trip-cost.html"
 heroImage: "/images/croatia-dubrovnik-old-town-aerial.jpg"
@@ -148,3 +148,11 @@ For most visitors the flight is the biggest single cost, so [check fares from yo
 **Can I get from Split to Dubrovnik cheaply?** Yes. FlixBus runs at least seven trips a day, takes about 3 hours 45 minutes and starts from about {{p:58}} when booked early.
 
 **How much spending money do I need for a week in Croatia?** With your bed and long-distance buses paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range, for food, local transport and sights. In July and August take the higher figure: the Dubrovnik walls and Plitvice are {{p:80}} each. <a href="/tools/trip-cost-radar.html?d=croatia&n=6&t=2" data-astro-reload>See the full week for two</a>.
+
+## Book it
+
+Nothing here is bookable without a date, and the date comes from the flight, so [see what Zagreb, Split or Dubrovnik costs from your airport](/go/ovago.html?s=croatia-trip-cost-end) first. Choose a bed with free cancellation next. The easiest way to land with data is to [set up an eSIM](/go/yesim.html?s=croatia-trip-cost-end) before you leave. If you live in the US, your health plan may stop at the border: [compare Travelex cover](/go/travelex.html?s=croatia-trip-cost-end) soon after you pay for the first part of the trip.
+
+For Istria and Plitvice, a car earns its price: [compare cars in Croatia](/go/getrentacar.html?s=croatia-trip-cost-end) for a day or two. Leave it out for Split, Dubrovnik and the islands.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

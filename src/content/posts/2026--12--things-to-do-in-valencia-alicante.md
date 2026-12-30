@@ -3,7 +3,7 @@ title: "Things to Do in Valencia and Alicante: What Is Free and What Is Worth Pa
 seoTitle: "Things to Do in Valencia and Alicante: Real Prices (2027)"
 description: "Things to do in Valencia, Alicante and the Costa Blanca with real prices: free sights, City of Arts and Sciences, Albufera boats, castles and day trips."
 pubDate: "2026-12-24T12:00:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/things-to-do-in-valencia-alicante.html"
 heroImage: "/images/valencia-city-of-arts.jpg"
@@ -150,3 +150,11 @@ Our [Spain trip cost guide](/spain-trip-cost.html) prices food, trains and beds 
 **Is Valencia worth it after Barcelona?** Yes, because it is a different trip, not a smaller Barcelona. You get the City of Arts and Sciences, a sunset boat on a rice lagoon and a UNESCO-listed trading hall for {{p:46}}.
 
 **How much spending money do I need in Benidorm?** About {{p:47}} a day covers two simple restaurant meals at about {{p:48}} each, two large beers at about {{p:49}} each and a return tram trip. That is about {{p:50}} for a week. The beach is free. Meal and beer prices are averages reported to Numbeo, June 2026.
+
+## Book it
+
+Nothing here is bookable without a date, and the date comes from the flight, so [see what Valencia or Alicante costs from your airport](/go/ovago.html?s=things-to-do-in-valencia-alicante-end) first. Choose a bed with free cancellation next. The easiest way to land with data is to [set up an eSIM](/go/yesim.html?s=things-to-do-in-valencia-alicante-end) before you leave. If you live in the US, your health plan may stop at the border: [compare Travelex cover](/go/travelex.html?s=things-to-do-in-valencia-alicante-end) soon after you pay for the first part of the trip.
+
+For the Costa Blanca villages, a car earns its price: [compare cars in Alicante](/go/getrentacar.html?s=things-to-do-in-valencia-alicante-end) for a day or two.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.

@@ -3,7 +3,7 @@ title: "Things to Do in Andalusia: What Is Worth Your Money and What Is Not"
 seoTitle: "Things to Do in Andalusia 2027: What Is Worth Paying For"
 description: "Things to do in Andalusia with real prices: the Alhambra, Seville, Córdoba, Ronda and Cádiz, free hours, and 7 and 10-day routes without a car."
 pubDate: "2026-12-28T12:30:00Z"
-updatedDate: "2026-12-29T15:02:00Z"
+updatedDate: "2026-12-30T07:48:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/things-to-do-in-andalusia.html"
 heroImage: "/images/andalusia-alhambra-san-nicolas.jpg"
@@ -182,3 +182,11 @@ The [Spain trip cost guide](/spain-trip-cost.html) prices a full week with beds 
 **What is the best month to visit Andalusia?** April, May or October. Córdoba's courtyard festival is in the first half of May, and beds cost more then.
 
 **Is Andalusia expensive?** It is one of the cheaper parts of Spain. Dorm beds run about {{p:58}} in Granada and {{p:59}} in Seville, and a set lunch costs {{p:60}}. <a href="/tools/trip-cost-radar.html?d=spain&n=6&t=1" data-astro-reload>Build your own budget on the Radar</a>.
+
+## Book it
+
+Two days earlier or later can change the fare more than any trick in this guide. [Compare fares to Málaga or Seville](/go/ovago.html?s=things-to-do-in-andalusia-end) before you settle on dates. Keep the room flexible until the flight is paid. Want to be online before you reach the exit? [Install an eSIM](/go/yesim.html?s=things-to-do-in-andalusia-end) on your home wifi. Living in the US, check one more thing while the trip is still new: [what Travelex would pay](/go/travelex.html?s=things-to-do-in-andalusia-end) for a doctor, a delay or a lost bag.
+
+For the white villages, a car earns its price: [compare cars in Málaga or Seville](/go/getrentacar.html?s=things-to-do-in-andalusia-end) for a day or two.
+
+These are affiliate links: if you book through them we earn a small commission at no extra cost to you, and they don't change the prices or what we recommend.
