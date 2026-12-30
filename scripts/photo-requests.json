@@ -81,36 +81,154 @@
    17060216,
    30021719
   ],
-  "prefix": "w6b"
+  "prefix": "w6b",
+  "results": [
+   {
+    "file": "photo-candidates/w6b-1.jpg",
+    "source": "pexels",
+    "pexels": 32473128,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/32473128/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6b-2.jpg",
+    "source": "pexels",
+    "pexels": 19560861,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/19560861/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6b-3.jpg",
+    "source": "pexels",
+    "pexels": 37267009,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/37267009/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6b-4.jpg",
+    "source": "pexels",
+    "pexels": 36869833,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36869833/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6b-5.jpg",
+    "source": "pexels",
+    "pexels": 34204863,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34204863/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6b-6.jpg",
+    "source": "pexels",
+    "pexels": 26594162,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/26594162/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6b-7.jpg",
+    "source": "pexels",
+    "pexels": 34168402,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34168402/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6b-8.jpg",
+    "source": "pexels",
+    "pexels": 39375930,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/39375930/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6b-9.jpg",
+    "source": "pexels",
+    "pexels": 34707766,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/34707766/",
+    "alt": ""
+   },
+   {
+    "file": "photo-candidates/w6b-10.jpg",
+    "source": "pexels",
+    "pexels": 36443961,
+    "photographer": "",
+    "page": "https://www.pexels.com/photo/36443961/",
+    "alt": ""
+   }
+  ],
+  "status": "done"
  },
  {
   "search": "Nohoch Mul Coba pyramid",
   "prefix": "w6b-coba",
   "count": 2,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "Commons cirrussearch-too-busy-error"
  },
  {
   "search": "Playa Delfines Cancun",
   "prefix": "w6b-delfines",
   "count": 2,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "Commons cirrussearch-too-busy-error"
  },
  {
   "search": "Samaria Gorge Crete",
   "prefix": "w6b-samaria",
   "count": 2,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "Commons cirrussearch-too-busy-error"
  },
  {
   "search": "Ilha da Armona Olhão beach",
   "prefix": "w6b-armona",
   "count": 2,
-  "source": "commons"
+  "source": "commons",
+  "results": [],
+  "status": "failed",
+  "reason": "Commons cirrussearch-too-busy-error"
  },
  {
   "search": "Museo Subacuático de Arte Cancún",
   "prefix": "w6b-musa",
   "count": 2,
-  "source": "commons"
+  "source": "commons",
+  "results": [
+   {
+    "file": "photo-candidates/w6b-musa-1.jpg",
+    "source": "commons",
+    "author": "Andy Blackledge from Scottsdale, AZ, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Urban_Reef_(22330563812).jpg",
+    "alt": "by Jason deCaires Taylor At Museo Subacuatico de Arte, aka MUSA, between Cancun and Isla Mujeres, Mexico",
+    "title": "File:Urban Reef (22330563812).jpg"
+   },
+   {
+    "file": "photo-candidates/w6b-musa-2.jpg",
+    "source": "commons",
+    "author": "Andy Blackledge from Scottsdale, AZ, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Dream_Collector_(22343585365).jpg",
+    "alt": "by Jason deCaires Taylor At Museo Subacuatico de Arte, aka MUSA, between Cancun and Isla Mujeres, Mexico",
+    "title": "File:The Dream Collector (22343585365).jpg"
+   }
+  ],
+  "status": "done"
  }
 ]
