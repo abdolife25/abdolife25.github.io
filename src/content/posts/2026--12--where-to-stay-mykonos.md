@@ -3,10 +3,10 @@ title: "Where to Stay in Mykonos on a Budget: Best Areas and Real Prices"
 seoTitle: "Where to Stay in Mykonos on a Budget: Best Areas and Prices"
 description: "Where to stay in Mykonos on a budget: Mykonos Town, Ornos and the cheaper Cyclades bases of Paros and Naxos, with real room prices, bus fares and ferries."
 pubDate: "2026-12-23T15:00:00Z"
-updatedDate: "2026-12-30T07:48:00Z"
+updatedDate: "2026-12-31T07:52:00Z"
 labels: ["Budget Travel", "Greece", "Europe"]
 path: "/where-to-stay-mykonos.html"
-heroImage: "/images/mykonos-little-venice-sunset.jpg"
+heroImage: "/images/mykonos-windmills-from-sea.jpg"
 ---
 
 Mykonos is the most expensive island in the Cyclades, but a cheap bed still exists: a private room in Mykonos Town costs from {{p:1}} in the low season. In summer the same dorm beds run {{p:2}}.

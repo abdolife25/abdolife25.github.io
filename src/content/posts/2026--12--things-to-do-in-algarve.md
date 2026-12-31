@@ -2,7 +2,7 @@
 title: "Things to Do in the Algarve: What Is Free and What Is Worth Paying For"
 seoTitle: "Things to Do in the Algarve 2027: Free Cliffs and Caves"
 description: "The best things to do in the Algarve, ranked by value: free cliff walks, cheap island ferries, Benagil cave rules and how to manage without a car."
-pubDate: "2026-12-31T08:40:00Z"
+pubDate: "2026-12-31T07:40:00Z"
 updatedDate: "2026-12-31T08:40:00Z"
 labels: ["Budget Travel", "Portugal", "Europe"]
 path: "/things-to-do-in-algarve.html"

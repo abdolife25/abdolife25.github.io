@@ -3,10 +3,10 @@ title: "Best Things to Do in Thailand 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Thailand 2027: Budget List, Real Prices"
 description: "The best things to do in Thailand in 2027 with checked prices: Bangkok temples, Ayutthaya, Chiang Mai, the White Temple and Phi Phi, from street food up."
 pubDate: "2024-09-13T16:13:00Z"
-updatedDate: "2026-12-30T07:48:00Z"
+updatedDate: "2026-12-31T07:52:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/best-things-to-do-in-thailand.html"
-heroImage: "/images/thailand-grand-palace.jpg"
+heroImage: "/images/thailand-maya-bay.jpg"
 ---
 
 Golden temples, night markets and islands framed by limestone cliffs: Thailand is one of the easiest countries in Asia to explore on a small budget.

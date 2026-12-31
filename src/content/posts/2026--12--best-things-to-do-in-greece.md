@@ -2,11 +2,11 @@
 title: "Best Things to Do in Greece: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Greece 2027 and the Cheapest Islands"
 description: "The best things to do in Greece with real prices: the 16 free-entry days of 2027, Meteora for {{p:1}}, the cheapest Greek islands and an Athens day route."
-pubDate: "2026-12-31T08:50:00Z"
+pubDate: "2026-12-31T07:50:00Z"
 updatedDate: "2026-12-31T08:50:00Z"
 labels: ["Budget Travel", "Greece", "Europe"]
 path: "/best-things-to-do-in-greece.html"
-heroImage: "/images/greece-acropolis-parthenon.jpg"
+heroImage: "/images/greece-santorini-oia.jpg"
 ---
 
 On 16 days in 2027 the {{p:2}} Acropolis ticket costs nothing, and so does every other state ruin in Greece.

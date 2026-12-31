@@ -2,7 +2,7 @@
 title: "Things to Do in Bangkok on a Budget: Which Temples Are Worth the Ticket"
 seoTitle: "Things to Do in Bangkok 2027: Best Temples and Free Sights"
 description: "The best things to do in Bangkok on a budget: which temples are worth the ticket, what is free, boat and train fares, and 3 days in USD."
-pubDate: "2026-12-31T09:00:00Z"
+pubDate: "2026-12-31T07:00:00Z"
 updatedDate: "2026-12-31T09:00:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/things-to-do-in-bangkok.html"
