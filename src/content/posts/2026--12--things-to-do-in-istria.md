@@ -3,7 +3,7 @@ title: "Things to Do in Istria, Croatia: Pula, Rovinj and Opatija with Real Pric
 seoTitle: "Things to Do in Istria, Croatia: Pula, Rovinj, Opatija (2027)"
 description: "The best things to do in Istria and Kvarner, ranked by value: Pula Arena, Rovinj, Poreč, Kamenjak, Brijuni, Opatija and Krk, with real ticket prices."
 pubDate: "2026-12-24T12:00:00Z"
-updatedDate: "2026-12-30T07:48:00Z"
+updatedDate: "2027-01-01T12:00:00Z"
 labels: ["Budget Travel", "Croatia", "Europe"]
 path: "/things-to-do-in-istria.html"
 heroImage: "/images/croatia-rovinj-aerial.jpg"

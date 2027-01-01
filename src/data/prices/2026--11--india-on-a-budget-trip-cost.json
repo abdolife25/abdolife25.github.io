@@ -3,20 +3,20 @@
  "path": "/india-trip-cost.html",
  "currency": "INR",
  "fx": {
-  "usdPerLocal": 0.010847163466753445,
-  "text": "about ₹92 = $1 (the ECB reference rate on 14 December)",
-  "date": "2026-12-14"
+  "usdPerLocal": 0.010691756655618518,
+  "text": "about ₹94 = $1 (the ECB reference rate on 31 December)",
+  "date": "2026-12-31"
  },
  "checked": "2026-11-19",
  "items": {
   "1": {
    "kind": "u",
-   "text": "$203",
+   "text": "$199",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 203,
+     "v": 199,
      "dec": 0,
      "comma": false,
      "imp": 17390
@@ -34,12 +34,12 @@
   },
   "2": {
    "kind": "u",
-   "text": "$203",
+   "text": "$199",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 203,
+     "v": 199,
      "dec": 0,
      "comma": false,
      "imp": 17390
@@ -57,12 +57,12 @@
   },
   "3": {
    "kind": "u",
-   "text": "$203",
+   "text": "$199",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 203,
+     "v": 199,
      "dec": 0,
      "comma": false,
      "imp": 17390
@@ -111,7 +111,7 @@
   },
   "5": {
    "kind": "u",
-   "text": "$75–138",
+   "text": "$75–136",
    "tpl": "${0}–{1}",
    "parts": [
     {
@@ -123,7 +123,7 @@
     },
     {
      "side": "usd",
-     "v": 138,
+     "v": 136,
      "dec": 0,
      "comma": false,
      "imp": 12220
@@ -197,7 +197,7 @@
   },
   "8": {
    "kind": "u",
-   "text": "$25–51",
+   "text": "$25–50",
    "tpl": "${0}–{1}",
    "parts": [
     {
@@ -209,7 +209,7 @@
     },
     {
      "side": "usd",
-     "v": 51,
+     "v": 50,
      "dec": 0,
      "comma": false,
      "imp": 4700
@@ -271,7 +271,7 @@
   },
   "10": {
    "kind": "u",
-   "text": "$20–41",
+   "text": "$20–40",
    "tpl": "${0}–{1}",
    "parts": [
     {
@@ -283,7 +283,7 @@
     },
     {
      "side": "usd",
-     "v": 41,
+     "v": 40,
      "dec": 0,
      "comma": false,
      "imp": 3760
@@ -499,7 +499,7 @@
   },
   "16": {
    "kind": "u",
-   "text": "$75–138",
+   "text": "$75–136",
    "tpl": "${0}–{1}",
    "parts": [
     {
@@ -511,7 +511,7 @@
     },
     {
      "side": "usd",
-     "v": 138,
+     "v": 136,
      "dec": 0,
      "comma": false,
      "imp": 12220
@@ -536,7 +536,7 @@
   },
   "17": {
    "kind": "lu",
-   "text": "₹155 ($1.68)",
+   "text": "₹155 ($1.66)",
    "tpl": "₹{0} (${1})",
    "parts": [
     {
@@ -547,7 +547,7 @@
     },
     {
      "side": "usd",
-     "v": 1.68,
+     "v": 1.66,
      "dec": 2,
      "comma": false
     }
@@ -558,7 +558,7 @@
   },
   "18": {
    "kind": "lu",
-   "text": "₹259 ($2.81)",
+   "text": "₹259 ($2.77)",
    "tpl": "₹{0} (${1})",
    "parts": [
     {
@@ -569,7 +569,7 @@
     },
     {
      "side": "usd",
-     "v": 2.81,
+     "v": 2.77,
      "dec": 2,
      "comma": false
     }
@@ -580,7 +580,7 @@
   },
   "19": {
    "kind": "lu",
-   "text": "₹111 ($1.20)",
+   "text": "₹111 ($1.19)",
    "tpl": "₹{0} (${1})",
    "parts": [
     {
@@ -591,7 +591,7 @@
     },
     {
      "side": "usd",
-     "v": 1.2,
+     "v": 1.19,
      "dec": 2,
      "comma": false
     }
@@ -658,7 +658,7 @@
   },
   "23": {
    "kind": "lu",
-   "text": "₹64 ($0.69–0.69)",
+   "text": "₹64 ($0.68–0.68)",
    "tpl": "₹{0} (${1}–{2})",
    "parts": [
     {
@@ -669,13 +669,13 @@
     },
     {
      "side": "usd",
-     "v": 0.69,
+     "v": 0.68,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 0.69,
+     "v": 0.68,
      "dec": 2,
      "comma": false
     }
@@ -765,7 +765,7 @@
   },
   "28": {
    "kind": "u",
-   "text": "$18–30",
+   "text": "$18–29",
    "tpl": "${0}–{1}",
    "parts": [
     {
@@ -777,7 +777,7 @@
     },
     {
      "side": "usd",
-     "v": 30,
+     "v": 29,
      "dec": 0,
      "comma": false,
      "imp": 2726
@@ -851,19 +851,19 @@
   },
   "32": {
    "kind": "u",
-   "text": "$61–153",
+   "text": "$60–151",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 61,
+     "v": 60,
      "dec": 0,
      "comma": false,
      "imp": 5640
     },
     {
      "side": "usd",
-     "v": 153,
+     "v": 151,
      "dec": 0,
      "comma": false,
      "imp": 14100
@@ -888,19 +888,19 @@
   },
   "33": {
    "kind": "u",
-   "text": "$153–306",
+   "text": "$151–302",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 153,
+     "v": 151,
      "dec": 0,
      "comma": false,
      "imp": 14100
     },
     {
      "side": "usd",
-     "v": 306,
+     "v": 302,
      "dec": 0,
      "comma": false,
      "imp": 28200
@@ -925,19 +925,19 @@
   },
   "34": {
    "kind": "u",
-   "text": "$43–86",
+   "text": "$42–84",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 43,
+     "v": 42,
      "dec": 0,
      "comma": false,
      "imp": 3948
     },
     {
      "side": "usd",
-     "v": 86,
+     "v": 84,
      "dec": 0,
      "comma": false,
      "imp": 7896
@@ -962,19 +962,19 @@
   },
   "35": {
    "kind": "u",
-   "text": "$143–285",
+   "text": "$141–281",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 143,
+     "v": 141,
      "dec": 0,
      "comma": false,
      "imp": 13160
     },
     {
      "side": "usd",
-     "v": 285,
+     "v": 281,
      "dec": 0,
      "comma": false,
      "imp": 26320
@@ -999,19 +999,19 @@
   },
   "36": {
    "kind": "u",
-   "text": "$37–80",
+   "text": "$36–78",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 37,
+     "v": 36,
      "dec": 0,
      "comma": false,
      "imp": 3384
     },
     {
      "side": "usd",
-     "v": 80,
+     "v": 78,
      "dec": 0,
      "comma": false,
      "imp": 7332
@@ -1036,19 +1036,19 @@
   },
   "37": {
    "kind": "u",
-   "text": "$95–168",
+   "text": "$93–166",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 95,
+     "v": 93,
      "dec": 0,
      "comma": false,
      "imp": 8742
     },
     {
      "side": "usd",
-     "v": 168,
+     "v": 166,
      "dec": 0,
      "comma": false,
      "imp": 15510
@@ -1073,19 +1073,19 @@
   },
   "38": {
    "kind": "u",
-   "text": "$62–78",
+   "text": "$61–77",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 62,
+     "v": 61,
      "dec": 0,
      "comma": false,
      "imp": 5715.78
     },
     {
      "side": "usd",
-     "v": 78,
+     "v": 77,
      "dec": 0,
      "comma": false,
      "imp": 7190.82
@@ -1113,19 +1113,19 @@
   },
   "39": {
    "kind": "u",
-   "text": "$116–157",
+   "text": "$114–155",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 116,
+     "v": 114,
      "dec": 0,
      "comma": false,
      "imp": 10694.039999999999
     },
     {
      "side": "usd",
-     "v": 157,
+     "v": 155,
      "dec": 0,
      "comma": false,
      "imp": 14473.829999999998
@@ -1153,19 +1153,19 @@
   },
   "40": {
    "kind": "u",
-   "text": "$203–397",
+   "text": "$199–390",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 203,
+     "v": 199,
      "dec": 0,
      "comma": false,
      "imp": 17390
     },
     {
      "side": "usd",
-     "v": 397,
+     "v": 390,
      "dec": 0,
      "comma": false,
      "imp": 35250
@@ -1190,19 +1190,19 @@
   },
   "41": {
    "kind": "u",
-   "text": "$507–916",
+   "text": "$499–904",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 507,
+     "v": 499,
      "dec": 0,
      "comma": false,
      "imp": 45590
     },
     {
      "side": "usd",
-     "v": 916,
+     "v": 904,
      "dec": 0,
      "comma": false,
      "imp": 83190
@@ -1947,19 +1947,19 @@
   },
   "74": {
    "kind": "u",
-   "text": "$203–397",
+   "text": "$199–390",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 203,
+     "v": 199,
      "dec": 0,
      "comma": false,
      "imp": 17390
     },
     {
      "side": "usd",
-     "v": 397,
+     "v": 390,
      "dec": 0,
      "comma": false,
      "imp": 35250
@@ -1978,19 +1978,19 @@
   },
   "75": {
    "kind": "u",
-   "text": "$507–916",
+   "text": "$499–904",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 507,
+     "v": 499,
      "dec": 0,
      "comma": false,
      "imp": 45590
     },
     {
      "side": "usd",
-     "v": 916,
+     "v": 904,
      "dec": 0,
      "comma": false,
      "imp": 83190
@@ -2136,7 +2136,7 @@
   },
   "fx": {
    "kind": "fx",
-   "text": "about ₹92 = $1 (the ECB reference rate on 14 December)"
+   "text": "about ₹94 = $1 (the ECB reference rate on 31 December)"
   }
  }
 }

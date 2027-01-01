@@ -3,22 +3,23 @@
  "path": "/romania-trip-cost.html",
  "currency": "RON",
  "fx": {
-  "usdPerLocal": 0.20242914979757085,
-  "text": "about 4.94 lei to $1 (the National Bank of Romania rate on 11 December 2026",
-  "date": "2026-12-12"
+  "usdPerLocal": 0.19788657141726362,
+  "text": "about 5.05 lei to $1 (the ECB reference rate on 31 December)",
+  "date": "2026-12-31"
  },
  "checked": "2026-12-12",
  "items": {
   "1": {
    "kind": "u",
-   "text": "$330",
+   "text": "$323",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 330,
+     "v": 323,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1630.2
     }
    ],
    "where": "description",
@@ -27,14 +28,15 @@
   },
   "2": {
    "kind": "u",
-   "text": "$49",
+   "text": "$48",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 49,
+     "v": 48,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 242.06
     }
    ],
    "where": "body",
@@ -43,14 +45,15 @@
   },
   "3": {
    "kind": "u",
-   "text": "$92",
+   "text": "$90",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 92,
+     "v": 90,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 454.48
     }
    ],
    "where": "body",
@@ -66,13 +69,15 @@
      "side": "usd",
      "v": 11,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 54.34
     },
     {
      "side": "usd",
      "v": 16,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 79.04
     }
    ],
    "where": "body",
@@ -94,20 +99,22 @@
   },
   "5": {
    "kind": "u",
-   "text": "$25–35",
+   "text": "$24–34",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 25,
+     "v": 24,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 123.5
     },
     {
      "side": "usd",
-     "v": 35,
+     "v": 34,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 172.9
     }
    ],
    "where": "body",
@@ -136,7 +143,8 @@
      "side": "usd",
      "v": 15,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 74.10000000000001
     }
    ],
    "where": "body",
@@ -158,14 +166,15 @@
   },
   "7": {
    "kind": "u",
-   "text": "$35",
+   "text": "$34",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 35,
+     "v": 34,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 172.9
     }
    ],
    "where": "body",
@@ -194,7 +203,8 @@
      "side": "usd",
      "v": 11,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 54.34
     }
    ],
    "where": "body",
@@ -223,7 +233,8 @@
      "side": "usd",
      "v": 14,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 69.16
     }
    ],
    "where": "body",
@@ -252,7 +263,8 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 49.4
     }
    ],
    "where": "body",
@@ -281,7 +293,8 @@
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 64.22
     }
    ],
    "where": "body",
@@ -310,7 +323,8 @@
      "side": "usd",
      "v": 49,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 242.06
     }
    ],
    "where": "body",
@@ -332,14 +346,15 @@
   },
   "13": {
    "kind": "u",
-   "text": "$92",
+   "text": "$85",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 92,
+     "v": 85,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 454.48
     }
    ],
    "where": "body",
@@ -368,7 +383,8 @@
      "side": "usd",
      "v": 11,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 54.34
     }
    ],
    "where": "body",
@@ -384,7 +400,8 @@
      "side": "usd",
      "v": 14,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 69.16
     }
    ],
    "where": "body",
@@ -393,7 +410,7 @@
   },
   "16": {
    "kind": "lu",
-   "text": "250–350 lei ($51–71)",
+   "text": "250–350 lei ($49–69)",
    "tpl": "{0}–{1} lei (${2}–{3})",
    "parts": [
     {
@@ -410,13 +427,13 @@
     },
     {
      "side": "usd",
-     "v": 51,
+     "v": 49,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 71,
+     "v": 69,
      "dec": 0,
      "comma": false
     }
@@ -427,7 +444,7 @@
   },
   "17": {
    "kind": "lu",
-   "text": "42 lei ($9)",
+   "text": "42 lei ($8)",
    "tpl": "{0} lei (${1})",
    "parts": [
     {
@@ -438,7 +455,7 @@
     },
     {
      "side": "usd",
-     "v": 9,
+     "v": 8,
      "dec": 0,
      "comma": false
     }
@@ -456,13 +473,15 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 24.7
     },
     {
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 49.4
     }
    ],
    "where": "body",
@@ -471,20 +490,22 @@
   },
   "19": {
    "kind": "u",
-   "text": "$43–65",
+   "text": "$42–64",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 43,
+     "v": 42,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 212.42000000000002
     },
     {
      "side": "usd",
-     "v": 65,
+     "v": 64,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 321.1
     }
    ],
    "where": "body",
@@ -493,14 +514,15 @@
   },
   "20": {
    "kind": "u",
-   "text": "$38",
+   "text": "$37",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 38,
+     "v": 37,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 187.72
     }
    ],
    "where": "body",
@@ -509,14 +531,15 @@
   },
   "21": {
    "kind": "u",
-   "text": "$78",
+   "text": "$76",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 78,
+     "v": 76,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 385.32
     }
    ],
    "where": "body",
@@ -538,14 +561,15 @@
   },
   "22": {
    "kind": "u",
-   "text": "$180",
+   "text": "$176",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 180,
+     "v": 176,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 889.2
     }
    ],
    "where": "body",
@@ -567,14 +591,15 @@
   },
   "23": {
    "kind": "u",
-   "text": "$105",
+   "text": "$103",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 105,
+     "v": 103,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 518.7
     }
    ],
    "where": "body",
@@ -596,14 +621,15 @@
   },
   "24": {
    "kind": "u",
-   "text": "$245",
+   "text": "$240",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 245,
+     "v": 240,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1210.3
     }
    ],
    "where": "body",
@@ -625,14 +651,15 @@
   },
   "25": {
    "kind": "u",
-   "text": "$78",
+   "text": "$76",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 78,
+     "v": 76,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 385.32
     }
    ],
    "where": "body",
@@ -654,14 +681,15 @@
   },
   "26": {
    "kind": "u",
-   "text": "$100",
+   "text": "$98",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 100,
+     "v": 98,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 494
     }
    ],
    "where": "body",
@@ -683,14 +711,15 @@
   },
   "27": {
    "kind": "u",
-   "text": "$67",
+   "text": "$65",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 67,
+     "v": 65,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 330.98
     }
    ],
    "where": "body",
@@ -712,14 +741,15 @@
   },
   "28": {
    "kind": "u",
-   "text": "$88",
+   "text": "$86",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 88,
+     "v": 86,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 434.72
     }
    ],
    "where": "body",
@@ -741,14 +771,15 @@
   },
   "29": {
    "kind": "u",
-   "text": "$330",
+   "text": "$320",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 330,
+     "v": 320,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1630.2
     }
    ],
    "where": "body",
@@ -770,14 +801,15 @@
   },
   "30": {
    "kind": "u",
-   "text": "$615",
+   "text": "$600",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 615,
+     "v": 600,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3038.1
     }
    ],
    "where": "body",
@@ -822,7 +854,8 @@
      "side": "usd",
      "v": 1,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4.94
     }
    ],
    "where": "body",
@@ -838,7 +871,8 @@
      "side": "usd",
      "v": 17,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 83.98
     }
    ],
    "where": "body",
@@ -867,7 +901,8 @@
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 98.8
     }
    ],
    "where": "body",
@@ -896,7 +931,8 @@
      "side": "usd",
      "v": 6,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 29.64
     }
    ],
    "where": "body",
@@ -925,13 +961,15 @@
      "side": "usd",
      "v": 14,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 69.16
     },
     {
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 98.8
     }
    ],
    "where": "body",
@@ -960,7 +998,8 @@
      "side": "usd",
      "v": 6,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 29.64
     }
    ],
    "where": "body",
@@ -989,7 +1028,8 @@
      "side": "usd",
      "v": 9,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 44.46
     }
    ],
    "where": "body",
@@ -1018,7 +1058,8 @@
      "side": "usd",
      "v": 4,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 19.76
     }
    ],
    "where": "body",
@@ -1283,7 +1324,8 @@
      "side": "usd",
      "v": 6,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 29.64
     }
    ],
    "where": "body",
@@ -1343,7 +1385,8 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 49.4
     }
    ],
    "where": "body",
@@ -1446,7 +1489,7 @@
   },
   "59": {
    "kind": "lu",
-   "text": "93 lei ($19)",
+   "text": "93 lei ($18)",
    "tpl": "{0} lei (${1})",
    "parts": [
     {
@@ -1457,7 +1500,7 @@
     },
     {
      "side": "usd",
-     "v": 19,
+     "v": 18,
      "dec": 0,
      "comma": false
     }
@@ -1619,7 +1662,8 @@
      "side": "usd",
      "v": 15,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 74.10000000000001
     }
    ],
    "where": "body",
@@ -1635,7 +1679,8 @@
      "side": "usd",
      "v": 18,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 88.92
     }
    ],
    "where": "body",
@@ -1651,7 +1696,8 @@
      "side": "usd",
      "v": 22,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 108.68
     }
    ],
    "where": "body",
@@ -1661,14 +1707,15 @@
   },
   "69": {
    "kind": "u",
-   "text": "$330",
+   "text": "$323",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 330,
+     "v": 323,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1630.2
     }
    ],
    "where": "body",
@@ -1677,14 +1724,15 @@
   },
   "70": {
    "kind": "u",
-   "text": "$615",
+   "text": "$601",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 615,
+     "v": 601,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3038.1
     }
    ],
    "where": "body",
@@ -1700,7 +1748,8 @@
      "side": "usd",
      "v": 11,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 54.34
     }
    ],
    "where": "body",
@@ -1709,7 +1758,7 @@
   },
   "72": {
    "kind": "lu",
-   "text": "42 lei ($9)",
+   "text": "42 lei ($8)",
    "tpl": "{0} lei (${1})",
    "parts": [
     {
@@ -1720,7 +1769,7 @@
     },
     {
      "side": "usd",
-     "v": 9,
+     "v": 8,
      "dec": 0,
      "comma": false
     }
@@ -1787,7 +1836,7 @@
   },
   "76": {
    "kind": "lu",
-   "text": "93 lei ($19)",
+   "text": "93 lei ($18)",
    "tpl": "{0} lei (${1})",
    "parts": [
     {
@@ -1798,7 +1847,7 @@
     },
     {
      "side": "usd",
-     "v": 19,
+     "v": 18,
      "dec": 0,
      "comma": false
     }
@@ -1835,7 +1884,7 @@
   },
   "fx": {
    "kind": "fx",
-   "text": "about 4.94 lei to $1 (the National Bank of Romania rate on 11 December 2026"
+   "text": "about 5.05 lei to $1 (the ECB reference rate on 31 December)"
   }
  }
 }

@@ -3,22 +3,23 @@
  "path": "/nepal-trip-cost.html",
  "currency": "NPR",
  "fx": {
-  "usdPerLocal": 0.006756756756756757,
-  "text": "about NPR 148 = $1 (the rupee traded near 148 to the dollar in early December 2026)",
-  "date": "2026-12-09"
+  "usdPerLocal": 0.0066754348057811615,
+  "text": "about NPR 150 = $1 (the reference rate on 31 December)",
+  "date": "2026-12-31"
  },
  "checked": "2026-12-09",
  "items": {
   "1": {
    "kind": "u",
-   "text": "$190",
+   "text": "$188",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 190,
+     "v": 188,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 28120
     }
    ],
    "where": "title",
@@ -33,14 +34,15 @@
   },
   "2": {
    "kind": "u",
-   "text": "$190",
+   "text": "$188",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 190,
+     "v": 188,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 28120
     }
    ],
    "where": "seoTitle",
@@ -55,14 +57,15 @@
   },
   "3": {
    "kind": "u",
-   "text": "$190",
+   "text": "$188",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 190,
+     "v": 188,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 28120
     }
    ],
    "where": "description",
@@ -78,7 +81,8 @@
      "side": "usd",
      "v": 27,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3996
     }
    ],
    "where": "body",
@@ -87,14 +91,15 @@
   },
   "5": {
    "kind": "u",
-   "text": "$67",
+   "text": "$66",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 67,
+     "v": 66,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 9916
     }
    ],
    "where": "body",
@@ -110,7 +115,8 @@
      "side": "usd",
      "v": 57,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 8436
     }
    ],
    "where": "body",
@@ -127,7 +133,8 @@
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1184
     }
    ],
    "where": "body",
@@ -156,7 +163,8 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3700
     }
    ],
    "where": "body",
@@ -185,7 +193,8 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1480
     }
    ],
    "where": "body",
@@ -214,7 +223,8 @@
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2960
     }
    ],
    "where": "body",
@@ -243,7 +253,8 @@
      "side": "usd",
      "v": 4,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 592
     }
    ],
    "where": "body",
@@ -272,7 +283,8 @@
      "side": "usd",
      "v": 11,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1628
     }
    ],
    "where": "body",
@@ -301,7 +313,8 @@
      "side": "usd",
      "v": 6,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 888
     }
    ],
    "where": "body",
@@ -330,7 +343,8 @@
      "side": "usd",
      "v": 14,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2072
     }
    ],
    "where": "body",
@@ -359,7 +373,8 @@
      "side": "usd",
      "v": 27,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3996
     }
    ],
    "where": "body",
@@ -388,7 +403,8 @@
      "side": "usd",
      "v": 67,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 9916
     }
    ],
    "where": "body",
@@ -417,7 +433,8 @@
      "side": "usd",
      "v": 1,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 148
     }
    ],
    "where": "body",
@@ -433,7 +450,8 @@
      "side": "usd",
      "v": 3,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 444
     }
    ],
    "where": "body",
@@ -449,7 +467,8 @@
      "side": "usd",
      "v": 30,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4440
     }
    ],
    "where": "body",
@@ -466,7 +485,8 @@
      "side": "usd",
      "v": 50,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 7400
     }
    ],
    "where": "body",
@@ -483,7 +503,8 @@
      "side": "usd",
      "v": 125,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 18500
     }
    ],
    "where": "body",
@@ -493,14 +514,15 @@
   },
   "22": {
    "kind": "u",
-   "text": "$48",
+   "text": "$47",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 48,
+     "v": 47,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 7104
     }
    ],
    "where": "body",
@@ -522,14 +544,15 @@
   },
   "23": {
    "kind": "u",
-   "text": "$150",
+   "text": "$148",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 150,
+     "v": 148,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 22200
     }
    ],
    "where": "body",
@@ -551,14 +574,15 @@
   },
   "24": {
    "kind": "u",
-   "text": "$70",
+   "text": "$69",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 70,
+     "v": 69,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 10360
     }
    ],
    "where": "body",
@@ -580,14 +604,15 @@
   },
   "25": {
    "kind": "u",
-   "text": "$140",
+   "text": "$138",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 140,
+     "v": 138,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 20720
     }
    ],
    "where": "body",
@@ -616,7 +641,8 @@
      "side": "usd",
      "v": 31,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4588
     }
    ],
    "where": "body",
@@ -638,14 +664,15 @@
   },
   "27": {
    "kind": "u",
-   "text": "$80",
+   "text": "$79",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 80,
+     "v": 79,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 11840
     }
    ],
    "where": "body",
@@ -674,7 +701,8 @@
      "side": "usd",
      "v": 41,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 6068
     }
    ],
    "where": "body",
@@ -696,14 +724,15 @@
   },
   "29": {
    "kind": "u",
-   "text": "$98",
+   "text": "$97",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 98,
+     "v": 97,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 14504
     }
    ],
    "where": "body",
@@ -725,14 +754,15 @@
   },
   "30": {
    "kind": "u",
-   "text": "$190",
+   "text": "$188",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 190,
+     "v": 188,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 28120
     }
    ],
    "where": "body",
@@ -754,14 +784,15 @@
   },
   "31": {
    "kind": "u",
-   "text": "$468",
+   "text": "$462",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 468,
+     "v": 462,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 69264
     }
    ],
    "where": "body",
@@ -806,7 +837,8 @@
      "side": "usd",
      "v": 1,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 148
     }
    ],
    "where": "body",
@@ -822,7 +854,8 @@
      "side": "usd",
      "v": 7,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1036
     }
    ],
    "where": "body",
@@ -851,7 +884,8 @@
      "side": "usd",
      "v": 1,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 148
     }
    ],
    "where": "body",
@@ -880,7 +914,8 @@
      "side": "usd",
      "v": 7,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1036
     }
    ],
    "where": "body",
@@ -909,7 +944,8 @@
      "side": "usd",
      "v": 3,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 444
     }
    ],
    "where": "body",
@@ -938,7 +974,8 @@
      "side": "usd",
      "v": 7,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1036
     }
    ],
    "where": "body",
@@ -967,7 +1004,8 @@
      "side": "usd",
      "v": 12,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1776
     }
    ],
    "where": "body",
@@ -996,7 +1034,8 @@
      "side": "usd",
      "v": 3,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 444
     }
    ],
    "where": "body",
@@ -1034,7 +1073,7 @@
   },
   "42": {
    "kind": "lu",
-   "text": "NPR 2,000 (about $14)",
+   "text": "NPR 2,000 (about $13)",
    "tpl": "NPR {0} (about ${1})",
    "parts": [
     {
@@ -1045,7 +1084,7 @@
     },
     {
      "side": "usd",
-     "v": 14,
+     "v": 13,
      "dec": 0,
      "comma": false
     }
@@ -1063,7 +1102,8 @@
      "side": "usd",
      "v": 7,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1036
     }
    ],
    "where": "body",
@@ -1079,7 +1119,8 @@
      "side": "usd",
      "v": 1,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 148
     }
    ],
    "where": "body",
@@ -1095,7 +1136,8 @@
      "side": "usd",
      "v": 7,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1036
     }
    ],
    "where": "body",
@@ -1111,7 +1153,8 @@
      "side": "usd",
      "v": 3,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 444
     }
    ],
    "where": "body",
@@ -1127,7 +1170,8 @@
      "side": "usd",
      "v": 7,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1036
     }
    ],
    "where": "body",
@@ -1143,7 +1187,8 @@
      "side": "usd",
      "v": 12,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1776
     }
    ],
    "where": "body",
@@ -1159,13 +1204,15 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 740
     },
     {
      "side": "usd",
      "v": 9,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1332
     }
    ],
    "where": "body",
@@ -1181,7 +1228,8 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3700
     }
    ],
    "where": "body",
@@ -1197,13 +1245,15 @@
      "side": "usd",
      "v": 3,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 444
     },
     {
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 740
     }
    ],
    "where": "body",
@@ -1228,14 +1278,15 @@
   },
   "53": {
    "kind": "u",
-   "text": "$57",
+   "text": "$56",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 57,
+     "v": 56,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 8436
     }
    ],
    "where": "body",
@@ -1267,7 +1318,8 @@
      "side": "usd",
      "v": 15,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2220
     }
    ],
    "where": "body",
@@ -1283,13 +1335,15 @@
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2960
     },
     {
      "side": "usd",
      "v": 30,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4440
     }
    ],
    "where": "body",
@@ -1321,7 +1375,8 @@
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2960
     }
    ],
    "where": "body",
@@ -1330,14 +1385,15 @@
   },
   "59": {
    "kind": "u",
-   "text": "$190",
+   "text": "$188",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 190,
+     "v": 188,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 28120
     }
    ],
    "where": "body",
@@ -1346,14 +1402,15 @@
   },
   "60": {
    "kind": "u",
-   "text": "$468",
+   "text": "$462",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 468,
+     "v": 462,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 69264
     }
    ],
    "where": "body",
@@ -1369,7 +1426,8 @@
      "side": "usd",
      "v": 37,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 5476
     }
    ],
    "where": "body",
@@ -1385,7 +1443,8 @@
      "side": "usd",
      "v": 30,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4440
     }
    ],
    "where": "body",
@@ -1402,7 +1461,8 @@
      "side": "usd",
      "v": 50,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 7400
     }
    ],
    "where": "body",
@@ -1419,7 +1479,8 @@
      "side": "usd",
      "v": 125,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 18500
     }
    ],
    "where": "body",
@@ -1436,13 +1497,15 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 740
     },
     {
      "side": "usd",
      "v": 9,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1332
     }
    ],
    "where": "body",
@@ -1458,7 +1521,8 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3700
     }
    ],
    "where": "body",
@@ -1471,7 +1535,7 @@
   },
   "fx": {
    "kind": "fx",
-   "text": "about NPR 148 = $1 (the rupee traded near 148 to the dollar in early December 2026)"
+   "text": "about NPR 150 = $1 (the reference rate on 31 December)"
   }
  }
 }

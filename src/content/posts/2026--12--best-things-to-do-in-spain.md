@@ -3,7 +3,7 @@ title: "Best Things to Do in Spain: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Spain 2027: Real Prices, Ranked"
 description: "The best things to do in Spain ranked by value, with real ticket prices, free hours, a one-day Madrid route and the mistakes that cost money."
 pubDate: "2026-12-28T12:00:00Z"
-updatedDate: "2026-12-30T07:48:00Z"
+updatedDate: "2027-01-01T12:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/best-things-to-do-in-spain.html"
 heroImage: "/images/spain-sagrada-familia-exterior.jpg"

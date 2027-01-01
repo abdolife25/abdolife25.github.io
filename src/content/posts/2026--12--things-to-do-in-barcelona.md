@@ -3,7 +3,7 @@ title: "Things to Do in Barcelona: What Is Worth Your Money and What Is Not"
 seoTitle: "Free Things to Do in Barcelona and What to Pay For (2027)"
 description: "Free things to do in Barcelona, free museum hours, and which Gaudí tickets are worth it, with 2027 prices in USD and a one-day route."
 pubDate: "2026-12-29T08:30:00Z"
-updatedDate: "2026-12-30T07:48:00Z"
+updatedDate: "2027-01-01T12:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/things-to-do-in-barcelona.html"
 heroImage: "/images/barcelona-sagrada-familia-spires.jpg"

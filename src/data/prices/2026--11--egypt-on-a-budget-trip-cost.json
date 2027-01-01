@@ -3,20 +3,20 @@
  "path": "/egypt-trip-cost.html",
  "currency": "EGP",
  "fx": {
-  "usdPerLocal": 0.018518518518518517,
-  "text": "about EGP 54 = $1 (the pound moved between about 53.7 and 55 to the dollar in recent weeks, so Egyptian-pound prices can shift in dollar terms)",
-  "date": "2026-11-18"
+  "usdPerLocal": 0.01873978400674872,
+  "text": "about EGP 53.4 = $1 (the reference rate on 31 December)",
+  "date": "2026-12-31"
  },
  "checked": "2026-12-15",
  "items": {
   "1": {
    "kind": "u",
-   "text": "$490",
+   "text": "$495",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 490,
+     "v": 495,
      "dec": 0,
      "comma": false,
      "imp": 26460
@@ -34,12 +34,12 @@
   },
   "2": {
    "kind": "u",
-   "text": "$490",
+   "text": "$495",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 490,
+     "v": 495,
      "dec": 0,
      "comma": false,
      "imp": 26460
@@ -57,12 +57,12 @@
   },
   "3": {
    "kind": "u",
-   "text": "$490",
+   "text": "$495",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 490,
+     "v": 495,
      "dec": 0,
      "comma": false,
      "imp": 26460
@@ -111,19 +111,19 @@
   },
   "5": {
    "kind": "u",
-   "text": "$95–180",
+   "text": "$94–181",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 95,
+     "v": 94,
      "dec": 0,
      "comma": false,
      "imp": 5130
     },
     {
      "side": "usd",
-     "v": 180,
+     "v": 181,
      "dec": 0,
      "comma": false,
      "imp": 9720
@@ -198,7 +198,7 @@
   },
   "8": {
    "kind": "u",
-   "text": "$25–60",
+   "text": "$25–61",
    "tpl": "${0}–{1}",
    "parts": [
     {
@@ -210,7 +210,7 @@
     },
     {
      "side": "usd",
-     "v": 60,
+     "v": 61,
      "dec": 0,
      "comma": false,
      "imp": 3240
@@ -274,7 +274,7 @@
   },
   "10": {
    "kind": "u",
-   "text": "$35–60",
+   "text": "$35–61",
    "tpl": "${0}–{1}",
    "parts": [
     {
@@ -286,7 +286,7 @@
     },
     {
      "side": "usd",
-     "v": 60,
+     "v": 61,
      "dec": 0,
      "comma": false,
      "imp": 3240
@@ -501,19 +501,19 @@
   },
   "16": {
    "kind": "u",
-   "text": "$95–180",
+   "text": "$94–181",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 95,
+     "v": 94,
      "dec": 0,
      "comma": false,
      "imp": 5130
     },
     {
      "side": "usd",
-     "v": 180,
+     "v": 181,
      "dec": 0,
      "comma": false,
      "imp": 9720
@@ -538,12 +538,12 @@
   },
   "17": {
    "kind": "u",
-   "text": "$1.70",
+   "text": "$1.72",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 1.7,
+     "v": 1.72,
      "dec": 2,
      "comma": false,
      "imp": 91.8
@@ -604,12 +604,12 @@
   },
   "20": {
    "kind": "u",
-   "text": "$3.80",
+   "text": "$3.85",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 3.8,
+     "v": 3.85,
      "dec": 2,
      "comma": false,
      "imp": 205.2
@@ -692,7 +692,7 @@
   },
   "24": {
    "kind": "lu",
-   "text": "EGP 10 (under $0.20)",
+   "text": "EGP 10 (under $0.19)",
    "tpl": "EGP {0} (under ${1})",
    "parts": [
     {
@@ -703,7 +703,7 @@
     },
     {
      "side": "usd",
-     "v": 0.2,
+     "v": 0.19,
      "dec": 2,
      "comma": false
     }
@@ -800,19 +800,19 @@
   },
   "28": {
    "kind": "u",
-   "text": "$60–140",
+   "text": "$61–142",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 60,
+     "v": 61,
      "dec": 0,
      "comma": false,
      "imp": 3240
     },
     {
      "side": "usd",
-     "v": 140,
+     "v": 142,
      "dec": 0,
      "comma": false,
      "imp": 7560
@@ -838,19 +838,19 @@
   },
   "29": {
    "kind": "u",
-   "text": "$100–240",
+   "text": "$101–243",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 100,
+     "v": 101,
      "dec": 0,
      "comma": false,
      "imp": 5400
     },
     {
      "side": "usd",
-     "v": 240,
+     "v": 243,
      "dec": 0,
      "comma": false,
      "imp": 12960
@@ -876,19 +876,19 @@
   },
   "30": {
    "kind": "u",
-   "text": "$70–140",
+   "text": "$71–142",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 70,
+     "v": 71,
      "dec": 0,
      "comma": false,
      "imp": 3780
     },
     {
      "side": "usd",
-     "v": 140,
+     "v": 142,
      "dec": 0,
      "comma": false,
      "imp": 7560
@@ -914,19 +914,19 @@
   },
   "31": {
    "kind": "u",
-   "text": "$245–420",
+   "text": "$248–425",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 245,
+     "v": 248,
      "dec": 0,
      "comma": false,
      "imp": 13230
     },
     {
      "side": "usd",
-     "v": 420,
+     "v": 425,
      "dec": 0,
      "comma": false,
      "imp": 22680
@@ -952,19 +952,19 @@
   },
   "32": {
    "kind": "u",
-   "text": "$270–305",
+   "text": "$273–309",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 270,
+     "v": 273,
      "dec": 0,
      "comma": false,
      "imp": 14580
     },
     {
      "side": "usd",
-     "v": 305,
+     "v": 309,
      "dec": 0,
      "comma": false,
      "imp": 16470
@@ -990,19 +990,19 @@
   },
   "33": {
    "kind": "u",
-   "text": "$340–460",
+   "text": "$344–465",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 340,
+     "v": 344,
      "dec": 0,
      "comma": false,
      "imp": 18360
     },
     {
      "side": "usd",
-     "v": 460,
+     "v": 465,
      "dec": 0,
      "comma": false,
      "imp": 24840
@@ -1028,19 +1028,19 @@
   },
   "34": {
    "kind": "u",
-   "text": "$89–137",
+   "text": "$90–139",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 89,
+     "v": 90,
      "dec": 0,
      "comma": false,
      "imp": 4806
     },
     {
      "side": "usd",
-     "v": 137,
+     "v": 139,
      "dec": 0,
      "comma": false,
      "imp": 7398
@@ -1066,19 +1066,19 @@
   },
   "35": {
    "kind": "u",
-   "text": "$185–285",
+   "text": "$187–288",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 185,
+     "v": 187,
      "dec": 0,
      "comma": false,
      "imp": 9990
     },
     {
      "side": "usd",
-     "v": 285,
+     "v": 288,
      "dec": 0,
      "comma": false,
      "imp": 15390
@@ -1104,19 +1104,19 @@
   },
   "36": {
    "kind": "u",
-   "text": "$490–720",
+   "text": "$495–732",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 490,
+     "v": 495,
      "dec": 0,
      "comma": false,
      "imp": 26460
     },
     {
      "side": "usd",
-     "v": 720,
+     "v": 732,
      "dec": 0,
      "comma": false,
      "imp": 38880
@@ -1141,19 +1141,19 @@
   },
   "37": {
    "kind": "u",
-   "text": "$870–1,400",
+   "text": "$880–1,421",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 870,
+     "v": 880,
      "dec": 0,
      "comma": false,
      "imp": 46980
     },
     {
      "side": "usd",
-     "v": 1400,
+     "v": 1421,
      "dec": 0,
      "comma": true,
      "imp": 75600
@@ -1178,12 +1178,12 @@
   },
   "38": {
    "kind": "u",
-   "text": "$110",
+   "text": "$111",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 110,
+     "v": 111,
      "dec": 0,
      "comma": false,
      "imp": 5940
@@ -1196,12 +1196,12 @@
   },
   "39": {
    "kind": "u",
-   "text": "$125",
+   "text": "$126",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 125,
+     "v": 126,
      "dec": 0,
      "comma": false,
      "imp": 6750
@@ -1561,12 +1561,12 @@
   },
   "53": {
    "kind": "u",
-   "text": "$130",
+   "text": "$132",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 130,
+     "v": 132,
      "dec": 0,
      "comma": false,
      "imp": 7020
@@ -1818,19 +1818,19 @@
   },
   "67": {
    "kind": "u",
-   "text": "$490–720",
+   "text": "$495–732",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 490,
+     "v": 495,
      "dec": 0,
      "comma": false,
      "imp": 26460
     },
     {
      "side": "usd",
-     "v": 720,
+     "v": 732,
      "dec": 0,
      "comma": false,
      "imp": 38880
@@ -1849,19 +1849,19 @@
   },
   "68": {
    "kind": "u",
-   "text": "$870–1,400",
+   "text": "$880–1,421",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 870,
+     "v": 880,
      "dec": 0,
      "comma": false,
      "imp": 46980
     },
     {
      "side": "usd",
-     "v": 1400,
+     "v": 1421,
      "dec": 0,
      "comma": true,
      "imp": 75600
@@ -1898,12 +1898,12 @@
   },
   "70": {
    "kind": "u",
-   "text": "$110",
+   "text": "$111",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 110,
+     "v": 111,
      "dec": 0,
      "comma": false,
      "imp": 5940
@@ -1916,12 +1916,12 @@
   },
   "71": {
    "kind": "u",
-   "text": "$125",
+   "text": "$126",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 125,
+     "v": 126,
      "dec": 0,
      "comma": false,
      "imp": 6750
@@ -1938,7 +1938,7 @@
   },
   "fx": {
    "kind": "fx",
-   "text": "about EGP 54 = $1 (the pound moved between about 53.7 and 55 to the dollar in recent weeks, so Egyptian-pound prices can shift in dollar terms)"
+   "text": "about EGP 53.4 = $1 (the reference rate on 31 December)"
   }
  }
 }

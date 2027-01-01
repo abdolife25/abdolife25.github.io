@@ -3,9 +3,9 @@
  "path": "/things-to-do-in-bucharest.html",
  "currency": "RON",
  "fx": {
-  "usdPerLocal": 0.20105756278022396,
-  "text": "about 4.97 lei to $1 (the ECB reference rate on 14 December)",
-  "date": "2026-12-14"
+  "usdPerLocal": 0.19788657141726362,
+  "text": "about 5.05 lei to $1 (the ECB reference rate on 31 December)",
+  "date": "2026-12-31"
  },
  "checked": "2026-12-12",
  "items": {
@@ -187,12 +187,12 @@
   },
   "6": {
    "kind": "u",
-   "text": "$34",
+   "text": "$33",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 34,
+     "v": 33,
      "dec": 0,
      "comma": false,
      "imp": 167.28
@@ -266,7 +266,7 @@
   },
   "8": {
    "kind": "lu",
-   "text": "10.50 lei ($2.11)",
+   "text": "10.50 lei ($2.08)",
    "tpl": "{0} lei (${1})",
    "parts": [
     {
@@ -277,7 +277,7 @@
     },
     {
      "side": "usd",
-     "v": 2.11,
+     "v": 2.08,
      "dec": 2,
      "comma": false
     }
@@ -426,12 +426,12 @@
   },
   "15": {
    "kind": "u",
-   "text": "$34",
+   "text": "$33",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 34,
+     "v": 33,
      "dec": 0,
      "comma": false,
      "imp": 167.28
@@ -503,7 +503,7 @@
   },
   "19": {
    "kind": "lu",
-   "text": "3 lei ($0.60)",
+   "text": "3 lei ($0.59)",
    "tpl": "{0} lei (${1})",
    "parts": [
     {
@@ -514,7 +514,7 @@
     },
     {
      "side": "usd",
-     "v": 0.6,
+     "v": 0.59,
      "dec": 2,
      "comma": false
     }
@@ -525,7 +525,7 @@
   },
   "20": {
    "kind": "lu",
-   "text": "8.50 lei ($1.71)",
+   "text": "8.50 lei ($1.68)",
    "tpl": "{0} lei (${1})",
    "parts": [
     {
@@ -536,7 +536,7 @@
     },
     {
      "side": "usd",
-     "v": 1.71,
+     "v": 1.68,
      "dec": 2,
      "comma": false
     }
@@ -547,12 +547,12 @@
   },
   "21": {
    "kind": "u",
-   "text": "$60",
+   "text": "$59",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 60,
+     "v": 59,
      "dec": 0,
      "comma": false,
      "imp": 300.12
@@ -564,12 +564,12 @@
   },
   "22": {
    "kind": "u",
-   "text": "$37–50",
+   "text": "$36–50",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 37,
+     "v": 36,
      "dec": 0,
      "comma": false,
      "imp": 182.04
@@ -700,12 +700,12 @@
   },
   "27": {
    "kind": "u",
-   "text": "$37–50",
+   "text": "$36–50",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 37,
+     "v": 36,
      "dec": 0,
      "comma": false,
      "imp": 182.04
@@ -784,7 +784,7 @@
   },
   "31": {
    "kind": "lu",
-   "text": "7 lei ($1.41)",
+   "text": "7 lei ($1.39)",
    "tpl": "{0} lei (${1})",
    "parts": [
     {
@@ -795,7 +795,7 @@
     },
     {
      "side": "usd",
-     "v": 1.41,
+     "v": 1.39,
      "dec": 2,
      "comma": false
     }
@@ -806,7 +806,7 @@
   },
   "32": {
    "kind": "lu",
-   "text": "3 lei ($0.60)",
+   "text": "3 lei ($0.59)",
    "tpl": "{0} lei (${1})",
    "parts": [
     {
@@ -817,7 +817,7 @@
     },
     {
      "side": "usd",
-     "v": 0.6,
+     "v": 0.59,
      "dec": 2,
      "comma": false
     }
@@ -828,7 +828,7 @@
   },
   "33": {
    "kind": "lu",
-   "text": "8 lei ($1.61)",
+   "text": "8 lei ($1.58)",
    "tpl": "{0} lei (${1})",
    "parts": [
     {
@@ -839,7 +839,7 @@
     },
     {
      "side": "usd",
-     "v": 1.61,
+     "v": 1.58,
      "dec": 2,
      "comma": false
     }
@@ -936,12 +936,12 @@
   },
   "37": {
    "kind": "u",
-   "text": "$30",
+   "text": "$29",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 30,
+     "v": 29,
      "dec": 0,
      "comma": false,
      "imp": 147.6
@@ -996,12 +996,12 @@
   },
   "39": {
    "kind": "u",
-   "text": "$36",
+   "text": "$35",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 36,
+     "v": 35,
      "dec": 0,
      "comma": false,
      "imp": 177.12
@@ -1176,12 +1176,12 @@
   },
   "45": {
    "kind": "u",
-   "text": "$88",
+   "text": "$86",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 88,
+     "v": 86,
      "dec": 0,
      "comma": false,
      "imp": 432.96000000000004
@@ -1206,12 +1206,12 @@
   },
   "46": {
    "kind": "u",
-   "text": "$11.73",
+   "text": "$11.55",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 11.73,
+     "v": 11.55,
      "dec": 2,
      "comma": false,
      "imp": 58.3512
@@ -1223,12 +1223,12 @@
   },
   "47": {
    "kind": "u",
-   "text": "$13.34",
+   "text": "$13.13",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 13.34,
+     "v": 13.13,
      "dec": 2,
      "comma": false,
      "imp": 66.3708
@@ -1240,12 +1240,12 @@
   },
   "48": {
    "kind": "u",
-   "text": "$5.58",
+   "text": "$5.49",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 5.58,
+     "v": 5.49,
      "dec": 2,
      "comma": false,
      "imp": 27.7488
@@ -1301,7 +1301,7 @@
   },
   "51": {
    "kind": "lu",
-   "text": "150–300 lei ($30–60)",
+   "text": "150–300 lei ($30–59)",
    "tpl": "{0}–{1} lei (${2}–{3})",
    "parts": [
     {
@@ -1324,7 +1324,7 @@
     },
     {
      "side": "usd",
-     "v": 60,
+     "v": 59,
      "dec": 0,
      "comma": false
     }
@@ -1413,7 +1413,7 @@
   },
   "55": {
    "kind": "lu",
-   "text": "3 lei ($0.60)",
+   "text": "3 lei ($0.59)",
    "tpl": "{0} lei (${1})",
    "parts": [
     {
@@ -1424,7 +1424,7 @@
     },
     {
      "side": "usd",
-     "v": 0.6,
+     "v": 0.59,
      "dec": 2,
      "comma": false
     }
@@ -1435,12 +1435,12 @@
   },
   "56": {
    "kind": "u",
-   "text": "$37",
+   "text": "$36",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 37,
+     "v": 36,
      "dec": 0,
      "comma": false,
      "imp": 182.04
@@ -1452,12 +1452,12 @@
   },
   "57": {
    "kind": "u",
-   "text": "$87",
+   "text": "$86",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 87,
+     "v": 86,
      "dec": 0,
      "comma": false,
      "imp": 432.96000000000004
@@ -1473,7 +1473,7 @@
   },
   "fx": {
    "kind": "fx",
-   "text": "about 4.97 lei to $1 (the ECB reference rate on 14 December)"
+   "text": "about 5.05 lei to $1 (the ECB reference rate on 31 December)"
   }
  }
 }

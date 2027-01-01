@@ -3,20 +3,20 @@
  "path": "/croatia-villa-rental.html",
  "currency": "EUR",
  "fx": {
-  "usdPerLocal": 1.08,
-  "text": "about €1 = $1.08 (Trading Economics rate for 11 December, with euro prices shown where a villa quotes in euros)",
-  "date": "2026-12-12"
+  "usdPerLocal": 1.0585034877689923,
+  "text": "about €1 = $1.06 (the ECB reference rate on 31 December was 1.0585)",
+  "date": "2026-12-31"
  },
  "checked": "2026-12-12",
  "items": {
   "1": {
    "kind": "ul",
-   "text": "$176 (€163)",
+   "text": "$173 (€163)",
    "tpl": "${0} (€{1})",
    "parts": [
     {
      "side": "usd",
-     "v": 176,
+     "v": 173,
      "dec": 0,
      "comma": false
     },
@@ -33,12 +33,12 @@
   },
   "2": {
    "kind": "ul",
-   "text": "$1,944 (€1,800)",
+   "text": "$1,905 (€1,800)",
    "tpl": "${0} (€{1})",
    "parts": [
     {
      "side": "usd",
-     "v": 1944,
+     "v": 1905,
      "dec": 0,
      "comma": true
     },
@@ -62,13 +62,15 @@
      "side": "usd",
      "v": 78,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 72.22222222222221
     },
     {
      "side": "usd",
      "v": 1480,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1370.3703703703702
     }
    ],
    "where": "body",
@@ -92,7 +94,7 @@
   },
   "4": {
    "kind": "lu",
-   "text": "€270–€830 ($292–$896)",
+   "text": "€270–€830 ($286–$879)",
    "tpl": "€{0}–€{1} (${2}–${3})",
    "parts": [
     {
@@ -109,13 +111,13 @@
     },
     {
      "side": "usd",
-     "v": 292,
+     "v": 286,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 896,
+     "v": 879,
      "dec": 0,
      "comma": false
     }
@@ -140,7 +142,7 @@
   },
   "5": {
    "kind": "lu",
-   "text": "€163–€262 ($176–$283)",
+   "text": "€163–€262 ($173–$277)",
    "tpl": "€{0}–€{1} (${2}–${3})",
    "parts": [
     {
@@ -157,13 +159,13 @@
     },
     {
      "side": "usd",
-     "v": 176,
+     "v": 173,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 283,
+     "v": 277,
      "dec": 0,
      "comma": false
     }
@@ -195,13 +197,15 @@
      "side": "usd",
      "v": 157,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 145.37037037037035
     },
     {
      "side": "usd",
      "v": 531,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 491.66666666666663
     }
    ],
    "where": "body",
@@ -232,13 +236,15 @@
      "side": "usd",
      "v": 388,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 359.25925925925924
     },
     {
      "side": "usd",
      "v": 1682,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1557.4074074074074
     }
    ],
    "where": "body",
@@ -269,13 +275,15 @@
      "side": "usd",
      "v": 416,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 385.18518518518516
     },
     {
      "side": "usd",
      "v": 1192,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1103.7037037037037
     }
    ],
    "where": "body",
@@ -299,7 +307,7 @@
   },
   "9": {
    "kind": "lu",
-   "text": "€270 ($292)",
+   "text": "€270 ($286)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -310,7 +318,7 @@
     },
     {
      "side": "usd",
-     "v": 292,
+     "v": 286,
      "dec": 0,
      "comma": false
     }
@@ -321,7 +329,7 @@
   },
   "10": {
    "kind": "lu",
-   "text": "€830 ($896)",
+   "text": "€830 ($879)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -332,7 +340,7 @@
     },
     {
      "side": "usd",
-     "v": 896,
+     "v": 879,
      "dec": 0,
      "comma": false
     }
@@ -343,7 +351,7 @@
   },
   "11": {
    "kind": "lu",
-   "text": "€489 ($528)",
+   "text": "€489 ($518)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -354,7 +362,7 @@
     },
     {
      "side": "usd",
-     "v": 528,
+     "v": 518,
      "dec": 0,
      "comma": false
     }
@@ -372,7 +380,8 @@
      "side": "usd",
      "v": 392,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 362.96296296296293
     }
    ],
    "where": "body",
@@ -389,7 +398,8 @@
      "side": "usd",
      "v": 674,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 624.074074074074
     }
    ],
    "where": "body",
@@ -406,7 +416,8 @@
      "side": "usd",
      "v": 78,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 72.22222222222221
     }
    ],
    "where": "body",
@@ -423,7 +434,8 @@
      "side": "usd",
      "v": 1480,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1370.3703703703702
     }
    ],
    "where": "body",
@@ -433,320 +445,12 @@
   },
   "16": {
    "kind": "lu",
-   "text": "€267 ($288)",
+   "text": "€267 ($283)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
      "v": 267,
-     "dec": 0,
-     "comma": false
-    },
-    {
-     "side": "usd",
-     "v": 288,
-     "dec": 0,
-     "comma": false
-    }
-   ],
-   "where": "body",
-   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
-   "section": "Two Istrian villas with full season prices"
-  },
-  "17": {
-   "kind": "lu",
-   "text": "€349 ($377)",
-   "tpl": "€{0} (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 349,
-     "dec": 0,
-     "comma": false
-    },
-    {
-     "side": "usd",
-     "v": 377,
-     "dec": 0,
-     "comma": false
-    }
-   ],
-   "where": "body",
-   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
-   "section": "Two Istrian villas with full season prices"
-  },
-  "18": {
-   "kind": "lu",
-   "text": "€426 ($460)",
-   "tpl": "€{0} (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 426,
-     "dec": 0,
-     "comma": false
-    },
-    {
-     "side": "usd",
-     "v": 460,
-     "dec": 0,
-     "comma": false
-    }
-   ],
-   "where": "body",
-   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
-   "section": "Two Istrian villas with full season prices"
-  },
-  "19": {
-   "kind": "lu",
-   "text": "€484 ($523)",
-   "tpl": "€{0} (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 484,
-     "dec": 0,
-     "comma": false
-    },
-    {
-     "side": "usd",
-     "v": 523,
-     "dec": 0,
-     "comma": false
-    }
-   ],
-   "where": "body",
-   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
-   "section": "Two Istrian villas with full season prices"
-  },
-  "20": {
-   "kind": "lu",
-   "text": "€326 ($352)",
-   "tpl": "€{0} (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 326,
-     "dec": 0,
-     "comma": false
-    },
-    {
-     "side": "usd",
-     "v": 352,
-     "dec": 0,
-     "comma": false
-    }
-   ],
-   "where": "body",
-   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
-   "section": "Two Istrian villas with full season prices"
-  },
-  "21": {
-   "kind": "lu",
-   "text": "€400 ($432)",
-   "tpl": "€{0} (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 400,
-     "dec": 0,
-     "comma": false
-    },
-    {
-     "side": "usd",
-     "v": 432,
-     "dec": 0,
-     "comma": false
-    }
-   ],
-   "where": "body",
-   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
-   "section": "Two Istrian villas with full season prices"
-  },
-  "22": {
-   "kind": "lu",
-   "text": "€670 ($724)",
-   "tpl": "€{0} (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 670,
-     "dec": 0,
-     "comma": false
-    },
-    {
-     "side": "usd",
-     "v": 724,
-     "dec": 0,
-     "comma": false
-    }
-   ],
-   "where": "body",
-   "context": "**Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from €670 ($724) a night in winter and October to €1,800 ($1,944) from 4 July to 21 August, with €840 ($907) in late May and September and €1,410 ($1,523) in late June and over Christmas. The minimum stay is 6 night",
-   "section": "Two Istrian villas with full season prices"
-  },
-  "23": {
-   "kind": "lu",
-   "text": "€1,800 ($1,944)",
-   "tpl": "€{0} (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 1800,
-     "dec": 0,
-     "comma": true
-    },
-    {
-     "side": "usd",
-     "v": 1944,
-     "dec": 0,
-     "comma": true
-    }
-   ],
-   "where": "body",
-   "context": "**Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from €670 ($724) a night in winter and October to €1,800 ($1,944) from 4 July to 21 August, with €840 ($907) in late May and September and €1,410 ($1,523) in late June and over Christmas. The minimum stay is 6 night",
-   "section": "Two Istrian villas with full season prices"
-  },
-  "24": {
-   "kind": "lu",
-   "text": "€840 ($907)",
-   "tpl": "€{0} (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 840,
-     "dec": 0,
-     "comma": false
-    },
-    {
-     "side": "usd",
-     "v": 907,
-     "dec": 0,
-     "comma": false
-    }
-   ],
-   "where": "body",
-   "context": "**Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from €670 ($724) a night in winter and October to €1,800 ($1,944) from 4 July to 21 August, with €840 ($907) in late May and September and €1,410 ($1,523) in late June and over Christmas. The minimum stay is 6 night",
-   "section": "Two Istrian villas with full season prices"
-  },
-  "25": {
-   "kind": "lu",
-   "text": "€1,410 ($1,523)",
-   "tpl": "€{0} (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 1410,
-     "dec": 0,
-     "comma": true
-    },
-    {
-     "side": "usd",
-     "v": 1523,
-     "dec": 0,
-     "comma": true
-    }
-   ],
-   "where": "body",
-   "context": "**Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from €670 ($724) a night in winter and October to €1,800 ($1,944) from 4 July to 21 August, with €840 ($907) in late May and September and €1,410 ($1,523) in late June and over Christmas. The minimum stay is 6 night",
-   "section": "Two Istrian villas with full season prices"
-  },
-  "26": {
-   "kind": "lu",
-   "text": "€2,000 ($2,160)",
-   "tpl": "€{0} (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 2000,
-     "dec": 0,
-     "comma": true
-    },
-    {
-     "side": "usd",
-     "v": 2160,
-     "dec": 0,
-     "comma": true
-    }
-   ],
-   "where": "body",
-   "context": "**Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from €670 ($724) a night in winter and October to €1,800 ($1,944) from 4 July to 21 August, with €840 ($907) in late May and September and €1,410 ($1,523) in late June and over Christmas. The minimum stay is 6 night",
-   "section": "Two Istrian villas with full season prices"
-  },
-  "27": {
-   "kind": "lu",
-   "text": "€163 ($176)",
-   "tpl": "€{0} (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 163,
-     "dec": 0,
-     "comma": false
-    },
-    {
-     "side": "usd",
-     "v": 176,
-     "dec": 0,
-     "comma": false
-    }
-   ],
-   "where": "body",
-   "context": "- Country House Rose Alley, Jesenice (Split), sleeps 4: from €163 ($176) a night.",
-   "section": "Villas near Split and Makarska: the cheapest pool villas"
-  },
-  "28": {
-   "kind": "lu",
-   "text": "€231 ($249)",
-   "tpl": "€{0} (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 231,
-     "dec": 0,
-     "comma": false
-    },
-    {
-     "side": "usd",
-     "v": 249,
-     "dec": 0,
-     "comma": false
-    }
-   ],
-   "where": "body",
-   "context": "- Villa Salut la Mer, Dugi Rat (Split), infinity pool, sleeps 6: from €231 ($249).",
-   "section": "Villas near Split and Makarska: the cheapest pool villas"
-  },
-  "29": {
-   "kind": "lu",
-   "text": "€247 ($267)",
-   "tpl": "€{0} (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 247,
-     "dec": 0,
-     "comma": false
-    },
-    {
-     "side": "usd",
-     "v": 267,
-     "dec": 0,
-     "comma": false
-    }
-   ],
-   "where": "body",
-   "context": "- Villa Ernesta, Pula, sleeps 8: from €247 ($267).",
-   "section": "Villas near Split and Makarska: the cheapest pool villas"
-  },
-  "30": {
-   "kind": "lu",
-   "text": "€262 ($283)",
-   "tpl": "€{0} (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 262,
      "dec": 0,
      "comma": false
     },
@@ -758,12 +462,320 @@
     }
    ],
    "where": "body",
+   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "17": {
+   "kind": "lu",
+   "text": "€349 ($369)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 349,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 369,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "18": {
+   "kind": "lu",
+   "text": "€426 ($451)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 426,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 451,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "19": {
+   "kind": "lu",
+   "text": "€484 ($512)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 484,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 512,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "20": {
+   "kind": "lu",
+   "text": "€326 ($345)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 326,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 345,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "21": {
+   "kind": "lu",
+   "text": "€400 ($423)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 400,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 423,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Family Villa in Istria (Harboki, about 25 km from Pula).** Sleeps 8–10 in 4 bedrooms, with a 36 m² private pool and a 2,000 m² garden. Villas Croatia lists it from €267 ($288) a night. Its 2026 table: €349 ($377) in early June, €426 ($460) in late June and late August, €484 ($523) from 11 July to 21 August, and €326 ($352) in early September. Tourist tax, linen, power and parking are included. Y",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€670 ($709)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 670,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 709,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from €670 ($724) a night in winter and October to €1,800 ($1,944) from 4 July to 21 August, with €840 ($907) in late May and September and €1,410 ($1,523) in late June and over Christmas. The minimum stay is 6 night",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "23": {
+   "kind": "lu",
+   "text": "€1,800 ($1,905)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1800,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1905,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from €670 ($724) a night in winter and October to €1,800 ($1,944) from 4 July to 21 August, with €840 ($907) in late May and September and €1,410 ($1,523) in late June and over Christmas. The minimum stay is 6 night",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "24": {
+   "kind": "lu",
+   "text": "€840 ($889)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 840,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 889,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from €670 ($724) a night in winter and October to €1,800 ($1,944) from 4 July to 21 August, with €840 ($907) in late May and September and €1,410 ($1,523) in late June and over Christmas. The minimum stay is 6 night",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "25": {
+   "kind": "lu",
+   "text": "€1,410 ($1,492)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 1410,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 1492,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from €670 ($724) a night in winter and October to €1,800 ($1,944) from 4 July to 21 August, with €840 ($907) in late May and September and €1,410 ($1,523) in late June and over Christmas. The minimum stay is 6 night",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "26": {
+   "kind": "lu",
+   "text": "€2,000 ($2,117)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 2000,
+     "dec": 0,
+     "comma": true
+    },
+    {
+     "side": "usd",
+     "v": 2117,
+     "dec": 0,
+     "comma": true
+    }
+   ],
+   "where": "body",
+   "context": "**Villa Retreat Istria (Vabriga, near Poreč).** A large villa with 6 bedrooms and 6 bathrooms for up to 10 guests, a 45 m² pool, daily cleaning and a house manager. Its 2026 table runs from €670 ($724) a night in winter and October to €1,800 ($1,944) from 4 July to 21 August, with €840 ($907) in late May and September and €1,410 ($1,523) in late June and over Christmas. The minimum stay is 6 night",
+   "section": "Two Istrian villas with full season prices"
+  },
+  "27": {
+   "kind": "lu",
+   "text": "€163 ($173)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 163,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 173,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- Country House Rose Alley, Jesenice (Split), sleeps 4: from €163 ($176) a night.",
+   "section": "Villas near Split and Makarska: the cheapest pool villas"
+  },
+  "28": {
+   "kind": "lu",
+   "text": "€231 ($245)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 231,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 245,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- Villa Salut la Mer, Dugi Rat (Split), infinity pool, sleeps 6: from €231 ($249).",
+   "section": "Villas near Split and Makarska: the cheapest pool villas"
+  },
+  "29": {
+   "kind": "lu",
+   "text": "€247 ($261)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 247,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 261,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "- Villa Ernesta, Pula, sleeps 8: from €247 ($267).",
+   "section": "Villas near Split and Makarska: the cheapest pool villas"
+  },
+  "30": {
+   "kind": "lu",
+   "text": "€262 ($277)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 262,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 277,
+     "dec": 0,
+     "comma": false
+    }
+   ],
+   "where": "body",
    "context": "- Country House Dalmatian Stone, Makarska, sleeps 8: from €262 ($283).",
    "section": "Villas near Split and Makarska: the cheapest pool villas"
   },
   "31": {
    "kind": "lu",
-   "text": "€503 ($543)",
+   "text": "€503 ($532)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -774,7 +786,7 @@
     },
     {
      "side": "usd",
-     "v": 543,
+     "v": 532,
      "dec": 0,
      "comma": false
     }
@@ -792,7 +804,8 @@
      "side": "usd",
      "v": 157,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 145.37037037037035
     }
    ],
    "where": "body",
@@ -809,7 +822,8 @@
      "side": "usd",
      "v": 531,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 491.66666666666663
     }
    ],
    "where": "body",
@@ -826,7 +840,8 @@
      "side": "usd",
      "v": 483,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 447.2222222222222
     }
    ],
    "where": "body",
@@ -843,7 +858,8 @@
      "side": "usd",
      "v": 388,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 359.25925925925924
     }
    ],
    "where": "body",
@@ -860,7 +876,8 @@
      "side": "usd",
      "v": 780,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 722.2222222222222
     }
    ],
    "where": "body",
@@ -877,7 +894,8 @@
      "side": "usd",
      "v": 1055,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 976.8518518518517
     }
    ],
    "where": "body",
@@ -894,7 +912,8 @@
      "side": "usd",
      "v": 1207,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1117.5925925925926
     }
    ],
    "where": "body",
@@ -911,7 +930,8 @@
      "side": "usd",
      "v": 1682,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1557.4074074074074
     }
    ],
    "where": "body",
@@ -928,7 +948,8 @@
      "side": "usd",
      "v": 416,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 385.18518518518516
     }
    ],
    "where": "body",
@@ -945,7 +966,8 @@
      "side": "usd",
      "v": 609,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 563.8888888888888
     }
    ],
    "where": "body",
@@ -962,7 +984,8 @@
      "side": "usd",
      "v": 1056,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 977.7777777777777
     }
    ],
    "where": "body",
@@ -979,7 +1002,8 @@
      "side": "usd",
      "v": 1192,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1103.7037037037037
     }
    ],
    "where": "body",
@@ -989,7 +1013,7 @@
   },
   "44": {
    "kind": "lu",
-   "text": "€400 ($432)",
+   "text": "€400 ($423)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1000,7 +1024,7 @@
     },
     {
      "side": "usd",
-     "v": 432,
+     "v": 423,
      "dec": 0,
      "comma": false
     }
@@ -1011,7 +1035,7 @@
   },
   "45": {
    "kind": "lu",
-   "text": "€2,000 ($2,160)",
+   "text": "€2,000 ($2,117)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1022,7 +1046,7 @@
     },
     {
      "side": "usd",
-     "v": 2160,
+     "v": 2117,
      "dec": 0,
      "comma": true
     }
@@ -1033,7 +1057,7 @@
   },
   "46": {
    "kind": "lu",
-   "text": "€100 ($108)",
+   "text": "€100 ($106)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1044,7 +1068,7 @@
     },
     {
      "side": "usd",
-     "v": 108,
+     "v": 106,
      "dec": 0,
      "comma": false
     }
@@ -1055,7 +1079,7 @@
   },
   "47": {
    "kind": "lu",
-   "text": "€150 ($162)",
+   "text": "€150 ($159)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1066,7 +1090,7 @@
     },
     {
      "side": "usd",
-     "v": 162,
+     "v": 159,
      "dec": 0,
      "comma": false
     }
@@ -1099,7 +1123,7 @@
   },
   "49": {
    "kind": "lu",
-   "text": "€7 ($8)",
+   "text": "€7 ($7)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1110,7 +1134,7 @@
     },
     {
      "side": "usd",
-     "v": 8,
+     "v": 7,
      "dec": 0,
      "comma": false
     }
@@ -1155,7 +1179,7 @@
   },
   "51": {
    "kind": "lu",
-   "text": "€670 ($724)",
+   "text": "€670 ($709)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1166,7 +1190,7 @@
     },
     {
      "side": "usd",
-     "v": 724,
+     "v": 709,
      "dec": 0,
      "comma": false
     }
@@ -1177,7 +1201,7 @@
   },
   "52": {
    "kind": "lu",
-   "text": "€1,800 ($1,944)",
+   "text": "€1,800 ($1,905)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1188,7 +1212,7 @@
     },
     {
      "side": "usd",
-     "v": 1944,
+     "v": 1905,
      "dec": 0,
      "comma": true
     }
@@ -1199,7 +1223,7 @@
   },
   "53": {
    "kind": "lu",
-   "text": "€349 ($377)",
+   "text": "€349 ($369)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1210,7 +1234,7 @@
     },
     {
      "side": "usd",
-     "v": 377,
+     "v": 369,
      "dec": 0,
      "comma": false
     }
@@ -1221,7 +1245,7 @@
   },
   "54": {
    "kind": "lu",
-   "text": "€484 ($523)",
+   "text": "€484 ($512)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1232,7 +1256,7 @@
     },
     {
      "side": "usd",
-     "v": 523,
+     "v": 512,
      "dec": 0,
      "comma": false
     }
@@ -1243,12 +1267,12 @@
   },
   "55": {
    "kind": "ul",
-   "text": "$176 (€163)",
+   "text": "$173 (€163)",
    "tpl": "${0} (€{1})",
    "parts": [
     {
      "side": "usd",
-     "v": 176,
+     "v": 173,
      "dec": 0,
      "comma": false
     },
@@ -1265,7 +1289,7 @@
   },
   "56": {
    "kind": "lu",
-   "text": "€349–€484 ($377–$523)",
+   "text": "€349–€484 ($369–$512)",
    "tpl": "€{0}–€{1} (${2}–${3})",
    "parts": [
     {
@@ -1282,13 +1306,13 @@
     },
     {
      "side": "usd",
-     "v": 377,
+     "v": 369,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 523,
+     "v": 512,
      "dec": 0,
      "comma": false
     }
@@ -1299,7 +1323,7 @@
   },
   "57": {
    "kind": "lu",
-   "text": "€1,800 ($1,944)",
+   "text": "€1,800 ($1,905)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1310,7 +1334,7 @@
     },
     {
      "side": "usd",
-     "v": 1944,
+     "v": 1905,
      "dec": 0,
      "comma": true
     }
@@ -1321,7 +1345,7 @@
   },
   "58": {
    "kind": "lu",
-   "text": "€670 ($724)",
+   "text": "€670 ($709)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1332,7 +1356,7 @@
     },
     {
      "side": "usd",
-     "v": 724,
+     "v": 709,
      "dec": 0,
      "comma": false
     }
@@ -1343,7 +1367,7 @@
   },
   "59": {
    "kind": "lu",
-   "text": "€1,800 ($1,944)",
+   "text": "€1,800 ($1,905)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
@@ -1354,7 +1378,7 @@
     },
     {
      "side": "usd",
-     "v": 1944,
+     "v": 1905,
      "dec": 0,
      "comma": true
     }
@@ -1369,7 +1393,7 @@
   },
   "fx": {
    "kind": "fx",
-   "text": "about €1 = $1.08 (Trading Economics rate for 11 December, with euro prices shown where a villa quotes in euros)"
+   "text": "about €1 = $1.06 (the ECB reference rate on 31 December was 1.0585)"
   }
  }
 }
