@@ -3,7 +3,7 @@ title: "Where to Stay in Koh Samui and the Gulf Islands on a Budget: Best Areas 
 seoTitle: "Where to Stay in Koh Samui, Koh Phangan and Koh Tao on a Budget"
 description: "Where to stay on Koh Samui, Koh Phangan and Koh Tao on a budget: areas ranked with real hostel prices, ferry fares and the Full Moon Party dates."
 pubDate: "2026-12-22T16:30:00Z"
-updatedDate: "2027-01-01T12:00:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/where-to-stay-koh-samui.html"
 heroImage: "/images/samui-ang-thong.jpg"

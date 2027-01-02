@@ -3,7 +3,7 @@ title: "Things to Do in Oslo 2027: What Is Worth Your Money and What Is Not"
 seoTitle: "Things to Do in Oslo 2027: What Is Worth Your Money"
 description: "Things to do in Oslo in 2027 with checked prices: free Vigeland Park and Opera roof, Munch, Bygdøy museums, Holmenkollen, the Oslo Pass and fjord trips."
 pubDate: "2024-05-17T10:36:00Z"
-updatedDate: "2026-12-30T07:48:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Budget Travel", "Norway", "Europe"]
 path: "/things-to-do-in-oslo.html"
 heroImage: "/images/norway-oslo-vigeland-park.jpg"

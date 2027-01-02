@@ -7,7 +7,7 @@
   "text": "about €1 = $1.0662 (ECB reference rate, 29 December 2026)",
   "date": "2026-12-30"
  },
- "checked": "2026-12-30",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "l",
@@ -23,7 +23,8 @@
    ],
    "where": "description",
    "context": "The best things to do in Greece with real prices: the 16 free-entry days of 2027, Meteora for €5, the cheapest Greek islands and an Athens day route.",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "2": {
    "kind": "lu",
@@ -45,7 +46,8 @@
    ],
    "where": "body",
    "context": "On 16 days in 2027 the €30 ($32) Acropolis ticket costs nothing, and so does every other state ruin in Greece.",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "3": {
    "kind": "l",
@@ -61,7 +63,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Greece on a budget are Athens on foot, the Acropolis (€30, $32), the cliff monasteries of Meteora (€5, $5 each), Delphi (€20, $21) and one cheap island. Naxos, Crete, Samos and Ikaria cost about half as much per day as Santorini or Mykonos. The free-entry days are the first and third Sunday from November to March, plus six dates in the year.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "4": {
    "kind": "u",
@@ -72,12 +75,14 @@
      "side": "usd",
      "v": 32,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 30.013130744700806
     }
    ],
    "where": "body",
    "context": "**The best things to do in Greece on a budget are Athens on foot, the Acropolis (€30, $32), the cliff monasteries of Meteora (€5, $5 each), Delphi (€20, $21) and one cheap island. Naxos, Crete, Samos and Ikaria cost about half as much per day as Santorini or Mykonos. The free-entry days are the first and third Sunday from November to March, plus six dates in the year.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "5": {
    "kind": "l",
@@ -93,7 +98,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Greece on a budget are Athens on foot, the Acropolis (€30, $32), the cliff monasteries of Meteora (€5, $5 each), Delphi (€20, $21) and one cheap island. Naxos, Crete, Samos and Ikaria cost about half as much per day as Santorini or Mykonos. The free-entry days are the first and third Sunday from November to March, plus six dates in the year.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "6": {
    "kind": "u",
@@ -104,12 +110,14 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4.689551678859501
     }
    ],
    "where": "body",
    "context": "**The best things to do in Greece on a budget are Athens on foot, the Acropolis (€30, $32), the cliff monasteries of Meteora (€5, $5 each), Delphi (€20, $21) and one cheap island. Naxos, Crete, Samos and Ikaria cost about half as much per day as Santorini or Mykonos. The free-entry days are the first and third Sunday from November to March, plus six dates in the year.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "7": {
    "kind": "l",
@@ -125,7 +133,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Greece on a budget are Athens on foot, the Acropolis (€30, $32), the cliff monasteries of Meteora (€5, $5 each), Delphi (€20, $21) and one cheap island. Naxos, Crete, Samos and Ikaria cost about half as much per day as Santorini or Mykonos. The free-entry days are the first and third Sunday from November to March, plus six dates in the year.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "u",
@@ -136,12 +145,14 @@
      "side": "usd",
      "v": 21,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 19.696117051209903
     }
    ],
    "where": "body",
    "context": "**The best things to do in Greece on a budget are Athens on foot, the Acropolis (€30, $32), the cliff monasteries of Meteora (€5, $5 each), Delphi (€20, $21) and one cheap island. Naxos, Crete, Samos and Ikaria cost about half as much per day as Santorini or Mykonos. The free-entry days are the first and third Sunday from November to March, plus six dates in the year.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "lu",
@@ -178,7 +189,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
@@ -215,7 +227,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "lu",
@@ -252,7 +265,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "12": {
    "kind": "lu",
@@ -289,7 +303,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "13": {
    "kind": "lu",
@@ -326,7 +341,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "14": {
    "kind": "lu",
@@ -363,7 +379,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "15": {
    "kind": "lu",
@@ -400,7 +417,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "16": {
    "kind": "lu",
@@ -437,7 +455,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "lu",
@@ -459,7 +478,8 @@
    ],
    "where": "body",
    "context": "**2. Meteora.** Six working monasteries on top of stone pillars, some 300 metres above the plain. Each one asks for €5 ($5), in cash, at the door. Two or three are enough. Each closes on a different day, so check before you go. The coach from Athens is €32.50 ($35) one way, and the local bus up to the monasteries is €2 ($2.13). Sleep in Kalambaka: sunset and early morning are the reason to come. S",
-   "section": "The best things to do in Greece, ranked by value"
+   "section": "The best things to do in Greece, ranked by value",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "lu",
@@ -481,7 +501,8 @@
    ],
    "where": "body",
    "context": "**2. Meteora.** Six working monasteries on top of stone pillars, some 300 metres above the plain. Each one asks for €5 ($5), in cash, at the door. Two or three are enough. Each closes on a different day, so check before you go. The coach from Athens is €32.50 ($35) one way, and the local bus up to the monasteries is €2 ($2.13). Sleep in Kalambaka: sunset and early morning are the reason to come. S",
-   "section": "The best things to do in Greece, ranked by value"
+   "section": "The best things to do in Greece, ranked by value",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -525,7 +546,8 @@
    ],
    "where": "body",
    "context": "**3. The Acropolis.** €30 ($32) all year since April 2025, with no winter discount. You choose a time slot, and the 08:00 one is the coolest and the emptiest. The museum below is a separate ticket. If €30 ($32) is too much, look at the list of free days below.",
-   "section": "The best things to do in Greece, ranked by value"
+   "section": "The best things to do in Greece, ranked by value",
+   "checked": "2027-01-02"
   },
   "21": {
    "kind": "lu",
@@ -547,7 +569,8 @@
    ],
    "where": "body",
    "context": "**3. The Acropolis.** €30 ($32) all year since April 2025, with no winter discount. You choose a time slot, and the 08:00 one is the coolest and the emptiest. The museum below is a separate ticket. If €30 ($32) is too much, look at the list of free days below.",
-   "section": "The best things to do in Greece, ranked by value"
+   "section": "The best things to do in Greece, ranked by value",
+   "checked": "2027-01-02"
   },
   "22": {
    "kind": "lu",
@@ -569,7 +592,8 @@
    ],
    "where": "body",
    "context": "**4. Naxos.** The best cheap island for a first trip. Long free beaches at Agios Prokopios and Plaka, mountain villages, and food grown on the island. The slow Blue Star boat takes five to seven hours from Piraeus and starts at about €42 ($45). Compare [rooms on Naxos](/go/h/naxos.html?s=best-things-to-do-in-greece-sleep) (Booking.com) before you book the ferry.",
-   "section": "The best things to do in Greece, ranked by value"
+   "section": "The best things to do in Greece, ranked by value",
+   "checked": "2027-01-02"
   },
   "23": {
    "kind": "lu",
@@ -591,7 +615,10 @@
    ],
    "where": "body",
    "context": "**5. Santorini, the cheap way.** The cliff path from Fira to Oia is about 10 km and free, and it is better than any viewpoint you pay for. Buses cost about €2 ($2.13) a ride. Sleep in Perissa, Kamari or Karterados, not in Oia.",
-   "section": "The best things to do in Greece, ranked by value"
+   "section": "The best things to do in Greece, ranked by value",
+   "source": "https://discovercyclades.gr/blog/santorini-public-transport",
+   "checked": "2027-01-02",
+   "note": "KTEL Santorini fare table (19 May 2026): Fira–Oia €2.20"
   },
   "24": {
    "kind": "lu",
@@ -613,7 +640,8 @@
    ],
    "where": "body",
    "context": "**6. Delphi.** The ancient centre of the world, on a mountain slope above olive groves. One €20 ($21) ticket covers the ruins and the museum. The public bus from Athens takes about three hours and costs around €15 ($16) each way. In winter the site closes at 15:30, so take the first bus.",
-   "section": "The best things to do in Greece, ranked by value"
+   "section": "The best things to do in Greece, ranked by value",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "lu",
@@ -635,7 +663,8 @@
    ],
    "where": "body",
    "context": "**6. Delphi.** The ancient centre of the world, on a mountain slope above olive groves. One €20 ($21) ticket covers the ruins and the museum. The public bus from Athens takes about three hours and costs around €15 ($16) each way. In winter the site closes at 15:30, so take the first bus.",
-   "section": "The best things to do in Greece, ranked by value"
+   "section": "The best things to do in Greece, ranked by value",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -657,7 +686,8 @@
    ],
    "where": "body",
    "context": "**7. Crete and the Samaria Gorge.** A 16 km walk down to the sea, €10 ($11) to enter. It is closed until 9 April 2027, and bad weather can close it on any day. Crete is also the cheapest big island for food, and it has Balos lagoon. The best places are far apart, so [compare a car in Crete](/go/getrentacar.html?s=best-things-to-do-in-greece-car) for two or three days. Base yourself in Chania: [com",
-   "section": "The best things to do in Greece, ranked by value"
+   "section": "The best things to do in Greece, ranked by value",
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "lu",
@@ -679,7 +709,8 @@
    ],
    "where": "body",
    "context": "**8. Nafplio and Mycenae.** Nafplio was the first capital of modern Greece, and its old town and seafront are free. Mycenae and Epidaurus nearby are €20 ($21) each.",
-   "section": "The best things to do in Greece, ranked by value"
+   "section": "The best things to do in Greece, ranked by value",
+   "checked": "2027-01-02"
   },
   "28": {
    "kind": "lu",
@@ -701,7 +732,8 @@
    ],
    "where": "body",
    "context": "**9. Knossos.** The palace behind the Minotaur story. A lot of it was rebuilt in concrete a century ago, so read about it first or it will feel odd. €20 ($21), and the city bus from Heraklion is €1.30 ($1.39) if you buy the ticket before boarding.",
-   "section": "The best things to do in Greece, ranked by value"
+   "section": "The best things to do in Greece, ranked by value",
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "lu",
@@ -723,7 +755,8 @@
    ],
    "where": "body",
    "context": "**9. Knossos.** The palace behind the Minotaur story. A lot of it was rebuilt in concrete a century ago, so read about it first or it will feel odd. €20 ($21), and the city bus from Heraklion is €1.30 ($1.39) if you buy the ticket before boarding.",
-   "section": "The best things to do in Greece, ranked by value"
+   "section": "The best things to do in Greece, ranked by value",
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "lu",
@@ -757,7 +790,8 @@
    ],
    "where": "body",
    "context": "**10. The Temple of Poseidon.** White columns on a cape, open until sunset every day. The public bus takes about two hours and costs €6–9 ($6–10) each way.",
-   "section": "The best things to do in Greece, ranked by value"
+   "section": "The best things to do in Greece, ranked by value",
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "lu",
@@ -1093,7 +1127,8 @@
      "How to get there"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "38": {
    "kind": "lu",
@@ -1163,7 +1198,8 @@
    ],
    "where": "body",
    "context": "- **Ancient Messene.** A whole Greek city with a stadium, €15 ($16) and nearly empty.",
-   "section": "Places most visitors miss"
+   "section": "Places most visitors miss",
+   "checked": "2027-01-02"
   },
   "40": {
    "kind": "lu",
@@ -1235,7 +1271,8 @@
    ],
    "where": "body",
    "context": "Morning: the Acropolis at 08:00 (€30, $32). Late morning: down through Anafiotika and Plaka (free). Lunch: a gyros (€3.50, $3.73). Afternoon: the National Garden and the changing of the guard (free). Sunset: Philopappos Hill (free). Dinner: a taverna main and a drink (about €12, $13). Add two metro rides at €1.20 ($1.28). On a free day, the same route costs about €18 ($19).",
-   "section": "A one-day Athens route for about €48 ($51)"
+   "section": "A one-day Athens route for about €48 ($51)",
+   "checked": "2027-01-02"
   },
   "43": {
    "kind": "u",
@@ -1246,12 +1283,14 @@
      "side": "usd",
      "v": 32,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 30.013130744700806
     }
    ],
    "where": "body",
    "context": "Morning: the Acropolis at 08:00 (€30, $32). Late morning: down through Anafiotika and Plaka (free). Lunch: a gyros (€3.50, $3.73). Afternoon: the National Garden and the changing of the guard (free). Sunset: Philopappos Hill (free). Dinner: a taverna main and a drink (about €12, $13). Add two metro rides at €1.20 ($1.28). On a free day, the same route costs about €18 ($19).",
-   "section": "A one-day Athens route for about €48 ($51)"
+   "section": "A one-day Athens route for about €48 ($51)",
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "l",
@@ -1267,7 +1306,8 @@
    ],
    "where": "body",
    "context": "Morning: the Acropolis at 08:00 (€30, $32). Late morning: down through Anafiotika and Plaka (free). Lunch: a gyros (€3.50, $3.73). Afternoon: the National Garden and the changing of the guard (free). Sunset: Philopappos Hill (free). Dinner: a taverna main and a drink (about €12, $13). Add two metro rides at €1.20 ($1.28). On a free day, the same route costs about €18 ($19).",
-   "section": "A one-day Athens route for about €48 ($51)"
+   "section": "A one-day Athens route for about €48 ($51)",
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "u",
@@ -1278,12 +1318,14 @@
      "side": "usd",
      "v": 3.73,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 3.4984055524291877
     }
    ],
    "where": "body",
    "context": "Morning: the Acropolis at 08:00 (€30, $32). Late morning: down through Anafiotika and Plaka (free). Lunch: a gyros (€3.50, $3.73). Afternoon: the National Garden and the changing of the guard (free). Sunset: Philopappos Hill (free). Dinner: a taverna main and a drink (about €12, $13). Add two metro rides at €1.20 ($1.28). On a free day, the same route costs about €18 ($19).",
-   "section": "A one-day Athens route for about €48 ($51)"
+   "section": "A one-day Athens route for about €48 ($51)",
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "l",
@@ -1310,7 +1352,8 @@
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 12.192834365034702
     }
    ],
    "where": "body",
@@ -1337,7 +1380,8 @@
    ],
    "where": "body",
    "context": "Morning: the Acropolis at 08:00 (€30, $32). Late morning: down through Anafiotika and Plaka (free). Lunch: a gyros (€3.50, $3.73). Afternoon: the National Garden and the changing of the guard (free). Sunset: Philopappos Hill (free). Dinner: a taverna main and a drink (about €12, $13). Add two metro rides at €1.20 ($1.28). On a free day, the same route costs about €18 ($19).",
-   "section": "A one-day Athens route for about €48 ($51)"
+   "section": "A one-day Athens route for about €48 ($51)",
+   "checked": "2027-01-02"
   },
   "49": {
    "kind": "lu",
@@ -1363,37 +1407,40 @@
   },
   "50": {
    "kind": "lu",
-   "text": "€15–25 ($16–27)",
+   "text": "€18–30 ($19–32)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
      "side": "local",
-     "v": 15,
+     "v": 18,
      "dec": 0,
      "comma": false
     },
     {
      "side": "local",
-     "v": 25,
+     "v": 30,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 16,
+     "v": 19,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 27,
+     "v": 32,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "In **Athens**, stay in Koukaki or near Monastiraki and walk to everything. Check [flights to Athens](/go/ovago.html?s=best-things-to-do-in-greece-fly) before the ferries, because they leave early and a late arrival costs a night. Then compare [rooms in Athens](/go/h/athens.html?s=best-things-to-do-in-greece-sleep) (Booking.com). A dorm bed in Athens is about €15–25 ($16–27); on the islands it is c",
-   "section": "Where to sleep"
+   "section": "Where to sleep",
+   "source": "https://www.athenstourism.org/where-to-stay-in-athens-greece/budget-hotels-hostels-athens/",
+   "checked": "2027-01-02",
+   "note": "Athens dorm beds €18–30 (top hostels, May 2026)"
   },
   "51": {
    "kind": "lu",
@@ -1437,7 +1484,8 @@
    ],
    "where": "body",
    "context": "- **Forgetting the climate fee.** Hotels add it per room per night: about €2 ($2.13) for a simple place in summer, €5 ($5) for a 3-star hotel.",
-   "section": "Common mistakes"
+   "section": "Common mistakes",
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "lu",
@@ -1459,7 +1507,8 @@
    ],
    "where": "body",
    "context": "- **Forgetting the climate fee.** Hotels add it per room per night: about €2 ($2.13) for a simple place in summer, €5 ($5) for a 3-star hotel.",
-   "section": "Common mistakes"
+   "section": "Common mistakes",
+   "checked": "2027-01-02"
   },
   "54": {
    "kind": "lu",
@@ -1549,7 +1598,8 @@
    ],
    "where": "body",
    "context": "**How much money do I need for a trip to Santorini?** Sources put a careful day at €55–100 ($59–107), with a hostel or shared room away from the cliff, buses and simple tavernas. A normal hotel day is €120–180 ($128–192).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "57": {
    "kind": "lu",
@@ -1583,7 +1633,8 @@
    ],
    "where": "body",
    "context": "**How much money do I need for a trip to Santorini?** Sources put a careful day at €55–100 ($59–107), with a hostel or shared room away from the cliff, buses and simple tavernas. A normal hotel day is €120–180 ($128–192).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "58": {
    "kind": "u",
@@ -1594,13 +1645,15 @@
      "side": "usd",
      "v": 489,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 458.6381541924592
     },
     {
      "side": "usd",
      "v": 802,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 752.204089289064
     }
    ],
    "where": "body",
@@ -1627,11 +1680,12 @@
    ],
    "where": "body",
    "context": "**Is the Acropolis worth €30 ($32)?** Yes, once, at 08:00. If your dates fall on a free day, go then and spend the money on Delphi.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",
-   "text": "30 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

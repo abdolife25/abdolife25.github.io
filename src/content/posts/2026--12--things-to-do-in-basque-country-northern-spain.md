@@ -3,7 +3,7 @@ title: "Things to Do in the Basque Country and Northern Spain: What Is Worth You
 seoTitle: "Things to Do in the Basque Country and Northern Spain (2027)"
 description: "Things to do in the Basque Country and northern Spain ranked by value: 2027 prices, a 7-day itinerary by bus and what to skip."
 pubDate: "2026-12-29T08:40:00Z"
-updatedDate: "2027-01-01T12:00:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/things-to-do-in-basque-country-northern-spain.html"
 heroImage: "/images/basque-gaztelugatxe.jpg"

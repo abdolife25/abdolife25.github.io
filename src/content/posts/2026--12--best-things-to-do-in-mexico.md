@@ -3,7 +3,7 @@ title: "Best Things to Do in Mexico: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Mexico 2027: Real Prices, Ranked"
 description: "The best things to do in Mexico ranked by value: ruins, museums, lagoons and beaches with 2026 foreigner prices, a one-day route and safety notes by state."
 pubDate: "2026-12-28T13:00:00Z"
-updatedDate: "2026-12-31T07:52:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/best-things-to-do-in-mexico.html"
 heroImage: "/images/mexico-chichen-itza-pyramid.jpg"

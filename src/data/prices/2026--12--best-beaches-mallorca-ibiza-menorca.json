@@ -7,7 +7,7 @@
   "text": "about €1 = $1.06 (the ECB reference rate on 31 December was 1.0585)",
   "date": "2026-12-31"
  },
- "checked": "2026-12-24",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "lu",
@@ -29,7 +29,8 @@
    ],
    "where": "body",
    "context": "**The best beach in Mallorca on Tripadvisor's 2026 world list is Playa de Muro, a TIB bus ride from Palma. The cheapest great beach day is Cala Salada in Ibiza, €1.90 ($2.03) by bus from Sant Antoni; in Menorca, the bus to Cala Macarella is €8.40 ($8.99) return. All nine beaches here are free to enter on foot.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "2": {
    "kind": "lu",
@@ -51,7 +52,8 @@
    ],
    "where": "body",
    "context": "**The best beach in Mallorca on Tripadvisor's 2026 world list is Playa de Muro, a TIB bus ride from Palma. The cheapest great beach day is Cala Salada in Ibiza, €1.90 ($2.03) by bus from Sant Antoni; in Menorca, the bus to Cala Macarella is €8.40 ($8.99) return. All nine beaches here are free to enter on foot.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "3": {
    "kind": "lu",
@@ -137,7 +139,8 @@
      "Fare"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "5": {
    "kind": "lu",
@@ -174,7 +177,8 @@
      "Fare"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "6": {
    "kind": "lu",
@@ -211,7 +215,17 @@
      "Fare"
     ],
     "total": false
-   }
+   },
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      3
+     ],
+     "source": "https://www.emtpalma.es/es/tarifas/tarifas",
+     "note": "EMT Palma cash single now €3.00 (BOIB 17 Dec 2026), was €2"
+    }
+   ]
   },
   "7": {
    "kind": "lu",
@@ -248,7 +262,8 @@
      "Fare"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "lu",
@@ -285,7 +300,8 @@
      "Fare"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "lu",
@@ -322,7 +338,8 @@
      "Fare"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
@@ -359,7 +376,8 @@
      "Fare"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "lu",
@@ -396,7 +414,8 @@
      "Fare"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "12": {
    "kind": "lu",
@@ -498,18 +517,18 @@
   },
   "14": {
    "kind": "lu",
-   "text": "€10 ($11)",
+   "text": "€11 ($12)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 10,
+     "v": 11,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 11,
+     "v": 12,
      "dec": 0,
      "comma": false
     }
@@ -531,7 +550,10 @@
      "Fare"
     ],
     "total": false
-   }
+   },
+   "source": "https://lavozdeibiza.com/actualidad/sablazo-en-los-autobuses-de-formentera-hasta-1050-euros-por-trayecto-y-recargos-por-no-validar/",
+   "checked": "2027-01-02",
+   "note": "Formentera new zonal fares from 1 Dec 2026: La Savina–Ses Salines €5.25 by bank card (€8.75 cash) each way; return €10.50 by card"
   },
   "15": {
    "kind": "lu",
@@ -553,7 +575,8 @@
    ],
    "where": "body",
    "context": "**2. Cala Salada, Ibiza.** A small pine-ringed cove north of Sant Antoni, and the cheapest beach bus on the island: line P7, €1.90 ($2.03) by card or QR code. Space is tight, so take one of the first buses.",
-   "section": "The best beaches in the Balearic Islands, ranked"
+   "section": "The best beaches in the Balearic Islands, ranked",
+   "checked": "2027-01-02"
   },
   "16": {
    "kind": "lu",
@@ -575,7 +598,17 @@
    ],
    "where": "body",
    "context": "**3. Illetes, Mallorca.** The easiest beach from Palma: city bus 4 stops at the end of the line above turquoise coves. The €2 ($2.14) ticket is cash only, so carry coins. In July and August leave before 10:00.",
-   "section": "The best beaches in the Balearic Islands, ranked"
+   "section": "The best beaches in the Balearic Islands, ranked",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      3
+     ],
+     "source": "https://www.emtpalma.es/es/tarifas/tarifas",
+     "note": "EMT Palma cash single now €3.00 (BOIB 17 Dec 2026), was €2"
+    }
+   ]
   },
   "17": {
    "kind": "lu",
@@ -597,7 +630,8 @@
    ],
    "where": "body",
    "context": "**4. Son Bou, Menorca.** Menorca's long-beach option, and one of the simplest by bus. Line 32 costs €2.65 ($2.84) from Maó or €1.40 ($1.50) from Alaior, cash only, and runs from about May to mid-October.",
-   "section": "The best beaches in the Balearic Islands, ranked"
+   "section": "The best beaches in the Balearic Islands, ranked",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "lu",
@@ -619,7 +653,8 @@
    ],
    "where": "body",
    "context": "**4. Son Bou, Menorca.** Menorca's long-beach option, and one of the simplest by bus. Line 32 costs €2.65 ($2.84) from Maó or €1.40 ($1.50) from Alaior, cash only, and runs from about May to mid-October.",
-   "section": "The best beaches in the Balearic Islands, ranked"
+   "section": "The best beaches in the Balearic Islands, ranked",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -641,7 +676,8 @@
    ],
    "where": "body",
    "context": "**6. Cala Macarella, Menorca.** The postcard cove. In summer a bus runs from Ciutadella to the Santa Anna car park: €4.60 ($4.92) single, €8.40 ($8.99) return, or €8.20 ($8.78) return online. From there it is about 20 minutes on foot, and 10 more to smaller Cala Macarelleta. Book the bus, because passengers without a booking only board if seats are left. The car park cannot be booked, and in July ",
-   "section": "The best beaches in the Balearic Islands, ranked"
+   "section": "The best beaches in the Balearic Islands, ranked",
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "lu",
@@ -663,7 +699,8 @@
    ],
    "where": "body",
    "context": "**6. Cala Macarella, Menorca.** The postcard cove. In summer a bus runs from Ciutadella to the Santa Anna car park: €4.60 ($4.92) single, €8.40 ($8.99) return, or €8.20 ($8.78) return online. From there it is about 20 minutes on foot, and 10 more to smaller Cala Macarelleta. Book the bus, because passengers without a booking only board if seats are left. The car park cannot be booked, and in July ",
-   "section": "The best beaches in the Balearic Islands, ranked"
+   "section": "The best beaches in the Balearic Islands, ranked",
+   "checked": "2027-01-02"
   },
   "21": {
    "kind": "lu",
@@ -685,7 +722,8 @@
    ],
    "where": "body",
    "context": "**6. Cala Macarella, Menorca.** The postcard cove. In summer a bus runs from Ciutadella to the Santa Anna car park: €4.60 ($4.92) single, €8.40 ($8.99) return, or €8.20 ($8.78) return online. From there it is about 20 minutes on foot, and 10 more to smaller Cala Macarelleta. Book the bus, because passengers without a booking only board if seats are left. The car park cannot be booked, and in July ",
-   "section": "The best beaches in the Balearic Islands, ranked"
+   "section": "The best beaches in the Balearic Islands, ranked",
+   "checked": "2027-01-02"
   },
   "22": {
    "kind": "lu",
@@ -733,25 +771,28 @@
   },
   "24": {
    "kind": "lu",
-   "text": "€10 ($11)",
+   "text": "€11 ($12)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 10,
+     "v": 11,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 11,
+     "v": 12,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**9. Ses Illetes, Formentera.** The best-known beach on the islands' quietest neighbour. The ferry from Ibiza Town takes about 30 minutes; 2026 returns ran from €20 ($21) to €55 ($59) depending on the boat. From La Savina port the L3 bus is €10 ($11) return, or rent a bike. Cars paid €5–7 ($5.35–7.49) to enter the park from 10 May to early October 2026; walkers and cyclists went free.",
-   "section": "The best beaches in the Balearic Islands, ranked"
+   "section": "The best beaches in the Balearic Islands, ranked",
+   "source": "https://lavozdeibiza.com/actualidad/sablazo-en-los-autobuses-de-formentera-hasta-1050-euros-por-trayecto-y-recargos-por-no-validar/",
+   "checked": "2027-01-02",
+   "note": "Formentera new zonal fares from 1 Dec 2026: La Savina–Ses Salines €5.25 by bank card (€8.75 cash) each way; return €10.50 by card"
   },
   "25": {
    "kind": "lu",
@@ -785,7 +826,8 @@
    ],
    "where": "body",
    "context": "**9. Ses Illetes, Formentera.** The best-known beach on the islands' quietest neighbour. The ferry from Ibiza Town takes about 30 minutes; 2026 returns ran from €20 ($21) to €55 ($59) depending on the boat. From La Savina port the L3 bus is €10 ($11) return, or rent a bike. Cars paid €5–7 ($5.35–7.49) to enter the park from 10 May to early October 2026; walkers and cyclists went free.",
-   "section": "The best beaches in the Balearic Islands, ranked"
+   "section": "The best beaches in the Balearic Islands, ranked",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -819,7 +861,8 @@
      "Price"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "lu",
@@ -853,7 +896,8 @@
      "Price"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "28": {
    "kind": "lu",
@@ -887,7 +931,8 @@
      "Price"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "lu",
@@ -921,7 +966,8 @@
      "Price"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "lu",
@@ -955,7 +1001,17 @@
      "Price"
     ],
     "total": false
-   }
+   },
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      6
+     ],
+     "source": "https://www.emtpalma.es/es/tarifas/tarifas",
+     "note": "Two EMT cash singles at new €3.00 fare"
+    }
+   ]
   },
   "31": {
    "kind": "lu",
@@ -977,7 +1033,17 @@
    ],
    "where": "body",
    "context": "- **Ciutat Jardí, Palma.** Calm, shallow water 15–20 minutes from the centre on EMT 35, for the same €2 ($2.14).",
-   "section": "Beaches most visitors miss"
+   "section": "Beaches most visitors miss",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      3
+     ],
+     "source": "https://www.emtpalma.es/es/tarifas/tarifas",
+     "note": "EMT Palma cash single now €3.00 (BOIB 17 Dec 2026), was €2"
+    }
+   ]
   },
   "32": {
    "kind": "lu",
@@ -999,7 +1065,17 @@
    ],
    "where": "body",
    "context": "**Can you visit Mallorca's beaches without a car?** Yes. Playa de Muro, Es Trenc and Formentor all have TIB buses, and Illetes is on Palma's city bus 4 for €2 ($2.14).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      3
+     ],
+     "source": "https://www.emtpalma.es/es/tarifas/tarifas",
+     "note": "EMT Palma cash single now €3.00 (BOIB 17 Dec 2026), was €2"
+    }
+   ]
   },
   "33": {
    "kind": "lu",
@@ -1021,7 +1097,8 @@
    ],
    "where": "body",
    "context": "**How do I get to Cala Macarella?** In summer, take the beach bus from Ciutadella (€8.40 ($8.99) return in 2026), then walk about 20 minutes. You can also walk from Cala Galdana in about 40 minutes.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "lu",
@@ -1043,7 +1120,8 @@
    ],
    "where": "body",
    "context": "**How much are sunbeds in Mallorca?** Palma's council rate is €10 ($11) for one sunbed or parasol a day. At Cala Major a set of two sunbeds and a parasol is €35 ($37). Your own towel is free everywhere.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "35": {
    "kind": "lu",
@@ -1065,7 +1143,8 @@
    ],
    "where": "body",
    "context": "**How much are sunbeds in Mallorca?** Palma's council rate is €10 ($11) for one sunbed or parasol a day. At Cala Major a set of two sunbeds and a parasol is €35 ($37). Your own towel is free everywhere.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "36": {
    "kind": "u",
@@ -1105,7 +1184,7 @@
   },
   "checked": {
    "kind": "checked",
-   "text": "24 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

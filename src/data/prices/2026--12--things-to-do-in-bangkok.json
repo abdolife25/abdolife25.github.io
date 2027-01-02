@@ -7,7 +7,7 @@
   "text": "about 33.98 baht to $1 (ECB reference rates, 29 December 2026)",
   "date": "2026-12-30"
  },
- "checked": "2026-12-30",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "lu",
@@ -29,7 +29,8 @@
    ],
    "where": "body",
    "context": "Bangkok's tallest Buddha is 69 metres high and free to visit, while the three temples everyone queues for cost 1,000 baht ($29) together.",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "2": {
    "kind": "l",
@@ -45,7 +46,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Bangkok on a budget are Wat Pho (300 baht, $9), an evening in Chinatown (free to walk), the giant Buddha at Wat Paknam (free), the river by public boat (18–23 baht, $0.53–0.68) and the Golden Mount at sunset (100 baht, $2.94). The Grand Palace is 500 baht ($15) and worth it once. A full budget day is about 525–675 baht ($15–20) before your bed.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "3": {
    "kind": "u",
@@ -56,12 +58,14 @@
      "side": "usd",
      "v": 9,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 305.82
     }
    ],
    "where": "body",
    "context": "**The best things to do in Bangkok on a budget are Wat Pho (300 baht, $9), an evening in Chinatown (free to walk), the giant Buddha at Wat Paknam (free), the river by public boat (18–23 baht, $0.53–0.68) and the Golden Mount at sunset (100 baht, $2.94). The Grand Palace is 500 baht ($15) and worth it once. A full budget day is about 525–675 baht ($15–20) before your bed.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "4": {
    "kind": "l",
@@ -83,7 +87,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Bangkok on a budget are Wat Pho (300 baht, $9), an evening in Chinatown (free to walk), the giant Buddha at Wat Paknam (free), the river by public boat (18–23 baht, $0.53–0.68) and the Golden Mount at sunset (100 baht, $2.94). The Grand Palace is 500 baht ($15) and worth it once. A full budget day is about 525–675 baht ($15–20) before your bed.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "5": {
    "kind": "u",
@@ -94,18 +99,21 @@
      "side": "usd",
      "v": 0.53,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 18.0094
     },
     {
      "side": "usd",
      "v": 0.68,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 23.1064
     }
    ],
    "where": "body",
    "context": "**The best things to do in Bangkok on a budget are Wat Pho (300 baht, $9), an evening in Chinatown (free to walk), the giant Buddha at Wat Paknam (free), the river by public boat (18–23 baht, $0.53–0.68) and the Golden Mount at sunset (100 baht, $2.94). The Grand Palace is 500 baht ($15) and worth it once. A full budget day is about 525–675 baht ($15–20) before your bed.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "6": {
    "kind": "l",
@@ -121,7 +129,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Bangkok on a budget are Wat Pho (300 baht, $9), an evening in Chinatown (free to walk), the giant Buddha at Wat Paknam (free), the river by public boat (18–23 baht, $0.53–0.68) and the Golden Mount at sunset (100 baht, $2.94). The Grand Palace is 500 baht ($15) and worth it once. A full budget day is about 525–675 baht ($15–20) before your bed.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "7": {
    "kind": "u",
@@ -132,12 +141,14 @@
      "side": "usd",
      "v": 2.94,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 99.90119999999999
     }
    ],
    "where": "body",
    "context": "**The best things to do in Bangkok on a budget are Wat Pho (300 baht, $9), an evening in Chinatown (free to walk), the giant Buddha at Wat Paknam (free), the river by public boat (18–23 baht, $0.53–0.68) and the Golden Mount at sunset (100 baht, $2.94). The Grand Palace is 500 baht ($15) and worth it once. A full budget day is about 525–675 baht ($15–20) before your bed.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "lu",
@@ -159,7 +170,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Bangkok on a budget are Wat Pho (300 baht, $9), an evening in Chinatown (free to walk), the giant Buddha at Wat Paknam (free), the river by public boat (18–23 baht, $0.53–0.68) and the Golden Mount at sunset (100 baht, $2.94). The Grand Palace is 500 baht ($15) and worth it once. A full budget day is about 525–675 baht ($15–20) before your bed.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "lu",
@@ -193,7 +205,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Bangkok on a budget are Wat Pho (300 baht, $9), an evening in Chinatown (free to walk), the giant Buddha at Wat Paknam (free), the river by public boat (18–23 baht, $0.53–0.68) and the Golden Mount at sunset (100 baht, $2.94). The Grand Palace is 500 baht ($15) and worth it once. A full budget day is about 525–675 baht ($15–20) before your bed.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
@@ -230,7 +243,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "lu",
@@ -328,7 +342,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "13": {
    "kind": "lu",
@@ -365,7 +380,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "14": {
    "kind": "lu",
@@ -402,7 +418,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "15": {
    "kind": "lu",
@@ -439,7 +456,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "16": {
    "kind": "lu",
@@ -476,7 +494,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "lu",
@@ -532,7 +551,8 @@
    ],
    "where": "body",
    "context": "**4. The river by public boat.** The orange-flag boat is 18 baht ($0.53) on weekday mornings and late afternoons. The yellow flag is 23 baht ($0.68) and also runs at weekends. It is the same river the 150 baht ($4.42) tourist day pass covers. Start at Sathorn pier, under BTS Saphan Taksin, and get off at Tha Tien for Wat Pho.",
-   "section": "The best things to do in Bangkok, ranked by value"
+   "section": "The best things to do in Bangkok, ranked by value",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -554,7 +574,8 @@
    ],
    "where": "body",
    "context": "**4. The river by public boat.** The orange-flag boat is 18 baht ($0.53) on weekday mornings and late afternoons. The yellow flag is 23 baht ($0.68) and also runs at weekends. It is the same river the 150 baht ($4.42) tourist day pass covers. Start at Sathorn pier, under BTS Saphan Taksin, and get off at Tha Tien for Wat Pho.",
-   "section": "The best things to do in Bangkok, ranked by value"
+   "section": "The best things to do in Bangkok, ranked by value",
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "lu",
@@ -576,7 +597,8 @@
    ],
    "where": "body",
    "context": "**4. The river by public boat.** The orange-flag boat is 18 baht ($0.53) on weekday mornings and late afternoons. The yellow flag is 23 baht ($0.68) and also runs at weekends. It is the same river the 150 baht ($4.42) tourist day pass covers. Start at Sathorn pier, under BTS Saphan Taksin, and get off at Tha Tien for Wat Pho.",
-   "section": "The best things to do in Bangkok, ranked by value"
+   "section": "The best things to do in Bangkok, ranked by value",
+   "checked": "2027-01-02"
   },
   "21": {
    "kind": "lu",
@@ -598,7 +620,8 @@
    ],
    "where": "body",
    "context": "**5. The Golden Mount.** A gold tower on an artificial hill, with the old town all around it. 100 baht ($2.94) to climb, against 1,000 baht ($29) or more for the glass floor on a skyscraper. Go one hour before sunset.",
-   "section": "The best things to do in Bangkok, ranked by value"
+   "section": "The best things to do in Bangkok, ranked by value",
+   "checked": "2027-01-02"
   },
   "22": {
    "kind": "lu",
@@ -642,7 +665,8 @@
    ],
    "where": "body",
    "context": "**6. The Grand Palace.** The most decorated place in the country, and the most crowded. The 500 baht ($15) ticket includes the Emerald Buddha and a textile museum. Be at the gate at 08:30. Shoulders and knees must be covered. If someone outside tells you it is closed today, keep walking: it is the oldest trick in the city.",
-   "section": "The best things to do in Bangkok, ranked by value"
+   "section": "The best things to do in Bangkok, ranked by value",
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "lu",
@@ -664,7 +688,8 @@
    ],
    "where": "body",
    "context": "**7. Wat Arun.** Its porcelain tower is better from across the river, at sunset, for free. If you want to stand under it, the ferry from Tha Tien costs a few baht and the ticket is 200 baht ($6).",
-   "section": "The best things to do in Bangkok, ranked by value"
+   "section": "The best things to do in Bangkok, ranked by value",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "lu",
@@ -686,7 +711,8 @@
    ],
    "where": "body",
    "context": "**10. The railway market and the floating markets.** At Maeklong, the stalls fold back eight times a day to let a train through. On your own it is 23 baht ($0.68) each way: two trains and a ferry from Wongwian Yai. It is a slow day, and leaving at 10:40 is the latest that works. For boats, Damnoen Saduak has the famous photo and the crowds. Khlong Lat Mayom, inside the city, is the local one, at w",
-   "section": "The best things to do in Bangkok, ranked by value"
+   "section": "The best things to do in Bangkok, ranked by value",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -708,7 +734,8 @@
    ],
    "where": "body",
    "context": "Buying every ticket costs over 1,300 baht ($38). This is how to spend less and see more.",
-   "section": "Bangkok temples: which tickets are worth it"
+   "section": "Bangkok temples: which tickets are worth it",
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "lu",
@@ -743,7 +770,8 @@
      "Verdict"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "28": {
    "kind": "lu",
@@ -778,7 +806,8 @@
      "Verdict"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "lu",
@@ -813,7 +842,8 @@
      "Verdict"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "lu",
@@ -848,7 +878,8 @@
      "Verdict"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "lu",
@@ -883,7 +914,8 @@
      "Verdict"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "32": {
    "kind": "lu",
@@ -918,7 +950,8 @@
      "Verdict"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "33": {
    "kind": "lu",
@@ -953,7 +986,8 @@
      "Verdict"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "lu",
@@ -975,7 +1009,8 @@
    ],
    "where": "body",
    "context": "- **The SkyWalk at sunset.** 1,200 baht ($35), or 1,000 baht ($29) before 15:30. The Golden Mount is a tenth of that.",
-   "section": "What is not worth your money"
+   "section": "What is not worth your money",
+   "checked": "2027-01-02"
   },
   "35": {
    "kind": "lu",
@@ -1019,7 +1054,8 @@
    ],
    "where": "body",
    "context": "- **A taxi that will not use the meter.** The meter starts at 35 baht ($1.03). Take the next one.",
-   "section": "What is not worth your money"
+   "section": "What is not worth your money",
+   "checked": "2027-01-02"
   },
   "37": {
    "kind": "lu",
@@ -1041,7 +1077,8 @@
    ],
    "where": "body",
    "context": "- **Day 2, the free day:** Wat Paknam, lunch and air conditioning at the BACC, the Golden Mount before sunset, then Chinatown for dinner. Tickets cost 100 baht ($2.94).",
-   "section": "3 days in Bangkok"
+   "section": "3 days in Bangkok",
+   "checked": "2027-01-02"
   },
   "38": {
    "kind": "lu",
@@ -1063,7 +1100,8 @@
    ],
    "where": "body",
    "context": "All three days come to about 900 baht ($26) in tickets.",
-   "section": "3 days in Bangkok"
+   "section": "3 days in Bangkok",
+   "checked": "2027-01-02"
   },
   "39": {
    "kind": "u",
@@ -1074,12 +1112,14 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 339.79999999999995
     }
    ],
    "where": "body",
    "context": "<div class=\"inline-cta\"><div><strong>Dorm beds in Bangkok start around $10.</strong><span>Compare Bangkok hostels by price and area, with reviews from other travelers.</span></div><a class=\"btn sun\" href=\"/go/hostelworld.html?s=bangkok-inline\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-astro-reload data-astro-prefetch=\"false\">Compare Bangkok hostels</a></div>",
-   "section": "Where to sleep in Bangkok"
+   "section": "Where to sleep in Bangkok",
+   "checked": "2027-01-02"
   },
   "40": {
    "kind": "lu",
@@ -1101,7 +1141,8 @@
    ],
    "where": "body",
    "context": "- **Expecting the 20 baht ($0.59) flat fare.** It was only for registered Thai citizens. Visitors pay 17–47 baht ($0.50–1.38).",
-   "section": "Common mistakes"
+   "section": "Common mistakes",
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "lu",
@@ -1135,7 +1176,8 @@
    ],
    "where": "body",
    "context": "- **Expecting the 20 baht ($0.59) flat fare.** It was only for registered Thai citizens. Visitors pay 17–47 baht ($0.50–1.38).",
-   "section": "Common mistakes"
+   "section": "Common mistakes",
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "lu",
@@ -1169,7 +1211,8 @@
    ],
    "where": "body",
    "context": "**Which temples in Bangkok are free?** Wat Paknam is the best one. The courtyards of Wat Saket and Loha Prasat are free as well. The famous three charge 200–500 baht ($6–15).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "43": {
    "kind": "lu",
@@ -1203,7 +1246,8 @@
    ],
    "where": "body",
    "context": "**Is Bangkok expensive?** No. Three street meals, two train rides, two boat rides and one big temple come to about 525–675 baht ($15–20). Rooftop bars and glass floors are the expensive part.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "lu",
@@ -1225,7 +1269,8 @@
    ],
    "where": "body",
    "context": "**How much money do I need per day in Bangkok?** About 1,000 baht ($29) on a tight budget with a dorm bed, and about 2,700 baht ($79) at mid-range.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "lu",
@@ -1247,7 +1292,8 @@
    ],
    "where": "body",
    "context": "**How much money do I need per day in Bangkok?** About 1,000 baht ($29) on a tight budget with a dorm bed, and about 2,700 baht ($79) at mid-range.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "lu",
@@ -1269,7 +1315,8 @@
    ],
    "where": "body",
    "context": "**How much do 3 days in Bangkok cost for 2 people?** About 6,000 baht ($177) together on a tight budget, flights not included. <a href=\"/tools/trip-cost-radar.html?d=thailand&n=3&t=2\" data-astro-reload>Price three nights in Thailand for two on the Trip Cost Radar</a>.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "lu",
@@ -1303,7 +1350,8 @@
    ],
    "where": "body",
    "context": "**How much spending money do I need for a week in Bangkok?** With your bed paid, about 3,700–4,700 baht ($109–138) per person for street food, trains, boats and one big sight a day. <a href=\"/tools/trip-cost-radar.html?d=thailand&n=6&t=1\" data-astro-reload>See a full week with the bed</a>.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "48": {
    "kind": "lu",
@@ -1325,11 +1373,12 @@
    ],
    "where": "body",
    "context": "**Is the Grand Palace worth 500 baht ($15)?** Yes, on a first visit, if you go at 08:30. If crowds ruin a place for you, choose Wat Pho.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",
-   "text": "30 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

@@ -7,7 +7,7 @@
   "text": "about 26,200 dong to $1 (the Vietcombank selling rate on 11 December was 26,260)",
   "date": "2026-12-13"
  },
- "checked": "2026-12-13",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "u",
@@ -18,12 +18,14 @@
      "side": "usd",
      "v": 207,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 5423400
     }
    ],
    "where": "body",
    "context": "**This Vietnam itinerary covers 7 days from Hanoi to Hoi An for about $207 on a tight budget and about $519 at mid-range, flights and visa not included.** Beds, street food and buses are cheap. What adds up is a Ha Long Bay day tour ($35–50 on a standard boat), the overnight leg from the north to Hue, and nicer rooms if you want them. The route goes north to centre on purpose: Hanoi, a day on Ha L",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "2": {
    "kind": "u",
@@ -34,12 +36,14 @@
      "side": "usd",
      "v": 519,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 13597800
     }
    ],
    "where": "body",
    "context": "**This Vietnam itinerary covers 7 days from Hanoi to Hoi An for about $207 on a tight budget and about $519 at mid-range, flights and visa not included.** Beds, street food and buses are cheap. What adds up is a Ha Long Bay day tour ($35–50 on a standard boat), the overnight leg from the north to Hue, and nicer rooms if you want them. The route goes north to centre on purpose: Hanoi, a day on Ha L",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "3": {
    "kind": "u",
@@ -50,18 +54,21 @@
      "side": "usd",
      "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 917000
     },
     {
      "side": "usd",
      "v": 50,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1310000
     }
    ],
    "where": "body",
    "context": "**This Vietnam itinerary covers 7 days from Hanoi to Hoi An for about $207 on a tight budget and about $519 at mid-range, flights and visa not included.** Beds, street food and buses are cheap. What adds up is a Ha Long Bay day tour ($35–50 on a standard boat), the overnight leg from the north to Hue, and nicer rooms if you want them. The route goes north to centre on purpose: Hanoi, a day on Ha L",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "4": {
    "kind": "u",
@@ -72,7 +79,8 @@
      "side": "usd",
      "v": 6,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 157200
     }
    ],
    "where": "body",
@@ -90,7 +98,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "5": {
    "kind": "u",
@@ -101,7 +110,8 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 655000
     }
    ],
    "where": "body",
@@ -119,7 +129,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "6": {
    "kind": "u",
@@ -130,7 +141,8 @@
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 209600
     }
    ],
    "where": "body",
@@ -148,7 +160,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "7": {
    "kind": "u",
@@ -159,7 +172,8 @@
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 524000
     }
    ],
    "where": "body",
@@ -177,7 +191,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "u",
@@ -188,7 +203,8 @@
      "side": "usd",
      "v": 6,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 157200
     }
    ],
    "where": "body",
@@ -206,7 +222,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "u",
@@ -217,7 +234,8 @@
      "side": "usd",
      "v": 18,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 471600
     }
    ],
    "where": "body",
@@ -235,7 +253,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "u",
@@ -246,7 +265,8 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 262000
     }
    ],
    "where": "body",
@@ -264,7 +284,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "u",
@@ -275,7 +296,8 @@
      "side": "usd",
      "v": 19,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 497800
     }
    ],
    "where": "body",
@@ -293,7 +315,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "12": {
    "kind": "u",
@@ -304,7 +327,8 @@
      "side": "usd",
      "v": 30,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 786000
     }
    ],
    "where": "body",
@@ -333,7 +357,8 @@
      "side": "usd",
      "v": 82,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2148400
     }
    ],
    "where": "body",
@@ -385,7 +410,8 @@
    ],
    "where": "body",
    "context": "Vietnam Tourism (updated November 2026) lists hostel dorm beds at 120,000–200,000 dong ($4.58–7.63) a night outside peak season, a street meal at 25,000–50,000 dong ($0.95–1.91) and a restaurant meal at 80,000–150,000 dong ($3.05–5.73). Its budget page puts 3-star hotels in Hanoi and Da Nang at $35–70 a night for the room, so two people sharing pay about half each. A local city bus is 10,000–30,00",
-   "section": "What Vietnam costs per day (2027)"
+   "section": "What Vietnam costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "15": {
    "kind": "lu",
@@ -419,7 +445,8 @@
    ],
    "where": "body",
    "context": "Vietnam Tourism (updated November 2026) lists hostel dorm beds at 120,000–200,000 dong ($4.58–7.63) a night outside peak season, a street meal at 25,000–50,000 dong ($0.95–1.91) and a restaurant meal at 80,000–150,000 dong ($3.05–5.73). Its budget page puts 3-star hotels in Hanoi and Da Nang at $35–70 a night for the room, so two people sharing pay about half each. A local city bus is 10,000–30,00",
-   "section": "What Vietnam costs per day (2027)"
+   "section": "What Vietnam costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "16": {
    "kind": "lu",
@@ -453,7 +480,8 @@
    ],
    "where": "body",
    "context": "Vietnam Tourism (updated November 2026) lists hostel dorm beds at 120,000–200,000 dong ($4.58–7.63) a night outside peak season, a street meal at 25,000–50,000 dong ($0.95–1.91) and a restaurant meal at 80,000–150,000 dong ($3.05–5.73). Its budget page puts 3-star hotels in Hanoi and Da Nang at $35–70 a night for the room, so two people sharing pay about half each. A local city bus is 10,000–30,00",
-   "section": "What Vietnam costs per day (2027)"
+   "section": "What Vietnam costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "u",
@@ -464,18 +492,21 @@
      "side": "usd",
      "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 917000
     },
     {
      "side": "usd",
      "v": 70,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1834000
     }
    ],
    "where": "body",
    "context": "Vietnam Tourism (updated November 2026) lists hostel dorm beds at 120,000–200,000 dong ($4.58–7.63) a night outside peak season, a street meal at 25,000–50,000 dong ($0.95–1.91) and a restaurant meal at 80,000–150,000 dong ($3.05–5.73). Its budget page puts 3-star hotels in Hanoi and Da Nang at $35–70 a night for the room, so two people sharing pay about half each. A local city bus is 10,000–30,00",
-   "section": "What Vietnam costs per day (2027)"
+   "section": "What Vietnam costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "lu",
@@ -509,7 +540,8 @@
    ],
    "where": "body",
    "context": "Vietnam Tourism (updated November 2026) lists hostel dorm beds at 120,000–200,000 dong ($4.58–7.63) a night outside peak season, a street meal at 25,000–50,000 dong ($0.95–1.91) and a restaurant meal at 80,000–150,000 dong ($3.05–5.73). Its budget page puts 3-star hotels in Hanoi and Da Nang at $35–70 a night for the room, so two people sharing pay about half each. A local city bus is 10,000–30,00",
-   "section": "What Vietnam costs per day (2027)"
+   "section": "What Vietnam costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -543,7 +575,8 @@
    ],
    "where": "body",
    "context": "Other sources land close to this. Vietnam Tourism's \"rock bottom\" level is 650,000–750,000 dong ($25–29) a day and its \"comfortable\" level 1,000,000–1,300,000 dong ($38–50). Hostelz (updated December 2026) puts a backpacker at $31 a day.",
-   "section": "What Vietnam costs per day (2027)"
+   "section": "What Vietnam costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "lu",
@@ -577,7 +610,8 @@
    ],
    "where": "body",
    "context": "Other sources land close to this. Vietnam Tourism's \"rock bottom\" level is 650,000–750,000 dong ($25–29) a day and its \"comfortable\" level 1,000,000–1,300,000 dong ($38–50). Hostelz (updated December 2026) puts a backpacker at $31 a day.",
-   "section": "What Vietnam costs per day (2027)"
+   "section": "What Vietnam costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "21": {
    "kind": "u",
@@ -588,12 +622,14 @@
      "side": "usd",
      "v": 31,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 812200
     }
    ],
    "where": "body",
    "context": "Other sources land close to this. Vietnam Tourism's \"rock bottom\" level is 650,000–750,000 dong ($25–29) a day and its \"comfortable\" level 1,000,000–1,300,000 dong ($38–50). Hostelz (updated December 2026) puts a backpacker at $31 a day.",
-   "section": "What Vietnam costs per day (2027)"
+   "section": "What Vietnam costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "22": {
    "kind": "u",
@@ -604,7 +640,8 @@
      "side": "usd",
      "v": 30,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 786000
     }
    ],
    "where": "body",
@@ -622,7 +659,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "23": {
    "kind": "u",
@@ -633,7 +671,8 @@
      "side": "usd",
      "v": 125,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3275000
     }
    ],
    "where": "body",
@@ -651,7 +690,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "u",
@@ -662,7 +702,8 @@
      "side": "usd",
      "v": 56,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1467200
     }
    ],
    "where": "body",
@@ -680,7 +721,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "u",
@@ -691,7 +733,8 @@
      "side": "usd",
      "v": 140,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3668000
     }
    ],
    "where": "body",
@@ -709,7 +752,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "u",
@@ -720,7 +764,8 @@
      "side": "usd",
      "v": 46,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1205200
     }
    ],
    "where": "body",
@@ -738,7 +783,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "u",
@@ -749,7 +795,8 @@
      "side": "usd",
      "v": 124,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3248800
     }
    ],
    "where": "body",
@@ -767,7 +814,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "28": {
    "kind": "u",
@@ -778,7 +826,8 @@
      "side": "usd",
      "v": 75,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1965000
     }
    ],
    "where": "body",
@@ -796,7 +845,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "u",
@@ -807,7 +857,8 @@
      "side": "usd",
      "v": 130,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3406000
     }
    ],
    "where": "body",
@@ -825,7 +876,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "u",
@@ -836,7 +888,8 @@
      "side": "usd",
      "v": 207,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 5423400
     }
    ],
    "where": "body",
@@ -865,7 +918,8 @@
      "side": "usd",
      "v": 519,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 13597800
     }
    ],
    "where": "body",
@@ -887,42 +941,51 @@
   },
   "32": {
    "kind": "u",
-   "text": "$219",
+   "text": "$218",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 219,
+     "v": 218,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 5711600
     }
    ],
    "where": "body",
    "context": "For comparison, Hostelz puts one backpacker week at $219, and Vietnam Tourism's budget page gives $259–419 a person for 7 days. Its higher end assumes agency-booked buses, which cost more than the local fares used here.",
    "section": "What 7 days costs in Vietnam",
-   "native": "USD"
+   "native": "USD",
+   "source": "https://www.hostelz.com/en/backpacker-budget/vietnam/1-week",
+   "checked": "2027-01-02",
+   "note": "Hostelz (updated Dec 2026) now gives $218 for one backpacker week ($31/day)"
   },
   "33": {
    "kind": "u",
-   "text": "$259–419",
+   "text": "$258–418",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 259,
+     "v": 258,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 6759600
     },
     {
      "side": "usd",
-     "v": 419,
+     "v": 418,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 10951600
     }
    ],
    "where": "body",
    "context": "For comparison, Hostelz puts one backpacker week at $219, and Vietnam Tourism's budget page gives $259–419 a person for 7 days. Its higher end assumes agency-booked buses, which cost more than the local fares used here.",
-   "section": "What 7 days costs in Vietnam"
+   "section": "What 7 days costs in Vietnam",
+   "source": "https://www.vietnamtourism.com/en/budget",
+   "checked": "2027-01-02",
+   "note": "Vietnam Tourism budget calculator: backpacker 7 days 258–418 USD"
   },
   "34": {
    "kind": "l",
@@ -938,7 +1001,8 @@
    ],
    "where": "body",
    "context": "Foreign adult prices, converted at about 26,200 dong = $1. Most sights take cash; carry small notes.",
-   "section": "Ticket prices on this route"
+   "section": "Ticket prices on this route",
+   "checked": "2027-01-02"
   },
   "35": {
    "kind": "u",
@@ -949,12 +1013,14 @@
      "side": "usd",
      "v": 1,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 26200
     }
    ],
    "where": "body",
    "context": "Foreign adult prices, converted at about 26,200 dong = $1. Most sights take cash; carry small notes.",
-   "section": "Ticket prices on this route"
+   "section": "Ticket prices on this route",
+   "checked": "2027-01-02"
   },
   "36": {
    "kind": "u",
@@ -965,7 +1031,8 @@
      "side": "usd",
      "v": 2.67,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 69954
     }
    ],
    "where": "body",
@@ -983,7 +1050,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "37": {
    "kind": "u",
@@ -994,7 +1062,8 @@
      "side": "usd",
      "v": 1.91,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 50042
     }
    ],
    "where": "body",
@@ -1012,7 +1081,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "38": {
    "kind": "u",
@@ -1023,7 +1093,8 @@
      "side": "usd",
      "v": 9.54,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 249947.99999999997
     }
    ],
    "where": "body",
@@ -1041,7 +1112,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "39": {
    "kind": "u",
@@ -1052,7 +1124,8 @@
      "side": "usd",
      "v": 9.54,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 249947.99999999997
     }
    ],
    "where": "body",
@@ -1070,7 +1143,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "40": {
    "kind": "u",
@@ -1081,7 +1155,8 @@
      "side": "usd",
      "v": 3.82,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 100084
     }
    ],
    "where": "body",
@@ -1099,7 +1174,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "u",
@@ -1110,7 +1186,8 @@
      "side": "usd",
      "v": 7.63,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 199906
     }
    ],
    "where": "body",
@@ -1128,7 +1205,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "u",
@@ -1139,7 +1217,8 @@
      "side": "usd",
      "v": 5.73,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 150126
     }
    ],
    "where": "body",
@@ -1157,7 +1236,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "43": {
    "kind": "u",
@@ -1168,7 +1248,8 @@
      "side": "usd",
      "v": 4.58,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 119996
     }
    ],
    "where": "body",
@@ -1186,7 +1267,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "lu",
@@ -1208,7 +1290,8 @@
    ],
    "where": "body",
    "context": "Stay in the Old Quarter. On day 1, walk around Hoan Kiem Lake, then see the Temple of Literature, 70,000 dong ($2.67), and Hoa Lo Prison, 50,000 dong ($1.91). Eat pho or bun cha (grilled pork with noodles) at street stalls in the evening.",
-   "section": "Days 1–2: Hanoi and a Ha Long Bay day trip"
+   "section": "Days 1–2: Hanoi and a Ha Long Bay day trip",
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "lu",
@@ -1230,7 +1313,8 @@
    ],
    "where": "body",
    "context": "Stay in the Old Quarter. On day 1, walk around Hoan Kiem Lake, then see the Temple of Literature, 70,000 dong ($2.67), and Hoa Lo Prison, 50,000 dong ($1.91). Eat pho or bun cha (grilled pork with noodles) at street stalls in the evening.",
-   "section": "Days 1–2: Hanoi and a Ha Long Bay day trip"
+   "section": "Days 1–2: Hanoi and a Ha Long Bay day trip",
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "u",
@@ -1241,18 +1325,21 @@
      "side": "usd",
      "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 917000
     },
     {
      "side": "usd",
      "v": 50,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1310000
     }
    ],
    "where": "body",
    "context": "Day 2 is Ha Long Bay. Jungle Boss Tours lists standard day tours from Hanoi at $35–50 a person and better boats at $70–100, with transport, lunch and usually kayaking included. The day runs from about 7:30 am to late afternoon, with 2.5–3.5 hours on the road each way. The bay's park fee is 250,000 dong ($9.54) a person on routes 1, 2 and 5, so ask whether your tour includes it. If you would rather",
-   "section": "Days 1–2: Hanoi and a Ha Long Bay day trip"
+   "section": "Days 1–2: Hanoi and a Ha Long Bay day trip",
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "u",
@@ -1263,18 +1350,21 @@
      "side": "usd",
      "v": 70,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1834000
     },
     {
      "side": "usd",
      "v": 100,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2620000
     }
    ],
    "where": "body",
    "context": "Day 2 is Ha Long Bay. Jungle Boss Tours lists standard day tours from Hanoi at $35–50 a person and better boats at $70–100, with transport, lunch and usually kayaking included. The day runs from about 7:30 am to late afternoon, with 2.5–3.5 hours on the road each way. The bay's park fee is 250,000 dong ($9.54) a person on routes 1, 2 and 5, so ask whether your tour includes it. If you would rather",
-   "section": "Days 1–2: Hanoi and a Ha Long Bay day trip"
+   "section": "Days 1–2: Hanoi and a Ha Long Bay day trip",
+   "checked": "2027-01-02"
   },
   "48": {
    "kind": "lu",
@@ -1296,7 +1386,8 @@
    ],
    "where": "body",
    "context": "Day 2 is Ha Long Bay. Jungle Boss Tours lists standard day tours from Hanoi at $35–50 a person and better boats at $70–100, with transport, lunch and usually kayaking included. The day runs from about 7:30 am to late afternoon, with 2.5–3.5 hours on the road each way. The bay's park fee is 250,000 dong ($9.54) a person on routes 1, 2 and 5, so ask whether your tour includes it. If you would rather",
-   "section": "Days 1–2: Hanoi and a Ha Long Bay day trip"
+   "section": "Days 1–2: Hanoi and a Ha Long Bay day trip",
+   "checked": "2027-01-02"
   },
   "49": {
    "kind": "lu",
@@ -1330,7 +1421,8 @@
    ],
    "where": "body",
    "context": "Day 2 is Ha Long Bay. Jungle Boss Tours lists standard day tours from Hanoi at $35–50 a person and better boats at $70–100, with transport, lunch and usually kayaking included. The day runs from about 7:30 am to late afternoon, with 2.5–3.5 hours on the road each way. The bay's park fee is 250,000 dong ($9.54) a person on routes 1, 2 and 5, so ask whether your tour includes it. If you would rather",
-   "section": "Days 1–2: Hanoi and a Ha Long Bay day trip"
+   "section": "Days 1–2: Hanoi and a Ha Long Bay day trip",
+   "checked": "2027-01-02"
   },
   "50": {
    "kind": "lu",
@@ -1352,7 +1444,8 @@
    ],
    "where": "body",
    "context": "Take the morning train from Hanoi: tickets start around 80,000 dong ($3.05) and the trip takes 2–2.5 hours, according to Bhaya Cruises (July 2026). A limousine van with hotel pickup is 150,000–350,000 dong ($5.73–13). Rent a bicycle or motorbike, take the Trang An rowing boat through the caves, 250,000 dong ($9.54), and climb the roughly 500 steps of Mua Cave, 100,000 dong ($3.82), for the view ov",
-   "section": "Day 3: Ninh Binh"
+   "section": "Day 3: Ninh Binh",
+   "checked": "2027-01-02"
   },
   "51": {
    "kind": "lu",
@@ -1386,7 +1479,8 @@
    ],
    "where": "body",
    "context": "Take the morning train from Hanoi: tickets start around 80,000 dong ($3.05) and the trip takes 2–2.5 hours, according to Bhaya Cruises (July 2026). A limousine van with hotel pickup is 150,000–350,000 dong ($5.73–13). Rent a bicycle or motorbike, take the Trang An rowing boat through the caves, 250,000 dong ($9.54), and climb the roughly 500 steps of Mua Cave, 100,000 dong ($3.82), for the view ov",
-   "section": "Day 3: Ninh Binh"
+   "section": "Day 3: Ninh Binh",
+   "checked": "2027-01-02"
   },
   "52": {
    "kind": "lu",
@@ -1408,7 +1502,8 @@
    ],
    "where": "body",
    "context": "Take the morning train from Hanoi: tickets start around 80,000 dong ($3.05) and the trip takes 2–2.5 hours, according to Bhaya Cruises (July 2026). A limousine van with hotel pickup is 150,000–350,000 dong ($5.73–13). Rent a bicycle or motorbike, take the Trang An rowing boat through the caves, 250,000 dong ($9.54), and climb the roughly 500 steps of Mua Cave, 100,000 dong ($3.82), for the view ov",
-   "section": "Day 3: Ninh Binh"
+   "section": "Day 3: Ninh Binh",
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "lu",
@@ -1430,7 +1525,8 @@
    ],
    "where": "body",
    "context": "Take the morning train from Hanoi: tickets start around 80,000 dong ($3.05) and the trip takes 2–2.5 hours, according to Bhaya Cruises (July 2026). A limousine van with hotel pickup is 150,000–350,000 dong ($5.73–13). Rent a bicycle or motorbike, take the Trang An rowing boat through the caves, 250,000 dong ($9.54), and climb the roughly 500 steps of Mua Cave, 100,000 dong ($3.82), for the view ov",
-   "section": "Day 3: Ninh Binh"
+   "section": "Day 3: Ninh Binh",
+   "checked": "2027-01-02"
   },
   "54": {
    "kind": "lu",
@@ -1464,7 +1560,8 @@
    ],
    "where": "body",
    "context": "Take the morning train from Hanoi: tickets start around 80,000 dong ($3.05) and the trip takes 2–2.5 hours, according to Bhaya Cruises (July 2026). A limousine van with hotel pickup is 150,000–350,000 dong ($5.73–13). Rent a bicycle or motorbike, take the Trang An rowing boat through the caves, 250,000 dong ($9.54), and climb the roughly 500 steps of Mua Cave, 100,000 dong ($3.82), for the view ov",
-   "section": "Day 3: Ninh Binh"
+   "section": "Day 3: Ninh Binh",
+   "checked": "2027-01-02"
   },
   "55": {
    "kind": "lu",
@@ -1498,7 +1595,8 @@
    ],
    "where": "body",
    "context": "Spend the morning cycling around Tam Coc, then take the night bus or train south. Sources disagree on the bus. Vietnam Tourism lists local sleeper buses on the Hanoi–Hue road at 300,000–400,000 dong ($11–15); its own budget page gives an agency-booked Ninh Binh–Hue bus at $33–38. Book at a bus office or your guesthouse to pay the lower fare. On the train, the official Hanoi–Hue fare for a soft-sle",
-   "section": "Day 4: Ninh Binh, then overnight to Hue"
+   "section": "Day 4: Ninh Binh, then overnight to Hue",
+   "checked": "2027-01-02"
   },
   "56": {
    "kind": "u",
@@ -1509,18 +1607,21 @@
      "side": "usd",
      "v": 33,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 864600
     },
     {
      "side": "usd",
      "v": 38,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 995600
     }
    ],
    "where": "body",
    "context": "Spend the morning cycling around Tam Coc, then take the night bus or train south. Sources disagree on the bus. Vietnam Tourism lists local sleeper buses on the Hanoi–Hue road at 300,000–400,000 dong ($11–15); its own budget page gives an agency-booked Ninh Binh–Hue bus at $33–38. Book at a bus office or your guesthouse to pay the lower fare. On the train, the official Hanoi–Hue fare for a soft-sle",
-   "section": "Day 4: Ninh Binh, then overnight to Hue"
+   "section": "Day 4: Ninh Binh, then overnight to Hue",
+   "checked": "2027-01-02"
   },
   "57": {
    "kind": "lu",
@@ -1554,7 +1655,8 @@
    ],
    "where": "body",
    "context": "Spend the morning cycling around Tam Coc, then take the night bus or train south. Sources disagree on the bus. Vietnam Tourism lists local sleeper buses on the Hanoi–Hue road at 300,000–400,000 dong ($11–15); its own budget page gives an agency-booked Ninh Binh–Hue bus at $33–38. Book at a bus office or your guesthouse to pay the lower fare. On the train, the official Hanoi–Hue fare for a soft-sle",
-   "section": "Day 4: Ninh Binh, then overnight to Hue"
+   "section": "Day 4: Ninh Binh, then overnight to Hue",
+   "checked": "2027-01-02"
   },
   "58": {
    "kind": "lu",
@@ -1576,7 +1678,8 @@
    ],
    "where": "body",
    "context": "Arrive early, leave your bag at a café or hotel and spend the morning in the Imperial City, 200,000 dong ($7.63), the walled palace of the Nguyen kings. If you have time and money for one royal tomb, Khai Dinh, Minh Mang and Tu Duc are 150,000 dong ($5.73) each. Thien Mu Pagoda, on the Perfume River west of the citadel, is an easy Grab ride. In the afternoon take the bus to Hoi An. On 12Go the che",
-   "section": "Day 5: Hue, then the bus to Hoi An"
+   "section": "Day 5: Hue, then the bus to Hoi An",
+   "checked": "2027-01-02"
   },
   "59": {
    "kind": "lu",
@@ -1598,23 +1701,28 @@
    ],
    "where": "body",
    "context": "Arrive early, leave your bag at a café or hotel and spend the morning in the Imperial City, 200,000 dong ($7.63), the walled palace of the Nguyen kings. If you have time and money for one royal tomb, Khai Dinh, Minh Mang and Tu Duc are 150,000 dong ($5.73) each. Thien Mu Pagoda, on the Perfume River west of the citadel, is an easy Grab ride. In the afternoon take the bus to Hoi An. On 12Go the che",
-   "section": "Day 5: Hue, then the bus to Hoi An"
+   "section": "Day 5: Hue, then the bus to Hoi An",
+   "checked": "2027-01-02"
   },
   "60": {
    "kind": "u",
-   "text": "$6.90",
+   "text": "$6.92",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 6.9,
+     "v": 6.92,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 181304
     }
    ],
    "where": "body",
    "context": "Arrive early, leave your bag at a café or hotel and spend the morning in the Imperial City, 200,000 dong ($7.63), the walled palace of the Nguyen kings. If you have time and money for one royal tomb, Khai Dinh, Minh Mang and Tu Duc are 150,000 dong ($5.73) each. Thien Mu Pagoda, on the Perfume River west of the citadel, is an easy Grab ride. In the afternoon take the bus to Hoi An. On 12Go the che",
-   "section": "Day 5: Hue, then the bus to Hoi An"
+   "section": "Day 5: Hue, then the bus to Hoi An",
+   "source": "https://12go.asia/en/travel/hue/hoi-an?z=13836450",
+   "checked": "2027-01-02",
+   "note": "Cheapest Hue–Hoi An bus on 12Go now $6.92 (Techbus sleeper, ~3h15)"
   },
   "61": {
    "kind": "u",
@@ -1625,18 +1733,21 @@
      "side": "usd",
      "v": 12,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 314400
     },
     {
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 340600
     }
    ],
    "where": "body",
    "context": "Arrive early, leave your bag at a café or hotel and spend the morning in the Imperial City, 200,000 dong ($7.63), the walled palace of the Nguyen kings. If you have time and money for one royal tomb, Khai Dinh, Minh Mang and Tu Duc are 150,000 dong ($5.73) each. Thien Mu Pagoda, on the Perfume River west of the citadel, is an easy Grab ride. In the afternoon take the bus to Hoi An. On 12Go the che",
-   "section": "Day 5: Hue, then the bus to Hoi An"
+   "section": "Day 5: Hue, then the bus to Hoi An",
+   "checked": "2027-01-02"
   },
   "62": {
    "kind": "u",
@@ -1647,18 +1758,21 @@
      "side": "usd",
      "v": 26,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 681200
     },
     {
      "side": "usd",
      "v": 27,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 707400
     }
    ],
    "where": "body",
    "context": "Arrive early, leave your bag at a café or hotel and spend the morning in the Imperial City, 200,000 dong ($7.63), the walled palace of the Nguyen kings. If you have time and money for one royal tomb, Khai Dinh, Minh Mang and Tu Duc are 150,000 dong ($5.73) each. Thien Mu Pagoda, on the Perfume River west of the citadel, is an easy Grab ride. In the afternoon take the bus to Hoi An. On 12Go the che",
-   "section": "Day 5: Hue, then the bus to Hoi An"
+   "section": "Day 5: Hue, then the bus to Hoi An",
+   "checked": "2027-01-02"
   },
   "63": {
    "kind": "lu",
@@ -1680,7 +1794,8 @@
    ],
    "where": "body",
    "context": "Buy the 120,000 dong ($4.58) ticket, which covers the old town plus six sites and a museum, or the 80,000 dong ($3.05) ticket for the old town plus three sites, from the Hoi An Heritage Conservation Center. Walk the old town early in the morning, before the tour groups, and again after dark when the lanterns are lit. On day 7, cycle to the beach or out to the rice fields, then head to Da Nang airp",
-   "section": "Days 6–7: Hoi An"
+   "section": "Days 6–7: Hoi An",
+   "checked": "2027-01-02"
   },
   "64": {
    "kind": "lu",
@@ -1702,7 +1817,8 @@
    ],
    "where": "body",
    "context": "Buy the 120,000 dong ($4.58) ticket, which covers the old town plus six sites and a museum, or the 80,000 dong ($3.05) ticket for the old town plus three sites, from the Hoi An Heritage Conservation Center. Walk the old town early in the morning, before the tour groups, and again after dark when the lanterns are lit. On day 7, cycle to the beach or out to the rice fields, then head to Da Nang airp",
-   "section": "Days 6–7: Hoi An"
+   "section": "Days 6–7: Hoi An",
+   "checked": "2027-01-02"
   },
   "65": {
    "kind": "lu",
@@ -1736,7 +1852,8 @@
    ],
    "where": "body",
    "context": "- **Trying to add Ho Chi Minh City and the Mekong Delta.** Vietnam is long. Seven days covers the north and centre well. If you need to end in the south, fly: Vietnam Tourism lists domestic flights at 400,000–800,000 dong ($15–31) booked early, and Vietnam Airlines shows Ho Chi Minh City–Da Nang fares from about 666,000 dong ($25). Booked three days ahead, Vietnam Tourism says Hanoi–Da Nang can be",
-   "section": "What to skip on a 7-day Vietnam itinerary"
+   "section": "What to skip on a 7-day Vietnam itinerary",
+   "checked": "2027-01-02"
   },
   "66": {
    "kind": "lu",
@@ -1758,7 +1875,8 @@
    ],
    "where": "body",
    "context": "- **Trying to add Ho Chi Minh City and the Mekong Delta.** Vietnam is long. Seven days covers the north and centre well. If you need to end in the south, fly: Vietnam Tourism lists domestic flights at 400,000–800,000 dong ($15–31) booked early, and Vietnam Airlines shows Ho Chi Minh City–Da Nang fares from about 666,000 dong ($25). Booked three days ahead, Vietnam Tourism says Hanoi–Da Nang can be",
-   "section": "What to skip on a 7-day Vietnam itinerary"
+   "section": "What to skip on a 7-day Vietnam itinerary",
+   "checked": "2027-01-02"
   },
   "67": {
    "kind": "lu",
@@ -1792,7 +1910,8 @@
    ],
    "where": "body",
    "context": "- **Trying to add Ho Chi Minh City and the Mekong Delta.** Vietnam is long. Seven days covers the north and centre well. If you need to end in the south, fly: Vietnam Tourism lists domestic flights at 400,000–800,000 dong ($15–31) booked early, and Vietnam Airlines shows Ho Chi Minh City–Da Nang fares from about 666,000 dong ($25). Booked three days ahead, Vietnam Tourism says Hanoi–Da Nang can be",
-   "section": "What to skip on a 7-day Vietnam itinerary"
+   "section": "What to skip on a 7-day Vietnam itinerary",
+   "checked": "2027-01-02"
   },
   "68": {
    "kind": "u",
@@ -1803,18 +1922,21 @@
      "side": "usd",
      "v": 389,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 10191800
     },
     {
      "side": "usd",
      "v": 445,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 11659000
     }
    ],
    "where": "body",
    "context": "- **An overnight Ha Long cruise on a tight budget.** Vietnam Tourism's budget page lists two-day cruises at $389–445 for a cabin with meals. The day tour shows you the same karsts.",
-   "section": "What to skip on a 7-day Vietnam itinerary"
+   "section": "What to skip on a 7-day Vietnam itinerary",
+   "checked": "2027-01-02"
   },
   "69": {
    "kind": "lu",
@@ -1848,7 +1970,8 @@
    ],
    "where": "body",
    "context": "- **Lan Ha Bay from Cat Ba Island.** The quieter neighbour of Ha Long Bay. Vietnam Tourism lists Lan Ha cruises from Cat Ba at 600,000–900,000 dong ($23–34). Cat Ba is reached by bus and ferry from Hanoi; it needs an extra night.",
-   "section": "Places most visitors miss"
+   "section": "Places most visitors miss",
+   "checked": "2027-01-02"
   },
   "70": {
    "kind": "lu",
@@ -1870,7 +1993,8 @@
    ],
    "where": "body",
    "context": "- **Bich Dong Pagoda, Ninh Binh.** A pagoda built into a cliff at the end of the Tam Coc road, for 20,000 dong ($0.76). Add it to the cycling morning on day 4.",
-   "section": "Places most visitors miss"
+   "section": "Places most visitors miss",
+   "checked": "2027-01-02"
   },
   "71": {
    "kind": "lu",
@@ -1892,7 +2016,8 @@
    ],
    "where": "body",
    "context": "- **Thieu Tri Tomb, Hue.** A quiet royal tomb for 50,000 dong ($1.91), a third of the price of the famous ones. Go by Grab or bicycle.",
-   "section": "Places most visitors miss"
+   "section": "Places most visitors miss",
+   "checked": "2027-01-02"
   },
   "72": {
    "kind": "lu",
@@ -1926,7 +2051,18 @@
    ],
    "where": "body",
    "context": "- **An Bang Beach, Hoi An.** A local beach 15–20 minutes by bicycle from the old town; a Grab is 50,000–70,000 dong ($1.91–2.67).",
-   "section": "Places most visitors miss"
+   "section": "Places most visitors miss",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      60000,
+      100000
+     ],
+     "source": "https://www.vietnamtourism.com/en/an-bang-beach-hoi-an-2026-practical-guide-to-access-costs",
+     "note": "Vietnam Tourism (updated 27 Oct 2026): Grab or taxi old town–An Bang about 60,000–100,000 VND each way; upper end +43%, will be flagged. Good Morning Hoi An (Jan 2026) gives taxi/e-shuttle ~120,000, so the old 50,000–70,000 is no longer supported"
+    }
+   ]
   },
   "73": {
    "kind": "u",
@@ -1937,13 +2073,15 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 655000
     }
    ],
    "where": "body",
    "context": "Most visitors need an e-visa. MyVietnamVisa, a private agency, gives the government fee as $25 for single entry, valid for up to 90 days; apply on the official evisa.gov.vn site to avoid agency fees, and check your country's rules before you book. The flight is your biggest cost: fly into Hanoi and out of Da Nang (an \"open-jaw\" ticket) so you do not backtrack. Long-haul flights to Vietnam often co",
    "section": "Planning Vietnam from your country",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "74": {
    "kind": "u",
@@ -1954,12 +2092,14 @@
      "side": "usd",
      "v": 207,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 5423400
     }
    ],
    "where": "body",
    "context": "**How much does a 7-day Vietnam itinerary cost?** About $207 on a tight budget and $519 at mid-range for the Hanoi to Hoi An route above, flights and visa not included.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "75": {
    "kind": "u",
@@ -1970,12 +2110,14 @@
      "side": "usd",
      "v": 519,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 13597800
     }
    ],
    "where": "body",
    "context": "**How much does a 7-day Vietnam itinerary cost?** About $207 on a tight budget and $519 at mid-range for the Hanoi to Hoi An route above, flights and visa not included.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "76": {
    "kind": "lu",
@@ -2009,7 +2151,8 @@
    ],
    "where": "body",
    "context": "**How do I get from Hanoi to Hue cheaply?** A local sleeper bus, at 300,000–400,000 dong ($11–15) according to Vietnam Tourism. A soft-sleeper berth on the train is 1,000,000–1,370,000 dong ($38–52).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "77": {
    "kind": "lu",
@@ -2043,7 +2186,8 @@
    ],
    "where": "body",
    "context": "**How do I get from Hanoi to Hue cheaply?** A local sleeper bus, at 300,000–400,000 dong ($11–15) according to Vietnam Tourism. A soft-sleeper berth on the train is 1,000,000–1,370,000 dong ($38–52).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "78": {
    "kind": "u",
@@ -2054,18 +2198,21 @@
      "side": "usd",
      "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 917000
     },
     {
      "side": "usd",
      "v": 50,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1310000
     }
    ],
    "where": "body",
    "context": "**Is a Ha Long Bay day trip worth it?** For a short trip, yes. Standard day tours from Hanoi are $35–50, against $389–445 for a two-day cruise for two. Ask whether the 250,000 dong ($9.54) park fee is included.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "79": {
    "kind": "u",
@@ -2076,18 +2223,21 @@
      "side": "usd",
      "v": 389,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 10191800
     },
     {
      "side": "usd",
      "v": 445,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 11659000
     }
    ],
    "where": "body",
    "context": "**Is a Ha Long Bay day trip worth it?** For a short trip, yes. Standard day tours from Hanoi are $35–50, against $389–445 for a two-day cruise for two. Ask whether the 250,000 dong ($9.54) park fee is included.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "80": {
    "kind": "lu",
@@ -2109,11 +2259,12 @@
    ],
    "where": "body",
    "context": "**Is a Ha Long Bay day trip worth it?** For a short trip, yes. Standard day tours from Hanoi are $35–50, against $389–445 for a two-day cruise for two. Ask whether the 250,000 dong ($9.54) park fee is included.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",
-   "text": "13 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

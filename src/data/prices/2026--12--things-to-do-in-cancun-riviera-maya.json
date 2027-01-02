@@ -7,7 +7,7 @@
   "text": "about 19.9 pesos to $1 (ECB reference rates, 29 December 2026)",
   "date": "2026-12-30"
  },
- "checked": "2026-12-30",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "l",
@@ -23,7 +23,8 @@
    ],
    "where": "description",
    "context": "The best things to do in Cancún and the Riviera Maya, ranked by value: free beaches, Tulum for 265 pesos, cheap cenotes, ferries and what to skip.",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "2": {
    "kind": "l",
@@ -39,7 +40,8 @@
    ],
    "where": "body",
    "context": "**The best cheap things to do in Cancún and the Riviera Maya are the free beaches, the Tulum ruins (265 pesos, $13), the cenotes near Playa del Carmen (150–200 pesos, $8–10) and a day on Isla Mujeres (580 pesos, $29 for the return ferry). Shared vans connect the whole coast for 45–100 pesos ($2–5) a ride. Skip the theme parks unless you have children: one ticket costs more than three of these days",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "3": {
    "kind": "u",
@@ -50,12 +52,14 @@
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 258.7
     }
    ],
    "where": "body",
    "context": "**The best cheap things to do in Cancún and the Riviera Maya are the free beaches, the Tulum ruins (265 pesos, $13), the cenotes near Playa del Carmen (150–200 pesos, $8–10) and a day on Isla Mujeres (580 pesos, $29 for the return ferry). Shared vans connect the whole coast for 45–100 pesos ($2–5) a ride. Skip the theme parks unless you have children: one ticket costs more than three of these days",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "4": {
    "kind": "l",
@@ -77,7 +81,8 @@
    ],
    "where": "body",
    "context": "**The best cheap things to do in Cancún and the Riviera Maya are the free beaches, the Tulum ruins (265 pesos, $13), the cenotes near Playa del Carmen (150–200 pesos, $8–10) and a day on Isla Mujeres (580 pesos, $29 for the return ferry). Shared vans connect the whole coast for 45–100 pesos ($2–5) a ride. Skip the theme parks unless you have children: one ticket costs more than three of these days",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "5": {
    "kind": "u",
@@ -88,18 +93,21 @@
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 159.2
     },
     {
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 199
     }
    ],
    "where": "body",
    "context": "**The best cheap things to do in Cancún and the Riviera Maya are the free beaches, the Tulum ruins (265 pesos, $13), the cenotes near Playa del Carmen (150–200 pesos, $8–10) and a day on Isla Mujeres (580 pesos, $29 for the return ferry). Shared vans connect the whole coast for 45–100 pesos ($2–5) a ride. Skip the theme parks unless you have children: one ticket costs more than three of these days",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "6": {
    "kind": "l",
@@ -115,7 +123,17 @@
    ],
    "where": "body",
    "context": "**The best cheap things to do in Cancún and the Riviera Maya are the free beaches, the Tulum ruins (265 pesos, $13), the cenotes near Playa del Carmen (150–200 pesos, $8–10) and a day on Isla Mujeres (580 pesos, $29 for the return ferry). Shared vans connect the whole coast for 45–100 pesos ($2–5) a ride. Skip the theme parks unless you have children: one ticket costs more than three of these days",
-   "section": ""
+   "section": "",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      798
+     ],
+     "source": "https://www.poresto.com/quintana-roo/2026/11/26/cuanto-cuesta-viajar-ferry-quintana-roo-son-tarifas-ultramar-xcaret.html",
+     "note": "Ultramar raised Puerto Juárez–Isla Mujeres adult fare from 26 Nov 2026: 290 -> 399 one way, 798 return (also yucatan.com.mx 25 Nov 2026). Big change is real."
+    }
+   ]
   },
   "7": {
    "kind": "u",
@@ -126,12 +144,23 @@
      "side": "usd",
      "v": 29,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 577.1
     }
    ],
    "where": "body",
    "context": "**The best cheap things to do in Cancún and the Riviera Maya are the free beaches, the Tulum ruins (265 pesos, $13), the cenotes near Playa del Carmen (150–200 pesos, $8–10) and a day on Isla Mujeres (580 pesos, $29 for the return ferry). Shared vans connect the whole coast for 45–100 pesos ($2–5) a ride. Skip the theme parks unless you have children: one ticket costs more than three of these days",
-   "section": ""
+   "section": "",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      40
+     ],
+     "source": "https://www.poresto.com/quintana-roo/2026/11/26/cuanto-cuesta-viajar-ferry-quintana-roo-son-tarifas-ultramar-xcaret.html",
+     "note": "798 pesos return at ~19.9 MXN/USD = $40 (Ultramar increase 26 Nov 2026)"
+    }
+   ]
   },
   "8": {
    "kind": "lu",
@@ -165,7 +194,8 @@
    ],
    "where": "body",
    "context": "**The best cheap things to do in Cancún and the Riviera Maya are the free beaches, the Tulum ruins (265 pesos, $13), the cenotes near Playa del Carmen (150–200 pesos, $8–10) and a day on Isla Mujeres (580 pesos, $29 for the return ferry). Shared vans connect the whole coast for 45–100 pesos ($2–5) a ride. Skip the theme parks unless you have children: one ticket costs more than three of these days",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "lu",
@@ -202,7 +232,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
@@ -239,7 +270,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "lu",
@@ -288,7 +320,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "12": {
    "kind": "lu",
@@ -325,16 +358,26 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      798
+     ],
+     "source": "https://www.poresto.com/quintana-roo/2026/11/26/cuanto-cuesta-viajar-ferry-quintana-roo-son-tarifas-ultramar-xcaret.html",
+     "note": "Ultramar Isla Mujeres return now 798 pesos since 26 Nov 2026"
+    }
+   ]
   },
   "13": {
    "kind": "lu",
-   "text": "210 pesos ($11)",
+   "text": "215 pesos ($11)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 210,
+     "v": 215,
      "dec": 0,
      "comma": false
     },
@@ -362,22 +405,25 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "source": "https://www.poresto.com/quintana-roo/2026/12/30/zonas-arqueologicas-museos-quintana-roo-seran-nuevas-tarifas.html",
+   "checked": "2027-01-02",
+   "note": "INAH 2027 tariff for foreigners, Cobá 210 -> 215 from 1 Jan 2027"
   },
   "14": {
    "kind": "lu",
-   "text": "145 pesos ($7)",
+   "text": "150 pesos ($8)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 145,
+     "v": 150,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 7,
+     "v": 8,
      "dec": 0,
      "comma": false
     }
@@ -399,16 +445,19 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "source": "https://www.poresto.com/quintana-roo/2026/12/30/zonas-arqueologicas-museos-quintana-roo-seran-nuevas-tarifas.html",
+   "checked": "2027-01-02",
+   "note": "INAH 2027: El Rey 145 -> 150 from 1 Jan 2027"
   },
   "15": {
    "kind": "lu",
-   "text": "210 pesos ($11)",
+   "text": "215 pesos ($11)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 210,
+     "v": 215,
      "dec": 0,
      "comma": false
     },
@@ -436,7 +485,10 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "source": "https://www.poresto.com/quintana-roo/2026/12/30/zonas-arqueologicas-museos-quintana-roo-seran-nuevas-tarifas.html",
+   "checked": "2027-01-02",
+   "note": "INAH 2027: Museo Maya de Cancún incl. San Miguelito 210 -> 215"
   },
   "16": {
    "kind": "lu",
@@ -489,12 +541,12 @@
   },
   "17": {
    "kind": "lu",
-   "text": "697 pesos ($35)",
+   "text": "702 pesos ($35)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 697,
+     "v": 702,
      "dec": 0,
      "comma": false
     },
@@ -522,7 +574,10 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "source": "https://thecancunsun.com/5-things-travelers-all-need-to-know-about-visiting-chichen-itza-in-2027/",
+   "checked": "2027-01-02",
+   "note": "2027 foreign adult: INAH 110 (was 105) + Yucatán state 592 = 702 pesos; also deeparrival.com Jan 2027"
   },
   "18": {
    "kind": "lu",
@@ -570,7 +625,8 @@
      "side": "usd",
      "v": 58,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1154.2
     }
    ],
    "where": "body",
@@ -590,7 +646,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "lu",
@@ -612,7 +669,8 @@
    ],
    "where": "body",
    "context": "**1. The free beaches.** Playa Delfines, at km 18 of the hotel zone, is the widest and has no hotels on it, only strong waves. For calm water, go to Playa Tortugas, Langosta or Caracol on the north side. The R-1 bus runs from downtown along the whole strip for 18 pesos ($0.90). It no longer takes cash: tap a bank card or buy a MOBI card at any OXXO shop for 35 pesos ($1.76).",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "checked": "2027-01-02"
   },
   "21": {
    "kind": "lu",
@@ -634,7 +692,8 @@
    ],
    "where": "body",
    "context": "**1. The free beaches.** Playa Delfines, at km 18 of the hotel zone, is the widest and has no hotels on it, only strong waves. For calm water, go to Playa Tortugas, Langosta or Caracol on the north side. The R-1 bus runs from downtown along the whole strip for 18 pesos ($0.90). It no longer takes cash: tap a bank card or buy a MOBI card at any OXXO shop for 35 pesos ($1.76).",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "checked": "2027-01-02"
   },
   "22": {
    "kind": "lu",
@@ -656,7 +715,8 @@
    ],
    "where": "body",
    "context": "**2. Tulum.** A small walled Maya port on a cliff over blue water. Since 20 July 2026 foreign visitors pay 265 pesos ($13) in total, down from more than 600 pesos ($30), so many older guides are wrong. The beaches inside the park are free once you are in. Arrive at 08:00. Last entry is at 15:30.",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "checked": "2027-01-02"
   },
   "23": {
    "kind": "lu",
@@ -746,29 +806,33 @@
    ],
    "where": "body",
    "context": "**3. The cheap cenotes.** A cenote is a natural pool where the cave roof has fallen in. Cenote Azul and Cristalino sit beside the highway south of Playa del Carmen. Tell the van driver the name and pay about 40–50 pesos ($2.01–2.51). Entry is 150–200 pesos ($8–10), and a life jacket about 50 pesos ($2.51). Gran Cenote near Tulum is 500 pesos ($25) for the same kind of swim. Rinse off sunscreen fir",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
-   "text": "50 pesos ($2.51)",
+   "text": "40 pesos ($2.01)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 50,
+     "v": 40,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 2.51,
+     "v": 2.01,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**3. The cheap cenotes.** A cenote is a natural pool where the cave roof has fallen in. Cenote Azul and Cristalino sit beside the highway south of Playa del Carmen. Tell the van driver the name and pay about 40–50 pesos ($2.01–2.51). Entry is 150–200 pesos ($8–10), and a life jacket about 50 pesos ($2.51). Gran Cenote near Tulum is 500 pesos ($25) for the same kind of swim. Rinse off sunscreen fir",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "source": "https://nomadsbeyond.com/?p=5661",
+   "checked": "2027-01-02",
+   "note": "Cenote Azul life jacket 40 pesos (page updated 16 Dec 2026); Cristalino includes one in its 200-peso entry"
   },
   "27": {
    "kind": "lu",
@@ -790,7 +854,8 @@
    ],
    "where": "body",
    "context": "**3. The cheap cenotes.** A cenote is a natural pool where the cave roof has fallen in. Cenote Azul and Cristalino sit beside the highway south of Playa del Carmen. Tell the van driver the name and pay about 40–50 pesos ($2.01–2.51). Entry is 150–200 pesos ($8–10), and a life jacket about 50 pesos ($2.51). Gran Cenote near Tulum is 500 pesos ($25) for the same kind of swim. Rinse off sunscreen fir",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "checked": "2027-01-02"
   },
   "28": {
    "kind": "lu",
@@ -812,50 +877,63 @@
    ],
    "where": "body",
    "context": "**4. Isla Mujeres.** Playa Norte is shallow, calm and free, and it is a ten-minute walk from the boat. The Ultramar ferry is 580 pesos ($29) return from any pier, and Puerto Juárez has the most departures. Take a boat before 09:00, ahead of the party catamarans. A golf cart is 1,200–1,800 pesos ($60–90) a day; you do not need one for the beach and the town.",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      798
+     ],
+     "source": "https://www.yucatan.com.mx/mexico/2026/11/25/ultramar-aumenta-tarifas-de-ferris-a-isla-mujeres-y-cozumel-estos-son-nuevos-precios.html",
+     "note": "Ultramar one way 290 -> 399 pesos from 26 Nov 2026, so 798 return (same fare from Playa Tortugas/Caracol piers)"
+    }
+   ]
   },
   "29": {
    "kind": "lu",
-   "text": "1,200–1,800 pesos ($60–90)",
+   "text": "1,300–2,000 pesos ($65–101)",
    "tpl": "{0}–{1} pesos (${2}–{3})",
    "parts": [
     {
      "side": "local",
-     "v": 1200,
+     "v": 1300,
      "dec": 0,
      "comma": true
     },
     {
      "side": "local",
-     "v": 1800,
+     "v": 2000,
      "dec": 0,
      "comma": true
     },
     {
      "side": "usd",
-     "v": 60,
+     "v": 65,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 90,
+     "v": 101,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**4. Isla Mujeres.** Playa Norte is shallow, calm and free, and it is a ten-minute walk from the boat. The Ultramar ferry is 580 pesos ($29) return from any pier, and Puerto Juárez has the most departures. Take a boat before 09:00, ahead of the party catamarans. A golf cart is 1,200–1,800 pesos ($60–90) a day; you do not need one for the beach and the town.",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "source": "https://www.cancuntripinsider.com/guides/isla-mujeres/golf-cart-rental-isla-mujeres",
+   "checked": "2027-01-02",
+   "note": "Day golf cart 1,300–2,000 MXN ($65–100), checked Dec 2026"
   },
   "30": {
    "kind": "lu",
-   "text": "210 pesos ($11)",
+   "text": "215 pesos ($11)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 210,
+     "v": 215,
      "dec": 0,
      "comma": false
     },
@@ -868,7 +946,10 @@
    ],
    "where": "body",
    "context": "**5. Cobá.** Jungle paths, lakes and a 42-metre pyramid. You can climb it again since December 2025, on a new wooden staircase. The ticket is 210 pesos ($11), and the village adds a fee of about 120 pesos ($6). Rent a bicycle at the gate; the site is large.",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "source": "https://www.poresto.com/quintana-roo/2026/12/30/zonas-arqueologicas-museos-quintana-roo-seran-nuevas-tarifas.html",
+   "checked": "2027-01-02",
+   "note": "INAH 2027: Cobá 215 pesos from 1 Jan 2027"
   },
   "31": {
    "kind": "lu",
@@ -890,48 +971,56 @@
    ],
    "where": "body",
    "context": "**5. Cobá.** Jungle paths, lakes and a 42-metre pyramid. You can climb it again since December 2025, on a new wooden staircase. The ticket is 210 pesos ($11), and the village adds a fee of about 120 pesos ($6). Rent a bicycle at the gate; the site is large.",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "checked": "2027-01-02"
   },
   "32": {
    "kind": "l",
-   "text": "145 pesos",
+   "text": "150 pesos",
    "tpl": "{0} pesos",
    "parts": [
     {
      "side": "local",
-     "v": 145,
+     "v": 150,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**6. Ruins inside the hotel zone.** El Rey is small and full of iguanas (145 pesos, $7). The Museo Maya, 2 km away, is 210 pesos ($11) and includes the San Miguelito ruins. It is closed on Mondays. Both are on the R-1 bus, and they are a good answer to a windy day.",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "source": "https://www.poresto.com/quintana-roo/2026/12/30/zonas-arqueologicas-museos-quintana-roo-seran-nuevas-tarifas.html",
+   "checked": "2027-01-02",
+   "note": "INAH 2027: El Rey 150 pesos from 1 Jan 2027"
   },
   "33": {
    "kind": "u",
-   "text": "$7",
+   "text": "$8",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 7,
+     "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 159.2
     }
    ],
    "where": "body",
    "context": "**6. Ruins inside the hotel zone.** El Rey is small and full of iguanas (145 pesos, $7). The Museo Maya, 2 km away, is 210 pesos ($11) and includes the San Miguelito ruins. It is closed on Mondays. Both are on the R-1 bus, and they are a good answer to a windy day.",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "source": "https://www.poresto.com/quintana-roo/2026/12/30/zonas-arqueologicas-museos-quintana-roo-seran-nuevas-tarifas.html",
+   "checked": "2027-01-02",
+   "note": "150 pesos at ~19.9 MXN/USD = $7.54, rounds to $8"
   },
   "34": {
    "kind": "lu",
-   "text": "210 pesos ($11)",
+   "text": "215 pesos ($11)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 210,
+     "v": 215,
      "dec": 0,
      "comma": false
     },
@@ -944,7 +1033,10 @@
    ],
    "where": "body",
    "context": "**6. Ruins inside the hotel zone.** El Rey is small and full of iguanas (145 pesos, $7). The Museo Maya, 2 km away, is 210 pesos ($11) and includes the San Miguelito ruins. It is closed on Mondays. Both are on the R-1 bus, and they are a good answer to a windy day.",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "source": "https://www.poresto.com/quintana-roo/2026/12/30/zonas-arqueologicas-museos-quintana-roo-seran-nuevas-tarifas.html",
+   "checked": "2027-01-02",
+   "note": "INAH 2027: Museo Maya de Cancún 215 pesos"
   },
   "35": {
    "kind": "lu",
@@ -982,12 +1074,12 @@
   },
   "36": {
    "kind": "lu",
-   "text": "697 pesos ($35)",
+   "text": "702 pesos ($35)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 697,
+     "v": 702,
      "dec": 0,
      "comma": false
     },
@@ -1000,7 +1092,10 @@
    ],
    "where": "body",
    "context": "**8. Chichén Itzá.** 697 pesos ($35) for foreign adults, and five hours of road from Cancún and back. It is better as a stop: sleep in Valladolid and be there at 08:00. Our [Yucatán guide](/things-to-do-in-yucatan-colonial-cities.html) has that route, and cenotes for 80 pesos ($4.02).",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "source": "https://thecancunsun.com/5-things-travelers-all-need-to-know-about-visiting-chichen-itza-in-2027/",
+   "checked": "2027-01-02",
+   "note": "Chichén Itzá 2027 total 702 pesos (110 INAH + 592 state)"
   },
   "37": {
    "kind": "lu",
@@ -1066,7 +1161,8 @@
    ],
    "where": "body",
    "context": "**9. Cozumel.** Some of the best reefs in the Americas. The ferry from Playa del Carmen went up in November: Winjet is 320 pesos ($16) each way and Ultramar 420 pesos ($21). Go for the snorkelling. If you only want a beach, Isla Mujeres is easier.",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "checked": "2027-01-02"
   },
   "40": {
    "kind": "u",
@@ -1077,12 +1173,14 @@
      "side": "usd",
      "v": 58,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1154.2
     }
    ],
    "where": "body",
    "context": "**10. MUSA.** Hundreds of statues sunk to help coral grow. You see them only by boat, for about $58, plus a park fee of 125 pesos ($6) on many tours. It is good on a clear, calm day and a waste on a windy one.",
-   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value"
+   "section": "The best things to do in Cancún and the Riviera Maya, ranked by value",
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "lu",
@@ -1139,7 +1237,8 @@
      "Fare"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "43": {
    "kind": "lu",
@@ -1174,7 +1273,8 @@
      "Fare"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "lu",
@@ -1209,22 +1309,23 @@
      "Fare"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "lu",
-   "text": "445 pesos ($22)",
+   "text": "462 pesos ($23)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 445,
+     "v": 462,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 22,
+     "v": 23,
      "dec": 0,
      "comma": false
     }
@@ -1244,7 +1345,10 @@
      "Fare"
     ],
     "total": false
-   }
+   },
+   "source": "https://flycunairport.com/airport-news/cancun-airport-ado-bus/",
+   "checked": "2027-01-02",
+   "note": "ADO Cancún airport to Tulum direct MXN 462 (fares listed Nov 2026)"
   },
   "46": {
    "kind": "lu",
@@ -1279,7 +1383,8 @@
      "Fare"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "lu",
@@ -1326,7 +1431,8 @@
      "Fare"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "48": {
    "kind": "u",
@@ -1337,12 +1443,14 @@
      "side": "usd",
      "v": 134,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2666.6
     }
    ],
    "where": "body",
    "context": "- **Xcaret, on a tight budget.** The basic ticket is about $134 online. It is a well-run park, and it costs more than Tulum, two cenotes, Isla Mujeres and your vans together.",
-   "section": "What is not worth your money"
+   "section": "What is not worth your money",
+   "checked": "2027-01-02"
   },
   "49": {
    "kind": "lu",
@@ -1364,7 +1472,8 @@
    ],
    "where": "body",
    "context": "## A one-day route from Playa del Carmen for about 800 pesos ($40)",
-   "section": "A one-day route from Playa del Carmen for about "
+   "section": "A one-day route from Playa del Carmen for about ",
+   "checked": "2027-01-02"
   },
   "50": {
    "kind": "l",
@@ -1380,7 +1489,8 @@
    ],
    "where": "body",
    "context": "Morning: a shared van to Tulum (about 60 pesos, $3.02) and the ruins at 08:00 (265 pesos, $13). Late morning: the free beach inside the park. Lunch: tacos in Tulum town, about 120 pesos ($6). Afternoon: a van back north to Cristalino (about 50 pesos, $2.51), a swim (200 pesos, $10) and a life jacket (50 pesos, $2.51). Then the last van to Playa (about 45 pesos, $2.26). A tour of the same two place",
-   "section": "A one-day route from Playa del Carmen for about 800 pesos ($40)"
+   "section": "A one-day route from Playa del Carmen for about 800 pesos ($40)",
+   "checked": "2027-01-02"
   },
   "51": {
    "kind": "u",
@@ -1391,12 +1501,14 @@
      "side": "usd",
      "v": 3.02,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 60.098
     }
    ],
    "where": "body",
    "context": "Morning: a shared van to Tulum (about 60 pesos, $3.02) and the ruins at 08:00 (265 pesos, $13). Late morning: the free beach inside the park. Lunch: tacos in Tulum town, about 120 pesos ($6). Afternoon: a van back north to Cristalino (about 50 pesos, $2.51), a swim (200 pesos, $10) and a life jacket (50 pesos, $2.51). Then the last van to Playa (about 45 pesos, $2.26). A tour of the same two place",
-   "section": "A one-day route from Playa del Carmen for about 800 pesos ($40)"
+   "section": "A one-day route from Playa del Carmen for about 800 pesos ($40)",
+   "checked": "2027-01-02"
   },
   "52": {
    "kind": "l",
@@ -1412,7 +1524,8 @@
    ],
    "where": "body",
    "context": "Morning: a shared van to Tulum (about 60 pesos, $3.02) and the ruins at 08:00 (265 pesos, $13). Late morning: the free beach inside the park. Lunch: tacos in Tulum town, about 120 pesos ($6). Afternoon: a van back north to Cristalino (about 50 pesos, $2.51), a swim (200 pesos, $10) and a life jacket (50 pesos, $2.51). Then the last van to Playa (about 45 pesos, $2.26). A tour of the same two place",
-   "section": "A one-day route from Playa del Carmen for about 800 pesos ($40)"
+   "section": "A one-day route from Playa del Carmen for about 800 pesos ($40)",
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "u",
@@ -1423,12 +1536,14 @@
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 258.7
     }
    ],
    "where": "body",
    "context": "Morning: a shared van to Tulum (about 60 pesos, $3.02) and the ruins at 08:00 (265 pesos, $13). Late morning: the free beach inside the park. Lunch: tacos in Tulum town, about 120 pesos ($6). Afternoon: a van back north to Cristalino (about 50 pesos, $2.51), a swim (200 pesos, $10) and a life jacket (50 pesos, $2.51). Then the last van to Playa (about 45 pesos, $2.26). A tour of the same two place",
-   "section": "A one-day route from Playa del Carmen for about 800 pesos ($40)"
+   "section": "A one-day route from Playa del Carmen for about 800 pesos ($40)",
+   "checked": "2027-01-02"
   },
   "54": {
    "kind": "lu",
@@ -1450,7 +1565,8 @@
    ],
    "where": "body",
    "context": "Morning: a shared van to Tulum (about 60 pesos, $3.02) and the ruins at 08:00 (265 pesos, $13). Late morning: the free beach inside the park. Lunch: tacos in Tulum town, about 120 pesos ($6). Afternoon: a van back north to Cristalino (about 50 pesos, $2.51), a swim (200 pesos, $10) and a life jacket (50 pesos, $2.51). Then the last van to Playa (about 45 pesos, $2.26). A tour of the same two place",
-   "section": "A one-day route from Playa del Carmen for about 800 pesos ($40)"
+   "section": "A one-day route from Playa del Carmen for about 800 pesos ($40)",
+   "checked": "2027-01-02"
   },
   "55": {
    "kind": "l",
@@ -1477,7 +1593,8 @@
      "side": "usd",
      "v": 2.51,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 49.94899999999999
     }
    ],
    "where": "body",
@@ -1498,7 +1615,8 @@
    ],
    "where": "body",
    "context": "Morning: a shared van to Tulum (about 60 pesos, $3.02) and the ruins at 08:00 (265 pesos, $13). Late morning: the free beach inside the park. Lunch: tacos in Tulum town, about 120 pesos ($6). Afternoon: a van back north to Cristalino (about 50 pesos, $2.51), a swim (200 pesos, $10) and a life jacket (50 pesos, $2.51). Then the last van to Playa (about 45 pesos, $2.26). A tour of the same two place",
-   "section": "A one-day route from Playa del Carmen for about 800 pesos ($40)"
+   "section": "A one-day route from Playa del Carmen for about 800 pesos ($40)",
+   "checked": "2027-01-02"
   },
   "58": {
    "kind": "u",
@@ -1509,12 +1627,14 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 199
     }
    ],
    "where": "body",
    "context": "Morning: a shared van to Tulum (about 60 pesos, $3.02) and the ruins at 08:00 (265 pesos, $13). Late morning: the free beach inside the park. Lunch: tacos in Tulum town, about 120 pesos ($6). Afternoon: a van back north to Cristalino (about 50 pesos, $2.51), a swim (200 pesos, $10) and a life jacket (50 pesos, $2.51). Then the last van to Playa (about 45 pesos, $2.26). A tour of the same two place",
-   "section": "A one-day route from Playa del Carmen for about 800 pesos ($40)"
+   "section": "A one-day route from Playa del Carmen for about 800 pesos ($40)",
+   "checked": "2027-01-02"
   },
   "59": {
    "kind": "l",
@@ -1541,7 +1661,8 @@
      "side": "usd",
      "v": 2.51,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 49.94899999999999
     }
    ],
    "where": "body",
@@ -1573,7 +1694,8 @@
      "side": "usd",
      "v": 2.26,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 44.974
     }
    ],
    "where": "body",
@@ -1589,13 +1711,15 @@
      "side": "usd",
      "v": 18,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 358.2
     },
     {
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 497.5
     }
    ],
    "where": "body",
@@ -1622,7 +1746,8 @@
    ],
    "where": "body",
    "context": "**What can you do for free in Cancún?** Use any beach, take the photo at the Playa Delfines sign, walk Malecón Tajamar at sunset and spend an evening in Parque de las Palapas. The bus to the beach is 18 pesos ($0.90).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "65": {
    "kind": "u",
@@ -1633,13 +1758,15 @@
      "side": "usd",
      "v": 46,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 915.4
     },
     {
      "side": "usd",
      "v": 71,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1412.8999999999999
     }
    ],
    "where": "body",
@@ -1655,13 +1782,15 @@
      "side": "usd",
      "v": 297,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 5910.299999999999
     },
     {
      "side": "usd",
      "v": 471,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 9372.9
     }
    ],
    "where": "body",
@@ -1677,13 +1806,15 @@
      "side": "usd",
      "v": 655,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 13034.5
     },
     {
      "side": "usd",
      "v": 1179,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 23462.1
     }
    ],
    "where": "body",
@@ -1699,13 +1830,15 @@
      "side": "usd",
      "v": 594,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 11820.599999999999
     },
     {
      "side": "usd",
      "v": 942,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 18745.8
     }
    ],
    "where": "body",
@@ -1732,7 +1865,8 @@
    ],
    "where": "body",
    "context": "**How much are the Tulum ruins in 2027?** 265 pesos ($13) for a foreign adult: 100 pesos ($5) for the Jaguar park and 165 pesos ($8) for the ruins and the national park. The same decree covers 2026 and 2027.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "70": {
    "kind": "lu",
@@ -1754,7 +1888,8 @@
    ],
    "where": "body",
    "context": "**How much are the Tulum ruins in 2027?** 265 pesos ($13) for a foreign adult: 100 pesos ($5) for the Jaguar park and 165 pesos ($8) for the ruins and the national park. The same decree covers 2026 and 2027.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "71": {
    "kind": "lu",
@@ -1776,11 +1911,12 @@
    ],
    "where": "body",
    "context": "**How much are the Tulum ruins in 2027?** 265 pesos ($13) for a foreign adult: 100 pesos ($5) for the Jaguar park and 165 pesos ($8) for the ruins and the national park. The same decree covers 2026 and 2027.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",
-   "text": "30 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

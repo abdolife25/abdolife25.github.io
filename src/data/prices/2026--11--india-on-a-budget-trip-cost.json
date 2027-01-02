@@ -156,7 +156,7 @@
    "where": "body",
    "context": "**India costs roughly $25–55 a day on a tight budget and $70–130 a day at mid-range, flights and visa not included.** Food, local transport and trains are very cheap. The biggest costs are your flight, your bed and the foreigner prices at the big monuments, where the Taj Mahal alone is about $14. The trick is to eat where locals eat, take the train instead of a private car, and pick which paid sig",
    "section": "",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "7": {
    "kind": "u",
@@ -554,7 +554,8 @@
    ],
    "where": "body",
    "context": "Local food is where India is cheapest. Recent Delhi price lists show chole bhature (a chickpea curry with fried bread) at about ₹155 ($1.65), a canteen thali (a plate of several dishes with rice and bread) at about ₹259 ($2.75) and a street snack at about ₹111 ($1.20). A mid-range three-course dinner for two is about ₹2,328 ($25), so about $12 each.",
-   "section": "What India costs per day (2027)"
+   "section": "What India costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "lu",
@@ -602,42 +603,48 @@
   },
   "20": {
    "kind": "lu",
-   "text": "₹2,328 ($25)",
+   "text": "₹1,974 ($21)",
    "tpl": "₹{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 2328,
+     "v": 1974,
      "dec": 0,
      "comma": true
     },
     {
      "side": "usd",
-     "v": 25,
+     "v": 21,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "Local food is where India is cheapest. Recent Delhi price lists show chole bhature (a chickpea curry with fried bread) at about ₹155 ($1.65), a canteen thali (a plate of several dishes with rice and bread) at about ₹259 ($2.75) and a street snack at about ₹111 ($1.20). A mid-range three-course dinner for two is about ₹2,328 ($25), so about $12 each.",
-   "section": "What India costs per day (2027)"
+   "section": "What India costs per day (2027)",
+   "source": "https://citycost.org/delhi/",
+   "checked": "2027-01-02",
+   "note": "Delhi mid-range 3-course dinner for two ₹1,974 (citycost, updated 27 Dec 2026)"
   },
   "21": {
    "kind": "u",
-   "text": "$12",
+   "text": "$11",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 12,
+     "v": 11,
      "dec": 0,
      "comma": false,
-     "imp": 1128
+     "imp": 1028.83
     }
    ],
    "where": "body",
    "context": "Local food is where India is cheapest. Recent Delhi price lists show chole bhature (a chickpea curry with fried bread) at about ₹155 ($1.65), a canteen thali (a plate of several dishes with rice and bread) at about ₹259 ($2.75) and a street snack at about ₹111 ($1.20). A mid-range three-course dinner for two is about ₹2,328 ($25), so about $12 each.",
-   "section": "What India costs per day (2027)"
+   "section": "What India costs per day (2027)",
+   "source": "derived from item 20",
+   "checked": "2027-01-02",
+   "note": "₹1,974 / 2 ≈ ₹987 ≈ $11 each"
   },
   "22": {
    "kind": "l",
@@ -654,7 +661,7 @@
    "where": "body",
    "context": "Getting around Delhi is cheap too. Metro fares since 25 August 2025 run from ₹11 to ₹64 ($0.12–0.68) depending on distance, and a prepaid taxi starts at about ₹25 ($0.27) for the first 2 km, then about ₹14 ($0.15) per km without air-conditioning. For auto-rickshaws, use the Uber or Ola app so you do not pay inflated tourist prices.",
    "section": "What India costs per day (2027)",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "23": {
    "kind": "lu",
@@ -683,7 +690,7 @@
    "where": "body",
    "context": "Getting around Delhi is cheap too. Metro fares since 25 August 2025 run from ₹11 to ₹64 ($0.12–0.68) depending on distance, and a prepaid taxi starts at about ₹25 ($0.27) for the first 2 km, then about ₹14 ($0.15) per km without air-conditioning. For auto-rickshaws, use the Uber or Ola app so you do not pay inflated tourist prices.",
    "section": "What India costs per day (2027)",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "lu",
@@ -705,29 +712,42 @@
    ],
    "where": "body",
    "context": "Getting around Delhi is cheap too. Metro fares since 25 August 2025 run from ₹11 to ₹64 ($0.12–0.68) depending on distance, and a prepaid taxi starts at about ₹25 ($0.27) for the first 2 km, then about ₹14 ($0.15) per km without air-conditioning. For auto-rickshaws, use the Uber or Ola app so you do not pay inflated tourist prices.",
-   "section": "What India costs per day (2027)"
+   "section": "What India costs per day (2027)",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      40
+     ],
+     "source": "https://www.indiatvnews.com/amp/delhi/news-delhi-govt-hikes-auto-taxi-fare-fares-non-ac-taxis-check-rates-here-2023-01-11-838413",
+     "note": "Delhi govt taxi fare revision (Jan 2023): non-AC minimum fare ₹40 for first km (was ₹25); sentence says 'first 2 km' – should be 'first km'"
+    }
+   ]
   },
   "25": {
    "kind": "lu",
-   "text": "₹14 ($0.15)",
+   "text": "₹17 ($0.18)",
    "tpl": "₹{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 14,
+     "v": 17,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 0.15,
+     "v": 0.18,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "Getting around Delhi is cheap too. Metro fares since 25 August 2025 run from ₹11 to ₹64 ($0.12–0.68) depending on distance, and a prepaid taxi starts at about ₹25 ($0.27) for the first 2 km, then about ₹14 ($0.15) per km without air-conditioning. For auto-rickshaws, use the Uber or Ola app so you do not pay inflated tourist prices.",
-   "section": "What India costs per day (2027)"
+   "section": "What India costs per day (2027)",
+   "source": "https://www.indiatvnews.com/amp/delhi/news-delhi-govt-hikes-auto-taxi-fare-fares-non-ac-taxis-check-rates-here-2023-01-11-838413",
+   "checked": "2027-01-02",
+   "note": "Non-AC taxi ₹17/km (was ₹14); also confirmed by thestatesman.com"
   },
   "26": {
    "kind": "u",
@@ -828,7 +848,7 @@
    "context": "Dorm and hotel prices vary a lot by city and season. One Delhi guide lists a hostel dorm bed at about $22 and a budget hotel at about $23 (typical $18–29), while other guides put dorms at $5–10 elsewhere, so treat the bed row as a planning range, not a quote. Most nationalities also need an e-visa, which is $25 for 30 days from July to March and $10 for April to June, plus a 3% card fee. Check you",
    "section": "What India costs per day (2027)",
    "native": "USD",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "u",
@@ -847,7 +867,7 @@
    "context": "Dorm and hotel prices vary a lot by city and season. One Delhi guide lists a hostel dorm bed at about $22 and a budget hotel at about $23 (typical $18–29), while other guides put dorms at $5–10 elsewhere, so treat the bed row as a planning range, not a quote. Most nationalities also need an e-visa, which is $25 for 30 days from July to March and $10 for April to June, plus a 3% card fee. Check you",
    "section": "What India costs per day (2027)",
    "native": "USD",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "32": {
    "kind": "u",
@@ -1239,7 +1259,8 @@
    ],
    "where": "body",
    "context": "These are foreign adult prices on recent price lists, converted at ₹94 = $1. Prices change and some sources differ, so confirm at the gate or on the official site.",
-   "section": "Sight ticket prices for foreigners"
+   "section": "Sight ticket prices for foreigners",
+   "checked": "2027-01-02"
   },
   "43": {
    "kind": "u",
@@ -1256,7 +1277,8 @@
    ],
    "where": "body",
    "context": "These are foreign adult prices on recent price lists, converted at ₹94 = $1. Prices change and some sources differ, so confirm at the gate or on the official site.",
-   "section": "Sight ticket prices for foreigners"
+   "section": "Sight ticket prices for foreigners",
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "u",
@@ -1287,7 +1309,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "u",
@@ -1318,7 +1340,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "u",
@@ -1440,7 +1462,7 @@
     "total": false
    },
    "source": "https://jaipur.visitinrajasthan.com/?p=9523",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Amer Fort foreigner ticket raised to ₹1,000 from 1 Jan 2026 (also Zee News Hindi and rajasthantourtrip.com, updated 27 Nov 2026)"
   },
   "50": {
@@ -1503,7 +1525,7 @@
     "total": false
    },
    "source": "https://jaipur.visitinrajasthan.com/?p=9523",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Hawa Mahal foreigner ticket ₹600 from 1 Jan 2026"
   },
   "52": {
@@ -1536,7 +1558,7 @@
     "total": false
    },
    "source": "https://jaipur.visitinrajasthan.com/?p=9523",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Jantar Mantar foreigner ticket ₹600 from 1 Jan 2026"
   },
   "53": {
@@ -1554,7 +1576,7 @@
    "where": "body",
    "context": "The Taj Mahal is ₹1,100 for entry plus ₹200 for the main mausoleum chamber, and the price has stood at ₹1,100 since 2018. One tour site lists ₹1,500 for 2026, and a news report from earlier this year described a proposed increase, so check the official ASI site before you go. The Taj is closed every Friday, so plan your Agra days around that.",
    "section": "Sight ticket prices for foreigners",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "54": {
    "kind": "l",
@@ -1571,7 +1593,7 @@
    "where": "body",
    "context": "The Taj Mahal is ₹1,100 for entry plus ₹200 for the main mausoleum chamber, and the price has stood at ₹1,100 since 2018. One tour site lists ₹1,500 for 2026, and a news report from earlier this year described a proposed increase, so check the official ASI site before you go. The Taj is closed every Friday, so plan your Agra days around that.",
    "section": "Sight ticket prices for foreigners",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "55": {
    "kind": "l",
@@ -1588,7 +1610,7 @@
    "where": "body",
    "context": "The Taj Mahal is ₹1,100 for entry plus ₹200 for the main mausoleum chamber, and the price has stood at ₹1,100 since 2018. One tour site lists ₹1,500 for 2026, and a news report from earlier this year described a proposed increase, so check the official ASI site before you go. The Taj is closed every Friday, so plan your Agra days around that.",
    "section": "Sight ticket prices for foreigners",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "56": {
    "kind": "l",
@@ -1605,7 +1627,7 @@
    "where": "body",
    "context": "The Taj Mahal is ₹1,100 for entry plus ₹200 for the main mausoleum chamber, and the price has stood at ₹1,100 since 2018. One tour site lists ₹1,500 for 2026, and a news report from earlier this year described a proposed increase, so check the official ASI site before you go. The Taj is closed every Friday, so plan your Agra days around that.",
    "section": "Sight ticket prices for foreigners",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "57": {
    "kind": "u",
@@ -1623,7 +1645,7 @@
    "where": "body",
    "context": "Land in Delhi and ride the Airport Express metro into the city, which costs well under $1. Spend the first day at Humayun's Tomb (about $6) and the Red Fort (about $10), and add Qutub Minar (about $6) on day 2 if you have time. Eat chole bhature and thali for lunch and save your money for the sights.",
    "section": "Days 1–2: Delhi",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "58": {
    "kind": "u",
@@ -1696,7 +1718,8 @@
    ],
    "where": "body",
    "context": "Take the Gatimaan Express from Delhi to Agra, a trip of about 1 hour 40 minutes. A recent listing shows the AC chair car at ₹765 ($8) and the executive class at ₹1,495 ($16). The train appears not to run on Fridays, so confirm the running days before you book. Visit Agra Fort (about $7) the first afternoon and go to the Taj Mahal at opening time the next day (about $14), when it is cooler and quie",
-   "section": "Days 3–4: Agra and the Taj Mahal"
+   "section": "Days 3–4: Agra and the Taj Mahal",
+   "checked": "2027-01-02"
   },
   "62": {
    "kind": "lu",
@@ -1718,7 +1741,8 @@
    ],
    "where": "body",
    "context": "Take the Gatimaan Express from Delhi to Agra, a trip of about 1 hour 40 minutes. A recent listing shows the AC chair car at ₹765 ($8) and the executive class at ₹1,495 ($16). The train appears not to run on Fridays, so confirm the running days before you book. Visit Agra Fort (about $7) the first afternoon and go to the Taj Mahal at opening time the next day (about $14), when it is cooler and quie",
-   "section": "Days 3–4: Agra and the Taj Mahal"
+   "section": "Days 3–4: Agra and the Taj Mahal",
+   "checked": "2027-01-02"
   },
   "63": {
    "kind": "u",
@@ -1736,7 +1760,7 @@
    "where": "body",
    "context": "Take the Gatimaan Express from Delhi to Agra, a trip of about 1 hour 40 minutes. A recent listing shows the AC chair car at ₹765 ($8) and the executive class at ₹1,495 ($16). The train appears not to run on Fridays, so confirm the running days before you book. Visit Agra Fort (about $7) the first afternoon and go to the Taj Mahal at opening time the next day (about $14), when it is cooler and quie",
    "section": "Days 3–4: Agra and the Taj Mahal",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "64": {
    "kind": "u",
@@ -1754,11 +1778,11 @@
    "where": "body",
    "context": "Take the Gatimaan Express from Delhi to Agra, a trip of about 1 hour 40 minutes. A recent listing shows the AC chair car at ₹765 ($8) and the executive class at ₹1,495 ($16). The train appears not to run on Fridays, so confirm the running days before you book. Visit Agra Fort (about $7) the first afternoon and go to the Taj Mahal at opening time the next day (about $14), when it is cooler and quie",
    "section": "Days 3–4: Agra and the Taj Mahal",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "65": {
    "kind": "u",
-   "text": "$5–21",
+   "text": "$5–16",
    "tpl": "${0}–{1}",
    "parts": [
     {
@@ -1766,19 +1790,22 @@
      "v": 5,
      "dec": 0,
      "comma": false,
-     "imp": 470
+     "imp": 467.65000000000003
     },
     {
      "side": "usd",
-     "v": 21,
+     "v": 16,
      "dec": 0,
      "comma": false,
-     "imp": 1974
+     "imp": 1496.48
     }
    ],
    "where": "body",
    "context": "Take a train from Agra to Jaipur. Prices run about $5–21 depending on the train and class, and the fastest trains take about 3 hours 40 minutes. In Jaipur, spend one day at Amer Fort (about $5) and Hawa Mahal (about $2), and the next at the City Palace (about $7) and Jantar Mantar (about $2). The markets and street food are free to browse and cheap to eat from.",
-   "section": "Days 5–6: Jaipur"
+   "section": "Days 5–6: Jaipur",
+   "source": "https://www.ixigo.com/by-train-rail/agra-to-jaipur-by-train",
+   "checked": "2027-01-02",
+   "note": "Agra–Jaipur listings for 2 Jan 2027: CC ₹450 (~$5) up to 1A ₹1,470 (~$16); fastest ~3h50"
   },
   "66": {
    "kind": "u",
@@ -1797,7 +1824,7 @@
    "context": "Take a train from Agra to Jaipur. Prices run about $5–21 depending on the train and class, and the fastest trains take about 3 hours 40 minutes. In Jaipur, spend one day at Amer Fort (about $5) and Hawa Mahal (about $2), and the next at the City Palace (about $7) and Jantar Mantar (about $2). The markets and street food are free to browse and cheap to eat from.",
    "section": "Days 5–6: Jaipur",
    "source": "https://jaipur.visitinrajasthan.com/?p=9523",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Amer Fort foreigner ticket ₹1,000 from 1 Jan 2026"
   },
   "67": {
@@ -1817,7 +1844,7 @@
    "context": "Take a train from Agra to Jaipur. Prices run about $5–21 depending on the train and class, and the fastest trains take about 3 hours 40 minutes. In Jaipur, spend one day at Amer Fort (about $5) and Hawa Mahal (about $2), and the next at the City Palace (about $7) and Jantar Mantar (about $2). The markets and street food are free to browse and cheap to eat from.",
    "section": "Days 5–6: Jaipur",
    "source": "https://jaipur.visitinrajasthan.com/?p=9523",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Hawa Mahal foreigner ticket ₹600 from 1 Jan 2026"
   },
   "68": {
@@ -1854,30 +1881,33 @@
    "context": "Take a train from Agra to Jaipur. Prices run about $5–21 depending on the train and class, and the fastest trains take about 3 hours 40 minutes. In Jaipur, spend one day at Amer Fort (about $5) and Hawa Mahal (about $2), and the next at the City Palace (about $7) and Jantar Mantar (about $2). The markets and street food are free to browse and cheap to eat from.",
    "section": "Days 5–6: Jaipur",
    "source": "https://jaipur.visitinrajasthan.com/?p=9523",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Jantar Mantar foreigner ticket ₹600 from 1 Jan 2026"
   },
   "70": {
    "kind": "lu",
-   "text": "₹1,060 ($11)",
+   "text": "₹895 ($10)",
    "tpl": "₹{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 1060,
+     "v": 895,
      "dec": 0,
      "comma": true
     },
     {
      "side": "usd",
-     "v": 11,
+     "v": 10,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "Take the Vande Bharat to Delhi, which is the fastest train and takes about 3 hours 40 minutes to 4 hours, with chair-car fares from about ₹1,060 ($11). Cheaper trains such as the double-decker run about ₹490–515 ($5) in chair car. Leave plenty of time before your flight.",
-   "section": "Day 7: back to Delhi"
+   "section": "Day 7: back to Delhi",
+   "source": "https://ixigo.com/by-train-rail/jaipur-to-delhi-by-train",
+   "checked": "2027-01-02",
+   "note": "Jaipur–Delhi Vande Bharat 20977 CC ₹895 (26481 CC ₹995), 3h45–4h05"
   },
   "71": {
    "kind": "lu",
@@ -1905,7 +1935,8 @@
    ],
    "where": "body",
    "context": "Take the Vande Bharat to Delhi, which is the fastest train and takes about 3 hours 40 minutes to 4 hours, with chair-car fares from about ₹1,060 ($11). Cheaper trains such as the double-decker run about ₹490–515 ($5) in chair car. Leave plenty of time before your flight.",
-   "section": "Day 7: back to Delhi"
+   "section": "Day 7: back to Delhi",
+   "checked": "2027-01-02"
   },
   "72": {
    "kind": "u",
@@ -1924,7 +1955,7 @@
    "context": "North India is at its best from about November to February, when days are mild and dry, which is also when many visitors come. April to June is very hot, and July to September is the monsoon. Visa fees are lower from April to June ($10 instead of $25), but the heat makes sightseeing hard work, so most budget travelers weigh that against the saving.",
    "section": "Cheapest time to go",
    "native": "USD",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "73": {
    "kind": "u",
@@ -1943,7 +1974,7 @@
    "context": "North India is at its best from about November to February, when days are mild and dry, which is also when many visitors come. April to June is very hot, and July to September is the monsoon. Visa fees are lower from April to June ($10 instead of $25), but the heat makes sightseeing hard work, so most budget travelers weigh that against the saving.",
    "section": "Cheapest time to go",
    "native": "USD",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "74": {
    "kind": "u",
@@ -2023,7 +2054,7 @@
    "where": "body",
    "context": "**Is India cheap to visit?** Daily costs are low, especially food, local transport and trains. Foreigner ticket prices at the major monuments are higher than what locals pay, but the Taj Mahal is still only about $14.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "77": {
    "kind": "lu",
@@ -2046,7 +2077,7 @@
    "where": "body",
    "context": "**How much is the Taj Mahal ticket for foreigners?** About ₹1,300 ($14) including the mausoleum, on most recent price lists. It is closed on Fridays.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "78": {
    "kind": "lu",
@@ -2068,7 +2099,8 @@
    ],
    "where": "body",
    "context": "**How much is the train from Delhi to Agra?** About ₹765 ($8) in an air-conditioned chair car on the Gatimaan Express, and about ₹1,495 ($16) in executive class. The trip takes about 1 hour 40 minutes.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "79": {
    "kind": "lu",
@@ -2090,7 +2122,8 @@
    ],
    "where": "body",
    "context": "**How much is the train from Delhi to Agra?** About ₹765 ($8) in an air-conditioned chair car on the Gatimaan Express, and about ₹1,495 ($16) in executive class. The trip takes about 1 hour 40 minutes.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "80": {
    "kind": "u",
@@ -2109,7 +2142,7 @@
    "context": "**Do I need a visa for India?** Most nationalities need an e-visa, which is $25 for 30 days from July to March and $10 from April to June. Check the official portal for your passport.",
    "section": "Frequently asked questions",
    "native": "USD",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "81": {
    "kind": "u",
@@ -2128,7 +2161,7 @@
    "context": "**Do I need a visa for India?** Most nationalities need an e-visa, which is $25 for 30 days from July to March and $10 from April to June. Check the official portal for your passport.",
    "section": "Frequently asked questions",
    "native": "USD",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",

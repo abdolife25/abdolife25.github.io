@@ -7,7 +7,7 @@
   "text": "33.95 baht = $1 (Trading Economics, 11 December 2026)",
   "date": "2026-12-23"
  },
- "checked": "2026-12-23",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "u",
@@ -18,7 +18,8 @@
      "side": "usd",
      "v": 143,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4854.85
     }
    ],
    "where": "title",
@@ -40,7 +41,8 @@
      "side": "usd",
      "v": 143,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4854.85
     }
    ],
    "where": "seoTitle",
@@ -62,12 +64,14 @@
      "side": "usd",
      "v": 143,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4854.85
     }
    ],
    "where": "description",
    "context": "Thailand trip cost 2027: 7 days in Bangkok and Chiang Mai from about $143 on a tight budget, about $501 mid-range, with real hostel, food, train and temple prices.",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "4": {
    "kind": "u",
@@ -78,12 +82,14 @@
      "side": "usd",
      "v": 501,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 17008.95
     }
    ],
    "where": "description",
    "context": "Thailand trip cost 2027: 7 days in Bangkok and Chiang Mai from about $143 on a tight budget, about $501 mid-range, with real hostel, food, train and temple prices.",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "5": {
    "kind": "u",
@@ -94,12 +100,14 @@
      "side": "usd",
      "v": 143,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4854.85
     }
    ],
    "where": "body",
    "context": "**Seven days in Thailand, Bangkok and Chiang Mai, cost about $143 on a tight budget and about $501 mid-range, flights not included.** Visit Thailand Today puts a tight day at about 1,000 baht ($29), and a street-food meal is still 40–80 baht ($1.18–2.36). The flight is usually the biggest cost: about $1,067 round trip from the US on average.",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "6": {
    "kind": "u",
@@ -110,12 +118,14 @@
      "side": "usd",
      "v": 501,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 17008.95
     }
    ],
    "where": "body",
    "context": "**Seven days in Thailand, Bangkok and Chiang Mai, cost about $143 on a tight budget and about $501 mid-range, flights not included.** Visit Thailand Today puts a tight day at about 1,000 baht ($29), and a street-food meal is still 40–80 baht ($1.18–2.36). The flight is usually the biggest cost: about $1,067 round trip from the US on average.",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "7": {
    "kind": "lu",
@@ -137,7 +147,8 @@
    ],
    "where": "body",
    "context": "**Seven days in Thailand, Bangkok and Chiang Mai, cost about $143 on a tight budget and about $501 mid-range, flights not included.** Visit Thailand Today puts a tight day at about 1,000 baht ($29), and a street-food meal is still 40–80 baht ($1.18–2.36). The flight is usually the biggest cost: about $1,067 round trip from the US on average.",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "lu",
@@ -171,23 +182,28 @@
    ],
    "where": "body",
    "context": "**Seven days in Thailand, Bangkok and Chiang Mai, cost about $143 on a tight budget and about $501 mid-range, flights not included.** Visit Thailand Today puts a tight day at about 1,000 baht ($29), and a street-food meal is still 40–80 baht ($1.18–2.36). The flight is usually the biggest cost: about $1,067 round trip from the US on average.",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "u",
-   "text": "$1,067",
+   "text": "$1,078",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 1067,
+     "v": 1078,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 36598.100000000006
     }
    ],
    "where": "body",
    "context": "**Seven days in Thailand, Bangkok and Chiang Mai, cost about $143 on a tight budget and about $501 mid-range, flights not included.** Visit Thailand Today puts a tight day at about 1,000 baht ($29), and a street-food meal is still 40–80 baht ($1.18–2.36). The flight is usually the biggest cost: about $1,067 round trip from the US on average.",
-   "section": ""
+   "section": "",
+   "source": "https://www.kayak.com/flight-routes/United-States-US0/Bangkok-BKK",
+   "checked": "2027-01-02",
+   "note": "KAYAK 12-month average US to Bangkok Suvarnabhumi round trip now $1,078 (was $1,067)"
   },
   "10": {
    "kind": "u",
@@ -198,7 +214,8 @@
      "side": "usd",
      "v": 7.4,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 251.23000000000005
     }
    ],
    "where": "body",
@@ -237,7 +254,8 @@
    ],
    "where": "body",
    "context": "No, not on the ground. A dorm bed in Bangkok costs from €6.91 ($7.40), a Skytrain ride 17–65 baht ($0.50–1.91) and the most expensive big sight, the Grand Palace, 500 baht ($15). What adds up is the flight, island boats and beach rooms in December and January.",
-   "section": "Is Thailand expensive?"
+   "section": "Is Thailand expensive?",
+   "checked": "2027-01-02"
   },
   "12": {
    "kind": "lu",
@@ -259,7 +277,8 @@
    ],
    "where": "body",
    "context": "No, not on the ground. A dorm bed in Bangkok costs from €6.91 ($7.40), a Skytrain ride 17–65 baht ($0.50–1.91) and the most expensive big sight, the Grand Palace, 500 baht ($15). What adds up is the flight, island boats and beach rooms in December and January.",
-   "section": "Is Thailand expensive?"
+   "section": "Is Thailand expensive?",
+   "checked": "2027-01-02"
   },
   "13": {
    "kind": "lu",
@@ -306,7 +325,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "14": {
    "kind": "lu",
@@ -353,7 +373,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "15": {
    "kind": "lu",
@@ -400,7 +421,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "16": {
    "kind": "lu",
@@ -447,7 +469,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "lu",
@@ -494,7 +517,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "lu",
@@ -541,7 +565,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -727,7 +752,8 @@
    ],
    "where": "body",
    "context": "The daily figures are Visit Thailand Today's. The cheapest place in the country is Khon Kaen in the northeast, at about 700 baht ($21) a day.",
-   "section": "What Thailand costs per day (2027)"
+   "section": "What Thailand costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "u",
@@ -738,7 +764,8 @@
      "side": "usd",
      "v": 34,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1154.3000000000002
     }
    ],
    "where": "body",
@@ -791,7 +818,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "u",
@@ -802,7 +830,8 @@
      "side": "usd",
      "v": 221,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 7502.950000000001
     }
    ],
    "where": "body",
@@ -820,7 +849,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "lu",
@@ -855,7 +885,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "28": {
    "kind": "lu",
@@ -890,7 +921,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "lu",
@@ -925,7 +957,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "lu",
@@ -960,7 +993,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "lu",
@@ -995,7 +1029,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "32": {
    "kind": "lu",
@@ -1065,7 +1100,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "lu",
@@ -1100,7 +1136,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "35": {
    "kind": "lu",
@@ -1146,7 +1183,8 @@
      "side": "usd",
      "v": 143,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4854.85
     }
    ],
    "where": "body",
@@ -1175,7 +1213,8 @@
      "side": "usd",
      "v": 501,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 17008.95
     }
    ],
    "where": "body",
@@ -1204,7 +1243,8 @@
      "side": "usd",
      "v": 7.4,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 251.23000000000005
     }
    ],
    "where": "body",
@@ -1220,7 +1260,8 @@
      "side": "usd",
      "v": 5.92,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 200.98400000000004
     }
    ],
    "where": "body",
@@ -1247,7 +1288,8 @@
    ],
    "where": "body",
    "context": "Bed prices: The Meadow Hostel Bangkok Khaosan and Tiny Taladnoi Hostel have dorms from €6.91 ($7.40), both rated 9.9; The Islander Chiang Mai has dorms from €5.53 ($5.92), rated 9.7 from 1,832 reviews. Sights in the total: the Grand Palace 500 baht ($15), Wat Pho 300 baht ($8.84), Wat Arun 200 baht ($5.89), the Ayutthaya combined ticket 300 baht ($8.84) plus the train there and back, and Doi Suthe",
-   "section": "What 7 days costs: Bangkok and Chiang Mai"
+   "section": "What 7 days costs: Bangkok and Chiang Mai",
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "lu",
@@ -1269,7 +1311,8 @@
    ],
    "where": "body",
    "context": "Bed prices: The Meadow Hostel Bangkok Khaosan and Tiny Taladnoi Hostel have dorms from €6.91 ($7.40), both rated 9.9; The Islander Chiang Mai has dorms from €5.53 ($5.92), rated 9.7 from 1,832 reviews. Sights in the total: the Grand Palace 500 baht ($15), Wat Pho 300 baht ($8.84), Wat Arun 200 baht ($5.89), the Ayutthaya combined ticket 300 baht ($8.84) plus the train there and back, and Doi Suthe",
-   "section": "What 7 days costs: Bangkok and Chiang Mai"
+   "section": "What 7 days costs: Bangkok and Chiang Mai",
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "lu",
@@ -1291,7 +1334,8 @@
    ],
    "where": "body",
    "context": "Bed prices: The Meadow Hostel Bangkok Khaosan and Tiny Taladnoi Hostel have dorms from €6.91 ($7.40), both rated 9.9; The Islander Chiang Mai has dorms from €5.53 ($5.92), rated 9.7 from 1,832 reviews. Sights in the total: the Grand Palace 500 baht ($15), Wat Pho 300 baht ($8.84), Wat Arun 200 baht ($5.89), the Ayutthaya combined ticket 300 baht ($8.84) plus the train there and back, and Doi Suthe",
-   "section": "What 7 days costs: Bangkok and Chiang Mai"
+   "section": "What 7 days costs: Bangkok and Chiang Mai",
+   "checked": "2027-01-02"
   },
   "43": {
    "kind": "lu",
@@ -1313,7 +1357,8 @@
    ],
    "where": "body",
    "context": "Bed prices: The Meadow Hostel Bangkok Khaosan and Tiny Taladnoi Hostel have dorms from €6.91 ($7.40), both rated 9.9; The Islander Chiang Mai has dorms from €5.53 ($5.92), rated 9.7 from 1,832 reviews. Sights in the total: the Grand Palace 500 baht ($15), Wat Pho 300 baht ($8.84), Wat Arun 200 baht ($5.89), the Ayutthaya combined ticket 300 baht ($8.84) plus the train there and back, and Doi Suthe",
-   "section": "What 7 days costs: Bangkok and Chiang Mai"
+   "section": "What 7 days costs: Bangkok and Chiang Mai",
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "lu",
@@ -1335,7 +1380,8 @@
    ],
    "where": "body",
    "context": "Bed prices: The Meadow Hostel Bangkok Khaosan and Tiny Taladnoi Hostel have dorms from €6.91 ($7.40), both rated 9.9; The Islander Chiang Mai has dorms from €5.53 ($5.92), rated 9.7 from 1,832 reviews. Sights in the total: the Grand Palace 500 baht ($15), Wat Pho 300 baht ($8.84), Wat Arun 200 baht ($5.89), the Ayutthaya combined ticket 300 baht ($8.84) plus the train there and back, and Doi Suthe",
-   "section": "What 7 days costs: Bangkok and Chiang Mai"
+   "section": "What 7 days costs: Bangkok and Chiang Mai",
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "lu",
@@ -1357,7 +1403,8 @@
    ],
    "where": "body",
    "context": "Morning at the Grand Palace when it opens at 8:30 (500 baht ($15)), then Wat Pho next door (300 baht ($8.84)) and the cross-river ferry, about 8 baht ($0.24), to Wat Arun (200 baht ($5.89)). Evenings at a night market for about 80 baht ($2.36) a meal.",
-   "section": "Days 1–3: Bangkok"
+   "section": "Days 1–3: Bangkok",
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "lu",
@@ -1379,7 +1426,8 @@
    ],
    "where": "body",
    "context": "Morning at the Grand Palace when it opens at 8:30 (500 baht ($15)), then Wat Pho next door (300 baht ($8.84)) and the cross-river ferry, about 8 baht ($0.24), to Wat Arun (200 baht ($5.89)). Evenings at a night market for about 80 baht ($2.36) a meal.",
-   "section": "Days 1–3: Bangkok"
+   "section": "Days 1–3: Bangkok",
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "lu",
@@ -1401,7 +1449,17 @@
    ],
    "where": "body",
    "context": "Morning at the Grand Palace when it opens at 8:30 (500 baht ($15)), then Wat Pho next door (300 baht ($8.84)) and the cross-river ferry, about 8 baht ($0.24), to Wat Arun (200 baht ($5.89)). Evenings at a night market for about 80 baht ($2.36) a meal.",
-   "section": "Days 1–3: Bangkok"
+   "section": "Days 1–3: Bangkok",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      5
+     ],
+     "source": "https://tourismattractions.net/thailand/wat-arun-ferry-and-tickets-guide",
+     "note": "Tha Tien (N8) to Wat Arun cross-river ferry is 5 baht one way (guide updated Mar 2026); gkomunika.com 2026 transport guide also gives 4-5 baht for cross-river ferries. No source found for 8 baht. Change is -37.5% so will be flagged; please review."
+    }
+   ]
   },
   "48": {
    "kind": "lu",
@@ -1423,7 +1481,8 @@
    ],
    "where": "body",
    "context": "Morning at the Grand Palace when it opens at 8:30 (500 baht ($15)), then Wat Pho next door (300 baht ($8.84)) and the cross-river ferry, about 8 baht ($0.24), to Wat Arun (200 baht ($5.89)). Evenings at a night market for about 80 baht ($2.36) a meal.",
-   "section": "Days 1–3: Bangkok"
+   "section": "Days 1–3: Bangkok",
+   "checked": "2027-01-02"
   },
   "49": {
    "kind": "lu",
@@ -1445,7 +1504,8 @@
    ],
    "where": "body",
    "context": "Morning at the Grand Palace when it opens at 8:30 (500 baht ($15)), then Wat Pho next door (300 baht ($8.84)) and the cross-river ferry, about 8 baht ($0.24), to Wat Arun (200 baht ($5.89)). Evenings at a night market for about 80 baht ($2.36) a meal.",
-   "section": "Days 1–3: Bangkok"
+   "section": "Days 1–3: Bangkok",
+   "checked": "2027-01-02"
   },
   "50": {
    "kind": "lu",
@@ -1479,7 +1539,8 @@
    ],
    "where": "body",
    "context": "Day 3 is Ayutthaya, the old capital: a third-class train is 15–20 baht ($0.44–0.59) each way, and the combined ticket covers seven temples for 300 baht ($8.84). **Ayutthaya without the logistics:** the [Ayutthaya day tour from Bangkok](/go/k/ayutthaya-day-tour.html?s=thailand-trip-cost) (Klook) adds the Bang Pa-In Summer Palace.",
-   "section": "Days 1–3: Bangkok"
+   "section": "Days 1–3: Bangkok",
+   "checked": "2027-01-02"
   },
   "51": {
    "kind": "lu",
@@ -1501,7 +1562,8 @@
    ],
    "where": "body",
    "context": "Day 3 is Ayutthaya, the old capital: a third-class train is 15–20 baht ($0.44–0.59) each way, and the combined ticket covers seven temples for 300 baht ($8.84). **Ayutthaya without the logistics:** the [Ayutthaya day tour from Bangkok](/go/k/ayutthaya-day-tour.html?s=thailand-trip-cost) (Klook) adds the Bang Pa-In Summer Palace.",
-   "section": "Days 1–3: Bangkok"
+   "section": "Days 1–3: Bangkok",
+   "checked": "2027-01-02"
   },
   "52": {
    "kind": "lu",
@@ -1535,7 +1597,8 @@
    ],
    "where": "body",
    "context": "The sleeper from Bangkok to Chiang Mai is 688–1,653 baht ($20–49) for a berth, and it saves a night's bed.",
-   "section": "Day 4: the night train north"
+   "section": "Day 4: the night train north",
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "lu",
@@ -1557,7 +1620,8 @@
    ],
    "where": "body",
    "context": "Old-city temples, the night bazaar and Doi Suthep, the hilltop temple, for 30 baht ($0.88). A red songthaew up is about 50 baht ($1.47) each way once it fills. A cooking class is 800–1,500 baht ($24–44) including a big meal.",
-   "section": "Days 5–7: Chiang Mai"
+   "section": "Days 5–7: Chiang Mai",
+   "checked": "2027-01-02"
   },
   "54": {
    "kind": "lu",
@@ -1579,7 +1643,8 @@
    ],
    "where": "body",
    "context": "Old-city temples, the night bazaar and Doi Suthep, the hilltop temple, for 30 baht ($0.88). A red songthaew up is about 50 baht ($1.47) each way once it fills. A cooking class is 800–1,500 baht ($24–44) including a big meal.",
-   "section": "Days 5–7: Chiang Mai"
+   "section": "Days 5–7: Chiang Mai",
+   "checked": "2027-01-02"
   },
   "55": {
    "kind": "lu",
@@ -1617,35 +1682,43 @@
   },
   "56": {
    "kind": "u",
-   "text": "$1,067",
+   "text": "$1,078",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 1067,
+     "v": 1078,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 36598.100000000006
     }
    ],
    "where": "body",
    "context": "KAYAK's 12-month average for a round trip from the US to Bangkok Suvarnabhumi is $1,067; from Los Angeles it averages $792. Flights often connect in the Gulf or Asia. If a delay makes you miss a connection, [Compensair](/go/compensair.html?s=thailand-trip-cost) can check whether you are owed money.",
-   "section": "Flights to Thailand"
+   "section": "Flights to Thailand",
+   "source": "https://www.kayak.com/flight-routes/United-States-US0/Bangkok-BKK",
+   "checked": "2027-01-02",
+   "note": "KAYAK 12-month average US to BKK round trip now $1,078"
   },
   "57": {
    "kind": "u",
-   "text": "$792",
+   "text": "$808",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 792,
+     "v": 808,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 27431.600000000002
     }
    ],
    "where": "body",
    "context": "KAYAK's 12-month average for a round trip from the US to Bangkok Suvarnabhumi is $1,067; from Los Angeles it averages $792. Flights often connect in the Gulf or Asia. If a delay makes you miss a connection, [Compensair](/go/compensair.html?s=thailand-trip-cost) can check whether you are owed money.",
-   "section": "Flights to Thailand"
+   "section": "Flights to Thailand",
+   "source": "https://www.kayak.com/flight-routes/United-States-US0/Bangkok-BKK",
+   "checked": "2027-01-02",
+   "note": "Same KAYAK page: Los Angeles round trip averages $808 (LAX route page shows $807)"
   },
   "58": {
    "kind": "lu",
@@ -1679,7 +1752,8 @@
    ],
    "where": "body",
    "context": "A week of islands costs more than a week in Bangkok and Chiang Mai, mainly for boats and beach rooms. A ferry from Phuket to Koh Phi Phi is 400–700 baht ($12–21) one way, plus the 400 baht ($12) Maya Bay park fee. See our island guides for real bed prices: [where to stay in Phuket](/where-to-stay-phuket.html), [Krabi](/where-to-stay-krabi.html) and [Koh Samui](/where-to-stay-koh-samui.html).",
-   "section": "The islands: what they add"
+   "section": "The islands: what they add",
+   "checked": "2027-01-02"
   },
   "59": {
    "kind": "lu",
@@ -1701,7 +1775,8 @@
    ],
    "where": "body",
    "context": "A week of islands costs more than a week in Bangkok and Chiang Mai, mainly for boats and beach rooms. A ferry from Phuket to Koh Phi Phi is 400–700 baht ($12–21) one way, plus the 400 baht ($12) Maya Bay park fee. See our island guides for real bed prices: [where to stay in Phuket](/where-to-stay-phuket.html), [Krabi](/where-to-stay-krabi.html) and [Koh Samui](/where-to-stay-koh-samui.html).",
-   "section": "The islands: what they add"
+   "section": "The islands: what they add",
+   "checked": "2027-01-02"
   },
   "60": {
    "kind": "lu",
@@ -1723,7 +1798,8 @@
    ],
    "where": "body",
    "context": "- **The new entry fee.** Thailand's government approved a 450 baht ($13) tourist entry fee on 15 December 2026. Collection from air arrivals is not expected before June or July 2027, and no start date has been set. Budget for it if you fly in late 2027.",
-   "section": "What to skip and what to watch"
+   "section": "What to skip and what to watch",
+   "checked": "2027-01-02"
   },
   "61": {
    "kind": "u",
@@ -1734,12 +1810,14 @@
      "side": "usd",
      "v": 143,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4854.85
     }
    ],
    "where": "body",
    "context": "**How much does a trip to Thailand cost for a week?** About $143 on a tight budget and about $501 mid-range for 7 days in Bangkok and Chiang Mai, flights not included.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "62": {
    "kind": "u",
@@ -1750,12 +1828,14 @@
      "side": "usd",
      "v": 501,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 17008.95
     }
    ],
    "where": "body",
    "context": "**How much does a trip to Thailand cost for a week?** About $143 on a tight budget and about $501 mid-range for 7 days in Bangkok and Chiang Mai, flights not included.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "63": {
    "kind": "lu",
@@ -1777,7 +1857,8 @@
    ],
    "where": "body",
    "context": "**Is Thailand expensive?** No. A tight day is about 1,000 baht ($29), a street meal 40–80 baht ($1.18–2.36) and a dorm bed from €6.91 ($7.40). The flight is the biggest cost.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "64": {
    "kind": "lu",
@@ -1811,7 +1892,8 @@
    ],
    "where": "body",
    "context": "**Is Thailand expensive?** No. A tight day is about 1,000 baht ($29), a street meal 40–80 baht ($1.18–2.36) and a dorm bed from €6.91 ($7.40). The flight is the biggest cost.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "65": {
    "kind": "u",
@@ -1822,7 +1904,8 @@
      "side": "usd",
      "v": 7.4,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 251.23000000000005
     }
    ],
    "where": "body",
@@ -1849,7 +1932,8 @@
    ],
    "where": "body",
    "context": "**How much money do I need per day in Thailand?** About 1,000 baht ($29) a day on a tight budget and about 2,700 baht ($80) mid-range, according to Visit Thailand Today.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "67": {
    "kind": "lu",
@@ -1871,7 +1955,8 @@
    ],
    "where": "body",
    "context": "**How much money do I need per day in Thailand?** About 1,000 baht ($29) a day on a tight budget and about 2,700 baht ($80) mid-range, according to Visit Thailand Today.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "68": {
    "kind": "lu",
@@ -1893,7 +1978,8 @@
    ],
    "where": "body",
    "context": "**Do I need to pay to enter Thailand?** Not yet. A 450 baht ($13) entry fee was approved on 15 December 2026, but collection is not expected to start before mid-2027. Most visitors can enter without a visa; check the rules for your passport and fill in the free Thailand Digital Arrival Card before you fly.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "69": {
    "kind": "u",
@@ -1904,11 +1990,13 @@
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 679.0000000000001
     }
    ],
    "where": "body",
-   "context": "7-day table (USD first for the Trip Cost Radar)"
+   "context": "7-day table (USD first for the Trip Cost Radar)",
+   "checked": "2027-01-02"
   },
   "70": {
    "kind": "u",
@@ -1919,11 +2007,13 @@
      "side": "usd",
      "v": 49,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1663.5500000000002
     }
    ],
    "where": "body",
-   "context": "7-day table (USD first for the Trip Cost Radar)"
+   "context": "7-day table (USD first for the Trip Cost Radar)",
+   "checked": "2027-01-02"
   },
   "71": {
    "kind": "u",
@@ -1934,11 +2024,13 @@
      "side": "usd",
      "v": 37,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1256.15
     }
    ],
    "where": "body",
-   "context": "7-day table (USD first for the Trip Cost Radar)"
+   "context": "7-day table (USD first for the Trip Cost Radar)",
+   "checked": "2027-01-02"
   },
   "72": {
    "kind": "u",
@@ -1949,11 +2041,13 @@
      "side": "usd",
      "v": 108,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3666.6000000000004
     }
    ],
    "where": "body",
-   "context": "7-day table (USD first for the Trip Cost Radar)"
+   "context": "7-day table (USD first for the Trip Cost Radar)",
+   "checked": "2027-01-02"
   },
   "73": {
    "kind": "u",
@@ -1964,11 +2058,13 @@
      "side": "usd",
      "v": 11,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 373.45000000000005
     }
    ],
    "where": "body",
-   "context": "7-day table (USD first for the Trip Cost Radar)"
+   "context": "7-day table (USD first for the Trip Cost Radar)",
+   "checked": "2027-01-02"
   },
   "74": {
    "kind": "u",
@@ -1979,7 +2075,8 @@
      "side": "usd",
      "v": 29,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 984.5500000000002
     }
    ],
    "where": "body",
@@ -1994,11 +2091,13 @@
      "side": "usd",
      "v": 40,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1358.0000000000002
     }
    ],
    "where": "body",
-   "context": "7-day table (USD first for the Trip Cost Radar)"
+   "context": "7-day table (USD first for the Trip Cost Radar)",
+   "checked": "2027-01-02"
   },
   "76": {
    "kind": "u",
@@ -2009,7 +2108,8 @@
      "side": "usd",
      "v": 93,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3157.3500000000004
     }
    ],
    "where": "body",
@@ -2024,11 +2124,13 @@
      "side": "usd",
      "v": 29,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 984.5500000000002
     }
    ],
    "where": "body",
-   "context": "7-day table (USD first for the Trip Cost Radar)"
+   "context": "7-day table (USD first for the Trip Cost Radar)",
+   "checked": "2027-01-02"
   },
   "78": {
    "kind": "u",
@@ -2039,17 +2141,20 @@
      "side": "usd",
      "v": 27,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 916.6500000000001
     },
     {
      "side": "usd",
      "v": 44,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1493.8000000000002
     }
    ],
    "where": "body",
-   "context": "per-day table (USD first for the Trip Cost Radar)"
+   "context": "per-day table (USD first for the Trip Cost Radar)",
+   "checked": "2027-01-02"
   },
   "79": {
    "kind": "u",
@@ -2060,11 +2165,13 @@
      "side": "usd",
      "v": 80,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2716.0000000000005
     }
    ],
    "where": "body",
-   "context": "7-day table (USD first for the Trip Cost Radar)"
+   "context": "7-day table (USD first for the Trip Cost Radar)",
+   "checked": "2027-01-02"
   },
   "80": {
    "kind": "u",
@@ -2075,21 +2182,24 @@
      "side": "usd",
      "v": 74,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2512.3
     },
     {
      "side": "usd",
      "v": 118,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4006.1000000000004
     }
    ],
    "where": "body",
-   "context": "per-day table (USD first for the Trip Cost Radar)"
+   "context": "per-day table (USD first for the Trip Cost Radar)",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",
-   "text": "23 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

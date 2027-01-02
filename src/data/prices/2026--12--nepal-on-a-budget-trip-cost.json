@@ -7,7 +7,7 @@
   "text": "about NPR 150 = $1 (the reference rate on 31 December)",
   "date": "2026-12-31"
  },
- "checked": "2026-12-09",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "u",
@@ -212,7 +212,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "u",
@@ -272,7 +273,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "12": {
    "kind": "u",
@@ -439,7 +441,8 @@
    ],
    "where": "body",
    "context": "Food is where Nepal is cheapest. Lonely Planet's recent price list puts a plate of momos (steamed dumplings) at about $1 and a hostel bed from about $3, and dal bhat (rice, lentil soup and curry, usually with free refills) is the standard budget meal. Tourist restaurants in Thamel and Lakeside charge more, so eat where Nepali families eat.",
-   "section": "What Nepal costs per day (2027)"
+   "section": "What Nepal costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "u",
@@ -456,7 +459,8 @@
    ],
    "where": "body",
    "context": "Food is where Nepal is cheapest. Lonely Planet's recent price list puts a plate of momos (steamed dumplings) at about $1 and a hostel bed from about $3, and dal bhat (rice, lentil soup and curry, usually with free refills) is the standard budget meal. Tourist restaurants in Thamel and Lakeside charge more, so eat where Nepali families eat.",
-   "section": "What Nepal costs per day (2027)"
+   "section": "What Nepal costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "u",
@@ -474,7 +478,8 @@
    "where": "body",
    "context": "Beds vary a lot by season. Autumn and spring are peak trekking seasons, when the best-value guesthouses fill up, so treat the bed row as a planning range, not a quote. Most nationalities can get a visa on arrival at Kathmandu airport: **$30 for 15 days, $50 for 30 days and $125 for 90 days**, according to the Nepal Tourism Board. Check the rules for your own passport before you fly.",
    "section": "What Nepal costs per day (2027)",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "u",
@@ -492,7 +497,8 @@
    "where": "body",
    "context": "Beds vary a lot by season. Autumn and spring are peak trekking seasons, when the best-value guesthouses fill up, so treat the bed row as a planning range, not a quote. Most nationalities can get a visa on arrival at Kathmandu airport: **$30 for 15 days, $50 for 30 days and $125 for 90 days**, according to the Nepal Tourism Board. Check the rules for your own passport before you fly.",
    "section": "What Nepal costs per day (2027)",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "21": {
    "kind": "u",
@@ -510,7 +516,8 @@
    "where": "body",
    "context": "Beds vary a lot by season. Autumn and spring are peak trekking seasons, when the best-value guesthouses fill up, so treat the bed row as a planning range, not a quote. Most nationalities can get a visa on arrival at Kathmandu airport: **$30 for 15 days, $50 for 30 days and $125 for 90 days**, according to the Nepal Tourism Board. Check the rules for your own passport before you fly.",
    "section": "What Nepal costs per day (2027)",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "22": {
    "kind": "u",
@@ -600,7 +607,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "u",
@@ -660,7 +668,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "u",
@@ -826,7 +835,8 @@
    ],
    "where": "body",
    "context": "These are foreign adult prices on recent price lists, converted at about NPR 148 = $1. Prices change and sources sometimes differ, so carry cash and confirm at the gate.",
-   "section": "Heritage-site fees for foreigners"
+   "section": "Heritage-site fees for foreigners",
+   "checked": "2027-01-02"
   },
   "33": {
    "kind": "u",
@@ -843,7 +853,8 @@
    ],
    "where": "body",
    "context": "These are foreign adult prices on recent price lists, converted at about NPR 148 = $1. Prices change and sources sometimes differ, so carry cash and confirm at the gate.",
-   "section": "Heritage-site fees for foreigners"
+   "section": "Heritage-site fees for foreigners",
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "u",
@@ -873,7 +884,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "35": {
    "kind": "u",
@@ -903,7 +915,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "36": {
    "kind": "u",
@@ -933,7 +946,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "37": {
    "kind": "u",
@@ -963,7 +977,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "38": {
    "kind": "u",
@@ -993,7 +1008,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "39": {
    "kind": "u",
@@ -1023,7 +1039,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "40": {
    "kind": "u",
@@ -1053,7 +1070,8 @@
      "About (USD)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "l",
@@ -1069,7 +1087,8 @@
    ],
    "where": "body",
    "context": "Bhaktapur is the one to check before you go. Most lists show NPR 1,800 for foreigners, but one recent report says the fee rose to NPR 2,000 (about $14) in mid-2026. Either way, the ticket covers the whole old town, and you can ask for it to be extended if you stay overnight.",
-   "section": "Heritage-site fees for foreigners"
+   "section": "Heritage-site fees for foreigners",
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "lu",
@@ -1108,7 +1127,8 @@
    ],
    "where": "body",
    "context": "Land at Tribhuvan airport and take a taxi to Thamel, the main backpacker district. On day 1, walk to Kathmandu Durbar Square (about $7) and climb to Swayambhunath (about $1) for the sunset view over the city. On day 2, see Pashupatinath (about $7), the Hindu temple on the river where cremations take place in the open, then walk to Boudhanath (about $3), one of the largest stupas in the world. Day ",
-   "section": "Days 1–3: Kathmandu Valley"
+   "section": "Days 1–3: Kathmandu Valley",
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "u",
@@ -1125,7 +1145,8 @@
    ],
    "where": "body",
    "context": "Land at Tribhuvan airport and take a taxi to Thamel, the main backpacker district. On day 1, walk to Kathmandu Durbar Square (about $7) and climb to Swayambhunath (about $1) for the sunset view over the city. On day 2, see Pashupatinath (about $7), the Hindu temple on the river where cremations take place in the open, then walk to Boudhanath (about $3), one of the largest stupas in the world. Day ",
-   "section": "Days 1–3: Kathmandu Valley"
+   "section": "Days 1–3: Kathmandu Valley",
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "u",
@@ -1142,7 +1163,8 @@
    ],
    "where": "body",
    "context": "Land at Tribhuvan airport and take a taxi to Thamel, the main backpacker district. On day 1, walk to Kathmandu Durbar Square (about $7) and climb to Swayambhunath (about $1) for the sunset view over the city. On day 2, see Pashupatinath (about $7), the Hindu temple on the river where cremations take place in the open, then walk to Boudhanath (about $3), one of the largest stupas in the world. Day ",
-   "section": "Days 1–3: Kathmandu Valley"
+   "section": "Days 1–3: Kathmandu Valley",
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "u",
@@ -1159,7 +1181,8 @@
    ],
    "where": "body",
    "context": "Land at Tribhuvan airport and take a taxi to Thamel, the main backpacker district. On day 1, walk to Kathmandu Durbar Square (about $7) and climb to Swayambhunath (about $1) for the sunset view over the city. On day 2, see Pashupatinath (about $7), the Hindu temple on the river where cremations take place in the open, then walk to Boudhanath (about $3), one of the largest stupas in the world. Day ",
-   "section": "Days 1–3: Kathmandu Valley"
+   "section": "Days 1–3: Kathmandu Valley",
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "u",
@@ -1176,7 +1199,8 @@
    ],
    "where": "body",
    "context": "Land at Tribhuvan airport and take a taxi to Thamel, the main backpacker district. On day 1, walk to Kathmandu Durbar Square (about $7) and climb to Swayambhunath (about $1) for the sunset view over the city. On day 2, see Pashupatinath (about $7), the Hindu temple on the river where cremations take place in the open, then walk to Boudhanath (about $3), one of the largest stupas in the world. Day ",
-   "section": "Days 1–3: Kathmandu Valley"
+   "section": "Days 1–3: Kathmandu Valley",
+   "checked": "2027-01-02"
   },
   "48": {
    "kind": "u",
@@ -1193,7 +1217,8 @@
    ],
    "where": "body",
    "context": "Land at Tribhuvan airport and take a taxi to Thamel, the main backpacker district. On day 1, walk to Kathmandu Durbar Square (about $7) and climb to Swayambhunath (about $1) for the sunset view over the city. On day 2, see Pashupatinath (about $7), the Hindu temple on the river where cremations take place in the open, then walk to Boudhanath (about $3), one of the largest stupas in the world. Day ",
-   "section": "Days 1–3: Kathmandu Valley"
+   "section": "Days 1–3: Kathmandu Valley",
+   "checked": "2027-01-02"
   },
   "49": {
    "kind": "u",
@@ -1217,7 +1242,8 @@
    ],
    "where": "body",
    "context": "The tourist bus from Kathmandu to Pokhara takes about 7 hours and costs about $5–9. Greenline, the more comfortable bus with a lunch stop, is about $25. A flight takes about 25 minutes but costs far more. In Pokhara, stay in Lakeside. Rent a rowing boat on Phewa Lake (about $3–5 an hour) and stop at the Tal Barahi temple on its island, hike up to the World Peace Pagoda, which is free, and get up e",
-   "section": "Days 4–6: Pokhara"
+   "section": "Days 4–6: Pokhara",
+   "checked": "2027-01-02"
   },
   "50": {
    "kind": "u",
@@ -1234,7 +1260,8 @@
    ],
    "where": "body",
    "context": "The tourist bus from Kathmandu to Pokhara takes about 7 hours and costs about $5–9. Greenline, the more comfortable bus with a lunch stop, is about $25. A flight takes about 25 minutes but costs far more. In Pokhara, stay in Lakeside. Rent a rowing boat on Phewa Lake (about $3–5 an hour) and stop at the Tal Barahi temple on its island, hike up to the World Peace Pagoda, which is free, and get up e",
-   "section": "Days 4–6: Pokhara"
+   "section": "Days 4–6: Pokhara",
+   "checked": "2027-01-02"
   },
   "51": {
    "kind": "u",
@@ -1307,7 +1334,8 @@
    ],
    "where": "body",
    "context": "**Chitwan National Park** is the best add-on if you want wildlife: rhinos, elephants and, with luck, a tiger. The park fee for foreigners is NPR 2,000 per day plus 13% VAT, about $15 a day, according to the Nepal Tourism Board. A shared jeep safari is about $20–30.",
-   "section": "Beyond the week: Chitwan and trekking"
+   "section": "Beyond the week: Chitwan and trekking",
+   "checked": "2027-01-02"
   },
   "55": {
    "kind": "u",
@@ -1324,7 +1352,8 @@
    ],
    "where": "body",
    "context": "**Chitwan National Park** is the best add-on if you want wildlife: rhinos, elephants and, with luck, a tiger. The park fee for foreigners is NPR 2,000 per day plus 13% VAT, about $15 a day, according to the Nepal Tourism Board. A shared jeep safari is about $20–30.",
-   "section": "Beyond the week: Chitwan and trekking"
+   "section": "Beyond the week: Chitwan and trekking",
+   "checked": "2027-01-02"
   },
   "56": {
    "kind": "u",
@@ -1364,7 +1393,8 @@
    ],
    "where": "body",
    "context": "**Trekking** is why many people come. The Annapurna Conservation Area permit is NPR 3,000, about $20. Since April 2023, Nepal has required foreign trekkers in national parks and conservation areas to hire a licensed guide. Reports from the Annapurna region say enforcement varies, and the rules around the TIMS card have also changed more than once, so check the latest rules with the Nepal Tourism B",
-   "section": "Beyond the week: Chitwan and trekking"
+   "section": "Beyond the week: Chitwan and trekking",
+   "checked": "2027-01-02"
   },
   "58": {
    "kind": "u",
@@ -1381,7 +1411,8 @@
    ],
    "where": "body",
    "context": "**Trekking** is why many people come. The Annapurna Conservation Area permit is NPR 3,000, about $20. Since April 2023, Nepal has required foreign trekkers in national parks and conservation areas to hire a licensed guide. Reports from the Annapurna region say enforcement varies, and the rules around the TIMS card have also changed more than once, so check the latest rules with the Nepal Tourism B",
-   "section": "Beyond the week: Chitwan and trekking"
+   "section": "Beyond the week: Chitwan and trekking",
+   "checked": "2027-01-02"
   },
   "59": {
    "kind": "u",
@@ -1432,7 +1463,8 @@
    ],
    "where": "body",
    "context": "**Is Nepal cheap to visit?** Yes. Beds, food and buses are among the cheapest in Asia. Heritage fees in the Kathmandu Valley add up to about $37 for the six main sites.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "62": {
    "kind": "u",
@@ -1450,7 +1482,8 @@
    "where": "body",
    "context": "**How much is the Nepal visa?** On arrival, $30 for 15 days, $50 for 30 days and $125 for 90 days, according to the Nepal Tourism Board. Check the rules for your passport.",
    "section": "Frequently asked questions",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "63": {
    "kind": "u",
@@ -1468,7 +1501,8 @@
    "where": "body",
    "context": "**How much is the Nepal visa?** On arrival, $30 for 15 days, $50 for 30 days and $125 for 90 days, according to the Nepal Tourism Board. Check the rules for your passport.",
    "section": "Frequently asked questions",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "64": {
    "kind": "u",
@@ -1486,7 +1520,8 @@
    "where": "body",
    "context": "**How much is the Nepal visa?** On arrival, $30 for 15 days, $50 for 30 days and $125 for 90 days, according to the Nepal Tourism Board. Check the rules for your passport.",
    "section": "Frequently asked questions",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "65": {
    "kind": "u",
@@ -1510,7 +1545,8 @@
    ],
    "where": "body",
    "context": "**How much is the bus from Kathmandu to Pokhara?** About $5–9 on the regular tourist bus and about $25 on Greenline. The trip takes about 7 hours.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "66": {
    "kind": "u",
@@ -1527,11 +1563,12 @@
    ],
    "where": "body",
    "context": "**How much is the bus from Kathmandu to Pokhara?** About $5–9 on the regular tourist bus and about $25 on Greenline. The trip takes about 7 hours.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",
-   "text": "9 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

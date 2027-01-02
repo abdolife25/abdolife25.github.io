@@ -18,7 +18,8 @@
      "side": "usd",
      "v": 157,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3152.56
     }
    ],
    "where": "body",
@@ -35,7 +36,8 @@
      "side": "usd",
      "v": 1800,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 36144
     }
    ],
    "where": "body",
@@ -52,7 +54,8 @@
      "side": "usd",
      "v": 1036,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 20802.879999999997
     }
    ],
    "where": "body",
@@ -85,7 +88,8 @@
      "side": "usd",
      "v": 1243,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 24959.44
     }
    ],
    "where": "body",
@@ -118,7 +122,8 @@
      "side": "usd",
      "v": 802,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 16104.159999999998
     }
    ],
    "where": "body",
@@ -151,7 +156,8 @@
      "side": "usd",
      "v": 870,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 17469.6
     }
    ],
    "where": "body",
@@ -184,7 +190,8 @@
      "side": "usd",
      "v": 430,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 8634.4
     }
    ],
    "where": "body",
@@ -217,7 +224,8 @@
      "side": "usd",
      "v": 829,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 16646.32
     }
    ],
    "where": "body",
@@ -250,7 +258,8 @@
      "side": "usd",
      "v": 472,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 9477.759999999998
     }
    ],
    "where": "body",
@@ -283,7 +292,8 @@
      "side": "usd",
      "v": 734,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 14738.72
     }
    ],
    "where": "body",
@@ -316,7 +326,8 @@
      "side": "usd",
      "v": 449,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 9015.92
     }
    ],
    "where": "body",
@@ -349,7 +360,8 @@
      "side": "usd",
      "v": 694,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 13935.519999999999
     }
    ],
    "where": "body",
@@ -382,7 +394,8 @@
      "side": "usd",
      "v": 185,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3714.7999999999997
     }
    ],
    "where": "body",
@@ -415,7 +428,8 @@
      "side": "usd",
      "v": 353,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 7088.24
     }
    ],
    "where": "body",
@@ -448,7 +462,8 @@
      "side": "usd",
      "v": 157,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3152.56
     }
    ],
    "where": "body",
@@ -481,7 +496,8 @@
      "side": "usd",
      "v": 361,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 7248.879999999999
     }
    ],
    "where": "body",
@@ -514,7 +530,8 @@
      "side": "usd",
      "v": 200,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4015.9999999999995
     }
    ],
    "where": "body",
@@ -547,7 +564,8 @@
      "side": "usd",
      "v": 327,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 6566.16
     }
    ],
    "where": "body",
@@ -580,7 +598,8 @@
      "side": "usd",
      "v": 1036,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 20802.879999999997
     }
    ],
    "where": "body",
@@ -597,7 +616,8 @@
      "side": "usd",
      "v": 1243,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 24959.44
     }
    ],
    "where": "body",
@@ -614,7 +634,8 @@
      "side": "usd",
      "v": 1348,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 27067.839999999997
     }
    ],
    "where": "body",
@@ -631,7 +652,8 @@
      "side": "usd",
      "v": 1067,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 21425.359999999997
     }
    ],
    "where": "body",
@@ -648,7 +670,8 @@
      "side": "usd",
      "v": 1868,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 37509.439999999995
     }
    ],
    "where": "body",
@@ -665,13 +688,15 @@
      "side": "usd",
      "v": 400,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 8031.999999999999
     }
    ],
    "where": "body",
    "context": "One of the newest Sandals resorts, with 301 rooms (AFAR). It won first place among all-inclusive resorts in the 2026 Travvy Awards, a vote of travel advisors (TravelPulse, November 2026). Kayak's cheapest night was $1,036 for a standard room, and its two-week average $1,243 on weeknights and $1,348 on weekend nights. Its monthly averages run from $1,067 in August to $1,868 in March. Magic Guides (",
    "section": "Sandals Saint Vincent and the Grenadines",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "u",
@@ -682,13 +707,15 @@
      "side": "usd",
      "v": 850,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 17068
     }
    ],
    "where": "body",
    "context": "One of the newest Sandals resorts, with 301 rooms (AFAR). It won first place among all-inclusive resorts in the 2026 Travvy Awards, a vote of travel advisors (TravelPulse, November 2026). Kayak's cheapest night was $1,036 for a standard room, and its two-week average $1,243 on weeknights and $1,348 on weekend nights. Its monthly averages run from $1,067 in August to $1,868 in March. Magic Guides (",
    "section": "Sandals Saint Vincent and the Grenadines",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "u",
@@ -699,7 +726,8 @@
      "side": "usd",
      "v": 802,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 16104.159999999998
     }
    ],
    "where": "body",
@@ -716,7 +744,8 @@
      "side": "usd",
      "v": 870,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 17469.6
     }
    ],
    "where": "body",
@@ -733,7 +762,8 @@
      "side": "usd",
      "v": 875,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 17570
     }
    ],
    "where": "body",
@@ -750,7 +780,8 @@
      "side": "usd",
      "v": 1400,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 28111.999999999996
     }
    ],
    "where": "body",
@@ -767,7 +798,8 @@
      "side": "usd",
      "v": 817,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 16405.359999999997
     }
    ],
    "where": "body",
@@ -784,7 +816,8 @@
      "side": "usd",
      "v": 430,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 8634.4
     }
    ],
    "where": "body",
@@ -801,7 +834,8 @@
      "side": "usd",
      "v": 829,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 16646.32
     }
    ],
    "where": "body",
@@ -818,7 +852,8 @@
      "side": "usd",
      "v": 909,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 18252.719999999998
     }
    ],
    "where": "body",
@@ -835,7 +870,8 @@
      "side": "usd",
      "v": 682,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 13694.56
     }
    ],
    "where": "body",
@@ -852,7 +888,8 @@
      "side": "usd",
      "v": 1192,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 23935.359999999997
     }
    ],
    "where": "body",
@@ -869,7 +906,8 @@
      "side": "usd",
      "v": 472,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 9477.759999999998
     }
    ],
    "where": "body",
@@ -886,7 +924,8 @@
      "side": "usd",
      "v": 734,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 14738.72
     }
    ],
    "where": "body",
@@ -903,7 +942,8 @@
      "side": "usd",
      "v": 753,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 15120.239999999998
     }
    ],
    "where": "body",
@@ -920,7 +960,8 @@
      "side": "usd",
      "v": 648,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 13011.839999999998
     }
    ],
    "where": "body",
@@ -937,7 +978,8 @@
      "side": "usd",
      "v": 1139,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 22871.12
     }
    ],
    "where": "body",
@@ -954,7 +996,8 @@
      "side": "usd",
      "v": 449,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 9015.92
     }
    ],
    "where": "body",
@@ -971,7 +1014,8 @@
      "side": "usd",
      "v": 694,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 13935.519999999999
     }
    ],
    "where": "body",
@@ -988,13 +1032,15 @@
      "side": "usd",
      "v": 39,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 783.1199999999999
     }
    ],
    "where": "body",
    "context": "A resort at Vieux Fort, in the south of Saint Lucia, with a family wing (Splash) and an adults-only wing (Harmony), according to its own site. Sunwing lists it as a 2026 Tripadvisor Travelers' Choice winner. Kayak scores it 8.6/10 (200 reviews), with a cheapest night of $449 and a two-week average of $694 on weeknights. Its winter 2027 offer must be booked by 8 January 2027; extra children cost $3",
    "section": "Coconut Bay Beach Resort & Spa",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "u",
@@ -1005,13 +1051,15 @@
      "side": "usd",
      "v": 59,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1184.7199999999998
     }
    ],
    "where": "body",
    "context": "A resort at Vieux Fort, in the south of Saint Lucia, with a family wing (Splash) and an adults-only wing (Harmony), according to its own site. Sunwing lists it as a 2026 Tripadvisor Travelers' Choice winner. Kayak scores it 8.6/10 (200 reviews), with a cheapest night of $449 and a two-week average of $694 on weeknights. Its winter 2027 offer must be booked by 8 January 2027; extra children cost $3",
    "section": "Coconut Bay Beach Resort & Spa",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "u",
@@ -1022,13 +1070,15 @@
      "side": "usd",
      "v": 6,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 120.47999999999999
     }
    ],
    "where": "body",
    "context": "A resort at Vieux Fort, in the south of Saint Lucia, with a family wing (Splash) and an adults-only wing (Harmony), according to its own site. Sunwing lists it as a 2026 Tripadvisor Travelers' Choice winner. Kayak scores it 8.6/10 (200 reviews), with a cheapest night of $449 and a two-week average of $694 on weeknights. Its winter 2027 offer must be booked by 8 January 2027; extra children cost $3",
    "section": "Coconut Bay Beach Resort & Spa",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "u",
@@ -1039,13 +1089,15 @@
      "side": "usd",
      "v": 3,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 60.239999999999995
     }
    ],
    "where": "body",
    "context": "A resort at Vieux Fort, in the south of Saint Lucia, with a family wing (Splash) and an adults-only wing (Harmony), according to its own site. Sunwing lists it as a 2026 Tripadvisor Travelers' Choice winner. Kayak scores it 8.6/10 (200 reviews), with a cheapest night of $449 and a two-week average of $694 on weeknights. Its winter 2027 offer must be booked by 8 January 2027; extra children cost $3",
    "section": "Coconut Bay Beach Resort & Spa",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "u",
@@ -1056,7 +1108,8 @@
      "side": "usd",
      "v": 185,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3714.7999999999997
     }
    ],
    "where": "body",
@@ -1073,7 +1126,8 @@
      "side": "usd",
      "v": 353,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 7088.24
     }
    ],
    "where": "body",
@@ -1090,7 +1144,8 @@
      "side": "usd",
      "v": 403,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 8092.239999999999
     }
    ],
    "where": "body",
@@ -1107,7 +1162,8 @@
      "side": "usd",
      "v": 292,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 5863.36
     }
    ],
    "where": "body",
@@ -1124,7 +1180,8 @@
      "side": "usd",
      "v": 576,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 11566.079999999998
     }
    ],
    "where": "body",
@@ -1141,7 +1198,8 @@
      "side": "usd",
      "v": 134,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2690.72
     }
    ],
    "where": "body",
@@ -1158,7 +1216,8 @@
      "side": "usd",
      "v": 302,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 6064.16
     }
    ],
    "where": "body",
@@ -1175,7 +1234,8 @@
      "side": "usd",
      "v": 157,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3152.56
     }
    ],
    "where": "body",
@@ -1192,7 +1252,8 @@
      "side": "usd",
      "v": 361,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 7248.879999999999
     }
    ],
    "where": "body",
@@ -1209,7 +1270,8 @@
      "side": "usd",
      "v": 224,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4497.919999999999
     }
    ],
    "where": "body",
@@ -1226,7 +1288,8 @@
      "side": "usd",
      "v": 247,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4959.759999999999
     }
    ],
    "where": "body",
@@ -1243,7 +1306,8 @@
      "side": "usd",
      "v": 549,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 11023.919999999998
     }
    ],
    "where": "body",
@@ -1260,7 +1324,8 @@
      "side": "usd",
      "v": 288,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 5783.039999999999
     }
    ],
    "where": "body",
@@ -1277,7 +1342,8 @@
      "side": "usd",
      "v": 200,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4015.9999999999995
     }
    ],
    "where": "body",
@@ -1294,7 +1360,8 @@
      "side": "usd",
      "v": 471,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 9457.679999999998
     }
    ],
    "where": "body",
@@ -1311,7 +1378,8 @@
      "side": "usd",
      "v": 327,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 6566.16
     }
    ],
    "where": "body",
@@ -1328,7 +1396,8 @@
      "side": "usd",
      "v": 224,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4497.919999999999
     }
    ],
    "where": "body",
@@ -1345,7 +1414,8 @@
      "side": "usd",
      "v": 361,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 7248.879999999999
     }
    ],
    "where": "body",
@@ -1362,13 +1432,15 @@
      "side": "usd",
      "v": 6,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 120.47999999999999
     }
    ],
    "where": "body",
    "context": "- **Add the taxes.** Saint Lucia adds a levy on arrival ($6 per adult per night). Read what your rate includes before you pay.",
    "section": "How to pay less for an all-inclusive in the Caribbean",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "66": {
    "kind": "u",
@@ -1379,7 +1451,8 @@
      "side": "usd",
      "v": 302,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 6064.16
     }
    ],
    "where": "body",
@@ -1396,7 +1469,8 @@
      "side": "usd",
      "v": 734,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 14738.72
     }
    ],
    "where": "body",
@@ -1413,7 +1487,8 @@
      "side": "usd",
      "v": 69,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1385.52
     }
    ],
    "where": "body",
@@ -1430,7 +1505,8 @@
      "side": "usd",
      "v": 63,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1265.04
     }
    ],
    "where": "body",
@@ -1447,7 +1523,8 @@
      "side": "usd",
      "v": 132,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2650.56
     }
    ],
    "where": "body",
@@ -1464,7 +1541,8 @@
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 401.59999999999997
     }
    ],
    "where": "body",
@@ -1481,7 +1559,8 @@
      "side": "usd",
      "v": 157,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 3152.56
     }
    ],
    "where": "body",
@@ -1498,7 +1577,8 @@
      "side": "usd",
      "v": 1800,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 36144
     }
    ],
    "where": "body",
@@ -1515,7 +1595,8 @@
      "side": "usd",
      "v": 327,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 6566.16
     }
    ],
    "where": "body",
@@ -1532,7 +1613,8 @@
      "side": "usd",
      "v": 1243,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 24959.44
     }
    ],
    "where": "body",
@@ -1549,7 +1631,8 @@
      "side": "usd",
      "v": 2289,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 45963.119999999995
     }
    ],
    "where": "body",
@@ -1566,7 +1649,8 @@
      "side": "usd",
      "v": 674,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 13533.919999999998
     }
    ],
    "where": "body",
@@ -1583,7 +1667,8 @@
      "side": "usd",
      "v": 2963,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 59497.03999999999
     }
    ],
    "where": "body",

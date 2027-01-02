@@ -7,16 +7,16 @@
   "text": "about €1 = $1.06 (the ECB reference rate on 31 December was 1.0585)",
   "date": "2026-12-31"
  },
- "checked": "2026-12-28",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "lu",
-   "text": "€72.77 ($77)",
+   "text": "€72.58 ($77)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 72.77,
+     "v": 72.58,
      "dec": 2,
      "comma": false
     },
@@ -29,16 +29,19 @@
    ],
    "where": "body",
    "context": "**The best things to do in Andalusia cost about €72.77 ($78) in tickets for the five big monuments, or €35.27 ($38) if you use the free hours at three of them. The Alhambra (€22.27 ($24)) is worth every cent, Seville's Plaza de España and Ronda's bridge are free, and the Mezquita in Córdoba (€15 ($16.06)) is free early on Monday to Saturday mornings.**",
-   "section": ""
+   "section": "",
+   "source": "derived from items 4, 6, 8, 11, 14",
+   "checked": "2027-01-02",
+   "note": "15 + 22.08 + 15.50 + 7 + 13"
   },
   "2": {
    "kind": "lu",
-   "text": "€35.27 ($37)",
+   "text": "€35.08 ($37)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 35.27,
+     "v": 35.08,
      "dec": 2,
      "comma": false
     },
@@ -51,29 +54,35 @@
    ],
    "where": "body",
    "context": "**The best things to do in Andalusia cost about €72.77 ($78) in tickets for the five big monuments, or €35.27 ($38) if you use the free hours at three of them. The Alhambra (€22.27 ($24)) is worth every cent, Seville's Plaza de España and Ronda's bridge are free, and the Mezquita in Córdoba (€15 ($16.06)) is free early on Monday to Saturday mornings.**",
-   "section": ""
+   "section": "",
+   "source": "derived from items 3, 14",
+   "checked": "2027-01-02",
+   "note": "22.08 + 13 (Mezquita, Alcázar and Alcazaba visited in free hours)"
   },
   "3": {
    "kind": "lu",
-   "text": "€22.27 ($24)",
+   "text": "€22.08 ($23)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 22.27,
+     "v": 22.08,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 24,
+     "v": 23,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**The best things to do in Andalusia cost about €72.77 ($78) in tickets for the five big monuments, or €35.27 ($38) if you use the free hours at three of them. The Alhambra (€22.27 ($24)) is worth every cent, Seville's Plaza de España and Ronda's bridge are free, and the Mezquita in Córdoba (€15 ($16.06)) is free early on Monday to Saturday mornings.**",
-   "section": ""
+   "section": "",
+   "source": "https://tickets.alhambra-patronato.es/en/",
+   "checked": "2027-01-02",
+   "note": "Official Alhambra ticket shop (page modified 2026-12-29) sells Alhambra General at €22.08. The patronato info page still says €22.27, so the shop and info page disagree"
   },
   "4": {
    "kind": "lu",
@@ -95,7 +104,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Andalusia cost about €72.77 ($78) in tickets for the five big monuments, or €35.27 ($38) if you use the free hours at three of them. The Alhambra (€22.27 ($24)) is worth every cent, Seville's Plaza de España and Ronda's bridge are free, and the Mezquita in Córdoba (€15 ($16.06)) is free early on Monday to Saturday mornings.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "5": {
    "kind": "lu",
@@ -132,22 +142,23 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "6": {
    "kind": "lu",
-   "text": "€22.27 ($24)",
+   "text": "€22.08 ($23)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 22.27,
+     "v": 22.08,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 24,
+     "v": 23,
      "dec": 0,
      "comma": false
     }
@@ -169,7 +180,10 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "source": "https://tickets.alhambra-patronato.es/en/",
+   "checked": "2027-01-02",
+   "note": "Alhambra General €22.08 on the official ticket shop"
   },
   "7": {
    "kind": "lu",
@@ -206,7 +220,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "lu",
@@ -243,7 +258,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "lu",
@@ -280,7 +296,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
@@ -317,7 +334,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "lu",
@@ -354,7 +372,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "12": {
    "kind": "lu",
@@ -391,7 +410,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "13": {
    "kind": "lu",
@@ -428,7 +448,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "14": {
    "kind": "lu",
@@ -465,7 +486,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "15": {
    "kind": "lu",
@@ -502,7 +524,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "16": {
    "kind": "lu",
@@ -524,7 +547,8 @@
    ],
    "where": "body",
    "context": "**2. The Mezquita, Córdoba.** More than 800 columns under red and white arches, with a cathedral in the centre. The ticket is €15 ($16.06) (€12 ($12.84) for students up to 26). Between 8:30 and 9:30, Monday to Saturday, it is free, and it is also at its quietest. The bell tower costs €4 ($4.28) more.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "lu",
@@ -546,7 +570,8 @@
    ],
    "where": "body",
    "context": "**2. The Mezquita, Córdoba.** More than 800 columns under red and white arches, with a cathedral in the centre. The ticket is €15 ($16.06) (€12 ($12.84) for students up to 26). Between 8:30 and 9:30, Monday to Saturday, it is free, and it is also at its quietest. The bell tower costs €4 ($4.28) more.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "lu",
@@ -568,73 +593,83 @@
    ],
    "where": "body",
    "context": "**2. The Mezquita, Córdoba.** More than 800 columns under red and white arches, with a cathedral in the centre. The ticket is €15 ($16.06) (€12 ($12.84) for students up to 26). Between 8:30 and 9:30, Monday to Saturday, it is free, and it is also at its quietest. The bell tower costs €4 ($4.28) more.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
-   "text": "€22.27 ($24)",
+   "text": "€22.08 ($23)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 22.27,
+     "v": 22.08,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 24,
+     "v": 23,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**3. The Alhambra, Granada.** The Nasrid Palaces are the part you came for, and your ticket has a fixed entry time for them. The full ticket is €22.27 ($24). If it is sold out, the gardens and fortress ticket is €12.73 ($13.63) and the night visit to the palaces is also €12.73 ($13.63). The view from the Mirador de San Nicolás across the valley is free.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "source": "https://tickets.alhambra-patronato.es/en/",
+   "checked": "2027-01-02",
+   "note": "Alhambra General €22.08 on the official ticket shop"
   },
   "20": {
    "kind": "lu",
-   "text": "€12.73 ($13.47)",
+   "text": "€12.62 ($13.36)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 12.73,
+     "v": 12.62,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 13.47,
+     "v": 13.36,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**3. The Alhambra, Granada.** The Nasrid Palaces are the part you came for, and your ticket has a fixed entry time for them. The full ticket is €22.27 ($24). If it is sold out, the gardens and fortress ticket is €12.73 ($13.63) and the night visit to the palaces is also €12.73 ($13.63). The view from the Mirador de San Nicolás across the valley is free.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "source": "https://tickets.alhambra-patronato.es/en/",
+   "checked": "2027-01-02",
+   "note": "Gardens, Generalife and Alcazaba €12.62 on the official ticket shop (info page says €12.73)"
   },
   "21": {
    "kind": "lu",
-   "text": "€12.73 ($13.47)",
+   "text": "€12.62 ($13.36)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 12.73,
+     "v": 12.62,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 13.47,
+     "v": 13.36,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**3. The Alhambra, Granada.** The Nasrid Palaces are the part you came for, and your ticket has a fixed entry time for them. The full ticket is €22.27 ($24). If it is sold out, the gardens and fortress ticket is €12.73 ($13.63) and the night visit to the palaces is also €12.73 ($13.63). The view from the Mirador de San Nicolás across the valley is free.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "source": "https://tickets.alhambra-patronato.es/en/",
+   "checked": "2027-01-02",
+   "note": "Night visit to Nasrid Palaces €12.62 on the official ticket shop (info page says €12.73)"
   },
   "22": {
    "kind": "lu",
@@ -656,7 +691,8 @@
    ],
    "where": "body",
    "context": "**4. Ronda.** A bridge 98 metres high joins the two halves of the town across a gorge. Crossing it is free, and the best view is from the path that drops down on the old-town side. The small exhibition inside the bridge is €2.50 ($2.68). Trains from Málaga start at about $14.50.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "checked": "2027-01-02"
   },
   "23": {
    "kind": "u",
@@ -673,7 +709,8 @@
    ],
    "where": "body",
    "context": "**4. Ronda.** A bridge 98 metres high joins the two halves of the town across a gorge. Crossing it is free, and the best view is from the path that drops down on the old-town side. The small exhibition inside the bridge is €2.50 ($2.68). Trains from Málaga start at about $14.50.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "lu",
@@ -695,7 +732,8 @@
    ],
    "where": "body",
    "context": "**5. The Real Alcázar, Seville.** A palace still used by the Spanish royal family, with tiled courtyards and large gardens. It is €15.50 ($16.59), or €8 ($8.56) for students aged 14 to 30. The last hour on Mondays is free: 18:00 to 19:00 from April to September, and 16:00 to 17:00 from October to March. Free places are limited and must be booked online.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "lu",
@@ -717,7 +755,8 @@
    ],
    "where": "body",
    "context": "**5. The Real Alcázar, Seville.** A palace still used by the Spanish royal family, with tiled courtyards and large gardens. It is €15.50 ($16.59), or €8 ($8.56) for students aged 14 to 30. The last hour on Mondays is free: 18:00 to 19:00 from April to September, and 16:00 to 17:00 from October to March. Free places are limited and must be booked online.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -739,7 +778,8 @@
    ],
    "where": "body",
    "context": "**6. Caminito del Rey.** A walkway fixed to the wall of a gorge, about 7.7 km from end to end. General entry is €10 ($10.70), a guided visit €18 ($19.27), and the shuttle bus between the two ends €2.50 ($2.68). Children under 8 are not allowed in. It is one-way, so plan how you get back to the start.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "lu",
@@ -761,7 +801,8 @@
    ],
    "where": "body",
    "context": "**6. Caminito del Rey.** A walkway fixed to the wall of a gorge, about 7.7 km from end to end. General entry is €10 ($10.70), a guided visit €18 ($19.27), and the shuttle bus between the two ends €2.50 ($2.68). Children under 8 are not allowed in. It is one-way, so plan how you get back to the start.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "checked": "2027-01-02"
   },
   "28": {
    "kind": "lu",
@@ -783,7 +824,8 @@
    ],
    "where": "body",
    "context": "**6. Caminito del Rey.** A walkway fixed to the wall of a gorge, about 7.7 km from end to end. General entry is €10 ($10.70), a guided visit €18 ($19.27), and the shuttle bus between the two ends €2.50 ($2.68). Children under 8 are not allowed in. It is one-way, so plan how you get back to the start.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "lu",
@@ -805,7 +847,8 @@
    ],
    "where": "body",
    "context": "**7. The Alcazaba and Gibralfaro, Málaga.** A Moorish fortress and, above it, a castle with the best view of the port. The Alcazaba is €7 ($7.49) and the two together are €10 ($10.70). On Sundays from 14:00 both are free.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "lu",
@@ -827,7 +870,8 @@
    ],
    "where": "body",
    "context": "**7. The Alcazaba and Gibralfaro, Málaga.** A Moorish fortress and, above it, a castle with the best view of the port. The Alcazaba is €7 ($7.49) and the two together are €10 ($10.70). On Sundays from 14:00 both are free.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "lu",
@@ -849,7 +893,8 @@
    ],
    "where": "body",
    "context": "**8. Cádiz.** An old port almost surrounded by the Atlantic, with a sandy beach (La Caleta) inside the old town. Walking and swimming are free. The €12 ($12.84) cathedral ticket includes the crypt and the clock tower. Trains from Seville take about 1 hour 40 minutes.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "checked": "2027-01-02"
   },
   "32": {
    "kind": "lu",
@@ -871,7 +916,8 @@
    ],
    "where": "body",
    "context": "**9. Seville Cathedral and the Giralda.** The largest Gothic cathedral in the world, with a former minaret as its bell tower. You climb the tower by ramps, not stairs. Buy online: €13 ($13.92) instead of €14 ($14.99) at the door.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "checked": "2027-01-02"
   },
   "33": {
    "kind": "lu",
@@ -893,7 +939,8 @@
    ],
    "where": "body",
    "context": "**9. Seville Cathedral and the Giralda.** The largest Gothic cathedral in the world, with a former minaret as its bell tower. You climb the tower by ramps, not stairs. Buy online: €13 ($13.92) instead of €14 ($14.99) at the door.",
-   "section": "The best things to do in Andalusia, ranked by value"
+   "section": "The best things to do in Andalusia, ranked by value",
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "u",
@@ -939,7 +986,8 @@
    ],
    "where": "body",
    "context": "- **Medina Azahara, Córdoba.** The ruins of a 10th-century palace city, 8 km from the centre. Entry is free for EU citizens and €1.50 ($1.61) for everyone else. The shuttle from the visitor centre is €3.30 ($3.53).",
-   "section": "Places most visitors miss"
+   "section": "Places most visitors miss",
+   "checked": "2027-01-02"
   },
   "36": {
    "kind": "lu",
@@ -997,7 +1045,8 @@
      "Tickets"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "38": {
    "kind": "lu",
@@ -1033,22 +1082,23 @@
      "Tickets"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "39": {
    "kind": "lu",
-   "text": "€22.27 ($24)",
+   "text": "€22.08 ($23)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 22.27,
+     "v": 22.08,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 24,
+     "v": 23,
      "dec": 0,
      "comma": false
     }
@@ -1069,7 +1119,10 @@
      "Tickets"
     ],
     "total": false
-   }
+   },
+   "source": "https://tickets.alhambra-patronato.es/en/",
+   "checked": "2027-01-02",
+   "note": "Alhambra General €22.08 on the official ticket shop"
   },
   "40": {
    "kind": "lu",
@@ -1105,16 +1158,17 @@
      "Tickets"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "lu",
-   "text": "€72.77 ($77)",
+   "text": "€72.58 ($77)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 72.77,
+     "v": 72.58,
      "dec": 2,
      "comma": false
     },
@@ -1141,16 +1195,19 @@
      "Tickets"
     ],
     "total": false
-   }
+   },
+   "source": "derived from items 38, 39, 37, 40",
+   "checked": "2027-01-02",
+   "note": "15 + 22.08 + 15.50 + 7 + 13"
   },
   "42": {
    "kind": "lu",
-   "text": "€35.27 ($37)",
+   "text": "€35.08 ($37)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 35.27,
+     "v": 35.08,
      "dec": 2,
      "comma": false
     },
@@ -1163,19 +1220,22 @@
    ],
    "where": "body",
    "context": "Plan it around the free hours (the Alcázar on Monday, the Mezquita before 9:30 and the Alcazaba on Sunday) and the total drops to €35.27 ($38). Seville and Málaga both have large airports, so fly into one and out of the other.",
-   "section": "Andalusia in 7 days without a car"
+   "section": "Andalusia in 7 days without a car",
+   "source": "derived from items 3, 14",
+   "checked": "2027-01-02",
+   "note": "22.08 + 13"
   },
   "43": {
    "kind": "u",
-   "text": "$7.84",
+   "text": "$6.60",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 7.84,
+     "v": 6.6,
      "dec": 2,
      "comma": false,
-     "imp": 7.408445440956651
+     "imp": 6.235217999999999
     }
    ],
    "where": "body",
@@ -1193,7 +1253,10 @@
      "Price"
     ],
     "total": false
-   }
+   },
+   "source": "https://www.thetrainline.com/en-us/train-times/seville-to-cordoba",
+   "checked": "2027-01-02",
+   "note": "Trainline: Seville to Córdoba from $6.60, advance one-way"
   },
   "44": {
    "kind": "u",
@@ -1257,15 +1320,15 @@
   },
   "46": {
    "kind": "u",
-   "text": "$6.62",
+   "text": "$6.60",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 6.62,
+     "v": 6.6,
      "dec": 2,
      "comma": false,
-     "imp": 6.25
+     "imp": 6.235217999999999
     }
    ],
    "where": "body",
@@ -1283,7 +1346,10 @@
      "Price"
     ],
     "total": false
-   }
+   },
+   "source": "https://www.thetrainline.com/en-us/train-times/malaga-to-cordoba",
+   "checked": "2027-01-02",
+   "note": "Trainline: Málaga to Córdoba from $6.60, advance one-way"
   },
   "47": {
    "kind": "u",
@@ -1313,7 +1379,8 @@
      "Price"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "48": {
    "kind": "u",
@@ -1406,7 +1473,8 @@
    ],
    "where": "body",
    "context": "Morning: Plaza de España before the heat, then the Real Alcázar at opening (€15.50 ($16.59)). Midday: a set lunch (€12–18 ($12.84–19.27)). Afternoon: the Cathedral and the Giralda (€13 ($13.92)). Evening: cross the bridge to Triana and walk back along the river. On a Monday, take the free Alcázar hour and save €15.50 ($16.59).",
-   "section": "A one-day Seville route for about €40.50–46.50 ($43–50)"
+   "section": "A one-day Seville route for about €40.50–46.50 ($43–50)",
+   "checked": "2027-01-02"
   },
   "51": {
    "kind": "lu",
@@ -1462,7 +1530,8 @@
    ],
    "where": "body",
    "context": "Morning: Plaza de España before the heat, then the Real Alcázar at opening (€15.50 ($16.59)). Midday: a set lunch (€12–18 ($12.84–19.27)). Afternoon: the Cathedral and the Giralda (€13 ($13.92)). Evening: cross the bridge to Triana and walk back along the river. On a Monday, take the free Alcázar hour and save €15.50 ($16.59).",
-   "section": "A one-day Seville route for about €40.50–46.50 ($43–50)"
+   "section": "A one-day Seville route for about €40.50–46.50 ($43–50)",
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "lu",
@@ -1484,7 +1553,8 @@
    ],
    "where": "body",
    "context": "Morning: Plaza de España before the heat, then the Real Alcázar at opening (€15.50 ($16.59)). Midday: a set lunch (€12–18 ($12.84–19.27)). Afternoon: the Cathedral and the Giralda (€13 ($13.92)). Evening: cross the bridge to Triana and walk back along the river. On a Monday, take the free Alcázar hour and save €15.50 ($16.59).",
-   "section": "A one-day Seville route for about €40.50–46.50 ($43–50)"
+   "section": "A one-day Seville route for about €40.50–46.50 ($43–50)",
+   "checked": "2027-01-02"
   },
   "54": {
    "kind": "u",
@@ -1505,56 +1575,62 @@
   },
   "55": {
    "kind": "lu",
-   "text": "€12.73 ($13.47)",
+   "text": "€12.62 ($13.36)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 12.73,
+     "v": 12.62,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 13.47,
+     "v": 13.36,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**How do I get into the Alhambra if tickets are sold out?** Try four things, in this order: a licensed guided tour, which holds its own places (from about $53); the official site around midnight, when returned tickets go back on sale; the night visit to the palaces (€12.73 ($13.63)); and the gardens and fortress ticket (€12.73 ($13.63)), which does not include the palaces.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "source": "https://tickets.alhambra-patronato.es/en/",
+   "checked": "2027-01-02",
+   "note": "Night visit to Nasrid Palaces €12.62 on the official ticket shop"
   },
   "56": {
    "kind": "lu",
-   "text": "€12.73 ($13.47)",
+   "text": "€12.62 ($13.36)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 12.73,
+     "v": 12.62,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 13.47,
+     "v": 13.36,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**How do I get into the Alhambra if tickets are sold out?** Try four things, in this order: a licensed guided tour, which holds its own places (from about $53); the official site around midnight, when returned tickets go back on sale; the night visit to the palaces (€12.73 ($13.63)); and the gardens and fortress ticket (€12.73 ($13.63)), which does not include the palaces.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "source": "https://tickets.alhambra-patronato.es/en/",
+   "checked": "2027-01-02",
+   "note": "Gardens, Generalife and Alcazaba €12.62 on the official ticket shop"
   },
   "57": {
    "kind": "lu",
-   "text": "€52.77 ($56)",
+   "text": "€52.58 ($56)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 52.77,
+     "v": 52.58,
      "dec": 2,
      "comma": false
     },
@@ -1567,7 +1643,10 @@
    ],
    "where": "body",
    "context": "**What should you not miss in Andalusia?** The Alhambra in Granada, the Mezquita in Córdoba and the Real Alcázar in Seville. The three tickets together are €52.77 ($56).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "source": "derived from items 3, 4, 8",
+   "checked": "2027-01-02",
+   "note": "22.08 + 15 + 15.50"
   },
   "58": {
    "kind": "lu",
@@ -1673,7 +1752,7 @@
   },
   "checked": {
    "kind": "checked",
-   "text": "28 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

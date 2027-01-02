@@ -3,7 +3,7 @@ title: "Things to Do in Puglia: What Is Worth Your Money and What Is Not"
 seoTitle: "Things to Do in Puglia Without a Car: Prices and Itinerary (2027)"
 description: "Things to do in Puglia ranked by value, with 2027 train and bus fares from Bari, free sights, a 5-day itinerary and what to skip."
 pubDate: "2026-12-29T08:20:00Z"
-updatedDate: "2027-01-01T12:00:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/things-to-do-in-puglia.html"
 heroImage: "/images/puglia-alberobello-trulli.jpg"

@@ -18,19 +18,22 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 25
     },
     {
      "side": "usd",
      "v": 30,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 30
     }
    ],
    "where": "body",
    "context": "Hostelworld's list of the cheapest countries to visit, updated in November 2026, puts a backpacker day in Nepal at $25–30 and in India at $20–30.",
    "section": "",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "2": {
    "kind": "u",
@@ -41,19 +44,22 @@
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 20
     },
     {
      "side": "usd",
      "v": 30,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 30
     }
    ],
    "where": "body",
    "context": "Hostelworld's list of the cheapest countries to visit, updated in November 2026, puts a backpacker day in Nepal at $25–30 and in India at $20–30.",
    "section": "",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "73": {
    "kind": "u",
@@ -64,42 +70,50 @@
      "side": "usd",
      "v": 7,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 7
     },
     {
      "side": "usd",
      "v": 18,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 18
     }
    ],
    "where": "body",
    "context": "Visit Thailand Today puts a tight budget at about $29 a day, in a band of $27–44, and mid-range at about $80. A dorm bed is $7–18 and a Bangkok Skytrain or metro ride $0.50–1.90. Thailand has more hostels and cheap transport than anywhere else on this list, so it is the easiest first trip.",
    "section": "2. Thailand: about $29 a day",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "74": {
    "kind": "u",
-   "text": "$0.50–1.90",
+   "text": "$0.51–1.94",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 0.5,
+     "v": 0.51,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 0.51
     },
     {
      "side": "usd",
-     "v": 1.9,
+     "v": 1.94,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 1.94
     }
    ],
    "where": "body",
    "context": "Visit Thailand Today puts a tight budget at about $29 a day, in a band of $27–44, and mid-range at about $80. A dorm bed is $7–18 and a Bangkok Skytrain or metro ride $0.50–1.90. Thailand has more hostels and cheap transport than anywhere else on this list, so it is the easiest first trip.",
    "section": "2. Thailand: about $29 a day",
-   "native": "USD"
+   "native": "USD",
+   "source": "https://www.visitthailandtoday.com/thailand-travel-costs",
+   "checked": "2027-01-02",
+   "note": "Visit Thailand Today (updated 1 Jan 2027): BTS ฿17–65, MRT ฿17–44 = $0.51–1.94"
   },
   "78": {
    "kind": "u",
@@ -110,13 +124,15 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 10
     }
    ],
    "where": "body",
    "context": "Our 7-day route from Hanoi to Hoi An costs about $207 on a tight budget and about $519 at mid-range. What adds up is a Ha Long Bay day tour and the overnight bus or train to Hue, not beds or food. Hostelworld lists dorms in Vietnam at well under $10.",
    "section": "3. Vietnam: about $30 a day",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "80": {
    "kind": "u",
@@ -127,19 +143,22 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 25
     },
     {
      "side": "usd",
      "v": 40,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 40
     }
    ],
    "where": "body",
    "context": "Guides disagree on Bali. Wego (June 2026) puts a tight budget at $25–40 a day and mid-range at $70–150; Bali Holiday Secrets (May 2026) says $35–55 and $110–160. Hostels and homestays are $5–20 a night. Every foreign visitor also pays Bali's one-time tourist levy of about $8. Java, the next island west, can be cheaper: our [Yogyakarta guide](/things-to-do-in-yogyakarta-java.html) finds a dorm bed ",
    "section": "4. Bali, Indonesia: $25–40 a day",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "81": {
    "kind": "u",
@@ -150,19 +169,22 @@
      "side": "usd",
      "v": 70,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 70
     },
     {
      "side": "usd",
      "v": 150,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 150
     }
    ],
    "where": "body",
    "context": "Guides disagree on Bali. Wego (June 2026) puts a tight budget at $25–40 a day and mid-range at $70–150; Bali Holiday Secrets (May 2026) says $35–55 and $110–160. Hostels and homestays are $5–20 a night. Every foreign visitor also pays Bali's one-time tourist levy of about $8. Java, the next island west, can be cheaper: our [Yogyakarta guide](/things-to-do-in-yogyakarta-java.html) finds a dorm bed ",
    "section": "4. Bali, Indonesia: $25–40 a day",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "82": {
    "kind": "u",
@@ -173,19 +195,22 @@
      "side": "usd",
      "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 35
     },
     {
      "side": "usd",
      "v": 55,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 55
     }
    ],
    "where": "body",
    "context": "Guides disagree on Bali. Wego (June 2026) puts a tight budget at $25–40 a day and mid-range at $70–150; Bali Holiday Secrets (May 2026) says $35–55 and $110–160. Hostels and homestays are $5–20 a night. Every foreign visitor also pays Bali's one-time tourist levy of about $8. Java, the next island west, can be cheaper: our [Yogyakarta guide](/things-to-do-in-yogyakarta-java.html) finds a dorm bed ",
    "section": "4. Bali, Indonesia: $25–40 a day",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "83": {
    "kind": "u",
@@ -196,19 +221,22 @@
      "side": "usd",
      "v": 110,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 110
     },
     {
      "side": "usd",
      "v": 160,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 160
     }
    ],
    "where": "body",
    "context": "Guides disagree on Bali. Wego (June 2026) puts a tight budget at $25–40 a day and mid-range at $70–150; Bali Holiday Secrets (May 2026) says $35–55 and $110–160. Hostels and homestays are $5–20 a night. Every foreign visitor also pays Bali's one-time tourist levy of about $8. Java, the next island west, can be cheaper: our [Yogyakarta guide](/things-to-do-in-yogyakarta-java.html) finds a dorm bed ",
    "section": "4. Bali, Indonesia: $25–40 a day",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "84": {
    "kind": "u",
@@ -219,19 +247,22 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 5
     },
     {
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 20
     }
    ],
    "where": "body",
    "context": "Guides disagree on Bali. Wego (June 2026) puts a tight budget at $25–40 a day and mid-range at $70–150; Bali Holiday Secrets (May 2026) says $35–55 and $110–160. Hostels and homestays are $5–20 a night. Every foreign visitor also pays Bali's one-time tourist levy of about $8. Java, the next island west, can be cheaper: our [Yogyakarta guide](/things-to-do-in-yogyakarta-java.html) finds a dorm bed ",
    "section": "4. Bali, Indonesia: $25–40 a day",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "85": {
    "kind": "u",
@@ -242,13 +273,15 @@
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 8
     }
    ],
    "where": "body",
    "context": "Guides disagree on Bali. Wego (June 2026) puts a tight budget at $25–40 a day and mid-range at $70–150; Bali Holiday Secrets (May 2026) says $35–55 and $110–160. Hostels and homestays are $5–20 a night. Every foreign visitor also pays Bali's one-time tourist levy of about $8. Java, the next island west, can be cheaper: our [Yogyakarta guide](/things-to-do-in-yogyakarta-java.html) finds a dorm bed ",
    "section": "4. Bali, Indonesia: $25–40 a day",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "86": {
    "kind": "u",
@@ -259,13 +292,15 @@
      "side": "usd",
      "v": 9,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 9
     }
    ],
    "where": "body",
    "context": "Guides disagree on Bali. Wego (June 2026) puts a tight budget at $25–40 a day and mid-range at $70–150; Bali Holiday Secrets (May 2026) says $35–55 and $110–160. Hostels and homestays are $5–20 a night. Every foreign visitor also pays Bali's one-time tourist levy of about $8. Java, the next island west, can be cheaper: our [Yogyakarta guide](/things-to-do-in-yogyakarta-java.html) finds a dorm bed ",
    "section": "4. Bali, Indonesia: $25–40 a day",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "97": {
    "kind": "u",
@@ -276,36 +311,43 @@
      "side": "usd",
      "v": 21,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 21
     }
    ],
    "where": "body",
    "context": "- **Khon Kaen, Thailand.** Visit Thailand Today names it the cheapest place in Thailand, with a budget day of about $21. It is in the northeast, reached by train or bus from Bangkok.",
    "section": "Places most visitors miss",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "98": {
    "kind": "u",
-   "text": "$23–34",
+   "text": "$27–36",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 23,
+     "v": 27,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 27
     },
     {
      "side": "usd",
-     "v": 34,
+     "v": 36,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 36
     }
    ],
    "where": "body",
    "context": "- **Lan Ha Bay, Vietnam.** The quieter neighbour of Ha Long Bay. Cruises from Cat Ba Island cost $23–34; Cat Ba is reached by bus and ferry from Hanoi.",
    "section": "Places most visitors miss",
-   "native": "USD"
+   "native": "USD",
+   "source": "https://quangthangcatba.com/lan-ha-bay-day-tour-from-cat-ba",
+   "checked": "2027-01-02",
+   "note": "Cat Ba operator: Lan Ha day tour $27 budget boat, $36 luxury cruise"
   },
   "99": {
    "kind": "u",
@@ -316,42 +358,50 @@
      "side": "usd",
      "v": 6.38,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 6.38
     },
     {
      "side": "usd",
      "v": 10.75,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 10.75
     }
    ],
    "where": "body",
    "context": "- **Kampot, Cambodia.** A riverside town in pepper country. Vans from Phnom Penh take about 3 hours and cost $6.38–10.75.",
    "section": "Places most visitors miss",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "100": {
    "kind": "u",
-   "text": "$6–8",
+   "text": "$6–10",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
      "v": 6,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 6
     },
     {
      "side": "usd",
-     "v": 8,
+     "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 10
     }
    ],
    "where": "body",
    "context": "- **Battambang, Cambodia.** A quiet river town with French colonial streets, 3–4 hours by bus from Siem Reap for $6–8.",
    "section": "Places most visitors miss",
-   "native": "USD"
+   "native": "USD",
+   "source": "https://12go.asia/en/travel/siem-reap/battambang",
+   "checked": "2027-01-02",
+   "note": "12Go buses Siem Reap–Battambang $6.45 (Go Ho) to $9.60 (Giant Ibis), ~3 h"
   },
   "101": {
    "kind": "u",
@@ -362,13 +412,15 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 10
     }
    ],
    "where": "body",
    "context": "- **India:** visa fees are lower from April to June ($10 instead of $25), but it is very hot then. November to February is the best weather and the busiest time.",
    "section": "Cheapest time to go",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "102": {
    "kind": "u",
@@ -379,13 +431,15 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 25
     }
    ],
    "where": "body",
    "context": "- **India:** visa fees are lower from April to June ($10 instead of $25), but it is very hot then. November to February is the best weather and the busiest time.",
    "section": "Cheapest time to go",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "118": {
    "kind": "u",
@@ -396,13 +450,15 @@
      "side": "usd",
      "v": 48,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 48
     },
     {
      "side": "usd",
      "v": 85,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 85
     }
    ],
    "where": "body",
@@ -419,13 +475,15 @@
      "side": "usd",
      "v": 140,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 140
     },
     {
      "side": "usd",
      "v": 245,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 245
     }
    ],
    "where": "body",
@@ -442,13 +500,15 @@
      "side": "usd",
      "v": 1000,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1000
     }
    ],
    "where": "body",
    "context": "**Where can I travel for under $1,000, flights included?** From New York, a week for one person on a tight budget fits under $1,000 in Cancún, Mexico, Dubai, the Balearic Islands, Spain, Portugal and Thailand, at the low end of our ranges and using the cheapest recent fares we found (24 December 2026). From London the list is much longer. <a href=\"/tools/trip-cost-radar.html?n=6&t=1&b=1000&o=NYC\" ",
    "section": "Frequently asked questions",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "121": {
    "kind": "u",
@@ -459,13 +519,15 @@
      "side": "usd",
      "v": 1000,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1000
     }
    ],
    "where": "body",
    "context": "**Where can I travel for under $1,000, flights included?** From New York, a week for one person on a tight budget fits under $1,000 in Cancún, Mexico, Dubai, the Balearic Islands, Spain, Portugal and Thailand, at the low end of our ranges and using the cheapest recent fares we found (24 December 2026). From London the list is much longer. <a href=\"/tools/trip-cost-radar.html?n=6&t=1&b=1000&o=NYC\" ",
    "section": "Frequently asked questions",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "122": {
    "kind": "u",
@@ -476,13 +538,15 @@
      "side": "usd",
      "v": 1570,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1570
     },
     {
      "side": "usd",
      "v": 2330,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 2330
     }
    ],
    "where": "body",
@@ -499,13 +563,15 @@
      "side": "usd",
      "v": 3140,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 3140
     },
     {
      "side": "usd",
      "v": 4660,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 4660
     }
    ],
    "where": "body",
@@ -522,13 +588,15 @@
      "side": "usd",
      "v": 5000,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 5000
     }
    ],
    "where": "body",
    "context": "**Where can I go for 7 to 10 days for under $5,000?** Almost anywhere on this page. Even Italy, last in our tight-budget ranking, costs one person $1,570–2,330 for 10 days at mid-range before flights, and two people $3,140–4,660. The cheaper the daily cost, the more you can spend on the flight. <a href=\"/tools/trip-cost-radar.html?n=9&t=2&s=mid&b=5000\" data-astro-reload>Set $5,000 and let the Rada",
    "section": "Frequently asked questions",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "125": {
    "kind": "u",
@@ -539,7 +607,8 @@
      "side": "usd",
      "v": 494,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 494
     }
    ],
    "where": "body",
@@ -556,7 +625,8 @@
      "side": "usd",
      "v": 713,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 713
     }
    ],
    "where": "body",
@@ -573,13 +643,15 @@
      "side": "usd",
      "v": 632,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 632
     },
     {
      "side": "usd",
      "v": 1005,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1005
     }
    ],
    "where": "body",
@@ -596,13 +668,15 @@
      "side": "usd",
      "v": 912,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 912
     },
     {
      "side": "usd",
      "v": 1452,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1452
     }
    ],
    "where": "body",
@@ -619,13 +693,15 @@
      "side": "usd",
      "v": 772,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 772
     },
     {
      "side": "usd",
      "v": 1170,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1170
     }
    ],
    "where": "body",
@@ -642,13 +718,15 @@
      "side": "usd",
      "v": 1095,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1095
     },
     {
      "side": "usd",
      "v": 1657,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1657
     }
    ],
    "where": "body",
@@ -665,13 +743,15 @@
      "side": "usd",
      "v": 1000,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1000
     }
    ],
    "where": "body",
    "context": "**How much money do I need for 10 days or 2 weeks in Europe?** Per person on a tight budget, before flights: Romania about $494 for 10 days and $713 for 2 weeks, Spain $632–1,005 and $912–1,452, Italy $772–1,170 and $1,095–1,657. So $1,000 covers 2 weeks in Romania, and can cover Spain or Portugal if you stay at the low end. <a href=\"/tools/trip-cost-radar.html?n=13&t=1\" data-astro-reload>Compare ",
    "section": "Frequently asked questions",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "132": {
    "kind": "u",
@@ -682,13 +762,15 @@
      "side": "usd",
      "v": 634,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 634
     },
     {
      "side": "usd",
      "v": 808,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 808
     }
    ],
    "where": "body",
@@ -705,13 +787,15 @@
      "side": "usd",
      "v": 654,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 654
     },
     {
      "side": "usd",
      "v": 855,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 855
     }
    ],
    "where": "body",
@@ -728,7 +812,8 @@
      "side": "usd",
      "v": 2004,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 2004
     }
    ],
    "where": "body",
@@ -745,7 +830,8 @@
      "side": "usd",
      "v": 2460,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 2460
     }
    ],
    "where": "body",
@@ -762,7 +848,8 @@
      "side": "usd",
      "v": 449,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 449
     }
    ],
    "where": "body",
@@ -779,13 +866,15 @@
      "side": "usd",
      "v": 615,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 615
     },
     {
      "side": "usd",
      "v": 1051,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1051
     }
    ],
    "where": "body",
@@ -802,13 +891,15 @@
      "side": "usd",
      "v": 826,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 826
     },
     {
      "side": "usd",
      "v": 1473,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 1473
     }
    ],
    "where": "body",

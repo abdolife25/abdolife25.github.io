@@ -3,7 +3,7 @@ title: "All-Inclusive Resorts in Italy 2027: Splurge Picks Worth the Money"
 seoTitle: "All-Inclusive Resorts in Italy 2027: Splurge Picks, Real Prices"
 description: "All-inclusive resorts in Italy for 2027: which are truly all-inclusive, checked nightly prices, review scores, who each suits and the cheapest months."
 pubDate: "2024-06-10T13:34:00Z"
-updatedDate: "2027-01-01T12:00:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Italy", "Splurge"]
 path: "/italy-all-inclusive-resorts.html"
 heroImage: "/images/italy-cefalu.jpg"

@@ -7,7 +7,7 @@
   "text": "about 18,390 rupiah to $1 (Databoks rate for 11 December 2026)",
   "date": "2026-12-13"
  },
- "checked": "2026-12-13",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "lu",
@@ -29,7 +29,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Indonesia range from a rice-terrace walk for 25,000 rupiah ($1.36) to a [Borobudur](/go/k/borobudur.html?s=best-things-to-do-in-indonesia) climb for 455,000 rupiah ($25), and a warung (small family eatery) meal costs about 35,000 rupiah ($1.90).** Volcano sunrises and the Komodo dragons sit in the middle, but the boat, jeep or tour that gets you there often costs more th",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "2": {
    "kind": "lu",
@@ -51,7 +52,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Indonesia range from a rice-terrace walk for 25,000 rupiah ($1.36) to a [Borobudur](/go/k/borobudur.html?s=best-things-to-do-in-indonesia) climb for 455,000 rupiah ($25), and a warung (small family eatery) meal costs about 35,000 rupiah ($1.90).** Volcano sunrises and the Komodo dragons sit in the middle, but the boat, jeep or tour that gets you there often costs more th",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "3": {
    "kind": "lu",
@@ -73,7 +75,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Indonesia range from a rice-terrace walk for 25,000 rupiah ($1.36) to a [Borobudur](/go/k/borobudur.html?s=best-things-to-do-in-indonesia) climb for 455,000 rupiah ($25), and a warung (small family eatery) meal costs about 35,000 rupiah ($1.90).** Volcano sunrises and the Komodo dragons sit in the middle, but the boat, jeep or tour that gets you there often costs more th",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "4": {
    "kind": "lu",
@@ -121,7 +124,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "5": {
    "kind": "lu",
@@ -157,7 +161,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "6": {
    "kind": "lu",
@@ -193,7 +198,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "7": {
    "kind": "lu",
@@ -229,7 +235,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "lu",
@@ -265,7 +272,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "lu",
@@ -301,7 +309,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
@@ -337,7 +346,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "lu",
@@ -421,7 +431,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "13": {
    "kind": "u",
@@ -432,13 +443,15 @@
      "side": "usd",
      "v": 23,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 422970
     },
     {
      "side": "usd",
      "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 643650
     }
    ],
    "where": "body",
@@ -457,7 +470,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "14": {
    "kind": "lu",
@@ -491,7 +505,8 @@
    ],
    "where": "body",
    "context": "**1. Tegallalang rice terraces.** The main ridge ticket point charges 15,000–25,000 rupiah ($0.82–1.36) a person, according to Travjoy (May 2026). Donation booths on the paths ask 10,000–20,000 rupiah ($0.54–1.09). The photo swings are the expensive part: a single swing is 150,000–250,000 rupiah ($8.16–14). A look from the ridge takes 15–30 minutes; a walk down through the valley takes 60–90 minut",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "15": {
    "kind": "lu",
@@ -525,7 +540,8 @@
    ],
    "where": "body",
    "context": "**1. Tegallalang rice terraces.** The main ridge ticket point charges 15,000–25,000 rupiah ($0.82–1.36) a person, according to Travjoy (May 2026). Donation booths on the paths ask 10,000–20,000 rupiah ($0.54–1.09). The photo swings are the expensive part: a single swing is 150,000–250,000 rupiah ($8.16–14). A look from the ridge takes 15–30 minutes; a walk down through the valley takes 60–90 minut",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "16": {
    "kind": "lu",
@@ -559,7 +575,8 @@
    ],
    "where": "body",
    "context": "**1. Tegallalang rice terraces.** The main ridge ticket point charges 15,000–25,000 rupiah ($0.82–1.36) a person, according to Travjoy (May 2026). Donation booths on the paths ask 10,000–20,000 rupiah ($0.54–1.09). The photo swings are the expensive part: a single swing is 150,000–250,000 rupiah ($8.16–14). A look from the ridge takes 15–30 minutes; a walk down through the valley takes 60–90 minut",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "lu",
@@ -581,7 +598,8 @@
    ],
    "where": "body",
    "context": "**2. Uluwatu Temple.** The cliff temple costs 60,000 rupiah ($3.26) for foreign adults and 40,000 rupiah ($2.18) for children aged 4–12, the same price every day, according to Wira Tour Bali (prices checked 14 November 2026). It opens 7:00–19:00. The Kecak dance (a fire dance with a chanting male choir) at sunset is a separate ticket: about 150,000 rupiah ($8.16) at the gate, or about 135,000 rupi",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "lu",
@@ -603,7 +621,8 @@
    ],
    "where": "body",
    "context": "**2. Uluwatu Temple.** The cliff temple costs 60,000 rupiah ($3.26) for foreign adults and 40,000 rupiah ($2.18) for children aged 4–12, the same price every day, according to Wira Tour Bali (prices checked 14 November 2026). It opens 7:00–19:00. The Kecak dance (a fire dance with a chanting male choir) at sunset is a separate ticket: about 150,000 rupiah ($8.16) at the gate, or about 135,000 rupi",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -625,7 +644,8 @@
    ],
    "where": "body",
    "context": "**2. Uluwatu Temple.** The cliff temple costs 60,000 rupiah ($3.26) for foreign adults and 40,000 rupiah ($2.18) for children aged 4–12, the same price every day, according to Wira Tour Bali (prices checked 14 November 2026). It opens 7:00–19:00. The Kecak dance (a fire dance with a chanting male choir) at sunset is a separate ticket: about 150,000 rupiah ($8.16) at the gate, or about 135,000 rupi",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "lu",
@@ -669,7 +689,8 @@
    ],
    "where": "body",
    "context": "**3. Tanah Lot.** The sea temple on a rock costs 75,000 rupiah ($4.08) for foreign adults and 40,000 rupiah ($2.18) for children aged 5–10, according to Wira Tour Bali. The ticket is good from 6:00 to 19:00, cash only. A Kecak show near the temple at about 18:00 is 100,000 rupiah ($5.44) more. Bali.live reported in April 2026 that a planned price rise here was postponed, so check the gate price be",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "22": {
    "kind": "lu",
@@ -691,7 +712,8 @@
    ],
    "where": "body",
    "context": "**3. Tanah Lot.** The sea temple on a rock costs 75,000 rupiah ($4.08) for foreign adults and 40,000 rupiah ($2.18) for children aged 5–10, according to Wira Tour Bali. The ticket is good from 6:00 to 19:00, cash only. A Kecak show near the temple at about 18:00 is 100,000 rupiah ($5.44) more. Bali.live reported in April 2026 that a planned price rise here was postponed, so check the gate price be",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "23": {
    "kind": "lu",
@@ -735,7 +757,8 @@
    ],
    "where": "body",
    "context": "**4. Ubud Monkey Forest.** Since 1 April 2026 foreign adults pay 130,000 rupiah ($7.07) and children aged 3–12 pay 100,000 rupiah ($5.44), according to Bali.live and The Bali Sun. It opens 9:00–18:00. Bali.live says the ticket counter closes at 17:00, so arrive before then. Do not carry food in your hands or open bags.",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "lu",
@@ -757,7 +780,8 @@
    ],
    "where": "body",
    "context": "**4. Ubud Monkey Forest.** Since 1 April 2026 foreign adults pay 130,000 rupiah ($7.07) and children aged 3–12 pay 100,000 rupiah ($5.44), according to Bali.live and The Bali Sun. It opens 9:00–18:00. Bali.live says the ticket counter closes at 17:00, so arrive before then. Do not carry food in your hands or open bags.",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -779,7 +803,8 @@
    ],
    "where": "body",
    "context": "**5. Kawah Ijen.** The crater with the blue fire (burning sulphur gas, seen only before dawn) costs foreigners 150,000 rupiah ($8.16), every day of the week, according to Loudavým krokem (updated 13 December 2026) and Bali.live. Backindo (July 2026) lists 100,000 rupiah ($5.44) on weekdays and 150,000 rupiah ($8.16) at weekends, so carry enough for the higher price. Payment is by QRIS (Indonesia's",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "lu",
@@ -801,7 +826,8 @@
    ],
    "where": "body",
    "context": "**5. Kawah Ijen.** The crater with the blue fire (burning sulphur gas, seen only before dawn) costs foreigners 150,000 rupiah ($8.16), every day of the week, according to Loudavým krokem (updated 13 December 2026) and Bali.live. Backindo (July 2026) lists 100,000 rupiah ($5.44) on weekdays and 150,000 rupiah ($8.16) at weekends, so carry enough for the higher price. Payment is by QRIS (Indonesia's",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "28": {
    "kind": "lu",
@@ -823,7 +849,8 @@
    ],
    "where": "body",
    "context": "**5. Kawah Ijen.** The crater with the blue fire (burning sulphur gas, seen only before dawn) costs foreigners 150,000 rupiah ($8.16), every day of the week, according to Loudavým krokem (updated 13 December 2026) and Bali.live. Backindo (July 2026) lists 100,000 rupiah ($5.44) on weekdays and 150,000 rupiah ($8.16) at weekends, so carry enough for the higher price. Payment is by QRIS (Indonesia's",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "lu",
@@ -857,7 +884,8 @@
    ],
    "where": "body",
    "context": "**5. Kawah Ijen.** The crater with the blue fire (burning sulphur gas, seen only before dawn) costs foreigners 150,000 rupiah ($8.16), every day of the week, according to Loudavým krokem (updated 13 December 2026) and Bali.live. Backindo (July 2026) lists 100,000 rupiah ($5.44) on weekdays and 150,000 rupiah ($8.16) at weekends, so carry enough for the higher price. Payment is by QRIS (Indonesia's",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "lu",
@@ -891,7 +919,8 @@
    ],
    "where": "body",
    "context": "**5. Kawah Ijen.** The crater with the blue fire (burning sulphur gas, seen only before dawn) costs foreigners 150,000 rupiah ($8.16), every day of the week, according to Loudavým krokem (updated 13 December 2026) and Bali.live. Backindo (July 2026) lists 100,000 rupiah ($5.44) on weekdays and 150,000 rupiah ($8.16) at weekends, so carry enough for the higher price. Payment is by QRIS (Indonesia's",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "lu",
@@ -913,7 +942,8 @@
    ],
    "where": "body",
    "context": "**6. Komodo National Park.** Foreign visitors pay 250,000 rupiah ($14) for each day in the park, the same on Sundays, according to Komodo Resort, Divebooker and Ocean Earth Travels. A harbour fee of 25,000 rupiah ($1.36) a day is added on day trips. Snorkelling and trekking are included; divers pay 25,000 rupiah ($1.36) more a day. Rangers charge each group of up to five 200,000 rupiah ($11) on Ko",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "32": {
    "kind": "lu",
@@ -935,7 +965,8 @@
    ],
    "where": "body",
    "context": "**6. Komodo National Park.** Foreign visitors pay 250,000 rupiah ($14) for each day in the park, the same on Sundays, according to Komodo Resort, Divebooker and Ocean Earth Travels. A harbour fee of 25,000 rupiah ($1.36) a day is added on day trips. Snorkelling and trekking are included; divers pay 25,000 rupiah ($1.36) more a day. Rangers charge each group of up to five 200,000 rupiah ($11) on Ko",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "33": {
    "kind": "lu",
@@ -957,7 +988,8 @@
    ],
    "where": "body",
    "context": "**6. Komodo National Park.** Foreign visitors pay 250,000 rupiah ($14) for each day in the park, the same on Sundays, according to Komodo Resort, Divebooker and Ocean Earth Travels. A harbour fee of 25,000 rupiah ($1.36) a day is added on day trips. Snorkelling and trekking are included; divers pay 25,000 rupiah ($1.36) more a day. Rangers charge each group of up to five 200,000 rupiah ($11) on Ko",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "lu",
@@ -979,7 +1011,8 @@
    ],
    "where": "body",
    "context": "**6. Komodo National Park.** Foreign visitors pay 250,000 rupiah ($14) for each day in the park, the same on Sundays, according to Komodo Resort, Divebooker and Ocean Earth Travels. A harbour fee of 25,000 rupiah ($1.36) a day is added on day trips. Snorkelling and trekking are included; divers pay 25,000 rupiah ($1.36) more a day. Rangers charge each group of up to five 200,000 rupiah ($11) on Ko",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "35": {
    "kind": "lu",
@@ -1001,7 +1034,8 @@
    ],
    "where": "body",
    "context": "**6. Komodo National Park.** Foreign visitors pay 250,000 rupiah ($14) for each day in the park, the same on Sundays, according to Komodo Resort, Divebooker and Ocean Earth Travels. A harbour fee of 25,000 rupiah ($1.36) a day is added on day trips. Snorkelling and trekking are included; divers pay 25,000 rupiah ($1.36) more a day. Rangers charge each group of up to five 200,000 rupiah ($11) on Ko",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "36": {
    "kind": "lu",
@@ -1045,7 +1079,8 @@
    ],
    "where": "body",
    "context": "**6. Komodo National Park.** Foreign visitors pay 250,000 rupiah ($14) for each day in the park, the same on Sundays, according to Komodo Resort, Divebooker and Ocean Earth Travels. A harbour fee of 25,000 rupiah ($1.36) a day is added on day trips. Snorkelling and trekking are included; divers pay 25,000 rupiah ($1.36) more a day. Rangers charge each group of up to five 200,000 rupiah ($11) on Ko",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "38": {
    "kind": "lu",
@@ -1067,7 +1102,8 @@
    ],
    "where": "body",
    "context": "**7. Mount Bromo.** Loudavým krokem (updated 12 December 2026) lists 255,000 rupiah ($14) a day for foreigners, booked online only through the park. Older guides give 220,000 rupiah ($12) on weekdays and 320,000 rupiah ($17) at weekends, so check the park booking page. A jeep from Cemoro Lawang for sunrise is 650,000–750,000 rupiah ($35–41) for the whole car, so share it. A shared tour from Malang",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "39": {
    "kind": "lu",
@@ -1089,7 +1125,8 @@
    ],
    "where": "body",
    "context": "**7. Mount Bromo.** Loudavým krokem (updated 12 December 2026) lists 255,000 rupiah ($14) a day for foreigners, booked online only through the park. Older guides give 220,000 rupiah ($12) on weekdays and 320,000 rupiah ($17) at weekends, so check the park booking page. A jeep from Cemoro Lawang for sunrise is 650,000–750,000 rupiah ($35–41) for the whole car, so share it. A shared tour from Malang",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "40": {
    "kind": "lu",
@@ -1111,7 +1148,8 @@
    ],
    "where": "body",
    "context": "**7. Mount Bromo.** Loudavým krokem (updated 12 December 2026) lists 255,000 rupiah ($14) a day for foreigners, booked online only through the park. Older guides give 220,000 rupiah ($12) on weekdays and 320,000 rupiah ($17) at weekends, so check the park booking page. A jeep from Cemoro Lawang for sunrise is 650,000–750,000 rupiah ($35–41) for the whole car, so share it. A shared tour from Malang",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "lu",
@@ -1145,7 +1183,8 @@
    ],
    "where": "body",
    "context": "**7. Mount Bromo.** Loudavým krokem (updated 12 December 2026) lists 255,000 rupiah ($14) a day for foreigners, booked online only through the park. Older guides give 220,000 rupiah ($12) on weekdays and 320,000 rupiah ($17) at weekends, so check the park booking page. A jeep from Cemoro Lawang for sunrise is 650,000–750,000 rupiah ($35–41) for the whole car, so share it. A shared tour from Malang",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "u",
@@ -1156,18 +1195,21 @@
      "side": "usd",
      "v": 37,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 680430
     },
     {
      "side": "usd",
      "v": 53,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 974670
     }
    ],
    "where": "body",
    "context": "**7. Mount Bromo.** Loudavým krokem (updated 12 December 2026) lists 255,000 rupiah ($14) a day for foreigners, booked online only through the park. Older guides give 220,000 rupiah ($12) on weekdays and 320,000 rupiah ($17) at weekends, so check the park booking page. A jeep from Cemoro Lawang for sunrise is 650,000–750,000 rupiah ($35–41) for the whole car, so share it. A shared tour from Malang",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "43": {
    "kind": "lu",
@@ -1211,7 +1253,8 @@
    ],
    "where": "body",
    "context": "**8. Prambanan.** The Hindu temple complex near Yogyakarta is 400,000 rupiah ($22) for foreign adults according to a February 2026 guide on machupicchu.org, and 415,000 rupiah ($23) according to Travel Cost Calculator. Klook sells the international ticket online for $20.89–21.75. Klook lists opening hours of 8:00–17:00, last entry 16:00. The central zone shuts at 15:00 and is closed on Mondays, so",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "u",
@@ -1222,18 +1265,21 @@
      "side": "usd",
      "v": 20.89,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 384167.1
     },
     {
      "side": "usd",
      "v": 21.75,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 399982.5
     }
    ],
    "where": "body",
    "context": "**8. Prambanan.** The Hindu temple complex near Yogyakarta is 400,000 rupiah ($22) for foreign adults according to a February 2026 guide on machupicchu.org, and 415,000 rupiah ($23) according to Travel Cost Calculator. Klook sells the international ticket online for $20.89–21.75. Klook lists opening hours of 8:00–17:00, last entry 16:00. The central zone shuts at 15:00 and is closed on Mondays, so",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "lu",
@@ -1255,7 +1301,8 @@
    ],
    "where": "body",
    "context": "**9. Borobudur.** Foreigners can no longer buy a grounds-only ticket, according to Loudavým krokem (November 2026). The climb ticket is about 455,000 rupiah ($25), with a guide and the upanat sandals (woven sandals that protect the stone) included. A child is about 305,000 rupiah ($17). The guided climb takes about 90 minutes in a timed slot. The sunrise ticket is 1,000,000 rupiah ($54), limited t",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "lu",
@@ -1277,7 +1324,8 @@
    ],
    "where": "body",
    "context": "**9. Borobudur.** Foreigners can no longer buy a grounds-only ticket, according to Loudavým krokem (November 2026). The climb ticket is about 455,000 rupiah ($25), with a guide and the upanat sandals (woven sandals that protect the stone) included. A child is about 305,000 rupiah ($17). The guided climb takes about 90 minutes in a timed slot. The sunrise ticket is 1,000,000 rupiah ($54), limited t",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "48": {
    "kind": "lu",
@@ -1299,7 +1347,8 @@
    ],
    "where": "body",
    "context": "**9. Borobudur.** Foreigners can no longer buy a grounds-only ticket, according to Loudavým krokem (November 2026). The climb ticket is about 455,000 rupiah ($25), with a guide and the upanat sandals (woven sandals that protect the stone) included. A child is about 305,000 rupiah ($17). The guided climb takes about 90 minutes in a timed slot. The sunrise ticket is 1,000,000 rupiah ($54), limited t",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "49": {
    "kind": "u",
@@ -1310,18 +1359,21 @@
      "side": "usd",
      "v": 23,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 422970
     },
     {
      "side": "usd",
      "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 643650
     }
    ],
    "where": "body",
    "context": "**10. Mount Batur sunrise trek.** A licensed local guide is required. A group sunrise trek with hotel pickup is $23–35 a person, and $19–26 if you meet at Toya Bungkah, according to Loudavým krokem (updated 12 December 2026). WanderOn (September 2026) gives about 500,000 rupiah ($27) for a shared tour with pickup and breakfast. The Kintamani area fee is 50,000 rupiah ($2.72) and is usually in the ",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "50": {
    "kind": "u",
@@ -1332,18 +1384,21 @@
      "side": "usd",
      "v": 19,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 349410
     },
     {
      "side": "usd",
      "v": 26,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 478140
     }
    ],
    "where": "body",
    "context": "**10. Mount Batur sunrise trek.** A licensed local guide is required. A group sunrise trek with hotel pickup is $23–35 a person, and $19–26 if you meet at Toya Bungkah, according to Loudavým krokem (updated 12 December 2026). WanderOn (September 2026) gives about 500,000 rupiah ($27) for a shared tour with pickup and breakfast. The Kintamani area fee is 50,000 rupiah ($2.72) and is usually in the ",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "51": {
    "kind": "lu",
@@ -1387,7 +1442,8 @@
    ],
    "where": "body",
    "context": "**10. Mount Batur sunrise trek.** A licensed local guide is required. A group sunrise trek with hotel pickup is $23–35 a person, and $19–26 if you meet at Toya Bungkah, according to Loudavým krokem (updated 12 December 2026). WanderOn (September 2026) gives about 500,000 rupiah ($27) for a shared tour with pickup and breakfast. The Kintamani area fee is 50,000 rupiah ($2.72) and is usually in the ",
-   "section": "The best things to do in Indonesia, ranked by cost"
+   "section": "The best things to do in Indonesia, ranked by cost",
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "lu",
@@ -1409,7 +1465,8 @@
    ],
    "where": "body",
    "context": "- **Borobudur sunrise ticket.** At 1,000,000 rupiah ($54) it is more than twice the normal climb. Worth it only if the early light matters to you.",
-   "section": "Paid extras: worth it or not"
+   "section": "Paid extras: worth it or not",
+   "checked": "2027-01-02"
   },
   "54": {
    "kind": "lu",
@@ -1443,7 +1500,8 @@
    ],
    "where": "body",
    "context": "- **Tegallalang swings.** 150,000–250,000 rupiah ($8.16–14) for a single swing, many times the terrace ticket. Skip it unless you want the photo.",
-   "section": "Paid extras: worth it or not"
+   "section": "Paid extras: worth it or not",
+   "checked": "2027-01-02"
   },
   "55": {
    "kind": "lu",
@@ -1477,7 +1535,8 @@
    ],
    "where": "body",
    "context": "- **A Bromo jeep to yourself.** 650,000–750,000 rupiah ($35–41) a car is cheap when four people share it and expensive alone. Join others in Cemoro Lawang or take a shared tour.",
-   "section": "Paid extras: worth it or not"
+   "section": "Paid extras: worth it or not",
+   "checked": "2027-01-02"
   },
   "56": {
    "kind": "lu",
@@ -1499,7 +1558,8 @@
    ],
    "where": "body",
    "context": "- **Kecak dance at Uluwatu.** About 150,000 rupiah ($8.16) at the gate. Worth it for the sunset over the cliffs; book online to save a little.",
-   "section": "Paid extras: worth it or not"
+   "section": "Paid extras: worth it or not",
+   "checked": "2027-01-02"
   },
   "57": {
    "kind": "u",
@@ -1510,12 +1570,14 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 459750
     }
    ],
    "where": "body",
    "context": "## A one-day Ubud route for under $25",
-   "section": "A one-day Ubud route for under "
+   "section": "A one-day Ubud route for under ",
+   "checked": "2027-01-02"
   },
   "58": {
    "kind": "lu",
@@ -1537,7 +1599,8 @@
    ],
    "where": "body",
    "context": "Morning: rent a scooter for the day, about 150,000 rupiah ($8.16) (Bali Holiday Secrets; you need an international driving permit). Go to the Monkey Forest when it opens at 9:00, 130,000 rupiah ($7.07). Lunch: nasi campur (rice with mixed sides) at a warung, about 35,000 rupiah ($1.90). Afternoon: ride north to the Tegallalang terraces, 25,000 rupiah ($1.36), and walk down into the valley. Evening",
-   "section": "A one-day Ubud route for under $25"
+   "section": "A one-day Ubud route for under $25",
+   "checked": "2027-01-02"
   },
   "59": {
    "kind": "lu",
@@ -1559,7 +1622,8 @@
    ],
    "where": "body",
    "context": "Morning: rent a scooter for the day, about 150,000 rupiah ($8.16) (Bali Holiday Secrets; you need an international driving permit). Go to the Monkey Forest when it opens at 9:00, 130,000 rupiah ($7.07). Lunch: nasi campur (rice with mixed sides) at a warung, about 35,000 rupiah ($1.90). Afternoon: ride north to the Tegallalang terraces, 25,000 rupiah ($1.36), and walk down into the valley. Evening",
-   "section": "A one-day Ubud route for under $25"
+   "section": "A one-day Ubud route for under $25",
+   "checked": "2027-01-02"
   },
   "60": {
    "kind": "lu",
@@ -1581,7 +1645,8 @@
    ],
    "where": "body",
    "context": "Morning: rent a scooter for the day, about 150,000 rupiah ($8.16) (Bali Holiday Secrets; you need an international driving permit). Go to the Monkey Forest when it opens at 9:00, 130,000 rupiah ($7.07). Lunch: nasi campur (rice with mixed sides) at a warung, about 35,000 rupiah ($1.90). Afternoon: ride north to the Tegallalang terraces, 25,000 rupiah ($1.36), and walk down into the valley. Evening",
-   "section": "A one-day Ubud route for under $25"
+   "section": "A one-day Ubud route for under $25",
+   "checked": "2027-01-02"
   },
   "61": {
    "kind": "lu",
@@ -1603,7 +1668,8 @@
    ],
    "where": "body",
    "context": "Morning: rent a scooter for the day, about 150,000 rupiah ($8.16) (Bali Holiday Secrets; you need an international driving permit). Go to the Monkey Forest when it opens at 9:00, 130,000 rupiah ($7.07). Lunch: nasi campur (rice with mixed sides) at a warung, about 35,000 rupiah ($1.90). Afternoon: ride north to the Tegallalang terraces, 25,000 rupiah ($1.36), and walk down into the valley. Evening",
-   "section": "A one-day Ubud route for under $25"
+   "section": "A one-day Ubud route for under $25",
+   "checked": "2027-01-02"
   },
   "62": {
    "kind": "lu",
@@ -1625,7 +1691,8 @@
    ],
    "where": "body",
    "context": "Morning: rent a scooter for the day, about 150,000 rupiah ($8.16) (Bali Holiday Secrets; you need an international driving permit). Go to the Monkey Forest when it opens at 9:00, 130,000 rupiah ($7.07). Lunch: nasi campur (rice with mixed sides) at a warung, about 35,000 rupiah ($1.90). Afternoon: ride north to the Tegallalang terraces, 25,000 rupiah ($1.36), and walk down into the valley. Evening",
-   "section": "A one-day Ubud route for under $25"
+   "section": "A one-day Ubud route for under $25",
+   "checked": "2027-01-02"
   },
   "63": {
    "kind": "lu",
@@ -1647,7 +1714,8 @@
    ],
    "where": "body",
    "context": "Morning: rent a scooter for the day, about 150,000 rupiah ($8.16) (Bali Holiday Secrets; you need an international driving permit). Go to the Monkey Forest when it opens at 9:00, 130,000 rupiah ($7.07). Lunch: nasi campur (rice with mixed sides) at a warung, about 35,000 rupiah ($1.90). Afternoon: ride north to the Tegallalang terraces, 25,000 rupiah ($1.36), and walk down into the valley. Evening",
-   "section": "A one-day Ubud route for under $25"
+   "section": "A one-day Ubud route for under $25",
+   "checked": "2027-01-02"
   },
   "64": {
    "kind": "u",
@@ -1658,18 +1726,21 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 459750
     },
     {
      "side": "usd",
      "v": 40,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 735600
     }
    ],
    "where": "body",
    "context": "Guides disagree. Wego (June 2026) puts a **tight budget** in Bali at $25–40 a day and **mid-range** at $70–150. Bali Holiday Secrets (May 2026) puts them at $35–55 and $110–160. Hostels and homestays are $5–20 a night (Wego). A GoRide (motorbike taxi) trip under 5 km is 20,000–50,000 rupiah ($1.09–2.72), according to Bali Holiday Secrets.",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "65": {
    "kind": "u",
@@ -1680,18 +1751,21 @@
      "side": "usd",
      "v": 70,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1287300
     },
     {
      "side": "usd",
      "v": 150,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2758500
     }
    ],
    "where": "body",
    "context": "Guides disagree. Wego (June 2026) puts a **tight budget** in Bali at $25–40 a day and **mid-range** at $70–150. Bali Holiday Secrets (May 2026) puts them at $35–55 and $110–160. Hostels and homestays are $5–20 a night (Wego). A GoRide (motorbike taxi) trip under 5 km is 20,000–50,000 rupiah ($1.09–2.72), according to Bali Holiday Secrets.",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "66": {
    "kind": "u",
@@ -1702,18 +1776,21 @@
      "side": "usd",
      "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 643650
     },
     {
      "side": "usd",
      "v": 55,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1011450
     }
    ],
    "where": "body",
    "context": "Guides disagree. Wego (June 2026) puts a **tight budget** in Bali at $25–40 a day and **mid-range** at $70–150. Bali Holiday Secrets (May 2026) puts them at $35–55 and $110–160. Hostels and homestays are $5–20 a night (Wego). A GoRide (motorbike taxi) trip under 5 km is 20,000–50,000 rupiah ($1.09–2.72), according to Bali Holiday Secrets.",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "67": {
    "kind": "u",
@@ -1724,18 +1801,21 @@
      "side": "usd",
      "v": 110,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2022900
     },
     {
      "side": "usd",
      "v": 160,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 2942400
     }
    ],
    "where": "body",
    "context": "Guides disagree. Wego (June 2026) puts a **tight budget** in Bali at $25–40 a day and **mid-range** at $70–150. Bali Holiday Secrets (May 2026) puts them at $35–55 and $110–160. Hostels and homestays are $5–20 a night (Wego). A GoRide (motorbike taxi) trip under 5 km is 20,000–50,000 rupiah ($1.09–2.72), according to Bali Holiday Secrets.",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "68": {
    "kind": "u",
@@ -1746,18 +1826,21 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 91950
     },
     {
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 367800
     }
    ],
    "where": "body",
    "context": "Guides disagree. Wego (June 2026) puts a **tight budget** in Bali at $25–40 a day and **mid-range** at $70–150. Bali Holiday Secrets (May 2026) puts them at $35–55 and $110–160. Hostels and homestays are $5–20 a night (Wego). A GoRide (motorbike taxi) trip under 5 km is 20,000–50,000 rupiah ($1.09–2.72), according to Bali Holiday Secrets.",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "69": {
    "kind": "lu",
@@ -1791,7 +1874,8 @@
    ],
    "where": "body",
    "context": "Guides disagree. Wego (June 2026) puts a **tight budget** in Bali at $25–40 a day and **mid-range** at $70–150. Bali Holiday Secrets (May 2026) puts them at $35–55 and $110–160. Hostels and homestays are $5–20 a night (Wego). A GoRide (motorbike taxi) trip under 5 km is 20,000–50,000 rupiah ($1.09–2.72), according to Bali Holiday Secrets.",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "70": {
    "kind": "lu",
@@ -1813,7 +1897,8 @@
    ],
    "where": "body",
    "context": "Bali charges every foreign visitor a one-time tourist levy of 150,000 rupiah ($8.16), paid on the official Love Bali site. A fast boat from Sanur to Nusa Penida is 120,000–175,000 rupiah ($6.53–9.52) one way if booked online and 200,000–250,000 rupiah ($11–14) at the harbour, according to Inivie (August 2026).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "71": {
    "kind": "lu",
@@ -1847,7 +1932,8 @@
    ],
    "where": "body",
    "context": "Bali charges every foreign visitor a one-time tourist levy of 150,000 rupiah ($8.16), paid on the official Love Bali site. A fast boat from Sanur to Nusa Penida is 120,000–175,000 rupiah ($6.53–9.52) one way if booked online and 200,000–250,000 rupiah ($11–14) at the harbour, according to Inivie (August 2026).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "72": {
    "kind": "lu",
@@ -1881,7 +1967,8 @@
    ],
    "where": "body",
    "context": "Bali charges every foreign visitor a one-time tourist levy of 150,000 rupiah ($8.16), paid on the official Love Bali site. A fast boat from Sanur to Nusa Penida is 120,000–175,000 rupiah ($6.53–9.52) one way if booked online and 200,000–250,000 rupiah ($11–14) at the harbour, according to Inivie (August 2026).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "73": {
    "kind": "lu",
@@ -1903,7 +1990,8 @@
    ],
    "where": "body",
    "context": "- **Jatiluwih rice terraces, Tabanan, Bali.** A UNESCO-listed terrace landscape with far fewer people than Tegallalang, for 75,000 rupiah ($4.08), according to Wira Tour Bali. Allow one to two hours. Go by scooter or hired car from Ubud.",
-   "section": "Places most visitors miss"
+   "section": "Places most visitors miss",
+   "checked": "2027-01-02"
   },
   "74": {
    "kind": "lu",
@@ -1925,7 +2013,8 @@
    ],
    "where": "body",
    "context": "- **Padar Island, Komodo.** The three-bay viewpoint has no separate ticket; it is covered by the park fee, with a ranger fee of 150,000 rupiah ($8.16) a group. Ask for a Padar stop when you book a boat in Labuan Bajo.",
-   "section": "Places most visitors miss"
+   "section": "Places most visitors miss",
+   "checked": "2027-01-02"
   },
   "75": {
    "kind": "lu",
@@ -1947,7 +2036,8 @@
    ],
    "where": "body",
    "context": "- **Rinca Island, Komodo.** The other island with dragons, on many day boats from Labuan Bajo. The ranger fee is 200,000 rupiah ($11) a group.",
-   "section": "Places most visitors miss"
+   "section": "Places most visitors miss",
+   "checked": "2027-01-02"
   },
   "76": {
    "kind": "lu",
@@ -1981,7 +2071,8 @@
    ],
    "where": "body",
    "context": "- **Nusa Penida.** The island south-east of Bali, reached by fast boat from Sanur for 120,000–175,000 rupiah ($6.53–9.52) one way online. Boats run about every half hour from 6:30 to 17:00.",
-   "section": "Places most visitors miss"
+   "section": "Places most visitors miss",
+   "checked": "2027-01-02"
   },
   "77": {
    "kind": "lu",
@@ -2003,7 +2094,8 @@
    ],
    "where": "body",
    "context": "Most visitors need a visa on arrival or an e-VOA (electronic visa on arrival). Wego (May 2026) gives the fee as 500,000 rupiah ($27) for 30 days, extendable once. In August 2026 The Star and RRI reported a rise to 750,000 rupiah ($41) for an e-VOA done before you fly and 1,000,000 rupiah ($54) on arrival, with no start date given, so check the official evisa.imigrasi.go.id site before you book. Fl",
-   "section": "Planning your trip"
+   "section": "Planning your trip",
+   "checked": "2027-01-02"
   },
   "78": {
    "kind": "lu",
@@ -2025,7 +2117,8 @@
    ],
    "where": "body",
    "context": "Most visitors need a visa on arrival or an e-VOA (electronic visa on arrival). Wego (May 2026) gives the fee as 500,000 rupiah ($27) for 30 days, extendable once. In August 2026 The Star and RRI reported a rise to 750,000 rupiah ($41) for an e-VOA done before you fly and 1,000,000 rupiah ($54) on arrival, with no start date given, so check the official evisa.imigrasi.go.id site before you book. Fl",
-   "section": "Planning your trip"
+   "section": "Planning your trip",
+   "checked": "2027-01-02"
   },
   "79": {
    "kind": "lu",
@@ -2047,7 +2140,8 @@
    ],
    "where": "body",
    "context": "Most visitors need a visa on arrival or an e-VOA (electronic visa on arrival). Wego (May 2026) gives the fee as 500,000 rupiah ($27) for 30 days, extendable once. In August 2026 The Star and RRI reported a rise to 750,000 rupiah ($41) for an e-VOA done before you fly and 1,000,000 rupiah ($54) on arrival, with no start date given, so check the official evisa.imigrasi.go.id site before you book. Fl",
-   "section": "Planning your trip"
+   "section": "Planning your trip",
+   "checked": "2027-01-02"
   },
   "80": {
    "kind": "lu",
@@ -2069,7 +2163,8 @@
    ],
    "where": "body",
    "context": "**How much is the Ubud Monkey Forest ticket?** 130,000 rupiah ($7.07) for foreign adults and 100,000 rupiah ($5.44) for children aged 3–12, since 1 April 2026.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "81": {
    "kind": "lu",
@@ -2091,7 +2186,8 @@
    ],
    "where": "body",
    "context": "**How much is the Ubud Monkey Forest ticket?** 130,000 rupiah ($7.07) for foreign adults and 100,000 rupiah ($5.44) for children aged 3–12, since 1 April 2026.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "82": {
    "kind": "lu",
@@ -2113,7 +2209,8 @@
    ],
    "where": "body",
    "context": "**How much does Mount Bromo cost for foreigners?** 255,000 rupiah ($14) a day according to a December 2026 guide; older guides give 220,000 rupiah ($12) on weekdays and 320,000 rupiah ($17) at weekends.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "83": {
    "kind": "lu",
@@ -2135,7 +2232,8 @@
    ],
    "where": "body",
    "context": "**How much does Mount Bromo cost for foreigners?** 255,000 rupiah ($14) a day according to a December 2026 guide; older guides give 220,000 rupiah ($12) on weekdays and 320,000 rupiah ($17) at weekends.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "84": {
    "kind": "lu",
@@ -2157,7 +2255,8 @@
    ],
    "where": "body",
    "context": "**How much does Mount Bromo cost for foreigners?** 255,000 rupiah ($14) a day according to a December 2026 guide; older guides give 220,000 rupiah ($12) on weekdays and 320,000 rupiah ($17) at weekends.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "85": {
    "kind": "lu",
@@ -2179,7 +2278,8 @@
    ],
    "where": "body",
    "context": "**How much is the Komodo National Park fee?** 250,000 rupiah ($14) a day for foreigners, plus a 25,000 rupiah ($1.36) harbour fee and a ranger fee per group.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "86": {
    "kind": "lu",
@@ -2201,7 +2301,8 @@
    ],
    "where": "body",
    "context": "**How much is the Komodo National Park fee?** 250,000 rupiah ($14) a day for foreigners, plus a 25,000 rupiah ($1.36) harbour fee and a ranger fee per group.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "87": {
    "kind": "lu",
@@ -2223,7 +2324,8 @@
    ],
    "where": "body",
    "context": "**Is Indonesia still cheap in 2027?** Yes for food and beds. A warung meal is about 35,000 rupiah ($1.90) and a tight budget in Bali is $25–40 a day, according to Wego. Tours, boats and jeeps are the big costs.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "88": {
    "kind": "u",
@@ -2234,18 +2336,21 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 459750
     },
     {
      "side": "usd",
      "v": 40,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 735600
     }
    ],
    "where": "body",
    "context": "**Is Indonesia still cheap in 2027?** Yes for food and beds. A warung meal is about 35,000 rupiah ($1.90) and a tight budget in Bali is $25–40 a day, according to Wego. Tours, boats and jeeps are the big costs.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "89": {
    "kind": "lu",
@@ -2267,7 +2372,8 @@
    ],
    "where": "body",
    "context": "**Do I need a visa for Indonesia?** Most visitors need a visa on arrival or an e-VOA. The fee was 500,000 rupiah ($27), and a rise to 750,000 rupiah ($41) for an e-VOA was announced in August 2026. Check evisa.imigrasi.go.id.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "90": {
    "kind": "lu",
@@ -2289,11 +2395,12 @@
    ],
    "where": "body",
    "context": "**Do I need a visa for Indonesia?** Most visitors need a visa on arrival or an e-VOA. The fee was 500,000 rupiah ($27), and a rise to 750,000 rupiah ($41) for an e-VOA was announced in August 2026. Check evisa.imigrasi.go.id.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",
-   "text": "13 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

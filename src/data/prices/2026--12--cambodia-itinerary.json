@@ -18,7 +18,8 @@
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 32584
     }
    ],
    "where": "body",
@@ -48,7 +49,8 @@
      "side": "usd",
      "v": 15,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 61095
     }
    ],
    "where": "body",
@@ -78,7 +80,8 @@
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 32584
     }
    ],
    "where": "body",
@@ -108,7 +111,8 @@
      "side": "usd",
      "v": 18,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 73314
     }
    ],
    "where": "body",
@@ -138,7 +142,8 @@
      "side": "usd",
      "v": 4,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 16292
     }
    ],
    "where": "body",
@@ -168,7 +173,8 @@
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 32584
     }
    ],
    "where": "body",
@@ -198,7 +204,8 @@
      "side": "usd",
      "v": 18,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 73314
     }
    ],
    "where": "body",
@@ -228,7 +235,8 @@
      "side": "usd",
      "v": 23,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 93679
     }
    ],
    "where": "body",
@@ -258,7 +266,8 @@
      "side": "usd",
      "v": 38,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 154774
     }
    ],
    "where": "body",
@@ -288,7 +297,8 @@
      "side": "usd",
      "v": 64,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 260672
     }
    ],
    "where": "body",
@@ -318,13 +328,15 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 20365
     },
     {
      "side": "usd",
      "v": 12,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 48876
     }
    ],
    "where": "body",
@@ -341,13 +353,15 @@
      "side": "usd",
      "v": 15,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 61095
     },
     {
      "side": "usd",
      "v": 30,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 122190
     }
    ],
    "where": "body",
@@ -364,13 +378,15 @@
      "side": "usd",
      "v": 1,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 4073
     },
     {
      "side": "usd",
      "v": 3,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 12219
     }
    ],
    "where": "body",
@@ -387,13 +403,15 @@
      "side": "usd",
      "v": 4,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 16292
     },
     {
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 32584
     }
    ],
    "where": "body",
@@ -410,13 +428,15 @@
      "side": "usd",
      "v": 1.5,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 6109.5
     },
     {
      "side": "usd",
      "v": 3,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 12219
     }
    ],
    "where": "body",
@@ -433,13 +453,15 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 101825
     },
     {
      "side": "usd",
      "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 142555
     }
    ],
    "where": "body",
@@ -456,13 +478,15 @@
      "side": "usd",
      "v": 55,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 224015
     },
     {
      "side": "usd",
      "v": 85,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 346205
     }
    ],
    "where": "body",
@@ -479,13 +503,15 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 101825
     },
     {
      "side": "usd",
      "v": 35,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 142555
     }
    ],
    "where": "body",
@@ -502,13 +528,15 @@
      "side": "usd",
      "v": 55,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 224015
     },
     {
      "side": "usd",
      "v": 95,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 386935
     }
    ],
    "where": "body",
@@ -525,7 +553,8 @@
      "side": "usd",
      "v": 48,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 195504
     }
    ],
    "where": "body",
@@ -555,7 +584,8 @@
      "side": "usd",
      "v": 90,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 366570
     }
    ],
    "where": "body",
@@ -585,7 +615,8 @@
      "side": "usd",
      "v": 56,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 228088
     }
    ],
    "where": "body",
@@ -615,7 +646,8 @@
      "side": "usd",
      "v": 126,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 513198
     }
    ],
    "where": "body",
@@ -645,7 +677,8 @@
      "side": "usd",
      "v": 28,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 114044
     }
    ],
    "where": "body",
@@ -675,7 +708,8 @@
      "side": "usd",
      "v": 56,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 228088
     }
    ],
    "where": "body",
@@ -705,7 +739,8 @@
      "side": "usd",
      "v": 128,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 521344
     }
    ],
    "where": "body",
@@ -735,7 +770,8 @@
      "side": "usd",
      "v": 158,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 643534
     }
    ],
    "where": "body",
@@ -765,7 +801,8 @@
      "side": "usd",
      "v": 260,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1058980
     }
    ],
    "where": "body",
@@ -795,7 +832,8 @@
      "side": "usd",
      "v": 430,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1751390
     }
    ],
    "where": "body",
@@ -825,13 +863,15 @@
      "side": "usd",
      "v": 30,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 122190
     }
    ],
    "where": "body",
    "context": "The low end uses dorms, street food, the cheapest bus from Phnom Penh to Siem Reap, a 3-day Angkor pass, a small-circuit tuk-tuk on each temple day and three sights in Phnom Penh. The mid-range adds a shared double room, sit-down meals, the Giant Ibis bus, app tuk-tuks, the Tuol Sleng audio guide and the National Museum. Add the $30 tourist visa and 10–15% for extras.",
    "section": "What 7 days costs in Cambodia",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "u",
@@ -842,7 +882,8 @@
      "side": "usd",
      "v": 37,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 150701
     }
    ],
    "where": "body",
@@ -861,7 +902,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "35": {
    "kind": "l",
@@ -891,7 +933,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "36": {
    "kind": "u",
@@ -902,7 +945,8 @@
      "side": "usd",
      "v": 62,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 252526
     }
    ],
    "where": "body",
@@ -921,7 +965,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "37": {
    "kind": "l",
@@ -951,7 +996,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "38": {
    "kind": "u",
@@ -962,7 +1008,8 @@
      "side": "usd",
      "v": 72,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 293256
     }
    ],
    "where": "body",
@@ -981,7 +1028,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "39": {
    "kind": "l",
@@ -1011,7 +1059,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "40": {
    "kind": "u",
@@ -1022,7 +1071,8 @@
      "side": "usd",
      "v": 15,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 61095
     }
    ],
    "where": "body",
@@ -1041,7 +1091,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "l",
@@ -1071,7 +1122,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "u",
@@ -1082,7 +1134,8 @@
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 81460
     }
    ],
    "where": "body",
@@ -1101,7 +1154,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "43": {
    "kind": "l",
@@ -1131,7 +1185,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "u",
@@ -1142,7 +1197,8 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 40730
     }
    ],
    "where": "body",
@@ -1161,7 +1217,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "l",
@@ -1191,7 +1248,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "u",
@@ -1202,7 +1260,8 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 40730
     }
    ],
    "where": "body",
@@ -1221,7 +1280,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "l",
@@ -1251,7 +1311,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "48": {
    "kind": "u",
@@ -1262,7 +1323,8 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 20365
     }
    ],
    "where": "body",
@@ -1281,7 +1343,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "49": {
    "kind": "l",
@@ -1311,7 +1374,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "50": {
    "kind": "u",
@@ -1322,7 +1386,8 @@
      "side": "usd",
      "v": 6,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 24438
     }
    ],
    "where": "body",
@@ -1341,7 +1406,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "51": {
    "kind": "l",
@@ -1371,7 +1437,8 @@
     ],
     "total": false
    },
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "52": {
    "kind": "u",
@@ -1382,13 +1449,15 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 40730
     }
    ],
    "where": "body",
    "context": "Start at the Royal Palace and Silver Pagoda ($10, cash). It opens 8:00–11:00 and 14:00–17:00 and closes over lunch. Cover your shoulders and knees, as the dress code is enforced. Next door, the National Museum ($10) holds the best collection of Khmer statues in the country. In the evening, walk Sisowath Quay along the river, which is free.",
    "section": "Days 1–2: Phnom Penh",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "u",
@@ -1399,13 +1468,15 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 40730
     }
    ],
    "where": "body",
    "context": "Start at the Royal Palace and Silver Pagoda ($10, cash). It opens 8:00–11:00 and 14:00–17:00 and closes over lunch. Cover your shoulders and knees, as the dress code is enforced. Next door, the National Museum ($10) holds the best collection of Khmer statues in the country. In the evening, walk Sisowath Quay along the river, which is free.",
    "section": "Days 1–2: Phnom Penh",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "54": {
    "kind": "u",
@@ -1416,13 +1487,15 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 20365
     }
    ],
    "where": "body",
    "context": "Day 2 is the hard day, and the most important one. Tuol Sleng (S-21) was a school that the Khmer Rouge turned into a prison. Entry is $5, and the audio guide costs $5 more and is worth it. Then take a tuk-tuk to Choeung Ek, the \"killing fields\" outside the city ($6 with the audio guide). Visit both in the morning and keep the afternoon quiet.",
    "section": "Days 1–2: Phnom Penh",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "55": {
    "kind": "u",
@@ -1433,13 +1506,15 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 20365
     }
    ],
    "where": "body",
    "context": "Day 2 is the hard day, and the most important one. Tuol Sleng (S-21) was a school that the Khmer Rouge turned into a prison. Entry is $5, and the audio guide costs $5 more and is worth it. Then take a tuk-tuk to Choeung Ek, the \"killing fields\" outside the city ($6 with the audio guide). Visit both in the morning and keep the afternoon quiet.",
    "section": "Days 1–2: Phnom Penh",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "56": {
    "kind": "u",
@@ -1450,13 +1525,15 @@
      "side": "usd",
      "v": 6,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 24438
     }
    ],
    "where": "body",
    "context": "Day 2 is the hard day, and the most important one. Tuol Sleng (S-21) was a school that the Khmer Rouge turned into a prison. Entry is $5, and the audio guide costs $5 more and is worth it. Then take a tuk-tuk to Choeung Ek, the \"killing fields\" outside the city ($6 with the audio guide). Visit both in the morning and keep the afternoon quiet.",
    "section": "Days 1–2: Phnom Penh",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "57": {
    "kind": "lu",
@@ -1479,7 +1556,8 @@
    "where": "body",
    "context": "The bus takes about 6 hours. GeckoRoutes lists the cheapest seat at 39,000 riel ($9.50), with VIP buses at $11–13. Phnom Penh Newsroom (November 2026) gives $11–15 for vans and sleeper buses and $17–25 for Giant Ibis. In the wet season (June to November) a boat runs on the Tonlé Sap lake for about $49, but it takes 7–8 hours, so most people take the bus. In the evening, buy your Angkor Pass after ",
    "section": "Day 3: bus to Siem Reap",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "58": {
    "kind": "u",
@@ -1490,19 +1568,22 @@
      "side": "usd",
      "v": 11,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 44803
     },
     {
      "side": "usd",
      "v": 13,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 52949
     }
    ],
    "where": "body",
    "context": "The bus takes about 6 hours. GeckoRoutes lists the cheapest seat at 39,000 riel ($9.50), with VIP buses at $11–13. Phnom Penh Newsroom (November 2026) gives $11–15 for vans and sleeper buses and $17–25 for Giant Ibis. In the wet season (June to November) a boat runs on the Tonlé Sap lake for about $49, but it takes 7–8 hours, so most people take the bus. In the evening, buy your Angkor Pass after ",
    "section": "Day 3: bus to Siem Reap",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "59": {
    "kind": "u",
@@ -1513,13 +1594,15 @@
      "side": "usd",
      "v": 11,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 44803
     },
     {
      "side": "usd",
      "v": 15,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 61095
     }
    ],
    "where": "body",
@@ -1536,13 +1619,15 @@
      "side": "usd",
      "v": 17,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 69241
     },
     {
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 101825
     }
    ],
    "where": "body",
@@ -1559,13 +1644,15 @@
      "side": "usd",
      "v": 49,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 199577
     }
    ],
    "where": "body",
    "context": "The bus takes about 6 hours. GeckoRoutes lists the cheapest seat at 39,000 riel ($9.50), with VIP buses at $11–13. Phnom Penh Newsroom (November 2026) gives $11–15 for vans and sleeper buses and $17–25 for Giant Ibis. In the wet season (June to November) a boat runs on the Tonlé Sap lake for about $49, but it takes 7–8 hours, so most people take the bus. In the evening, buy your Angkor Pass after ",
    "section": "Day 3: bus to Siem Reap",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "62": {
    "kind": "u",
@@ -1576,13 +1663,15 @@
      "side": "usd",
      "v": 15,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 61095
     },
     {
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 81460
     }
    ],
    "where": "body",
@@ -1599,7 +1688,8 @@
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 81460
     }
    ],
    "where": "body",
@@ -1616,13 +1706,15 @@
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 81460
     },
     {
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 101825
     }
    ],
    "where": "body",
@@ -1639,13 +1731,15 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 40730
     }
    ],
    "where": "body",
    "context": "**Day 6, Banteay Srei or Beng Mealea.** Use your last pass day for Banteay Srei, a small pink-stone temple known for its carvings, or for Beng Mealea, a jungle ruin that the Angkor Pass also covers ($10 without it).",
    "section": "Days 4–6: the Angkor temples",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "66": {
    "kind": "u",
@@ -1656,13 +1750,15 @@
      "side": "usd",
      "v": 30,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 122190
     }
    ],
    "where": "body",
    "context": "- **Angkor Pass sellers and e-visa sites that are not official.** Buy the pass only from Angkor Enterprise and the e-visa only from evisa.gov.kh. Copycat sites charge more than $30 for the visa.",
    "section": "What to skip",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "67": {
    "kind": "u",
@@ -1673,13 +1769,15 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 101825
     }
    ],
    "where": "body",
    "context": "- **A 1-day pass if you want more than the big three.** The 3-day pass costs $25 more and lets you see Banteay Srei and the grand circuit without rushing.",
    "section": "What to skip",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "68": {
    "kind": "u",
@@ -1690,13 +1788,15 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 20365
     },
     {
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 40730
     }
    ],
    "where": "body",
@@ -1713,13 +1813,15 @@
      "side": "usd",
      "v": 6,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 24438
     },
     {
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 32584
     }
    ],
    "where": "body",
@@ -1736,13 +1838,15 @@
      "side": "usd",
      "v": 8,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 32584
     },
     {
      "side": "usd",
      "v": 12,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 48876
     }
    ],
    "where": "body",
@@ -1759,13 +1863,15 @@
      "side": "usd",
      "v": 6.38,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 25985.739999999998
     },
     {
      "side": "usd",
      "v": 10.75,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 43784.75
     }
    ],
    "where": "body",
@@ -1782,13 +1888,15 @@
      "side": "usd",
      "v": 6,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 24438
     },
     {
      "side": "usd",
      "v": 14.62,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 59547.259999999995
     }
    ],
    "where": "body",
@@ -1805,13 +1913,15 @@
      "side": "usd",
      "v": 15,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 61095
     }
    ],
    "where": "body",
    "context": "- **Koh Ker.** A remote temple group with a seven-level pyramid. It is not on the Angkor Pass: entry is $15.",
    "section": "Places most visitors miss",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "74": {
    "kind": "u",
@@ -1822,13 +1932,15 @@
      "side": "usd",
      "v": 20,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 81460
     }
    ],
    "where": "body",
    "context": "- **Phnom Kulen.** A sacred hill with a waterfall and a river with carvings in its bed. Entry is $20 per person, separate from the Angkor Pass.",
    "section": "Places most visitors miss",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "75": {
    "kind": "u",
@@ -1839,7 +1951,8 @@
      "side": "usd",
      "v": 12,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 48876
     }
    ],
    "where": "body",
@@ -1856,13 +1969,15 @@
      "side": "usd",
      "v": 10,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 40730
     },
     {
      "side": "usd",
      "v": 15,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 61095
     }
    ],
    "where": "body",
@@ -1879,19 +1994,22 @@
      "side": "usd",
      "v": 10.75,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 43784.75
     },
     {
      "side": "usd",
      "v": 15,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 61095
     }
    ],
    "where": "body",
    "context": "- **Koh Rong.** If you want a beach, the ferry from Sihanoukville costs $12 each way on Cambodia Unlock ($10–15 on TravelDojo). Buses from Phnom Penh to Sihanoukville take 3–4 hours on the expressway and cost $10.75–15.",
    "section": "Places most visitors miss",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "78": {
    "kind": "u",
@@ -1902,13 +2020,15 @@
      "side": "usd",
      "v": 30,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 122190
     }
    ],
    "where": "body",
    "context": "Most visitors need a visa. The official e-visa costs $30 at evisa.gov.kh, takes about 3 business days and allows a 30-day stay. A visa on arrival is also $30, paid in cash dollars, with a passport photo. You also fill in a free e-Arrival card online at arrival.gov.kh within 7 days before you land, and your passport must be valid for more than six months. Phnom Penh Newsroom reported in November 20",
    "section": "Planning Cambodia from your country",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "79": {
    "kind": "u",
@@ -1919,13 +2039,15 @@
      "side": "usd",
      "v": 30,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 122190
     }
    ],
    "where": "body",
    "context": "Most visitors need a visa. The official e-visa costs $30 at evisa.gov.kh, takes about 3 business days and allows a 30-day stay. A visa on arrival is also $30, paid in cash dollars, with a passport photo. You also fill in a free e-Arrival card online at arrival.gov.kh within 7 days before you land, and your passport must be valid for more than six months. Phnom Penh Newsroom reported in November 20",
    "section": "Planning Cambodia from your country",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "82": {
    "kind": "u",
@@ -1936,13 +2058,15 @@
      "side": "usd",
      "v": 37,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 150701
     }
    ],
    "where": "body",
    "context": "**How much are Angkor Wat tickets?** The Angkor Pass costs $37 for 1 day, $62 for 3 days and $72 for 7 days. Children under 12 enter free. Buy it from the official Angkor Enterprise website or ticket center only.",
    "section": "Frequently asked questions",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "83": {
    "kind": "u",
@@ -1953,13 +2077,15 @@
      "side": "usd",
      "v": 62,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 252526
     }
    ],
    "where": "body",
    "context": "**How much are Angkor Wat tickets?** The Angkor Pass costs $37 for 1 day, $62 for 3 days and $72 for 7 days. Children under 12 enter free. Buy it from the official Angkor Enterprise website or ticket center only.",
    "section": "Frequently asked questions",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "84": {
    "kind": "u",
@@ -1970,13 +2096,15 @@
      "side": "usd",
      "v": 72,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 293256
     }
    ],
    "where": "body",
    "context": "**How much are Angkor Wat tickets?** The Angkor Pass costs $37 for 1 day, $62 for 3 days and $72 for 7 days. Children under 12 enter free. Buy it from the official Angkor Enterprise website or ticket center only.",
    "section": "Frequently asked questions",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",

@@ -3,7 +3,7 @@ title: "Where to Stay in Phuket on a Budget: Best Areas, Hostels and Real Prices
 seoTitle: "Where to Stay in Phuket on a Budget: Best Areas and Hostels"
 description: "Where to stay in Phuket on a budget: Phuket Old Town, Kata and Karon, Patong and Rawai ranked, with real hostel prices, bus fares and who each suits."
 pubDate: "2026-12-23T14:00:00Z"
-updatedDate: "2027-01-01T12:00:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Budget Travel", "Thailand", "Asia"]
 path: "/where-to-stay-phuket.html"
 heroImage: "/images/phuket-patong-beach-aerial.jpg"

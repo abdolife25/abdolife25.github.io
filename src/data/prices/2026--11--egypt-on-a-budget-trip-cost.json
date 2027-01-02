@@ -7,7 +7,7 @@
   "text": "about EGP 53.4 = $1 (the reference rate on 31 December)",
   "date": "2026-12-31"
  },
- "checked": "2026-12-15",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "u",
@@ -156,7 +156,7 @@
    "where": "body",
    "context": "**Egypt costs roughly $40–85 a day on a tight budget and $95–180 a day at mid-range, flights and long-distance trains not included.** Food, beds and local transport are cheap. The big costs are foreigner ticket prices at the major sights and the overnight train to Luxor. The trick is to base yourself in a budget hotel, eat where locals eat, and choose which paid sights are worth it, because the Gr",
    "section": "",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "7": {
    "kind": "u",
@@ -194,7 +194,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "u",
@@ -232,7 +232,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "u",
@@ -270,7 +270,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "u",
@@ -422,7 +422,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "14": {
    "kind": "u",
@@ -460,7 +460,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "15": {
    "kind": "u",
@@ -552,7 +552,7 @@
    "where": "body",
    "context": "These daily figures leave out the overnight train between Cairo and Luxor, which is priced separately below. Local food is where Egypt is cheapest: a *koshary* meal (rice, lentils and pasta) is about $1.70, street food and local restaurants run about $2–8 a serving, and a sit-down tourist restaurant main is about $15–35. A beer is about $3.80 and only in licensed venues. Many sit-down restaurants ",
    "section": "What Egypt costs per day (2027)",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "u",
@@ -576,7 +576,8 @@
    ],
    "where": "body",
    "context": "These daily figures leave out the overnight train between Cairo and Luxor, which is priced separately below. Local food is where Egypt is cheapest: a *koshary* meal (rice, lentils and pasta) is about $1.70, street food and local restaurants run about $2–8 a serving, and a sit-down tourist restaurant main is about $15–35. A beer is about $3.80 and only in licensed venues. Many sit-down restaurants ",
-   "section": "What Egypt costs per day (2027)"
+   "section": "What Egypt costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "u",
@@ -600,7 +601,8 @@
    ],
    "where": "body",
    "context": "These daily figures leave out the overnight train between Cairo and Luxor, which is priced separately below. Local food is where Egypt is cheapest: a *koshary* meal (rice, lentils and pasta) is about $1.70, street food and local restaurants run about $2–8 a serving, and a sit-down tourist restaurant main is about $15–35. A beer is about $3.80 and only in licensed venues. Many sit-down restaurants ",
-   "section": "What Egypt costs per day (2027)"
+   "section": "What Egypt costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "u",
@@ -644,7 +646,7 @@
    "context": "Getting around the cities is cheap too. A Cairo metro ticket is about $0.16–0.42, an Uber from downtown to Giza is about $5, and an airport transfer is about $12–15. In Luxor, the Nile ferry is EGP 10 (under $0.20), and a short taxi ride is about EGP 80–150 ($1.50–3), so agree the fare first.",
    "section": "What Egypt costs per day (2027)",
    "source": "https://cairo.gov.eg/en/governorate-services/transportation-services/metro/metro-tickets/",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Cairo Metro single tickets now EGP 10 (9 stations) to EGP 20 (39 stations) since 27 March 2026; at about EGP 54 = $1 that is $0.18-0.37"
   },
   "22": {
@@ -711,7 +713,7 @@
    "where": "body",
    "context": "Getting around the cities is cheap too. A Cairo metro ticket is about $0.16–0.42, an Uber from downtown to Giza is about $5, and an airport transfer is about $12–15. In Luxor, the Nile ferry is EGP 10 (under $0.20), and a short taxi ride is about EGP 80–150 ($1.50–3), so agree the fare first.",
    "section": "What Egypt costs per day (2027)",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "lu",
@@ -746,7 +748,7 @@
    "where": "body",
    "context": "Getting around the cities is cheap too. A Cairo metro ticket is about $0.16–0.42, an Uber from downtown to Giza is about $5, and an airport transfer is about $12–15. In Luxor, the Nile ferry is EGP 10 (under $0.20), and a short taxi ride is about EGP 80–150 ($1.50–3), so agree the fare first.",
    "section": "What Egypt costs per day (2027)",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -795,7 +797,7 @@
    "section": "What Egypt costs per day (2027)",
    "native": "USD",
    "source": "https://www.ivisa.com/news/2026-04-28-eg-egypt-increases-tourist-e-visa-fees",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Single-entry tourist e-visa rose from $25 to $30 on 27 April 2026; a Cabinet decision raises the single-entry visa fee to $33 from 1 January 2027 (https://atta.travel/resource/egypt-to-raise-single-entry-visa-fee-to-33-from-january-2027.html), e-visa price for 2027 not yet published"
   },
   "28": {
@@ -834,7 +836,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "u",
@@ -872,7 +874,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "u",
@@ -910,7 +912,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "u",
@@ -1062,7 +1064,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "35": {
    "kind": "u",
@@ -1100,7 +1102,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "36": {
    "kind": "u",
@@ -1192,7 +1194,7 @@
    "where": "body",
    "context": "The train line is the biggest single cost: a shared two-berth Standard sleeper is about $110 each way and an Elite sleeper about $125, and foreigners pay more than Egyptians. The low end uses Standard and cheap local transport, and the mid-range uses Elite plus private taxis. The sights line covers the six core tickets in the low case (Giza Plateau, the Grand Egyptian Museum, Karnak, Luxor Temple,",
    "section": "What 7 days costs in Egypt",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "39": {
    "kind": "u",
@@ -1210,7 +1212,7 @@
    "where": "body",
    "context": "The train line is the biggest single cost: a shared two-berth Standard sleeper is about $110 each way and an Elite sleeper about $125, and foreigners pay more than Egyptians. The low end uses Standard and cheap local transport, and the mid-range uses Elite plus private taxis. The sights line covers the six core tickets in the low case (Giza Plateau, the Grand Egyptian Museum, Karnak, Luxor Temple,",
    "section": "What 7 days costs in Egypt",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "40": {
    "kind": "l",
@@ -1227,7 +1229,7 @@
    "where": "body",
    "context": "These are the foreign adult prices on a recent price list, converted at EGP 54 = $1. Prices change, so confirm at the gate or on the official ticket site.",
    "section": "Sight ticket prices for foreigners",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "u",
@@ -1245,7 +1247,7 @@
    "where": "body",
    "context": "These are the foreign adult prices on a recent price list, converted at EGP 54 = $1. Prices change, so confirm at the gate or on the official ticket site.",
    "section": "Sight ticket prices for foreigners",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "u",
@@ -1276,7 +1278,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "43": {
    "kind": "u",
@@ -1307,7 +1309,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "u",
@@ -1338,7 +1340,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "u",
@@ -1369,7 +1371,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "u",
@@ -1400,7 +1402,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "u",
@@ -1431,7 +1433,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "48": {
    "kind": "u",
@@ -1462,7 +1464,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "49": {
    "kind": "u",
@@ -1493,7 +1495,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "50": {
    "kind": "u",
@@ -1524,7 +1526,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "51": {
    "kind": "l",
@@ -1541,7 +1543,7 @@
    "where": "body",
    "context": "The Grand Egyptian Museum raised its foreigner adult ticket to EGP 1,830 on 1 November 2026. Some sources still quote EGP 1,000 for the Great Pyramid interior, so check the counter. The Standard Luxor Pass is $130 and only pays off if you visit nearly every site on the list.",
    "section": "Sight ticket prices for foreigners",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "52": {
    "kind": "l",
@@ -1557,7 +1559,8 @@
    ],
    "where": "body",
    "context": "The Grand Egyptian Museum raised its foreigner adult ticket to EGP 1,830 on 1 November 2026. Some sources still quote EGP 1,000 for the Great Pyramid interior, so check the counter. The Standard Luxor Pass is $130 and only pays off if you visit nearly every site on the list.",
-   "section": "Sight ticket prices for foreigners"
+   "section": "Sight ticket prices for foreigners",
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "u",
@@ -1575,7 +1578,7 @@
    "where": "body",
    "context": "The Grand Egyptian Museum raised its foreigner adult ticket to EGP 1,830 on 1 November 2026. Some sources still quote EGP 1,000 for the Great Pyramid interior, so check the counter. The Standard Luxor Pass is $130 and only pays off if you visit nearly every site on the list.",
    "section": "Sight ticket prices for foreigners",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "54": {
    "kind": "u",
@@ -1593,7 +1596,7 @@
    "where": "body",
    "context": "Land in Cairo and spend the first day in Islamic Cairo: Khan el-Khalili bazaar is free to walk, and the Citadel is about $10. On day 2 take an Uber to the Giza Plateau (about $5 from downtown) and buy the $13 plateau ticket, with the Great Pyramid interior as an optional $28 extra. Go early in the day to avoid the heat and the crowds.",
    "section": "Days 1–2: Cairo and Giza",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "55": {
    "kind": "u",
@@ -1629,7 +1632,7 @@
    "where": "body",
    "context": "Land in Cairo and spend the first day in Islamic Cairo: Khan el-Khalili bazaar is free to walk, and the Citadel is about $10. On day 2 take an Uber to the Giza Plateau (about $5 from downtown) and buy the $13 plateau ticket, with the Great Pyramid interior as an optional $28 extra. Go early in the day to avoid the heat and the crowds.",
    "section": "Days 1–2: Cairo and Giza",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "57": {
    "kind": "u",
@@ -1647,7 +1650,7 @@
    "where": "body",
    "context": "Land in Cairo and spend the first day in Islamic Cairo: Khan el-Khalili bazaar is free to walk, and the Citadel is about $10. On day 2 take an Uber to the Giza Plateau (about $5 from downtown) and buy the $13 plateau ticket, with the Great Pyramid interior as an optional $28 extra. Go early in the day to avoid the heat and the crowds.",
    "section": "Days 1–2: Cairo and Giza",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "58": {
    "kind": "u",
@@ -1665,7 +1668,7 @@
    "where": "body",
    "context": "Spend the morning at the Grand Egyptian Museum, which is the priciest single ticket on this trip at about $34, and add the older Egyptian Museum in Tahrir for about $10 if you have time. In the evening, take the sleeper from Cairo to Luxor. Sleepers leave from a different station (Cairo Upper Egypt) than the day trains, so allow a taxi or Uber, and arrive 30 minutes early. Sleeper bookings open fo",
    "section": "Day 3: Grand Egyptian Museum, then the night train",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "59": {
    "kind": "u",
@@ -1683,7 +1686,7 @@
    "where": "body",
    "context": "Spend the morning at the Grand Egyptian Museum, which is the priciest single ticket on this trip at about $34, and add the older Egyptian Museum in Tahrir for about $10 if you have time. In the evening, take the sleeper from Cairo to Luxor. Sleepers leave from a different station (Cairo Upper Egypt) than the day trains, so allow a taxi or Uber, and arrive 30 minutes early. Sleeper bookings open fo",
    "section": "Day 3: Grand Egyptian Museum, then the night train",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "60": {
    "kind": "u",
@@ -1701,7 +1704,7 @@
    "where": "body",
    "context": "Arrive in Luxor in the morning. Spend the east bank day at Karnak (about $11) and Luxor Temple (about $9), and the west bank day at the Valley of the Kings (about $14 for three tombs) and Hatshepsut's temple (about $8). Tutankhamun's tomb is an extra EGP 700 (about $13). A guesthouse on the west bank runs about $18 a night, and a Nile-view dinner is about $18.",
    "section": "Days 4–5: Luxor",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "61": {
    "kind": "u",
@@ -1719,7 +1722,7 @@
    "where": "body",
    "context": "Arrive in Luxor in the morning. Spend the east bank day at Karnak (about $11) and Luxor Temple (about $9), and the west bank day at the Valley of the Kings (about $14 for three tombs) and Hatshepsut's temple (about $8). Tutankhamun's tomb is an extra EGP 700 (about $13). A guesthouse on the west bank runs about $18 a night, and a Nile-view dinner is about $18.",
    "section": "Days 4–5: Luxor",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "62": {
    "kind": "u",
@@ -1737,7 +1740,7 @@
    "where": "body",
    "context": "Arrive in Luxor in the morning. Spend the east bank day at Karnak (about $11) and Luxor Temple (about $9), and the west bank day at the Valley of the Kings (about $14 for three tombs) and Hatshepsut's temple (about $8). Tutankhamun's tomb is an extra EGP 700 (about $13). A guesthouse on the west bank runs about $18 a night, and a Nile-view dinner is about $18.",
    "section": "Days 4–5: Luxor",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "63": {
    "kind": "u",
@@ -1755,7 +1758,7 @@
    "where": "body",
    "context": "Arrive in Luxor in the morning. Spend the east bank day at Karnak (about $11) and Luxor Temple (about $9), and the west bank day at the Valley of the Kings (about $14 for three tombs) and Hatshepsut's temple (about $8). Tutankhamun's tomb is an extra EGP 700 (about $13). A guesthouse on the west bank runs about $18 a night, and a Nile-view dinner is about $18.",
    "section": "Days 4–5: Luxor",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "64": {
    "kind": "lu",
@@ -1778,7 +1781,7 @@
    "where": "body",
    "context": "Arrive in Luxor in the morning. Spend the east bank day at Karnak (about $11) and Luxor Temple (about $9), and the west bank day at the Valley of the Kings (about $14 for three tombs) and Hatshepsut's temple (about $8). Tutankhamun's tomb is an extra EGP 700 (about $13). A guesthouse on the west bank runs about $18 a night, and a Nile-view dinner is about $18.",
    "section": "Days 4–5: Luxor",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "65": {
    "kind": "u",
@@ -1796,7 +1799,7 @@
    "where": "body",
    "context": "Arrive in Luxor in the morning. Spend the east bank day at Karnak (about $11) and Luxor Temple (about $9), and the west bank day at the Valley of the Kings (about $14 for three tombs) and Hatshepsut's temple (about $8). Tutankhamun's tomb is an extra EGP 700 (about $13). A guesthouse on the west bank runs about $18 a night, and a Nile-view dinner is about $18.",
    "section": "Days 4–5: Luxor",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "66": {
    "kind": "u",
@@ -1814,7 +1817,7 @@
    "where": "body",
    "context": "Arrive in Luxor in the morning. Spend the east bank day at Karnak (about $11) and Luxor Temple (about $9), and the west bank day at the Valley of the Kings (about $14 for three tombs) and Hatshepsut's temple (about $8). Tutankhamun's tomb is an extra EGP 700 (about $13). A guesthouse on the west bank runs about $18 a night, and a Nile-view dinner is about $18.",
    "section": "Days 4–5: Luxor",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "67": {
    "kind": "u",
@@ -1894,7 +1897,7 @@
    "where": "body",
    "context": "**Is Egypt cheap to visit?** Daily costs are low, especially food, local transport and beds. The sight tickets are high for foreigners, and the Grand Egyptian Museum is about $34 alone.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "70": {
    "kind": "u",
@@ -1912,7 +1915,7 @@
    "where": "body",
    "context": "**How much is the train from Cairo to Luxor?** The sleeper is about $110 each way for a shared Standard berth and about $125 for Elite. Book through Abela's own site or an agency such as Trainsegypt.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "71": {
    "kind": "u",
@@ -1930,11 +1933,11 @@
    "where": "body",
    "context": "**How much is the train from Cairo to Luxor?** The sleeper is about $110 each way for a shared Standard berth and about $125 for Elite. Book through Abela's own site or an agency such as Trainsegypt.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",
-   "text": "15 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

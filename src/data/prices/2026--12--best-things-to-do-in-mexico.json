@@ -169,7 +169,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "7": {
    "kind": "lu",
@@ -296,14 +297,15 @@
   },
   "10": {
    "kind": "u",
-   "text": "$32",
+   "text": "$40",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 32,
+     "v": 40,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 796
     }
    ],
    "where": "body",
@@ -323,7 +325,10 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "source": "https://ultramarferry.com/en/routes-and-departures",
+   "checked": "2027-01-02",
+   "note": "Ultramar Puerto Juárez–Isla Mujeres adult round trip 798 MXN (~$40); Xcaret Xailing 790 MXN from 1 Dec 2026"
   },
   "11": {
    "kind": "lu",
@@ -360,7 +365,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "12": {
    "kind": "lu",
@@ -397,7 +403,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "13": {
    "kind": "lu",
@@ -456,7 +463,8 @@
    ],
    "where": "body",
    "context": "**1. The historic centre of Mexico City.** One of the largest squares in the world, a cathedral that is slowly sinking, and the remains of the Aztec Templo Mayor beside it. Walking around costs nothing, and you can look down on the ruins from the street. The metro is 5 pesos ($0.25) a ride.",
-   "section": "The best things to do in Mexico, ranked by value"
+   "section": "The best things to do in Mexico, ranked by value",
+   "checked": "2027-01-02"
   },
   "15": {
    "kind": "lu",
@@ -478,7 +486,8 @@
    ],
    "where": "body",
    "context": "**2. Teotihuacán.** Buses leave Mexico City's northern terminal every 15 to 20 minutes, take about an hour and cost 60 pesos ($3.02) each way. The ticket is 210 pesos ($10.55). You can no longer climb the Pyramid of the Sun, and only the first level of the Pyramid of the Moon is open. Arrive at 8:00, before the heat and the coach groups.",
-   "section": "The best things to do in Mexico, ranked by value"
+   "section": "The best things to do in Mexico, ranked by value",
+   "checked": "2027-01-02"
   },
   "16": {
    "kind": "lu",
@@ -589,7 +598,8 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 497.5
     }
    ],
    "where": "body",
@@ -654,19 +664,23 @@
   },
   "23": {
    "kind": "u",
-   "text": "$32",
+   "text": "$40",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 32,
+     "v": 40,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 796
     }
    ],
    "where": "body",
    "context": "**7. Isla Mujeres.** The easiest beach escape from Cancún. Playa Norte is public, shallow and free. The ferry is the main cost, at about $32 return.",
-   "section": "The best things to do in Mexico, ranked by value"
+   "section": "The best things to do in Mexico, ranked by value",
+   "source": "https://ultramarferry.com/en/routes-and-departures",
+   "checked": "2027-01-02",
+   "note": "Ultramar Puerto Juárez–Isla Mujeres adult round trip 798 MXN (~$40); Xcaret Xailing 790 MXN from 1 Dec 2026"
   },
   "24": {
    "kind": "lu",
@@ -688,7 +702,8 @@
    ],
    "where": "body",
    "context": "**8. Xochimilco.** Painted boats on canals dug before the Spanish came. The official price is 750 pesos ($38) an hour for the whole boat, which holds up to 18 people. Shared by six, two hours costs 250 pesos ($12.56) each. If someone quotes that price per person, walk to the next pier.",
-   "section": "The best things to do in Mexico, ranked by value"
+   "section": "The best things to do in Mexico, ranked by value",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "lu",
@@ -710,7 +725,8 @@
    ],
    "where": "body",
    "context": "**8. Xochimilco.** Painted boats on canals dug before the Spanish came. The official price is 750 pesos ($38) an hour for the whole boat, which holds up to 18 people. Shared by six, two hours costs 250 pesos ($12.56) each. If someone quotes that price per person, walk to the next pier.",
-   "section": "The best things to do in Mexico, ranked by value"
+   "section": "The best things to do in Mexico, ranked by value",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -732,7 +748,8 @@
    ],
    "where": "body",
    "context": "**9. The Tulum ruins.** Small ruins with a very big view. Since July 2026 foreign visitors pay one combined fee of 265 pesos ($13.32) for the park and the ruins. Many older guides still quote 210 pesos ($10.55), or much higher totals from before the change.",
-   "section": "The best things to do in Mexico, ranked by value"
+   "section": "The best things to do in Mexico, ranked by value",
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "lu",
@@ -798,7 +815,8 @@
    ],
    "where": "body",
    "context": "**10. Chichén Itzá.** The 697 pesos ($35) is two fees in one: 105 pesos ($5.28) for the national institute and 592 pesos ($30) for the state of Yucatán. It is still worth seeing once. Sleep in Valladolid and be at the gate at 8:00, before the buses from Cancún arrive. Our [Yucatán guide](/things-to-do-in-yucatan-colonial-cities.html) has the cheaper ruins and cenotes nearby.",
-   "section": "The best things to do in Mexico, ranked by value"
+   "section": "The best things to do in Mexico, ranked by value",
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "lu",
@@ -886,7 +904,8 @@
    ],
    "where": "body",
    "context": "Morning: the Zócalo and the cathedral, free. Late morning: the metro (5 pesos ($0.25)) to Chapultepec for the Anthropology Museum (210 pesos ($10.55)). Lunch: five street tacos (about 100 pesos ($5.03)). Afternoon: a walk in Chapultepec park, then the metro back (5 pesos ($0.25)). Swap the museum for Teotihuacán on a second day.",
-   "section": "A one-day Mexico City route for about 320 pesos ($16.08)"
+   "section": "A one-day Mexico City route for about 320 pesos ($16.08)",
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "lu",
@@ -952,7 +971,8 @@
    ],
    "where": "body",
    "context": "Morning: the Zócalo and the cathedral, free. Late morning: the metro (5 pesos ($0.25)) to Chapultepec for the Anthropology Museum (210 pesos ($10.55)). Lunch: five street tacos (about 100 pesos ($5.03)). Afternoon: a walk in Chapultepec park, then the metro back (5 pesos ($0.25)). Swap the museum for Teotihuacán on a second day.",
-   "section": "A one-day Mexico City route for about 320 pesos ($16.08)"
+   "section": "A one-day Mexico City route for about 320 pesos ($16.08)",
+   "checked": "2027-01-02"
   },
   "37": {
    "kind": "lu",
@@ -985,7 +1005,8 @@
      "side": "usd",
      "v": 500,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 9950
     }
    ],
    "where": "body",
@@ -1001,13 +1022,15 @@
      "side": "usd",
      "v": 41,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 815.9
     },
     {
      "side": "usd",
      "v": 73,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1452.6999999999998
     }
    ],
    "where": "body",
@@ -1023,7 +1046,8 @@
      "side": "usd",
      "v": 100,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 1990
     }
    ],
    "where": "body",
@@ -1039,7 +1063,8 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 99.5
     }
    ],
    "where": "body",

@@ -550,7 +550,8 @@
    ],
    "where": "body",
    "context": "The *menú del día* (a fixed-price weekday lunch of a starter, a main and a drink) is the budget trick: about €12–18 ($13–20) in Menorca, about €18 ($20) in Ibiza and €15–20 ($17–22) in Mallorca. A coffee is about €2.50–3.50 ($2.75–3.85), a draft beer about €3–4 ($3.30–4.40) and a sit-down dinner in a tourist restaurant about €30–50 ($33–55) per person. Many places add a cover charge (*cubierto*) o",
-   "section": "What the Balearic Islands cost per day (2027)"
+   "section": "What the Balearic Islands cost per day (2027)",
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "lu",
@@ -901,7 +902,7 @@
    "context": "Dorm beds vary by island. A Palma dorm is about €15 ($17) in the shoulder season and can double in July and August. Ibiza dorms are about €26 ($29) and can double or triple at the peak. One Menorca guide puts a hostel bed at €20–35 ($22–38), a budget hotel at €70–120 ($77–132) and a mid-range hotel at €120–200 ($132–220). A tourist tax also applies in the Balearics, which one guide puts at about €",
    "section": "What the Balearic Islands cost per day (2027)",
    "source": "https://www.idealista.com/en/news/legal-advice-in-spain/2026/07/07/856013-spain-s-tourist-tax-barcelona-hike-new-city-levies-for-2026",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "2026 ecotax for 4-star and 3-star superior hotels is €3 per person per night in high season (€4 applies to 5-star/luxury and superior 4-star), plus 10% VAT"
   },
   "29": {
@@ -1190,7 +1191,8 @@
      "Menorca"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "37": {
    "kind": "lu",
@@ -1228,7 +1230,7 @@
     "total": false
    },
    "source": "https://www.alsaibiza.es/en/fares",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Ibiza town–airport bus (now listed as AERO lines) single is €3.50 by card/QR, €4.90 cash; line name may need updating from Línea 10"
   },
   "38": {
@@ -1265,7 +1267,8 @@
      "Menorca"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "39": {
    "kind": "u",
@@ -1303,7 +1306,8 @@
      "Menorca"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "40": {
    "kind": "u",
@@ -1726,7 +1730,17 @@
    "where": "body",
    "context": "Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is",
    "section": "Days 1–3: Palma",
-   "checked": "2026-12-15"
+   "checked": "2026-12-15",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      6.75
+     ],
+     "source": "https://www.mallorcamagazin.com/nachrichten/lokales/2026/12/18/161313/saftige-preiserhohung-viel-mehr-mussen-urlauber-jetzt-beim-busfahren-palma-mallorca-bezahlen.html",
+     "note": "Palma EMT airport bus (A1) rose from €5 to €6.75 on 18 Dec 2026 (cash single; card fares are discounted)"
+    }
+   ]
   },
   "52": {
    "kind": "l",
@@ -1743,7 +1757,7 @@
    "where": "body",
    "context": "Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is",
    "section": "Days 1–3: Palma",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "l",
@@ -1760,7 +1774,7 @@
    "where": "body",
    "context": "Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is",
    "section": "Days 1–3: Palma",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "54": {
    "kind": "lu",
@@ -1784,7 +1798,7 @@
    "context": "Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is",
    "section": "Days 1–3: Palma",
    "source": "https://catedraldemallorca.org/en/visits/tours/",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Cathedral general visit (cathedral + museum) now €11 adult; €25 with terraces unchanged"
   },
   "55": {
@@ -1808,7 +1822,7 @@
    "where": "body",
    "context": "Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is",
    "section": "Days 1–3: Palma",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "56": {
    "kind": "lu",
@@ -1831,22 +1845,22 @@
    "where": "body",
    "context": "Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is",
    "section": "Days 1–3: Palma",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "57": {
    "kind": "lu",
-   "text": "€8 ($8.47)",
+   "text": "€10 ($10.59)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 8,
+     "v": 10,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 8.47,
+     "v": 10.59,
      "dec": 2,
      "comma": false
     }
@@ -1854,7 +1868,9 @@
    "where": "body",
    "context": "Fly into Palma. The EMT airport bus is about €5 ($5.50), and Palma's cash single fare is going from €2 to €3, so check the current price. A card with a balance helps, and the Balearic government has kept public transport free in 2026 for holders of the Intermodal or Single Card, but cash and bank-card fares are unchanged and I could not confirm whether visitors can get the card. Palma Cathedral is",
    "section": "Days 1–3: Palma",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02",
+   "source": "https://www.patrimonionacional.es/en/visita/royal-palace-la-almudaina",
+   "note": "Almudaina basic ticket €10 from 1 Jan 2027 (was €8); free Wed and Sun afternoons"
   },
   "58": {
    "kind": "lu",
@@ -1942,7 +1958,7 @@
    "context": "A TIB intercity bus across four zones is about €9–10 ($10–11) in cash or about €5–6 ($6) with a contactless bank card. The combined Sóller train and tram ticket is about €35 ($38.50), which is a splurge, so do it once. Beach sunbeds and a parasol are about €15–20 ($17–22) a day on public beaches, so bring a towel and sit on the free sand.",
    "section": "Days 4–5: Sóller and the west coast",
    "source": "https://trendesoller.com/eng",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Official combined Palma–Port de Sóller–Palma train + tram ticket is €40 (train-only return €30)"
   },
   "61": {
@@ -1977,7 +1993,8 @@
    ],
    "where": "body",
    "context": "A TIB intercity bus across four zones is about €9–10 ($10–11) in cash or about €5–6 ($6) with a contactless bank card. The combined Sóller train and tram ticket is about €35 ($38.50), which is a splurge, so do it once. Beach sunbeds and a parasol are about €15–20 ($17–22) a day on public beaches, so bring a towel and sit on the free sand.",
-   "section": "Days 4–5: Sóller and the west coast"
+   "section": "Days 4–5: Sóller and the west coast",
+   "checked": "2027-01-02"
   },
   "62": {
    "kind": "lu",
@@ -2025,12 +2042,12 @@
   },
   "64": {
    "kind": "lu",
-   "text": "€4.50 ($5)",
+   "text": "€4.65 ($5)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 4.5,
+     "v": 4.65,
      "dec": 2,
      "comma": false
     },
@@ -2043,7 +2060,10 @@
    ],
    "where": "body",
    "context": "Spend a day on a free beach, then take the airport bus back. If you want more islands, the Formentera ferry from Ibiza is about €42 ($46) fast or about €25 ($28) slow, and in Menorca a Cala Macarelleta shuttle from Ciutadella is €4.50 ($5) return from June to September, with free walking on the Camí de Cavalls trails.",
-   "section": "Days 6–7: a free beach and home"
+   "section": "Days 6–7: a free beach and home",
+   "source": "https://bustorresmenorca.com/informacion/tarifas",
+   "checked": "2027-01-02",
+   "note": "L69 Ciutadella–Macarella fare is €4.65 ONE WAY (not return); 2026 season ran 16 Jun–10 Sep per secondary source — sentence wording 'return' should change"
   },
   "65": {
    "kind": "lu",
@@ -2081,7 +2101,7 @@
   },
   "66": {
    "kind": "lu",
-   "text": "€10–15 ($11–16)",
+   "text": "€10–16 ($11–17)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -2092,7 +2112,7 @@
     },
     {
      "side": "local",
-     "v": 15,
+     "v": 16,
      "dec": 0,
      "comma": false
     },
@@ -2104,18 +2124,21 @@
     },
     {
      "side": "usd",
-     "v": 16,
+     "v": 17,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "- **Beach clubs and club nights in Ibiza.** A club beer is €10–15 ($11–17) and standard club entry about €50–70 ($55–77).",
-   "section": "What to skip"
+   "section": "What to skip",
+   "source": "https://magic-ibiza.com/blog/ibiza-clubbing-cost-breakdown/",
+   "checked": "2027-01-02",
+   "note": "Ibiza superclub beer €10–16 (updated Nov 2026)"
   },
   "67": {
    "kind": "lu",
-   "text": "€50–70 ($53–74)",
+   "text": "€50–80 ($53–85)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -2126,7 +2149,7 @@
     },
     {
      "side": "local",
-     "v": 70,
+     "v": 80,
      "dec": 0,
      "comma": false
     },
@@ -2138,14 +2161,17 @@
     },
     {
      "side": "usd",
-     "v": 74,
+     "v": 85,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "- **Beach clubs and club nights in Ibiza.** A club beer is €10–15 ($11–17) and standard club entry about €50–70 ($55–77).",
-   "section": "What to skip"
+   "section": "What to skip",
+   "source": "https://magic-ibiza.com/blog/ibiza-clubbing-cost-breakdown/",
+   "checked": "2027-01-02",
+   "note": "Standard major-party ticket €50–80 (updated Nov 2026)"
   },
   "68": {
    "kind": "u",
@@ -2268,7 +2294,7 @@
   },
   "73": {
    "kind": "u",
-   "text": "$53–79",
+   "text": "$53–85",
    "tpl": "${0}–{1}",
    "parts": [
     {
@@ -2276,19 +2302,22 @@
      "v": 53,
      "dec": 0,
      "comma": false,
-     "imp": 49.99999999999999
+     "imp": 50.07069
     },
     {
      "side": "usd",
-     "v": 79,
+     "v": 85,
      "dec": 0,
      "comma": false,
-     "imp": 74.54545454545453
+     "imp": 80.30205
     }
    ],
    "where": "body",
    "context": "**Is Ibiza expensive?** Yes at the peak. A dorm bed is about €26 ($29) and can double or triple in July and August, and club entry runs about $55–82.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "source": "https://magic-ibiza.com/blog/ibiza-clubbing-cost-breakdown/",
+   "checked": "2027-01-02",
+   "note": "Club entry €50–80 converted at €1 = $1.0585"
   },
   "74": {
    "kind": "lu",
@@ -2311,7 +2340,17 @@
    "where": "body",
    "context": "**How much is the bus from Palma airport?** About €5 ($5.50) on the EMT airport line, and the Ibiza Línea 10 airport bus is about €3.60 ($4).",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2026-12-15",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      6.75
+     ],
+     "source": "https://www.mallorcamagazin.com/nachrichten/lokales/2026/12/18/161313/saftige-preiserhohung-viel-mehr-mussen-urlauber-jetzt-beim-busfahren-palma-mallorca-bezahlen.html",
+     "note": "Palma EMT airport bus rose from €5 to €6.75 on 18 Dec 2026"
+    }
+   ]
   },
   "75": {
    "kind": "lu",
@@ -2335,7 +2374,7 @@
    "context": "**How much is the bus from Palma airport?** About €5 ($5.50) on the EMT airport line, and the Ibiza Línea 10 airport bus is about €3.60 ($4).",
    "section": "Frequently asked questions",
    "source": "https://www.alsaibiza.es/en/fares",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Ibiza town–airport bus (now listed as AERO lines) single is €3.50 by card/QR, €4.90 cash; line name may need updating from Línea 10"
   },
   "checked": {

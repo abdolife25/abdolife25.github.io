@@ -7,7 +7,7 @@
   "text": "about €1 = $1.06 (the ECB reference rate on 31 December was 1.0585)",
   "date": "2026-12-31"
  },
- "checked": "2026-12-29",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "lu",
@@ -29,7 +29,8 @@
    ],
    "where": "body",
    "context": "Four Gaudí tickets cost about €98 ($105). Buy two of them, because the other two look just as good from the street.",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "2": {
    "kind": "l",
@@ -45,7 +46,8 @@
    ],
    "where": "body",
    "context": "**The best free things to do in Barcelona are the Gothic Quarter, the beaches, the Carmel Bunkers viewpoint, Montjuïc, and the city's museums during their free hours. Worth paying for: the Sagrada Família (€26, $28) and Park Güell (€18, $19.27). See Casa Batlló and La Pedrera from outside unless you love Gaudí. A tight budget is about $51–93 a day.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "3": {
    "kind": "u",
@@ -62,7 +64,8 @@
    ],
    "where": "body",
    "context": "**The best free things to do in Barcelona are the Gothic Quarter, the beaches, the Carmel Bunkers viewpoint, Montjuïc, and the city's museums during their free hours. Worth paying for: the Sagrada Família (€26, $28) and Park Güell (€18, $19.27). See Casa Batlló and La Pedrera from outside unless you love Gaudí. A tight budget is about $51–93 a day.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "4": {
    "kind": "l",
@@ -78,7 +81,8 @@
    ],
    "where": "body",
    "context": "**The best free things to do in Barcelona are the Gothic Quarter, the beaches, the Carmel Bunkers viewpoint, Montjuïc, and the city's museums during their free hours. Worth paying for: the Sagrada Família (€26, $28) and Park Güell (€18, $19.27). See Casa Batlló and La Pedrera from outside unless you love Gaudí. A tight budget is about $51–93 a day.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "5": {
    "kind": "u",
@@ -95,7 +99,8 @@
    ],
    "where": "body",
    "context": "**The best free things to do in Barcelona are the Gothic Quarter, the beaches, the Carmel Bunkers viewpoint, Montjuïc, and the city's museums during their free hours. Worth paying for: the Sagrada Família (€26, $28) and Park Güell (€18, $19.27). See Casa Batlló and La Pedrera from outside unless you love Gaudí. A tight budget is about $51–93 a day.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "6": {
    "kind": "u",
@@ -156,7 +161,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "lu",
@@ -193,7 +199,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "lu",
@@ -230,7 +237,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
@@ -267,7 +275,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "lu",
@@ -320,18 +329,18 @@
   },
   "12": {
    "kind": "lu",
-   "text": "€14 ($14.82)",
+   "text": "€15 ($15.88)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 14,
+     "v": 15,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 14.82,
+     "v": 15.88,
      "dec": 2,
      "comma": false
     }
@@ -353,7 +362,10 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "source": "https://museupicassobcn.cat/en/plan-your-visit/buy-tickets-and-opening-hours",
+   "checked": "2027-01-02",
+   "note": "Museu Picasso general admission (collection + temporary exhibitions) now €15 online (was €14)"
   },
   "13": {
    "kind": "lu",
@@ -390,7 +402,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "14": {
    "kind": "lu",
@@ -427,7 +440,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "15": {
    "kind": "lu",
@@ -464,7 +478,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "16": {
    "kind": "lu",
@@ -486,7 +501,8 @@
    ],
    "where": "body",
    "context": "**2. The Sagrada Família.** The one ticket nobody regrets. The outside is the famous part, but the light through the stained glass is why you pay. Morning light is blue and green, late afternoon is orange. €26 ($28) includes the audio guide. A tower is €10 ($10.70) more, and you can skip it: the bunkers have a better view for nothing.",
-   "section": "The best things to do in Barcelona, ranked by value"
+   "section": "The best things to do in Barcelona, ranked by value",
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "lu",
@@ -508,7 +524,8 @@
    ],
    "where": "body",
    "context": "**2. The Sagrada Família.** The one ticket nobody regrets. The outside is the famous part, but the light through the stained glass is why you pay. Morning light is blue and green, late afternoon is orange. €26 ($28) includes the audio guide. A tower is €10 ($10.70) more, and you can skip it: the bunkers have a better view for nothing.",
-   "section": "The best things to do in Barcelona, ranked by value"
+   "section": "The best things to do in Barcelona, ranked by value",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "lu",
@@ -530,7 +547,8 @@
    ],
    "where": "body",
    "context": "**4. Montjuïc and the MNAC.** The national art museum has the best Romanesque paintings in Europe and a roof terrace over the city. It is €12 ($12.84), and free on Saturdays from 15:00 and on the first Sunday of the month. The terrace of steps in front is free every day. Below it, the Magic Fountain is back: free shows run Thursday to Saturday from 20:00 to 21:00 until 9 January 2027. Check the ci",
-   "section": "The best things to do in Barcelona, ranked by value"
+   "section": "The best things to do in Barcelona, ranked by value",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -552,7 +570,8 @@
    ],
    "where": "body",
    "context": "**6. Park Güell.** The €18 ($19.27) ticket covers the mosaic terrace, the lizard stairs and the columns, and you must enter within 30 minutes of your slot. The woods and paths around them are free, and so is the hill with three crosses, which has a view as good as the terrace.",
-   "section": "The best things to do in Barcelona, ranked by value"
+   "section": "The best things to do in Barcelona, ranked by value",
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "lu",
@@ -590,28 +609,6 @@
   },
   "21": {
    "kind": "lu",
-   "text": "€14 ($14.82)",
-   "tpl": "€{0} (${1})",
-   "parts": [
-    {
-     "side": "local",
-     "v": 14,
-     "dec": 0,
-     "comma": false
-    },
-    {
-     "side": "usd",
-     "v": 14.82,
-     "dec": 2,
-     "comma": false
-    }
-   ],
-   "where": "body",
-   "context": "**8. The Picasso Museum.** Best for his early years, in five joined medieval palaces. It is €14 ($14.99) online or €15 ($16.06) at the door, and free on winter Thursdays from 16:00 to 19:00 and on the first Sunday of the month. Free tickets are released online a few days before and go in minutes.",
-   "section": "The best things to do in Barcelona, ranked by value"
-  },
-  "22": {
-   "kind": "lu",
    "text": "€15 ($15.88)",
    "tpl": "€{0} (${1})",
    "parts": [
@@ -630,7 +627,35 @@
    ],
    "where": "body",
    "context": "**8. The Picasso Museum.** Best for his early years, in five joined medieval palaces. It is €14 ($14.99) online or €15 ($16.06) at the door, and free on winter Thursdays from 16:00 to 19:00 and on the first Sunday of the month. Free tickets are released online a few days before and go in minutes.",
-   "section": "The best things to do in Barcelona, ranked by value"
+   "section": "The best things to do in Barcelona, ranked by value",
+   "source": "https://museupicassobcn.cat/en/plan-your-visit/buy-tickets-and-opening-hours",
+   "checked": "2027-01-02",
+   "note": "Museu Picasso general admission now €15 online (was €14)"
+  },
+  "22": {
+   "kind": "lu",
+   "text": "€16 ($16.94)",
+   "tpl": "€{0} (${1})",
+   "parts": [
+    {
+     "side": "local",
+     "v": 16,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 16.94,
+     "dec": 2,
+     "comma": false
+    }
+   ],
+   "where": "body",
+   "context": "**8. The Picasso Museum.** Best for his early years, in five joined medieval palaces. It is €14 ($14.99) online or €15 ($16.06) at the door, and free on winter Thursdays from 16:00 to 19:00 and on the first Sunday of the month. Free tickets are released online a few days before and go in minutes.",
+   "section": "The best things to do in Barcelona, ranked by value",
+   "source": "https://museupicassobcn.cat/en/plan-your-visit/buy-tickets-and-opening-hours",
+   "checked": "2027-01-02",
+   "note": "Museu Picasso general admission now €16 at the ticket office (was €15)"
   },
   "23": {
    "kind": "lu",
@@ -652,7 +677,8 @@
    ],
    "where": "body",
    "context": "**9. Barcelona Cathedral.** Gothic, with 13 white geese in the cloister and a roof you can walk on. At €16 ($17.13) it costs more than half a Sagrada Família. If you see one church, make it the other one. For a free Gothic interior, look at Santa Maria del Mar outside its paid hours.",
-   "section": "The best things to do in Barcelona, ranked by value"
+   "section": "The best things to do in Barcelona, ranked by value",
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "lu",
@@ -674,7 +700,8 @@
    ],
    "where": "body",
    "context": "**10. Casa Batlló and La Pedrera.** Two Gaudí houses, 500 metres apart on the same street. Casa Batlló starts at €29 ($31) and La Pedrera at about €25 ($27). Choose one: Casa Batlló for colour, La Pedrera for the roof. Or stand across the street for free.",
-   "section": "The best things to do in Barcelona, ranked by value"
+   "section": "The best things to do in Barcelona, ranked by value",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "lu",
@@ -696,7 +723,8 @@
    ],
    "where": "body",
    "context": "**10. Casa Batlló and La Pedrera.** Two Gaudí houses, 500 metres apart on the same street. Casa Batlló starts at €29 ($31) and La Pedrera at about €25 ($27). Choose one: Casa Batlló for colour, La Pedrera for the roof. Or stand across the street for free.",
-   "section": "The best things to do in Barcelona, ranked by value"
+   "section": "The best things to do in Barcelona, ranked by value",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -718,7 +746,8 @@
    ],
    "where": "body",
    "context": "- **A hop-on hop-off bus.** Ten metro or bus rides cost €13.60 ($14.56).",
-   "section": "What is not worth your money"
+   "section": "What is not worth your money",
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "lu",
@@ -740,7 +769,8 @@
    ],
    "where": "body",
    "context": "## A one-day route for about €44 ($47)",
-   "section": "A one-day route for about "
+   "section": "A one-day route for about ",
+   "checked": "2027-01-02"
   },
   "28": {
    "kind": "l",
@@ -756,7 +786,8 @@
    ],
    "where": "body",
    "context": "Morning: the Gothic Quarter before 10:00 (free). Late morning: the Sagrada Família (€26, $28). Lunch: a set menu away from the church (about €15, $16). Afternoon: walk down Passeig de Gràcia past both Gaudí houses, then the beach. Evening: tapas in El Born or Poble-sec. Add one metro ride (€3, $3.21), or use a ten-ride card.",
-   "section": "A one-day route for about €44 ($47)"
+   "section": "A one-day route for about €44 ($47)",
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "u",
@@ -773,7 +804,8 @@
    ],
    "where": "body",
    "context": "Morning: the Gothic Quarter before 10:00 (free). Late morning: the Sagrada Família (€26, $28). Lunch: a set menu away from the church (about €15, $16). Afternoon: walk down Passeig de Gràcia past both Gaudí houses, then the beach. Evening: tapas in El Born or Poble-sec. Add one metro ride (€3, $3.21), or use a ten-ride card.",
-   "section": "A one-day route for about €44 ($47)"
+   "section": "A one-day route for about €44 ($47)",
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "l",
@@ -789,7 +821,8 @@
    ],
    "where": "body",
    "context": "Morning: the Gothic Quarter before 10:00 (free). Late morning: the Sagrada Família (€26, $28). Lunch: a set menu away from the church (about €15, $16). Afternoon: walk down Passeig de Gràcia past both Gaudí houses, then the beach. Evening: tapas in El Born or Poble-sec. Add one metro ride (€3, $3.21), or use a ten-ride card.",
-   "section": "A one-day route for about €44 ($47)"
+   "section": "A one-day route for about €44 ($47)",
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "u",
@@ -806,7 +839,8 @@
    ],
    "where": "body",
    "context": "Morning: the Gothic Quarter before 10:00 (free). Late morning: the Sagrada Família (€26, $28). Lunch: a set menu away from the church (about €15, $16). Afternoon: walk down Passeig de Gràcia past both Gaudí houses, then the beach. Evening: tapas in El Born or Poble-sec. Add one metro ride (€3, $3.21), or use a ten-ride card.",
-   "section": "A one-day route for about €44 ($47)"
+   "section": "A one-day route for about €44 ($47)",
+   "checked": "2027-01-02"
   },
   "32": {
    "kind": "l",
@@ -822,7 +856,8 @@
    ],
    "where": "body",
    "context": "Morning: the Gothic Quarter before 10:00 (free). Late morning: the Sagrada Família (€26, $28). Lunch: a set menu away from the church (about €15, $16). Afternoon: walk down Passeig de Gràcia past both Gaudí houses, then the beach. Evening: tapas in El Born or Poble-sec. Add one metro ride (€3, $3.21), or use a ten-ride card.",
-   "section": "A one-day route for about €44 ($47)"
+   "section": "A one-day route for about €44 ($47)",
+   "checked": "2027-01-02"
   },
   "33": {
    "kind": "u",
@@ -839,7 +874,8 @@
    ],
    "where": "body",
    "context": "Morning: the Gothic Quarter before 10:00 (free). Late morning: the Sagrada Família (€26, $28). Lunch: a set menu away from the church (about €15, $16). Afternoon: walk down Passeig de Gràcia past both Gaudí houses, then the beach. Evening: tapas in El Born or Poble-sec. Add one metro ride (€3, $3.21), or use a ten-ride card.",
-   "section": "A one-day route for about €44 ($47)"
+   "section": "A one-day route for about €44 ($47)",
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "u",
@@ -885,7 +921,8 @@
    ],
    "where": "body",
    "context": "- **Buying single metro tickets.** One is €3 ($3.21). The T-casual card is €13.60 ($14.56) for ten rides in 2027 (€13, $13.92 until 31 December), but each person needs their own.",
-   "section": "Common mistakes"
+   "section": "Common mistakes",
+   "checked": "2027-01-02"
   },
   "36": {
    "kind": "lu",
@@ -907,7 +944,8 @@
    ],
    "where": "body",
    "context": "- **Buying single metro tickets.** One is €3 ($3.21). The T-casual card is €13.60 ($14.56) for ten rides in 2027 (€13, $13.92 until 31 December), but each person needs their own.",
-   "section": "Common mistakes"
+   "section": "Common mistakes",
+   "checked": "2027-01-02"
   },
   "37": {
    "kind": "l",
@@ -990,7 +1028,7 @@
   },
   "checked": {
    "kind": "checked",
-   "text": "29 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

@@ -559,7 +559,8 @@
    ],
    "where": "body",
    "context": "Food is the best value. Street tacos in Mexico City cost about 15–20 pesos ($0.80–1.10) each and market meals about 80–120 pesos ($4.30–6.50). A *comida corrida* (a set lunch) is about $5–15, and in Oaxaca five tacos cost about $5, a tamal under $2.50 and a torta about $3. A mezcal pour at a bar is about $8 and a craft beer about $5. The Mexico City metro is 5 pesos ($0.27) a ride, one of the chea",
-   "section": "What Mexico costs per day (2027)"
+   "section": "What Mexico costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "lu",
@@ -593,7 +594,8 @@
    ],
    "where": "body",
    "context": "Food is the best value. Street tacos in Mexico City cost about 15–20 pesos ($0.80–1.10) each and market meals about 80–120 pesos ($4.30–6.50). A *comida corrida* (a set lunch) is about $5–15, and in Oaxaca five tacos cost about $5, a tamal under $2.50 and a torta about $3. A mezcal pour at a bar is about $8 and a craft beer about $5. The Mexico City metro is 5 pesos ($0.27) a ride, one of the chea",
-   "section": "What Mexico costs per day (2027)"
+   "section": "What Mexico costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "u",
@@ -617,7 +619,8 @@
    ],
    "where": "body",
    "context": "Food is the best value. Street tacos in Mexico City cost about 15–20 pesos ($0.80–1.10) each and market meals about 80–120 pesos ($4.30–6.50). A *comida corrida* (a set lunch) is about $5–15, and in Oaxaca five tacos cost about $5, a tamal under $2.50 and a torta about $3. A mezcal pour at a bar is about $8 and a craft beer about $5. The Mexico City metro is 5 pesos ($0.27) a ride, one of the chea",
-   "section": "What Mexico costs per day (2027)"
+   "section": "What Mexico costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "u",
@@ -725,7 +728,7 @@
    "where": "body",
    "context": "Food is the best value. Street tacos in Mexico City cost about 15–20 pesos ($0.80–1.10) each and market meals about 80–120 pesos ($4.30–6.50). A *comida corrida* (a set lunch) is about $5–15, and in Oaxaca five tacos cost about $5, a tamal under $2.50 and a torta about $3. A mezcal pour at a bar is about $8 and a craft beer about $5. The Mexico City metro is 5 pesos ($0.27) a ride, one of the chea",
    "section": "What Mexico costs per day (2027)",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "u",
@@ -1279,22 +1282,22 @@
    "where": "body",
    "context": "Fly into Mexico City. In the centre you can walk or ride the metro for about 5 pesos. Spend two days on street food, markets and museums, and one day at Teotihuacán, where foreign visitors pay 210 pesos ($11.40) at the gate. Eat at market stalls and ask for the *comida corrida* at lunch.",
    "section": "Days 1–3: Mexico City",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "lu",
-   "text": "210 pesos ($10.54)",
+   "text": "215 pesos ($10.79)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 210,
+     "v": 215,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 10.54,
+     "v": 10.79,
      "dec": 2,
      "comma": false
     }
@@ -1302,19 +1305,21 @@
    "where": "body",
    "context": "Fly into Mexico City. In the centre you can walk or ride the metro for about 5 pesos. Spend two days on street food, markets and museums, and one day at Teotihuacán, where foreign visitors pay 210 pesos ($11.40) at the gate. Eat at market stalls and ask for the *comida corrida* at lunch.",
    "section": "Days 1–3: Mexico City",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02",
+   "source": "https://misionpolitica.com/2026/12/31/inah-actualiza-cuotas-para-2027-la-entrada-a-teotihuacan-templo-mayor-y-el-museo-de-antropologia-costara-215-pesos/",
+   "note": "INAH 2027 fees from 1 Jan 2027: Teotihuacán (Cat. I) 215 pesos for non-residents"
   },
   "45": {
    "kind": "u",
-   "text": "$32",
+   "text": "$36",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 32,
+     "v": 36,
      "dec": 0,
      "comma": false,
-     "imp": 647.5
+     "imp": 717.5555999999999
     }
    ],
    "where": "body",
@@ -1329,22 +1334,25 @@
      "source": "https://travelmexicosolo.com/ado-buses-mexico/",
      "note": "ADO first class TAPO-Oaxaca regular fare 966 pesos (updated 13 Nov 2026); checkmybus lists cheapest ADO at $51, obilet ADO 1,110 pesos"
     }
-   ]
+   ],
+   "source": "https://international.ado.com.mx/ado-bus/oaxaca-to-mexico-city",
+   "checked": "2027-01-02",
+   "note": "ADO route page: one-way fares from $36 (sample $36–53), ~6h10–7h"
   },
   "46": {
    "kind": "lu",
-   "text": "210 pesos ($10.54)",
+   "text": "215 pesos ($10.79)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 210,
+     "v": 215,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 10.54,
+     "v": 10.79,
      "dec": 2,
      "comma": false
     }
@@ -1352,9 +1360,9 @@
    "where": "body",
    "context": "Oaxaca's food is the draw: tlayudas, tamales, tacos and mezcal at prices well below the capital's restaurants. Monte Albán costs 94 pesos ($5.10) to enter, plus a round-trip shuttle of about $7. A full-day tour that adds Hierve el Agua and a mezcal stop is about $72, plus about $12–18 for entry fees and food, so go on your own if you want to save. Book early if you visit around Day of the Dead, wh",
    "section": "Days 4–6: Oaxaca",
-   "source": "https://lugares.inah.gob.mx/en/node/5803",
-   "checked": "2026-12-15",
-   "note": "Monte Albán is INAH Category I in 2026: 105 pesos nationals, 210 pesos foreign visitors (also adn40, Sep 2026; Excelsior 2026 INAH tariff list)"
+   "source": "https://www.excelsior.com.mx/cultura/museos-y-zonas-arqueologicas-inah-nuevos-precios-2027",
+   "checked": "2027-01-02",
+   "note": "Monte Albán is INAH Category I for 2027; Cat. I non-resident fee 215 pesos (per misionpolitica.com 31 Dec 2026)"
   },
   "47": {
    "kind": "u",
@@ -1372,7 +1380,7 @@
    "where": "body",
    "context": "Oaxaca's food is the draw: tlayudas, tamales, tacos and mezcal at prices well below the capital's restaurants. Monte Albán costs 94 pesos ($5.10) to enter, plus a round-trip shuttle of about $7. A full-day tour that adds Hierve el Agua and a mezcal stop is about $72, plus about $12–18 for entry fees and food, so go on your own if you want to save. Book early if you visit around Day of the Dead, wh",
    "section": "Days 4–6: Oaxaca",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "48": {
    "kind": "u",
@@ -1430,24 +1438,28 @@
    ],
    "where": "body",
    "context": "Fly home from Oaxaca (usually through Mexico City) or take the bus back. A colectivo from the Oaxaca airport to the centre is about $8 and a private taxi about $32, so share a ride into town when you arrive.",
-   "section": "Day 7: home from Oaxaca"
+   "section": "Day 7: home from Oaxaca",
+   "checked": "2027-01-02"
   },
   "51": {
    "kind": "u",
-   "text": "$30",
+   "text": "$25",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 30,
+     "v": 25,
      "dec": 0,
      "comma": false,
-     "imp": 592
+     "imp": 498.30249999999995
     }
    ],
    "where": "body",
    "context": "Fly home from Oaxaca (usually through Mexico City) or take the bus back. A colectivo from the Oaxaca airport to the centre is about $8 and a private taxi about $32, so share a ride into town when you arrive.",
-   "section": "Day 7: home from Oaxaca"
+   "section": "Day 7: home from Oaxaca",
+   "source": "https://www.mexicotravelandleisure.com/blog/oaxaca-airport-transportation/",
+   "checked": "2027-01-02",
+   "note": "OAX official booth taxi especial 490 MXN (~$25) to Zone 1 (updated 30 Nov 2026)"
   },
   "52": {
    "kind": "lu",
@@ -1470,16 +1482,16 @@
    "where": "body",
    "context": "Cancún, Tulum and Playa del Carmen cost more than Mexico City and Oaxaca, and they add fees. Quintana Roo's Visitax is about 300 pesos ($16) for visitors to Cancún, Tulum and Playa del Carmen, and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. Entry to the ruins costs more too: Tulum is 210 pesos ($11.40) since the January 2026 increase, Uxmal 586 pesos ($31.70) and ",
    "section": "Going to Cancún and the Riviera Maya instead",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "lu",
-   "text": "76 pesos ($4)",
+   "text": "83 pesos ($4)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 76,
+     "v": 83,
      "dec": 0,
      "comma": false
     },
@@ -1492,22 +1504,25 @@
    ],
    "where": "body",
    "context": "Cancún, Tulum and Playa del Carmen cost more than Mexico City and Oaxaca, and they add fees. Quintana Roo's Visitax is about 300 pesos ($16) for visitors to Cancún, Tulum and Playa del Carmen, and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. Entry to the ruins costs more too: Tulum is 210 pesos ($11.40) since the January 2026 increase, Uxmal 586 pesos ($31.70) and ",
-   "section": "Going to Cancún and the Riviera Maya instead"
+   "section": "Going to Cancún and the Riviera Maya instead",
+   "source": "https://www.reportequintanaroo.com/que-es-el-derecho-de-saneamiento-ambiental-y-cuanto-debes-pagar/",
+   "checked": "2027-01-02",
+   "note": "Cancún (Benito Juárez) saneamiento ambiental 83 pesos per room per night (UMA Feb 2026–Jan 2027)"
   },
   "54": {
    "kind": "lu",
-   "text": "210 pesos ($10.54)",
+   "text": "215 pesos ($10.79)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 210,
+     "v": 215,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 10.54,
+     "v": 10.79,
      "dec": 2,
      "comma": false
     }
@@ -1515,7 +1530,9 @@
    "where": "body",
    "context": "Cancún, Tulum and Playa del Carmen cost more than Mexico City and Oaxaca, and they add fees. Quintana Roo's Visitax is about 300 pesos ($16) for visitors to Cancún, Tulum and Playa del Carmen, and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. Entry to the ruins costs more too: Tulum is 210 pesos ($11.40) since the January 2026 increase, Uxmal 586 pesos ($31.70) and ",
    "section": "Going to Cancún and the Riviera Maya instead",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02",
+   "source": "https://www.excelsior.com.mx/cultura/museos-y-zonas-arqueologicas-inah-nuevos-precios-2027",
+   "note": "Tulum is INAH Category I for 2027; Cat. I non-resident fee 215 pesos (per misionpolitica.com 31 Dec 2026)"
   },
   "55": {
    "kind": "lu",
@@ -1567,18 +1584,18 @@
   },
   "57": {
    "kind": "lu",
-   "text": "983 pesos ($49)",
+   "text": "1158 pesos ($58)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 983,
+     "v": 1158,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 49,
+     "v": 58,
      "dec": 0,
      "comma": false
     }
@@ -1586,7 +1603,9 @@
    "where": "body",
    "context": "Cancún, Tulum and Playa del Carmen cost more than Mexico City and Oaxaca, and they add fees. Quintana Roo's Visitax is about 300 pesos ($16) for visitors to Cancún, Tulum and Playa del Carmen, and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. Entry to the ruins costs more too: Tulum is 210 pesos ($11.40) since the January 2026 increase, Uxmal 586 pesos ($31.70) and ",
    "section": "Going to Cancún and the Riviera Maya instead",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02",
+   "source": "https://www.mahalotravels.com/blog/cancun-tourist-fees-explained",
+   "note": "Federal DNR 1,158 pesos from 1 Jan 2027 (DOF 13 Nov 2026), up from 983"
   },
   "58": {
    "kind": "u",
@@ -1669,15 +1688,15 @@
   },
   "61": {
    "kind": "u",
-   "text": "$32",
+   "text": "$36",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 32,
+     "v": 36,
      "dec": 0,
      "comma": false,
-     "imp": 647.5
+     "imp": 717.5555999999999
     }
    ],
    "where": "body",
@@ -1692,7 +1711,10 @@
      "source": "https://travelmexicosolo.com/ado-buses-mexico/",
      "note": "ADO first class TAPO-Oaxaca regular fare 966 pesos (updated 13 Nov 2026); checkmybus lists cheapest ADO at $51"
     }
-   ]
+   ],
+   "source": "https://international.ado.com.mx/ado-bus/oaxaca-to-mexico-city",
+   "checked": "2027-01-02",
+   "note": "ADO route page: one-way fares from $36"
   },
   "62": {
    "kind": "lu",
@@ -1721,18 +1743,18 @@
   },
   "63": {
    "kind": "lu",
-   "text": "210 pesos ($10.54)",
+   "text": "215 pesos ($10.79)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 210,
+     "v": 215,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 10.54,
+     "v": 10.79,
      "dec": 2,
      "comma": false
     }
@@ -1740,7 +1762,9 @@
    "where": "body",
    "context": "**How much does Chichén Itzá cost?** 697 pesos ($37.70) for foreign visitors on the single ticket (federal and state fees together), which is the highest of the Yucatán sites. Tulum and Teotihuacán are 210 pesos ($11.40) each.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02",
+   "source": "https://misionpolitica.com/2026/12/31/inah-actualiza-cuotas-para-2027-la-entrada-a-teotihuacan-templo-mayor-y-el-museo-de-antropologia-costara-215-pesos/",
+   "note": "INAH 2027: Category I (Teotihuacán, Tulum) 215 pesos non-residents"
   },
   "64": {
    "kind": "lu",
@@ -1763,16 +1787,16 @@
    "where": "body",
    "context": "**What are the extra fees in Cancún?** Quintana Roo's Visitax is about 300 pesos ($16), and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. The federal visitor fee of about 983 pesos ($53) is usually included in airfares.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "65": {
    "kind": "lu",
-   "text": "76 pesos ($4)",
+   "text": "83 pesos ($4)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 76,
+     "v": 83,
      "dec": 0,
      "comma": false
     },
@@ -1785,22 +1809,25 @@
    ],
    "where": "body",
    "context": "**What are the extra fees in Cancún?** Quintana Roo's Visitax is about 300 pesos ($16), and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. The federal visitor fee of about 983 pesos ($53) is usually included in airfares.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "source": "https://www.reportequintanaroo.com/que-es-el-derecho-de-saneamiento-ambiental-y-cuanto-debes-pagar/",
+   "checked": "2027-01-02",
+   "note": "Cancún saneamiento ambiental 83 pesos per room per night"
   },
   "66": {
    "kind": "lu",
-   "text": "983 pesos ($49)",
+   "text": "1158 pesos ($58)",
    "tpl": "{0} pesos (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 983,
+     "v": 1158,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 49,
+     "v": 58,
      "dec": 0,
      "comma": false
     }
@@ -1808,7 +1835,9 @@
    "where": "body",
    "context": "**What are the extra fees in Cancún?** Quintana Roo's Visitax is about 300 pesos ($16), and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. The federal visitor fee of about 983 pesos ($53) is usually included in airfares.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02",
+   "source": "https://www.mahalotravels.com/blog/cancun-tourist-fees-explained",
+   "note": "Federal DNR 1,158 pesos from 1 Jan 2027"
   },
   "checked": {
    "kind": "checked",

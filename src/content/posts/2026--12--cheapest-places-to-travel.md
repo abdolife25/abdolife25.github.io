@@ -3,7 +3,7 @@ title: "Cheapest Places to Travel in 2027: Real Daily Costs from Our Guides"
 seoTitle: "Cheapest Places to Travel in 2027: Real Daily Costs"
 description: "The cheapest places to travel in 2027, ranked by what a week really costs: {{rank:1.name}}, {{rank:2.name}} and {{rank:3.name}} lead. Flights excluded."
 pubDate: "2024-08-26T15:59:00Z"
-updatedDate: "2026-12-30T07:48:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Budget Travel"]
 path: "/cheapest-places-to-travel.html"
 heroImage: "/images/nepal-patan-durbar-square.jpg"

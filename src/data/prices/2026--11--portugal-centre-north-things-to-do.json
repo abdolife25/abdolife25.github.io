@@ -52,20 +52,23 @@
   },
   "3": {
    "kind": "u",
-   "text": "$15",
+   "text": "$14",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 15,
+     "v": 14,
      "dec": 0,
      "comma": false,
-     "imp": 14.545454545454545
+     "imp": 13.22622
     }
    ],
    "where": "body",
    "context": "**The best things to do in northern and central Portugal cost very little: Porto's riverfront is free, Aveiro and Braga are under $4 each by train from Porto, and the one big paid day is the Douro Valley or the University of Coimbra.** The traps are the short queue-and-pay stops in Porto and tours that charge $80–120 for what a $16 train ride does on its own. This guide ranks what is worth paying ",
-   "section": ""
+   "section": "",
+   "source": "derived from items 8, 31",
+   "checked": "2027-01-02",
+   "note": "Douro train now €12.80 (about $14)"
   },
   "4": {
    "kind": "lu",
@@ -113,7 +116,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "5": {
    "kind": "lu",
@@ -200,34 +204,45 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      5,
+      13
+     ],
+     "source": "derived from items 20, 21",
+     "note": "castle €5 to castle + palace combined ticket €13"
+    }
+   ]
   },
   "7": {
    "kind": "lu",
-   "text": "€13.50–19 ($14–20)",
+   "text": "€12.50–17 ($13–18)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
      "side": "local",
-     "v": 13.5,
+     "v": 12.5,
      "dec": 2,
      "comma": false
     },
     {
      "side": "local",
-     "v": 19,
+     "v": 17,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 14,
+     "v": 13,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 20,
+     "v": 18,
      "dec": 0,
      "comma": false
     }
@@ -249,22 +264,24 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02",
+   "source": "https://visit.uc.pt/en/program-list/4",
+   "note": "official UC: University with Baroque Library €12.50 adult; Joanina + University + Science Museum €16.50 (visit.uc.pt/en/program-list/116)"
   },
   "8": {
    "kind": "lu",
-   "text": "€15 ($15.88)",
+   "text": "€13 ($13.76)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 15,
+     "v": 13,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 15.88,
+     "v": 13.76,
      "dec": 2,
      "comma": false
     }
@@ -285,7 +302,10 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "source": "https://www.cp.pt/info/documents/d/cp/precos-regional-interregional-porto-pocinho-2",
+   "checked": "2027-01-02",
+   "note": "CP 2027 fare Porto São Bento–Pinhão €12.80"
   },
   "9": {
    "kind": "lu",
@@ -308,7 +328,7 @@
    "where": "body",
    "context": "**1. Porto's Ribeira and the Dom Luís I bridge.** Walking the riverfront, crossing the upper deck of the bridge and wandering the old streets cost nothing, and they are the best of Porto. If you want to pay for something, Livraria Lello is €15.95 ($17.50), but the full price is credited towards a book from the shop's own Lello Editions imprint, so it only makes sense if you were going to buy one. ",
    "section": "The best things to do in Portugal's centre and north, ranked by value",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
@@ -331,7 +351,7 @@
    "where": "body",
    "context": "**1. Porto's Ribeira and the Dom Luís I bridge.** Walking the riverfront, crossing the upper deck of the bridge and wandering the old streets cost nothing, and they are the best of Porto. If you want to pay for something, Livraria Lello is €15.95 ($17.50), but the full price is credited towards a book from the shop's own Lello Editions imprint, so it only makes sense if you were going to buy one. ",
    "section": "The best things to do in Portugal's centre and north, ranked by value",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "lu",
@@ -354,22 +374,22 @@
    "where": "body",
    "context": "**1. Porto's Ribeira and the Dom Luís I bridge.** Walking the riverfront, crossing the upper deck of the bridge and wandering the old streets cost nothing, and they are the best of Porto. If you want to pay for something, Livraria Lello is €15.95 ($17.50), but the full price is credited towards a book from the shop's own Lello Editions imprint, so it only makes sense if you were going to buy one. ",
    "section": "The best things to do in Portugal's centre and north, ranked by value",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "12": {
    "kind": "lu",
-   "text": "€1.40 ($1.48)",
+   "text": "€1.45 ($1.53)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 1.4,
+     "v": 1.45,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 1.48,
+     "v": 1.53,
      "dec": 2,
      "comma": false
     }
@@ -377,7 +397,9 @@
    "where": "body",
    "context": "**1. Porto's Ribeira and the Dom Luís I bridge.** Walking the riverfront, crossing the upper deck of the bridge and wandering the old streets cost nothing, and they are the best of Porto. If you want to pay for something, Livraria Lello is €15.95 ($17.50), but the full price is credited towards a book from the shop's own Lello Editions imprint, so it only makes sense if you were going to buy one. ",
    "section": "The best things to do in Portugal's centre and north, ranked by value",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02",
+   "source": "https://www.rtp.pt/noticias/economia/passes-mantem-preco-na-area-metropolitana-do-porto-mas-andante-z2-sobe-cinco-centimos_n1787346",
+   "note": "Andante Z2 single rises €1.40 → €1.45 for 2027"
   },
   "13": {
    "kind": "lu",
@@ -401,7 +423,7 @@
    "context": "**1. Porto's Ribeira and the Dom Luís I bridge.** Walking the riverfront, crossing the upper deck of the bridge and wandering the old streets cost nothing, and they are the best of Porto. If you want to pay for something, Livraria Lello is €15.95 ($17.50), but the full price is credited towards a book from the shop's own Lello Editions imprint, so it only makes sense if you were going to buy one. ",
    "section": "The best things to do in Portugal's centre and north, ranked by value",
    "source": "https://www.andante.pt/en/purchase/andante-tour",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Andante Tour 1 (24 hours) now €7.75; Tour 3 is €16.55"
   },
   "14": {
@@ -458,7 +480,8 @@
    ],
    "where": "body",
    "context": "**2. Aveiro.** The canal town is the cheapest and simplest day out from Porto: a CP urban train costs about €3.55 ($3.90) and takes about an hour, with trains roughly every 30 minutes. A shared moliceiro canal ride is about €13–15 ($14–16) for 45 minutes. Costa Nova's striped houses are about 8 km away by bus or taxi.",
-   "section": "The best things to do in Portugal's centre and north, ranked by value"
+   "section": "The best things to do in Portugal's centre and north, ranked by value",
+   "checked": "2027-01-02"
   },
   "16": {
    "kind": "lu",
@@ -526,7 +549,7 @@
    "context": "**3. Braga and Bom Jesus.** The train from Porto is about €3.50 ($3.85) and takes 55 minutes. The cathedral is about €3 ($3.30), the Bom Jesus funicular about €2 ($2.20) return, and the sanctuary grounds are free.",
    "section": "The best things to do in Portugal's centre and north, ranked by value",
    "source": "https://bomjesus.pt/informacoes/",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Bom Jesus funicular now €4 return (€2.50 one way)"
   },
   "19": {
@@ -571,7 +594,17 @@
    ],
    "where": "body",
    "context": "**4. Guimarães.** A regional train from Porto is about €3.65 ($4) and takes 65–75 minutes. The castle is about €2 ($2.20) and the Paço dos Duques about €5 ($5.50). You can combine it with Braga: take the train to Braga, bus line 61 to Guimarães (about €2.50, $2.75, 30 minutes) and the train home, for under about $10 in transport.",
-   "section": "The best things to do in Portugal's centre and north, ranked by value"
+   "section": "The best things to do in Portugal's centre and north, ranked by value",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      5
+     ],
+     "source": "https://pacodosduques.gov.pt/planear-visita/bilhetica-horarios/?lang=en",
+     "note": "Guimarães Castle full price now €5"
+    }
+   ]
   },
   "21": {
    "kind": "lu",
@@ -593,7 +626,17 @@
    ],
    "where": "body",
    "context": "**4. Guimarães.** A regional train from Porto is about €3.65 ($4) and takes 65–75 minutes. The castle is about €2 ($2.20) and the Paço dos Duques about €5 ($5.50). You can combine it with Braga: take the train to Braga, bus line 61 to Guimarães (about €2.50, $2.75, 30 minutes) and the train home, for under about $10 in transport.",
-   "section": "The best things to do in Portugal's centre and north, ranked by value"
+   "section": "The best things to do in Portugal's centre and north, ranked by value",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      10
+     ],
+     "source": "https://pacodosduques.gov.pt/planear-visita/bilhetica-horarios/?lang=en",
+     "note": "Paço dos Duques full price now €10"
+    }
+   ]
   },
   "22": {
    "kind": "l",
@@ -692,69 +735,78 @@
   },
   "27": {
    "kind": "lu",
-   "text": "€15.25 ($16.14)",
+   "text": "€15.65 ($16.57)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 15.25,
+     "v": 15.65,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 16.14,
+     "v": 16.57,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**5. Coimbra.** The oldest university in Portugal is worth a day. The full circuit (the Paço das Escolas, the Joanina Library and the São Miguel chapel) costs about €13.50 ($15) in one guide and €19 ($21) in another, so check the university's own ticket page. The Joanina Library is entered with a timed ticket and the visitor page says non-guided tickets are valid for two days from the date you cho",
-   "section": "The best things to do in Portugal's centre and north, ranked by value"
+   "section": "The best things to do in Portugal's centre and north, ranked by value",
+   "source": "https://www.cp.pt/info/documents/d/cp/precos-intercidades-lisboa-porto-braga-guimaraes-valenca-2",
+   "checked": "2027-01-02",
+   "note": "CP 2027 Intercidades Porto Campanhã–Coimbra-B 2nd class €15.65"
   },
   "28": {
    "kind": "lu",
-   "text": "€19.70 ($20.85)",
+   "text": "€20.30 ($21.49)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 19.7,
+     "v": 20.3,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 20.85,
+     "v": 21.49,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**5. Coimbra.** The oldest university in Portugal is worth a day. The full circuit (the Paço das Escolas, the Joanina Library and the São Miguel chapel) costs about €13.50 ($15) in one guide and €19 ($21) in another, so check the university's own ticket page. The Joanina Library is entered with a timed ticket and the visitor page says non-guided tickets are valid for two days from the date you cho",
-   "section": "The best things to do in Portugal's centre and north, ranked by value"
+   "section": "The best things to do in Portugal's centre and north, ranked by value",
+   "source": "https://www.cp.pt/info/documents/d/cp/precos-alfa-pendular-lisboa-porto-braga-2",
+   "checked": "2027-01-02",
+   "note": "CP 2027 Alfa Pendular Porto Campanhã–Coimbra-B tourist €20.30"
   },
   "29": {
    "kind": "lu",
-   "text": "€10.80 ($11.43)",
+   "text": "€11.05 ($11.70)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 10.8,
+     "v": 11.05,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 11.43,
+     "v": 11.7,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**5. Coimbra.** The oldest university in Portugal is worth a day. The full circuit (the Paço das Escolas, the Joanina Library and the São Miguel chapel) costs about €13.50 ($15) in one guide and €19 ($21) in another, so check the university's own ticket page. The Joanina Library is entered with a timed ticket and the visitor page says non-guided tickets are valid for two days from the date you cho",
-   "section": "The best things to do in Portugal's centre and north, ranked by value"
+   "section": "The best things to do in Portugal's centre and north, ranked by value",
+   "source": "https://www.cp.pt/info/documents/d/cp/precos-regional-interregional-figueira-foz-coimbra-porto-valenca-2",
+   "checked": "2027-01-02",
+   "note": "CP 2027 Regional Porto Campanhã–Coimbra-B €11.05"
   },
   "30": {
    "kind": "lu",
@@ -776,29 +828,33 @@
    ],
    "where": "body",
    "context": "**5. Coimbra.** The oldest university in Portugal is worth a day. The full circuit (the Paço das Escolas, the Joanina Library and the São Miguel chapel) costs about €13.50 ($15) in one guide and €19 ($21) in another, so check the university's own ticket page. The Joanina Library is entered with a timed ticket and the visitor page says non-guided tickets are valid for two days from the date you cho",
-   "section": "The best things to do in Portugal's centre and north, ranked by value"
+   "section": "The best things to do in Portugal's centre and north, ranked by value",
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "lu",
-   "text": "€15 ($15.88)",
+   "text": "€13 ($13.76)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 15,
+     "v": 13,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 15.88,
+     "v": 13.76,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**6. The Douro Valley.** The most scenic option. The CP Douro line from Porto São Bento to Pinhão is about €15 ($16.50) each way and takes about 2.5 hours. If you add a boat, a shared Pinhão–Régua trip is €35–55 ($38–60), a full-day cruise from the Ribeira with lunch is €75–110 ($82–120) and a quinta tasting is €10–20 ($11–22). A self-guided train day comes to about €55–80 ($60–88).",
-   "section": "The best things to do in Portugal's centre and north, ranked by value"
+   "section": "The best things to do in Portugal's centre and north, ranked by value",
+   "source": "https://www.cp.pt/info/documents/d/cp/precos-regional-interregional-porto-pocinho-2",
+   "checked": "2027-01-02",
+   "note": "CP 2027 fare Porto São Bento–Pinhão €12.80"
   },
   "32": {
    "kind": "lu",
@@ -1042,36 +1098,42 @@
   },
   "42": {
    "kind": "l",
-   "text": "€13",
+   "text": "€14",
    "tpl": "€{0}",
    "parts": [
     {
      "side": "local",
-     "v": 13,
+     "v": 14,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "Morning: the train to Aveiro (€3.55, $3.90 each way, about €7.10 return), then the canals on foot. Midday: a moliceiro ride (€13, $14) and a prato do dia lunch of about €11 ($12). Afternoon: the bus or a taxi to Costa Nova for the striped houses and the beach. Return by train in the evening. That is about $34 for the basics, and one guide's estimate for the whole day, including extras such as the ",
-   "section": "A one-day route from Porto for about $40"
+   "section": "A one-day route from Porto for about $40",
+   "source": "https://www.freetour.com/aveiro/moliceiro-boat-tour",
+   "checked": "2027-01-02",
+   "note": "45-min moliceiro ride from €14"
   },
   "43": {
    "kind": "u",
-   "text": "$13",
+   "text": "$15",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 13,
+     "v": 15,
      "dec": 0,
      "comma": false,
-     "imp": 12.727272727272727
+     "imp": 14.17095
     }
    ],
    "where": "body",
    "context": "Morning: the train to Aveiro (€3.55, $3.90 each way, about €7.10 return), then the canals on foot. Midday: a moliceiro ride (€13, $14) and a prato do dia lunch of about €11 ($12). Afternoon: the bus or a taxi to Costa Nova for the striped houses and the beach. Return by train in the evening. That is about $34 for the basics, and one guide's estimate for the whole day, including extras such as the ",
-   "section": "A one-day route from Porto for about $40"
+   "section": "A one-day route from Porto for about $40",
+   "source": "https://www.freetour.com/aveiro/moliceiro-boat-tour",
+   "checked": "2027-01-02",
+   "note": "moliceiro €14 ≈ $15"
   },
   "44": {
    "kind": "lu",
@@ -1182,69 +1244,78 @@
   },
   "49": {
    "kind": "lu",
-   "text": "€15.25 ($16.14)",
+   "text": "€15.65 ($16.57)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 15.25,
+     "v": 15.65,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 16.14,
+     "v": 16.57,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**How much is the train from Porto to Coimbra?** €15.25 ($16.80) on the Intercidades and €19.70 ($21.70) on the Alfa Pendular. The regional train is €10.80 ($11.90) and takes over two hours, and FlixBus starts at about €5.99 ($6.60).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "source": "https://www.cp.pt/info/documents/d/cp/precos-intercidades-lisboa-porto-braga-guimaraes-valenca-2",
+   "checked": "2027-01-02",
+   "note": "CP 2027 Intercidades Porto Campanhã–Coimbra-B 2nd class €15.65"
   },
   "50": {
    "kind": "lu",
-   "text": "€19.70 ($20.85)",
+   "text": "€20.30 ($21.49)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 19.7,
+     "v": 20.3,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 20.85,
+     "v": 21.49,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**How much is the train from Porto to Coimbra?** €15.25 ($16.80) on the Intercidades and €19.70 ($21.70) on the Alfa Pendular. The regional train is €10.80 ($11.90) and takes over two hours, and FlixBus starts at about €5.99 ($6.60).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "source": "https://www.cp.pt/info/documents/d/cp/precos-alfa-pendular-lisboa-porto-braga-2",
+   "checked": "2027-01-02",
+   "note": "CP 2027 Alfa Pendular Porto Campanhã–Coimbra-B tourist €20.30"
   },
   "51": {
    "kind": "lu",
-   "text": "€10.80 ($11.43)",
+   "text": "€11.05 ($11.70)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 10.8,
+     "v": 11.05,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 11.43,
+     "v": 11.7,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**How much is the train from Porto to Coimbra?** €15.25 ($16.80) on the Intercidades and €19.70 ($21.70) on the Alfa Pendular. The regional train is €10.80 ($11.90) and takes over two hours, and FlixBus starts at about €5.99 ($6.60).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "source": "https://www.cp.pt/info/documents/d/cp/precos-regional-interregional-figueira-foz-coimbra-porto-valenca-2",
+   "checked": "2027-01-02",
+   "note": "CP 2027 Regional Porto Campanhã–Coimbra-B €11.05"
   },
   "52": {
    "kind": "lu",
@@ -1266,34 +1337,35 @@
    ],
    "where": "body",
    "context": "**How much is the train from Porto to Coimbra?** €15.25 ($16.80) on the Intercidades and €19.70 ($21.70) on the Alfa Pendular. The regional train is €10.80 ($11.90) and takes over two hours, and FlixBus starts at about €5.99 ($6.60).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "lu",
-   "text": "€13.50–19 ($14–20)",
+   "text": "€12.50–17 ($13–18)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
      "side": "local",
-     "v": 13.5,
+     "v": 12.5,
      "dec": 2,
      "comma": false
     },
     {
      "side": "local",
-     "v": 19,
+     "v": 17,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 14,
+     "v": 13,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 20,
+     "v": 18,
      "dec": 0,
      "comma": false
     }
@@ -1301,7 +1373,9 @@
    "where": "body",
    "context": "**How much does the University of Coimbra cost?** About €13.50–19 ($15–21) for the full circuit, depending on the circuit and source. Check the university's ticket page, and book the Joanina Library with a timed ticket.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02",
+   "source": "https://visit.uc.pt/en/program-list/4",
+   "note": "official UC: University with Baroque Library €12.50 adult; Joanina + University + Science Museum €16.50 (visit.uc.pt/en/program-list/116)"
   },
   "54": {
    "kind": "lu",
@@ -1324,7 +1398,7 @@
    "where": "body",
    "context": "**How much is Livraria Lello?** €15.95 ($17.50), credited towards a book from Lello Editions.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "55": {
    "kind": "lu",
@@ -1380,7 +1454,8 @@
    ],
    "where": "body",
    "context": "**Is Aveiro worth a day trip from Porto?** Yes. It is about €3.55 ($3.90) each way by urban train, a moliceiro canal ride is €13–15 ($14–16) and the whole day can be done for about $35–55.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "57": {
    "kind": "u",
@@ -1408,25 +1483,28 @@
   },
   "58": {
    "kind": "lu",
-   "text": "€15 ($15.88)",
+   "text": "€13 ($13.76)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 15,
+     "v": 13,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 15.88,
+     "v": 13.76,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**Can I do the Douro Valley without a tour?** Yes. The CP train from São Bento to Pinhão is about €15 ($16.50) each way and takes about 2.5 hours, and a tasting at a quinta is €10–20 ($11–22).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "source": "https://www.cp.pt/info/documents/d/cp/precos-regional-interregional-porto-pocinho-2",
+   "checked": "2027-01-02",
+   "note": "CP 2027 fare Porto São Bento–Pinhão €12.80"
   },
   "59": {
    "kind": "lu",

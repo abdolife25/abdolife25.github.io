@@ -578,7 +578,8 @@
    ],
    "where": "body",
    "context": "- **Venice access fee:** day-trippers pay on 72 days in 2027, from Good Friday, 26 March, to 15 August, between 8:30 and 16:30. It is €5 ($5.35) if paid by midnight on the tenth day before your visit and €10 ($10.70) after that. You do not pay if you sleep in Venice, but you still register. Check the official calendar before you book a day trip.",
-   "section": "Spring (March to May): the best time for cities"
+   "section": "Spring (March to May): the best time for cities",
+   "checked": "2027-01-02"
   },
   "23": {
    "kind": "lu",
@@ -600,7 +601,8 @@
    ],
    "where": "body",
    "context": "- **Venice access fee:** day-trippers pay on 72 days in 2027, from Good Friday, 26 March, to 15 August, between 8:30 and 16:30. It is €5 ($5.35) if paid by midnight on the tenth day before your visit and €10 ($10.70) after that. You do not pay if you sleep in Venice, but you still register. Check the official calendar before you book a day trip.",
-   "section": "Spring (March to May): the best time for cities"
+   "section": "Spring (March to May): the best time for cities",
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "lu",
@@ -622,7 +624,8 @@
    ],
    "where": "body",
    "context": "- **The coast opens:** ferries from Positano to Amalfi start in April, from €10 ($10.70) one way (positano.com). Capri's landing fee rises from €2.50 ($2.68) to €5 ($5.35) on 1 April; it is already in your ferry ticket.",
-   "section": "Spring (March to May): the best time for cities"
+   "section": "Spring (March to May): the best time for cities",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "lu",
@@ -644,7 +647,8 @@
    ],
    "where": "body",
    "context": "- **The coast opens:** ferries from Positano to Amalfi start in April, from €10 ($10.70) one way (positano.com). Capri's landing fee rises from €2.50 ($2.68) to €5 ($5.35) on 1 April; it is already in your ferry ticket.",
-   "section": "Spring (March to May): the best time for cities"
+   "section": "Spring (March to May): the best time for cities",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -666,7 +670,8 @@
    ],
    "where": "body",
    "context": "- **The coast opens:** ferries from Positano to Amalfi start in April, from €10 ($10.70) one way (positano.com). Capri's landing fee rises from €2.50 ($2.68) to €5 ($5.35) on 1 April; it is already in your ferry ticket.",
-   "section": "Spring (March to May): the best time for cities"
+   "section": "Spring (March to May): the best time for cities",
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "u",
@@ -824,7 +829,8 @@
    ],
    "where": "body",
    "context": "- **Day-tripping to Venice without registering.** On the 72 fee days in 2027 you need the QR code, and paying late doubles the fee from €5 ($5.35) to €10 ($10.70).",
-   "section": "Common mistakes"
+   "section": "Common mistakes",
+   "checked": "2027-01-02"
   },
   "36": {
    "kind": "lu",
@@ -846,7 +852,8 @@
    ],
    "where": "body",
    "context": "- **Day-tripping to Venice without registering.** On the 72 fee days in 2027 you need the QR code, and paying late doubles the fee from €5 ($5.35) to €10 ($10.70).",
-   "section": "Common mistakes"
+   "section": "Common mistakes",
+   "checked": "2027-01-02"
   },
   "37": {
    "kind": "u",
@@ -902,7 +909,8 @@
    ],
    "where": "body",
    "context": "**Do I have to pay to enter Venice in 2027?** Only as a day-tripper on the 72 fee days from 26 March to 15 August, between 8:30 and 16:30: €5 ($5.35) if you pay by the tenth day before, €10 ($10.70) after. Overnight guests do not pay but must register.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "40": {
    "kind": "lu",
@@ -924,7 +932,8 @@
    ],
    "where": "body",
    "context": "**Do I have to pay to enter Venice in 2027?** Only as a day-tripper on the 72 fee days from 26 March to 15 August, between 8:30 and 16:30: €5 ($5.35) if you pay by the tenth day before, €10 ($10.70) after. Overnight guests do not pay but must register.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",

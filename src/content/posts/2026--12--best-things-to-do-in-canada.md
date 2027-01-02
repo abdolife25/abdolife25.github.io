@@ -3,7 +3,7 @@ title: "Best Things to Do in Canada 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Canada 2027: Budget List, Real Prices"
 description: "The best things to do in Canada in 2027 with checked prices: Stanley Park, Banff, Old Quebec, Niagara Falls, the CN Tower, Butchart Gardens and more."
 pubDate: "2024-05-28T19:04:00Z"
-updatedDate: "2026-12-30T07:48:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Budget Travel", "Canada", "Americas"]
 path: "/best-things-to-do-in-canada.html"
 heroImage: "/images/canada-moraine-lake.jpg"

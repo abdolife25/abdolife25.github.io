@@ -7,7 +7,7 @@
   "text": "about NOK 9.93 = $1 (Trading Economics, 11 December 2026)",
   "date": "2026-12-13"
  },
- "checked": "2026-12-13",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "lu",
@@ -41,7 +41,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Oslo start free, with Vigeland Park, the Opera House roof and the Akershus Fortress grounds, and the big museums cost NOK 180–220 ($18–22) each for an adult.** Oslo is an expensive city, but its best sights are outdoors, children under 18 get into most museums free, and one transport ticket also covers the harbour ferries. This guide ranks the main sights by what they co",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "2": {
    "kind": "lu",
@@ -113,22 +114,32 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      200
+     ],
+     "source": "https://norskfolkemuseum.no/en/plan-your-visit",
+     "note": "Folk Museum page (modified 18 Dec 2026) lists one adult price, NOK 200, in the winter season (Tue-Sun 11-16); the winter-weekday NOK 140 ticket is no longer listed. The cell text needs a manual rewrite."
+    }
+   ]
   },
   "4": {
    "kind": "lu",
-   "text": "NOK 180 ($18)",
+   "text": "NOK 200 ($20)",
    "tpl": "NOK {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 180,
+     "v": 200,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 18,
+     "v": 20,
      "dec": 0,
      "comma": false
     }
@@ -149,22 +160,25 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "source": "https://norskfolkemuseum.no/en/plan-your-visit",
+   "checked": "2027-01-02",
+   "note": "Folk Museum adult now NOK 200 (was 180)"
   },
   "5": {
    "kind": "lu",
-   "text": "NOK 170 ($17)",
+   "text": "NOK 210 ($21)",
    "tpl": "NOK {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 170,
+     "v": 210,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 17,
+     "v": 21,
      "dec": 0,
      "comma": false
     }
@@ -185,22 +199,25 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "source": "https://holmenkollen.com/en/apningstider/",
+   "checked": "2027-01-02",
+   "note": "Official Jan-May and Sep-Dec 2027 adult price is NOK 210 (NOK 190 is now the senior/student price). The 'sources differ' wording should become one official price."
   },
   "6": {
    "kind": "lu",
-   "text": "NOK 190 ($19)",
+   "text": "NOK 210 ($21)",
    "tpl": "NOK {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 190,
+     "v": 210,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 19,
+     "v": 21,
      "dec": 0,
      "comma": false
     }
@@ -221,7 +238,10 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "source": "https://holmenkollen.com/en/apningstider/",
+   "checked": "2027-01-02",
+   "note": "Official Jan-May and Sep-Dec 2027 adult price is NOK 210 (NOK 230 in Jun-Aug 2027)"
   },
   "7": {
    "kind": "lu",
@@ -257,22 +277,23 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "lu",
-   "text": "NOK 200 ($20)",
+   "text": "NOK 220 ($22)",
    "tpl": "NOK {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 200,
+     "v": 220,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 20,
+     "v": 22,
      "dec": 0,
      "comma": false
     }
@@ -293,7 +314,10 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "source": "https://nasjonalmuseet.no/en/visit/locations/the-national-museum",
+   "checked": "2027-01-02",
+   "note": "The National Museum's own page lists adults NOK 220, under-25s NOK 100, students NOK 120"
   },
   "9": {
    "kind": "lu",
@@ -329,7 +353,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
@@ -355,25 +380,28 @@
   },
   "11": {
    "kind": "lu",
-   "text": "NOK 180 ($18)",
+   "text": "NOK 200 ($20)",
    "tpl": "NOK {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 180,
+     "v": 200,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 18,
+     "v": 20,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**4. Norwegian Museum of Cultural History (Norsk Folkemuseum).** An open-air museum of old wooden farm buildings and town houses on the Bygdøy peninsula; Fjord Line counts 155 historic buildings. Adults pay NOK 180 ($18) from May to September and at weekends and holidays, and NOK 140 ($14) on weekdays from October to April. Seniors and students pay NOK 140 ($14) or NOK 120 ($12), and children 0–17",
-   "section": "The best things to do in Oslo, ranked by cost"
+   "section": "The best things to do in Oslo, ranked by cost",
+   "source": "https://norskfolkemuseum.no/en/plan-your-visit",
+   "checked": "2027-01-02",
+   "note": "Folk Museum adult now NOK 200 (was 180)"
   },
   "12": {
    "kind": "lu",
@@ -395,7 +423,17 @@
    ],
    "where": "body",
    "context": "**4. Norwegian Museum of Cultural History (Norsk Folkemuseum).** An open-air museum of old wooden farm buildings and town houses on the Bygdøy peninsula; Fjord Line counts 155 historic buildings. Adults pay NOK 180 ($18) from May to September and at weekends and holidays, and NOK 140 ($14) on weekdays from October to April. Seniors and students pay NOK 140 ($14) or NOK 120 ($12), and children 0–17",
-   "section": "The best things to do in Oslo, ranked by cost"
+   "section": "The best things to do in Oslo, ranked by cost",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      200
+     ],
+     "source": "https://norskfolkemuseum.no/en/plan-your-visit",
+     "note": "There is no longer a winter-weekday price: the official page lists only NOK 200 for adults while the museum runs winter hours. The sentence needs a manual rewrite."
+    }
+   ]
   },
   "13": {
    "kind": "lu",
@@ -417,7 +455,8 @@
    ],
    "where": "body",
    "context": "**4. Norwegian Museum of Cultural History (Norsk Folkemuseum).** An open-air museum of old wooden farm buildings and town houses on the Bygdøy peninsula; Fjord Line counts 155 historic buildings. Adults pay NOK 180 ($18) from May to September and at weekends and holidays, and NOK 140 ($14) on weekdays from October to April. Seniors and students pay NOK 140 ($14) or NOK 120 ($12), and children 0–17",
-   "section": "The best things to do in Oslo, ranked by cost"
+   "section": "The best things to do in Oslo, ranked by cost",
+   "checked": "2027-01-02"
   },
   "14": {
    "kind": "lu",
@@ -439,73 +478,92 @@
    ],
    "where": "body",
    "context": "**4. Norwegian Museum of Cultural History (Norsk Folkemuseum).** An open-air museum of old wooden farm buildings and town houses on the Bygdøy peninsula; Fjord Line counts 155 historic buildings. Adults pay NOK 180 ($18) from May to September and at weekends and holidays, and NOK 140 ($14) on weekdays from October to April. Seniors and students pay NOK 140 ($14) or NOK 120 ($12), and children 0–17",
-   "section": "The best things to do in Oslo, ranked by cost"
+   "section": "The best things to do in Oslo, ranked by cost",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      160
+     ],
+     "source": "https://norskfolkemuseum.no/en/plan-your-visit",
+     "note": "Concession prices are now students NOK 140 and 67+/concession card NOK 160; there is no NOK 120 price. Rewrite as 'students NOK 140, seniors NOK 160'."
+    }
+   ]
   },
   "15": {
    "kind": "lu",
-   "text": "NOK 170 ($17)",
+   "text": "NOK 210 ($21)",
    "tpl": "NOK {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 170,
+     "v": 210,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 17,
+     "v": 21,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**5. Holmenkollen Ski Museum and Tower.** The ski jump on the hill above the city has a ski museum and a viewing deck at the top of the jump. Sources disagree on the adult price: Routes North (May 2026) gives NOK 170 ($17) and WhichMuseum gives NOK 190 ($19), with children 7–17 at NOK 95 ($9.57). In October to April it opens 10:00–16:00, according to VisitOSLO. Take T-bane line 1 to Holmenkollen s",
-   "section": "The best things to do in Oslo, ranked by cost"
+   "section": "The best things to do in Oslo, ranked by cost",
+   "source": "https://holmenkollen.com/en/apningstider/",
+   "checked": "2027-01-02",
+   "note": "Official 2027 off-season adult price is NOK 210. The sentence citing Routes North and WhichMuseum should be rewritten to cite the museum."
   },
   "16": {
    "kind": "lu",
-   "text": "NOK 190 ($19)",
+   "text": "NOK 210 ($21)",
    "tpl": "NOK {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 190,
+     "v": 210,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 19,
+     "v": 21,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**5. Holmenkollen Ski Museum and Tower.** The ski jump on the hill above the city has a ski museum and a viewing deck at the top of the jump. Sources disagree on the adult price: Routes North (May 2026) gives NOK 170 ($17) and WhichMuseum gives NOK 190 ($19), with children 7–17 at NOK 95 ($9.57). In October to April it opens 10:00–16:00, according to VisitOSLO. Take T-bane line 1 to Holmenkollen s",
-   "section": "The best things to do in Oslo, ranked by cost"
+   "section": "The best things to do in Oslo, ranked by cost",
+   "source": "https://holmenkollen.com/en/apningstider/",
+   "checked": "2027-01-02",
+   "note": "Official 2027 off-season adult price is NOK 210"
   },
   "17": {
    "kind": "lu",
-   "text": "NOK 95 ($9.57)",
+   "text": "NOK 105 ($10.57)",
    "tpl": "NOK {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 95,
+     "v": 105,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 9.57,
+     "v": 10.57,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**5. Holmenkollen Ski Museum and Tower.** The ski jump on the hill above the city has a ski museum and a viewing deck at the top of the jump. Sources disagree on the adult price: Routes North (May 2026) gives NOK 170 ($17) and WhichMuseum gives NOK 190 ($19), with children 7–17 at NOK 95 ($9.57). In October to April it opens 10:00–16:00, according to VisitOSLO. Take T-bane line 1 to Holmenkollen s",
-   "section": "The best things to do in Oslo, ranked by cost"
+   "section": "The best things to do in Oslo, ranked by cost",
+   "source": "https://holmenkollen.com/en/apningstider/",
+   "checked": "2027-01-02",
+   "note": "Child (6-17) is NOK 105 for Jan-May and Sep-Dec 2027 (NOK 115 in Jun-Aug)"
   },
   "18": {
    "kind": "lu",
@@ -527,7 +585,8 @@
    ],
    "where": "body",
    "context": "**6. Fram Museum.** The polar ship Fram, which carried Nansen and Amundsen, sits whole inside this museum on Bygdøy. Adults pay NOK 180 ($18) and children NOK 70 ($7.05), and it is open every day 10:00–17:00, according to the museum. The Kon-Tiki Museum next door also charges NOK 180 ($18); a joint Kon-Tiki and Fram ticket is NOK 325 ($33), and Kon-Tiki, Fram and the Maritime Museum together cost ",
-   "section": "The best things to do in Oslo, ranked by cost"
+   "section": "The best things to do in Oslo, ranked by cost",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -549,7 +608,8 @@
    ],
    "where": "body",
    "context": "**6. Fram Museum.** The polar ship Fram, which carried Nansen and Amundsen, sits whole inside this museum on Bygdøy. Adults pay NOK 180 ($18) and children NOK 70 ($7.05), and it is open every day 10:00–17:00, according to the museum. The Kon-Tiki Museum next door also charges NOK 180 ($18); a joint Kon-Tiki and Fram ticket is NOK 325 ($33), and Kon-Tiki, Fram and the Maritime Museum together cost ",
-   "section": "The best things to do in Oslo, ranked by cost"
+   "section": "The best things to do in Oslo, ranked by cost",
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "lu",
@@ -571,7 +631,8 @@
    ],
    "where": "body",
    "context": "**6. Fram Museum.** The polar ship Fram, which carried Nansen and Amundsen, sits whole inside this museum on Bygdøy. Adults pay NOK 180 ($18) and children NOK 70 ($7.05), and it is open every day 10:00–17:00, according to the museum. The Kon-Tiki Museum next door also charges NOK 180 ($18); a joint Kon-Tiki and Fram ticket is NOK 325 ($33), and Kon-Tiki, Fram and the Maritime Museum together cost ",
-   "section": "The best things to do in Oslo, ranked by cost"
+   "section": "The best things to do in Oslo, ranked by cost",
+   "checked": "2027-01-02"
   },
   "21": {
    "kind": "lu",
@@ -593,7 +654,8 @@
    ],
    "where": "body",
    "context": "**6. Fram Museum.** The polar ship Fram, which carried Nansen and Amundsen, sits whole inside this museum on Bygdøy. Adults pay NOK 180 ($18) and children NOK 70 ($7.05), and it is open every day 10:00–17:00, according to the museum. The Kon-Tiki Museum next door also charges NOK 180 ($18); a joint Kon-Tiki and Fram ticket is NOK 325 ($33), and Kon-Tiki, Fram and the Maritime Museum together cost ",
-   "section": "The best things to do in Oslo, ranked by cost"
+   "section": "The best things to do in Oslo, ranked by cost",
+   "checked": "2027-01-02"
   },
   "22": {
    "kind": "lu",
@@ -615,29 +677,33 @@
    ],
    "where": "body",
    "context": "**6. Fram Museum.** The polar ship Fram, which carried Nansen and Amundsen, sits whole inside this museum on Bygdøy. Adults pay NOK 180 ($18) and children NOK 70 ($7.05), and it is open every day 10:00–17:00, according to the museum. The Kon-Tiki Museum next door also charges NOK 180 ($18); a joint Kon-Tiki and Fram ticket is NOK 325 ($33), and Kon-Tiki, Fram and the Maritime Museum together cost ",
-   "section": "The best things to do in Oslo, ranked by cost"
+   "section": "The best things to do in Oslo, ranked by cost",
+   "checked": "2027-01-02"
   },
   "23": {
    "kind": "lu",
-   "text": "NOK 200 ($20)",
+   "text": "NOK 220 ($22)",
    "tpl": "NOK {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 200,
+     "v": 220,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 20,
+     "v": 22,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**7. National Museum (Nasjonalmuseet).** Norway's biggest art museum opened in this building in 2022. Routes North gives NOK 200 ($20) for an adult (May 2026); the museum's own pages we could read did not show a price. Under-18s and Oslo Pass holders get in free, and under-25s and students under 30 get a lower price, according to the museum and Oslo Spirit.",
-   "section": "The best things to do in Oslo, ranked by cost"
+   "section": "The best things to do in Oslo, ranked by cost",
+   "source": "https://nasjonalmuseet.no/en/visit/locations/the-national-museum",
+   "checked": "2027-01-02",
+   "note": "The museum's own page now shows adults NOK 220, so the sentence can cite the museum instead of Routes North"
   },
   "24": {
    "kind": "lu",
@@ -659,7 +725,8 @@
    ],
    "where": "body",
    "context": "**8. Munch museum.** The tall museum on the waterfront holds Edvard Munch's work. Adults pay from NOK 220 ($22), under-25s NOK 100 ($10), and children 0–17 go free, according to MUNCH. It opens 10:00–18:00 Sunday to Tuesday and 10:00–21:00 Wednesday to Saturday. Entry is free on the first Wednesday of each month from 18:00 to 21:00, except in July, August and September.",
-   "section": "The best things to do in Oslo, ranked by cost"
+   "section": "The best things to do in Oslo, ranked by cost",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "lu",
@@ -681,7 +748,8 @@
    ],
    "where": "body",
    "context": "**8. Munch museum.** The tall museum on the waterfront holds Edvard Munch's work. Adults pay from NOK 220 ($22), under-25s NOK 100 ($10), and children 0–17 go free, according to MUNCH. It opens 10:00–18:00 Sunday to Tuesday and 10:00–21:00 Wednesday to Saturday. Entry is free on the first Wednesday of each month from 18:00 to 21:00, except in July, August and September.",
-   "section": "The best things to do in Oslo, ranked by cost"
+   "section": "The best things to do in Oslo, ranked by cost",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -703,7 +771,8 @@
    ],
    "where": "body",
    "context": "The Oslo Pass costs NOK 580 ($58) for 24 hours, NOK 845 ($85) for 48 hours and NOK 995 ($100) for 72 hours for an adult, according to VisitOSLO (updated November 2026). Children 6–17 pay NOK 290 ($29), NOK 420 ($42) or NOK 495 ($50). It includes more than 30 museums and attractions, Ruter public transport in zones 1–4 and the local Vy train to and from the airport. You can [buy the Oslo Pass onlin",
-   "section": "Is the Oslo Pass worth it?"
+   "section": "Is the Oslo Pass worth it?",
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "lu",
@@ -725,7 +794,8 @@
    ],
    "where": "body",
    "context": "The Oslo Pass costs NOK 580 ($58) for 24 hours, NOK 845 ($85) for 48 hours and NOK 995 ($100) for 72 hours for an adult, according to VisitOSLO (updated November 2026). Children 6–17 pay NOK 290 ($29), NOK 420 ($42) or NOK 495 ($50). It includes more than 30 museums and attractions, Ruter public transport in zones 1–4 and the local Vy train to and from the airport. You can [buy the Oslo Pass onlin",
-   "section": "Is the Oslo Pass worth it?"
+   "section": "Is the Oslo Pass worth it?",
+   "checked": "2027-01-02"
   },
   "28": {
    "kind": "lu",
@@ -747,7 +817,8 @@
    ],
    "where": "body",
    "context": "The Oslo Pass costs NOK 580 ($58) for 24 hours, NOK 845 ($85) for 48 hours and NOK 995 ($100) for 72 hours for an adult, according to VisitOSLO (updated November 2026). Children 6–17 pay NOK 290 ($29), NOK 420 ($42) or NOK 495 ($50). It includes more than 30 museums and attractions, Ruter public transport in zones 1–4 and the local Vy train to and from the airport. You can [buy the Oslo Pass onlin",
-   "section": "Is the Oslo Pass worth it?"
+   "section": "Is the Oslo Pass worth it?",
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "lu",
@@ -769,7 +840,8 @@
    ],
    "where": "body",
    "context": "The Oslo Pass costs NOK 580 ($58) for 24 hours, NOK 845 ($85) for 48 hours and NOK 995 ($100) for 72 hours for an adult, according to VisitOSLO (updated November 2026). Children 6–17 pay NOK 290 ($29), NOK 420 ($42) or NOK 495 ($50). It includes more than 30 museums and attractions, Ruter public transport in zones 1–4 and the local Vy train to and from the airport. You can [buy the Oslo Pass onlin",
-   "section": "Is the Oslo Pass worth it?"
+   "section": "Is the Oslo Pass worth it?",
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "lu",
@@ -791,7 +863,8 @@
    ],
    "where": "body",
    "context": "The Oslo Pass costs NOK 580 ($58) for 24 hours, NOK 845 ($85) for 48 hours and NOK 995 ($100) for 72 hours for an adult, according to VisitOSLO (updated November 2026). Children 6–17 pay NOK 290 ($29), NOK 420 ($42) or NOK 495 ($50). It includes more than 30 museums and attractions, Ruter public transport in zones 1–4 and the local Vy train to and from the airport. You can [buy the Oslo Pass onlin",
-   "section": "Is the Oslo Pass worth it?"
+   "section": "Is the Oslo Pass worth it?",
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "lu",
@@ -813,29 +886,33 @@
    ],
    "where": "body",
    "context": "The Oslo Pass costs NOK 580 ($58) for 24 hours, NOK 845 ($85) for 48 hours and NOK 995 ($100) for 72 hours for an adult, according to VisitOSLO (updated November 2026). Children 6–17 pay NOK 290 ($29), NOK 420 ($42) or NOK 495 ($50). It includes more than 30 museums and attractions, Ruter public transport in zones 1–4 and the local Vy train to and from the airport. You can [buy the Oslo Pass onlin",
-   "section": "Is the Oslo Pass worth it?"
+   "section": "Is the Oslo Pass worth it?",
+   "checked": "2027-01-02"
   },
   "32": {
    "kind": "lu",
-   "text": "NOK 540 ($54)",
+   "text": "NOK 560 ($56)",
    "tpl": "NOK {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 540,
+     "v": 560,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 54,
+     "v": 56,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "It pays for itself on a full museum day on Bygdøy. The Folk Museum, Fram and Kon-Tiki cost NOK 540 ($54) for an adult (summer prices), plus a 24-hour Ruter ticket of NOK 137 ($14), which is NOK 677 ($68) against NOK 580 ($58) for the pass. On a day of free sights and one or two museums, it does not pay: see the route below.",
-   "section": "Is the Oslo Pass worth it?"
+   "section": "Is the Oslo Pass worth it?",
+   "source": "derived from items 11, 18, 20",
+   "checked": "2027-01-02",
+   "note": "Folk Museum 200 + Fram 180 + Kon-Tiki 180"
   },
   "33": {
    "kind": "lu",
@@ -857,29 +934,33 @@
    ],
    "where": "body",
    "context": "It pays for itself on a full museum day on Bygdøy. The Folk Museum, Fram and Kon-Tiki cost NOK 540 ($54) for an adult (summer prices), plus a 24-hour Ruter ticket of NOK 137 ($14), which is NOK 677 ($68) against NOK 580 ($58) for the pass. On a day of free sights and one or two museums, it does not pay: see the route below.",
-   "section": "Is the Oslo Pass worth it?"
+   "section": "Is the Oslo Pass worth it?",
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "lu",
-   "text": "NOK 677 ($68)",
+   "text": "NOK 697 ($70)",
    "tpl": "NOK {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 677,
+     "v": 697,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 68,
+     "v": 70,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "It pays for itself on a full museum day on Bygdøy. The Folk Museum, Fram and Kon-Tiki cost NOK 540 ($54) for an adult (summer prices), plus a 24-hour Ruter ticket of NOK 137 ($14), which is NOK 677 ($68) against NOK 580 ($58) for the pass. On a day of free sights and one or two museums, it does not pay: see the route below.",
-   "section": "Is the Oslo Pass worth it?"
+   "section": "Is the Oslo Pass worth it?",
+   "source": "derived from items 32, 33",
+   "checked": "2027-01-02",
+   "note": "560 + 137 Ruter 24h"
   },
   "35": {
    "kind": "lu",
@@ -901,29 +982,33 @@
    ],
    "where": "body",
    "context": "It pays for itself on a full museum day on Bygdøy. The Folk Museum, Fram and Kon-Tiki cost NOK 540 ($54) for an adult (summer prices), plus a 24-hour Ruter ticket of NOK 137 ($14), which is NOK 677 ($68) against NOK 580 ($58) for the pass. On a day of free sights and one or two museums, it does not pay: see the route below.",
-   "section": "Is the Oslo Pass worth it?"
+   "section": "Is the Oslo Pass worth it?",
+   "checked": "2027-01-02"
   },
   "36": {
    "kind": "lu",
-   "text": "NOK 742 ($75)",
+   "text": "NOK 762 ($77)",
    "tpl": "NOK {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 742,
+     "v": 762,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 75,
+     "v": 77,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "## A one-day Oslo route for about NOK 742 ($75)",
-   "section": "A one-day Oslo route for about "
+   "section": "A one-day Oslo route for about ",
+   "source": "derived from items 37, 38, 39, 40, 41",
+   "checked": "2027-01-02",
+   "note": "137 + 220 + 65 + 220 + 120"
   },
   "37": {
    "kind": "lu",
@@ -945,29 +1030,33 @@
    ],
    "where": "body",
    "context": "Morning: Vigeland Park (free), then the T-bane to the centre on a 24-hour Ruter ticket, NOK 137 ($14) according to Oslo Spirit. Late morning: the National Museum, NOK 200 ($20). Lunch: a supermarket lunch, NOK 65 ($6.55). Afternoon: walk the Akershus Fortress walls and the Opera House roof (free), then the Munch museum next door, NOK 220 ($22). Dinner: a kebab with salad, NOK 120 ($12). That is ab",
-   "section": "A one-day Oslo route for about NOK 742 ($75)"
+   "section": "A one-day Oslo route for about NOK 742 ($75)",
+   "checked": "2027-01-02"
   },
   "38": {
    "kind": "lu",
-   "text": "NOK 200 ($20)",
+   "text": "NOK 220 ($22)",
    "tpl": "NOK {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 200,
+     "v": 220,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 20,
+     "v": 22,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "Morning: Vigeland Park (free), then the T-bane to the centre on a 24-hour Ruter ticket, NOK 137 ($14) according to Oslo Spirit. Late morning: the National Museum, NOK 200 ($20). Lunch: a supermarket lunch, NOK 65 ($6.55). Afternoon: walk the Akershus Fortress walls and the Opera House roof (free), then the Munch museum next door, NOK 220 ($22). Dinner: a kebab with salad, NOK 120 ($12). That is ab",
-   "section": "A one-day Oslo route for about NOK 742 ($75)"
+   "section": "A one-day Oslo route for about NOK 742 ($75)",
+   "source": "https://nasjonalmuseet.no/en/visit/locations/the-national-museum",
+   "checked": "2027-01-02",
+   "note": "National Museum adult NOK 220"
   },
   "39": {
    "kind": "lu",
@@ -989,7 +1078,8 @@
    ],
    "where": "body",
    "context": "Morning: Vigeland Park (free), then the T-bane to the centre on a 24-hour Ruter ticket, NOK 137 ($14) according to Oslo Spirit. Late morning: the National Museum, NOK 200 ($20). Lunch: a supermarket lunch, NOK 65 ($6.55). Afternoon: walk the Akershus Fortress walls and the Opera House roof (free), then the Munch museum next door, NOK 220 ($22). Dinner: a kebab with salad, NOK 120 ($12). That is ab",
-   "section": "A one-day Oslo route for about NOK 742 ($75)"
+   "section": "A one-day Oslo route for about NOK 742 ($75)",
+   "checked": "2027-01-02"
   },
   "40": {
    "kind": "lu",
@@ -1011,7 +1101,8 @@
    ],
    "where": "body",
    "context": "Morning: Vigeland Park (free), then the T-bane to the centre on a 24-hour Ruter ticket, NOK 137 ($14) according to Oslo Spirit. Late morning: the National Museum, NOK 200 ($20). Lunch: a supermarket lunch, NOK 65 ($6.55). Afternoon: walk the Akershus Fortress walls and the Opera House roof (free), then the Munch museum next door, NOK 220 ($22). Dinner: a kebab with salad, NOK 120 ($12). That is ab",
-   "section": "A one-day Oslo route for about NOK 742 ($75)"
+   "section": "A one-day Oslo route for about NOK 742 ($75)",
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "lu",
@@ -1033,29 +1124,33 @@
    ],
    "where": "body",
    "context": "Morning: Vigeland Park (free), then the T-bane to the centre on a 24-hour Ruter ticket, NOK 137 ($14) according to Oslo Spirit. Late morning: the National Museum, NOK 200 ($20). Lunch: a supermarket lunch, NOK 65 ($6.55). Afternoon: walk the Akershus Fortress walls and the Opera House roof (free), then the Munch museum next door, NOK 220 ($22). Dinner: a kebab with salad, NOK 120 ($12). That is ab",
-   "section": "A one-day Oslo route for about NOK 742 ($75)"
+   "section": "A one-day Oslo route for about NOK 742 ($75)",
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "lu",
-   "text": "NOK 742 ($75)",
+   "text": "NOK 762 ($77)",
    "tpl": "NOK {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 742,
+     "v": 762,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 75,
+     "v": 77,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "Morning: Vigeland Park (free), then the T-bane to the centre on a 24-hour Ruter ticket, NOK 137 ($14) according to Oslo Spirit. Late morning: the National Museum, NOK 200 ($20). Lunch: a supermarket lunch, NOK 65 ($6.55). Afternoon: walk the Akershus Fortress walls and the Opera House roof (free), then the Munch museum next door, NOK 220 ($22). Dinner: a kebab with salad, NOK 120 ($12). That is ab",
-   "section": "A one-day Oslo route for about NOK 742 ($75)"
+   "section": "A one-day Oslo route for about NOK 742 ($75)",
+   "source": "derived from items 37, 38, 39, 40, 41",
+   "checked": "2027-01-02",
+   "note": "137 + 220 + 65 + 220 + 120; still just below the 765 pass route"
   },
   "43": {
    "kind": "lu",
@@ -1077,7 +1172,8 @@
    ],
    "where": "body",
    "context": "Morning: Vigeland Park (free), then the T-bane to the centre on a 24-hour Ruter ticket, NOK 137 ($14) according to Oslo Spirit. Late morning: the National Museum, NOK 200 ($20). Lunch: a supermarket lunch, NOK 65 ($6.55). Afternoon: walk the Akershus Fortress walls and the Opera House roof (free), then the Munch museum next door, NOK 220 ($22). Dinner: a kebab with salad, NOK 120 ($12). That is ab",
-   "section": "A one-day Oslo route for about NOK 742 ($75)"
+   "section": "A one-day Oslo route for about NOK 742 ($75)",
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "lu",
@@ -1111,7 +1207,8 @@
    ],
    "where": "body",
    "context": "Oslo Spirit (October 2026, using 2026 prices) puts a **tight budget** at NOK 850–950 ($86–96) a day and **mid-range** at NOK 2,000–2,400 ($201–242). Its own table adds up to a little more and a little less than those targets, so treat them as rough.",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "lu",
@@ -1145,7 +1242,8 @@
    ],
    "where": "body",
    "context": "Oslo Spirit (October 2026, using 2026 prices) puts a **tight budget** at NOK 850–950 ($86–96) a day and **mid-range** at NOK 2,000–2,400 ($201–242). Its own table adds up to a little more and a little less than those targets, so treat them as rough.",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "lu",
@@ -1179,7 +1277,8 @@
    ],
    "where": "body",
    "context": "Beds are the biggest cost. A hostel dorm bed is NOK 300–400 ($30–40) a night, a budget hotel double NOK 900–1,200 ($91–121) and a mid-range double NOK 1,400–2,200 ($141–222), according to Oslo Spirit. Hostelz lists dorm beds from $28.42 at Bunks At Rode and $30.61 at HI Oslo Haraldsheim, but these depend on the date you choose.",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "lu",
@@ -1213,7 +1312,8 @@
    ],
    "where": "body",
    "context": "Beds are the biggest cost. A hostel dorm bed is NOK 300–400 ($30–40) a night, a budget hotel double NOK 900–1,200 ($91–121) and a mid-range double NOK 1,400–2,200 ($141–222), according to Oslo Spirit. Hostelz lists dorm beds from $28.42 at Bunks At Rode and $30.61 at HI Oslo Haraldsheim, but these depend on the date you choose.",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "48": {
    "kind": "lu",
@@ -1247,24 +1347,29 @@
    ],
    "where": "body",
    "context": "Beds are the biggest cost. A hostel dorm bed is NOK 300–400 ($30–40) a night, a budget hotel double NOK 900–1,200 ($91–121) and a mid-range double NOK 1,400–2,200 ($141–222), according to Oslo Spirit. Hostelz lists dorm beds from $28.42 at Bunks At Rode and $30.61 at HI Oslo Haraldsheim, but these depend on the date you choose.",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "49": {
    "kind": "u",
-   "text": "$28.42",
+   "text": "$30.25",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 28.42,
+     "v": 30.25,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 300.3825
     }
    ],
    "where": "body",
    "context": "Beds are the biggest cost. A hostel dorm bed is NOK 300–400 ($30–40) a night, a budget hotel double NOK 900–1,200 ($91–121) and a mid-range double NOK 1,400–2,200 ($141–222), according to Oslo Spirit. Hostelz lists dorm beds from $28.42 at Bunks At Rode and $30.61 at HI Oslo Haraldsheim, but these depend on the date you choose.",
    "section": "What it costs per day",
-   "native": "USD"
+   "native": "USD",
+   "source": "https://www.hostelz.com/en/hostels/Norway/Oslo",
+   "checked": "2027-01-02",
+   "note": "Hostelz Oslo list shows Bunks At Rode from $30.25"
   },
   "50": {
    "kind": "u",
@@ -1275,13 +1380,15 @@
      "side": "usd",
      "v": 30.61,
      "dec": 2,
-     "comma": false
+     "comma": false,
+     "imp": 303.9573
     }
    ],
    "where": "body",
    "context": "Beds are the biggest cost. A hostel dorm bed is NOK 300–400 ($30–40) a night, a budget hotel double NOK 900–1,200 ($91–121) and a mid-range double NOK 1,400–2,200 ($141–222), according to Oslo Spirit. Hostelz lists dorm beds from $28.42 at Bunks At Rode and $30.61 at HI Oslo Haraldsheim, but these depend on the date you choose.",
    "section": "What it costs per day",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "51": {
    "kind": "lu",
@@ -1315,7 +1422,8 @@
    ],
    "where": "body",
    "context": "Food and drink, from Oslo Spirit: a supermarket lunch NOK 65–100 ($6.55–10), a kebab with salad NOK 120–145 ($12–15), a restaurant main course with a drink NOK 300–500 ($30–50), a beer in a bar NOK 100–130 ($10–13) and a filter coffee NOK 35–45 ($3.52–4.53). A single zone 1 ticket is NOK 46 ($4.63), a 24-hour ticket NOK 137 ($14) and a 7-day ticket NOK 379 ($38). We could not open Ruter's own pric",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "52": {
    "kind": "lu",
@@ -1349,7 +1457,8 @@
    ],
    "where": "body",
    "context": "Food and drink, from Oslo Spirit: a supermarket lunch NOK 65–100 ($6.55–10), a kebab with salad NOK 120–145 ($12–15), a restaurant main course with a drink NOK 300–500 ($30–50), a beer in a bar NOK 100–130 ($10–13) and a filter coffee NOK 35–45 ($3.52–4.53). A single zone 1 ticket is NOK 46 ($4.63), a 24-hour ticket NOK 137 ($14) and a 7-day ticket NOK 379 ($38). We could not open Ruter's own pric",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "lu",
@@ -1417,7 +1526,8 @@
    ],
    "where": "body",
    "context": "Food and drink, from Oslo Spirit: a supermarket lunch NOK 65–100 ($6.55–10), a kebab with salad NOK 120–145 ($12–15), a restaurant main course with a drink NOK 300–500 ($30–50), a beer in a bar NOK 100–130 ($10–13) and a filter coffee NOK 35–45 ($3.52–4.53). A single zone 1 ticket is NOK 46 ($4.63), a 24-hour ticket NOK 137 ($14) and a 7-day ticket NOK 379 ($38). We could not open Ruter's own pric",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "55": {
    "kind": "lu",
@@ -1451,7 +1561,8 @@
    ],
    "where": "body",
    "context": "Food and drink, from Oslo Spirit: a supermarket lunch NOK 65–100 ($6.55–10), a kebab with salad NOK 120–145 ($12–15), a restaurant main course with a drink NOK 300–500 ($30–50), a beer in a bar NOK 100–130 ($10–13) and a filter coffee NOK 35–45 ($3.52–4.53). A single zone 1 ticket is NOK 46 ($4.63), a 24-hour ticket NOK 137 ($14) and a 7-day ticket NOK 379 ($38). We could not open Ruter's own pric",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "56": {
    "kind": "lu",
@@ -1473,7 +1584,8 @@
    ],
    "where": "body",
    "context": "Food and drink, from Oslo Spirit: a supermarket lunch NOK 65–100 ($6.55–10), a kebab with salad NOK 120–145 ($12–15), a restaurant main course with a drink NOK 300–500 ($30–50), a beer in a bar NOK 100–130 ($10–13) and a filter coffee NOK 35–45 ($3.52–4.53). A single zone 1 ticket is NOK 46 ($4.63), a 24-hour ticket NOK 137 ($14) and a 7-day ticket NOK 379 ($38). We could not open Ruter's own pric",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "57": {
    "kind": "lu",
@@ -1495,7 +1607,8 @@
    ],
    "where": "body",
    "context": "Food and drink, from Oslo Spirit: a supermarket lunch NOK 65–100 ($6.55–10), a kebab with salad NOK 120–145 ($12–15), a restaurant main course with a drink NOK 300–500 ($30–50), a beer in a bar NOK 100–130 ($10–13) and a filter coffee NOK 35–45 ($3.52–4.53). A single zone 1 ticket is NOK 46 ($4.63), a 24-hour ticket NOK 137 ($14) and a 7-day ticket NOK 379 ($38). We could not open Ruter's own pric",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "58": {
    "kind": "lu",
@@ -1517,7 +1630,8 @@
    ],
    "where": "body",
    "context": "Food and drink, from Oslo Spirit: a supermarket lunch NOK 65–100 ($6.55–10), a kebab with salad NOK 120–145 ($12–15), a restaurant main course with a drink NOK 300–500 ($30–50), a beer in a bar NOK 100–130 ($10–13) and a filter coffee NOK 35–45 ($3.52–4.53). A single zone 1 ticket is NOK 46 ($4.63), a 24-hour ticket NOK 137 ($14) and a 7-day ticket NOK 379 ($38). We could not open Ruter's own pric",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "59": {
    "kind": "lu",
@@ -1573,7 +1687,8 @@
    ],
    "where": "body",
    "context": "The nearest famous fjords are a long day west of Oslo. The Norway in a Nutshell package from Oslo to Bergen costs NOK 3,474 ($350) for an adult in summer 2026, while doing the same route yourself costs about NOK 1,850–2,100 ($186–211), according to Loudavým krokem (August 2026, peak-season prices with early booking). The legs are:",
-   "section": "Beyond Oslo: fjords on a budget"
+   "section": "Beyond Oslo: fjords on a budget",
+   "checked": "2027-01-02"
   },
   "61": {
    "kind": "lu",
@@ -1607,7 +1722,8 @@
    ],
    "where": "body",
    "context": "The nearest famous fjords are a long day west of Oslo. The Norway in a Nutshell package from Oslo to Bergen costs NOK 3,474 ($350) for an adult in summer 2026, while doing the same route yourself costs about NOK 1,850–2,100 ($186–211), according to Loudavým krokem (August 2026, peak-season prices with early booking). The legs are:",
-   "section": "Beyond Oslo: fjords on a budget"
+   "section": "Beyond Oslo: fjords on a budget",
+   "checked": "2027-01-02"
   },
   "62": {
    "kind": "lu",
@@ -1642,7 +1758,8 @@
      "Cost (adult)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "63": {
    "kind": "lu",
@@ -1677,7 +1794,8 @@
      "Cost (adult)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "64": {
    "kind": "lu",
@@ -1712,7 +1830,8 @@
      "Cost (adult)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "65": {
    "kind": "lu",
@@ -1747,7 +1866,8 @@
      "Cost (adult)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "66": {
    "kind": "lu",
@@ -1782,7 +1902,8 @@
      "Cost (adult)"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "67": {
    "kind": "lu",
@@ -1804,7 +1925,8 @@
    ],
    "where": "body",
    "context": "The cheap train fares sell out, so book about three months ahead; the Oslo – Myrdal flexible fare can reach NOK 1,362 ($137). You can go back to Oslo from Bergen by train or stop for a night in Flåm.",
-   "section": "Beyond Oslo: fjords on a budget"
+   "section": "Beyond Oslo: fjords on a budget",
+   "checked": "2027-01-02"
   },
   "68": {
    "kind": "lu",
@@ -1826,29 +1948,42 @@
    ],
    "where": "body",
    "context": "Oslo Spirit finds winter (December to February) has the lowest hotel prices, with rooms 15–25% below summer, and says summer hotels cost 30–40% more. The Folk Museum also costs less on weekdays from October to April (NOK 140 ($14) against NOK 180 ($18)). The fjord cruise and many island boats run a reduced service outside summer, and days are short in December.",
-   "section": "Cheapest time to go"
+   "section": "Cheapest time to go",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      200
+     ],
+     "source": "https://norskfolkemuseum.no/en/plan-your-visit",
+     "note": "The Oct-Apr weekday discount is no longer listed; adults pay NOK 200 all year. The sentence needs a manual rewrite."
+    }
+   ]
   },
   "69": {
    "kind": "lu",
-   "text": "NOK 180 ($18)",
+   "text": "NOK 200 ($20)",
    "tpl": "NOK {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 180,
+     "v": 200,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 18,
+     "v": 20,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "Oslo Spirit finds winter (December to February) has the lowest hotel prices, with rooms 15–25% below summer, and says summer hotels cost 30–40% more. The Folk Museum also costs less on weekdays from October to April (NOK 140 ($14) against NOK 180 ($18)). The fjord cruise and many island boats run a reduced service outside summer, and days are short in December.",
-   "section": "Cheapest time to go"
+   "section": "Cheapest time to go",
+   "source": "https://norskfolkemuseum.no/en/plan-your-visit",
+   "checked": "2027-01-02",
+   "note": "Folk Museum adult now NOK 200 (was 180)"
   },
   "70": {
    "kind": "lu",
@@ -1870,7 +2005,8 @@
    ],
    "where": "body",
    "context": "- **Buying train tickets late.** The Oslo – Myrdal fare goes from NOK 299 ($30) to NOK 1,362 ($137).",
-   "section": "Common mistakes"
+   "section": "Common mistakes",
+   "checked": "2027-01-02"
   },
   "71": {
    "kind": "lu",
@@ -1892,7 +2028,8 @@
    ],
    "where": "body",
    "context": "- **Buying train tickets late.** The Oslo – Myrdal fare goes from NOK 299 ($30) to NOK 1,362 ($137).",
-   "section": "Common mistakes"
+   "section": "Common mistakes",
+   "checked": "2027-01-02"
   },
   "72": {
    "kind": "lu",
@@ -1914,7 +2051,8 @@
    ],
    "where": "body",
    "context": "**How much is the Oslo Pass in 2027?** VisitOSLO lists NOK 580 ($58) for 24 hours, NOK 845 ($85) for 48 hours and NOK 995 ($100) for 72 hours for an adult. It includes more than 30 museums and public transport.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "73": {
    "kind": "lu",
@@ -1936,7 +2074,8 @@
    ],
    "where": "body",
    "context": "**How much is the Oslo Pass in 2027?** VisitOSLO lists NOK 580 ($58) for 24 hours, NOK 845 ($85) for 48 hours and NOK 995 ($100) for 72 hours for an adult. It includes more than 30 museums and public transport.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "74": {
    "kind": "lu",
@@ -1958,7 +2097,8 @@
    ],
    "where": "body",
    "context": "**How much is the Oslo Pass in 2027?** VisitOSLO lists NOK 580 ($58) for 24 hours, NOK 845 ($85) for 48 hours and NOK 995 ($100) for 72 hours for an adult. It includes more than 30 museums and public transport.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "75": {
    "kind": "lu",
@@ -1980,7 +2120,8 @@
    ],
    "where": "body",
    "context": "**How much is the Munch museum?** From NOK 220 ($22) for an adult and NOK 100 ($10) for under-25s; children 0–17 go free.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "76": {
    "kind": "lu",
@@ -2002,7 +2143,8 @@
    ],
    "where": "body",
    "context": "**How much is the Munch museum?** From NOK 220 ($22) for an adult and NOK 100 ($10) for under-25s; children 0–17 go free.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "77": {
    "kind": "lu",
@@ -2036,7 +2178,8 @@
    ],
    "where": "body",
    "context": "**How much does a day in Oslo cost?** Oslo Spirit puts a tight budget at NOK 850–950 ($86–96) a day and mid-range at NOK 2,000–2,400 ($201–242), with a dorm bed at NOK 300–400 ($30–40).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "78": {
    "kind": "lu",
@@ -2070,7 +2213,8 @@
    ],
    "where": "body",
    "context": "**How much does a day in Oslo cost?** Oslo Spirit puts a tight budget at NOK 850–950 ($86–96) a day and mid-range at NOK 2,000–2,400 ($201–242), with a dorm bed at NOK 300–400 ($30–40).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "79": {
    "kind": "lu",
@@ -2104,11 +2248,12 @@
    ],
    "where": "body",
    "context": "**How much does a day in Oslo cost?** Oslo Spirit puts a tight budget at NOK 850–950 ($86–96) a day and mid-range at NOK 2,000–2,400 ($201–242), with a dorm bed at NOK 300–400 ($30–40).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",
-   "text": "13 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

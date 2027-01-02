@@ -404,7 +404,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "13": {
    "kind": "u",
@@ -442,7 +442,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "14": {
    "kind": "u",
@@ -550,7 +550,8 @@
    ],
    "where": "body",
    "context": "The *menú del día* is the budget trick: three courses, a drink and bread for about €12–18 ($13–20) on weekdays. Paid tapas run about €2–8 ($2.20–8.80) each in Madrid, Barcelona and Seville, while in Granada and a few other cities a tapa comes free with a drink of about €2.50 ($2.75). One thing to know: Catalonia (including Barcelona) adds a tourist tax of about €2.25–4 ($2.50–4.40) per person per ",
-   "section": "What Spain costs per day (2027)"
+   "section": "What Spain costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "lu",
@@ -606,7 +607,8 @@
    ],
    "where": "body",
    "context": "The *menú del día* is the budget trick: three courses, a drink and bread for about €12–18 ($13–20) on weekdays. Paid tapas run about €2–8 ($2.20–8.80) each in Madrid, Barcelona and Seville, while in Granada and a few other cities a tapa comes free with a drink of about €2.50 ($2.75). One thing to know: Catalonia (including Barcelona) adds a tourist tax of about €2.25–4 ($2.50–4.40) per person per ",
-   "section": "What Spain costs per day (2027)"
+   "section": "What Spain costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -1085,7 +1087,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "35": {
    "kind": "u",
@@ -1123,7 +1125,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "36": {
    "kind": "u",
@@ -1235,18 +1237,18 @@
   },
   "40": {
    "kind": "lu",
-   "text": "€13.00 ($13.76)",
+   "text": "€13.60 ($14.40)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 13,
+     "v": 13.6,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 13.76,
+     "v": 14.4,
      "dec": 2,
      "comma": false
     }
@@ -1254,9 +1256,9 @@
    "where": "body",
    "context": "Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for about €12.55 ($13.80), which covers two days easily. The big sight is the Sagrada Família: €26 ($29) for the basilica with the audioguide app, or €36 ($40) with the tower, which you climb by lift and leave by a narrow spiral staircase of about 300 steps. It sells out two to four weeks ahead in peak season, so book on the o",
    "section": "Days 1–2: Barcelona",
-   "source": "https://static-web.tmb.cat/en/barcelona-fares-metro-bus",
-   "checked": "2026-12-15",
-   "note": "TMB lists T-casual (10 journeys) from €13 under the fares in force since 15 Jan 2026 (single €2.90)"
+   "source": "https://www.tmb.cat/en/barcelona-fares-metro-bus",
+   "checked": "2027-01-02",
+   "note": "TMB now lists T-casual (10 journeys) from €13.60 (single €3), up from €13.00"
   },
   "41": {
    "kind": "lu",
@@ -1279,7 +1281,7 @@
    "where": "body",
    "context": "Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for about €12.55 ($13.80), which covers two days easily. The big sight is the Sagrada Família: €26 ($29) for the basilica with the audioguide app, or €36 ($40) with the tower, which you climb by lift and leave by a narrow spiral staircase of about 300 steps. It sells out two to four weeks ahead in peak season, so book on the o",
    "section": "Days 1–2: Barcelona",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "lu",
@@ -1302,7 +1304,7 @@
    "where": "body",
    "context": "Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for about €12.55 ($13.80), which covers two days easily. The big sight is the Sagrada Família: €26 ($29) for the basilica with the audioguide app, or €36 ($40) with the tower, which you climb by lift and leave by a narrow spiral staircase of about 300 steps. It sells out two to four weeks ahead in peak season, so book on the o",
    "section": "Days 1–2: Barcelona",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "43": {
    "kind": "lu",
@@ -1325,7 +1327,7 @@
    "where": "body",
    "context": "Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for about €12.55 ($13.80), which covers two days easily. The big sight is the Sagrada Família: €26 ($29) for the basilica with the audioguide app, or €36 ($40) with the tower, which you climb by lift and leave by a narrow spiral staircase of about 300 steps. It sells out two to four weeks ahead in peak season, so book on the o",
    "section": "Days 1–2: Barcelona",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "lu",
@@ -1348,7 +1350,7 @@
    "where": "body",
    "context": "Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for about €12.55 ($13.80), which covers two days easily. The big sight is the Sagrada Família: €26 ($29) for the basilica with the audioguide app, or €36 ($40) with the tower, which you climb by lift and leave by a narrow spiral staircase of about 300 steps. It sells out two to four weeks ahead in peak season, so book on the o",
    "section": "Days 1–2: Barcelona",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "lu",
@@ -1371,7 +1373,7 @@
    "where": "body",
    "context": "Fly into Barcelona. The T-Casual card gives 10 rides on metro and buses for about €12.55 ($13.80), which covers two days easily. The big sight is the Sagrada Família: €26 ($29) for the basilica with the audioguide app, or €36 ($40) with the tower, which you climb by lift and leave by a narrow spiral staircase of about 300 steps. It sells out two to four weeks ahead in peak season, so book on the o",
    "section": "Days 1–2: Barcelona",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "lu",
@@ -1418,7 +1420,7 @@
    "context": "Take the high-speed train to Madrid (about 2.5 to 3.5 hours). Booked ahead, one traveler paid just €19 ($21) on Ouigo, while AVE and same-day fares cost more, so compare Renfe, Ouigo, Iryo and Avlo. In Madrid a 10-trip metro card is about €12.20 ($13.40). The Prado costs €15 ($16.50) and is free in the last two hours daily (Monday to Saturday 6–8 pm, Sunday 5–7 pm), and the Reina Sofía is free aft",
    "section": "Days 3–4: Madrid",
    "source": "https://www.crtm.es/billetes-sencillos-diez-viajes?lang=es&zona=A",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "The subsidised 10-trip ticket costs €7.30 (list price €12.20); CRTM kept the discount for 2026 but it is set to run until Dec 2026, so check whether it is extended for 2027 before publishing"
   },
   "48": {
@@ -1442,7 +1444,7 @@
    "where": "body",
    "context": "Take the high-speed train to Madrid (about 2.5 to 3.5 hours). Booked ahead, one traveler paid just €19 ($21) on Ouigo, while AVE and same-day fares cost more, so compare Renfe, Ouigo, Iryo and Avlo. In Madrid a 10-trip metro card is about €12.20 ($13.40). The Prado costs €15 ($16.50) and is free in the last two hours daily (Monday to Saturday 6–8 pm, Sunday 5–7 pm), and the Reina Sofía is free aft",
    "section": "Days 3–4: Madrid",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "49": {
    "kind": "lu",
@@ -1730,25 +1732,29 @@
    ],
    "where": "body",
    "context": "**Is Spain expensive to visit?** No, not by Western European standards. Seville and Granada are the cheapest of the big names, with Seville dorms at about €18–28 ($19–30) and a set lunch at €12–18 ($13–19). Barcelona and the islands in July and August are where costs climb.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "59": {
    "kind": "u",
-   "text": "$860",
+   "text": "$847",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 860,
+     "v": 847,
      "dec": 0,
      "comma": false,
-     "imp": 799.7053999999999
+     "imp": 800.1863099999999
     }
    ],
    "where": "body",
    "context": "**How much spending money do I need for a week in Spain? Is 800 euros enough?** With your bed and trains paid, about {{trip:n=6;only=spend}} per person on a tight budget and {{trip:n=6;only=spend;s=mid}} at mid-range. So 800 euros (about $860) is plenty for food, transport and sights on a tight budget, and enough for a careful mid-range week. <a href=\"/tools/trip-cost-radar.html?d=spain&n=6&t=1\" d",
    "section": "Frequently asked questions",
-   "native": "USD"
+   "native": "USD",
+   "source": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
+   "checked": "2027-01-02",
+   "note": "800 euros at the ECB rate of 31 Dec 2026 (1.0585) is about $847"
   },
   "checked": {
    "kind": "checked",

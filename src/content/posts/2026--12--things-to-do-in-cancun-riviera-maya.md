@@ -3,7 +3,7 @@ title: "Things to Do in Cancún and the Riviera Maya: What Is Free and What to S
 seoTitle: "Things to Do in Cancun 2027: Free Beaches, Cheap Day Trips"
 description: "The best things to do in Cancún and the Riviera Maya, ranked by value: free beaches, Tulum for {{p:1}}, cheap cenotes, ferries and what to skip."
 pubDate: "2026-12-31T07:10:00Z"
-updatedDate: "2026-12-31T09:10:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Budget Travel", "Mexico", "Americas"]
 path: "/things-to-do-in-cancun-riviera-maya.html"
 heroImage: "/images/cancun-hotel-zone-beach.jpg"

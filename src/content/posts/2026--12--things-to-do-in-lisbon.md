@@ -3,7 +3,7 @@ title: "Things to Do in Lisbon: What Is Free and What Is Worth Paying For"
 seoTitle: "Things to Do in Lisbon 2027: Free Sights and What to Pay For"
 description: "The best things to do in Lisbon, ranked by value: free viewpoints and churches, which tickets are worth it, Sintra costs and a one-day route in USD."
 pubDate: "2026-12-31T07:30:00Z"
-updatedDate: "2026-12-31T08:30:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Budget Travel", "Portugal", "Europe"]
 path: "/things-to-do-in-lisbon.html"
 heroImage: "/images/lisbon-belem-tower-river.jpg"

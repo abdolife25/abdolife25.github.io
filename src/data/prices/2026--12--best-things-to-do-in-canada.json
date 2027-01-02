@@ -7,7 +7,7 @@
   "text": "about CAD 1.44 = $1 (the 11 December rate from ExchangeRatesNow)",
   "date": "2026-12-13"
  },
- "checked": "2026-12-13",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "lu",
@@ -29,7 +29,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Canada start free in Vancouver's Stanley Park and go up to CAD 71.95 ($50) for the [Capilano Suspension Bridge](/go/t/capilano-suspension-bridge-park.html?s=best-things-to-do-in-canada), and a day in Banff National Park costs CAD 12.25 ($8.51) for an adult.** Most big sights cost CAD 16–48 ($11–33) for an adult, and many quote prices before tax, so add 13% in Ontario. Th",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "2": {
    "kind": "lu",
@@ -51,7 +52,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Canada start free in Vancouver's Stanley Park and go up to CAD 71.95 ($50) for the [Capilano Suspension Bridge](/go/t/capilano-suspension-bridge-park.html?s=best-things-to-do-in-canada), and a day in Banff National Park costs CAD 12.25 ($8.51) for an adult.** Most big sights cost CAD 16–48 ($11–33) for an adult, and many quote prices before tax, so add 13% in Ontario. Th",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "3": {
    "kind": "lu",
@@ -85,7 +87,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Canada start free in Vancouver's Stanley Park and go up to CAD 71.95 ($50) for the [Capilano Suspension Bridge](/go/t/capilano-suspension-bridge-park.html?s=best-things-to-do-in-canada), and a day in Banff National Park costs CAD 12.25 ($8.51) for an adult.** Most big sights cost CAD 16–48 ($11–33) for an adult, and many quote prices before tax, so add 13% in Ontario. Th",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "4": {
    "kind": "lu",
@@ -121,7 +124,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "5": {
    "kind": "lu",
@@ -157,7 +161,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "6": {
    "kind": "lu",
@@ -193,7 +198,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "7": {
    "kind": "lu",
@@ -229,7 +235,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "lu",
@@ -265,7 +272,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "lu",
@@ -301,7 +309,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
@@ -337,7 +346,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "lu",
@@ -359,7 +369,8 @@
    ],
    "where": "body",
    "context": "**1. Stanley Park.** First in the TonyBet ranking. It is a city park with no gate and no ticket, so walking or cycling the seawall (the path around the edge of the park) costs nothing. Come on foot from downtown Vancouver; a Compass card bus ride is CAD 2.85 ($1.98) if you need one (Daily Hive, July 2026 fares).",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "12": {
    "kind": "lu",
@@ -381,7 +392,8 @@
    ],
    "where": "body",
    "context": "**2. Banff National Park.** Daily admission is CAD 12.25 ($8.51) for an adult and CAD 10.75 ($7.47) for a senior, and youth aged 17 and under are free, according to Parks Canada. A family or group ticket, for up to seven people in one vehicle, is CAD 24.50 ($17) a day. The Parks Canada shuttle to Lake Louise and Moraine Lake costs CAD 12.75 ($8.85) for adults aged 18–64 and CAD 4 ($2.78) for youth",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "13": {
    "kind": "lu",
@@ -403,7 +415,8 @@
    ],
    "where": "body",
    "context": "**2. Banff National Park.** Daily admission is CAD 12.25 ($8.51) for an adult and CAD 10.75 ($7.47) for a senior, and youth aged 17 and under are free, according to Parks Canada. A family or group ticket, for up to seven people in one vehicle, is CAD 24.50 ($17) a day. The Parks Canada shuttle to Lake Louise and Moraine Lake costs CAD 12.75 ($8.85) for adults aged 18–64 and CAD 4 ($2.78) for youth",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "14": {
    "kind": "lu",
@@ -425,7 +438,8 @@
    ],
    "where": "body",
    "context": "**2. Banff National Park.** Daily admission is CAD 12.25 ($8.51) for an adult and CAD 10.75 ($7.47) for a senior, and youth aged 17 and under are free, according to Parks Canada. A family or group ticket, for up to seven people in one vehicle, is CAD 24.50 ($17) a day. The Parks Canada shuttle to Lake Louise and Moraine Lake costs CAD 12.75 ($8.85) for adults aged 18–64 and CAD 4 ($2.78) for youth",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "15": {
    "kind": "lu",
@@ -447,7 +461,8 @@
    ],
    "where": "body",
    "context": "**2. Banff National Park.** Daily admission is CAD 12.25 ($8.51) for an adult and CAD 10.75 ($7.47) for a senior, and youth aged 17 and under are free, according to Parks Canada. A family or group ticket, for up to seven people in one vehicle, is CAD 24.50 ($17) a day. The Parks Canada shuttle to Lake Louise and Moraine Lake costs CAD 12.75 ($8.85) for adults aged 18–64 and CAD 4 ($2.78) for youth",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "16": {
    "kind": "lu",
@@ -469,7 +484,8 @@
    ],
    "where": "body",
    "context": "**2. Banff National Park.** Daily admission is CAD 12.25 ($8.51) for an adult and CAD 10.75 ($7.47) for a senior, and youth aged 17 and under are free, according to Parks Canada. A family or group ticket, for up to seven people in one vehicle, is CAD 24.50 ($17) a day. The Parks Canada shuttle to Lake Louise and Moraine Lake costs CAD 12.75 ($8.85) for adults aged 18–64 and CAD 4 ($2.78) for youth",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "lu",
@@ -491,7 +507,8 @@
    ],
    "where": "body",
    "context": "**2. Banff National Park.** Daily admission is CAD 12.25 ($8.51) for an adult and CAD 10.75 ($7.47) for a senior, and youth aged 17 and under are free, according to Parks Canada. A family or group ticket, for up to seven people in one vehicle, is CAD 24.50 ($17) a day. The Parks Canada shuttle to Lake Louise and Moraine Lake costs CAD 12.75 ($8.85) for adults aged 18–64 and CAD 4 ($2.78) for youth",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "lu",
@@ -513,7 +530,8 @@
    ],
    "where": "body",
    "context": "**2. Banff National Park.** Daily admission is CAD 12.25 ($8.51) for an adult and CAD 10.75 ($7.47) for a senior, and youth aged 17 and under are free, according to Parks Canada. A family or group ticket, for up to seven people in one vehicle, is CAD 24.50 ($17) a day. The Parks Canada shuttle to Lake Louise and Moraine Lake costs CAD 12.75 ($8.85) for adults aged 18–64 and CAD 4 ($2.78) for youth",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -535,7 +553,8 @@
    ],
    "where": "body",
    "context": "**3. Notre-Dame Basilica, Montreal.** A daytime visit is CAD 16 ($11) for adults, CAD 14 ($9.72) for students aged 17–22 and CAD 10 ($6.94) for children aged 6–16, plus tax, according to the basilica. A family ticket for two adults and two children is CAD 40 ($28). It is open to visitors 9:00–16:00 Monday to Saturday but only 12:30–16:00 on Sunday. The evening AURA light show costs CAD 37 ($26) fo",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "lu",
@@ -557,7 +576,8 @@
    ],
    "where": "body",
    "context": "**3. Notre-Dame Basilica, Montreal.** A daytime visit is CAD 16 ($11) for adults, CAD 14 ($9.72) for students aged 17–22 and CAD 10 ($6.94) for children aged 6–16, plus tax, according to the basilica. A family ticket for two adults and two children is CAD 40 ($28). It is open to visitors 9:00–16:00 Monday to Saturday but only 12:30–16:00 on Sunday. The evening AURA light show costs CAD 37 ($26) fo",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "21": {
    "kind": "lu",
@@ -579,7 +599,8 @@
    ],
    "where": "body",
    "context": "**3. Notre-Dame Basilica, Montreal.** A daytime visit is CAD 16 ($11) for adults, CAD 14 ($9.72) for students aged 17–22 and CAD 10 ($6.94) for children aged 6–16, plus tax, according to the basilica. A family ticket for two adults and two children is CAD 40 ($28). It is open to visitors 9:00–16:00 Monday to Saturday but only 12:30–16:00 on Sunday. The evening AURA light show costs CAD 37 ($26) fo",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "22": {
    "kind": "lu",
@@ -601,7 +622,8 @@
    ],
    "where": "body",
    "context": "**3. Notre-Dame Basilica, Montreal.** A daytime visit is CAD 16 ($11) for adults, CAD 14 ($9.72) for students aged 17–22 and CAD 10 ($6.94) for children aged 6–16, plus tax, according to the basilica. A family ticket for two adults and two children is CAD 40 ($28). It is open to visitors 9:00–16:00 Monday to Saturday but only 12:30–16:00 on Sunday. The evening AURA light show costs CAD 37 ($26) fo",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "23": {
    "kind": "lu",
@@ -623,7 +645,8 @@
    ],
    "where": "body",
    "context": "**3. Notre-Dame Basilica, Montreal.** A daytime visit is CAD 16 ($11) for adults, CAD 14 ($9.72) for students aged 17–22 and CAD 10 ($6.94) for children aged 6–16, plus tax, according to the basilica. A family ticket for two adults and two children is CAD 40 ($28). It is open to visitors 9:00–16:00 Monday to Saturday but only 12:30–16:00 on Sunday. The evening AURA light show costs CAD 37 ($26) fo",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "lu",
@@ -645,7 +668,8 @@
    ],
    "where": "body",
    "context": "**4. Old Quebec and La Citadelle.** Third in the TonyBet ranking. Walking the old town and its walls is free; the Ramparts of Quebec City had 2,234,221 visits in 2017–18, the most of any national historic site in Parks Canada's figures (via WorldAtlas). Inside the walls, La Citadelle (the star-shaped fort still used by the army) charges CAD 22 ($15) for adults and CAD 8 ($5.56) for ages 11–17, and",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "lu",
@@ -667,7 +691,8 @@
    ],
    "where": "body",
    "context": "**4. Old Quebec and La Citadelle.** Third in the TonyBet ranking. Walking the old town and its walls is free; the Ramparts of Quebec City had 2,234,221 visits in 2017–18, the most of any national historic site in Parks Canada's figures (via WorldAtlas). Inside the walls, La Citadelle (the star-shaped fort still used by the army) charges CAD 22 ($15) for adults and CAD 8 ($5.56) for ages 11–17, and",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -689,7 +714,8 @@
    ],
    "where": "body",
    "context": "**5. Niagara Falls.** You can watch the falls from the riverside path for free. Journey Behind the Falls (tunnels to viewing decks beside and behind the water) costs CAD 33 ($23) for adults and CAD 21.50 ($15) for children aged 3–12, and the Niagara City Cruises boat costs CAD 47.95 ($33) and CAD 32.95 ($23), according to Niagara Parks. Both prices exclude 13% HST (sales tax). Journey Behind the F",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "lu",
@@ -711,7 +737,8 @@
    ],
    "where": "body",
    "context": "**5. Niagara Falls.** You can watch the falls from the riverside path for free. Journey Behind the Falls (tunnels to viewing decks beside and behind the water) costs CAD 33 ($23) for adults and CAD 21.50 ($15) for children aged 3–12, and the Niagara City Cruises boat costs CAD 47.95 ($33) and CAD 32.95 ($23), according to Niagara Parks. Both prices exclude 13% HST (sales tax). Journey Behind the F",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "28": {
    "kind": "lu",
@@ -733,7 +760,8 @@
    ],
    "where": "body",
    "context": "**5. Niagara Falls.** You can watch the falls from the riverside path for free. Journey Behind the Falls (tunnels to viewing decks beside and behind the water) costs CAD 33 ($23) for adults and CAD 21.50 ($15) for children aged 3–12, and the Niagara City Cruises boat costs CAD 47.95 ($33) and CAD 32.95 ($23), according to Niagara Parks. Both prices exclude 13% HST (sales tax). Journey Behind the F",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "lu",
@@ -755,7 +783,8 @@
    ],
    "where": "body",
    "context": "**5. Niagara Falls.** You can watch the falls from the riverside path for free. Journey Behind the Falls (tunnels to viewing decks beside and behind the water) costs CAD 33 ($23) for adults and CAD 21.50 ($15) for children aged 3–12, and the Niagara City Cruises boat costs CAD 47.95 ($33) and CAD 32.95 ($23), according to Niagara Parks. Both prices exclude 13% HST (sales tax). Journey Behind the F",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "lu",
@@ -777,7 +806,8 @@
    ],
    "where": "body",
    "context": "**6. Butchart Gardens, Victoria.** The price changes with the season. From 1 to 24 December and 26 December to 6 January, adults pay CAD 41 ($28) for the evening Christmas lights (15:00–21:00). From 7 to 17 January 2027 it drops to CAD 25.20 ($18), and from June to mid-September it is CAD 45.60 ($32), according to The Butchart Gardens. Prices include tax. Children aged 5–12 pay CAD 3–5 ($2.08–3.47",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "lu",
@@ -799,7 +829,8 @@
    ],
    "where": "body",
    "context": "**6. Butchart Gardens, Victoria.** The price changes with the season. From 1 to 24 December and 26 December to 6 January, adults pay CAD 41 ($28) for the evening Christmas lights (15:00–21:00). From 7 to 17 January 2027 it drops to CAD 25.20 ($18), and from June to mid-September it is CAD 45.60 ($32), according to The Butchart Gardens. Prices include tax. Children aged 5–12 pay CAD 3–5 ($2.08–3.47",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "32": {
    "kind": "lu",
@@ -821,7 +852,8 @@
    ],
    "where": "body",
    "context": "**6. Butchart Gardens, Victoria.** The price changes with the season. From 1 to 24 December and 26 December to 6 January, adults pay CAD 41 ($28) for the evening Christmas lights (15:00–21:00). From 7 to 17 January 2027 it drops to CAD 25.20 ($18), and from June to mid-September it is CAD 45.60 ($32), according to The Butchart Gardens. Prices include tax. Children aged 5–12 pay CAD 3–5 ($2.08–3.47",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "33": {
    "kind": "lu",
@@ -855,7 +887,8 @@
    ],
    "where": "body",
    "context": "**6. Butchart Gardens, Victoria.** The price changes with the season. From 1 to 24 December and 26 December to 6 January, adults pay CAD 41 ($28) for the evening Christmas lights (15:00–21:00). From 7 to 17 January 2027 it drops to CAD 25.20 ($18), and from June to mid-September it is CAD 45.60 ($32), according to The Butchart Gardens. Prices include tax. Children aged 5–12 pay CAD 3–5 ($2.08–3.47",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "lu",
@@ -877,7 +910,8 @@
    ],
    "where": "body",
    "context": "**7. CN Tower, Toronto.** Timed general admission is CAD 47 ($33) for adults aged 14–64 and CAD 34 ($24) for seniors and youth aged 6–13, plus tax, according to the CN Tower. Adding The Top (the higher SkyPod deck) costs CAD 12 ($8.33) more, and EdgeWalk (a harnessed walk around the outside of the roof) starts at CAD 199 ($138). Tickets go on sale 30 days ahead. The tower gets more than two millio",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "35": {
    "kind": "lu",
@@ -899,7 +933,8 @@
    ],
    "where": "body",
    "context": "**7. CN Tower, Toronto.** Timed general admission is CAD 47 ($33) for adults aged 14–64 and CAD 34 ($24) for seniors and youth aged 6–13, plus tax, according to the CN Tower. Adding The Top (the higher SkyPod deck) costs CAD 12 ($8.33) more, and EdgeWalk (a harnessed walk around the outside of the roof) starts at CAD 199 ($138). Tickets go on sale 30 days ahead. The tower gets more than two millio",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "36": {
    "kind": "lu",
@@ -921,7 +956,8 @@
    ],
    "where": "body",
    "context": "**7. CN Tower, Toronto.** Timed general admission is CAD 47 ($33) for adults aged 14–64 and CAD 34 ($24) for seniors and youth aged 6–13, plus tax, according to the CN Tower. Adding The Top (the higher SkyPod deck) costs CAD 12 ($8.33) more, and EdgeWalk (a harnessed walk around the outside of the roof) starts at CAD 199 ($138). Tickets go on sale 30 days ahead. The tower gets more than two millio",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "37": {
    "kind": "lu",
@@ -943,7 +979,8 @@
    ],
    "where": "body",
    "context": "**7. CN Tower, Toronto.** Timed general admission is CAD 47 ($33) for adults aged 14–64 and CAD 34 ($24) for seniors and youth aged 6–13, plus tax, according to the CN Tower. Adding The Top (the higher SkyPod deck) costs CAD 12 ($8.33) more, and EdgeWalk (a harnessed walk around the outside of the roof) starts at CAD 199 ($138). Tickets go on sale 30 days ahead. The tower gets more than two millio",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "38": {
    "kind": "lu",
@@ -965,7 +1002,8 @@
    ],
    "where": "body",
    "context": "**8. Capilano Suspension Bridge Park.** Adults pay CAD 71.95 ($50) online and CAD 74.95 ($52) at the ticket window; students pay CAD 59.95 ($42) online and children aged 6–12 CAD 24.95 ($17), according to the park, plus GST (sales tax). Visit between 17:00 and 20:00 and adults pay CAD 56.21 ($39). The park's rates page also shows an older price block quoted in \"approximate American Dollars\", so ch",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "39": {
    "kind": "lu",
@@ -987,7 +1025,8 @@
    ],
    "where": "body",
    "context": "**8. Capilano Suspension Bridge Park.** Adults pay CAD 71.95 ($50) online and CAD 74.95 ($52) at the ticket window; students pay CAD 59.95 ($42) online and children aged 6–12 CAD 24.95 ($17), according to the park, plus GST (sales tax). Visit between 17:00 and 20:00 and adults pay CAD 56.21 ($39). The park's rates page also shows an older price block quoted in \"approximate American Dollars\", so ch",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "40": {
    "kind": "lu",
@@ -1009,7 +1048,8 @@
    ],
    "where": "body",
    "context": "**8. Capilano Suspension Bridge Park.** Adults pay CAD 71.95 ($50) online and CAD 74.95 ($52) at the ticket window; students pay CAD 59.95 ($42) online and children aged 6–12 CAD 24.95 ($17), according to the park, plus GST (sales tax). Visit between 17:00 and 20:00 and adults pay CAD 56.21 ($39). The park's rates page also shows an older price block quoted in \"approximate American Dollars\", so ch",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "lu",
@@ -1031,7 +1071,8 @@
    ],
    "where": "body",
    "context": "**8. Capilano Suspension Bridge Park.** Adults pay CAD 71.95 ($50) online and CAD 74.95 ($52) at the ticket window; students pay CAD 59.95 ($42) online and children aged 6–12 CAD 24.95 ($17), according to the park, plus GST (sales tax). Visit between 17:00 and 20:00 and adults pay CAD 56.21 ($39). The park's rates page also shows an older price block quoted in \"approximate American Dollars\", so ch",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "lu",
@@ -1053,7 +1094,8 @@
    ],
    "where": "body",
    "context": "**8. Capilano Suspension Bridge Park.** Adults pay CAD 71.95 ($50) online and CAD 74.95 ($52) at the ticket window; students pay CAD 59.95 ($42) online and children aged 6–12 CAD 24.95 ($17), according to the park, plus GST (sales tax). Visit between 17:00 and 20:00 and adults pay CAD 56.21 ($39). The park's rates page also shows an older price block quoted in \"approximate American Dollars\", so ch",
-   "section": "The best things to do in Canada, ranked by cost"
+   "section": "The best things to do in Canada, ranked by cost",
+   "checked": "2027-01-02"
   },
   "43": {
    "kind": "lu",
@@ -1075,7 +1117,8 @@
    ],
    "where": "body",
    "context": "- **CN Tower: The Top.** CAD 12 ($8.33) more for the higher deck. Worth it only on a clear day.",
-   "section": "Paid extras: worth it or not"
+   "section": "Paid extras: worth it or not",
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "lu",
@@ -1097,7 +1140,8 @@
    ],
    "where": "body",
    "context": "- **CN Tower: EdgeWalk.** From CAD 199 ($138), more than four general tickets. Skip it on a budget.",
-   "section": "Paid extras: worth it or not"
+   "section": "Paid extras: worth it or not",
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "lu",
@@ -1119,7 +1163,8 @@
    ],
    "where": "body",
    "context": "- **AURA at Notre-Dame Basilica.** CAD 37 ($26) against CAD 16 ($11) for a daytime visit. The daytime visit shows you the church; AURA is a light and music show.",
-   "section": "Paid extras: worth it or not"
+   "section": "Paid extras: worth it or not",
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "lu",
@@ -1141,7 +1186,8 @@
    ],
    "where": "body",
    "context": "- **AURA at Notre-Dame Basilica.** CAD 37 ($26) against CAD 16 ($11) for a daytime visit. The daytime visit shows you the church; AURA is a light and music show.",
-   "section": "Paid extras: worth it or not"
+   "section": "Paid extras: worth it or not",
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "lu",
@@ -1163,7 +1209,8 @@
    ],
    "where": "body",
    "context": "- **A Parks Canada Discovery Pass.** CAD 83.50 ($58) for an adult or CAD 167.50 ($116) for a family or group, valid 12 months at more than 80 places. At CAD 12.25 ($8.51) a day, it pays for itself from the seventh day in Banff.",
-   "section": "Paid extras: worth it or not"
+   "section": "Paid extras: worth it or not",
+   "checked": "2027-01-02"
   },
   "48": {
    "kind": "lu",
@@ -1185,7 +1232,8 @@
    ],
    "where": "body",
    "context": "- **A Parks Canada Discovery Pass.** CAD 83.50 ($58) for an adult or CAD 167.50 ($116) for a family or group, valid 12 months at more than 80 places. At CAD 12.25 ($8.51) a day, it pays for itself from the seventh day in Banff.",
-   "section": "Paid extras: worth it or not"
+   "section": "Paid extras: worth it or not",
+   "checked": "2027-01-02"
   },
   "49": {
    "kind": "lu",
@@ -1207,7 +1255,8 @@
    ],
    "where": "body",
    "context": "- **A Parks Canada Discovery Pass.** CAD 83.50 ($58) for an adult or CAD 167.50 ($116) for a family or group, valid 12 months at more than 80 places. At CAD 12.25 ($8.51) a day, it pays for itself from the seventh day in Banff.",
-   "section": "Paid extras: worth it or not"
+   "section": "Paid extras: worth it or not",
+   "checked": "2027-01-02"
   },
   "50": {
    "kind": "lu",
@@ -1229,7 +1278,8 @@
    ],
    "where": "body",
    "context": "## A one-day Toronto route for under CAD 89 ($62)",
-   "section": "A one-day Toronto route for under "
+   "section": "A one-day Toronto route for under ",
+   "checked": "2027-01-02"
   },
   "51": {
    "kind": "lu",
@@ -1251,7 +1301,8 @@
    ],
    "where": "body",
    "context": "Morning: the CN Tower at opening, CAD 47 ($33) before tax. Lunch: a casual meal, CAD 18–28 ($12–19) (Canada Spirit). Afternoon: walk the harbourfront. Travel: a PRESTO day pass on the TTC (Toronto's subway, streetcars and buses) is CAD 13.50 ($9.38); a single ride by credit card or PRESTO is CAD 3.30 ($2.29), according to the TTC. The day comes to about CAD 78.50–88.50 ($55–61) before tax.",
-   "section": "A one-day Toronto route for under CAD 89 ($62)"
+   "section": "A one-day Toronto route for under CAD 89 ($62)",
+   "checked": "2027-01-02"
   },
   "52": {
    "kind": "lu",
@@ -1285,7 +1336,8 @@
    ],
    "where": "body",
    "context": "Morning: the CN Tower at opening, CAD 47 ($33) before tax. Lunch: a casual meal, CAD 18–28 ($12–19) (Canada Spirit). Afternoon: walk the harbourfront. Travel: a PRESTO day pass on the TTC (Toronto's subway, streetcars and buses) is CAD 13.50 ($9.38); a single ride by credit card or PRESTO is CAD 3.30 ($2.29), according to the TTC. The day comes to about CAD 78.50–88.50 ($55–61) before tax.",
-   "section": "A one-day Toronto route for under CAD 89 ($62)"
+   "section": "A one-day Toronto route for under CAD 89 ($62)",
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "lu",
@@ -1307,7 +1359,8 @@
    ],
    "where": "body",
    "context": "Morning: the CN Tower at opening, CAD 47 ($33) before tax. Lunch: a casual meal, CAD 18–28 ($12–19) (Canada Spirit). Afternoon: walk the harbourfront. Travel: a PRESTO day pass on the TTC (Toronto's subway, streetcars and buses) is CAD 13.50 ($9.38); a single ride by credit card or PRESTO is CAD 3.30 ($2.29), according to the TTC. The day comes to about CAD 78.50–88.50 ($55–61) before tax.",
-   "section": "A one-day Toronto route for under CAD 89 ($62)"
+   "section": "A one-day Toronto route for under CAD 89 ($62)",
+   "checked": "2027-01-02"
   },
   "54": {
    "kind": "lu",
@@ -1329,7 +1382,8 @@
    ],
    "where": "body",
    "context": "Morning: the CN Tower at opening, CAD 47 ($33) before tax. Lunch: a casual meal, CAD 18–28 ($12–19) (Canada Spirit). Afternoon: walk the harbourfront. Travel: a PRESTO day pass on the TTC (Toronto's subway, streetcars and buses) is CAD 13.50 ($9.38); a single ride by credit card or PRESTO is CAD 3.30 ($2.29), according to the TTC. The day comes to about CAD 78.50–88.50 ($55–61) before tax.",
-   "section": "A one-day Toronto route for under CAD 89 ($62)"
+   "section": "A one-day Toronto route for under CAD 89 ($62)",
+   "checked": "2027-01-02"
   },
   "55": {
    "kind": "lu",
@@ -1363,7 +1417,8 @@
    ],
    "where": "body",
    "context": "Morning: the CN Tower at opening, CAD 47 ($33) before tax. Lunch: a casual meal, CAD 18–28 ($12–19) (Canada Spirit). Afternoon: walk the harbourfront. Travel: a PRESTO day pass on the TTC (Toronto's subway, streetcars and buses) is CAD 13.50 ($9.38); a single ride by credit card or PRESTO is CAD 3.30 ($2.29), according to the TTC. The day comes to about CAD 78.50–88.50 ($55–61) before tax.",
-   "section": "A one-day Toronto route for under CAD 89 ($62)"
+   "section": "A one-day Toronto route for under CAD 89 ($62)",
+   "checked": "2027-01-02"
   },
   "56": {
    "kind": "lu",
@@ -1385,7 +1440,8 @@
    ],
    "where": "body",
    "context": "Guides disagree. For a **tight budget**, Budget Your Trip (November 2026) gives CAD 98 ($68) a day per person, and Canada Spirit's 2027 guide gives CAD 90–130 ($62–90) for backpackers. For **mid-range**, Budget Your Trip gives CAD 271 ($188) and Canada Spirit CAD 200–300 ($139–208).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "57": {
    "kind": "lu",
@@ -1419,16 +1475,17 @@
    ],
    "where": "body",
    "context": "Guides disagree. For a **tight budget**, Budget Your Trip (November 2026) gives CAD 98 ($68) a day per person, and Canada Spirit's 2027 guide gives CAD 90–130 ($62–90) for backpackers. For **mid-range**, Budget Your Trip gives CAD 271 ($188) and Canada Spirit CAD 200–300 ($139–208).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "58": {
    "kind": "lu",
-   "text": "CAD 271 ($188)",
+   "text": "CAD 270 ($188)",
    "tpl": "CAD {0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 271,
+     "v": 270,
      "dec": 0,
      "comma": false
     },
@@ -1441,7 +1498,10 @@
    ],
    "where": "body",
    "context": "Guides disagree. For a **tight budget**, Budget Your Trip (November 2026) gives CAD 98 ($68) a day per person, and Canada Spirit's 2027 guide gives CAD 90–130 ($62–90) for backpackers. For **mid-range**, Budget Your Trip gives CAD 271 ($188) and Canada Spirit CAD 200–300 ($139–208).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "source": "https://www.budgetyourtrip.com/canada/trip-cost-CA",
+   "checked": "2027-01-02",
+   "note": "Budget Your Trip mid-range now CA$270 ($187) a day, was CA$271"
   },
   "59": {
    "kind": "lu",
@@ -1475,7 +1535,8 @@
    ],
    "where": "body",
    "context": "Guides disagree. For a **tight budget**, Budget Your Trip (November 2026) gives CAD 98 ($68) a day per person, and Canada Spirit's 2027 guide gives CAD 90–130 ($62–90) for backpackers. For **mid-range**, Budget Your Trip gives CAD 271 ($188) and Canada Spirit CAD 200–300 ($139–208).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "60": {
    "kind": "lu",
@@ -1509,7 +1570,8 @@
    ],
    "where": "body",
    "context": "Beds are the biggest cost. Canada Spirit puts a Banff hostel dorm bed at CAD 50–75 ($35–52) a night and a private hostel room at CAD 130–180 ($90–125), with budget city hotels at CAD 120–160 ($83–111). Mid-range hotels cost CAD 170–260 ($118–181) in summer and CAD 110–170 ($76–118) in winter. A sit-down dinner is CAD 35–60 ($24–42).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "61": {
    "kind": "lu",
@@ -1543,7 +1605,8 @@
    ],
    "where": "body",
    "context": "Beds are the biggest cost. Canada Spirit puts a Banff hostel dorm bed at CAD 50–75 ($35–52) a night and a private hostel room at CAD 130–180 ($90–125), with budget city hotels at CAD 120–160 ($83–111). Mid-range hotels cost CAD 170–260 ($118–181) in summer and CAD 110–170 ($76–118) in winter. A sit-down dinner is CAD 35–60 ($24–42).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "62": {
    "kind": "lu",
@@ -1577,7 +1640,8 @@
    ],
    "where": "body",
    "context": "Beds are the biggest cost. Canada Spirit puts a Banff hostel dorm bed at CAD 50–75 ($35–52) a night and a private hostel room at CAD 130–180 ($90–125), with budget city hotels at CAD 120–160 ($83–111). Mid-range hotels cost CAD 170–260 ($118–181) in summer and CAD 110–170 ($76–118) in winter. A sit-down dinner is CAD 35–60 ($24–42).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "63": {
    "kind": "lu",
@@ -1611,7 +1675,8 @@
    ],
    "where": "body",
    "context": "Beds are the biggest cost. Canada Spirit puts a Banff hostel dorm bed at CAD 50–75 ($35–52) a night and a private hostel room at CAD 130–180 ($90–125), with budget city hotels at CAD 120–160 ($83–111). Mid-range hotels cost CAD 170–260 ($118–181) in summer and CAD 110–170 ($76–118) in winter. A sit-down dinner is CAD 35–60 ($24–42).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "64": {
    "kind": "lu",
@@ -1645,7 +1710,8 @@
    ],
    "where": "body",
    "context": "Beds are the biggest cost. Canada Spirit puts a Banff hostel dorm bed at CAD 50–75 ($35–52) a night and a private hostel room at CAD 130–180 ($90–125), with budget city hotels at CAD 120–160 ($83–111). Mid-range hotels cost CAD 170–260 ($118–181) in summer and CAD 110–170 ($76–118) in winter. A sit-down dinner is CAD 35–60 ($24–42).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "65": {
    "kind": "lu",
@@ -1679,7 +1745,8 @@
    ],
    "where": "body",
    "context": "Beds are the biggest cost. Canada Spirit puts a Banff hostel dorm bed at CAD 50–75 ($35–52) a night and a private hostel room at CAD 130–180 ($90–125), with budget city hotels at CAD 120–160 ($83–111). Mid-range hotels cost CAD 170–260 ($118–181) in summer and CAD 110–170 ($76–118) in winter. A sit-down dinner is CAD 35–60 ($24–42).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "66": {
    "kind": "lu",
@@ -1701,7 +1768,8 @@
    ],
    "where": "body",
    "context": "In Toronto a TTC ride is CAD 3.30 ($2.29) by card and CAD 3.35 ($2.33) in cash. In Vancouver a one-zone ride is CAD 2.85 ($1.98) on a Compass card and CAD 3.50 ($2.43) in cash since 1 July 2026, and trips from the airport add a CAD 6.50 ($4.51) AddFare (Daily Hive).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "67": {
    "kind": "lu",
@@ -1723,7 +1791,8 @@
    ],
    "where": "body",
    "context": "In Toronto a TTC ride is CAD 3.30 ($2.29) by card and CAD 3.35 ($2.33) in cash. In Vancouver a one-zone ride is CAD 2.85 ($1.98) on a Compass card and CAD 3.50 ($2.43) in cash since 1 July 2026, and trips from the airport add a CAD 6.50 ($4.51) AddFare (Daily Hive).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "68": {
    "kind": "lu",
@@ -1745,7 +1814,8 @@
    ],
    "where": "body",
    "context": "In Toronto a TTC ride is CAD 3.30 ($2.29) by card and CAD 3.35 ($2.33) in cash. In Vancouver a one-zone ride is CAD 2.85 ($1.98) on a Compass card and CAD 3.50 ($2.43) in cash since 1 July 2026, and trips from the airport add a CAD 6.50 ($4.51) AddFare (Daily Hive).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "69": {
    "kind": "lu",
@@ -1767,7 +1837,8 @@
    ],
    "where": "body",
    "context": "In Toronto a TTC ride is CAD 3.30 ($2.29) by card and CAD 3.35 ($2.33) in cash. In Vancouver a one-zone ride is CAD 2.85 ($1.98) on a Compass card and CAD 3.50 ($2.43) in cash since 1 July 2026, and trips from the airport add a CAD 6.50 ($4.51) AddFare (Daily Hive).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "70": {
    "kind": "lu",
@@ -1789,7 +1860,8 @@
    ],
    "where": "body",
    "context": "In Toronto a TTC ride is CAD 3.30 ($2.29) by card and CAD 3.35 ($2.33) in cash. In Vancouver a one-zone ride is CAD 2.85 ($1.98) on a Compass card and CAD 3.50 ($2.43) in cash since 1 July 2026, and trips from the airport add a CAD 6.50 ($4.51) AddFare (Daily Hive).",
-   "section": "What it costs per day"
+   "section": "What it costs per day",
+   "checked": "2027-01-02"
   },
   "71": {
    "kind": "lu",
@@ -1811,7 +1883,8 @@
    ],
    "where": "body",
    "context": "For hostels, Hostelz (December 2026) finds January to March the cheapest months in Toronto and December to February the cheapest in Vancouver; June to August cost the most in both. The Butchart Gardens costs CAD 25.20 ($18) for adults from 7 to 17 January against CAD 45.60 ($32) in summer. Canada Spirit puts mid-range hotels at CAD 110–170 ($76–118) in winter against CAD 170–260 ($118–181) in summ",
-   "section": "Cheapest time to go"
+   "section": "Cheapest time to go",
+   "checked": "2027-01-02"
   },
   "72": {
    "kind": "lu",
@@ -1833,7 +1906,8 @@
    ],
    "where": "body",
    "context": "For hostels, Hostelz (December 2026) finds January to March the cheapest months in Toronto and December to February the cheapest in Vancouver; June to August cost the most in both. The Butchart Gardens costs CAD 25.20 ($18) for adults from 7 to 17 January against CAD 45.60 ($32) in summer. Canada Spirit puts mid-range hotels at CAD 110–170 ($76–118) in winter against CAD 170–260 ($118–181) in summ",
-   "section": "Cheapest time to go"
+   "section": "Cheapest time to go",
+   "checked": "2027-01-02"
   },
   "73": {
    "kind": "lu",
@@ -1867,7 +1941,8 @@
    ],
    "where": "body",
    "context": "For hostels, Hostelz (December 2026) finds January to March the cheapest months in Toronto and December to February the cheapest in Vancouver; June to August cost the most in both. The Butchart Gardens costs CAD 25.20 ($18) for adults from 7 to 17 January against CAD 45.60 ($32) in summer. Canada Spirit puts mid-range hotels at CAD 110–170 ($76–118) in winter against CAD 170–260 ($118–181) in summ",
-   "section": "Cheapest time to go"
+   "section": "Cheapest time to go",
+   "checked": "2027-01-02"
   },
   "74": {
    "kind": "lu",
@@ -1901,7 +1976,8 @@
    ],
    "where": "body",
    "context": "For hostels, Hostelz (December 2026) finds January to March the cheapest months in Toronto and December to February the cheapest in Vancouver; June to August cost the most in both. The Butchart Gardens costs CAD 25.20 ($18) for adults from 7 to 17 January against CAD 45.60 ($32) in summer. Canada Spirit puts mid-range hotels at CAD 110–170 ($76–118) in winter against CAD 170–260 ($118–181) in summ",
-   "section": "Cheapest time to go"
+   "section": "Cheapest time to go",
+   "checked": "2027-01-02"
   },
   "75": {
    "kind": "lu",
@@ -1923,7 +1999,8 @@
    ],
    "where": "body",
    "context": "- **Buying day passes for a long Rockies trip.** From the seventh day the CAD 83.50 ($58) Discovery Pass is cheaper.",
-   "section": "Common mistakes"
+   "section": "Common mistakes",
+   "checked": "2027-01-02"
   },
   "76": {
    "kind": "lu",
@@ -1945,7 +2022,8 @@
    ],
    "where": "body",
    "context": "- **Paying at the Capilano window.** It costs CAD 3 ($2.08) more than online.",
-   "section": "Common mistakes"
+   "section": "Common mistakes",
+   "checked": "2027-01-02"
   },
   "77": {
    "kind": "lu",
@@ -1967,7 +2045,8 @@
    ],
    "where": "body",
    "context": "- **Using an unofficial eTA site.** The government fee is CAD 7 ($4.86) on canada.ca.",
-   "section": "Common mistakes"
+   "section": "Common mistakes",
+   "checked": "2027-01-02"
   },
   "78": {
    "kind": "lu",
@@ -1989,7 +2068,8 @@
    ],
    "where": "body",
    "context": "Visitors with a passport from a visa-exempt country who fly to Canada need an eTA (electronic travel authorization). It costs CAD 7 ($4.86) on the Government of Canada site, and US green card holders are exempt, according to Canada.ca. Check your own country's rules on canada.ca before you book. Flights to Canada often connect in the US or Europe, and if a delay makes you miss a connection, [Compe",
-   "section": "Planning your trip"
+   "section": "Planning your trip",
+   "checked": "2027-01-02"
   },
   "79": {
    "kind": "lu",
@@ -2011,7 +2091,8 @@
    ],
    "where": "body",
    "context": "**How much is a CN Tower ticket?** CAD 47 ($33) for an adult aged 14–64, plus tax. Seniors and youth aged 6–13 pay CAD 34 ($24), and The Top costs CAD 12 ($8.33) more.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "80": {
    "kind": "lu",
@@ -2033,7 +2114,8 @@
    ],
    "where": "body",
    "context": "**How much is a CN Tower ticket?** CAD 47 ($33) for an adult aged 14–64, plus tax. Seniors and youth aged 6–13 pay CAD 34 ($24), and The Top costs CAD 12 ($8.33) more.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "81": {
    "kind": "lu",
@@ -2055,7 +2137,8 @@
    ],
    "where": "body",
    "context": "**How much is a CN Tower ticket?** CAD 47 ($33) for an adult aged 14–64, plus tax. Seniors and youth aged 6–13 pay CAD 34 ($24), and The Top costs CAD 12 ($8.33) more.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "82": {
    "kind": "lu",
@@ -2077,7 +2160,8 @@
    ],
    "where": "body",
    "context": "**How much does it cost to enter Banff National Park?** CAD 12.25 ($8.51) a day for an adult or CAD 24.50 ($17) for a family or group in one vehicle. Youth aged 17 and under are free.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "83": {
    "kind": "lu",
@@ -2099,7 +2183,8 @@
    ],
    "where": "body",
    "context": "**How much does it cost to enter Banff National Park?** CAD 12.25 ($8.51) a day for an adult or CAD 24.50 ($17) for a family or group in one vehicle. Youth aged 17 and under are free.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "84": {
    "kind": "lu",
@@ -2133,7 +2218,8 @@
    ],
    "where": "body",
    "context": "**Is Canada expensive to visit in 2027?** Beds are the main cost. A tight budget is about CAD 90–130 ($62–90) a day according to Canada Spirit, and Budget Your Trip gives CAD 98 ($68).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "85": {
    "kind": "lu",
@@ -2155,7 +2241,8 @@
    ],
    "where": "body",
    "context": "**Is Canada expensive to visit in 2027?** Beds are the main cost. A tight budget is about CAD 90–130 ($62–90) a day according to Canada Spirit, and Budget Your Trip gives CAD 98 ($68).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "86": {
    "kind": "lu",
@@ -2177,11 +2264,12 @@
    ],
    "where": "body",
    "context": "**Do I need an eTA to visit Canada?** If you fly in on a passport from a visa-exempt country, yes. It costs CAD 7 ($4.86) on canada.ca; US green card holders are exempt.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",
-   "text": "13 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

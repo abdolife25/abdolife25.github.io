@@ -3,7 +3,7 @@ title: "Luxury Hotels in Dubai 2027: The Best Splurge Stays, With Real Prices"
 seoTitle: "Luxury Hotels in Dubai 2027: Best Splurge Stays and Prices"
 description: "Luxury hotels in Dubai for 2027: 8 open splurge stays with checked nightly prices, who each suits, and which famous hotels are closed until 2027."
 pubDate: "2024-05-22T16:09:00Z"
-updatedDate: "2026-12-30T07:48:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Dubai", "Splurge", "Middle East"]
 path: "/dubai-luxury-hotels.html"
 heroImage: "/images/dubai-palm-jumeirah-aerial.jpg"

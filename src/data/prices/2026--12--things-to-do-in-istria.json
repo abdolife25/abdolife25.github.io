@@ -7,7 +7,7 @@
   "text": "about €1 = $1.06 (the ECB reference rate on 31 December was 1.0585)",
   "date": "2026-12-31"
  },
- "checked": "2026-12-24",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "lu",
@@ -29,7 +29,8 @@
    ],
    "where": "body",
    "context": "Dubrovnik gets the crowds. Istria has a Roman arena, a Venetian harbour town and sixth-century mosaics, and most of it costs nothing or about €10 ($11).",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "2": {
    "kind": "lu",
@@ -51,7 +52,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Istria are Rovinj's old town (free), the Roman arena in Pula (€10 ($11)), the cliffs and coves of Cape Kamenjak (free on foot or by bike) and Poreč's Euphrasian Basilica (€10 ($11)). Next door in Kvarner, Opatija's seafront walk is free. The one ticket to think twice about is Brijuni, about €50 ($54) in summer.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "3": {
    "kind": "lu",
@@ -73,7 +75,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Istria are Rovinj's old town (free), the Roman arena in Pula (€10 ($11)), the cliffs and coves of Cape Kamenjak (free on foot or by bike) and Poreč's Euphrasian Basilica (€10 ($11)). Next door in Kvarner, Opatija's seafront walk is free. The one ticket to think twice about is Brijuni, about €50 ($54) in summer.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "4": {
    "kind": "lu",
@@ -95,7 +98,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Istria are Rovinj's old town (free), the Roman arena in Pula (€10 ($11)), the cliffs and coves of Cape Kamenjak (free on foot or by bike) and Poreč's Euphrasian Basilica (€10 ($11)). Next door in Kvarner, Opatija's seafront walk is free. The one ticket to think twice about is Brijuni, about €50 ($54) in summer.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "5": {
    "kind": "lu",
@@ -132,7 +136,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "6": {
    "kind": "lu",
@@ -169,7 +174,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "7": {
    "kind": "lu",
@@ -218,7 +224,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "lu",
@@ -255,7 +262,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "lu",
@@ -292,7 +300,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
@@ -329,7 +338,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "lu",
@@ -366,7 +376,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "12": {
    "kind": "lu",
@@ -403,7 +414,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "13": {
    "kind": "lu",
@@ -452,7 +464,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "14": {
    "kind": "lu",
@@ -474,7 +487,8 @@
    ],
    "where": "body",
    "context": "**1. Rovinj old town.** Tall coloured houses packed onto a round headland, with the sea at the end of most lanes. Walking it is free, and so is St Euphemia's Church at the top. The bell tower costs €4 ($4.28) and has 200-plus open wooden steps, so skip it if you dislike heights. Come for the evening light on the harbour.",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "15": {
    "kind": "lu",
@@ -496,7 +510,8 @@
    ],
    "where": "body",
    "context": "**2. Pula Arena.** One of the best-preserved Roman amphitheatres anywhere. Entry is €10 ($11) for adults and €5 ($5.35) for students and children, free under 5. **Going now?** Entry is free during Advent in Pula, from 29 November 2026 to 6 January 2027.",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "16": {
    "kind": "lu",
@@ -518,7 +533,8 @@
    ],
    "where": "body",
    "context": "**2. Pula Arena.** One of the best-preserved Roman amphitheatres anywhere. Entry is €10 ($11) for adults and €5 ($5.35) for students and children, free under 5. **Going now?** Entry is free during Advent in Pula, from 29 November 2026 to 6 January 2027.",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "lu",
@@ -540,7 +556,8 @@
    ],
    "where": "body",
    "context": "**3. Cape Kamenjak.** Low cliffs, pocket coves and clear water at Istria's southern tip, about 10 km from Pula. Walkers and cyclists enter free. A car costs €20 ($21) from 15 June to 15 September and €10 ($11) in the shoulder season, with 10% off online. There are dinosaur footprints on the Grakalovac path. Rent a bike in Premantura and the day costs almost nothing.",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "lu",
@@ -562,7 +579,8 @@
    ],
    "where": "body",
    "context": "**3. Cape Kamenjak.** Low cliffs, pocket coves and clear water at Istria's southern tip, about 10 km from Pula. Walkers and cyclists enter free. A car costs €20 ($21) from 15 June to 15 September and €10 ($11) in the shoulder season, with 10% off online. There are dinosaur footprints on the Grakalovac path. Rent a bike in Premantura and the day costs almost nothing.",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -584,7 +602,8 @@
    ],
    "where": "body",
    "context": "**4. Euphrasian Basilica, Poreč.** Gold Byzantine mosaics from the 6th century and a UNESCO World Heritage site. Tickets are €10 ($11), or €5 ($5.35) for students. The rest of Poreč's old town, on its narrow peninsula, is free to wander.",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "lu",
@@ -606,7 +625,8 @@
    ],
    "where": "body",
    "context": "**4. Euphrasian Basilica, Poreč.** Gold Byzantine mosaics from the 6th century and a UNESCO World Heritage site. Tickets are €10 ($11), or €5 ($5.35) for students. The rest of Poreč's old town, on its narrow peninsula, is free to wander.",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "21": {
    "kind": "u",
@@ -623,7 +643,8 @@
    ],
    "where": "body",
    "context": "**5. Opatija and the Lungomare.** A 19th-century resort of grand villas and gardens, linked to its neighbours by a long seafront path. Walk one way and take the bus back. Local bus 32 connects it with Rijeka in about 40 minutes; online tickets on the same route start at about $5.",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "22": {
    "kind": "lu",
@@ -645,7 +666,8 @@
    ],
    "where": "body",
    "context": "**6. Motovun.** Istria's best-known hill town, above truffle woods and vineyards. The €5 ($5.35) ticket covers the wall walk, the church and a small gallery. In summer, parking close to the top costs up to €28 ($30) a day; the lower car park has a shuttle for €4 ($4.28) return, or walk up in about 15 minutes.",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "23": {
    "kind": "lu",
@@ -711,7 +733,8 @@
    ],
    "where": "body",
    "context": "**7. Trsat Castle, Rijeka.** A small castle with a big view over Kvarner Bay. Entry is €3 ($3.21) from April to September and €2 ($2.14) the rest of the year. The pilgrims' way up from the centre has 561 steps.",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -733,29 +756,33 @@
    ],
    "where": "body",
    "context": "**7. Trsat Castle, Rijeka.** A small castle with a big view over Kvarner Bay. Entry is €3 ($3.21) from April to September and €2 ($2.14) the rest of the year. The pilgrims' way up from the centre has 561 steps.",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "lu",
-   "text": "€10 ($11)",
+   "text": "€9 ($10)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 10,
+     "v": 9,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 11,
+     "v": 10,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**8. Krk old town.** The easiest Croatian island to visit without a ferry, because a bridge joins it to the mainland. Buses from Rijeka take about 1 h 15 min and cost from about €10 ($11).",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "source": "https://getbybus.com/en/bus-rijeka-to-krk",
+   "checked": "2027-01-02",
+   "note": "Rijeka to Krk cheapest single adult ticket now €9 (1 h 15 min)"
   },
   "28": {
    "kind": "lu",
@@ -777,7 +804,8 @@
    ],
    "where": "body",
    "context": "**9. Baredine Cave.** A guided walk past stalactites 8 km from Poreč, and the best rainy-day plan here. Adults pay €14 ($15).",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "lu",
@@ -799,7 +827,8 @@
    ],
    "where": "body",
    "context": "**10. Brijuni National Park.** Islands with Roman ruins, a safari park and Tito's old summer residence. The boat, guide and tourist train cost about €50 ($54) from June to September and €35 ($37) from October to May. The self-guided ticket is about €40 ($43) in summer and €30 ($32) off-season. It is a good day out, but the summer ticket costs about as much as everything else on this list combined.",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "lu",
@@ -821,7 +850,8 @@
    ],
    "where": "body",
    "context": "**10. Brijuni National Park.** Islands with Roman ruins, a safari park and Tito's old summer residence. The boat, guide and tourist train cost about €50 ($54) from June to September and €35 ($37) from October to May. The self-guided ticket is about €40 ($43) in summer and €30 ($32) off-season. It is a good day out, but the summer ticket costs about as much as everything else on this list combined.",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "lu",
@@ -843,7 +873,8 @@
    ],
    "where": "body",
    "context": "**10. Brijuni National Park.** Islands with Roman ruins, a safari park and Tito's old summer residence. The boat, guide and tourist train cost about €50 ($54) from June to September and €35 ($37) from October to May. The self-guided ticket is about €40 ($43) in summer and €30 ($32) off-season. It is a good day out, but the summer ticket costs about as much as everything else on this list combined.",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "32": {
    "kind": "lu",
@@ -865,7 +896,8 @@
    ],
    "where": "body",
    "context": "**10. Brijuni National Park.** Islands with Roman ruins, a safari park and Tito's old summer residence. The boat, guide and tourist train cost about €50 ($54) from June to September and €35 ($37) from October to May. The self-guided ticket is about €40 ($43) in summer and €30 ($32) off-season. It is a good day out, but the summer ticket costs about as much as everything else on this list combined.",
-   "section": "The best things to do in Istria and Kvarner, ranked by value"
+   "section": "The best things to do in Istria and Kvarner, ranked by value",
+   "checked": "2027-01-02"
   },
   "33": {
    "kind": "lu",
@@ -887,7 +919,8 @@
    ],
    "where": "body",
    "context": "- **Driving into Kamenjak in peak summer.** A €20 ($21) gate fee and dusty queues. A bike avoids both.",
-   "section": "What to skip or pay for carefully"
+   "section": "What to skip or pay for carefully",
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "lu",
@@ -909,7 +942,8 @@
    ],
    "where": "body",
    "context": "## A one-day route for about €14 ($15)",
-   "section": "A one-day route for about "
+   "section": "A one-day route for about ",
+   "checked": "2027-01-02"
   },
   "35": {
    "kind": "lu",
@@ -931,7 +965,8 @@
    ],
    "where": "body",
    "context": "Morning: Pula Arena (€10 ($11)), then a free walk past the Roman forum. Midday: the bus to Rovinj, about 45 minutes and usually $6–14. Afternoon: swim off the rocks below the old town. Evening: climb St Euphemia's bell tower (€4 ($4.28)), then watch the sunset from the harbour. Tickets come to €14 ($15); the bus and food are extra.",
-   "section": "A one-day route for about €14 ($15)"
+   "section": "A one-day route for about €14 ($15)",
+   "checked": "2027-01-02"
   },
   "36": {
    "kind": "u",
@@ -977,7 +1012,8 @@
    ],
    "where": "body",
    "context": "Morning: Pula Arena (€10 ($11)), then a free walk past the Roman forum. Midday: the bus to Rovinj, about 45 minutes and usually $6–14. Afternoon: swim off the rocks below the old town. Evening: climb St Euphemia's bell tower (€4 ($4.28)), then watch the sunset from the harbour. Tickets come to €14 ($15); the bus and food are extra.",
-   "section": "A one-day route for about €14 ($15)"
+   "section": "A one-day route for about €14 ($15)",
+   "checked": "2027-01-02"
   },
   "38": {
    "kind": "lu",
@@ -999,7 +1035,8 @@
    ],
    "where": "body",
    "context": "Morning: Pula Arena (€10 ($11)), then a free walk past the Roman forum. Midday: the bus to Rovinj, about 45 minutes and usually $6–14. Afternoon: swim off the rocks below the old town. Evening: climb St Euphemia's bell tower (€4 ($4.28)), then watch the sunset from the harbour. Tickets come to €14 ($15); the bus and food are extra.",
-   "section": "A one-day route for about €14 ($15)"
+   "section": "A one-day route for about €14 ($15)",
+   "checked": "2027-01-02"
   },
   "39": {
    "kind": "u",
@@ -1066,7 +1103,8 @@
      "Price"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "u",
@@ -1096,22 +1134,23 @@
      "Price"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "lu",
-   "text": "€10 ($11)",
+   "text": "€9 ($10)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 10,
+     "v": 9,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 11,
+     "v": 10,
      "dec": 0,
      "comma": false
     }
@@ -1131,7 +1170,10 @@
      "Price"
     ],
     "total": false
-   }
+   },
+   "source": "https://getbybus.com/en/bus-rijeka-to-krk",
+   "checked": "2027-01-02",
+   "note": "Rijeka to Krk cheapest single adult ticket now €9 (same fact as id 27)"
   },
   "43": {
    "kind": "lu",
@@ -1153,7 +1195,8 @@
    ],
    "where": "body",
    "context": "**Is Istria worth visiting?** Yes, if you want Roman ruins, Venetian towns and good food without Dubrovnik's prices or crowds. Three of the top five sights here are free and none of them costs more than €10 ($11) without a car.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "lu",
@@ -1175,7 +1218,8 @@
    ],
    "where": "body",
    "context": "**How much is the Pula Arena?** €10 ($11) for adults and €5 ($5.35) for students and children. It is free during Advent, until 6 January 2027.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "lu",
@@ -1197,7 +1241,8 @@
    ],
    "where": "body",
    "context": "**How much is the Pula Arena?** €10 ($11) for adults and €5 ($5.35) for students and children. It is free during Advent, until 6 January 2027.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "lu",
@@ -1219,7 +1264,8 @@
    ],
    "where": "body",
    "context": "**Is Istria cheaper than Dubrovnik?** Its big sights are: the Pula Arena is €10 ($11). Beds and food depend on your month. <a href=\"/tools/trip-cost-radar.html?d=croatia&n=6&t=2\" data-astro-reload>Check what a week in Croatia costs for your group</a>.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "lu",
@@ -1241,7 +1287,8 @@
    ],
    "where": "body",
    "context": "**Is Istria cheaper than Dubrovnik?** For the main sights, yes. The Pula Arena is €10 ($11) and Rovinj's old town is free, while Dubrovnik's city walls are €40 ($43) in summer. Dubrovnik is also Croatia's most expensive city for a dorm bed. <a href=\"/tools/trip-cost-radar.html?d=croatia&n=6&t=2\" data-astro-reload>See what a week in Croatia costs for two</a>.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "48": {
    "kind": "lu",
@@ -1263,11 +1310,12 @@
    ],
    "where": "body",
    "context": "**Is Istria cheaper than Dubrovnik?** For the main sights, yes. The Pula Arena is €10 ($11) and Rovinj's old town is free, while Dubrovnik's city walls are €40 ($43) in summer. Dubrovnik is also Croatia's most expensive city for a dorm bed. <a href=\"/tools/trip-cost-radar.html?d=croatia&n=6&t=2\" data-astro-reload>See what a week in Croatia costs for two</a>.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",
-   "text": "24 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

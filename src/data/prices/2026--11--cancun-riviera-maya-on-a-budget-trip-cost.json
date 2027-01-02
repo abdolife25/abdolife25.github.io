@@ -179,7 +179,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "7": {
    "kind": "u",
@@ -331,7 +331,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "u",
@@ -701,7 +701,8 @@
    ],
    "where": "body",
    "context": "Beds vary by location. A dorm bed downtown or in Playa del Carmen is about $18 (about 305 pesos), and a Tulum beach-zone hostel can cost about twice that. One guide puts a 4-star Hotel Zone room at about $238 a night, so most mid-range travelers in this guide share a 3-star double away from the beach strip. Staying 1–2 km inland is reported to cut lodging costs by 30–50%.",
-   "section": "What Cancún and the Riviera Maya cost per day (2027)"
+   "section": "What Cancún and the Riviera Maya cost per day (2027)",
+   "checked": "2027-01-02"
   },
   "22": {
    "kind": "u",
@@ -741,7 +742,7 @@
    "where": "body",
    "context": "Two fees apply here that don't elsewhere in Mexico. Quintana Roo's Visitax is about 300 pesos ($15) per visitor, and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. Mexico's federal visitor fee is usually included in your airfare, so check your ticket.",
    "section": "What Cancún and the Riviera Maya cost per day (2027)",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "lu",
@@ -804,7 +805,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "u",
@@ -956,7 +957,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "u",
@@ -1216,7 +1217,7 @@
    "context": "Fly into Cancún. Skip the taxi: the R1 and R2 city buses between the Hotel Zone and downtown are 12 pesos ($0.62), while a taxi is about $26. Stay downtown, eat at the market stalls and Parque de las Palapas, and spend a day on Isla Mujeres: the Xailing ferry is about $33 round trip. The public beaches in the Hotel Zone cost nothing.",
    "section": "Days 1–3: Cancún",
    "source": "https://ruptura360.mx/el-estado/ruta-mobi-la-rehoyada-pago/",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Route 1 (Hotel Zone) became the Mobi route in Nov 2026: 18 pesos first trip general fare, 7.50 for a second trip within 3 hours; current R2 fare not confirmed. Mobi takes app, Mobi card or contactless card"
   },
   "38": {
@@ -1238,20 +1239,23 @@
   },
   "39": {
    "kind": "u",
-   "text": "$32",
+   "text": "$28",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 32,
+     "v": 28,
      "dec": 0,
      "comma": false,
-     "imp": 643.5
+     "imp": 558.0988
     }
    ],
    "where": "body",
    "context": "Fly into Cancún. Skip the taxi: the R1 and R2 city buses between the Hotel Zone and downtown are 12 pesos ($0.62), while a taxi is about $26. Stay downtown, eat at the market stalls and Parque de las Palapas, and spend a day on Isla Mujeres: the Xailing ferry is about $33 round trip. The public beaches in the Hotel Zone cost nothing.",
-   "section": "Days 1–3: Cancún"
+   "section": "Days 1–3: Cancún",
+   "source": "https://www.xcaret.com/en/xailing/ferry-isla-mujeres/",
+   "checked": "2027-01-02",
+   "note": "Xailing Cancún–Isla Mujeres adult round trip now $28 on official site"
   },
   "40": {
    "kind": "lu",
@@ -1286,7 +1290,7 @@
    "where": "body",
    "context": "The ADO bus from Cancún airport to Playa del Carmen is about 208–250 pesos ($11–13) and takes 1 to 1.5 hours, and a colectivo from downtown Cancún is about 50–60 pesos ($2.60–3). One guide lists the Tren Maya from the airport at 60–130 pesos ($3–7) depending on the class, taking about 35–40 minutes, so check the schedule and fare on the official site. A private transfer from Cancún to Tulum is abo",
    "section": "Day 4: bus to Playa del Carmen",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "lu",
@@ -1321,7 +1325,7 @@
    "where": "body",
    "context": "The ADO bus from Cancún airport to Playa del Carmen is about 208–250 pesos ($11–13) and takes 1 to 1.5 hours, and a colectivo from downtown Cancún is about 50–60 pesos ($2.60–3). One guide lists the Tren Maya from the airport at 60–130 pesos ($3–7) depending on the class, taking about 35–40 minutes, so check the schedule and fare on the official site. A private transfer from Cancún to Tulum is abo",
    "section": "Day 4: bus to Playa del Carmen",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "lu",
@@ -1390,7 +1394,8 @@
    ],
    "where": "body",
    "context": "Playa del Carmen is the budget base: dorm beds from about $18 and walkable streets. Tulum's ruins are 210 pesos ($11), and cenotes are the day's main cost: Ik Kil is about $10 for entry only, Dos Ojos about $23 and Gran Cenote about $26, and a rented life jacket is about $6 if it is not included. A Chichén Itzá day is 697 pesos ($36) for the ticket, and a tour from about $69.",
-   "section": "Days 4–6: Playa del Carmen and Tulum"
+   "section": "Days 4–6: Playa del Carmen and Tulum",
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "lu",
@@ -1421,6 +1426,14 @@
      ],
      "source": "https://tulumtimes.com/tulum-ruins-tickets-parque-del-jaguar-fees",
      "note": "Plan Tulum Renace (July 2026, valid through 2027): foreigners pay 100 archaeological zone + 65 national park = 165, plus 100 Parque del Jaguar entry = 265 full route. The old 210 was the Jan 2026 INAH ticket alone. Use 165 if the sentence should exclude the Jaguar park fee"
+    },
+    {
+     "date": "2027-01-02",
+     "vals": [
+      265
+     ],
+     "source": "https://www.yucatan.com.mx/mexico/2026/08/04/zona-arqueologica-de-tulum-tendra-nuevo-precio-de-entrada-estas-son-las-tarifas-2026.html",
+     "note": "Tulum archaeological zone foreign-visitor ticket raised to 265 pesos in 2026"
     }
    ]
   },
@@ -1439,7 +1452,8 @@
    ],
    "where": "body",
    "context": "Playa del Carmen is the budget base: dorm beds from about $18 and walkable streets. Tulum's ruins are 210 pesos ($11), and cenotes are the day's main cost: Ik Kil is about $10 for entry only, Dos Ojos about $23 and Gran Cenote about $26, and a rented life jacket is about $6 if it is not included. A Chichén Itzá day is 697 pesos ($36) for the ticket, and a tour from about $69.",
-   "section": "Days 4–6: Playa del Carmen and Tulum"
+   "section": "Days 4–6: Playa del Carmen and Tulum",
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "u",
@@ -1457,7 +1471,7 @@
    "where": "body",
    "context": "Playa del Carmen is the budget base: dorm beds from about $18 and walkable streets. Tulum's ruins are 210 pesos ($11), and cenotes are the day's main cost: Ik Kil is about $10 for entry only, Dos Ojos about $23 and Gran Cenote about $26, and a rented life jacket is about $6 if it is not included. A Chichén Itzá day is 697 pesos ($36) for the ticket, and a tour from about $69.",
    "section": "Days 4–6: Playa del Carmen and Tulum",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "48": {
    "kind": "u",
@@ -1475,7 +1489,7 @@
    "where": "body",
    "context": "Playa del Carmen is the budget base: dorm beds from about $18 and walkable streets. Tulum's ruins are 210 pesos ($11), and cenotes are the day's main cost: Ik Kil is about $10 for entry only, Dos Ojos about $23 and Gran Cenote about $26, and a rented life jacket is about $6 if it is not included. A Chichén Itzá day is 697 pesos ($36) for the ticket, and a tour from about $69.",
    "section": "Days 4–6: Playa del Carmen and Tulum",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "49": {
    "kind": "u",
@@ -1515,7 +1529,7 @@
    "where": "body",
    "context": "Playa del Carmen is the budget base: dorm beds from about $18 and walkable streets. Tulum's ruins are 210 pesos ($11), and cenotes are the day's main cost: Ik Kil is about $10 for entry only, Dos Ojos about $23 and Gran Cenote about $26, and a rented life jacket is about $6 if it is not included. A Chichén Itzá day is 697 pesos ($36) for the ticket, and a tour from about $69.",
    "section": "Days 4–6: Playa del Carmen and Tulum",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "51": {
    "kind": "u",
@@ -1557,7 +1571,7 @@
    "where": "body",
    "context": "Take the ADO back to the airport (about $11–13) or the colectivo plus a short bus if you are on a tight budget. Build in a margin of three hours before an international flight.",
    "section": "Day 7: home from Cancún",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "u",
@@ -1582,7 +1596,7 @@
    "where": "body",
    "context": "- **Airport taxis and private transfers.** The ADO bus is about $11–13 to Playa del Carmen, against about $60 for a private transfer and more for a taxi.",
    "section": "What to skip",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "54": {
    "kind": "u",
@@ -1600,7 +1614,7 @@
    "where": "body",
    "context": "- **Airport taxis and private transfers.** The ADO bus is about $11–13 to Playa del Carmen, against about $60 for a private transfer and more for a taxi.",
    "section": "What to skip",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "55": {
    "kind": "lu",
@@ -1751,7 +1765,7 @@
    "where": "body",
    "context": "**How much is the bus from Cancún airport to Playa del Carmen?** About 208–250 pesos ($11–13) on ADO, taking 1 to 1.5 hours. A colectivo from downtown Cancún is about 50–60 pesos ($2.60–3).",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "60": {
    "kind": "lu",
@@ -1786,7 +1800,7 @@
    "where": "body",
    "context": "**How much is the bus from Cancún airport to Playa del Carmen?** About 208–250 pesos ($11–13) on ADO, taking 1 to 1.5 hours. A colectivo from downtown Cancún is about 50–60 pesos ($2.60–3).",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "61": {
    "kind": "lu",
@@ -1809,7 +1823,7 @@
    "where": "body",
    "context": "**What are the extra fees in Cancún?** Quintana Roo's Visitax is about 300 pesos ($15), and the Cancún hotel environmental tax is about 76 pesos ($4) per room per night. The federal visitor fee is usually included in airfares.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "62": {
    "kind": "lu",
@@ -1868,7 +1882,8 @@
    ],
    "where": "body",
    "context": "**How much should I tip at an all-inclusive in Cancún?** First ask if tips are included, because some resorts do that. If not, Frommer's suggests 40–50 pesos ($2–2.51) each for porters and room cleaners, and 20 pesos ($1) a drink at the bar. The Cancun Sun goes higher for housekeeping, at about $5 a day. Bring small peso notes.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "64": {
    "kind": "lu",
@@ -1890,7 +1905,8 @@
    ],
    "where": "body",
    "context": "**How much should I tip at an all-inclusive in Cancún?** First ask if tips are included, because some resorts do that. If not, Frommer's suggests 40–50 pesos ($2–2.51) each for porters and room cleaners, and 20 pesos ($1) a drink at the bar. The Cancun Sun goes higher for housekeeping, at about $5 a day. Bring small peso notes.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "65": {
    "kind": "u",
@@ -1901,13 +1917,15 @@
      "side": "usd",
      "v": 5,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 99.6605
     }
    ],
    "where": "body",
    "context": "**How much should I tip at an all-inclusive in Cancún?** First ask if tips are included, because some resorts do that. If not, Frommer's suggests 40–50 pesos ($2–2.51) each for porters and room cleaners, and 20 pesos ($1) a drink at the bar. The Cancun Sun goes higher for housekeeping, at about $5 a day. Bring small peso notes.",
    "section": "Frequently asked questions",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",

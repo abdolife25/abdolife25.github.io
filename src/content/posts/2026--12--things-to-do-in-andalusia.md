@@ -3,7 +3,7 @@ title: "Things to Do in Andalusia: What Is Worth Your Money and What Is Not"
 seoTitle: "Things to Do in Andalusia 2027: What Is Worth Paying For"
 description: "Things to do in Andalusia with real prices: the Alhambra, Seville, Córdoba, Ronda and Cádiz, free hours, and 7 and 10-day routes without a car."
 pubDate: "2026-12-28T12:30:00Z"
-updatedDate: "2027-01-01T12:00:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Budget Travel", "Spain", "Europe"]
 path: "/things-to-do-in-andalusia.html"
 heroImage: "/images/andalusia-alhambra-san-nicolas.jpg"

@@ -3,7 +3,7 @@ title: "Best Things to Do in the UK 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in the UK 2027: Budget List, Real Prices"
 description: "The best things to do in the UK in 2027 with checked prices: free London museums, Stonehenge, Edinburgh Castle, Bath, York, Windsor and the Tower."
 pubDate: "2024-05-17T10:38:00Z"
-updatedDate: "2027-01-01T12:00:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Budget Travel", "UK", "Europe"]
 path: "/best-things-to-do-in-uk.html"
 heroImage: "/images/uk-stonehenge.jpg"

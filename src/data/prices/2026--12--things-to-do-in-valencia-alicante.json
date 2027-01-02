@@ -7,7 +7,7 @@
   "text": "about €1 = $1.06 (the ECB reference rate on 31 December was 1.0585)",
   "date": "2026-12-31"
  },
- "checked": "2026-12-24",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "lu",
@@ -29,7 +29,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Valencia and Alicante cost very little: the City of Arts and Sciences is free from outside, the UNESCO-listed Silk Exchange is €2 ($2.14) (free on Sundays), a boat on the Albufera lagoon is €4–6 ($4.28–6.42), and Alicante's Santa Bárbara Castle is free. The one big ticket is the Oceanogràfic aquarium, about €38–42 ($41–45).**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "2": {
    "kind": "lu",
@@ -67,37 +68,40 @@
   },
   "3": {
    "kind": "lu",
-   "text": "€38–42 ($40–44)",
+   "text": "€37–45 ($39–48)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
      "side": "local",
-     "v": 38,
+     "v": 37,
      "dec": 0,
      "comma": false
     },
     {
      "side": "local",
-     "v": 42,
+     "v": 45,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 40,
+     "v": 39,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 44,
+     "v": 48,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**The best things to do in Valencia and Alicante cost very little: the City of Arts and Sciences is free from outside, the UNESCO-listed Silk Exchange is €2 ($2.14) (free on Sundays), a boat on the Albufera lagoon is €4–6 ($4.28–6.42), and Alicante's Santa Bárbara Castle is free. The one big ticket is the Oceanogràfic aquarium, about €38–42 ($41–45).**",
-   "section": ""
+   "section": "",
+   "source": "https://oceanografic.org/en/?p=36747",
+   "checked": "2027-01-02",
+   "note": "'About' range rounded from official adult tiers €37.00–44.70"
   },
   "4": {
    "kind": "lu",
@@ -134,7 +138,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "5": {
    "kind": "lu",
@@ -171,7 +176,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "6": {
    "kind": "lu",
@@ -257,7 +263,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "lu",
@@ -294,7 +301,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "lu",
@@ -331,34 +339,35 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
-   "text": "€38–42 ($40–44)",
+   "text": "€37–45 ($39–48)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
      "side": "local",
-     "v": 38,
+     "v": 37,
      "dec": 0,
      "comma": false
     },
     {
      "side": "local",
-     "v": 42,
+     "v": 45,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 40,
+     "v": 39,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 44,
+     "v": 48,
      "dec": 0,
      "comma": false
     }
@@ -380,51 +389,60 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "source": "https://oceanografic.org/en/?p=36747",
+   "checked": "2027-01-02",
+   "note": "'About' range rounded from official adult tiers €37.00–44.70"
   },
   "11": {
    "kind": "lu",
-   "text": "€7 ($7.41)",
+   "text": "€9 ($9.53)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 7,
+     "v": 9,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 7.41,
+     "v": 9.53,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**1. City of Arts and Sciences, Valencia.** The pools, the bridges and the Umbracle garden are open to everyone for free. Come early or at dusk, when the buildings reflect in the water. Single tickets for the other buildings start at about €7 ($7.49).",
-   "section": "The best things to do in Valencia and Alicante, ranked by value"
+   "section": "The best things to do in Valencia and Alicante, ranked by value",
+   "source": "https://www.taquilla.com/entradas/hemisferic",
+   "checked": "2027-01-02",
+   "note": "Cheapest single building: Hemisfèric general €8.70 on 2027 tariff table; Museu de les Ciències is €10.40 (visitvalencia.com). +24%, near flag threshold"
   },
   "12": {
    "kind": "lu",
-   "text": "€1.45 ($1.53)",
+   "text": "€1.50 ($1.59)",
    "tpl": "€{0} (${1})",
    "parts": [
     {
      "side": "local",
-     "v": 1.45,
+     "v": 1.5,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 1.53,
+     "v": 1.59,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**2. Santa Bárbara Castle, Alicante.** A fortress on a 166 m rock above the beach, with free entry. Walk up, take the shuttle bus for €1.45 ($1.55), or take the lift from the seafront side for €2.70 ($2.89).",
-   "section": "The best things to do in Valencia and Alicante, ranked by value"
+   "section": "The best things to do in Valencia and Alicante, ranked by value",
+   "source": "https://www.alicante.es/es/equipamientos/castillo-santa-barbara",
+   "checked": "2027-01-02",
+   "note": "Castle shuttle minibus now €1.50 per trip (official city page, updated 06/11/2026; also alicanteturismo.com)"
   },
   "13": {
    "kind": "lu",
@@ -446,7 +464,8 @@
    ],
    "where": "body",
    "context": "**2. Santa Bárbara Castle, Alicante.** A fortress on a 166 m rock above the beach, with free entry. Walk up, take the shuttle bus for €1.45 ($1.55), or take the lift from the seafront side for €2.70 ($2.89).",
-   "section": "The best things to do in Valencia and Alicante, ranked by value"
+   "section": "The best things to do in Valencia and Alicante, ranked by value",
+   "checked": "2027-01-02"
   },
   "14": {
    "kind": "lu",
@@ -468,7 +487,8 @@
    ],
    "where": "body",
    "context": "**3. The Silk Exchange (La Lonja).** Twisted stone columns in a 15th-century trading hall, and a UNESCO World Heritage site. It is €2 ($2.14), or free on Sundays and public holidays. The Central Market opposite is free to walk through, Monday to Saturday until about 15:00.",
-   "section": "The best things to do in Valencia and Alicante, ranked by value"
+   "section": "The best things to do in Valencia and Alicante, ranked by value",
+   "checked": "2027-01-02"
   },
   "15": {
    "kind": "lu",
@@ -490,7 +510,8 @@
    ],
    "where": "body",
    "context": "**4. Albufera at sunset.** Paella comes from the rice fields around this lagoon. Take city bus 24 or 25 (€2 ($2.14), under an hour), then a 40-minute wooden boat ride for €4–6 ($4.28–6.42), with no booking. Agree the price before you board. The return trip costs €8–10 ($8.56–11) in all, against €22 ($24) for the tourist bus and €39 ($42) and up for coach tours.",
-   "section": "The best things to do in Valencia and Alicante, ranked by value"
+   "section": "The best things to do in Valencia and Alicante, ranked by value",
+   "checked": "2027-01-02"
   },
   "16": {
    "kind": "lu",
@@ -580,7 +601,8 @@
    ],
    "where": "body",
    "context": "**4. Albufera at sunset.** Paella comes from the rice fields around this lagoon. Take city bus 24 or 25 (€2 ($2.14), under an hour), then a 40-minute wooden boat ride for €4–6 ($4.28–6.42), with no booking. Agree the price before you board. The return trip costs €8–10 ($8.56–11) in all, against €22 ($24) for the tourist bus and €39 ($42) and up for coach tours.",
-   "section": "The best things to do in Valencia and Alicante, ranked by value"
+   "section": "The best things to do in Valencia and Alicante, ranked by value",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -624,7 +646,8 @@
    ],
    "where": "body",
    "context": "**6. Benidorm and Altea by tram.** Benidorm is towers and a very good free beach. Altea, a short tram ride north, is a white hill town with a blue-domed church. The TRAM runs up the coast from Alicante; singles are €2 ($2.14) or €2.90 ($3.10) depending on distance.",
-   "section": "The best things to do in Valencia and Alicante, ranked by value"
+   "section": "The best things to do in Valencia and Alicante, ranked by value",
+   "checked": "2027-01-02"
   },
   "21": {
    "kind": "lu",
@@ -668,7 +691,8 @@
    ],
    "where": "body",
    "context": "**7. Valencia Cathedral and the Miguelete.** The visit is €12 ($13) (€6 ($6.42) for students) with an audio guide, and includes the chapel of the Holy Chalice. The bell tower is a separate €3 ($3.21) and has the better view. The cathedral is also open free at certain hours, on weekdays before 9:30 and after 18:30.",
-   "section": "The best things to do in Valencia and Alicante, ranked by value"
+   "section": "The best things to do in Valencia and Alicante, ranked by value",
+   "checked": "2027-01-02"
   },
   "23": {
    "kind": "lu",
@@ -690,7 +714,8 @@
    ],
    "where": "body",
    "context": "**7. Valencia Cathedral and the Miguelete.** The visit is €12 ($13) (€6 ($6.42) for students) with an audio guide, and includes the chapel of the Holy Chalice. The bell tower is a separate €3 ($3.21) and has the better view. The cathedral is also open free at certain hours, on weekdays before 9:30 and after 18:30.",
-   "section": "The best things to do in Valencia and Alicante, ranked by value"
+   "section": "The best things to do in Valencia and Alicante, ranked by value",
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "lu",
@@ -712,7 +737,8 @@
    ],
    "where": "body",
    "context": "**7. Valencia Cathedral and the Miguelete.** The visit is €12 ($13) (€6 ($6.42) for students) with an audio guide, and includes the chapel of the Holy Chalice. The bell tower is a separate €3 ($3.21) and has the better view. The cathedral is also open free at certain hours, on weekdays before 9:30 and after 18:30.",
-   "section": "The best things to do in Valencia and Alicante, ranked by value"
+   "section": "The best things to do in Valencia and Alicante, ranked by value",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "lu",
@@ -756,7 +782,8 @@
    ],
    "where": "body",
    "context": "**9. Huerto del Cura, Elche.** Elche's palm grove is a UNESCO World Heritage site, and this garden is its showpiece: €6.80 ($7.28) for adults, €4.80 ($5.14) for students. Trains from Alicante take about 26 minutes and start at about €2 ($2.14).",
-   "section": "The best things to do in Valencia and Alicante, ranked by value"
+   "section": "The best things to do in Valencia and Alicante, ranked by value",
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "lu",
@@ -778,7 +805,8 @@
    ],
    "where": "body",
    "context": "**9. Huerto del Cura, Elche.** Elche's palm grove is a UNESCO World Heritage site, and this garden is its showpiece: €6.80 ($7.28) for adults, €4.80 ($5.14) for students. Trains from Alicante take about 26 minutes and start at about €2 ($2.14).",
-   "section": "The best things to do in Valencia and Alicante, ranked by value"
+   "section": "The best things to do in Valencia and Alicante, ranked by value",
+   "checked": "2027-01-02"
   },
   "28": {
    "kind": "lu",
@@ -800,41 +828,45 @@
    ],
    "where": "body",
    "context": "**9. Huerto del Cura, Elche.** Elche's palm grove is a UNESCO World Heritage site, and this garden is its showpiece: €6.80 ($7.28) for adults, €4.80 ($5.14) for students. Trains from Alicante take about 26 minutes and start at about €2 ($2.14).",
-   "section": "The best things to do in Valencia and Alicante, ranked by value"
+   "section": "The best things to do in Valencia and Alicante, ranked by value",
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "lu",
-   "text": "€38.30–41.80 ($41–44)",
+   "text": "€37.00–44.70 ($39–47)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
      "side": "local",
-     "v": 38.3,
+     "v": 37,
      "dec": 2,
      "comma": false
     },
     {
      "side": "local",
-     "v": 41.8,
+     "v": 44.7,
      "dec": 2,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 41,
+     "v": 39,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 44,
+     "v": 47,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**10. Oceanogràfic, Valencia.** A very large aquarium, and a full half-day with children. Adults pay €38.30–41.80 ($41–45) on its own price list. If you will also visit the science museum, the combined ticket at €41.60 ($45) costs about the same as the aquarium alone.",
-   "section": "The best things to do in Valencia and Alicante, ranked by value"
+   "section": "The best things to do in Valencia and Alicante, ranked by value",
+   "source": "https://oceanografic.org/en/?p=36747",
+   "checked": "2027-01-02",
+   "note": "Official Oceanogràfic general adult tiers now €37.00–44.70 (date-based pricing)"
   },
   "30": {
    "kind": "lu",
@@ -856,41 +888,45 @@
    ],
    "where": "body",
    "context": "**10. Oceanogràfic, Valencia.** A very large aquarium, and a full half-day with children. Adults pay €38.30–41.80 ($41–45) on its own price list. If you will also visit the science museum, the combined ticket at €41.60 ($45) costs about the same as the aquarium alone.",
-   "section": "The best things to do in Valencia and Alicante, ranked by value"
+   "section": "The best things to do in Valencia and Alicante, ranked by value",
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "lu",
-   "text": "€48–50 ($51–53)",
+   "text": "€46–53 ($49–56)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
      "side": "local",
-     "v": 48,
+     "v": 46,
      "dec": 0,
      "comma": false
     },
     {
      "side": "local",
-     "v": 50,
-     "dec": 0,
-     "comma": false
-    },
-    {
-     "side": "usd",
-     "v": 51,
-     "dec": 0,
-     "comma": false
-    },
-    {
-     "side": "usd",
      "v": 53,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 49,
+     "dec": 0,
+     "comma": false
+    },
+    {
+     "side": "usd",
+     "v": 56,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "- **The triple City of Arts ticket.** At about €48–50 ($51–54) it needs a full day. Most people have energy for one building.",
-   "section": "What to skip or pay for carefully"
+   "section": "What to skip or pay for carefully",
+   "source": "https://oceanografic.org/en/?p=36747",
+   "checked": "2027-01-02",
+   "note": "Official Oceanogràfic + Museu + Hemisfèric combo tiers €45.55–53.00 (visitvalencia shop shows €49.40)"
   },
   "32": {
    "kind": "lu",
@@ -912,7 +948,8 @@
    ],
    "where": "body",
    "context": "- **Paying for monuments on a weekday.** The Silk Exchange and the Serranos Towers (€2 ($2.14)) are both free on Sundays.",
-   "section": "What to skip or pay for carefully"
+   "section": "What to skip or pay for carefully",
+   "checked": "2027-01-02"
   },
   "33": {
    "kind": "lu",
@@ -956,7 +993,8 @@
    ],
    "where": "body",
    "context": "Morning: the Central Market and the Silk Exchange (€2 ($2.14)). Midday: the Serranos Towers (€2 ($2.14)), then walk the green Turia riverbed park to the City of Arts and Sciences, both free. Late afternoon: bus to the Albufera (€2 ($2.14)), a sunset boat (about €6 ($6.42)) and the bus back (€2 ($2.14)). On a Sunday the two monuments are free and the total drops to about €10 ($11).",
-   "section": "A one-day Valencia route for about €14 ($15)"
+   "section": "A one-day Valencia route for about €14 ($15)",
+   "checked": "2027-01-02"
   },
   "35": {
    "kind": "lu",
@@ -978,7 +1016,8 @@
    ],
    "where": "body",
    "context": "Morning: the Central Market and the Silk Exchange (€2 ($2.14)). Midday: the Serranos Towers (€2 ($2.14)), then walk the green Turia riverbed park to the City of Arts and Sciences, both free. Late afternoon: bus to the Albufera (€2 ($2.14)), a sunset boat (about €6 ($6.42)) and the bus back (€2 ($2.14)). On a Sunday the two monuments are free and the total drops to about €10 ($11).",
-   "section": "A one-day Valencia route for about €14 ($15)"
+   "section": "A one-day Valencia route for about €14 ($15)",
+   "checked": "2027-01-02"
   },
   "36": {
    "kind": "lu",
@@ -1000,7 +1039,8 @@
    ],
    "where": "body",
    "context": "Morning: the Central Market and the Silk Exchange (€2 ($2.14)). Midday: the Serranos Towers (€2 ($2.14)), then walk the green Turia riverbed park to the City of Arts and Sciences, both free. Late afternoon: bus to the Albufera (€2 ($2.14)), a sunset boat (about €6 ($6.42)) and the bus back (€2 ($2.14)). On a Sunday the two monuments are free and the total drops to about €10 ($11).",
-   "section": "A one-day Valencia route for about €14 ($15)"
+   "section": "A one-day Valencia route for about €14 ($15)",
+   "checked": "2027-01-02"
   },
   "37": {
    "kind": "lu",
@@ -1044,7 +1084,8 @@
    ],
    "where": "body",
    "context": "Morning: the Central Market and the Silk Exchange (€2 ($2.14)). Midday: the Serranos Towers (€2 ($2.14)), then walk the green Turia riverbed park to the City of Arts and Sciences, both free. Late afternoon: bus to the Albufera (€2 ($2.14)), a sunset boat (about €6 ($6.42)) and the bus back (€2 ($2.14)). On a Sunday the two monuments are free and the total drops to about €10 ($11).",
-   "section": "A one-day Valencia route for about €14 ($15)"
+   "section": "A one-day Valencia route for about €14 ($15)",
+   "checked": "2027-01-02"
   },
   "39": {
    "kind": "lu",
@@ -1101,7 +1142,8 @@
      "Price"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "lu",
@@ -1136,7 +1178,8 @@
      "Price"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "lu",
@@ -1206,7 +1249,8 @@
      "Price"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "lu",
@@ -1263,7 +1307,8 @@
    ],
    "where": "body",
    "context": "**What is free in Valencia on Sundays?** The Silk Exchange and the Serranos Towers, normally €2 ($2.14) each.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "lu",
@@ -1285,7 +1330,8 @@
    ],
    "where": "body",
    "context": "**Is Valencia worth it after Barcelona?** Yes, because it is a different trip, not a smaller Barcelona. You get the City of Arts and Sciences, a sunset boat on a rice lagoon and a UNESCO-listed trading hall for €2 ($2.14).",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "lu",
@@ -1377,7 +1423,7 @@
   },
   "checked": {
    "kind": "checked",
-   "text": "24 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

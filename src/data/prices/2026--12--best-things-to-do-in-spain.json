@@ -7,7 +7,7 @@
   "text": "about €1 = $1.06 (the ECB reference rate on 31 December was 1.0585)",
   "date": "2026-12-31"
  },
- "checked": "2026-12-28",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "lu",
@@ -29,7 +29,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Spain cost less than most people expect: the Prado is free for the last two hours of every day, the Segovia aqueduct and Santiago Cathedral are free all day, and Córdoba's Mezquita is free early on Monday to Saturday mornings. The big tickets are the Alhambra at €22.27 ($24) and the Sagrada Família at €26 ($28).**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "2": {
    "kind": "lu",
@@ -51,7 +52,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Spain cost less than most people expect: the Prado is free for the last two hours of every day, the Segovia aqueduct and Santiago Cathedral are free all day, and Córdoba's Mezquita is free early on Monday to Saturday mornings. The big tickets are the Alhambra at €22.27 ($24) and the Sagrada Família at €26 ($28).**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "3": {
    "kind": "lu",
@@ -88,7 +90,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "4": {
    "kind": "lu",
@@ -125,7 +128,17 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      4.22
+     ],
+     "source": "https://movelia.es/es/rutas/autobuses/madrid-segovia",
+     "note": "Avanza Madrid Moncloa-Segovia bus now from €4.22 each way (Movelia, Avanza sales platform)"
+    }
+   ]
   },
   "5": {
    "kind": "lu",
@@ -162,7 +175,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "6": {
    "kind": "lu",
@@ -199,7 +213,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "7": {
    "kind": "lu",
@@ -236,7 +251,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "lu",
@@ -273,7 +289,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "lu",
@@ -310,7 +327,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
@@ -347,7 +365,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "lu",
@@ -384,7 +403,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "12": {
    "kind": "lu",
@@ -406,7 +426,8 @@
    ],
    "where": "body",
    "context": "**Want a set entry time?** [Sagrada Família tickets](/go/t/sagrada-familia.html?s=best-things-to-do-in-spain) (Tiqets) cost more than the official site but can be cancelled. The €26 ($28) base ticket is sold only on the official site.",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "13": {
    "kind": "lu",
@@ -428,7 +449,8 @@
    ],
    "where": "body",
    "context": "**1. The Prado in its free hours, Madrid.** Velázquez, Goya and Bosch in one building. The normal ticket is €15 ($16.06), and the last two hours before closing cost nothing. Join the queue about half an hour early and pick one floor, because two hours is not enough for all of it.",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "14": {
    "kind": "lu",
@@ -450,7 +472,8 @@
    ],
    "where": "body",
    "context": "**2. Segovia.** A Roman aqueduct crosses the middle of town, held together without mortar, and you can walk under it for free at any hour. The fairy-tale castle (the Alcázar) is about €10 ($10.70) with the museum and the tower. Buses from Madrid's Moncloa station take about 1 hour 20 minutes.",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "15": {
    "kind": "lu",
@@ -472,7 +495,8 @@
    ],
    "where": "body",
    "context": "**3. The Mezquita, Córdoba.** A forest of red and white arches from the 8th century with a cathedral built into its middle. It is €15 ($16.06), or free from 8:30 to 9:30, Monday to Saturday. The bell tower is a separate €4 ($4.28). It is an easy day trip from Seville by fast train: see our [guide to Andalusia](/things-to-do-in-andalusia.html).",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "16": {
    "kind": "lu",
@@ -494,7 +518,8 @@
    ],
    "where": "body",
    "context": "**3. The Mezquita, Córdoba.** A forest of red and white arches from the 8th century with a cathedral built into its middle. It is €15 ($16.06), or free from 8:30 to 9:30, Monday to Saturday. The bell tower is a separate €4 ($4.28). It is an easy day trip from Seville by fast train: see our [guide to Andalusia](/things-to-do-in-andalusia.html).",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "lu",
@@ -516,7 +541,8 @@
    ],
    "where": "body",
    "context": "**4. Santiago de Compostela.** The end of the Camino pilgrim route. The cathedral is free and open every day from 7:00 to 21:00, and the square in front fills with walkers finishing their last kilometre. The guided walk over the stone roof is €15 ($16.06).",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "lu",
@@ -538,7 +564,8 @@
    ],
    "where": "body",
    "context": "**6. The Alhambra, Granada.** Palaces, gardens and a fortress on a hill. The general ticket is €22.27 ($24) and gives you a fixed time for the Nasrid Palaces: miss it and you lose them. The gardens-only ticket is €12.73 ($13.63). Book as soon as you know your dates.",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -560,7 +587,8 @@
    ],
    "where": "body",
    "context": "**6. The Alhambra, Granada.** Palaces, gardens and a fortress on a hill. The general ticket is €22.27 ($24) and gives you a fixed time for the Nasrid Palaces: miss it and you lose them. The gardens-only ticket is €12.73 ($13.63). Book as soon as you know your dates.",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "lu",
@@ -582,7 +610,8 @@
    ],
    "where": "body",
    "context": "**7. Toledo.** A walled hill city with a mosque, synagogues and a huge cathedral within a few streets. Walking it is free. The tourist bracelet covers seven monuments for €14 ($14.99), against €4 ($4.28) each, so it pays off from the fourth. The cathedral is separate, at €12 ($12.84).",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "21": {
    "kind": "lu",
@@ -604,7 +633,8 @@
    ],
    "where": "body",
    "context": "**7. Toledo.** A walled hill city with a mosque, synagogues and a huge cathedral within a few streets. Walking it is free. The tourist bracelet covers seven monuments for €14 ($14.99), against €4 ($4.28) each, so it pays off from the fourth. The cathedral is separate, at €12 ($12.84).",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "22": {
    "kind": "lu",
@@ -626,7 +656,8 @@
    ],
    "where": "body",
    "context": "**7. Toledo.** A walled hill city with a mosque, synagogues and a huge cathedral within a few streets. Walking it is free. The tourist bracelet covers seven monuments for €14 ($14.99), against €4 ($4.28) each, so it pays off from the fourth. The cathedral is separate, at €12 ($12.84).",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "23": {
    "kind": "lu",
@@ -648,7 +679,8 @@
    ],
    "where": "body",
    "context": "**8. The Sagrada Família, Barcelona.** The coloured light inside is the reason to pay, and it is strongest in the morning and late afternoon. The ticket is €26 ($28) with the audio guide, or €36 ($39) with a tower. Skip the tower if you are short of money: the free viewpoint at Turó de les Tres Creus in Park Güell shows you the church and the city.",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "lu",
@@ -670,7 +702,8 @@
    ],
    "where": "body",
    "context": "**8. The Sagrada Família, Barcelona.** The coloured light inside is the reason to pay, and it is strongest in the morning and late afternoon. The ticket is €26 ($28) with the audio guide, or €36 ($39) with a tower. Skip the tower if you are short of money: the free viewpoint at Turó de les Tres Creus in Park Güell shows you the church and the city.",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "lu",
@@ -692,7 +725,8 @@
    ],
    "where": "body",
    "context": "**9. The Guggenheim, Bilbao.** The titanium building and the giant flower dog outside are free. Inside, the price moves with the exhibitions: €15 ($16.06) in December 2026, and between €12 ($12.84) and €18 ($19.27) during the year.",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -758,7 +792,8 @@
    ],
    "where": "body",
    "context": "**10. Mount Teide, Tenerife.** Spain's highest mountain, at 3,715 m. The national park is free. The cable car is €43 ($46) return for non-residents and stops below the top. The last climb needs a named permit, which has cost non-residents €15 ($16.06) since January 2026. See the [Canary Islands trip cost guide](/canary-islands-trip-cost.html) for the rest of the island.",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "lu",
@@ -780,7 +815,8 @@
    ],
    "where": "body",
    "context": "**10. Mount Teide, Tenerife.** Spain's highest mountain, at 3,715 m. The national park is free. The cable car is €43 ($46) return for non-residents and stops below the top. The last climb needs a named permit, which has cost non-residents €15 ($16.06) since January 2026. See the [Canary Islands trip cost guide](/canary-islands-trip-cost.html) for the rest of the island.",
-   "section": "The best things to do in Spain, ranked by value"
+   "section": "The best things to do in Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "lu",
@@ -802,7 +838,8 @@
    ],
    "where": "body",
    "context": "- **Tower tickets at the Sagrada Família.** They add €10 ($10.70) for a short visit and a long staircase down.",
-   "section": "What to skip or pay for carefully"
+   "section": "What to skip or pay for carefully",
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "lu",
@@ -836,7 +873,8 @@
    ],
    "where": "body",
    "context": "- **Dinner on the main squares.** Eat the *menú del día* (set lunch) instead: three courses for about €12–18 ($12.84–19.27) on weekdays.",
-   "section": "What to skip or pay for carefully"
+   "section": "What to skip or pay for carefully",
+   "checked": "2027-01-02"
   },
   "32": {
    "kind": "lu",
@@ -870,7 +908,8 @@
    ],
    "where": "body",
    "context": "## A one-day Madrid route for about €12–18 ($12.84–19.27)",
-   "section": "A one-day Madrid route for about "
+   "section": "A one-day Madrid route for about ",
+   "checked": "2027-01-02"
   },
   "33": {
    "kind": "lu",
@@ -904,7 +943,8 @@
    ],
    "where": "body",
    "context": "Morning: walk from Puerta del Sol to Plaza Mayor and the outside of the Royal Palace, all free. Midday: a set lunch, the only thing you pay for (€12–18 ($12.84–19.27)). Afternoon: Retiro Park and its lake. Evening: join the Prado queue half an hour before the free hours start. Everything is within walking distance.",
-   "section": "A one-day Madrid route for about €12–18 ($12.84–19.27)"
+   "section": "A one-day Madrid route for about €12–18 ($12.84–19.27)",
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "lu",
@@ -926,7 +966,17 @@
    ],
    "where": "body",
    "context": "- **Buying train tickets on the day.** Madrid to Seville starts at about €28 ($30) early and can reach €75 ($80) at the station.",
-   "section": "Common mistakes"
+   "section": "Common mistakes",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      13
+     ],
+     "source": "https://kombo.co/en/train-Madrid-Seville/index.md",
+     "note": "Madrid-Seville advance fares from €13 (Ouigo), daily cheapest €13-28 over next 30 days (Kombo, 1 Jan 2027)"
+    }
+   ]
   },
   "35": {
    "kind": "lu",
@@ -948,7 +998,8 @@
    ],
    "where": "body",
    "context": "- **Buying train tickets on the day.** Madrid to Seville starts at about €28 ($30) early and can reach €75 ($80) at the station.",
-   "section": "Common mistakes"
+   "section": "Common mistakes",
+   "checked": "2027-01-02"
   },
   "36": {
    "kind": "lu",
@@ -970,7 +1021,8 @@
    ],
    "where": "body",
    "context": "**What is the number one attraction in Spain?** The Sagrada Família in Barcelona, with more than 4.8 million visitors in 2025, the most of any monument in the country. A ticket is €26 ($28) on the official site.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "37": {
    "kind": "u",
@@ -1076,7 +1128,8 @@
    ],
    "where": "body",
    "context": "**What is the cheapest city to visit in Spain?** Granada is one of the cheapest big names: dorm beds run about €15–25 ($16–27), and a free tapa comes with each drink in most bars.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "lu",
@@ -1098,7 +1151,8 @@
    ],
    "where": "body",
    "context": "**How much should you budget for sights in Spain?** The tickets in the table above cost about €165.27 ($177) in all, transport excluded, or about €135.27 ($145) if you use the free hours at the Prado and the Mezquita. <a href=\"/tools/trip-cost-radar.html?d=spain&n=9&t=1\" data-astro-reload>Add your days and beds on the Radar</a>.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "lu",
@@ -1120,11 +1174,12 @@
    ],
    "where": "body",
    "context": "**How much should you budget for sights in Spain?** The tickets in the table above cost about €165.27 ($177) in all, transport excluded, or about €135.27 ($145) if you use the free hours at the Prado and the Mezquita. <a href=\"/tools/trip-cost-radar.html?d=spain&n=9&t=1\" data-astro-reload>Add your days and beds on the Radar</a>.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",
-   "text": "28 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

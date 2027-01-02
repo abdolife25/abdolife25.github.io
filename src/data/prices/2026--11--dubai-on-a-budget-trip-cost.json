@@ -7,7 +7,7 @@
   "text": "about 3.67 dirhams (AED) per dollar",
   "date": "2026-11-17"
  },
- "checked": "2026-11-17",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "u",
@@ -175,7 +175,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "7": {
    "kind": "u",
@@ -212,7 +213,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "u",
@@ -249,7 +251,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "u",
@@ -286,7 +289,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "u",
@@ -324,7 +328,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "u",
@@ -361,7 +365,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "12": {
    "kind": "u",
@@ -533,7 +538,8 @@
    ],
    "where": "body",
    "context": "Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room \"tourism dirham\" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says",
-   "section": "What Dubai costs per day (2027)"
+   "section": "What Dubai costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "u",
@@ -557,7 +563,8 @@
    ],
    "where": "body",
    "context": "Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room \"tourism dirham\" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says",
-   "section": "What Dubai costs per day (2027)"
+   "section": "What Dubai costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "u",
@@ -581,7 +588,8 @@
    ],
    "where": "body",
    "context": "Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room \"tourism dirham\" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says",
-   "section": "What Dubai costs per day (2027)"
+   "section": "What Dubai costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -616,7 +624,7 @@
    "where": "body",
    "context": "Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room \"tourism dirham\" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says",
    "section": "What Dubai costs per day (2027)",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "lu",
@@ -639,7 +647,7 @@
    "where": "body",
    "context": "Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room \"tourism dirham\" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says",
    "section": "What Dubai costs per day (2027)",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "21": {
    "kind": "l",
@@ -662,7 +670,7 @@
    "where": "body",
    "context": "Cafeteria plates and shawarma in Karama, Satwa and Deira cost about $4–8, mall food courts about $9–13 and a sit-down restaurant meal about $20–35. A metro ride costs 3–7.5 AED (about $0.80–2), and a shared creek *abra* boat costs 1 AED (about $0.27). A hotel bill normally adds a per-room \"tourism dirham\" of about 7–20 AED a night, but Dubai exempted it in May 2026, so check what your booking says",
    "section": "What Dubai costs per day (2027)",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "22": {
    "kind": "u",
@@ -699,7 +707,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "23": {
    "kind": "u",
@@ -736,7 +745,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "u",
@@ -773,7 +783,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "u",
@@ -810,7 +821,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "u",
@@ -848,7 +860,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "u",
@@ -885,7 +897,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "28": {
    "kind": "u",
@@ -1074,7 +1087,7 @@
    "where": "body",
    "context": "Start in Deira and Bur Dubai, the cheapest parts of the city. Walk through the Al Fahidi Historic District (free), cross Dubai Creek on an *abra* for 1 AED, and browse the Gold and Spice Souks. Eat dinner at a Karama or Satwa cafeteria.",
    "section": "Days 1–2: Old Dubai",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "l",
@@ -1092,7 +1105,7 @@
    "context": "The Burj Khalifa observation deck (At the Top) costs from about 169 AED off-peak (about $46) and 240+ AED (about $65+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm, and the Dubai Frame is about $14. The Museum of the Future is 169 AED (about $46).",
    "section": "Days 3–4: Downtown and the big views",
    "source": "https://ticket.atthetop.ae/experiences/at-the-top-burj-khalifa/",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Official At the Top (Levels 124 & 125, Silver) adult ticket now AED 189; Headout's Dec 2026 check also shows AED 189 non-prime"
   },
   "35": {
@@ -1112,7 +1125,7 @@
    "context": "The Burj Khalifa observation deck (At the Top) costs from about 169 AED off-peak (about $46) and 240+ AED (about $65+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm, and the Dubai Frame is about $14. The Museum of the Future is 169 AED (about $46).",
    "section": "Days 3–4: Downtown and the big views",
    "source": "https://ticket.atthetop.ae/experiences/at-the-top-burj-khalifa/",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "AED 189 at 3.6725 AED/USD is about $51"
   },
   "36": {
@@ -1148,7 +1161,7 @@
    "where": "body",
    "context": "The Burj Khalifa observation deck (At the Top) costs from about 169 AED off-peak (about $46) and 240+ AED (about $65+) for sunset slots, so book a daytime slot. Dubai Mall is free to enter, the Dubai Fountain show is free to watch from the promenade after 6 pm, and the Dubai Frame is about $14. The Museum of the Future is 169 AED (about $46).",
    "section": "Days 3–4: Downtown and the big views",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "38": {
    "kind": "lu",
@@ -1174,25 +1187,28 @@
   },
   "39": {
    "kind": "lu",
-   "text": "150 AED (about $41)",
+   "text": "130 AED (about $35)",
    "tpl": "{0} AED (about ${1})",
    "parts": [
     {
      "side": "local",
-     "v": 150,
+     "v": 130,
      "dec": 0,
      "comma": false
     },
     {
      "side": "usd",
-     "v": 41,
+     "v": 35,
      "dec": 0,
      "comma": false
     }
    ],
    "where": "body",
    "context": "Public beaches such as Kite Beach and JBR are free, and the Marina and JBR promenades cost nothing to walk. A shared evening desert safari starts from about 150 AED (about $41), which is the biggest single treat on a tight budget.",
-   "section": "Days 5–6: Beach, marina and desert"
+   "section": "Days 5–6: Beach, marina and desert",
+   "source": "https://thedesertsafari.com/desert-safari-dubai-cost-per-person",
+   "checked": "2027-01-02",
+   "note": "Shared evening desert safari now from AED 130 per adult (Dec 2026); other operators list AED 125-135"
   },
   "40": {
    "kind": "u",
@@ -1276,7 +1292,8 @@
    ],
    "where": "body",
    "context": "**Is Dubai expensive?** It can be, but the expensive parts are hotels in peak season, alcohol (about 45–70 AED a drink) and big attractions. Food at local cafeterias, public transport and the free sights keep a day cheap.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "43": {
    "kind": "l",
@@ -1293,7 +1310,7 @@
    "where": "body",
    "context": "**Do I need a metro card?** Yes. A nol card costs 25 AED and includes 19 AED of credit, and metro fares are 3 AED for one zone and 5 AED for two.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "l",
@@ -1310,7 +1327,7 @@
    "where": "body",
    "context": "**Do I need a metro card?** Yes. A nol card costs 25 AED and includes 19 AED of credit, and metro fares are 3 AED for one zone and 5 AED for two.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "l",
@@ -1327,7 +1344,7 @@
    "where": "body",
    "context": "**Do I need a metro card?** Yes. A nol card costs 25 AED and includes 19 AED of credit, and metro fares are 3 AED for one zone and 5 AED for two.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "l",
@@ -1344,28 +1361,32 @@
    "where": "body",
    "context": "**Do I need a metro card?** Yes. A nol card costs 25 AED and includes 19 AED of credit, and metro fares are 3 AED for one zone and 5 AED for two.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "u",
-   "text": "$1,075",
+   "text": "$1,059",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 1075,
+     "v": 1059,
      "dec": 0,
-     "comma": true
+     "comma": true,
+     "imp": 3886.5299999999997
     }
    ],
    "where": "body",
    "context": "**Is 1,000 euros enough for 10 days in Dubai?** Yes, on a tight budget. Ten days cost about {{trip:n=9}} per person including a dorm bed, and 1,000 euros is about $1,075. It is not enough for mid-range hotels. If your hotel is already paid, plan about {{trip:n=9;only=spend}} for food, transport and sights, or {{trip:n=9;only=spend;s=mid}} in more comfort.",
    "section": "Frequently asked questions",
-   "native": "USD"
+   "native": "USD",
+   "source": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
+   "checked": "2027-01-02",
+   "note": "ECB 31 Dec 2026: EUR 1 = USD 1.0585, so 1,000 euros is about $1,059"
   },
   "checked": {
    "kind": "checked",
-   "text": "17 November 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

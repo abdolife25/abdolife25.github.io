@@ -7,7 +7,7 @@
   "text": "about €1 = $1.06 (the ECB reference rate on 31 December was 1.0585)",
   "date": "2026-12-31"
  },
- "checked": "2026-12-29",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "l",
@@ -23,7 +23,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in the Basque Country and northern Spain are San Sebastián's La Concha bay, the island chapel of Gaztelugatxe, Bilbao and its Guggenheim (€15, $16.06), and the coast west to Santander and the Picos de Europa. Buses link the cities for under €10 ($10.70). Plan four days for the Basque Country and seven for the whole north.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "2": {
    "kind": "u",
@@ -40,7 +41,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in the Basque Country and northern Spain are San Sebastián's La Concha bay, the island chapel of Gaztelugatxe, Bilbao and its Guggenheim (€15, $16.06), and the coast west to Santander and the Picos de Europa. Buses link the cities for under €10 ($10.70). Plan four days for the Basque Country and seven for the whole north.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "3": {
    "kind": "lu",
@@ -62,11 +64,12 @@
    ],
    "where": "body",
    "context": "**The best things to do in the Basque Country and northern Spain are San Sebastián's La Concha bay, the island chapel of Gaztelugatxe, Bilbao and its Guggenheim (€15, $16.06), and the coast west to Santander and the Picos de Europa. Buses link the cities for under €10 ($10.70). Plan four days for the Basque Country and seven for the whole north.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "4": {
    "kind": "lu",
-   "text": "€2–3.50 ($2.12–3.70)",
+   "text": "€2–4.00 ($2.12–4.23)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -77,7 +80,7 @@
     },
     {
      "side": "local",
-     "v": 3.5,
+     "v": 4,
      "dec": 2,
      "comma": false
     },
@@ -89,7 +92,7 @@
     },
     {
      "side": "usd",
-     "v": 3.7,
+     "v": 4.23,
      "dec": 2,
      "comma": false
     }
@@ -111,7 +114,10 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "source": "https://doeatbetterexperience.com/blog/pintxos-bilbao-guide/",
+   "checked": "2027-01-02",
+   "note": "Bilbao pintxos guide (modified Aug 2026): pintxos usually €2-4 each (tortilla €2.50, made-to-order ~€4-4.50)"
   },
   "5": {
    "kind": "lu",
@@ -148,7 +154,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "6": {
    "kind": "lu",
@@ -185,7 +192,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "7": {
    "kind": "lu",
@@ -222,7 +230,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "lu",
@@ -259,7 +268,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "lu",
@@ -296,7 +306,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
@@ -367,11 +378,12 @@
    ],
    "where": "body",
    "context": "**1. San Sebastián.** A round bay with a city beach that people elsewhere fly long distances for. Walk it end to end, climb Monte Urgull for free, and eat standing up in the old town. The old funicular up Monte Igueldo costs a few euros and has the postcard view. A dorm bed is about €25–35 ($27–37), and much more in August.",
-   "section": "The best things to do in the Basque Country and northern Spain, ranked by value"
+   "section": "The best things to do in the Basque Country and northern Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "12": {
    "kind": "lu",
-   "text": "€2–3.50 ($2.12–3.70)",
+   "text": "€2–4.00 ($2.12–4.23)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -382,7 +394,7 @@
     },
     {
      "side": "local",
-     "v": 3.5,
+     "v": 4,
      "dec": 2,
      "comma": false
     },
@@ -394,14 +406,17 @@
     },
     {
      "side": "usd",
-     "v": 3.7,
+     "v": 4.23,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**3. Bilbao's old town.** Seven medieval streets full of bars. Pintxos, small bites on bread, cost €2–3.50 ($2.14–3.75) each, so four of them and a drink is a real lunch. Plaza Nueva has the most choice under one set of arches.",
-   "section": "The best things to do in the Basque Country and northern Spain, ranked by value"
+   "section": "The best things to do in the Basque Country and northern Spain, ranked by value",
+   "source": "https://doeatbetterexperience.com/blog/pintxos-bilbao-guide/",
+   "checked": "2027-01-02",
+   "note": "Bilbao pintxos usually €2-4 each (guide modified Aug 2026)"
   },
   "13": {
    "kind": "lu",
@@ -423,7 +438,8 @@
    ],
    "where": "body",
    "context": "**4. The Guggenheim.** The building is the masterpiece, and walking around it is free, with the giant flower *Puppy* and the steel spider. Inside, Richard Serra's rusted steel curves are the reason to pay. The ticket is €15 ($16.06) now and moves between €12 ($12.84) and €18 ($19.27) through the year with the exhibitions.",
-   "section": "The best things to do in the Basque Country and northern Spain, ranked by value"
+   "section": "The best things to do in the Basque Country and northern Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "14": {
    "kind": "lu",
@@ -489,7 +505,8 @@
    ],
    "where": "body",
    "context": "**5. The Lakes of Covadonga.** Two glacier lakes with cows, clouds and the Picos de Europa behind them. In high season private cars are kept out by day and a €9 ($9.63) bus runs from Cangas de Onís. In winter, snow can close the road.",
-   "section": "The best things to do in the Basque Country and northern Spain, ranked by value"
+   "section": "The best things to do in the Basque Country and northern Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "lu",
@@ -511,7 +528,8 @@
    ],
    "where": "body",
    "context": "**7. The Vizcaya Bridge.** The oldest transporter bridge in the world, from 1893, and a UNESCO site. A hanging gondola carries people and cars across the river for €0.60 ($0.64). Take that. The walkway on top is €11 ($11.77).",
-   "section": "The best things to do in the Basque Country and northern Spain, ranked by value"
+   "section": "The best things to do in the Basque Country and northern Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "lu",
@@ -533,7 +551,8 @@
    ],
    "where": "body",
    "context": "**7. The Vizcaya Bridge.** The oldest transporter bridge in the world, from 1893, and a UNESCO site. A hanging gondola carries people and cars across the river for €0.60 ($0.64). Take that. The walkway on top is €11 ($11.77).",
-   "section": "The best things to do in the Basque Country and northern Spain, ranked by value"
+   "section": "The best things to do in the Basque Country and northern Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -555,7 +574,8 @@
    ],
    "where": "body",
    "context": "**8. Santillana del Mar and Altamira.** A stone village that looks medieval because it is. Two kilometres away, the Altamira museum shows an exact copy of the painted cave for €3 ($3.21). It is free on Saturdays from 14:00 and all day Sunday. The real cave is closed to normal visits.",
-   "section": "The best things to do in the Basque Country and northern Spain, ranked by value"
+   "section": "The best things to do in the Basque Country and northern Spain, ranked by value",
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "lu",
@@ -648,7 +668,8 @@
    ],
    "where": "body",
    "context": "- **Day 5:** Santander, back through Bilbao (Bilbao–Santander from €7.90, $8.46), and its beaches.",
-   "section": "A 7-day northern Spain itinerary by bus"
+   "section": "A 7-day northern Spain itinerary by bus",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "u",
@@ -665,7 +686,8 @@
    ],
    "where": "body",
    "context": "- **Day 5:** Santander, back through Bilbao (Bilbao–Santander from €7.90, $8.46), and its beaches.",
-   "section": "A 7-day northern Spain itinerary by bus"
+   "section": "A 7-day northern Spain itinerary by bus",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -687,7 +709,8 @@
    ],
    "where": "body",
    "context": "- **The walkway on the Vizcaya Bridge.** The gondola does the fun part for €0.60 ($0.64).",
-   "section": "What is not worth your money"
+   "section": "What is not worth your money",
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "l",
@@ -755,7 +778,8 @@
    ],
    "where": "body",
    "context": "## A one-day route for about €31 ($33)",
-   "section": "A one-day route for about "
+   "section": "A one-day route for about ",
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "l",
@@ -771,7 +795,8 @@
    ],
    "where": "body",
    "context": "Bilbao. Morning: walk around the Guggenheim for free, then go in (€15, $16.06). Lunch: four pintxos and a drink in Plaza Nueva (about €13, $14). Afternoon: the metro to Portugalete (about €2.25, $2.41) and the gondola across under the Vizcaya Bridge (€0.60, $0.64). Evening: the river path and the old town.",
-   "section": "A one-day route for about €31 ($33)"
+   "section": "A one-day route for about €31 ($33)",
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "u",
@@ -788,7 +813,8 @@
    ],
    "where": "body",
    "context": "Bilbao. Morning: walk around the Guggenheim for free, then go in (€15, $16.06). Lunch: four pintxos and a drink in Plaza Nueva (about €13, $14). Afternoon: the metro to Portugalete (about €2.25, $2.41) and the gondola across under the Vizcaya Bridge (€0.60, $0.64). Evening: the river path and the old town.",
-   "section": "A one-day route for about €31 ($33)"
+   "section": "A one-day route for about €31 ($33)",
+   "checked": "2027-01-02"
   },
   "32": {
    "kind": "l",
@@ -870,7 +896,8 @@
    ],
    "where": "body",
    "context": "Bilbao. Morning: walk around the Guggenheim for free, then go in (€15, $16.06). Lunch: four pintxos and a drink in Plaza Nueva (about €13, $14). Afternoon: the metro to Portugalete (about €2.25, $2.41) and the gondola across under the Vizcaya Bridge (€0.60, $0.64). Evening: the river path and the old town.",
-   "section": "A one-day route for about €31 ($33)"
+   "section": "A one-day route for about €31 ($33)",
+   "checked": "2027-01-02"
   },
   "37": {
    "kind": "u",
@@ -887,7 +914,8 @@
    ],
    "where": "body",
    "context": "Bilbao. Morning: walk around the Guggenheim for free, then go in (€15, $16.06). Lunch: four pintxos and a drink in Plaza Nueva (about €13, $14). Afternoon: the metro to Portugalete (about €2.25, $2.41) and the gondola across under the Vizcaya Bridge (€0.60, $0.64). Evening: the river path and the old town.",
-   "section": "A one-day route for about €31 ($33)"
+   "section": "A one-day route for about €31 ($33)",
+   "checked": "2027-01-02"
   },
   "38": {
    "kind": "u",
@@ -915,7 +943,7 @@
   },
   "39": {
    "kind": "lu",
-   "text": "€2–3.50 ($2.12–3.70)",
+   "text": "€2–4.00 ($2.12–4.23)",
    "tpl": "€{0}–{1} (${2}–{3})",
    "parts": [
     {
@@ -926,7 +954,7 @@
     },
     {
      "side": "local",
-     "v": 3.5,
+     "v": 4,
      "dec": 2,
      "comma": false
     },
@@ -938,14 +966,17 @@
     },
     {
      "side": "usd",
-     "v": 3.7,
+     "v": 4.23,
      "dec": 2,
      "comma": false
     }
    ],
    "where": "body",
    "context": "**How much is a pintxo?** Usually €2–3.50 ($2.14–3.75), and up to €5 ($5.35) for hot dishes made to order. <a href=\"/tools/trip-cost-radar.html?d=spain&n=4&t=2\" data-astro-reload>Price a four-day trip to Spain</a>.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "source": "https://doeatbetterexperience.com/blog/pintxos-bilbao-guide/",
+   "checked": "2027-01-02",
+   "note": "Bilbao pintxos usually €2-4 each (guide modified Aug 2026)"
   },
   "40": {
    "kind": "lu",
@@ -971,7 +1002,7 @@
   },
   "checked": {
    "kind": "checked",
-   "text": "29 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

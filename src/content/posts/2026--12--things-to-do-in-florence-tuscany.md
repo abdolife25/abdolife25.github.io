@@ -3,7 +3,7 @@ title: "Things to Do in Florence and Tuscany: What Is Worth Your Money and What 
 seoTitle: "Things to Do in Florence and Tuscany on a Budget (2027)"
 description: "Things to do in Florence and Tuscany ranked by value: 2027 ticket prices, free sights, day trips by train and bus, and what to skip."
 pubDate: "2026-12-29T08:10:00Z"
-updatedDate: "2027-01-01T12:00:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Budget Travel", "Italy", "Europe"]
 path: "/things-to-do-in-florence-tuscany.html"
 heroImage: "/images/tuscany-florence-duomo-dome.jpg"

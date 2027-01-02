@@ -3,7 +3,7 @@ title: "Nepal Trip Cost 2027: 7 Days for About {{p:1}} (Flights Excluded)"
 seoTitle: "Nepal Trip Cost 2027: 7 Days for About {{p:2}}"
 description: "What Nepal really costs: 7 days from about {{p:3}} (flights excluded), with Kathmandu and Pokhara prices, heritage fees, buses, trek permits and visa."
 pubDate: "2024-10-18T19:20:00Z"
-updatedDate: "2027-01-01T12:00:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Budget Travel", "Nepal", "Asia"]
 path: "/nepal-trip-cost.html"
 heroImage: "/images/nepal-pokhara-phewa-lake.jpg"

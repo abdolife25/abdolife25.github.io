@@ -3,7 +3,7 @@ title: "Best Things to Do in Indonesia 2027: A Budget List with Real Prices"
 seoTitle: "Best Things to Do in Indonesia 2027: Budget List, Real Prices"
 description: "The best things to do in Indonesia in 2027 with checked prices: Bali temples and rice terraces, Bromo, Ijen, Komodo, Borobudur and Prambanan."
 pubDate: "2024-09-27T18:23:00Z"
-updatedDate: "2026-12-30T07:48:00Z"
+updatedDate: "2027-01-02T12:00:00Z"
 labels: ["Budget Travel", "Indonesia", "Asia"]
 path: "/best-things-to-do-in-indonesia.html"
 heroImage: "/images/indonesia-mount-bromo.jpg"

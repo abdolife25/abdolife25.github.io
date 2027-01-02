@@ -73,7 +73,8 @@
    ],
    "where": "body",
    "context": "**The best budget area in Milan is Porta Romana and the Navigli, with well-rated dorms from €20 ($21). On Lake Como, stay in Como town, where dorms start at €7 ($7.49) and the train from Milan costs €5.40 ($5.78). Bellagio and Varenna are better as day trips: we found no hostel in either.**",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "4": {
    "kind": "lu",
@@ -625,7 +626,8 @@
    ],
    "where": "body",
    "context": "**Cheaper still:** MEININGER Milano Lambrate has private rooms from €18.67 ($20) per person and a 9.3 rating, and Bovisa Urban Garden has dorms from €17.96 ($19). Both are 4–5 km out, so add metro or train tickets at €2.20 ($2.35) each. Below about €15 ($16) the ratings drop fast: read recent reviews first.",
-   "section": "Centrale and Loreto: best for the lakes"
+   "section": "Centrale and Loreto: best for the lakes",
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "lu",
@@ -669,7 +671,8 @@
    ],
    "where": "body",
    "context": "Como is the only lake town here with a hostel, frequent trains and year-round life. Trenord trains from Milano Centrale to Como San Giovanni take about 40 minutes and cost from €5.40 ($5.78).",
-   "section": "Como town: the lake for the price of Milan"
+   "section": "Como town: the lake for the price of Milan",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -835,7 +838,8 @@
    ],
    "where": "body",
    "context": "These are the two villages in most photos of the lake, and both are priced for it. Take the direct train from Milano Centrale to Varenna (about 64 minutes, €7.40–7.70 ($7.92–8.24)), then the 15-minute ferry to Bellagio for €5.50 ($5.89). That is under €27 ($29) return from Milan, less than one extra night's bed in either village.",
-   "section": "Bellagio and Varenna: visit, don't sleep"
+   "section": "Bellagio and Varenna: visit, don't sleep",
+   "checked": "2027-01-02"
   },
   "33": {
    "kind": "lu",
@@ -945,7 +949,8 @@
    ],
    "where": "body",
    "context": "Garda is the biggest lake and the easiest to combine with Verona or Venice. Meet Gardalake Hostel in Peschiera has dorms from €24 ($26) and private rooms from €26.25 ($28), rated 7.8 from 2,080 reviews, and Verona is about 20 minutes away by train. Sirmione's castle village has no hostel in our search. Day-trip instead: the train from Milan to Desenzano is €10 ($11) (about 83 minutes), then bus LN",
-   "section": "Lake Garda"
+   "section": "Lake Garda",
+   "checked": "2027-01-02"
   },
   "38": {
    "kind": "lu",
@@ -1025,7 +1030,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "lu",
@@ -1109,7 +1115,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "43": {
    "kind": "lu",
@@ -1167,7 +1174,8 @@
    ],
    "where": "body",
    "context": "From 1 January 2027 Milan charges €2.80 ($3.00) per person per night in youth hostels (it was €3 ($3.21)), €4.80 ($5.14) in three-star hotels and B&Bs (it was €7 ($7.49)) and €5 ($5.35) in four- and five-star hotels. You usually pay it at the property, on top of the price you booked. The lake towns set their own rates, so check your booking.",
-   "section": "The tourist tax gets cheaper in 2027"
+   "section": "The tourist tax gets cheaper in 2027",
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "lu",
@@ -1189,7 +1197,8 @@
    ],
    "where": "body",
    "context": "From 1 January 2027 Milan charges €2.80 ($3.00) per person per night in youth hostels (it was €3 ($3.21)), €4.80 ($5.14) in three-star hotels and B&Bs (it was €7 ($7.49)) and €5 ($5.35) in four- and five-star hotels. You usually pay it at the property, on top of the price you booked. The lake towns set their own rates, so check your booking.",
-   "section": "The tourist tax gets cheaper in 2027"
+   "section": "The tourist tax gets cheaper in 2027",
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "lu",
@@ -1211,7 +1220,8 @@
    ],
    "where": "body",
    "context": "From 1 January 2027 Milan charges €2.80 ($3.00) per person per night in youth hostels (it was €3 ($3.21)), €4.80 ($5.14) in three-star hotels and B&Bs (it was €7 ($7.49)) and €5 ($5.35) in four- and five-star hotels. You usually pay it at the property, on top of the price you booked. The lake towns set their own rates, so check your booking.",
-   "section": "The tourist tax gets cheaper in 2027"
+   "section": "The tourist tax gets cheaper in 2027",
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "lu",
@@ -1233,7 +1243,8 @@
    ],
    "where": "body",
    "context": "From 1 January 2027 Milan charges €2.80 ($3.00) per person per night in youth hostels (it was €3 ($3.21)), €4.80 ($5.14) in three-star hotels and B&Bs (it was €7 ($7.49)) and €5 ($5.35) in four- and five-star hotels. You usually pay it at the property, on top of the price you booked. The lake towns set their own rates, so check your booking.",
-   "section": "The tourist tax gets cheaper in 2027"
+   "section": "The tourist tax gets cheaper in 2027",
+   "checked": "2027-01-02"
   },
   "48": {
    "kind": "lu",
@@ -1255,7 +1266,8 @@
    ],
    "where": "body",
    "context": "From 1 January 2027 Milan charges €2.80 ($3.00) per person per night in youth hostels (it was €3 ($3.21)), €4.80 ($5.14) in three-star hotels and B&Bs (it was €7 ($7.49)) and €5 ($5.35) in four- and five-star hotels. You usually pay it at the property, on top of the price you booked. The lake towns set their own rates, so check your booking.",
-   "section": "The tourist tax gets cheaper in 2027"
+   "section": "The tourist tax gets cheaper in 2027",
+   "checked": "2027-01-02"
   },
   "49": {
    "kind": "lu",
@@ -1365,7 +1377,8 @@
    ],
    "where": "body",
    "context": "- **Compare the total, not the bed.** A €7 ($7.49) dorm with a €10.80 ($12) return train costs more than a good bed in Milan if you only want one day at the lake.",
-   "section": "How to save on Milan and lake beds"
+   "section": "How to save on Milan and lake beds",
+   "checked": "2027-01-02"
   },
   "54": {
    "kind": "lu",
@@ -1453,7 +1466,8 @@
    ],
    "where": "body",
    "context": "**Can you do Lake Como as a day trip from Milan?** Yes. Milan to Como is about 40 minutes and €5.40 ($5.78) each way; Milan to Varenna is about 64 minutes, and Bellagio is 15 minutes further by ferry.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "58": {
    "kind": "lu",
@@ -1475,7 +1489,8 @@
    ],
    "where": "body",
    "context": "**How much is the tourist tax in Milan in 2027?** €2.80 ($3.00) per person per night in youth hostels and €4.80 ($5.14) in three-star hotels and B&Bs, from 1 January 2027.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "59": {
    "kind": "lu",
@@ -1497,7 +1512,8 @@
    ],
    "where": "body",
    "context": "**How much is the tourist tax in Milan in 2027?** €2.80 ($3.00) per person per night in youth hostels and €4.80 ($5.14) in three-star hotels and B&Bs, from 1 January 2027.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",

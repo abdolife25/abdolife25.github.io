@@ -7,7 +7,7 @@
   "text": "about €1 = $1.06 (the ECB reference rate on 31 December was 1.0585)",
   "date": "2026-12-31"
  },
- "checked": "2026-11-23",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "u",
@@ -212,7 +212,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "u",
@@ -249,7 +250,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "u",
@@ -286,7 +288,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "u",
@@ -399,7 +402,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "13": {
    "kind": "u",
@@ -532,7 +535,8 @@
    ],
    "where": "body",
    "context": "Food is kind to a budget. A gyro or souvlaki pita is about €3.50 ($3.85), a lunch special about €10–12 ($11–13), a Greek main about €8–12 ($9–13) and a seafood dinner about €15–20 ($17–22). A sit-down meal with a starter, a main and a glass of wine runs about €20 ($22) in Athens and about €35 ($38) on islands such as Santorini.",
-   "section": "What Greece costs per day (2027)"
+   "section": "What Greece costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "lu",
@@ -566,7 +570,8 @@
    ],
    "where": "body",
    "context": "Food is kind to a budget. A gyro or souvlaki pita is about €3.50 ($3.85), a lunch special about €10–12 ($11–13), a Greek main about €8–12 ($9–13) and a seafood dinner about €15–20 ($17–22). A sit-down meal with a starter, a main and a glass of wine runs about €20 ($22) in Athens and about €35 ($38) on islands such as Santorini.",
-   "section": "What Greece costs per day (2027)"
+   "section": "What Greece costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "lu",
@@ -600,7 +605,8 @@
    ],
    "where": "body",
    "context": "Food is kind to a budget. A gyro or souvlaki pita is about €3.50 ($3.85), a lunch special about €10–12 ($11–13), a Greek main about €8–12 ($9–13) and a seafood dinner about €15–20 ($17–22). A sit-down meal with a starter, a main and a glass of wine runs about €20 ($22) in Athens and about €35 ($38) on islands such as Santorini.",
-   "section": "What Greece costs per day (2027)"
+   "section": "What Greece costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -634,7 +640,8 @@
    ],
    "where": "body",
    "context": "Food is kind to a budget. A gyro or souvlaki pita is about €3.50 ($3.85), a lunch special about €10–12 ($11–13), a Greek main about €8–12 ($9–13) and a seafood dinner about €15–20 ($17–22). A sit-down meal with a starter, a main and a glass of wine runs about €20 ($22) in Athens and about €35 ($38) on islands such as Santorini.",
-   "section": "What Greece costs per day (2027)"
+   "section": "What Greece costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "lu",
@@ -656,7 +663,8 @@
    ],
    "where": "body",
    "context": "Food is kind to a budget. A gyro or souvlaki pita is about €3.50 ($3.85), a lunch special about €10–12 ($11–13), a Greek main about €8–12 ($9–13) and a seafood dinner about €15–20 ($17–22). A sit-down meal with a starter, a main and a glass of wine runs about €20 ($22) in Athens and about €35 ($38) on islands such as Santorini.",
-   "section": "What Greece costs per day (2027)"
+   "section": "What Greece costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "21": {
    "kind": "lu",
@@ -678,7 +686,8 @@
    ],
    "where": "body",
    "context": "Food is kind to a budget. A gyro or souvlaki pita is about €3.50 ($3.85), a lunch special about €10–12 ($11–13), a Greek main about €8–12 ($9–13) and a seafood dinner about €15–20 ($17–22). A sit-down meal with a starter, a main and a glass of wine runs about €20 ($22) in Athens and about €35 ($38) on islands such as Santorini.",
-   "section": "What Greece costs per day (2027)"
+   "section": "What Greece costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "22": {
    "kind": "lu",
@@ -700,7 +709,8 @@
    ],
    "where": "body",
    "context": "Dorms are the big difference between the mainland and the islands. One guide puts a dorm bed at about €20 ($22) in Athens and about €40 ($44) on most islands, while another gives €15–25 on the mainland. Mid-range hotel rooms run about €75–100 ($83–110) in Athens and €100–120 ($110–132) on the islands, which is why the sums above split a double between two people.",
-   "section": "What Greece costs per day (2027)"
+   "section": "What Greece costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "23": {
    "kind": "lu",
@@ -722,7 +732,8 @@
    ],
    "where": "body",
    "context": "Dorms are the big difference between the mainland and the islands. One guide puts a dorm bed at about €20 ($22) in Athens and about €40 ($44) on most islands, while another gives €15–25 on the mainland. Mid-range hotel rooms run about €75–100 ($83–110) in Athens and €100–120 ($110–132) on the islands, which is why the sums above split a double between two people.",
-   "section": "What Greece costs per day (2027)"
+   "section": "What Greece costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "l",
@@ -744,7 +755,8 @@
    ],
    "where": "body",
    "context": "Dorms are the big difference between the mainland and the islands. One guide puts a dorm bed at about €20 ($22) in Athens and about €40 ($44) on most islands, while another gives €15–25 on the mainland. Mid-range hotel rooms run about €75–100 ($83–110) in Athens and €100–120 ($110–132) on the islands, which is why the sums above split a double between two people.",
-   "section": "What Greece costs per day (2027)"
+   "section": "What Greece costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "lu",
@@ -778,7 +790,8 @@
    ],
    "where": "body",
    "context": "Dorms are the big difference between the mainland and the islands. One guide puts a dorm bed at about €20 ($22) in Athens and about €40 ($44) on most islands, while another gives €15–25 on the mainland. Mid-range hotel rooms run about €75–100 ($83–110) in Athens and €100–120 ($110–132) on the islands, which is why the sums above split a double between two people.",
-   "section": "What Greece costs per day (2027)"
+   "section": "What Greece costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -812,7 +825,8 @@
    ],
    "where": "body",
    "context": "Dorms are the big difference between the mainland and the islands. One guide puts a dorm bed at about €20 ($22) in Athens and about €40 ($44) on most islands, while another gives €15–25 on the mainland. Mid-range hotel rooms run about €75–100 ($83–110) in Athens and €100–120 ($110–132) on the islands, which is why the sums above split a double between two people.",
-   "section": "What Greece costs per day (2027)"
+   "section": "What Greece costs per day (2027)",
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "lu",
@@ -835,7 +849,7 @@
    "where": "body",
    "context": "One extra to know about: since January 2025 Greece charges a climate resilience fee per night on the bill. In summer (April to October) it is about €2 ($2.20) for a 1–2 star hotel or furnished room, €5 ($5.50) for a 3-star hotel and €8 ($8.80) for a short-term rental, and in winter it drops to €0.50–2. Ask whether it is already in your price.",
    "section": "What Greece costs per day (2027)",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "28": {
    "kind": "lu",
@@ -858,7 +872,7 @@
    "where": "body",
    "context": "One extra to know about: since January 2025 Greece charges a climate resilience fee per night on the bill. In summer (April to October) it is about €2 ($2.20) for a 1–2 star hotel or furnished room, €5 ($5.50) for a 3-star hotel and €8 ($8.80) for a short-term rental, and in winter it drops to €0.50–2. Ask whether it is already in your price.",
    "section": "What Greece costs per day (2027)",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "lu",
@@ -881,7 +895,7 @@
    "where": "body",
    "context": "One extra to know about: since January 2025 Greece charges a climate resilience fee per night on the bill. In summer (April to October) it is about €2 ($2.20) for a 1–2 star hotel or furnished room, €5 ($5.50) for a 3-star hotel and €8 ($8.80) for a short-term rental, and in winter it drops to €0.50–2. Ask whether it is already in your price.",
    "section": "What Greece costs per day (2027)",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "l",
@@ -904,7 +918,7 @@
    "where": "body",
    "context": "One extra to know about: since January 2025 Greece charges a climate resilience fee per night on the bill. In summer (April to October) it is about €2 ($2.20) for a 1–2 star hotel or furnished room, €5 ($5.50) for a 3-star hotel and €8 ($8.80) for a short-term rental, and in winter it drops to €0.50–2. Ask whether it is already in your price.",
    "section": "What Greece costs per day (2027)",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "u",
@@ -978,7 +992,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "33": {
    "kind": "u",
@@ -1015,7 +1030,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "u",
@@ -1052,7 +1068,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "35": {
    "kind": "u",
@@ -1165,7 +1182,7 @@
     ],
     "total": false
    },
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "38": {
    "kind": "u",
@@ -1298,7 +1315,8 @@
    ],
    "where": "body",
    "context": "The low end assumes Athens dorms at €15–25 and island dorms at €25–50 a night, slow ferries at about €43 ($47) a ride and the Acropolis plus one or two other sights. Mid-range assumes a shared double, faster ferries at €60–90 a ride, two days of car or ATV hire and a boat excursion. In July and August expect the high end or more on the islands. As a check, one backpacker guide puts a day at €60–95",
-   "section": "What 7 days costs in Greece"
+   "section": "What 7 days costs in Greece",
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "l",
@@ -1343,7 +1361,7 @@
    "where": "body",
    "context": "The low end assumes Athens dorms at €15–25 and island dorms at €25–50 a night, slow ferries at about €43 ($47) a ride and the Acropolis plus one or two other sights. Mid-range assumes a shared double, faster ferries at €60–90 a ride, two days of car or ATV hire and a boat excursion. In July and August expect the high end or more on the islands. As a check, one backpacker guide puts a day at €60–95",
    "section": "What 7 days costs in Greece",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "l",
@@ -1366,7 +1384,7 @@
    "where": "body",
    "context": "The low end assumes Athens dorms at €15–25 and island dorms at €25–50 a night, slow ferries at about €43 ($47) a ride and the Acropolis plus one or two other sights. Mid-range assumes a shared double, faster ferries at €60–90 a ride, two days of car or ATV hire and a boat excursion. In July and August expect the high end or more on the islands. As a check, one backpacker guide puts a day at €60–95",
    "section": "What 7 days costs in Greece",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "45": {
    "kind": "lu",
@@ -1400,7 +1418,8 @@
    ],
    "where": "body",
    "context": "The low end assumes Athens dorms at €15–25 and island dorms at €25–50 a night, slow ferries at about €43 ($47) a ride and the Acropolis plus one or two other sights. Mid-range assumes a shared double, faster ferries at €60–90 a ride, two days of car or ATV hire and a boat excursion. In July and August expect the high end or more on the islands. As a check, one backpacker guide puts a day at €60–95",
-   "section": "What 7 days costs in Greece"
+   "section": "What 7 days costs in Greece",
+   "checked": "2027-01-02"
   },
   "46": {
    "kind": "lu",
@@ -1434,7 +1453,8 @@
    ],
    "where": "body",
    "context": "The low end assumes Athens dorms at €15–25 and island dorms at €25–50 a night, slow ferries at about €43 ($47) a ride and the Acropolis plus one or two other sights. Mid-range assumes a shared double, faster ferries at €60–90 a ride, two days of car or ATV hire and a boat excursion. In July and August expect the high end or more on the islands. As a check, one backpacker guide puts a day at €60–95",
-   "section": "What 7 days costs in Greece"
+   "section": "What 7 days costs in Greece",
+   "checked": "2027-01-02"
   },
   "47": {
    "kind": "lu",
@@ -1457,7 +1477,7 @@
    "where": "body",
    "context": "From Athens airport the metro is about €9 ($10) one way. A 90-minute ticket on all city transport is €1.20 ($1.30), a 24-hour pass is €4.10 ($4.50) and a three-day tourist ticket is €20 ($22) and includes one round trip to the airport, which is the best value if you arrive and leave by metro. The Acropolis costs €30 ($33), up from €20 since 1 April 2025. Most other historic sites are about €15 ($1",
    "section": "Days 1–3: Athens",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "48": {
    "kind": "lu",
@@ -1480,7 +1500,7 @@
    "where": "body",
    "context": "From Athens airport the metro is about €9 ($10) one way. A 90-minute ticket on all city transport is €1.20 ($1.30), a 24-hour pass is €4.10 ($4.50) and a three-day tourist ticket is €20 ($22) and includes one round trip to the airport, which is the best value if you arrive and leave by metro. The Acropolis costs €30 ($33), up from €20 since 1 April 2025. Most other historic sites are about €15 ($1",
    "section": "Days 1–3: Athens",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "49": {
    "kind": "lu",
@@ -1503,7 +1523,7 @@
    "where": "body",
    "context": "From Athens airport the metro is about €9 ($10) one way. A 90-minute ticket on all city transport is €1.20 ($1.30), a 24-hour pass is €4.10 ($4.50) and a three-day tourist ticket is €20 ($22) and includes one round trip to the airport, which is the best value if you arrive and leave by metro. The Acropolis costs €30 ($33), up from €20 since 1 April 2025. Most other historic sites are about €15 ($1",
    "section": "Days 1–3: Athens",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "50": {
    "kind": "lu",
@@ -1526,7 +1546,7 @@
    "where": "body",
    "context": "From Athens airport the metro is about €9 ($10) one way. A 90-minute ticket on all city transport is €1.20 ($1.30), a 24-hour pass is €4.10 ($4.50) and a three-day tourist ticket is €20 ($22) and includes one round trip to the airport, which is the best value if you arrive and leave by metro. The Acropolis costs €30 ($33), up from €20 since 1 April 2025. Most other historic sites are about €15 ($1",
    "section": "Days 1–3: Athens",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "51": {
    "kind": "lu",
@@ -1549,7 +1569,7 @@
    "where": "body",
    "context": "From Athens airport the metro is about €9 ($10) one way. A 90-minute ticket on all city transport is €1.20 ($1.30), a 24-hour pass is €4.10 ($4.50) and a three-day tourist ticket is €20 ($22) and includes one round trip to the airport, which is the best value if you arrive and leave by metro. The Acropolis costs €30 ($33), up from €20 since 1 April 2025. Most other historic sites are about €15 ($1",
    "section": "Days 1–3: Athens",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "52": {
    "kind": "l",
@@ -1566,7 +1586,7 @@
    "where": "body",
    "context": "From Athens airport the metro is about €9 ($10) one way. A 90-minute ticket on all city transport is €1.20 ($1.30), a 24-hour pass is €4.10 ($4.50) and a three-day tourist ticket is €20 ($22) and includes one round trip to the airport, which is the best value if you arrive and leave by metro. The Acropolis costs €30 ($33), up from €20 since 1 April 2025. Most other historic sites are about €15 ($1",
    "section": "Days 1–3: Athens",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "lu",
@@ -1589,7 +1609,7 @@
    "where": "body",
    "context": "From Athens airport the metro is about €9 ($10) one way. A 90-minute ticket on all city transport is €1.20 ($1.30), a 24-hour pass is €4.10 ($4.50) and a three-day tourist ticket is €20 ($22) and includes one round trip to the airport, which is the best value if you arrive and leave by metro. The Acropolis costs €30 ($33), up from €20 since 1 April 2025. Most other historic sites are about €15 ($1",
    "section": "Days 1–3: Athens",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "54": {
    "kind": "lu",
@@ -1613,7 +1633,7 @@
    "context": "From Athens airport the metro is about €9 ($10) one way. A 90-minute ticket on all city transport is €1.20 ($1.30), a 24-hour pass is €4.10 ($4.50) and a three-day tourist ticket is €20 ($22) and includes one round trip to the airport, which is the best value if you arrive and leave by metro. The Acropolis costs €30 ($33), up from €20 since 1 April 2025. Most other historic sites are about €15 ($1",
    "section": "Days 1–3: Athens",
    "source": "https://www.artvisitguide.com/national-archaeological-museum-athens-tickets-guide/",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "National Archaeological Museum is EUR 20 year-round since 1 Jan 2026 (was 12); Acropolis Museum also EUR 20 (artvisitguide.com/acropolis-museum-tickets-guide). 'Most museums about EUR 10' no longer fits the main Athens museums; sentence may need rewording."
   },
   "55": {
@@ -1637,7 +1657,7 @@
    "where": "body",
    "context": "Take a ferry from Piraeus. The cheapest Piraeus to Mykonos sailings listed start at about €43 ($47), with the highest fares near €90 ($99), and slow boats take about 4.5 hours against about 2.5 hours for a high-speed one. Another guide puts a longer Athens to Milos crossing at about €70 ($77), and general ferry fares at about €25–70 ($28–77). Overnight boats can save up to half. On Mykonos, local ",
    "section": "Days 4–6: one island",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "56": {
    "kind": "lu",
@@ -1660,7 +1680,7 @@
    "where": "body",
    "context": "Take a ferry from Piraeus. The cheapest Piraeus to Mykonos sailings listed start at about €43 ($47), with the highest fares near €90 ($99), and slow boats take about 4.5 hours against about 2.5 hours for a high-speed one. Another guide puts a longer Athens to Milos crossing at about €70 ($77), and general ferry fares at about €25–70 ($28–77). Overnight boats can save up to half. On Mykonos, local ",
    "section": "Days 4–6: one island",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "57": {
    "kind": "lu",
@@ -1682,7 +1702,8 @@
    ],
    "where": "body",
    "context": "Take a ferry from Piraeus. The cheapest Piraeus to Mykonos sailings listed start at about €43 ($47), with the highest fares near €90 ($99), and slow boats take about 4.5 hours against about 2.5 hours for a high-speed one. Another guide puts a longer Athens to Milos crossing at about €70 ($77), and general ferry fares at about €25–70 ($28–77). Overnight boats can save up to half. On Mykonos, local ",
-   "section": "Days 4–6: one island"
+   "section": "Days 4–6: one island",
+   "checked": "2027-01-02"
   },
   "58": {
    "kind": "lu",
@@ -1716,7 +1737,8 @@
    ],
    "where": "body",
    "context": "Take a ferry from Piraeus. The cheapest Piraeus to Mykonos sailings listed start at about €43 ($47), with the highest fares near €90 ($99), and slow boats take about 4.5 hours against about 2.5 hours for a high-speed one. Another guide puts a longer Athens to Milos crossing at about €70 ($77), and general ferry fares at about €25–70 ($28–77). Overnight boats can save up to half. On Mykonos, local ",
-   "section": "Days 4–6: one island"
+   "section": "Days 4–6: one island",
+   "checked": "2027-01-02"
   },
   "59": {
    "kind": "lu",
@@ -1784,7 +1806,18 @@
    ],
    "where": "body",
    "context": "Take a ferry from Piraeus. The cheapest Piraeus to Mykonos sailings listed start at about €43 ($47), with the highest fares near €90 ($99), and slow boats take about 4.5 hours against about 2.5 hours for a high-speed one. Another guide puts a longer Athens to Milos crossing at about €70 ($77), and general ferry fares at about €25–70 ($28–77). Overnight boats can save up to half. On Mykonos, local ",
-   "section": "Days 4–6: one island"
+   "section": "Days 4–6: one island",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      40,
+      90
+     ],
+     "source": "https://riderly.com/rental-locations/greece/mykonos/",
+     "note": "Mykonos quad listings now about €39–88/day (most 450cc €70–88); season of listing not stated"
+    }
+   ]
   },
   "61": {
    "kind": "lu",
@@ -1818,7 +1851,8 @@
    ],
    "where": "body",
    "context": "Take a ferry from Piraeus. The cheapest Piraeus to Mykonos sailings listed start at about €43 ($47), with the highest fares near €90 ($99), and slow boats take about 4.5 hours against about 2.5 hours for a high-speed one. Another guide puts a longer Athens to Milos crossing at about €70 ($77), and general ferry fares at about €25–70 ($28–77). Overnight boats can save up to half. On Mykonos, local ",
-   "section": "Days 4–6: one island"
+   "section": "Days 4–6: one island",
+   "checked": "2027-01-02"
   },
   "63": {
    "kind": "lu",
@@ -1842,7 +1876,7 @@
    "context": "April, May, September and October are the best balance of weather and price. On Mykonos, prices from June to August can triple against spring and autumn, and in winter many businesses close. Some state sites charge about half price from November to March: for example the Acropolis of Lindos on Rhodes is about €6 ($6.60) in winter against €12 ($13) in summer. Ferries run less often outside summer, ",
    "section": "Cheapest time to go",
    "source": "https://departly.pages.dev/to/greece/lindos-acropolis/",
-   "checked": "2026-12-15",
+   "checked": "2027-01-02",
    "note": "Lindos is EUR 20 full / EUR 10 reduced, one price for all seasons (checked against the official source 25 Oct 2026)."
   },
   "64": {
@@ -1928,7 +1962,7 @@
    "where": "body",
    "context": "**How much is the Acropolis ticket?** €30 ($33) for a full-price adult ticket since 1 April 2025. Check the official site for the current rate and free-entry days.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "67": {
    "kind": "lu",
@@ -1951,7 +1985,7 @@
    "where": "body",
    "context": "**How much is the ferry from Athens to the islands?** From about €43 ($47) on the cheapest Piraeus to Mykonos sailings, and up to about €70–90 ($77–99) on faster or longer routes. Overnight boats can save up to half.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "68": {
    "kind": "lu",
@@ -1986,7 +2020,7 @@
    "where": "body",
    "context": "**How much is the ferry from Athens to the islands?** From about €43 ($47) on the cheapest Piraeus to Mykonos sailings, and up to about €70–90 ($77–99) on faster or longer routes. Overnight boats can save up to half.",
    "section": "Frequently asked questions",
-   "checked": "2026-12-15"
+   "checked": "2027-01-02"
   },
   "69": {
    "kind": "u",
@@ -2011,7 +2045,8 @@
    "where": "body",
    "context": "**How much should I budget for food in Greece?** For 7 days, about $166–264 per person on a tight budget and $303–415 at mid-range. A gyro is about €3.50 ($3.76), a lunch special €10–12 ($11–13) and a sit-down dinner with wine about €20 ($22) in Athens or €35 ($38) on Santorini. Set souvenir money aside separately.",
    "section": "Frequently asked questions",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "70": {
    "kind": "u",
@@ -2036,7 +2071,8 @@
    "where": "body",
    "context": "**How much should I budget for food in Greece?** For 7 days, about $166–264 per person on a tight budget and $303–415 at mid-range. A gyro is about €3.50 ($3.76), a lunch special €10–12 ($11–13) and a sit-down dinner with wine about €20 ($22) in Athens or €35 ($38) on Santorini. Set souvenir money aside separately.",
    "section": "Frequently asked questions",
-   "native": "USD"
+   "native": "USD",
+   "checked": "2027-01-02"
   },
   "71": {
    "kind": "lu",
@@ -2058,7 +2094,8 @@
    ],
    "where": "body",
    "context": "**How much should I budget for food in Greece?** For 7 days, about $166–264 per person on a tight budget and $303–415 at mid-range. A gyro is about €3.50 ($3.76), a lunch special €10–12 ($11–13) and a sit-down dinner with wine about €20 ($22) in Athens or €35 ($38) on Santorini. Set souvenir money aside separately.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "72": {
    "kind": "lu",
@@ -2092,7 +2129,8 @@
    ],
    "where": "body",
    "context": "**How much should I budget for food in Greece?** For 7 days, about $166–264 per person on a tight budget and $303–415 at mid-range. A gyro is about €3.50 ($3.76), a lunch special €10–12 ($11–13) and a sit-down dinner with wine about €20 ($22) in Athens or €35 ($38) on Santorini. Set souvenir money aside separately.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "73": {
    "kind": "lu",
@@ -2114,7 +2152,8 @@
    ],
    "where": "body",
    "context": "**How much should I budget for food in Greece?** For 7 days, about $166–264 per person on a tight budget and $303–415 at mid-range. A gyro is about €3.50 ($3.76), a lunch special €10–12 ($11–13) and a sit-down dinner with wine about €20 ($22) in Athens or €35 ($38) on Santorini. Set souvenir money aside separately.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "74": {
    "kind": "lu",
@@ -2136,11 +2175,12 @@
    ],
    "where": "body",
    "context": "**How much should I budget for food in Greece?** For 7 days, about $166–264 per person on a tight budget and $303–415 at mid-range. A gyro is about €3.50 ($3.76), a lunch special €10–12 ($11–13) and a sit-down dinner with wine about €20 ($22) in Athens or €35 ($38) on Santorini. Set souvenir money aside separately.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",
-   "text": "23 November 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",

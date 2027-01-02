@@ -304,7 +304,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
@@ -341,7 +342,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "lu",
@@ -631,7 +633,8 @@
    ],
    "where": "body",
    "context": "**7. Cabo de São Vicente and Sagres.** The south-western corner of Europe. The cape is free and best at sunset. The Sagres fortress is €10 ($11), and most of what you get for it is the wind and the view. Buses run from Lagos, but the last one back leaves before a summer sunset, so this is the day to [compare a one-day car](/go/getrentacar.html?s=things-to-do-in-algarve-car).",
-   "section": "The best things to do in the Algarve, ranked by value"
+   "section": "The best things to do in the Algarve, ranked by value",
+   "checked": "2027-01-02"
   },
   "22": {
    "kind": "lu",
@@ -653,7 +656,8 @@
    ],
    "where": "body",
    "context": "**8. Silves Castle.** The old Moorish capital, inland and slower. The red castle is €2.80 ($2.99), or €3.90 ($4.16) with the archaeology museum. The train from Lagos is about €3.30 ($3.52), but the station is outside the town.",
-   "section": "The best things to do in the Algarve, ranked by value"
+   "section": "The best things to do in the Algarve, ranked by value",
+   "checked": "2027-01-02"
   },
   "23": {
    "kind": "lu",
@@ -675,7 +679,8 @@
    ],
    "where": "body",
    "context": "**8. Silves Castle.** The old Moorish capital, inland and slower. The red castle is €2.80 ($2.99), or €3.90 ($4.16) with the archaeology museum. The train from Lagos is about €3.30 ($3.52), but the station is outside the town.",
-   "section": "The best things to do in the Algarve, ranked by value"
+   "section": "The best things to do in the Algarve, ranked by value",
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "lu",
@@ -697,7 +702,8 @@
    ],
    "where": "body",
    "context": "**8. Silves Castle.** The old Moorish capital, inland and slower. The red castle is €2.80 ($2.99), or €3.90 ($4.16) with the archaeology museum. The train from Lagos is about €3.30 ($3.52), but the station is outside the town.",
-   "section": "The best things to do in the Algarve, ranked by value"
+   "section": "The best things to do in the Algarve, ranked by value",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "lu",
@@ -732,7 +738,8 @@
      "Note"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -767,7 +774,8 @@
      "Note"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "27": {
    "kind": "lu",
@@ -802,7 +810,8 @@
      "Note"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "28": {
    "kind": "lu",
@@ -872,7 +881,8 @@
      "Note"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "30": {
    "kind": "lu",
@@ -921,7 +931,8 @@
      "side": "usd",
      "v": 18,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 16.882386043894204
     }
    ],
    "where": "body",
@@ -953,7 +964,8 @@
      "side": "usd",
      "v": 16,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 15.006565372350403
     }
    ],
    "where": "body",
@@ -969,7 +981,8 @@
      "side": "usd",
      "v": 25,
      "dec": 0,
-     "comma": false
+     "comma": false,
+     "imp": 23.447758394297505
     }
    ],
    "where": "body",

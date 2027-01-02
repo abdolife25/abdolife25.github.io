@@ -7,7 +7,7 @@
   "text": "about 5.05 lei to $1 (the ECB reference rate on 31 December)",
   "date": "2026-12-31"
  },
- "checked": "2026-12-12",
+ "checked": "2027-01-02",
  "items": {
   "1": {
    "kind": "lu",
@@ -29,7 +29,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Bucharest cost little: the Old Town, Calea Victoriei and the big parks are free, a metro ride is 5 lei ($1) and the one big ticket, the Palace of the Parliament tour, is 85 lei ($17).** The money traps are airport taxis, Old Town bars with imported drinks and tours you could do yourself by metro. This guide ranks what is worth paying for, with prices in US dollars.",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "2": {
    "kind": "lu",
@@ -51,7 +52,8 @@
    ],
    "where": "body",
    "context": "**The best things to do in Bucharest cost little: the Old Town, Calea Victoriei and the big parks are free, a metro ride is 5 lei ($1) and the one big ticket, the Palace of the Parliament tour, is 85 lei ($17).** The money traps are airport taxis, Old Town bars with imported drinks and tours you could do yourself by metro. This guide ranks what is worth paying for, with prices in US dollars.",
-   "section": ""
+   "section": "",
+   "checked": "2027-01-02"
   },
   "3": {
    "kind": "lu",
@@ -87,7 +89,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "4": {
    "kind": "lu",
@@ -135,7 +138,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "5": {
    "kind": "lu",
@@ -183,19 +187,20 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "6": {
    "kind": "u",
-   "text": "$33",
+   "text": "$35",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 33,
+     "v": 35,
      "dec": 0,
      "comma": false,
-     "imp": 167.28
+     "imp": 176.869
     }
    ],
    "where": "body",
@@ -214,7 +219,10 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "source": "https://www.tiqets.com/en/ceausescu-mansion-tickets-l165841/",
+   "checked": "2027-01-02",
+   "note": "Tiqets Ceausescu Mansion guided tour now from $34.70"
   },
   "7": {
    "kind": "lu",
@@ -262,7 +270,8 @@
      "Time"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "8": {
    "kind": "lu",
@@ -284,7 +293,8 @@
    ],
    "where": "body",
    "context": "**1. The Old Town and Calea Victoriei.** The best things here are free. Walk the lanes of the Old Town (Lipscani), step into the courtyard of Stavropoleos Monastery, then follow Calea Victoriei, the city's grand old avenue, past the Romanian Athenaeum (the round concert hall) to Revolution Square, where Ceaușescu gave his last speech in December 1989. A coffee on the way is about 10.50 lei ($2.10)",
-   "section": "The best things to do in Bucharest, ranked by value"
+   "section": "The best things to do in Bucharest, ranked by value",
+   "checked": "2027-01-02"
   },
   "9": {
    "kind": "lu",
@@ -306,7 +316,8 @@
    ],
    "where": "body",
    "context": "**2. The Palace of the Parliament.** One of the largest administrative buildings in the world. The standard tour is 85 lei ($17) for adults and 55 lei ($11) for students, on the visitor office's price list. It is not sold online. You book by phone at least one day ahead (Monday to Friday, so a Monday visit is booked on Friday), pay at the desk on the day and show a passport or ID card. A driver's ",
-   "section": "The best things to do in Bucharest, ranked by value"
+   "section": "The best things to do in Bucharest, ranked by value",
+   "checked": "2027-01-02"
   },
   "10": {
    "kind": "lu",
@@ -328,7 +339,8 @@
    ],
    "where": "body",
    "context": "**2. The Palace of the Parliament.** One of the largest administrative buildings in the world. The standard tour is 85 lei ($17) for adults and 55 lei ($11) for students, on the visitor office's price list. It is not sold online. You book by phone at least one day ahead (Monday to Friday, so a Monday visit is booked on Friday), pay at the desk on the day and show a passport or ID card. A driver's ",
-   "section": "The best things to do in Bucharest, ranked by value"
+   "section": "The best things to do in Bucharest, ranked by value",
+   "checked": "2027-01-02"
   },
   "11": {
    "kind": "lu",
@@ -350,7 +362,8 @@
    ],
    "where": "body",
    "context": "**3. The National Village Museum.** Old farmhouses, churches and mills from all over Romania, set up in the open air beside King Michael I Park. Sources differ: a 2024 article lists 30 lei ($6) for adults, while bucharest.ro's 2026 guide and WhichMuseum list 40 lei ($8). Budget for 40 lei. It is open Wednesday to Sunday.",
-   "section": "The best things to do in Bucharest, ranked by value"
+   "section": "The best things to do in Bucharest, ranked by value",
+   "checked": "2027-01-02"
   },
   "12": {
    "kind": "lu",
@@ -372,7 +385,8 @@
    ],
    "where": "body",
    "context": "**3. The National Village Museum.** Old farmhouses, churches and mills from all over Romania, set up in the open air beside King Michael I Park. Sources differ: a 2024 article lists 30 lei ($6) for adults, while bucharest.ro's 2026 guide and WhichMuseum list 40 lei ($8). Budget for 40 lei. It is open Wednesday to Sunday.",
-   "section": "The best things to do in Bucharest, ranked by value"
+   "section": "The best things to do in Bucharest, ranked by value",
+   "checked": "2027-01-02"
   },
   "13": {
    "kind": "l",
@@ -388,7 +402,8 @@
    ],
    "where": "body",
    "context": "**3. The National Village Museum.** Old farmhouses, churches and mills from all over Romania, set up in the open air beside King Michael I Park. Sources differ: a 2024 article lists 30 lei ($6) for adults, while bucharest.ro's 2026 guide and WhichMuseum list 40 lei ($8). Budget for 40 lei. It is open Wednesday to Sunday.",
-   "section": "The best things to do in Bucharest, ranked by value"
+   "section": "The best things to do in Bucharest, ranked by value",
+   "checked": "2027-01-02"
   },
   "14": {
    "kind": "lu",
@@ -422,24 +437,28 @@
    ],
    "where": "body",
    "context": "**5. The National Museum of Art of Romania.** It sits in the former royal palace on Revolution Square. Bucharest.ro lists 32–120 lei ($7–24) depending on which galleries and tours you choose. It is closed on Mondays and Tuesdays.",
-   "section": "The best things to do in Bucharest, ranked by value"
+   "section": "The best things to do in Bucharest, ranked by value",
+   "checked": "2027-01-02"
   },
   "15": {
    "kind": "u",
-   "text": "$33",
+   "text": "$35",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 33,
+     "v": 35,
      "dec": 0,
      "comma": false,
-     "imp": 167.28
+     "imp": 176.869
     }
    ],
    "where": "body",
    "context": "**6. The Ceaușescu Mansion.** The private home of Romania's last communist leader, seen only on a guided tour. Tiqets sells the 45-minute English tour from $34. It is the most expensive ticket in this list, so pick it only if the communist years interest you.",
-   "section": "The best things to do in Bucharest, ranked by value"
+   "section": "The best things to do in Bucharest, ranked by value",
+   "source": "https://www.tiqets.com/en/ceausescu-mansion-tickets-l165841/",
+   "checked": "2027-01-02",
+   "note": "Tiqets Ceausescu Mansion guided tour now from $34.70"
   },
   "16": {
    "kind": "lu",
@@ -461,7 +480,8 @@
    ],
    "where": "body",
    "context": "**7. Therme București.** A large thermal spa just north of the city. In April 2026 Bugetul reported weekday prices in the family Galaxy zone of 71 lei ($14) for three hours and 141 lei ($29) for a full day. Weekends cost about 10 lei more, and the other zones cost more again.",
-   "section": "The best things to do in Bucharest, ranked by value"
+   "section": "The best things to do in Bucharest, ranked by value",
+   "checked": "2027-01-02"
   },
   "17": {
    "kind": "lu",
@@ -483,7 +503,8 @@
    ],
    "where": "body",
    "context": "**7. Therme București.** A large thermal spa just north of the city. In April 2026 Bugetul reported weekday prices in the family Galaxy zone of 71 lei ($14) for three hours and 141 lei ($29) for a full day. Weekends cost about 10 lei more, and the other zones cost more again.",
-   "section": "The best things to do in Bucharest, ranked by value"
+   "section": "The best things to do in Bucharest, ranked by value",
+   "checked": "2027-01-02"
   },
   "18": {
    "kind": "l",
@@ -499,7 +520,8 @@
    ],
    "where": "body",
    "context": "**7. Therme București.** A large thermal spa just north of the city. In April 2026 Bugetul reported weekday prices in the family Galaxy zone of 71 lei ($14) for three hours and 141 lei ($29) for a full day. Weekends cost about 10 lei more, and the other zones cost more again.",
-   "section": "The best things to do in Bucharest, ranked by value"
+   "section": "The best things to do in Bucharest, ranked by value",
+   "checked": "2027-01-02"
   },
   "19": {
    "kind": "lu",
@@ -521,7 +543,8 @@
    ],
    "where": "body",
    "context": "- **Unlicensed airport taxis.** Bus 100 runs from the airport to the centre for 3 lei ($0.60), according to Playtech in January 2026. It runs day and night and takes about 45 minutes.",
-   "section": "What to skip or pay for carefully"
+   "section": "What to skip or pay for carefully",
+   "checked": "2027-01-02"
   },
   "20": {
    "kind": "lu",
@@ -543,48 +566,55 @@
    ],
    "where": "body",
    "context": "- **Imported drinks in Old Town bars.** A local beer is about 8.50 lei ($1.70) on ViaTravelers' list. Imported beer and wine in the busiest bars cost several times more.",
-   "section": "What to skip or pay for carefully"
+   "section": "What to skip or pay for carefully",
+   "checked": "2027-01-02"
   },
   "21": {
    "kind": "u",
-   "text": "$59",
+   "text": "$62",
    "tpl": "${0}",
    "parts": [
     {
      "side": "usd",
-     "v": 59,
+     "v": 62,
      "dec": 0,
      "comma": false,
-     "imp": 300.12
+     "imp": 313.31080000000003
     }
    ],
    "where": "body",
    "context": "- **The Romanian Athenaeum guided tour.** TourScanner lists a one-hour English tour at about $61. Seeing it from outside is free, and a concert ticket gives you the hall with music.",
-   "section": "What to skip or pay for carefully"
+   "section": "What to skip or pay for carefully",
+   "source": "https://tourscanner.com/p/the-romanian-athenaeum-guided-tour-in-english-a8df4d9r",
+   "checked": "2027-01-02",
+   "note": "TourScanner lists the 1-hour English Athenaeum tour at $62.31"
   },
   "22": {
    "kind": "u",
-   "text": "$36–50",
+   "text": "$37–51",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 36,
+     "v": 37,
      "dec": 0,
      "comma": false,
-     "imp": 182.04
+     "imp": 186.9758
     },
     {
      "side": "usd",
-     "v": 50,
+     "v": 51,
      "dec": 0,
      "comma": false,
-     "imp": 250.92000000000002
+     "imp": 257.7234
     }
    ],
    "where": "body",
    "context": "## A one-day route in Bucharest for about $37–51",
-   "section": "A one-day route in Bucharest for about "
+   "section": "A one-day route in Bucharest for about ",
+   "source": "derived from items 23, 24, 25, 26",
+   "checked": "2027-01-02",
+   "note": "85 + 30-60 + 60-100 + 12 lei = 187-257 lei at 5.05 lei/$"
   },
   "23": {
    "kind": "lu",
@@ -606,7 +636,8 @@
    ],
    "where": "body",
    "context": "Morning: walk the Old Town and Stavropoleos (free), then the Palace of the Parliament tour at 85 lei ($17). Lunch: a *meniul zilei* (weekday set lunch) at 30–60 lei ($6–12), on bucharest.ro's 2026 figures. Afternoon: walk Calea Victoriei to the Athenaeum and Revolution Square, then rest in Cișmigiu Gardens (all free). Evening: a casual dinner at 60–100 lei ($12–20). A 24-hour metro pass is 9 lei (",
-   "section": "A one-day route in Bucharest for about $37–51"
+   "section": "A one-day route in Bucharest for about $37–51",
+   "checked": "2027-01-02"
   },
   "24": {
    "kind": "lu",
@@ -640,7 +671,8 @@
    ],
    "where": "body",
    "context": "Morning: walk the Old Town and Stavropoleos (free), then the Palace of the Parliament tour at 85 lei ($17). Lunch: a *meniul zilei* (weekday set lunch) at 30–60 lei ($6–12), on bucharest.ro's 2026 figures. Afternoon: walk Calea Victoriei to the Athenaeum and Revolution Square, then rest in Cișmigiu Gardens (all free). Evening: a casual dinner at 60–100 lei ($12–20). A 24-hour metro pass is 9 lei (",
-   "section": "A one-day route in Bucharest for about $37–51"
+   "section": "A one-day route in Bucharest for about $37–51",
+   "checked": "2027-01-02"
   },
   "25": {
    "kind": "lu",
@@ -674,7 +706,8 @@
    ],
    "where": "body",
    "context": "Morning: walk the Old Town and Stavropoleos (free), then the Palace of the Parliament tour at 85 lei ($17). Lunch: a *meniul zilei* (weekday set lunch) at 30–60 lei ($6–12), on bucharest.ro's 2026 figures. Afternoon: walk Calea Victoriei to the Athenaeum and Revolution Square, then rest in Cișmigiu Gardens (all free). Evening: a casual dinner at 60–100 lei ($12–20). A 24-hour metro pass is 9 lei (",
-   "section": "A one-day route in Bucharest for about $37–51"
+   "section": "A one-day route in Bucharest for about $37–51",
+   "checked": "2027-01-02"
   },
   "26": {
    "kind": "lu",
@@ -696,31 +729,44 @@
    ],
    "where": "body",
    "context": "Morning: walk the Old Town and Stavropoleos (free), then the Palace of the Parliament tour at 85 lei ($17). Lunch: a *meniul zilei* (weekday set lunch) at 30–60 lei ($6–12), on bucharest.ro's 2026 figures. Afternoon: walk Calea Victoriei to the Athenaeum and Revolution Square, then rest in Cișmigiu Gardens (all free). Evening: a casual dinner at 60–100 lei ($12–20). A 24-hour metro pass is 9 lei (",
-   "section": "A one-day route in Bucharest for about $37–51"
+   "section": "A one-day route in Bucharest for about $37–51",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      12
+     ],
+     "source": "https://economedia.ro/oficial-calatoria-cu-metroul-se-scumpeste-de-la-1-ianuarie-2025-au-fost-aprobate-noile-tarife.html",
+     "note": "+33%: official 2025 Metrorex tariff set the 24h pass at 12 lei (was 8); Stirile ProTV (8 May 2026) confirms 12 lei in April 2026, and the planned 2026 rise was cancelled in June 2026 (euronews.ro), so 12 lei still applies. The 9 lei figure had no source found."
+    }
+   ]
   },
   "27": {
    "kind": "u",
-   "text": "$36–50",
+   "text": "$37–51",
    "tpl": "${0}–{1}",
    "parts": [
     {
      "side": "usd",
-     "v": 36,
+     "v": 37,
      "dec": 0,
      "comma": false,
-     "imp": 182.04
+     "imp": 186.9758
     },
     {
      "side": "usd",
-     "v": 50,
+     "v": 51,
      "dec": 0,
      "comma": false,
-     "imp": 250.92000000000002
+     "imp": 257.7234
     }
    ],
    "where": "body",
    "context": "Morning: walk the Old Town and Stavropoleos (free), then the Palace of the Parliament tour at 85 lei ($17). Lunch: a *meniul zilei* (weekday set lunch) at 30–60 lei ($6–12), on bucharest.ro's 2026 figures. Afternoon: walk Calea Victoriei to the Athenaeum and Revolution Square, then rest in Cișmigiu Gardens (all free). Evening: a casual dinner at 60–100 lei ($12–20). A 24-hour metro pass is 9 lei (",
-   "section": "A one-day route in Bucharest for about $37–51"
+   "section": "A one-day route in Bucharest for about $37–51",
+   "source": "derived from items 23, 24, 25, 26",
+   "checked": "2027-01-02",
+   "note": "85 + 30-60 + 60-100 + 12 lei = 187-257 lei at 5.05 lei/$"
   },
   "28": {
    "kind": "lu",
@@ -742,7 +788,8 @@
    ],
    "where": "body",
    "context": "The metro single fare is 5 lei ($1) and a 24-hour pass 9 lei ($2). A planned rise to 7 lei was cancelled in June 2026, according to Le Petit Journal, but some guides, including bucharest.ro, still show 7 lei ($1.40), so check at the machine. Buses and trams cost 3 lei ($0.60) for a 90-minute trip, 8 lei ($1.60) for 24 hours and 20 lei ($4) for 72 hours on the TPBI ticket list. Bolt and Uber rides ",
-   "section": "Getting around Bucharest"
+   "section": "Getting around Bucharest",
+   "checked": "2027-01-02"
   },
   "29": {
    "kind": "lu",
@@ -764,7 +811,17 @@
    ],
    "where": "body",
    "context": "The metro single fare is 5 lei ($1) and a 24-hour pass 9 lei ($2). A planned rise to 7 lei was cancelled in June 2026, according to Le Petit Journal, but some guides, including bucharest.ro, still show 7 lei ($1.40), so check at the machine. Buses and trams cost 3 lei ($0.60) for a 90-minute trip, 8 lei ($1.60) for 24 hours and 20 lei ($4) for 72 hours on the TPBI ticket list. Bolt and Uber rides ",
-   "section": "Getting around Bucharest"
+   "section": "Getting around Bucharest",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      12
+     ],
+     "source": "https://economedia.ro/oficial-calatoria-cu-metroul-se-scumpeste-de-la-1-ianuarie-2025-au-fost-aprobate-noile-tarife.html",
+     "note": "+33%: 24h metro pass is 12 lei (2025 official tariff; ProTV April 2026 'un abonament de 24 de ore costă 12 lei' at https://stirileprotv.ro/divers/cat-costa-biletul-la-metrou-in-2026-preturile-abonamentelor-metrorex-cresc.html; 2026 rise cancelled)"
+    }
+   ]
   },
   "30": {
    "kind": "l",
@@ -780,7 +837,8 @@
    ],
    "where": "body",
    "context": "The metro single fare is 5 lei ($1) and a 24-hour pass 9 lei ($2). A planned rise to 7 lei was cancelled in June 2026, according to Le Petit Journal, but some guides, including bucharest.ro, still show 7 lei ($1.40), so check at the machine. Buses and trams cost 3 lei ($0.60) for a 90-minute trip, 8 lei ($1.60) for 24 hours and 20 lei ($4) for 72 hours on the TPBI ticket list. Bolt and Uber rides ",
-   "section": "Getting around Bucharest"
+   "section": "Getting around Bucharest",
+   "checked": "2027-01-02"
   },
   "31": {
    "kind": "lu",
@@ -802,7 +860,8 @@
    ],
    "where": "body",
    "context": "The metro single fare is 5 lei ($1) and a 24-hour pass 9 lei ($2). A planned rise to 7 lei was cancelled in June 2026, according to Le Petit Journal, but some guides, including bucharest.ro, still show 7 lei ($1.40), so check at the machine. Buses and trams cost 3 lei ($0.60) for a 90-minute trip, 8 lei ($1.60) for 24 hours and 20 lei ($4) for 72 hours on the TPBI ticket list. Bolt and Uber rides ",
-   "section": "Getting around Bucharest"
+   "section": "Getting around Bucharest",
+   "checked": "2027-01-02"
   },
   "32": {
    "kind": "lu",
@@ -824,7 +883,8 @@
    ],
    "where": "body",
    "context": "The metro single fare is 5 lei ($1) and a 24-hour pass 9 lei ($2). A planned rise to 7 lei was cancelled in June 2026, according to Le Petit Journal, but some guides, including bucharest.ro, still show 7 lei ($1.40), so check at the machine. Buses and trams cost 3 lei ($0.60) for a 90-minute trip, 8 lei ($1.60) for 24 hours and 20 lei ($4) for 72 hours on the TPBI ticket list. Bolt and Uber rides ",
-   "section": "Getting around Bucharest"
+   "section": "Getting around Bucharest",
+   "checked": "2027-01-02"
   },
   "33": {
    "kind": "lu",
@@ -846,7 +906,8 @@
    ],
    "where": "body",
    "context": "The metro single fare is 5 lei ($1) and a 24-hour pass 9 lei ($2). A planned rise to 7 lei was cancelled in June 2026, according to Le Petit Journal, but some guides, including bucharest.ro, still show 7 lei ($1.40), so check at the machine. Buses and trams cost 3 lei ($0.60) for a 90-minute trip, 8 lei ($1.60) for 24 hours and 20 lei ($4) for 72 hours on the TPBI ticket list. Bolt and Uber rides ",
-   "section": "Getting around Bucharest"
+   "section": "Getting around Bucharest",
+   "checked": "2027-01-02"
   },
   "34": {
    "kind": "lu",
@@ -868,7 +929,8 @@
    ],
    "where": "body",
    "context": "The metro single fare is 5 lei ($1) and a 24-hour pass 9 lei ($2). A planned rise to 7 lei was cancelled in June 2026, according to Le Petit Journal, but some guides, including bucharest.ro, still show 7 lei ($1.40), so check at the machine. Buses and trams cost 3 lei ($0.60) for a 90-minute trip, 8 lei ($1.60) for 24 hours and 20 lei ($4) for 72 hours on the TPBI ticket list. Bolt and Uber rides ",
-   "section": "Getting around Bucharest"
+   "section": "Getting around Bucharest",
+   "checked": "2027-01-02"
   },
   "35": {
    "kind": "lu",
@@ -932,7 +994,17 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      22
+     ],
+     "source": "derived from item 46",
+     "note": "hostel dorm column follows T5 Social price; see item 46 caveat (possible holiday-date pricing)"
+    }
+   ]
   },
   "37": {
    "kind": "u",
@@ -962,7 +1034,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "38": {
    "kind": "u",
@@ -992,7 +1065,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "39": {
    "kind": "u",
@@ -1022,7 +1096,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "40": {
    "kind": "u",
@@ -1052,7 +1127,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "41": {
    "kind": "u",
@@ -1082,7 +1158,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "42": {
    "kind": "u",
@@ -1112,7 +1189,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "43": {
    "kind": "u",
@@ -1142,7 +1220,8 @@
      "Mid-range"
     ],
     "total": false
-   }
+   },
+   "checked": "2027-01-02"
   },
   "44": {
    "kind": "u",
@@ -1219,7 +1298,17 @@
    ],
    "where": "body",
    "context": "Beds are cheap. Hostelz lists dorm beds from $11.86 at T5 Social and $13.49 at Hostel Tina, both well rated. Its cheapest listing is $5.64, but that hostel has low reviews. Bucharest.ro and ViaTravelers put simple hotels from about 150 lei ($30) a night for the room. For food, ViaTravelers gives 33 lei ($7) for a meal in a cheap restaurant. The mid-range column uses a set lunch, a sit-down dinner ",
-   "section": "What Bucharest costs per day"
+   "section": "What Bucharest costs per day",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      22.25
+     ],
+     "source": "https://www.hostelz.com/en/youth-hostels-in-bucharest",
+     "note": "+93%: Hostelz now lists T5 Social dorms from $22.25 (rating 9.5). Checked 2 Jan, just after New Year, so this may be holiday-date pricing; review before applying."
+    }
+   ]
   },
   "47": {
    "kind": "u",
@@ -1275,7 +1364,8 @@
    ],
    "where": "body",
    "context": "Beds are cheap. Hostelz lists dorm beds from $11.86 at T5 Social and $13.49 at Hostel Tina, both well rated. Its cheapest listing is $5.64, but that hostel has low reviews. Bucharest.ro and ViaTravelers put simple hotels from about 150 lei ($30) a night for the room. For food, ViaTravelers gives 33 lei ($7) for a meal in a cheap restaurant. The mid-range column uses a set lunch, a sit-down dinner ",
-   "section": "What Bucharest costs per day"
+   "section": "What Bucharest costs per day",
+   "checked": "2027-01-02"
   },
   "50": {
    "kind": "lu",
@@ -1297,7 +1387,8 @@
    ],
    "where": "body",
    "context": "Beds are cheap. Hostelz lists dorm beds from $11.86 at T5 Social and $13.49 at Hostel Tina, both well rated. Its cheapest listing is $5.64, but that hostel has low reviews. Bucharest.ro and ViaTravelers put simple hotels from about 150 lei ($30) a night for the room. For food, ViaTravelers gives 33 lei ($7) for a meal in a cheap restaurant. The mid-range column uses a set lunch, a sit-down dinner ",
-   "section": "What Bucharest costs per day"
+   "section": "What Bucharest costs per day",
+   "checked": "2027-01-02"
   },
   "51": {
    "kind": "lu",
@@ -1331,7 +1422,8 @@
    ],
    "where": "body",
    "context": "Other sources give similar ranges. ViaTravelers puts a budget day at 150–300 lei ($31–61), and bucharest.ro puts a low day without the bed at 120–180 lei ($24–37). For a full week across Romania, see our [Romania itinerary with real costs](/romania-trip-cost.html).",
-   "section": "What Bucharest costs per day"
+   "section": "What Bucharest costs per day",
+   "checked": "2027-01-02"
   },
   "52": {
    "kind": "lu",
@@ -1365,7 +1457,8 @@
    ],
    "where": "body",
    "context": "Other sources give similar ranges. ViaTravelers puts a budget day at 150–300 lei ($31–61), and bucharest.ro puts a low day without the bed at 120–180 lei ($24–37). For a full week across Romania, see our [Romania itinerary with real costs](/romania-trip-cost.html).",
-   "section": "What Bucharest costs per day"
+   "section": "What Bucharest costs per day",
+   "checked": "2027-01-02"
   },
   "53": {
    "kind": "lu",
@@ -1387,7 +1480,8 @@
    ],
    "where": "body",
    "context": "**How much is the Palace of the Parliament tour?** 85 lei ($17) for adults and 55 lei ($11) for students. Book by phone at least one day ahead and pay on the day.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "54": {
    "kind": "lu",
@@ -1409,7 +1503,8 @@
    ],
    "where": "body",
    "context": "**How much is the Palace of the Parliament tour?** 85 lei ($17) for adults and 55 lei ($11) for students. Book by phone at least one day ahead and pay on the day.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "55": {
    "kind": "lu",
@@ -1431,7 +1526,8 @@
    ],
    "where": "body",
    "context": "**How do I get from Bucharest airport to the city?** Bus 100 runs day and night to the centre for 3 lei ($0.60) and takes about 45 minutes.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "56": {
    "kind": "u",
@@ -1448,7 +1544,17 @@
    ],
    "where": "body",
    "context": "**How much does a day in Bucharest cost?** About $37 on a tight budget and $88 at mid-range, including a bed.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "flags": [
+    {
+     "date": "2027-01-02",
+     "vals": [
+      47
+     ],
+     "source": "derived from items 36, 38, 40, 42",
+     "note": "22 + 15 + 2 + 8; only the bed changed (item 46 caveat)"
+    }
+   ]
   },
   "57": {
    "kind": "u",
@@ -1465,11 +1571,12 @@
    ],
    "where": "body",
    "context": "**How much does a day in Bucharest cost?** About $37 on a tight budget and $88 at mid-range, including a bed.",
-   "section": "Frequently asked questions"
+   "section": "Frequently asked questions",
+   "checked": "2027-01-02"
   },
   "checked": {
    "kind": "checked",
-   "text": "12 December 2026"
+   "text": "2 January 2027"
   },
   "fx": {
    "kind": "fx",
